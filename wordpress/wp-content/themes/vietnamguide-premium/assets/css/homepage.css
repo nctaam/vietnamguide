@@ -227,13 +227,15 @@ img {
   backdrop-filter: blur(12px);
 }
 
-html:not(.vg-js) body.home .vg-site-header {
-  position: relative;
-  border-bottom-color: var(--vg-line);
-  background: var(--vg-paper);
-  color: var(--vg-ink);
-  -webkit-backdrop-filter: none;
-  backdrop-filter: none;
+@media (scripting: none) {
+  body.home .vg-site-header {
+    position: relative;
+    border-bottom-color: var(--vg-line);
+    background: var(--vg-paper);
+    color: var(--vg-ink);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }
 
 .vg-site-header__inner {

@@ -304,9 +304,12 @@ add_action('wp_enqueue_scripts', static function (): void {
     }
 });
 
-// Dequeue unused block-pattern stylesheet on static front page (0% used on Homepage per CDP CSS coverage)
+// Dequeue unused block-pattern stylesheet on static front page, search, and 404 templates (0% used per CDP CSS coverage)
 add_action('wp_enqueue_scripts', static function (): void {
-    if (function_exists('is_front_page') && is_front_page() && function_exists('wp_dequeue_style')) {
+    $skipPatterns = (function_exists('is_front_page') && is_front_page())
+        || (function_exists('is_search') && is_search())
+        || (function_exists('is_404') && is_404());
+    if ($skipPatterns && function_exists('wp_dequeue_style')) {
         wp_dequeue_style('vietnamguide-guide-patterns');
     }
 }, 20);

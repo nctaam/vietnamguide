@@ -8,6 +8,8 @@
   margin: 40px auto;
   max-width: 1200px;
   min-height: 540px;
+  box-sizing: border-box;
+  container-type: inline-size;
   box-shadow: 0 4px 20px -2px rgba(15, 37, 55, 0.05);
 }
 
@@ -57,11 +59,12 @@
   gap: 3px;
   background: var(--vg-white, #ffffff);
   border: 1px solid var(--vg-border-hairline, #E5DFD6);
-  border-radius: 9999px;
+  border-radius: 14px;
   padding: 3px;
   align-self: flex-start;
   box-shadow: 0 1px 3px rgba(15, 37, 55, 0.04);
   max-width: 100%;
+  flex-shrink: 0;
 }
 
 .vg-calc-currency-btn {
@@ -99,9 +102,9 @@
   gap: clamp(24px, 3vw, 36px);
 }
 
-@media (min-width: 900px) {
+@container (min-width: 760px) {
   .vg-calc-grid {
-    grid-template-columns: 1.15fr 0.85fr;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
     align-items: start;
   }
 }
@@ -111,6 +114,11 @@
   display: flex;
   flex-direction: column;
   gap: 24px;
+  min-width: 0;
+}
+
+.vg-calc-results {
+  min-width: 0;
 }
 
 .vg-calc-field {
@@ -152,7 +160,10 @@
 
 .vg-calc-slider {
   appearance: none;
+  display: block;
   width: 100%;
+  margin: 0;
+  box-sizing: border-box;
   height: 8px;
   background: #e2dbce;
   border-radius: 4px;
@@ -720,6 +731,79 @@
 
 .vg-calc-btn-reset:active {
   transform: scale(0.97);
+}
+
+/* Official 2025-2026 Statutory Tariff Ledger */
+.vg-calc-official-tariffs {
+  margin-top: 18px;
+  border: 1px solid var(--vg-border-hairline, #E5DFD6);
+  border-radius: 10px;
+  background: var(--vg-paper-tactile, #FAF8F5);
+  overflow: hidden;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.vg-calc-tariffs-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--vg-navy, #0F2537);
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.vg-calc-tariffs-badge {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--vg-forest, #1E6B52);
+  background: rgba(30, 107, 82, 0.1);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.vg-calc-tariffs-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-top: 1px solid var(--vg-border-hairline, #E5DFD6);
+  background: var(--vg-white, #ffffff);
+}
+
+.vg-calc-tariffs-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  line-height: 1.45;
+  text-align: left;
+}
+
+.vg-calc-tariffs-table caption {
+  padding: 10px 12px 6px;
+  font-size: 11px;
+  color: var(--vg-muted, #555e65);
+  text-align: left;
+}
+
+.vg-calc-tariffs-table th,
+.vg-calc-tariffs-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--vg-border-hairline, #E5DFD6);
+  vertical-align: top;
+}
+
+.vg-calc-tariffs-table thead th {
+  background: var(--vg-paper-tactile, #FAF8F5);
+  font-weight: 700;
+  color: var(--vg-navy, #0F2537);
+  white-space: nowrap;
 }
 
 .vg-cost-calculator {

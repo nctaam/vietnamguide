@@ -9,6 +9,7 @@
   max-width: 1200px;
   min-height: 520px;
   box-sizing: border-box;
+  container-type: inline-size;
   box-shadow: 0 4px 20px -2px rgba(15, 37, 55, 0.05);
 }
 
@@ -267,7 +268,7 @@
   border: 1.5px solid transparent;
 }
 
-@media (min-width: 860px) {
+@container (min-width: 760px) {
   .vg-vc-verdict-banner {
     flex-direction: row;
     align-items: center;
@@ -277,6 +278,7 @@
 
 .vg-vc-verdict-left {
   flex: 1;
+  min-width: 0;
 }
 
 .vg-vc-verdict-status-badge {
@@ -428,6 +430,7 @@
   padding: 22px;
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .vg-vc-card-head {
@@ -578,6 +581,7 @@
   border: 1px solid var(--vg-border-hairline, #E5DFD6);
   border-radius: 8px;
   padding: 12px 14px;
+  min-width: 0;
 }
 
 .vg-vc-spec-title {
@@ -623,7 +627,7 @@
 
 @media (min-width: 480px) {
   .vg-vc-specs-row {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .vg-vc-official-box {
@@ -734,18 +738,18 @@
   background: var(--vg-paper-tactile, #FAF8F5);
 }
 
-@media (min-width: 768px) {
+@container (min-width: 720px) {
   .vg-vc-grid-two {
-    grid-template-columns: 1.2fr 1fr;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
     gap: 24px;
   }
 
   .vg-vc-details-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .vg-vc-ports-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 

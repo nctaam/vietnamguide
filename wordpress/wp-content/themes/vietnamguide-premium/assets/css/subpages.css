@@ -7,6 +7,25 @@
   color: var(--vg-ink);
 }
 
+.vg-entry-content:has(.vg-cost-calculator),
+.vg-entry-content:has(.vg-itinerary-finder),
+.vg-entry-content:has(.vg-visa-checker),
+.vg-entry-content:has(.vg-season-matrix),
+.vg-entry-content:has(.vg-airport-navigator),
+.vg-entry-content:has(.vg-checklist-widget) {
+  max-width: min(100%, 1160px);
+}
+
+.vg-entry-content > p,
+.vg-entry-content > ul,
+.vg-entry-content > ol,
+.vg-entry-content > h2,
+.vg-entry-content > h3,
+.vg-entry-content > h4,
+.vg-entry-content > blockquote {
+  max-width: var(--vg-reading);
+}
+
 .vg-entry-content h2 {
   margin: 48px 0 20px;
   padding-bottom: 12px;

@@ -1586,7 +1586,7 @@ echo json_encode([
         self.assertFalse(res['front_has_wrong_halong'], "Static front page must NOT preload ha-long-bay-vietnam-hero.jpg")
         self.assertIn('type="image/webp"', res['singular_head'])
         self.assertIn('hanoi-hoan-kiem-lake-768w.jpg.webp 768w, https://vietnamguide.net/wp-content/uploads/editorial-2026/hanoi-hoan-kiem-lake.jpg.webp 1600w', res['singular_head'])
-        self.assertIn('imagesizes="100vw"', res['singular_head'])
+        self.assertIn('imagesizes="(max-width: 768px) 96vw, 100vw"', res['singular_head'])
         self.assertEqual(
             res['srcset_1600'],
             'https://vietnamguide.net/wp-content/uploads/editorial-2026/hanoi-hoan-kiem-lake-768w.jpg 768w, https://vietnamguide.net/wp-content/uploads/editorial-2026/hanoi-hoan-kiem-lake.jpg 1600w',
@@ -1604,12 +1604,12 @@ echo json_encode([
         self.assertIsNone(res['srcset_ext'], "Non-editorial-2026 theme assets must not emit editorial -768w srcset")
         self.assertEqual(res['picture_count_once'], 3, "All 3 editorial-2026 images must be wrapped in <picture class=\"vg-picture\">")
         self.assertEqual(res['picture_count_twice'], 3, "vg_enhance_content_images <picture> wrapping must be strictly idempotent")
-        self.assertIn('<source type="image/webp" srcset="https://vietnamguide.net/wp-content/uploads/editorial-2026/hanoi-hoan-kiem-lake-768w.jpg.webp 768w, https://vietnamguide.net/wp-content/uploads/editorial-2026/hanoi-hoan-kiem-lake.jpg.webp 1600w" sizes="100vw">', res['enhanced'])
+        self.assertIn('<source type="image/webp" srcset="https://vietnamguide.net/wp-content/uploads/editorial-2026/hanoi-hoan-kiem-lake-768w.jpg.webp 768w, https://vietnamguide.net/wp-content/uploads/editorial-2026/hanoi-hoan-kiem-lake.jpg.webp 1600w" sizes="(max-width: 768px) 96vw, 100vw">', res['enhanced'])
         self.assertIn('<source type="image/webp" srcset="https://vietnamguide.net/wp-content/uploads/editorial-2026/hanoi-old-quarter-street.jpg.webp">', res['enhanced'])
         self.assertIn('hanoi-hoan-kiem-lake-768w.jpg 768w', res['enhanced'])
-        self.assertIn('sizes="100vw"', res['enhanced'])
+        self.assertIn('sizes="(max-width: 768px) 96vw, 100vw"', res['enhanced'])
         self.assertIn('phu-quoc-kem-beach-768w.jpg 768w', res['enhanced'])
-        self.assertIn('sizes="(max-width: 768px) 100vw, 760px"', res['enhanced'])
+        self.assertIn('sizes="(max-width: 768px) 92vw, 760px"', res['enhanced'])
         self.assertNotIn('hanoi-old-quarter-street-768w.jpg', res['enhanced'])
 
     def test_curated_faq_schema_has_100_percent_visible_accordion_parity(self):

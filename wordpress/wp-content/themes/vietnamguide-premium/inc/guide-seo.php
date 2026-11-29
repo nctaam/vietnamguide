@@ -650,7 +650,7 @@ add_action('wp_head', static function (): void {
             $heroWebpSrcset = vg_build_editorial_responsive_srcset($heroImage, (int) $heroW, true);
             if ($heroWebpSrcset !== null) {
                 if ((int) $heroW >= 1100) {
-                    $headTags[] = '<link rel="preload" as="image" type="image/webp" href="' . esc_url($heroImage . '.webp') . '" imagesrcset="' . esc_attr($heroWebpSrcset) . '" imagesizes="100vw" fetchpriority="high">';
+                    $headTags[] = '<link rel="preload" as="image" type="image/webp" href="' . esc_url($heroImage . '.webp') . '" imagesrcset="' . esc_attr($heroWebpSrcset) . '" imagesizes="(max-width: 768px) 96vw, 100vw" fetchpriority="high">';
                 } else {
                     $headTags[] = '<link rel="preload" as="image" type="image/webp" href="' . esc_url($heroWebpSrcset) . '" fetchpriority="high">';
                 }
@@ -4516,7 +4516,7 @@ function vg_enhance_content_images(string $content): string
             if ($responsiveSrcset !== null) {
                 $processor->set_attribute('srcset', $responsiveSrcset);
                 if ($processor->get_attribute('sizes') === null) {
-                    $processor->set_attribute('sizes', $isHeroImg ? '100vw' : '(max-width: 768px) 100vw, 760px');
+                    $processor->set_attribute('sizes', $isHeroImg ? '(max-width: 768px) 96vw, 100vw' : '(max-width: 768px) 92vw, 760px');
                 }
             }
         }

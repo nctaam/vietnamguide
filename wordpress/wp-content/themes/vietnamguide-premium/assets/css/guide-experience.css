@@ -90,6 +90,12 @@
   padding-block: clamp(72px, 10vw, 132px) clamp(52px, 8vw, 96px);
 }
 
+.vg-guide-experience .vg-guide-hero-cover .vg-kicker,
+.vg-guide-experience .wp-block-cover.is-dark .vg-kicker {
+  color: var(--vg-gold-light, #f3d484);
+  text-shadow: 0 1px 2px rgba(16, 20, 23, 0.55);
+}
+
 .vg-guide-experience .vg-guide-title,
 .vg-guide-experience .vg-guide-hero h1 {
   max-width: 920px;

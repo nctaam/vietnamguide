@@ -495,6 +495,34 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         self.assertEqual(data['enqueued_handles'], ['vietnamguide-toolkit-core', 'vietnamguide-toolkit-visa-checker'])
         self.assertEqual(data['visa_ver_len'], 64)
 
+    def test_stage225_zero_cls_header_hero_contrast_and_toolkit_container_queries(self):
+        """Stage 225: Enforce zero-CLS Homepage header (@media scripting: none), dark-hero .vg-kicker WCAG AAA contrast, container-query overflow prevention across Cost/Visa/Season toolkits, and search/404 pattern dequeue."""
+        hp_css = (THEME_ASSETS / 'css' / 'homepage.css').read_text(encoding='utf-8')
+        self.assertNotIn('html:not(.vg-js) body.home .vg-site-header', hp_css)
+        self.assertIn('@media (scripting: none)', hp_css)
+
+        ge_css = (THEME_ASSETS / 'css' / 'guide-experience.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-guide-experience .vg-guide-hero-cover .vg-kicker', ge_css)
+        self.assertIn('color: var(--vg-gold-light, #f3d484);', ge_css)
+
+        sub_css = (THEME_ASSETS / 'css' / 'subpages.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-entry-content:has(.vg-cost-calculator', sub_css)
+
+        for css_file in ('toolkit-core.css', 'toolkit-cost-calculator.css', 'toolkit-visa-checker.css', 'toolkit-season-matrix.css'):
+            txt = (THEME_ASSETS / 'css' / css_file).read_text(encoding='utf-8')
+            self.assertIn('container-type: inline-size;', txt, f"{css_file} must declare container-type: inline-size")
+            self.assertIn('@container (min-width:', txt, f"{css_file} must use @container queries to prevent 690px spine overflow")
+            self.assertIn('minmax(0,', txt, f"{css_file} grid tracks must use minmax(0, ...) to prevent min-content overflow")
+
+        cost_css = (THEME_ASSETS / 'css' / 'toolkit-cost-calculator.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-calc-tariffs-table-wrap', cost_css)
+        self.assertIn('overflow-x: auto;', cost_css)
+
+        func_src = (REPO_ROOT / 'wordpress' / 'wp-content' / 'themes' / 'vietnamguide-premium' / 'functions.php').read_text(encoding='utf-8')
+        self.assertIn("wp_dequeue_style('vietnamguide-guide-patterns')", func_src)
+        self.assertIn("is_search()", func_src)
+        self.assertIn("is_404()", func_src)
+
 
 if __name__ == '__main__':
     unittest.main()
