@@ -876,7 +876,8 @@
 
 @media (max-width: 768px) {
   .vg-vc-chip,
-  .vg-vc-toggle-btn {
+  .vg-vc-toggle-btn,
+  .vg-vc-btn-official {
     min-height: 44px;
     box-sizing: border-box;
     display: inline-flex;

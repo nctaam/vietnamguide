@@ -670,6 +670,35 @@ class TestGuideSEO(unittest.TestCase):
         self.assertIn('<td>6 hours</td>', out_html)
         self.assertIn('<td>$14</td>', out_html)
 
+    def test_stage226_server_side_decision_table_scroll_wrapper_idempotency(self):
+        """Stage 226: vg_enhance_content_tables must wrap unwrapped decision tables in .vg-decision-table__scroll idempotently while skipping pre-wrapped and toolkit tables."""
+        php_code = """
+        $bare = '<p>Intro</p><table class="vg-decision-table"><thead><tr><th>City</th><th>Days</th></tr></thead><tbody><tr><td>Hanoi</td><td>3</td></tr></tbody></table>';
+        $once = vg_enhance_content_tables($bare);
+        $twice = vg_enhance_content_tables($once);
+
+        $block = '<figure class="wp-block-table"><table><thead><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>1</td><td>2</td></tr></tbody></table></figure>';
+        $block_out = vg_enhance_content_tables($block);
+
+        $toolkit = '<div class="vg-calc-tariffs-table-wrap"><table class="vg-calc-tariffs-table"><thead><tr><th>Site</th><th>Fee</th></tr></thead><tbody><tr><td>Hue</td><td>200k</td></tr></tbody></table></div>';
+        $toolkit_out = vg_enhance_content_tables($toolkit);
+
+        echo json_encode([
+            'once' => $once,
+            'twice' => $twice,
+            'block_out' => $block_out,
+            'toolkit_out' => $toolkit_out,
+        ]);
+        """
+        res = _run_php(php_code)
+        self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
+        data = json.loads(res.stdout)
+        self.assertEqual(data['once'].count('vg-decision-table__scroll'), 1)
+        self.assertIn('<div class="vg-decision-table__scroll" tabindex="0"><table', data['once'])
+        self.assertEqual(data['once'], data['twice'], "vg_enhance_content_tables must be strictly idempotent")
+        self.assertEqual(data['block_out'].count('vg-decision-table__scroll'), 0, "wp-block-table must not be double-wrapped")
+        self.assertEqual(data['toolkit_out'].count('vg-decision-table__scroll'), 0, "toolkit tables must remain untouched")
+
     def test_contextual_fallback_alt_on_content_images(self):
         """vg_enhance_content_images must provide contextual fallback alt text when missing or empty."""
         php_code = """

@@ -523,6 +523,44 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         self.assertIn("is_search()", func_src)
         self.assertIn("is_404()", func_src)
 
+    def test_stage226_zero_cls_tablet_nav_table_scroll_and_wcag_44px_tap_targets(self):
+        """Stage 226: Eliminate Tablet/Mobile 0.457 CLS nav drawer shift (zero html:not(.vg-js)), wrap decision tables in subpages.css, and enforce WCAG 2.2 44px mobile tap targets across all 6 toolkits."""
+        hp_css = (THEME_ASSETS / 'css' / 'homepage.css').read_text(encoding='utf-8')
+        self.assertNotIn('html:not(.vg-js)', hp_css, "homepage.css must not use html:not(.vg-js) rules that trigger pre-JS CLS; use @media (scripting: none)")
+        self.assertIn('@media (max-width: 1024px) and (scripting: none)', hp_css)
+        self.assertIn('.vg-primary-navigation,\n  .vg-js .vg-primary-navigation {', hp_css)
+
+        sub_css = (THEME_ASSETS / 'css' / 'subpages.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-entry-content .vg-decision-table__scroll', sub_css)
+        self.assertIn('overflow-x: auto;', sub_css)
+
+        cost_css = (THEME_ASSETS / 'css' / 'toolkit-cost-calculator.css').read_text(encoding='utf-8')
+        self.assertIn('grid-template-columns: minmax(0, 1fr);', cost_css)
+
+        core_css = (THEME_ASSETS / 'css' / 'toolkit-core.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-btn-share {\n    min-height: 44px;', core_css)
+
+        season_css = (THEME_ASSETS / 'css' / 'toolkit-season-matrix.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-sm-holiday-table-wrap', season_css)
+        self.assertIn('min-width: 44px;', season_css)
+        self.assertIn('.vg-sm-btn-reset', season_css)
+
+        itin_css = (THEME_ASSETS / 'css' / 'toolkit-itinerary-finder.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-finder-weather-link', itin_css)
+
+        airport_css = (THEME_ASSETS / 'css' / 'toolkit-airport-navigator.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-an-select {\n    min-height: 44px;', airport_css)
+
+        checklist_css = (THEME_ASSETS / 'css' / 'toolkit-packing-checklist.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-checklist-tab,\n  .vg-checklist-btn-print,\n  .vg-checklist-btn-text {\n    min-height: 44px;', checklist_css)
+
+        rb_css = (THEME_ASSETS / 'css' / 'toolkit-route-budget.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-rb-cur-btn,\n  .vg-rb-btn-cta,\n  .vg-rb-btn-guide {\n    min-height: 44px;', rb_css)
+        self.assertIn('.vg-calc-route-chip,', cost_css)
+
+        visa_css = (THEME_ASSETS / 'css' / 'toolkit-visa-checker.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-vc-btn-official {', visa_css)
+
 
 if __name__ == '__main__':
     unittest.main()

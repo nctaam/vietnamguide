@@ -359,3 +359,15 @@
   contain-intrinsic-size: 1000px 680px;
   content-visibility: auto;
 }
+
+@media (max-width: 768px) {
+  .vg-checklist-tab,
+  .vg-checklist-btn-print,
+  .vg-checklist-btn-text {
+    min-height: 44px;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

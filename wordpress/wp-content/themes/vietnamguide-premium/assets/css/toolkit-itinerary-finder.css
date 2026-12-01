@@ -441,7 +441,8 @@
 }
 
 @media (max-width: 768px) {
-  .vg-finder-pill {
+  .vg-finder-pill,
+  .vg-finder-weather-link {
     min-height: 44px;
     box-sizing: border-box;
     display: inline-flex;

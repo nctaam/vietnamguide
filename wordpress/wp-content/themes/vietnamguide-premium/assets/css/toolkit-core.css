@@ -210,6 +210,14 @@
   }
 }
 
+@media (max-width: 768px) {
+  .vg-btn-share {
+    min-height: 44px;
+    padding: 8px 14px;
+    box-sizing: border-box;
+  }
+}
+
 @media print {
   .vg-vc-controls,
   .vg-vc-quick-chips,

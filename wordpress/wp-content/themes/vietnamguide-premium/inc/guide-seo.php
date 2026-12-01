@@ -4378,12 +4378,22 @@ function vg_enhance_content_tables(string $content): string
         return $content;
     }
 
-    return preg_replace_callback('/<table\b[^>]*>.*?<\/table>/is', static function ($matches) {
-        if (preg_match('/^<table\b[^>]*class=[\'"][^\'"]*\b(vg-ref-table|vg-sm-matrix-table|vg-sm-heatmap-table|vg-sm-holiday-table|vg-calc-tariffs-table)\b/i', $matches[0])) {
-            return $matches[0];
-        }
-        return vg_enhance_table_markup($matches[0]);
-    }, $content);
+    return preg_replace_callback(
+        '/(<(?:div|figure)\b[^>]*class=[\'"][^\'"]*\b(?:vg-decision-table__scroll|wp-block-table)\b[^\'"]*[\'"][^>]*>\s*)?(<table\b[^>]*>.*?<\/table>)/is',
+        static function ($matches) {
+            $wrapperPrefix = $matches[1] ?? '';
+            $tableHtml = $matches[2];
+            if (preg_match('/^<table\b[^>]*class=[\'"][^\'"]*\b(vg-ref-table|vg-sm-matrix-table|vg-sm-heatmap-table|vg-sm-holiday-table|vg-calc-tariffs-table)\b/i', $tableHtml)) {
+                return $wrapperPrefix . $tableHtml;
+            }
+            $enhanced = vg_enhance_table_markup($tableHtml);
+            if ($wrapperPrefix !== '') {
+                return $wrapperPrefix . $enhanced;
+            }
+            return '<div class="vg-decision-table__scroll" tabindex="0">' . $enhanced . '</div>';
+        },
+        $content
+    );
 }
 
 add_filter('the_content', 'vg_enhance_content_tables', 20);

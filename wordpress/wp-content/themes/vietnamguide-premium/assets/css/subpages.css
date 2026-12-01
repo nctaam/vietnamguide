@@ -99,10 +99,17 @@
   line-height: 1.5;
 }
 
-.vg-entry-content .wp-block-table {
+.vg-entry-content .wp-block-table,
+.vg-entry-content .vg-decision-table__scroll {
+  max-width: 100%;
   margin: 32px 0;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
+}
+
+.vg-entry-content .vg-decision-table__scroll:focus-visible {
+  outline: 3px solid var(--vg-gold);
+  outline-offset: 2px;
 }
 
 .vg-entry-content table {
@@ -112,7 +119,8 @@
   font-size: 15px;
 }
 
-.vg-entry-content .wp-block-table table {
+.vg-entry-content .wp-block-table table,
+.vg-entry-content .vg-decision-table__scroll table {
   margin: 0;
 }
 

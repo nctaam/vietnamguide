@@ -712,12 +712,18 @@
 
 @media (max-width: 768px) {
   .vg-an-chip,
-  .vg-an-tab {
+  .vg-an-tab,
+  .vg-an-btn {
     min-height: 44px;
     box-sizing: border-box;
     display: inline-flex;
     align-items: center;
     justify-content: center;
+  }
+
+  .vg-an-select {
+    min-height: 44px;
+    box-sizing: border-box;
   }
 
   .vg-an-chips-wrapper {

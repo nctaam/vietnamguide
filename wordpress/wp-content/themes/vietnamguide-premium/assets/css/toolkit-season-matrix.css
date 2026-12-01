@@ -816,6 +816,12 @@
   gap: 6px;
 }
 
+.vg-sm-holiday-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
 .vg-season-matrix {
   contain-intrinsic-size: 1000px 680px;
   content-visibility: auto;
@@ -839,12 +845,18 @@
 @media (max-width: 768px) {
   .vg-sm-month-pill,
   .vg-sm-mode-btn,
-  .vg-sm-unit-btn {
+  .vg-sm-unit-btn,
+  .vg-sm-btn,
+  .vg-sm-btn-reset {
     min-height: 44px;
     box-sizing: border-box;
     display: inline-flex;
     align-items: center;
     justify-content: center;
+  }
+
+  .vg-sm-unit-btn {
+    min-width: 44px;
   }
 }
 

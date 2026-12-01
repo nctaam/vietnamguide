@@ -40,12 +40,15 @@
 
 .vg-rb-currency-toggle {
   display: inline-flex;
+  flex-wrap: wrap;
   background: var(--vg-white, #ffffff);
   border: 1px solid var(--vg-border-hairline, #E5DFD6);
   border-radius: 8px;
   padding: 3px;
   gap: 2px;
   align-self: flex-start;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .vg-rb-cur-btn {
@@ -307,6 +310,18 @@
 
 .vg-rb-btn-guide:hover {
   color: var(--vg-gold-text, #7e5802);
+}
+
+@media (max-width: 768px) {
+  .vg-rb-cur-btn,
+  .vg-rb-btn-cta,
+  .vg-rb-btn-guide {
+    min-height: 44px;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
 }
 
 @media (min-width: 640px) {
