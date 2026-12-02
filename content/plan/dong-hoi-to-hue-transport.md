@@ -9,8 +9,7 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
 word_count: 1485
 ---
-
-Heading south from Dong Hoi—capital of Quang Binh Province and the rail and airport gateway to Phong Nha-Ke Bang National Park—into the former imperial capital of Hue covers 166 km (103 miles) on the North-South Railway or 165 km (102.5 miles) by road along National Highway QL1A and the Cam Lo–La Son Expressway (CT01). Travelers completing cave treks in Phong Nha or beach stays on the Nhat Le and Bao Ninh coastline rely on this southbound corridor to link Quang Binh with Central Vietnam's heritage belt.
+Heading south from Dong Hoi, capital of Quang Binh Province and the rail and airport gateway to Phong Nha-Ke Bang National Park, into the former imperial capital of Hue covers 166 km (103 miles) on the North-South Railway or 165 km (102.5 miles) by road along National Highway QL1A and the Cam Lo–La Son Expressway (CT01). Travelers completing cave treks in Phong Nha or beach stays on the Nhat Le and Bao Ninh coastline rely on this southbound corridor to link Quang Binh with Central Vietnam's heritage belt.
 
 Three primary transport modes operate between Dong Hoi and Hue in 2026. Southbound Vietnam Railways Reunification Express trains (SE19, SE3, SE1, SE7, SE5) run directly from Dong Hoi Railway Station to Hue Railway Station in 2 hours 50 minutes to 3 hours 15 minutes for 110,000–160,000 VND ($4.40–$6.40 USD) in an air-conditioned soft seat. Direct 9-seat limousine vans and sleeper coaches cover Highway QL1A in 3 to 3.5 hours for 180,000–250,000 VND ($7.20–$10.00 USD). Southbound private cars cost 1,700,000–2,100,000 VND ($68.00–$84.00 USD) non-stop in 2 hours 45 minutes, or 2,200,000–2,700,000 VND ($88.00–$108.00 USD) for a 6-hour sightseeing transfer through the Vinh Moc Tunnels, Hien Luong Bridge (17th Parallel), and La Vang Basilica.
 

@@ -7,12 +7,11 @@ travel_cluster: "southern_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1789
+word_count: 1788
 ---
-
 ## Crossing the Open South China Sea from Vung Tau to Con Dao
 
-Covering `185 km` (`100 nautical miles`) of open ocean between mainland Ba Ria–Vung Tau Province and the Con Dao Archipelago requires a vessel engineered for deep-water swells. Flights into Con Dao Airport (`VCS`) remain restricted by short runway limits and ATR-72 turboprop seat shortages. When airfares spike above `3,800,000 VND` (`$152.00 USD`) round-trip or sell out weeks ahead, the high-speed catamaran from **Cau Da Pier** (`Cảng Cầu Đá`) in Vung Tau to **Ben Dam Port** (`Cảng Bến Đầm`) on Con Son Island serves as the primary maritime link from southern Vietnam's industrial coast.
+Covering `185 km` (`100 nautical miles`) of open ocean between mainland Ba Ria–Vung Tau Province and the Con Dao Archipelago requires a vessel engineered for deep-water swells. Flights into Con Dao Airport (`VCS`) remain restricted by short runway limits and ATR-72 turboprop seat shortages. When airfares spike above `3,800,000 VND` (`$152.00 USD`) round-trip or sell out weeks ahead, the high-speed catamaran from **Cau Da Pier** (`Cảng Cầu Đá`) in Vung Tau to **Ben Dam Port** (`Cảng Bến Đầm`) on Con Son Island is the primary maritime link from southern Vietnam's industrial coast.
 
 Operated by **Phu Quoc Express** (`Tàu cao tốc hai thân Phú Quốc Express`), this route deploys the **Con Dao Express 36** alongside sister twin-hull catamarans (*Trung Trac* and *Trung Nhi*) depending on seasonal demand. The crossing takes `3 hours 30 minutes` to `3 hours 50 minutes` in calm conditions. Unlike protected bay ferries in Ha Long or the short `45-minute` hops inside Kien Giang, the Vung Tau to Con Dao sea lane pushes straight across exposed continental shelf waters. Sea state dictates everything here. Knowing the vessel layout, seasonal wind thresholds, and early-morning transfer timing from Ho Chi Minh City separates a smooth voyage from a miserable four-hour battle with motion sickness.
 
@@ -66,7 +65,7 @@ Because the ferry departs Vung Tau at `08:00` and check-in closes at `07:30`, tr
 
 ### Option 1: The 05:00 Early-Morning Limousine Van (Same-Day Connection)
 
-Major limousine operators—including **Hoa Mai**, **Toan Thang**, **Huy Hoang**, and **Anh Quoc**—run `9-seat` VIP DCar vans departing District 1 (`Nguyen Thai Binh Street`) and Tan Son Nhat Airport starting at `04:30` and `05:00`.
+Major limousine operators (including **Hoa Mai**, **Toan Thang**, **Huy Hoang**, and **Anh Quoc**) run `9-seat` VIP DCar vans departing District 1 (`Nguyen Thai Binh Street`) and Tan Son Nhat Airport starting at `04:30` and `05:00`.
 
 * **Transit Time:** `2 hours` to `2 hours 15 minutes` via the Ho Chi Minh City – Long Thanh – Dau Giay Expressway (`CT01`) and National Highway `QL51`.
 * **Ticket Price:** `160,000 to 220,000 VND` (`$6.40 to $8.80 USD`) per person.
@@ -119,4 +118,4 @@ Yes, provided you register heavy cargo early. Standard tickets include `15 kg` o
 
 ### Can I make a same-day evening international flight out of Ho Chi Minh City after the 13:00 return ferry?
 
-Only for late-night flights departing after `22:30` during calm March–August weather, and never during winter swells. The `13:00` return catamaran from Ben Dam Port reaches Cau Da Pier (`09 Ha Long Street`) between `16:30` and `16:50` after `3 hours 30 minutes` to `3 hours 50 minutes` on the water. Disembarking takes `15 minutes`, followed by a `2 hour 15 minute` to `2 hour 45 minute` limousine (`160,000 to 220,000 VND` / `$6.40 to $8.80 USD`) or private car (`1,100,000 to 1,400,000 VND` / `$44.00 to $56.00 USD`) drive covering `110 km` up Highway `QL51` and the `CT01` Expressway into weekday Saigon rush hour—delivering you to Tan Son Nhat Airport (`SGN`) around `19:30` to `20:00`. One `60-minute` swell slowdown or highway jam ruins earlier check-in cutoffs, so sleep one night in Saigon or take a morning return flight from Con Son Island instead.
+Only for late-night flights departing after `22:30` during calm March–August weather, and never during winter swells. The `13:00` return catamaran from Ben Dam Port reaches Cau Da Pier (`09 Ha Long Street`) between `16:30` and `16:50` after `3 hours 30 minutes` to `3 hours 50 minutes` on the water. Disembarking takes `15 minutes`, followed by a `2 hour 15 minute` to `2 hour 45 minute` limousine (`160,000 to 220,000 VND` / `$6.40 to $8.80 USD`) or private car (`1,100,000 to 1,400,000 VND` / `$44.00 to $56.00 USD`) drive covering `110 km` up Highway `QL51` and the `CT01` Expressway into weekday Saigon rush hour, delivering you to Tan Son Nhat Airport (`SGN`) around `19:30` to `20:00`. One `60-minute` swell slowdown or highway jam ruins earlier check-in cutoffs, so sleep one night in Saigon or take a morning return flight from Con Son Island instead.

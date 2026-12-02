@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1539
 ---
-
 # Best Islands in Vietnam: Phu Quoc, Con Dao, Cat Ba, and More
 
 Vietnam's offshore islands divide into three distinct maritime zones: the limestone karst archipelagos of the Gulf of Tonkin in the north, the volcanic and granitic biosphere islands off the central coast, and the tropical coral islands of the South China Sea and the Gulf of Thailand in the south. Because monsoon wind patterns invert between these latitudes, choosing the right island requires matching your travel month, mainland departure hub, and appetite for resort infrastructure versus raw marine conservation.

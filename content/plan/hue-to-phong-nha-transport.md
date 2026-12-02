@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1518
 ---
-
 Connecting the imperial citadel of Hue with the karst valleys of Phong Nha-Ke Bang National Park requires a 210 km door-to-door journey north through Thua Thien Hue, Quang Tri, and Quang Binh provinces. Unlike major intercity hubs, Phong Nha town (officially **Son Trach** commune) has neither an airport nor a railway station; the nearest railhead and airport sit 45 km east on the coast in **Dong Hoi**. Consequently, travelers moving from Hue to Phong Nha choose between three distinct routing strategies: boarding a direct tourist bus (4 to 4.5 hours), turning the transit day into a guided **Demilitarized Zone (DMZ)** historical transfer (7 to 8 hours), or taking a Reunification Express train 166 km to Dong Hoi (2 hours 45 minutes to 3 hours 15 minutes) followed by a 45 km road transfer to the caves.
 
 Each route serves a different travel priority. Direct sleeper buses and minivans drop passengers right outside hostels and riverfront lodges along Provincial Road DT20 in Son Trach for 250,000 to 350,000 VND ($10.00 to $14.00 USD). Meanwhile, a private car or DMZ sightseeing bus transforms an ordinary highway ride into a full-day tour of the 17th Parallel and the Vinh Moc Tunnels. Here is the complete 2026 guide to schedules, verified VND and USD fares, and transfer logistics from Hue to Phong Nha.

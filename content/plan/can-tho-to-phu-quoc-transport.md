@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
 word_count: 1461
 ---
-
 # Can Tho to Phu Quoc Transport (2026): Direct Flights vs. Rach Gia Bus and Fast Ferry
 
 Traveling from Can Tho, the commercial heart of the Mekong Delta, to Phu Quoc Island spans 200 km by direct regional aircraft or 230–235 km across highway and sea corridors via Kien Giang Province. Because most Mekong Delta itineraries wrap up with an early morning boat tour of Cai Rang Floating Market (05:30–07:30), choosing the right departure window determines whether you reach Phu Quoc beach resorts by early afternoon or get stranded overnight on the mainland coast.

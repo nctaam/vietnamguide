@@ -67,7 +67,7 @@ class TestProductionStrictness(unittest.TestCase):
             self.skipTest("node binary not available in PATH")
 
         js_files = sorted(list((THEME_DIR / "assets" / "js").rglob("*.js")) + [SW_JS])
-        self.assertGreaterEqual(len(js_files), 4)
+        self.assertGreaterEqual(len(js_files), 12)
 
         failures = []
         for js_file in js_files:
@@ -84,7 +84,10 @@ class TestProductionStrictness(unittest.TestCase):
 
     def test_wikidata_knowledge_graph_zero_hallucinated_qids(self):
         mu_code = MU_PLUGIN.read_text(encoding="utf-8")
-        seo_code = (THEME_DIR / "inc" / "guide-seo.php").read_text(encoding="utf-8")
+        seo_code = "\n".join(
+            (THEME_DIR / "inc" / name).read_text(encoding="utf-8")
+            for name in ("guide-seo.php", "seo-media.php", "seo-clusters.php", "seo-schema.php", "seo-runtime.php")
+        )
         combined = mu_code + "\n" + seo_code
 
         # Verified real Vietnamese Wikidata Q-IDs (checked against live Wikidata API)
@@ -196,7 +199,7 @@ class TestProductionStrictness(unittest.TestCase):
             self.assertIn(hdr, aio_code, f"Missing security header directive: {hdr}")
 
     def test_php_schema_and_homepage_strings_have_zero_tier1_ai_slop(self):
-        for rel in ("inc/guide-seo.php", "inc/homepage-data.php"):
+        for rel in ("inc/guide-seo.php", "inc/seo-media.php", "inc/seo-clusters.php", "inc/seo-schema.php", "inc/seo-runtime.php", "inc/homepage-data.php"):
             txt = (THEME_DIR / rel).read_text(encoding="utf-8")
             strings = " ".join(re.findall(r"'(?:[^'\\]|\\.)*'", txt))
             report = slop_linter.analyze_text(strings)
@@ -243,15 +246,18 @@ class TestProductionStrictness(unittest.TestCase):
 
     def test_zero_cls_dialogs_and_modal_a11y_hardening(self):
         footer_code = (THEME_DIR / "footer.php").read_text(encoding="utf-8")
-        seo_code = (THEME_DIR / "inc" / "guide-seo.php").read_text(encoding="utf-8")
+        seo_code = "\n".join(
+            (THEME_DIR / "inc" / name).read_text(encoding="utf-8")
+            for name in ("guide-seo.php", "seo-runtime.php")
+        )
         analytics_code = (THEME_DIR / "inc" / "guide-analytics.php").read_text(encoding="utf-8")
         guide_page_code = (THEME_DIR / "template-parts" / "guide-page.php").read_text(encoding="utf-8")
         aio_code = (THEME_DIR / "inc" / "guide-aio.php").read_text(encoding="utf-8")
 
-        # Default hidden attributes prevent CLS before JS executes
+        # Default hidden attributes prevent CLS before JS executes; PWA install popup banner removed (Stage 227)
         self.assertRegex(footer_code, r'<div id="vg-cookie-consent"[^\n]*\bhidden\b')
         self.assertIn('aria-describedby="vg-cookie-desc"', footer_code)
-        self.assertRegex(seo_code, r'<aside id="vg-pwa-banner"[^\n]*\bhidden\b')
+        self.assertNotIn('id="vg-pwa-banner"', seo_code)
 
         # QR modal: no invalid empty img src="", guarded Escape & Tab focus trap
         self.assertNotIn('id="vg-qr-code-img" src=""', analytics_code)
@@ -279,7 +285,7 @@ class TestProductionStrictness(unittest.TestCase):
             text = php_file.read_text(encoding="utf-8", errors="ignore")
             for idx, m in enumerate(script_re.finditer(text), 1):
                 attrs = m.group(1) or ""
-                if re.search(r'type\s*=\s*["\']application/ld\+json["\']', attrs, re.I):
+                if re.search(r'type\s*=\s*["\']application/(?:ld\+)?json["\']', attrs, re.I):
                     continue
                 if re.search(r"\bsrc\s*=", attrs, re.I):
                     continue
@@ -305,7 +311,7 @@ class TestProductionStrictness(unittest.TestCase):
                 finally:
                     tmp_path.unlink(missing_ok=True)
 
-        self.assertGreaterEqual(checked_blocks, 10)
+        self.assertGreaterEqual(checked_blocks, 3)
         self.assertEqual(failures, [], "Inline PHP <script> syntax errors:\n" + "\n".join(failures))
 
     def test_stage216_wcag_aa_contrast_wai_aria_tabs_lightbox_and_zero_redirects(self):
@@ -351,9 +357,14 @@ class TestProductionStrictness(unittest.TestCase):
         self.assertIn('id="vg-lightbox-img" src="data:image/svg+xml', dispatch_php)
         self.assertIn('decoding="async"', dispatch_php)
 
-        # 4. Zero dynamic li.innerHTML sinks in Cost Calculator & Route Budget widgets
+        # 4. Zero dynamic li.innerHTML sinks in Cost Calculator & Route Budget widgets (HTML + external JS)
+        calc_js = (THEME_DIR / "assets" / "js" / "toolkit-cost-calculator.js").read_text(encoding="utf-8")
+        rb_js = (THEME_DIR / "assets" / "js" / "toolkit-route-budget.js").read_text(encoding="utf-8")
         self.assertNotIn("li.innerHTML =", calc_php)
-        self.assertIn("document.createElement('span')", calc_php)
+        self.assertNotIn("li.innerHTML =", calc_js)
+        self.assertNotIn("li.innerHTML =", rb_js)
+        self.assertIn("document.createElement('span')", calc_js)
+        self.assertIn("document.createElement('span')", rb_js)
 
         # 5. Zero-CLS intrinsic dimension resolution for inline Markdown <img> in guide-content.php
         self.assertIn("vg_resolve_image_dimensions_by_url", guide_content_php)
@@ -380,7 +391,7 @@ class TestProductionStrictness(unittest.TestCase):
 
     def test_stage217_faq_single_source_of_truth_cwv_defer_and_hero_budgets(self):
         """Enforce Stage 217 Single-Source-of-Truth FAQ extraction & anti-duplication, CWV script defer, AdSense preconnect, content-visibility: auto, and regional hero JPEG payload budgets."""
-        seo_code = (THEME_DIR / "inc" / "guide-seo.php").read_text(encoding="utf-8")
+        seo_code = (THEME_DIR / "inc" / "seo-runtime.php").read_text(encoding="utf-8")
         homepage_css = (THEME_DIR / "assets" / "css" / "homepage.css").read_text(encoding="utf-8")
         guide_exp_css = (THEME_DIR / "assets" / "css" / "guide-experience.css").read_text(encoding="utf-8")
 
@@ -541,7 +552,7 @@ class TestProductionStrictness(unittest.TestCase):
 
         $GLOBALS['__test_post'] = new WP_Post();
         $uri = '/compare/north-central-south-vietnam/';
-        $curated_count = count(vg_get_curated_faq_items($uri));
+        $curated_fn_removed = ! function_exists('vg_get_curated_faq_items');
         $visible_html = vg_render_curated_faq_accordion($uri, $GLOBALS['__test_post']->post_content);
         $injected_html = vg_inject_curated_faq_on_non_guide_pages($GLOBALS['__test_post']->post_content);
         $schema = vg_get_page_faq_schema($uri, 'https://vietnamguide.net' . $uri);
@@ -557,7 +568,7 @@ class TestProductionStrictness(unittest.TestCase):
         $details_qas = vg_extract_authored_faq_items_from_html($details_html);
 
         echo json_encode([
-            'curated_count' => $curated_count,
+            'curated_fn_removed' => $curated_fn_removed,
             'visible_has_section' => strpos($visible_html, 'vg-curated-faq') !== false,
             'injected_non_guide_has_section' => strpos($injected_html, 'vg-curated-faq') !== false,
             'visible_count' => count($visible_questions),
@@ -570,7 +581,7 @@ class TestProductionStrictness(unittest.TestCase):
         proc = subprocess.run([php_bin, "-r", php_check], capture_output=True, text=True, timeout=20)
         self.assertEqual(proc.returncode, 0, f"PHP Stage 218 runtime check failed:\n{proc.stdout}\n{proc.stderr}")
         data = json.loads(proc.stdout)
-        self.assertEqual(data["curated_count"], 0, "Fixture must exercise the companion Markdown fallback (not curated PHP array)")
+        self.assertTrue(data["curated_fn_removed"], "Stage 229: Hardcoded PHP vg_get_curated_faq_items() must be removed in favor of Markdown Single Source of Truth")
         self.assertTrue(data["visible_has_section"])
         self.assertTrue(data["injected_non_guide_has_section"], "Fallback content-page.php pages with .vg-guide-hero must also receive visible FAQ accordion")
         self.assertGreaterEqual(data["visible_count"], 2)

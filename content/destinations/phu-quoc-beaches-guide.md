@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
 word_count: 1819
 ---
-
 # Phu Quoc Beaches Guide: 7 Best Beaches & Coast Map (2026)
 
 Ringed by the warm, shallow waters of the Gulf of Thailand (`15 km` south of the Cambodian coast and `45 km` west of Ha Tien), [Phu Quoc Island](/destinations/phu-quoc-travel-guide/) spans `574 square kilometers` and `150 km` of tropical shoreline. Unlike mainland coastal hubs where a single municipal beach dominates, Phu Quoc divides into distinct maritime microclimates. White silica bays shelter along the southeastern leeward hills, volcanic rock coves and `20 km` sunset boulevards line the western shore, and shallow seagrass flats with floating wooden seafood rafts occupy the northern frontier.
@@ -82,7 +81,7 @@ Continuing `22 to 28 km` northwest of Duong Dong (`35 minutes` via highway `DT45
 
 Located `24 km` north of Duong Dong (`40 minutes` by car or scooter via Cua Can or the Suoi Cai–Ganh Dau road; round-trip taxi charter with `2 hours` waiting costs `650,000–800,000 VND` / `$25.50–$31.40 USD`), **Rach Vem** is a working shallow-water bay where fishermen operate floating timber raft restaurants (*nhà bè*) anchored `150 to 300 meters` offshore on cajeput pilings.
 
-Between **December and April**, northeast winds push clear, warm water (`0.4 to 1.0 meter` deep) across the white sandbars, attracting hundreds of bright red cushion sea stars (*Protoreaster nodosus*). Access across the wooden stilt bridges is `0 VND` when dining at a floating raft (or `20,000 VND` / `$0.80 USD` maintenance toll for photo-only visitors). A freshly cooked floating raft lunch—featuring steamed Ham Ninh flower crabs (`450,000–650,000 VND/kg` / `$17.65–$25.50 USD`), grilled sea urchins with scallion oil (`35,000–50,000 VND` / `$1.40–$2.00 USD` each), and cobia sour soup (*lẩu cá bớp*)—costs `250,000–500,000 VND` (`$9.80–$19.60 USD`) per person.
+Between **December and April**, northeast winds push clear, warm water (`0.4 to 1.0 meter` deep) across the white sandbars, attracting hundreds of bright red cushion sea stars (*Protoreaster nodosus*). Access across the wooden stilt bridges is `0 VND` when dining at a floating raft (or `20,000 VND` / `$0.80 USD` maintenance toll for photo-only visitors). A freshly cooked floating raft lunch, featuring steamed Ham Ninh flower crabs (`450,000–650,000 VND/kg` / `$17.65–$25.50 USD`), grilled sea urchins with scallion oil (`35,000–50,000 VND` / `$1.40–$2.00 USD` each), and cobia sour soup (*lẩu cá bớp*), costs `250,000–500,000 VND` (`$9.80–$19.60 USD`) per person.
 
 To reach the cleanest sandbar with `80%` fewer crowds, hire a local wooden motorboat at Rach Vem pier (`300,000–400,000 VND` / `$11.80–$15.70 USD` round-trip per boat for up to `4` passengers, `10 minutes` each way) to **Ham Rong Cape** (*Mũi Hàm Rồng*), an undeveloped sand spit backed by melaleuca forest and reachable only by boat.
 

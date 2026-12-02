@@ -7,9 +7,8 @@ travel_cluster: "southern_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1477
+word_count: 1439
 ---
-
 # Saigon to Vung Tau Transport (2026): Ferry vs Limousine
 
 The coastal peninsula of Vung Tau in Ba Ria–Vung Tau Province sits 105 km southeast of Ho Chi Minh City (Saigon) by highway and 85 km across the water via the Saigon River and Ganh Rai Bay. Because Vung Tau is the closest saltwater beach resort to Southern Vietnam's largest metropolis, weekend commuter demand is intense. You have four distinct transit options: the **Greenlines DP** high-speed river-and-bay catamaran ferry (320,000–350,000 VND), 9-seat VIP DCar limousine vans (160,000–230,000 VND), the Can Gio sea ferry route for motorbikes (70,000 VND per passenger plus 50,000 VND per bike), and private door-to-door cars (1,100,000–1,450,000 VND).
@@ -110,9 +109,3 @@ One standard `20–25 kg` suitcase per passenger is free on Greenlines DP vessel
 
 ### How do I travel from Tan Son Nhat Airport (SGN) to Vung Tau after 21:30?
 Airport limousine vans (Toan Thang, Anh Quoc, Huy Hoang) stop running between `21:30` and `22:00`. For flights landing after `22:00`, pre-book a private 4-seat sedan (`1,150,000 VND` / `$46.00 USD`) for the `1 hour 50 minute` night drive down `CT01` and `QL51`.
-
----
-
-## Related Ho Chi Minh City & Southern Field Guides
-
-- [Where to Stay in Vung Tau (2026): Best Beaches & Hotels](/destinations/where-to-stay-in-vung-tau/): Where to stay in Vung Tau: Back Beach resort towers vs Front Beach sunset hotels and quiet Bai Dau hillside villas with 2026 room rates and beach advice.

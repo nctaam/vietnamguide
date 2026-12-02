@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 14
 word_count: 2789
 ---
-
 June brings Vietnam into full tropical summer across its 1,650 km coastline. As school terms conclude in Hanoi and Ho Chi Minh City at the end of May, domestic family tourism rises across coastal resort towns. Navigating [Vietnam in June](/plan/best-time-to-visit-vietnam/) requires matching regional microclimates with deliberate morning timing.
 
 Central and South-Central coastal provinces offer the most dependable conditions for June travel, delivering 10 hours to 11 hours of daily sunshine, dry heat, and calm 29°C seas with 25-meter diving visibility. In the north, the first 10 days of June showcase golden rice harvests across limestone valleys in [Ninh Binh](/destinations/ninh-binh-travel-guide/) and Bac Son, while high mountain terraces in [Sa Pa](/destinations/sapa-travel-guide/), [Mu Cang Chai](/destinations/mu-cang-chai-travel-guide/), and [Ha Giang](/destinations/ha-giang-loop-planning-guide/) turn emerald green after May transplanting. Down south, the southwest monsoon brings predictable 45-minute afternoon showers that nourish the [Mekong Delta's](/destinations/mekong-delta-travel-guide/) richest tropical fruit harvest of the year. Compare adjacent months in [Vietnam in May](/plan/vietnam-in-may/) and [Vietnam in July](/plan/vietnam-in-july/) when planning multi-week summer trips.

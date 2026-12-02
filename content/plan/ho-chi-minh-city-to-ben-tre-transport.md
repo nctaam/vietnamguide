@@ -7,14 +7,13 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1574
+word_count: 1503
 ---
-
 # Ho Chi Minh City to Ben Tre Transport (2026): Van & Bus
 
 Situated **85 kilometers (53 miles) southwest of Ho Chi Minh City** across the cable-stayed **Rach Mieu Bridge (*Cầu Rạch Miễu*)**, **Ben Tre Province (*Bến Tre*)** is the closest rural Mekong Delta destination to Saigon that remains genuinely agrarian and unhurried. Unlike neighboring **My Tho** (which sits directly at the end of the highway and catches the bulk of commercial 40-seat day-trip tour buses), Ben Tre is an island province formed by three alluvial silt islets (**An Hoa, Bao, and Minh**) braided by four branches of the Tien River and shaded by more than 78,000 hectares of water-coconut and fruit groves.
 
-Thanks to the four-lane **Ho Chi Minh City – Trung Luong Expressway (CT01)**, traveling from District 1 or District 5 in Saigon to Ben Tre takes just **1.5 to 2.0 hours** by road. Whether you are heading down for an independent day trip or checking into a riverside eco-lodge in **Chau Thanh, Giong Trom, or Mo Cay**, this 2026 guide compares shared 9-seat VIP limousine vans, sleeper coaches from Mien Tay Bus Station, door-to-door private cars, and backroad motorbike routes with verified VND fares.
+Thanks to the four-lane **Ho Chi Minh City – Trung Luong Expressway (CT01)**, traveling from District 1 or District 5 in Saigon to Ben Tre takes just **1.5 to 2.0 hours** by road. For an independent day trip or an overnight stay at a riverside eco-lodge in **Chau Thanh, Giong Trom, or Mo Cay**, this 2026 guide compares shared 9-seat VIP limousine vans, sleeper coaches from Mien Tay Bus Station, door-to-door private cars, and backroad motorbike routes with verified VND fares.
 
 ---
 
@@ -29,7 +28,7 @@ Thanks to the four-lane **Ho Chi Minh City – Trung Luong Expressway (CT01)**, 
 
 ---
 
-## Option 1: 9-Seat VIP Limousine Vans (140,000–200,000 VND) — Fastest & Most Convenient from Central Saigon
+## Option 1: 9-Seat VIP Limousine Vans (140,000–200,000 VND): Fastest & Most Convenient from Central Saigon
 
 Because the distance between Ho Chi Minh City and Ben Tre is under 90 kilometers, luxury 9-seat and 11-seat **Ford Transit / Hyundai Solati DCar Limousines** dominate the route. Instead of forcing you to take a 35-minute taxi out to suburban Mien Tay Bus Station in Binh Tan District, limousine operators maintain pickup lounges right along the **District 1 – District 5 border** (just 10 minutes by Grab from Ben Thanh Market or Pham Ngu Lao).
 
@@ -53,9 +52,9 @@ If you prefer Vietnam's largest national bus carrier or are connecting onward to
 
 > [!TIP]
 > **Matching Your Ben Tre Eco-Lodge District to the Right Drop-Off Point**: Ben Tre's riverside homestays cluster in three distinct rural districts, and knowing which one you booked saves you a 200,000 VND taxi backtrack:
-> 1. **Chau Thanh District (Châu Thành — Phú Túc, Quới Sơn, Tam Phước)**: Located immediately south of the **Rach Mieu Bridge** (10 km *before* Ben Tre City). If staying here (*Forever Green Resort*, *Mekong Home*, *Jardin du Mekong*), tell your limousine driver to drop you **just after the Rach Mieu Bridge exit** rather than riding all the way into town!
+> 1. **Chau Thanh District (Châu Thành, Phú Túc, Quới Sơn, Tam Phước)**: Located immediately south of the **Rach Mieu Bridge** (10 km *before* Ben Tre City). If staying here (*Forever Green Resort*, *Mekong Home*, *Jardin du Mekong*), tell your limousine driver to drop you **just after the Rach Mieu Bridge exit** rather than riding all the way into town!
 > 2. **My Thanh An / Southern Ben Tre Riverfront (5 km south of town across the Ben Tre River)**: Home to *Ben Tre Riverside Resort*, *Oasis Hotel*, and *Coco Farmstay*; covered by free limousine city shuttles.
-> 3. **Giong Trom (Giồng Trôm — *Mango Home Riverside*) & Mo Cay (Mỏ Cày)**: Located 12 to 18 km southeast/southwest of town across the Ham Luong Bridge; requires a 15-to-20-minute local taxi (160,000–240,000 VND) from the Ben Tre bus/limousine hub.
+> 3. **Giong Trom (Giồng Trôm, *Mango Home Riverside*) & Mo Cay (Mỏ Cày)**: Located 12 to 18 km southeast/southwest of town across the Ham Luong Bridge; requires a 15-to-20-minute local taxi (160,000–240,000 VND) from the Ben Tre bus/limousine hub.
 
 ---
 
@@ -65,7 +64,7 @@ If you prefer Vietnam's largest national bus carrier or are connecting onward to
 - **Critical Rule for Motorbike Riders (Motorbikes Are Banned on Expressway CT01)**: Two-wheeled vehicles are strictly prohibited from entering the **HCMC – Trung Luong Expressway (CT01)**. If riding a rented scooter from Saigon to Ben Tre, set Google Maps to **"Avoid Tolls / Motorbike Mode"** and take **National Highway QL50** south through Binh Chanh, Can Giuoc, and Go Cong into My Tho (82 km), then ride across the outer motorbike lane of the **Rach Mieu Bridge (QL60)** into Ben Tre (92 km total, 2.5 hours).
 
 > [!WARNING]
-> **Sunday Afternoon Rach Mieu Bridge Bottleneck (15:00–19:30 PM)**: Until the parallel **Rach Mieu 2 Bridge** completes full traffic diversion, the single-deck **Rach Mieu 1 Bridge (QL60)** between Ben Tre and My Tho experiences heavy weekend congestion on **Sunday afternoons between 15:00 and 19:30 PM** as delta weekenders return to Saigon. When returning from Ben Tre to Ho Chi Minh City on a Sunday—especially if catching an evening flight at SGN—depart Ben Tre **before 13:00 PM** or allow an extra 45 to 60 minutes of bridge crossing time.
+> **Sunday Afternoon Rach Mieu Bridge Bottleneck (15:00–19:30 PM)**: Until the parallel **Rach Mieu 2 Bridge** completes full traffic diversion, the single-deck **Rach Mieu 1 Bridge (QL60)** between Ben Tre and My Tho experiences heavy weekend congestion on **Sunday afternoons between 15:00 and 19:30 PM** as delta weekenders return to Saigon. When returning from Ben Tre to Ho Chi Minh City on a Sunday, especially if catching an evening flight at SGN, depart Ben Tre **before 13:00 PM** or allow an extra 45 to 60 minutes of bridge crossing time.
 
 ---
 
@@ -90,6 +89,8 @@ Travelers arriving independently by limousine van often worry that local boat pi
 
 ---
 
+Consult [Where to Stay in Ben Tre (2026): Best River & Eco-Stays](/destinations/where-to-stay-in-ben-tre/), [Ho Chi Minh City to Can Tho: Limousine, Bus & Car](/plan/ho-chi-minh-city-to-can-tho-transport/), and [Ho Chi Minh City to Da Lat: Bus, Flight & Car](/plan/ho-chi-minh-city-to-da-lat-transport/) for neighboring fares, timetables, and neighborhood comparisons.
+
 ## Frequently Asked Questions (FAQ)
 
 ### How long does it take to get from Ho Chi Minh City to Ben Tre?
@@ -102,15 +103,7 @@ Yes. Take a **07:00 AM Thinh Phat or Thao Chau limousine van** (160,000 VND) fro
 From **Ben Tre Bus Station (QL60)** or your homestay, book a direct **Ben Tre – Can Tho minivan or bus** (Thảo Châu, Phương Trang, or Thành Công, costing **110,000 to 150,000 VND** / $4.40–$6.00 USD) or a **private car (1,100,000–1,350,000 VND)**. The **105-kilometer cross-delta route** crosses the Ham Luong and Co Chien bridges through Vinh Long into Can Tho in **2.0 to 2.5 hours**, putting you at Ninh Kieu Wharf in time for the next morning's **Cai Rang Floating Market**.
 
 ### Is it better to take a boat from My Tho into Ben Tre or drive straight across the Rach Mieu Bridge into Ben Tre Province?
-If your goal is to experience **authentic, unhurried coconut-canal life**, **drive straight across the Rach Mieu Bridge into Ben Tre City, Hung Phong Islet, or Chau Thanh District** rather than stopping at the My Tho 30/4 Tourist Pier in Tien Giang Province. The My Tho marina on the northern bank of the Tien River is the main turnaround point for hundreds of big Saigon tour buses running the standard four-island "Unicorn Islet (*Cồn Thới Sơn*)" circuit. By staying on your limousine van or private car for an extra **15 minutes across the Rach Mieu Bridge into Ben Tre Province proper**—and boarding a private sampan at **Chet Say Bridge Pier (*Bến tàu Cầu Chẹt Sậy*), Cai Cam Pier, or Phu Tuc**—you enter quiet interior rivers lined with brick kilns (*lò gạch*), coconut-husking yards, and family-run sedge-mat weavers with almost zero tour-bus crowds.
+If your goal is to experience **authentic, unhurried coconut-canal life**, **drive straight across the Rach Mieu Bridge into Ben Tre City, Hung Phong Islet, or Chau Thanh District** rather than stopping at the My Tho 30/4 Tourist Pier in Tien Giang Province. The My Tho marina on the northern bank of the Tien River is the main turnaround point for hundreds of big Saigon tour buses running the standard four-island "Unicorn Islet (*Cồn Thới Sơn*)" circuit. By staying on your limousine van or private car for an extra **15 minutes across the Rach Mieu Bridge into Ben Tre Province proper** (and boarding a private sampan at **Chet Say Bridge Pier (*Bến tàu Cầu Chẹt Sậy*), Cai Cam Pier, or Phu Tuc**) you enter quiet interior rivers lined with brick kilns (*lò gạch*), coconut-husking yards, and family-run sedge-mat weavers with almost zero tour-bus crowds.
 
 ### Can I bring a full-sized 24-inch or 28-inch suitcase on a 9-seat VIP limousine van from Saigon to Ben Tre?
 Yes, with one important booking note: a 9-seat Ford Transit DCar Limousine has a **compact rear luggage bay** behind the last row of reclining seats that comfortably holds **4 to 5 medium suitcases plus soft backpacks**. If you are traveling with **two or more oversized 28-inch hard-shell suitcases**, inform the operator (Thịnh Phát, Thảo Châu, or Kim Hoàng) on WhatsApp or Vexere when reserving your seats so the dispatcher places your bags wisely or assigns a 16-seat high-roof Solati van, OR book **FUTA Bus Lines (Phương Trang, 105,000–120,000 VND)**, which uses full-sized 40-berth coaches with massive underbelly cargo holds and free hotel transit shuttles in Ben Tre.
-
----
-
-## Related Mekong Delta Field Guides
-
-- [Where to Stay in Ben Tre (2026): Best River & Eco-Stays](/destinations/where-to-stay-in-ben-tre/): Where to stay in Ben Tre: peaceful Ham Luong river eco-lodges vs An Khanh village homestays and central city hotels. 2026 room rates and travel advice.
-- [Ho Chi Minh City to Can Tho: Limousine, Bus & Car](/plan/ho-chi-minh-city-to-can-tho-transport/): Ho Chi Minh City to Can Tho transport guide: limousine vans, express buses, and private car options with travel times, station advice, and 2026 VND fares.
-- [Ho Chi Minh City to Da Lat: Bus, Flight & Car](/plan/ho-chi-minh-city-to-da-lat-transport/): Compare Ho Chi Minh City to Da Lat transport options: sleeper buses, flights, and private cars with journey times, ticket costs in VND, and schedules.

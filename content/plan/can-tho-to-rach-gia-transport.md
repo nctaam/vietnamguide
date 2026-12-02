@@ -7,9 +7,8 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2100
+word_count: 2046
 ---
-
 # Can Tho to Rach Gia Transport: Bus Schedules, Limousines, Expressways, and Port Transfers
 
 Connecting the commercial capital of the Mekong Delta to the primary seaport of Kien Giang Province, the 110-kilometer to 115-kilometer overland transit corridor between **Can Tho** and **Rach Gia** serves thousands of daily passengers. Most independent travelers cross this southwestern artery to board high-speed ferries bound for **Phu Quoc Island** (120 km offshore, 2.25 hours to 2.5 hours by sea), **Hon Son** (55 km), or the **Nam Du Archipelago** (83 km).
@@ -67,7 +66,7 @@ Riders must follow **National Route 91 (QL91)** 42 km northwest through O Mon to
 ## Highway Conditions and Corridor Infrastructure
 
 ### The Lo Te–Rach Soi Expressway (CT02)
-Stretching 51.5 kilometers from the Vam Cong Bridge approach in Thot Not District (Can Tho) to the Rach Soi bypass in Chau Thanh District (Kien Giang), **Expressway CT02** serves as the high-speed four-lane trunk corridor for cars, limousines, and coaches. Upgraded with polymer-modified asphalt concrete and a statutory speed limit of 80 km/h, this 51.5 km section takes 40 minutes to 45 minutes to cross and bypasses 14 canal bridges and market bottlenecks along the old highway.
+Stretching 51.5 kilometers from the Vam Cong Bridge approach in Thot Not District (Can Tho) to the Rach Soi bypass in Chau Thanh District (Kien Giang), **Expressway CT02** is the high-speed four-lane trunk corridor for cars, limousines, and coaches. Upgraded with polymer-modified asphalt concrete and a statutory speed limit of 80 km/h, this 51.5 km section takes 40 minutes to 45 minutes to cross and bypasses 14 canal bridges and market bottlenecks along the old highway.
 
 ### Surface Highway Route 80 (QL80)
 Running parallel to the Cai San canal dug in the early 19th century, **National Route 80 (QL80)** handles motorcycles, local buses, and rice barges unloading at Vinh Thanh and Tan Hiep markets. Speed limits drop to 50 km/h inside densely populated market towns every 8 km to 10 km, and monsoon showers between June and November (when monthly rainfall hits 280 mm) leave slick clay silt near bridge expansion joints. Maintain a 35-meter safety cushion behind gravel trucks.
@@ -105,7 +104,7 @@ Interprovincial coaches terminate at **Bến xe Rạch Giá** (260A Mai Thị H�
 
 ## Ferry Connections to Phu Quoc, Hon Son, and Nam Du Islands
 
-**Rach Gia Port** (*Bến tàu Rạch Giá*, located at the western end of Nguyen Cong Tru Street) serves as the maritime hub for Kien Giang's islands.
+**Rach Gia Port** (*Bến tàu Rạch Giá*, located at the western end of Nguyen Cong Tru Street) is the maritime hub for Kien Giang's islands.
 
 ```
 +-----------------------------------------------------------------------------------+
@@ -143,6 +142,8 @@ Interprovincial coaches terminate at **Bến xe Rạch Giá** (260A Mai Thị H�
 
 ---
 
+Pair this section with [Can Tho to Ca Mau Transport (2026): Bus vs Van](/plan/can-tho-to-ca-mau-transport/), [Can Tho to Phu Quoc Transport (2026): Ferry vs Flight](/plan/can-tho-to-phu-quoc-transport/), and [Can Tho to Ha Tien Transport (2026): Bus vs Van](/plan/can-tho-to-ha-tien-transport/) when finalizing your itinerary and local transfers.
+
 ## Frequently Asked Questions
 
 ### Can I catch the 08:00 AM or 08:10 AM speedboat to Phu Quoc by leaving Can Tho early in the morning?
@@ -156,11 +157,3 @@ Yes. **Vietcombank, BIDV, and Agribank** operate 24/7 ATMs within 150 meters to 
 
 ### What happens if rough weather halts ferry departures from Rach Gia?
 When Gulf of Thailand winds hit Beaufort Force 6 to 7 (above 40 km/h to 50 km/h), the Maritime Administration suspends all Rach Gia sailings. Superdong and Phu Quoc Express provide a **100% cash or card refund** (or free rebooking onto the next day's boat). Stranded travelers needing same-day arrival can catch a 45 minutes taxi (18 km, 220,000 VND or $8.80 USD) to **Rach Gia Airport (VKG)** for a 50-minute Vietnam Airlines ATR-72 flight, or hire a car 90 km northwest along QL80 to **Ha Tien Port** (2.0 hours, 900,000 VND or $36.00 USD), where sheltered 45 km Phu Quoc car ferries often resume sailing earlier.
-
----
-
-## Related Mekong Delta Field Guides
-
-- [Can Tho to Ca Mau Transport (2026): Bus vs Van](/plan/can-tho-to-ca-mau-transport/): Details Futa express coaches (150,000 VND, 3.5 hours) and limousine vans running 150 km south along Highway 1A toward Dat Mui.
-- [Can Tho to Phu Quoc Transport (2026): Ferry vs Flight](/plan/can-tho-to-phu-quoc-transport/): Compares 50-minute direct flights against road transfers to Rach Gia Port and 2.5-hour Superdong fast catamarans.
-- [Can Tho to Ha Tien Transport (2026): Bus vs Van](/plan/can-tho-to-ha-tien-transport/): Covers 190 km Futa sleeper coaches and shared vans (4–4.5 hours, 170,000–220,000 VND) timed for morning Phu Quoc sailings.

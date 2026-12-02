@@ -7,9 +7,8 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 17
-word_count: 3333
+word_count: 3321
 ---
-
 # Hanoi Travel Guide: Where to Stay, What to Do & Route Fit (2026)
 
 Anchored along the red alluvial silt bends of the Red River (`Sông Hồng`) in northern Vietnam, **Hanoi (`Thủ đô Hà Nội`)** functions as the nation's political capital, rail hub, and historical core. Spanning over nine centuries of continuous civic history since Emperor Ly Thai To established the royal citadel of Thang Long in 1010, the city layers 11th-century Confucian academies, late-19th-century French neoclassical boulevards, narrow 4-meter-wide merchant guild alleys, and modern elevated metro corridors into a compact 3,359 km² municipality of 8.5 million residents.
@@ -188,6 +187,8 @@ HANOI TRAVEL ROUTE NETWORK (NORTHERN CIRCUIT)
 
 ---
 
+Pair this section with [Where to Stay in Hanoi: Old Quarter vs French Quarter vs Tay Ho (`/destinations/where-to-stay-in-hanoi/`)](/destinations/where-to-stay-in-hanoi/), [Best Things to Do in Hanoi (2026) (`/destinations/best-things-to-do-in-hanoi/`)](/destinations/best-things-to-do-in-hanoi/), and [Hanoi Street Food Guide: 15 Verified Stalls & Prices (`/destinations/hanoi-street-food-guide/`)](/destinations/hanoi-street-food-guide/) when finalizing your itinerary and local transfers.
+
 ## Frequently Asked Questions (FAQ)
 
 ### Is Hanoi tap water safe to drink, and what about ice in iced coffee (`cà phê sữa đá`)?
@@ -209,12 +210,3 @@ Every weekend from **19:00 Friday continuously through 24:00 Sunday**, Hanoi clo
 - **Hanoi to Ha Long Bay / Lan Ha Bay (`160 km`, `2.5 hours` via Expressway CT04):** Book a **9-to-11-seat VIP limousine van (`250,000 VND to 350,000 VND` / `$10.00 to $14.00 USD` one-way)** with free Old Quarter hotel pickup at 08:00 AM, arriving at Tuan Chau Marina or Got Ferry Terminal (for Cat Ba Island) by 10:45 AM.
 - **Hanoi to Ninh Binh (`95 km`, `1.5 hours` via Expressway CT01):** Take a **VIP limousine van (`180,000 VND to 250,000 VND` / `$7.20 to $10.00 USD`)** directly to Tam Coc or Trang An, or ride the **Reunification Express train (`SE1, SE3, SE5, SE7`, `110,000 VND to 180,000 VND` / `$4.40 to $7.20 USD`, `2.2 hours`)** from Ga Ha Noi to Ninh Binh Station.
 - **Hanoi to Sa Pa (`315 km`):** Choose between the **daytime or overnight VIP 22-cabin sleeper bus (`350,000 VND to 450,000 VND` / `$14.00 to $18.00 USD`, `5.5 to 6.0 hours` via Expressway CT05 directly into Sa Pa town)** or the **overnight sleeper train (`SP3 / SP1` departing Hanoi Station Ga B at `22:00`, `450,000 VND to 850,000 VND` / `$18.00 to $34.00 USD` for a 4-berth soft sleeper, or `1,350,000–1,800,000 VND` / `$54.00–$72.00 USD` for a luxury Chapa/Sapaly/VicSapa wooden cabin)** arriving at Lao Cai Station at `05:55 AM`, followed by the **50-minute public Bus #01 (`40,000 VND` / `$1.60 USD`)** or shared minivan (`70,000 VND` / `$2.80 USD`) up QL4D to Sa Pa Church.
-
----
-
-## Related Hanoi & Northern Vietnam Guides
-- [Where to Stay in Hanoi: Old Quarter vs French Quarter vs Tay Ho (`/destinations/where-to-stay-in-hanoi/`)](/destinations/where-to-stay-in-hanoi/)
-- [Best Things to Do in Hanoi (2026) (`/destinations/best-things-to-do-in-hanoi/`)](/destinations/best-things-to-do-in-hanoi/)
-- [Hanoi Street Food Guide: 15 Verified Stalls & Prices (`/destinations/hanoi-street-food-guide/`)](/destinations/hanoi-street-food-guide/)
-- [Hanoi Airport (HAN) to Old Quarter: Bus 86 vs Grab vs Taxi (`/plan/hanoi-airport-to-old-quarter/`)](/plan/hanoi-airport-to-old-quarter/)
-- [Best Day Trips from Hanoi: Ninh Binh, Ha Long Bay & Incense Village (`/destinations/best-day-trips-from-hanoi/`)](/destinations/best-day-trips-from-hanoi/)

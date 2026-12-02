@@ -7,9 +7,8 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1684
+word_count: 1633
 ---
-
 December brings winter weather to Northern Vietnam, a drying rebound along the central coast, and peak sunshine across the Mekong Delta and southern islands. Across the 1,650 km length of the country, travelers can experience 2°C frost on Fansipan and 30°C beach weather in Phu Quoc within a 3-hour flight window.
 
 Because late December overlaps with Christmas and New Year holidays, it is a peak booking period. Executing a smooth December route requires balancing regional temperatures, beach versus bay water trade-offs, and reservation lead times between December 20 and January 5.
@@ -57,7 +56,7 @@ Ho Chi Minh City enjoys breezy 23°C mornings and 31°C afternoons. Festive ligh
 
 In the Mekong Delta, dry skies and 28°C mornings create optimal boating conditions. Futa coaches run 170 km to Can Tho in 3.5 hours for 220,000 VND. Hiring a sampan at Ninh Kieu Wharf at 05:30 costs 350,000 VND for a 3-hour, 16 km circuit through Cai Rang Floating Market. En route back, stop at Sa Dec Flower Village (140 km from HCMC, 3 hours by car, entry 30,000 VND), where farmers tend flowers on bamboo trellises ahead of Tet.
 
-For December beaches, weigh Phu Quoc against Mui Ne carefully. Phu Quoc is Vietnam's top calm-water hub in December. Western beaches along Long Beach record 28°C water, 0.3-meter ripples, and 15-meter visibility around An Thoi. Flights from Ho Chi Minh City (SGN) to Phu Quoc (PQC) take 60 minutes and cost 1,500,000 VND ($60.00) in early December and 2,400,000 VND during Christmas week. Ferries from Ha Tien (45 km, 1.5 hours, 250,000 VND) and Rach Gia (120 km, 2.5 hours, 340,000 VND) run daily. Conversely, Mui Ne—215 km east and 2.5 hours via expressway on a 320,000 VND bus—gets 30°C sunshine paired with 20-knot winds. Those winds make Mui Ne ideal for kitesurfing (lessons 1,400,000 VND / $56.00 per hour), though shorebreak waves make Phu Quoc better for swimming.
+For December beaches, weigh Phu Quoc against Mui Ne carefully. Phu Quoc is Vietnam's top calm-water hub in December. Western beaches along Long Beach record 28°C water, 0.3-meter ripples, and 15-meter visibility around An Thoi. Flights from Ho Chi Minh City (SGN) to Phu Quoc (PQC) take 60 minutes and cost 1,500,000 VND ($60.00) in early December and 2,400,000 VND during Christmas week. Ferries from Ha Tien (45 km, 1.5 hours, 250,000 VND) and Rach Gia (120 km, 2.5 hours, 340,000 VND) run daily. Conversely, Mui Ne (215 km east and 2.5 hours via expressway on a 320,000 VND bus) gets 30°C sunshine paired with 20-knot winds. Those winds make Mui Ne ideal for kitesurfing (lessons 1,400,000 VND / $56.00 per hour), though shorebreak waves make Phu Quoc better for swimming.
 
 ## December Climate, Sea State, and Holiday Surcharge Matrix
 
@@ -105,6 +104,8 @@ Packing for a national December route requires a modular layering system.
 *   **Central Rain Gear:** Carry a packable 10,000 mm rain shell for early-December drizzle in Hue and Hoi An.
 *   **Southern Beach Gear:** Pack linen shirts, swimwear, and SPF 50+ sunscreen for 9-hour sunshine days in Phu Quoc.
 
+Use [Vietnam in June: Weather, Beach Sun & Route Guide (2026)](/plan/vietnam-in-june/), [Vietnam in April: Weather, Holidays & Route Guide (2026)](/plan/vietnam-in-april/), and [Vietnam in March: Weather, Regional Routes & Tips (2026)](/plan/vietnam-in-march/) alongside these rates to verify onward transport and base options.
+
 ## Frequently Asked Questions
 
 ### Is it warm enough to swim in Halong Bay or Da Nang during December?
@@ -118,11 +119,3 @@ Rainfall in Hoi An drops by more than half between November and December, fallin
 
 ### How far in advance should I book Vietnam travel for Christmas and New Year?
 For travel between December 20 and January 5, book Phu Quoc resorts, Hanoi hotels, and Halong Bay cruises 45 to 60 days ahead. Top resorts and Lan Ha Bay cruises hit 95% occupancy by mid-November, and flight fares rise by 35% to 50% within 21 days of departure.
-
----
-
-## Related Vietnam Planning & Route Field Guides
-
-- [Vietnam in June: Weather, Beach Sun & Route Guide (2026)](/plan/vietnam-in-june/): Complete Vietnam in June guide: explore peak central coast beach sunshine, northern mountain harvest escapes, southern rain patterns, and smart packing.
-- [Vietnam in April: Weather, Holidays & Route Guide (2026)](/plan/vietnam-in-april/): Complete Vietnam in April guide: pleasant northern spring, central beach conditions, southern heat prep, April 30 national holiday surge, and packing.
-- [Vietnam in March: Weather, Regional Routes & Tips (2026)](/plan/vietnam-in-march/): Complete Vietnam in March guide: regional weather patterns, ideal nationwide routes, beach conditions in Central Vietnam, crowd levels, and packing advice.

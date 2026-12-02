@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 14
 word_count: 2749
 ---
-
 # Vietnam in July: Coastal Sunshine, Mountain Trails, and Summer Travel
 
 July marks the height of the domestic summer holiday season across Vietnam. University and school breaks in [Hanoi](/destinations/hanoi-travel-guide/) and [Ho Chi Minh City](/destinations/ho-chi-minh-city-travel-guide/) fill beachfront hotels from Ha Long to Nha Trang with Vietnamese families between Friday and Sunday. Understanding Vietnam's three regional climate zones allows international travelers to target sun-drenched central beaches, time highland treks around afternoon rain showers, and avoid weekend airfare surcharges of 800,000 VND to 1,500,000 VND ($32.00 to $60.00 USD).

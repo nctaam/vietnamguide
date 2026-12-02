@@ -6,10 +6,9 @@ description: "Best time to visit Vietnam by route in 2026: north, central, south
 travel_cluster: "national_circuit"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 10
-word_count: 1941
+reading_time_minutes: 9
+word_count: 1881
 ---
-
 # Best Time to Visit Vietnam (2026): Month-by-Month Weather, Regions & Route Pivots
 
 Stretching 1,650 km from the Chinese border at 23°N latitude down to the Gulf of Thailand at 8°N, Vietnam spans three distinct meteorological zones. The 1,100 km granite spine of the Truong Son (Annamite) Range acts as an atmospheric wall between two opposing monsoon systems: the cool, moist Northeast Monsoon (*Gió Mùa Đông Bắc*, November to March) and the warm, humid Southwest Monsoon (*Gió Mùa Tây Nam*, May to September). While Phu Quoc Island and Ho Chi Minh City experience dry 31°C sunshine in January, Sa Pa mountain passes at 1,500 meters sit at 5°C in dense fog and Hue records cool winter rain.
@@ -104,7 +103,7 @@ Wild sunflowers (*hoa dã quỳ*) bloom across the 25 km Cau Dat tea hill corrid
 
 Vietnam's statutory holidays create sharp spikes in transport pricing and hotel occupancy across all domestic corridors. The most consequential migration occurs during **Tet Lunar New Year (*Tết Nguyên Đán*)**, followed by the **April 30 – May 1 Reunification and Labor Day window** and **September 2 National Day**.
 
-* **Tet 2026 Window (February 14 to February 22, 2026 — Lunar New Year Day on February 17, 2026)** and **Tet 2027 Window (February 4 to February 10, 2027 — Lunar New Year Day on February 6, 2027)**: During this 7-to-9-day nationwide holiday, 15+ million domestic travelers move between Ho Chi Minh City, Da Nang, and Hanoi. Vietnam Railways applies a **30–50% peak direction surcharge** on the 1,726 km North–South Reunification Express (`SE1/SE3` taking `32–34 hours`), pushing standard 4-berth soft sleeper fares from `1,150,000–1,650,000 VND` (`$45.00–$65.00 USD`) up to `2,200,000–2,650,000 VND` (`$86.00–$104.00 USD`) one-way.
+* **Tet 2026 Window (February 14 to February 22, 2026, Lunar New Year Day on February 17, 2026)** and **Tet 2027 Window (February 4 to February 10, 2027, Lunar New Year Day on February 6, 2027)**: During this 7-to-9-day nationwide holiday, 15+ million domestic travelers move between Ho Chi Minh City, Da Nang, and Hanoi. Vietnam Railways applies a **30–50% peak direction surcharge** on the 1,726 km North–South Reunification Express (`SE1/SE3` taking `32–34 hours`), pushing standard 4-berth soft sleeper fares from `1,150,000–1,650,000 VND` (`$45.00–$65.00 USD`) up to `2,200,000–2,650,000 VND` (`$86.00–$104.00 USD`) one-way.
 * **Aviation & Resort Holiday Tariffs**: Domestic economy flights on the 1,160 km Hanoi (`HAN`) to Ho Chi Minh City (`SGN`) trunk (`2 hours 10 minutes`) climb from off-peak fares of `1,350,000 VND` (`$53.00 USD`) to `3,400,000–4,200,000 VND` (`$133.00–$165.00 USD`) during Tet and the April 30 – May 1 break. Beachfront 4-star resorts in Phu Quoc, Da Nang, and Nha Trang charge `2,800,000–4,500,000 VND` (`$110.00–$176.00 USD`) per night and add a 15–20% service surcharge on Lunar Days 1 to 3.
 * **Shoulder Value Windows (May 5 to May 31 & September 5 to October 10)**: Outside public holidays, May and September cut 4-star hotel tariffs in Hoi An, Da Nang, and Ho Chi Minh City by 20–35% down to `1,150,000–1,800,000 VND` (`$45.00–$70.00 USD`) per night, while 2D1N Ha Long Bay cruises discount balcony cabins by 25% to `3,200,000–4,100,000 VND` (`$125.00–$160.00 USD`) per person.
 
@@ -127,6 +126,8 @@ Vietnam's statutory holidays create sharp spikes in transport pricing and hotel 
 
 ---
 
+Check [Best Places to Visit in Vietnam: Where to Go First](/destinations/best-places-to-visit-vietnam/), [North vs Central vs South Vietnam: Where to Go First](/compare/north-central-south-vietnam/), and [Vietnam in December: Weather and Best Routes](/plan/vietnam-in-december/) before booking overnight rooms or intercity tickets along this corridor.
+
 ## Frequently Asked Questions (2026)
 
 ### What is the single best month to visit Vietnam from north to south?
@@ -140,11 +141,3 @@ In December and January, Hanoi averages `14–20°C` during the day and `11–14
 
 ### Where can I check official live typhoon, flood, and port-closure alerts in Vietnam?
 Monitor the **National Center for Hydro-Meteorological Forecasting (`nchmf.gov.vn`)** for tropical depression tracks and reservoir discharge alerts, alongside **Windy.com (ECMWF wave model)** for swell height across the **45 km Ha Tien–Phu Quoc ferry route (`310,000 VND` / `$12.20 USD`)** and **Ha Long Bay (`590,000 VND` / `$23.15 USD` overnight sightseeing permit zone)**. When provincial Port Authorities suspend departures due to Force 6 winds (`> 39 km/h`), licensed cruise and ferry operators issue a 100% ticket refund or free date rebooking by 06:45 on the day of sailing.
-
----
-
-## Related Vietnam Planning & Route Field Guides
-
-- [North vs Central vs South Vietnam: Where to Go First](/compare/north-central-south-vietnam/): Compare North vs Central vs South Vietnam for a first trip: choose the best region by season, route length, travel style, pacing, and what to skip.
-- [Best Places to Visit in Vietnam: Where to Go First](/destinations/best-places-to-visit-vietnam/): Best places to visit in Vietnam: curated shortlist of top destinations by season, travel pace, cultural depth, beach time, and realistic route connections.
-- [Vietnam in December: Weather and Best Routes](/plan/vietnam-in-december/): Plan Vietnam in December by region, route shape, weather risk, holiday booking pressure, beach and bay trade-offs, packing lists, and live route checks.

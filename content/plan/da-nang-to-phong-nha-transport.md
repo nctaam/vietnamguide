@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
 word_count: 1475
 ---
-
 ## The 315 km Corridor: Direct Sleeper Bus vs Dong Hoi Rail & Cave Transfer
 
 Connecting the coastal city of Da Nang with the limestone valleys of Phong Nha-Ke Bang National Park requires a 315 km journey north through Thua Thien Hue, Quang Tri, and Quang Binh provinces. Because Phong Nha town (officially **Son Trach** commune) sits 45 km inland along the Son River with neither an airport nor a railway station, travelers leaving Da Nang must weigh a single-seat highway coach against a two-leg rail-and-road combination via **Dong Hoi**.

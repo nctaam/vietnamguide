@@ -39,6 +39,14 @@ TARGET_FILES = [
     JS_DIR / 'homepage.js',
     JS_DIR / 'guide-experience.js',
     JS_DIR / 'guide-interactive.js',
+    JS_DIR / 'toolkit-core.js',
+    JS_DIR / 'toolkit-itinerary-finder.js',
+    JS_DIR / 'toolkit-cost-calculator.js',
+    JS_DIR / 'toolkit-route-budget.js',
+    JS_DIR / 'toolkit-season-matrix.js',
+    JS_DIR / 'toolkit-visa-checker.js',
+    JS_DIR / 'toolkit-airport-navigator.js',
+    JS_DIR / 'toolkit-packing-checklist.js',
 ]
 
 

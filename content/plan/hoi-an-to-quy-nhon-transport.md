@@ -7,9 +7,8 @@ travel_cluster: "central_heritage"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1479
+word_count: 1446
 ---
-
 Separated by 295 km (183 miles) of coastline, salt lagoons, and Cham temple hills, the journey south from Hoi An to Quy Nhon in Binh Dinh Province presents a classic central Vietnam logistics puzzle. Hoi An has no railway station of its own. Nor does the UNESCO-protected Ancient Town have an express highway bus terminal inside its historic center. Every southbound trip therefore requires either a short road transfer to catch a train, a highway pickup along National Route QL1A, or a door-to-door private vehicle.
 
 Most independent travelers complete the trip in 5 to 6.5 hours door-to-door. How you connect those segments depends on your budget and appetite for transfers. You can ride a shared 9-seat limousine van or sleeper bus down the Da Nang–Quang Ngai Expressway (CT01) for 250,000 to 380,000 VND ($10.00 to $15.20 USD), catch a southbound Reunification Express train from nearby Tra Kieu or Da Nang down to Dieu Tri Railway Station, or charter a private car (3,100,000–3,800,000 VND / $124.00–$152.00 USD) to visit the My Son Sanctuary, My Lai Memorial, and Banh It Cham Towers along the way.
@@ -37,7 +36,7 @@ Because neither Hoi An nor Quy Nhon beach sits directly on the main North-South 
 
 You have two boarding hubs near Hoi An, and choosing the right one saves both time and taxi fare:
 
-1. **Tra Kieu Railway Station (Best for Morning Trains):** Located in Duy Son Commune, Duy Xuyen District (22 km / 30 minutes southwest of Hoi An Ancient Town; private taxi 250,000–300,000 VND or $10.00–$12.00 USD). Because Tra Kieu lies south of Hoi An, you head directly toward Quy Nhon without backtracking 30 km north into Da Nang. However, flagship non-stop trains (SE1 and SE3) race straight through Tra Kieu without stopping. Only regional expresses—specifically **SE21** (departing Tra Kieu around 08:38), **SE9** (departing around 10:42), and **SE7** (departing around 18:05)—call at Tra Kieu platform.
+1. **Tra Kieu Railway Station (Best for Morning Trains):** Located in Duy Son Commune, Duy Xuyen District (22 km / 30 minutes southwest of Hoi An Ancient Town; private taxi 250,000–300,000 VND or $10.00–$12.00 USD). Because Tra Kieu lies south of Hoi An, you head directly toward Quy Nhon without backtracking 30 km north into Da Nang. However, flagship non-stop trains (SE1 and SE3) race straight through Tra Kieu without stopping. Only regional expresses (specifically **SE21** (departing Tra Kieu around 08:38), **SE9** (departing around 10:42), and **SE7** (departing around 18:05)) call at Tra Kieu platform.
 2. **Da Nang Railway Station (Most Departures):** Located at 791 Hai Phong Street (30 km / 45 minutes north of Hoi An; private taxi 350,000–400,000 VND / $14.00–$16.00 USD, or Hoi An Express shuttle 140,000 VND / $5.60 USD). Every North-South train stops at Da Nang for 15 to 20 minutes to change locomotives. Here you can board **SE5** (04:25), **SE21** (08:00), **SE3** (10:50), **SE1** (12:40), or **SE7** (17:25).
 
 ### Step 2: Rail Fares and The Vietage Luxury Carriage
@@ -78,12 +77,6 @@ Local Hoi An charter fleets quote flat all-inclusive vehicle prices (covering dr
 ### Recommended En-Route Stops Along Highway 1A
 
 1. **My Son Sanctuary (Km 45 Southwest of Hoi An):** Leave Hoi An at 07:30 to explore the red-brick Hindu temple ruins of the Champa Kingdom (150,000 VND / $6.00 USD entry including electric buggy) before tour buses arrive, then join the CT01 expressway at Chu Lai.
-2. **My Lai Memorial (Son My, Quang Ngai Province — Km 135):** Located 12 km east of Quang Ngai city off Highway 24B. This quiet, deeply moving museum and preserved village site (20,000 VND / $0.80 USD admission; allow 60 minutes) documents the March 1968 civilian massacre during the American War.
+2. **My Lai Memorial (Son My, Quang Ngai Province, Km 135):** Located 12 km east of Quang Ngai city off Highway 24B. This quiet, deeply moving museum and preserved village site (20,000 VND / $0.80 USD admission; allow 60 minutes) documents the March 1968 civilian massacre during the American War.
 3. **Sa Huynh Salt Fields & Lagoon (Km 195):** Right along QL1A at the southern border of Quang Ngai, glistening salt pans sit beside coastal fishing lagoons where you can stop for a 45-minute fresh seafood lunch (120,000–180,000 VND / $4.80–$7.20 USD per person).
-4. **Banh It Cham Towers (Thap Bac — Km 280):** Perched on a breezy hilltop in Tuy Phuoc District just 15 km north of Quy Nhon (20,000 VND / $0.80 USD ticket), these four 11th-century sandstone-and-brick Cham towers overlook the Kone River delta and make a fitting final stop before checking into your beachfront hotel. Compare coastal neighborhoods in our [Where to Stay in Quy Nhon](/destinations/where-to-stay-in-quy-nhon/) guide.
-
----
-
-## Related Central Heritage Field Guides
-
-- [Da Nang to Quy Nhon Transport (2026): Train vs Bus](/plan/da-nang-to-quy-nhon-transport/): Da Nang to Quy Nhon transport guide: Reunification Express train berths vs luxury Vietage rail carriages, limousine vans, and coastal highway travel times.
+4. **Banh It Cham Towers (Thap Bac, Km 280):** Perched on a breezy hilltop in Tuy Phuoc District just 15 km north of Quy Nhon (20,000 VND / $0.80 USD ticket), these four 11th-century sandstone-and-brick Cham towers overlook the Kone River delta and make a fitting final stop before checking into your beachfront hotel. Compare coastal neighborhoods in our [Where to Stay in Quy Nhon](/destinations/where-to-stay-in-quy-nhon/) guide.

@@ -6,10 +6,9 @@ description: "Overnight sleeper buses and limousine vans covering 380 km (8-9 ho
 travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1526
+reading_time_minutes: 7
+word_count: 1407
 ---
-
 # Da Lat to Pleiku Transport (2026): Sleeper Bus Guide
 
 Traveling north from Da Lat to Pleiku covers **380 km** across three Central Highlands provinces. No railway line climbs onto the plateau, and flying between Lien Khuong Airport (**DLI**) and Pleiku Airport (**PXU**) requires a layover in Ho Chi Minh City or Hanoi. Road transport handles nearly all passenger traffic along this south-to-north highland corridor.
@@ -66,7 +65,7 @@ To watch the highland valleys in daylight and avoid sleeping on mountain roads, 
 2. **Midday Coffee & Lunch Stopover (1.5 to 2 hours):** Drop off near Nga Sau or the **World Coffee Museum** on Nguyen Dinh Chieu Street (**150,000 VND** / **$6.00 USD** entry) for lunch and Dak Lak espresso (**35,000 to 55,000 VND**).
 3. **Leg 2 — Buon Ma Thuot to Pleiku (180 km, 3.5 hours):** Board an afternoon 9-seat limousine (**Rung Thong**, **Thu Duc**, **Minh Quoc**) departing **13:30 to 15:00** up four-lane **QL14**. Fares run **180,000 to 220,000 VND** (**$7.20 to $8.80 USD**) with Pleiku hotel drop-off by **17:00 to 18:30**. See our guide to [Buon Ma Thuot to Pleiku Transport](/plan/buon-ma-thuot-to-pleiku-transport/) for hourly schedules.
 
-Combined daytime van fares cost **380,000 to 470,000 VND** (**$15.20 to $18.80 USD**)—matching a single VIP sleeper cabin with zero overnight fatigue.
+Combined daytime van fares cost **380,000 to 470,000 VND** (**$15.20 to $18.80 USD**), matching a single VIP sleeper cabin with zero overnight fatigue.
 
 ---
 
@@ -86,23 +85,7 @@ Quotes include fuel, driver wages, and **QL14** BOT tolls (**120,000 to 160,000 
 
 Riding **380 km** in one day takes **8.5 to 10 hours** and is punishing on **QL27**. Experienced riders split the trip into two **180 to 200 km** days with an overnight in Buon Ma Thuot (see [Where to Stay in Buon Ma Thuot](/destinations/where-to-stay-in-buon-ma-thuot/)).
 
-* **Day 1 — Da Lat to Buon Ma Thuot via QL27 (200 km, 5 hours):** Exit Da Lat via Ta Nung Pass (**DT725**) to Nam Ban and join **QL27** at Dinh Van. Descend **Phu Son Pass** at **35 to 45 km/h**, stop for *Bún Cá Hồ Lắk* (**40,000 to 50,000 VND**) beside **Lak Lake**, and ride into Buon Ma Thuot.
-* **Day 2 — Buon Ma Thuot to Pleiku via QL14 (180 km, 4 hours):** Follow four-lane **QL14** north through Buon Ho, Ea H'leo, and **Chu Se** into Pleiku. Obey **50 to 60 km/h** urban limits at blue municipal signs (*Khu đông dân cư*), where police (*CSGT*) issue **800,000 VND** (**$32.00 USD**) speeding fines.
+* **Day 1: Da Lat to Buon Ma Thuot via QL27 (200 km, 5 hours):** Exit Da Lat via Ta Nung Pass (**DT725**) to Nam Ban and join **QL27** at Dinh Van. Descend **Phu Son Pass** at **35 to 45 km/h**, stop for *Bún Cá Hồ Lắk* (**40,000 to 50,000 VND**) beside **Lak Lake**, and ride into Buon Ma Thuot.
+* **Day 2: Buon Ma Thuot to Pleiku via QL14 (180 km, 4 hours):** Follow four-lane **QL14** north through Buon Ho, Ea H'leo, and **Chu Se** into Pleiku. Obey **50 to 60 km/h** urban limits at blue municipal signs (*Khu đông dân cư*), where police (*CSGT*) issue **800,000 VND** (**$32.00 USD**) speeding fines.
 
 One-way motorbike rentals cost **250,000 to 350,000 VND/day** (**$10.00 to $14.00 USD**) for a Honda XR150L or Winner X, plus a **500,000 to 700,000 VND** (**$20.00 to $28.00 USD**) bus cargo return fee. Carry your physical **1968 Convention International Driving Permit (IDP)**.
-
----
-
-## Frequently Asked Questions (FAQ)
-
-### Are there restrooms on board Da Lat to Pleiku sleeper buses?
-Most 34-berth sleepers and 22-cabin coaches on **QL27** lack onboard toilets due to steep mountain switchbacks. Drivers make two **15 to 20-minute** rest stops: around **21:30 to 22:00** near Buon Ma Thuot, and around **00:30** at Ea H'leo on **QL14**.
-
-### What should I wear on the overnight bus from Da Lat?
-Wear a fleece hoodie and socks. Da Lat evenings start at **14°C to 16°C**, and drivers run ceiling AC vents at **18°C to 20°C** all night. Each berth includes a thin blanket and pillow.
-
----
-
-## Related Central Highlands Field Guides
-
-- [Pleiku to Quy Nhon Transport (2026): Bus vs Private Car](/plan/pleiku-to-quy-nhon-transport/): QL19 mountain route across 165 km over An Khe and Mang Yang passes: limousine buses (3.5-4 hours, 160,000-200,000 VND) vs private cars and 2026 tips.

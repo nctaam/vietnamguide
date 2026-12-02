@@ -6,10 +6,9 @@ description: "Compare Ho Chi Minh City to Phu Quoc transport options: direct fli
 travel_cluster: "southern_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1510
+reading_time_minutes: 7
+word_count: 1473
 ---
-
 # Ho Chi Minh City to Phu Quoc: Flights, Sleeper Buses, and Fast Ferries (2026 Guide)
 
 Crossing from Ho Chi Minh City to Phu Quoc Island in Kien Giang Province covers a 300 km direct air corridor or a 380–420 km combined overland-and-sea route across the Mekong Delta and the Gulf of Thailand. Because Phu Quoc sits 45 km off the southwestern coast of mainland Vietnam, every journey requires either a domestic flight or a coastal highway transfer paired with a high-speed passenger ferry.
@@ -30,7 +29,7 @@ Direct flights from Tan Son Nhat International Airport (SGN) to Phu Quoc Interna
 
 ## Option 1: Direct Flights from Tan Son Nhat (SGN) to Phu Quoc (PQC)
 
-Flying is the fastest, most reliable link between southern Vietnam's commercial hub and Phu Quoc Island. Three domestic carriers—Vietnam Airlines, VietJet Air, and Bamboo Airways—operate 12 to 18 daily departures across the 300 km route. Scheduled block time is 55 to 60 minutes, with actual airborne time averaging 42 to 45 minutes aboard Airbus A320 and A321 jets.
+Flying is the fastest, most reliable link between southern Vietnam's commercial hub and Phu Quoc Island. Three domestic carriers (Vietnam Airlines, VietJet Air, and Bamboo Airways) operate 12 to 18 daily departures across the 300 km route. Scheduled block time is 55 to 60 minutes, with actual airborne time averaging 42 to 45 minutes aboard Airbus A320 and A321 jets.
 
 ### Terminal Assignments and Ground Access at SGN
 
@@ -98,9 +97,3 @@ No. No commercial passenger ferry connects Ho Chi Minh City or Vung Tau directly
 
 ### What happens if afternoon monsoon winds cancel the Rach Gia or Ha Tien ferries?
 During the southwest monsoon season (June through October), Beaufort Force 6–7 gusts (40–55 km/h) occasionally trigger Kien Giang Maritime Port Authority suspension orders (cam tau). When sailings are halted, Superdong and Phu Quoc Express issue 100% ticket refunds or free rebooking onto the first cleared morning boat, so avoid scheduling tight same-day international flight connections out of Tan Son Nhat Airport.
-
----
-
-## Related Ho Chi Minh City & Southern Field Guides
-
-- [Ho Chi Minh City to Mui Ne: Express Bus, Train & Car](/plan/ho-chi-minh-city-to-mui-ne-transport/): Compare Ho Chi Minh City to Mui Ne transport options via the new expressway: limousine buses, coastal trains to Phan Thiet, private cars, and travel times.

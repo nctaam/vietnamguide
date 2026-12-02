@@ -7,9 +7,8 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1688
+word_count: 1595
 ---
-
 # Cat Ba to Ninh Binh Transport (2026): Tourist Bus Combo, Ferry & Private Transfer Guide
 
 Moving directly from Cat Ba Island to Ninh Binh skips a redundant backtrack into central Hanoi. The overland and marine corridor spans 175 km to 195 km across Hai Phong, Thai Binh, and Nam Dinh before entering the limestone valleys of Tam Coc and Trang An. Most independent travelers complete this crossing in 4.5 to 5.0 hours using a bundled bus-and-speedboat combo ticket priced between 320,000 VND and 450,000 VND ($12.80 to $18.00).
@@ -103,6 +102,8 @@ Families, photographers carrying heavy tripods, or groups of 3 to 4 travelers of
 3. **Keep Your Sticker Visible:** At check-in, staff hand you a color-coded chest sticker and a laminated boarding pass. Do not peel it off. Pier marshals at Cai Vieng and Dong Bai use that badge to herd you onto the correct speedboat and mainland coach.
 4. **Confirm Your Ninh Binh Last-Mile Van:** Before boarding the mainland bus at Dong Bai Terminal, verify with the driver whether the coach stops at Tam Coc Boat Station first or Ninh Binh City center, and confirm if a free feeder shuttle connects to Trang An or Bich Dong.
 
+Consult [Ha Long to Ninh Binh Transport (2026): Bus vs Limousine](/plan/ha-long-to-ninh-binh-transport/), [Hanoi to Cat Ba Island Transport: Bus & Ferry Guide (2026)](/plan/hanoi-to-cat-ba-island-transport/), and [Ninh Binh to Phong Nha Transport (2026): Bus vs Train](/plan/ninh-binh-to-phong-nha-transport/) for neighboring fares, timetables, and neighborhood comparisons.
+
 ## Frequently Asked Questions (FAQ)
 
 ### Is there a direct train from Cat Ba Island to Ninh Binh?
@@ -116,12 +117,3 @@ Tourist express buses that use the 8-minute speedboat tender cannot carry motorb
 
 ### Which departure slot is best if I only have one night in Ninh Binh?
 Book the 08:00 or 08:30 morning departure from Cat Ba Town. Arriving in Tam Coc by 13:00 gives you a full afternoon for a Trang An or Tam Coc sampan ride plus an early morning hike up Hang Mua the next day before catching an evening train or limousine bus onward to Hanoi, Phong Nha, or Hue.
-
----
-
-## Related Ha Long, Lan Ha & Cat Ba Field Guides
-
-- [Ha Long to Ninh Binh Transport (2026): Bus vs Limousine](/plan/ha-long-to-ninh-binh-transport/): Pier-to-hotel shared limousine vans (3.5 hours, 280,000-350,000 VND) vs express buses covering 190 km via Hai Phong. 2026 cruise transfer schedules.
-- [Hanoi to Cat Ba Island Transport: Bus & Ferry Guide (2026)](/plan/hanoi-to-cat-ba-island-transport/): Complete Hanoi to Cat Ba island transport guide: compare tourist combo bus-and-ferry packages, private transfers, Hai Phong speedboats, and travel times.
-- [Ninh Binh to Phong Nha Transport (2026): Bus vs Train](/plan/ninh-binh-to-phong-nha-transport/): Ninh Binh to Phong Nha transport: direct overnight sleeper buses vs trains to Dong Hoi with local taxi transfers. 2026 ticket fares, schedules, and advice.
-- [Hanoi to Ninh Binh Transport: Train, Van or Car?](/plan/hanoi-to-ninh-binh-transport/): Compare Hanoi to Ninh Binh transport options: evaluate train, limousine van, private car, and day tours by drop-off point, luggage space, and timing.

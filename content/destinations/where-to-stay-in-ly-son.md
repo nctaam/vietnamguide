@@ -6,13 +6,12 @@ description: "Where to stay in Ly Son: Big Island port hotels vs Little Island b
 travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1700
+reading_time_minutes: 7
+word_count: 1449
 ---
-
 # Where to Stay in Ly Son (2026): Big vs Small Island
 
-Choosing where to sleep on **Ly Son (Đảo Lý Sơn)**—a 10 km² volcanic archipelago known across Vietnam as the "Kingdom of Garlic" (Vương Quốc Tỏi), sitting 15 nautical miles (30 km) off the Quang Ngai coast—comes down to one core split: staying on paved, bustling **Big Island (Đảo Lớn — An Vinh & An Hai)** or spending a night on car-free **Little Island (Đảo Bé — An Binh)**. Five extinct craters formed these islands. Black basalt sea arches, layered tuff cliffs, and white-sand garlic plots (Tỏi cô đơn Lý Sơn) now define the coastline.
+Choosing where to sleep on **Ly Son (Đảo Lý Sơn)** (a 10 km² volcanic archipelago known across Vietnam as the "Kingdom of Garlic" (Vương Quốc Tỏi), sitting 15 nautical miles (30 km) off the Quang Ngai coast) comes down to one core split: staying on paved, busy **Big Island (Đảo Lớn, An Vinh & An Hai)** or spending a night on car-free **Little Island (Đảo Bé, An Binh)**. Five extinct craters formed these islands. Black basalt sea arches, layered tuff cliffs, and white-sand garlic plots (Tỏi cô đơn Lý Sơn) now define the coastline.
 
 Every trip starts on the mainland at **Sa Ky Port (Cảng Sa Kỳ)**. The terminal sits 45 km (50 minutes by taxi) south of **Chu Lai Airport (VCL)**, 135 km (2.5 hours) south of **Da Nang International Airport (DAD)**, and 20 km northeast of Quang Ngai Railway Station. High-speed ferries (Super Biển Đông, Chín Nghĩa, and An Vĩnh Express) cross from Sa Ky to Ly Son's **Ben Dinh Passenger Port (Cầu Cảng Mới Bến Đình)** in 30–35 minutes (200,000–240,000 VND / $8.00–$9.60 USD one-way).
 
@@ -90,19 +89,4 @@ Room tariffs swing sharply between quiet mid-week dates and domestic summer week
 
 ---
 
-## Frequently Asked Questions
-
-### Should I sleep on Big Island (Đảo Lớn) or Little Island (Đảo Bé)?
-If you have **1 or 2 nights**, sleep on **Big Island (Đảo Lớn)**—either near **An Vinh Port** for 4-star pool comfort (Ly Son Pearl, Muong Thanh) or near **Hang Cau / Mu Cu** for sunrise bungalows—and visit **Little Island (Đảo Bé)** on a half-day morning canoe trip (07:30 AM–13:30 PM, 120,000–140,000 VND round-trip). If you have **3 days / 2 nights** between April and August, spend 1 night on Big Island and 1 night on Little Island to experience Bai Ngang beach in complete serenity after 14:30.
-
-### When is the best season to book Ly Son hotels, and when do ferries get cancelled?
-The prime dry, calm-sea window runs from **April to August**, with **February–March** bringing green coastal moss on the volcanic reefs and the **autumn garlic-planting season (September–October)** followed by the **garlic harvest (February–March)**. Avoid booking tight flight connections between **October and January**, when northeast monsoon winds (Beaufort Level >= 6 on Windy.com) regularly suspend all Sa Ky–Ly Son ferries for 1–3 days.
-
-### How do I get around Ly Son Island from my hotel?
-On **Big Island (Đảo Lớn)**, virtually every hotel and homestay rents motorbikes on the spot for 120,000–150,000 VND/day (fuel included, no deposit required for overnight guests), and electric buggies or 4–7 seat taxis (150,000–300,000 VND per trip) wait at Ben Dinh Port. On **Little Island (Đảo Bé)**, you can walk across the 0.69 km² island in 20 minutes or hop on a shared electric buggy (30,000–50,000 VND/person).
-
----
-
-## Related Coastal & Island Field Guides
-
-- [Where to Stay in Quang Ngai (2026): City vs Sa Ky Port](/destinations/where-to-stay-in-quang-ngai/): Quang Ngai hotels near the station vs Sa Ky Port transit guesthouses 20 km away for 07:30 Ly Son speedboats. 2026 room rates, amenities, and transit advice.
+Consult [Where to Stay in Quang Ngai (2026): City vs Sa Ky Port](/destinations/where-to-stay-in-quang-ngai/) for neighboring fares, timetables, and neighborhood comparisons.

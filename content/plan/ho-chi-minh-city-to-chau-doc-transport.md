@@ -7,9 +7,8 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1549
+word_count: 1512
 ---
-
 # Ho Chi Minh City to Chau Doc Transport (2026): Bus & Van
 
 Sitting 245 to 250 km southwest of Ho Chi Minh City along the banks of the Bassac (Hau) River right against the Cambodian frontier, Chau Doc in An Giang Province is the western anchor of the Mekong Delta. Because there is no commercial airport or railway line in An Giang, 100% of overland transit between Saigon and Chau Doc moves by highway. Travelers choose between three main options: 34-berth VIP sleeper coaches operated by **Phuong Trang (Futa Bus Lines)**, **Hue Nghia**, and **Hung Cuong** (200,000–250,000 VND / $8.00–$10.00 USD), 9-seat VIP limousine vans (260,000–320,000 VND / $10.40–$12.80 USD), or private door-to-door cars (2,400,000–2,900,000 VND / $96.00–$116.00 USD).
@@ -90,9 +89,3 @@ Always book a lower-deck berth in the middle rows (seats A4 through A10) on Phuo
 
 ### How do I visit Tra Su Cajuput Forest from Chau Doc after arriving by bus?
 Tra Su Cajuput Forest is located 27 km southwest of central Chau Doc in Tinh Bien Town (a 40-minute drive). You can rent a 125cc scooter in Chau Doc for 150,000 VND ($6.00 USD) per day, or hire a half-day private 4-seat taxi round-trip for 550,000 to 650,000 VND ($22.00–$26.00 USD) including a 2-hour waiting window while you take the paddle sampan through the flooded melaleuca canopy.
-
----
-
-## Related Mekong Delta Field Guides
-
-- [Ho Chi Minh City to Ben Tre Transport (2026): Van & Bus](/plan/ho-chi-minh-city-to-ben-tre-transport/): Ho Chi Minh City to Ben Tre transport: shared limousine vans vs local buses and private cars via Highway 1A. 2026 schedules, fares, and travel tips.

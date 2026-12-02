@@ -9,10 +9,9 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 12
 word_count: 2344
 ---
-
 # Best Things to Do in Ho Chi Minh City (2026 Guide)
 
-Ho Chi Minh City—still colloquially known across Vietnam as Saigon—functions as the commercial engine and southern gateway of the country. Home to more than 9.5 million residents and roughly 8.5 million registered motorbikes spread across 2,095 square kilometers, this dense delta hub demands deliberate geographic clustering. Unlike compact walking towns such as Hoi An, Saigon stretches across interconnected urban districts where unscheduled cross-town taxi rides during the 07:30 to 09:00 or 16:30 to 19:00 rush hours can easily consume 60 minutes over just 5 km of road along Đường Nam Kỳ Khởi Nghĩa or Đường Cộng Hòa.
+Ho Chi Minh City, still colloquially known across Vietnam as Saigon, functions as the commercial engine and southern gateway of the country. Home to more than 9.5 million residents and roughly 8.5 million registered motorbikes spread across 2,095 square kilometers, this dense delta hub demands deliberate geographic clustering. Unlike compact walking towns such as Hoi An, Saigon stretches across interconnected urban districts where unscheduled cross-town taxi rides during the 07:30 to 09:00 or 16:30 to 19:00 rush hours can easily consume 60 minutes over just 5 km of road along Đường Nam Kỳ Khởi Nghĩa or Đường Cộng Hòa.
 
 Planning your days around tight neighborhood zones and the newly operational Metro Line 1 saves hours of gridlock. This guide evaluates the highest-value museums, heritage quarters, river ferries, skyline viewpoints, and half-day excursions in Ho Chi Minh City, complete with verified 2026 admission tariffs in VND, exact operating windows, and transit durations.
 
@@ -86,8 +85,8 @@ Located 5.5 km (15 minutes to 20 minutes by GrabCar for **65,000 VND** to **85,0
 
 1. **Step 1 — Airport Arrival & Metro Integration (0–60 minutes):** Upon landing at Tan Son Nhat International Airport (SGN, 8 km north of District 1), take a metered Vinasun or Mai Linh taxi (**160,000 VND** to **220,000 VND** including the **10,000 VND** airport toll gate fee, 30 minutes to 45 minutes) or **Bus 109** (**15,000 VND**, 45 minutes to Ga Bến Thành). See our [Saigon Airport to District 1 guide](/plan/saigon-airport-to-district-1/) for exact TCP garage pickup lanes.
 2. **Step 2 — Day 1 Morning Historical Core (07:30–12:00):** Arrive at the War Remnants Museum (28 Đường Võ Văn Tần) at 07:30 (**60,000 VND**). At 09:45, walk 850 meters (10 minutes) to Independence Palace (**80,000 VND** combo) before tour buses peak at 11:00.
-3. **Step 3 — Day 1 Afternoon Colonial Walk & Sunset Waterbus (14:30–19:00):** Visit the Central Post Office (2 Công xã Paris) and Book Street (**0 VND**), walk 900 meters south down Đường Đồng Khởi to the Cafe Apartments at 42 Đường Nguyễn Huệ, then walk 550 meters (7 minutes) east to **Bến Bạch Đằng** by 16:15 to purchase **15,000 VND** tickets for the 17:00 Saigon Waterbus sunset crossing to Bình An.
-4. **Step 4 — Day 2 Morning Củ Chi Tunnels or Chợ Lớn (07:00–13:00):** For war history, book a 07:00 departure to **Bến Dược Củ Chi Tunnels** (70 km via QL22, **135,000 VND** entry, or **1,850,000 VND** by river speedboat from Bến Bạch Đằng in 75 minutes). Alternatively, take a 15-minute (**75,000 VND**) GrabCar at 08:00 to Bà Thiên Hậu Pagoda in District 5 and walk 1.1 km through the herbal alleys to Bình Tây Market.
+3. **Step 3: Day 1 Afternoon Colonial Walk & Sunset Waterbus (14:30–19:00):** Visit the Central Post Office (2 Công xã Paris) and Book Street (**0 VND**), walk 900 meters south down Đường Đồng Khởi to the Cafe Apartments at 42 Đường Nguyễn Huệ, then walk 550 meters (7 minutes) east to **Bến Bạch Đằng** by 16:15 to purchase **15,000 VND** tickets for the 17:00 Saigon Waterbus sunset crossing to Bình An.
+4. **Step 4: Day 2 Morning Củ Chi Tunnels or Chợ Lớn (07:00–13:00):** For war history, book a 07:00 departure to **Bến Dược Củ Chi Tunnels** (70 km via QL22, **135,000 VND** entry, or **1,850,000 VND** by river speedboat from Bến Bạch Đằng in 75 minutes). Alternatively, take a 15-minute (**75,000 VND**) GrabCar at 08:00 to Bà Thiên Hậu Pagoda in District 5 and walk 1.1 km through the herbal alleys to Bình Tây Market.
 
 ## 2026 Cost Breakdown: Sightseeing & Daily Activity Budgets
 

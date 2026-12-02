@@ -261,11 +261,13 @@ class TestTier2BoundaryAndCornerCases(unittest.TestCase):
                 f"Failed to detect currency in: '{text}'"
             )
 
-        # Verify FX rate calibration in Cost Calculator toolkit
-        cost_calc_path = THEME_DIR / 'inc' / 'guide-cost-calculator.php'
-        self.assertTrue(cost_calc_path.is_file())
-        cost_content = cost_calc_path.read_text(encoding='utf-8')
-        self.assertIn("USD_TO_VND = 25500", cost_content, "Cost calculator FX rate must be calibrated to 25,500 VND")
+        # Verify FX rate calibration in Cost Calculator & shared Toolkit Core external JS modules (Stage 228)
+        toolkit_core_js_path = THEME_DIR / 'assets' / 'js' / 'toolkit-core.js'
+        cost_calc_js_path = THEME_DIR / 'assets' / 'js' / 'toolkit-cost-calculator.js'
+        self.assertTrue(toolkit_core_js_path.is_file())
+        self.assertTrue(cost_calc_js_path.is_file())
+        self.assertIn("USD_TO_VND: 25500", toolkit_core_js_path.read_text(encoding='utf-8'), "Shared toolkit-core.js FX rate must be calibrated to 25,500 VND")
+        self.assertIn("USD_TO_VND: 25500", cost_calc_js_path.read_text(encoding='utf-8'), "Cost calculator fallback FX rate must be calibrated to 25,500 VND")
 
 
 # ==============================================================================

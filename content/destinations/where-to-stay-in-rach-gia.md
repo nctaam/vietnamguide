@@ -6,10 +6,9 @@ description: "Where to stay in Rach Gia: convenient passenger ferry port hotels 
 travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 14
-word_count: 2895
+reading_time_minutes: 13
+word_count: 2524
 ---
-
 # Where to Stay in Rach Gia (2026): Ferry Port vs City Stays
 
 Rach Gia (`Thành phố Rạch Giá`), the provincial capital of Kien Giang on the southwestern coast of the Mekong Delta facing the Gulf of Thailand, operates primarily as Southern Vietnam's busiest passenger maritime springboard. The city sits 250 kilometers southwest of Ho Chi Minh City via Expressway CT01 and National Route 80 (QL80), 115 kilometers west of Can Tho via National Route 61 (QL61), and 92 kilometers southeast of Ha Tien along the coastal highway. Over 85% of independent travelers arrive here with one logistical objective: boarding morning high-speed catamarans to Phu Quoc (`Đảo Phú Quốc`, 120 km offshore, 2.5 hours), Nam Du (`Quần đảo Nam Du`, 65 km offshore, 2.0 hours), or Hon Son (`Đảo Hòn Sơn`, 45 km offshore, 1.5 hours).
@@ -133,24 +132,4 @@ Follow these four operational steps when organizing your Rach Gia stopover:
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### Is it necessary to stay overnight in Rach Gia before taking the morning ferry to Phu Quoc or Nam Du?
-**Yes, if your catamaran departs between 06:45 and 08:30.** While overnight sleeper buses depart Ho Chi Minh City (`Bến xe Miền Tây`) at 22:00 and 23:00 (arriving at Rach Soi Bus Station between 04:30 and 05:30), a 45-minute highway delay or slow shuttle transfer can cause you to miss the 06:15 pier check-in cutoff for the 06:45 Nam Du boat. Arriving in Rach Gia by late afternoon the day before, eating a fresh seafood dinner at Lac Hong Park, and sleeping 100 meters from the pier at **Kiet Hong** or **Phuc Ngoc Hotel (280,000 VND to 450,000 VND / $11.20 to $18.00 USD)** guarantees a stress-free morning boarding.
-
-### Can I leave my heavy suitcase at a Rach Gia ferry port hotel while visiting Nam Du or Phu Quoc for 2 to 4 days?
-**Yes.** Almost every hotel along **Nguyen Cong Tru** and **Tu Do Street** (`Kiet Hong Hotel`, `Phuc Ngoc Hotel`, `Dong Hai Hotel`) offers locked ground-floor luggage storage for **30,000 VND to 50,000 VND ($1.20 to $2.00 USD) per bag per day** (and often free of charge if you book a room with them both before and after your island trip). Keep your passport, cash, and electronics in your daypack.
-
-### What should I do if my high-speed ferry from Rach Gia is canceled due to rough seas?
-Walk immediately to your carrier's official ticket window inside **Rach Gia Port** to collect a **100% cash refund (or free rebooking onto the next day's sailing)**. Because 1,000+ stranded passengers will look for rooms simultaneously when a gale warning (`Gió cấp 6–7`) is posted at 06:00, walk straight across the street to book a room on **Nguyen Cong Tru** or take a 40,000 VND ($1.60 USD) taxi into **Central Rach Gia (`Nguyen Trung Truc`)** before 07:30 AM. Alternatively, check seat availability on the afternoon **ATR-72 flight from Rach Gia Airport (`VKG`) to Phu Quoc (`PQC`, 40 minutes, 850,000 VND to 1,250,000 VND / $34.00 to $50.00 USD)**.
-
-### How much does a Grab or metered taxi cost between Rach Gia Airport (VKG), Rach Soi Bus Station, and the Ferry Port?
-A metered **Mai Linh** or **GrabCar** ride between **Rach Gia Airport (`VKG`)** and the **Bến Tàu Ferry Port (7.5 km)** takes **18 minutes to 22 minutes** and costs **105,000 VND to 135,000 VND ($4.20 to $5.40 USD)**. A taxi from **Rach Soi Bus Station (`Bến xe Kiên Giang`, 8.5 km)** to the Ferry Port takes **20 minutes** and costs **120,000 VND to 155,000 VND ($4.80 to $6.20 USD)** (or **0 VND** if you ride the free **Phuong Trang FUTA shuttle van** included with your bus ticket).
-
----
-
-## Related Ferry, Mekong Delta & Phu Quoc Guides
-- [Rach Gia to Phu Quoc High-Speed Ferry Guide (`/plan/rach-gia-to-phu-quoc-ferry/`)](/plan/rach-gia-to-phu-quoc-ferry/)
-- [Ha Tien to Phu Quoc Ferry & Speedboat Guide (`/plan/ha-tien-to-phu-quoc-ferry/`)](/plan/ha-tien-to-phu-quoc-ferry/)
-- [Can Tho to Rach Gia Bus & Limousine Transport (`/plan/can-tho-to-rach-gia-transport/`)](/plan/can-tho-to-rach-gia-transport/)
-- [Best Things to Do in Phu Quoc (2026) (`/destinations/best-things-to-do-in-phu-quoc/`)](/destinations/best-things-to-do-in-phu-quoc/)
+Review [Rach Gia to Phu Quoc High-Speed Ferry Guide (`/plan/rach-gia-to-phu-quoc-ferry/`)](/plan/rach-gia-to-phu-quoc-ferry/), [Ha Tien to Phu Quoc Ferry & Speedboat Guide (`/plan/ha-tien-to-phu-quoc-ferry/`)](/plan/ha-tien-to-phu-quoc-ferry/), and [Can Tho to Rach Gia Bus & Limousine Transport (`/plan/can-tho-to-rach-gia-transport/`)](/plan/can-tho-to-rach-gia-transport/) to align departure windows and accommodation zones across connected stops.

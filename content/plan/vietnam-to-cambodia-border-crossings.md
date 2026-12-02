@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
 word_count: 1890
 ---
-
 # Vietnam to Cambodia Border Crossings: Routes & Visas (2026)
 
 Vietnam and Cambodia share a `1,158 km` land and river frontier stretching from the Gulf of Thailand in Kien Giang Province north to the tri-border highlands of Kon Tum and Ratanakiri. Seven primary international checkpoints handle foreign tourist traffic across this boundary in 2026. Choosing the right gate depends on your origin city in southern or central Vietnam, your Cambodian destination, and whether you hold a pre-approved e-Visa or plan to purchase a Cambodian Visa on Arrival at the window.
@@ -96,7 +95,7 @@ Only if you hold the multiple-entry tier. A standard single-entry Vietnam 90-day
 
 ### Which border crossing is fastest between Phu Quoc and Kampot or Kep?
 
-Ha Tien (Xa Xia) – Prek Chak is the shortest coastal link by far. Board a morning Phu Quoc Express or Superdong boat from Bai Vong Port across the `45 km` strait to Ha Tien Port (`60 to 75 minutes`, `216,000 to 250,000 VND` / `$8.60 to $10.00 USD`), then hire a `9 km` taxi (`15 minutes`, `120,000 to 150,000 VND` / `$4.80 to $6.00 USD`) straight to the frontier—see full boat timetables in [Ha Tien to Phu Quoc Ferry](/plan/ha-tien-to-phu-quoc-ferry/). After clearing Prek Chak immigration (`30 to 45 minutes`), Kep sits `25 km` west (`35 minutes`, `$15 to $20 USD` taxi) and Kampot lies `45 km` northwest (`60 minutes`, `$25 to $30 USD` taxi).
+Ha Tien (Xa Xia) – Prek Chak is the shortest coastal link by far. Board a morning Phu Quoc Express or Superdong boat from Bai Vong Port across the `45 km` strait to Ha Tien Port (`60 to 75 minutes`, `216,000 to 250,000 VND` / `$8.60 to $10.00 USD`), then hire a `9 km` taxi (`15 minutes`, `120,000 to 150,000 VND` / `$4.80 to $6.00 USD`) straight to the frontier, see full boat timetables in [Ha Tien to Phu Quoc Ferry](/plan/ha-tien-to-phu-quoc-ferry/). After clearing Prek Chak immigration (`30 to 45 minutes`), Kep sits `25 km` west (`35 minutes`, `$15 to $20 USD` taxi) and Kampot lies `45 km` northwest (`60 minutes`, `$25 to $30 USD` taxi).
 
 ### Should I buy a Cambodia e-Visa online or get Visa on Arrival at the border?
 

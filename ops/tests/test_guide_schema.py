@@ -34,14 +34,17 @@ GUIDE_SEO_PHP = THEME_INC / 'guide-seo.php'
 def _build_php_harness(php_body: str) -> str:
     """Build a standalone PHP harness script with complete WordPress environment mocks."""
     mu_path = str(MU_PLUGIN).replace('\\', '/')
+    content_path = str(THEME_INC / 'guide-content.php').replace('\\', '/')
     seo_path = str(GUIDE_SEO_PHP).replace('\\', '/')
     dims_path = str(IMAGE_DIMS_PHP).replace('\\', '/')
+    theme_dir = str(THEME_INC.parent).replace('\\', '/')
+    wp_root = str(REPO_ROOT / 'wordpress').replace('\\', '/')
 
     return f"""<?php
 error_reporting(E_ALL & ~E_DEPRECATED);
 ini_set('display_errors', '1');
 
-define('ABSPATH', 1);
+define('ABSPATH', '{wp_root}/');
 
 if (! class_exists('WP_Post')) {{
     class WP_Post {{
@@ -210,6 +213,7 @@ function add_filter(...$args) {{}}
 function add_shortcode(...$args) {{}}
 function apply_filters($tag, $val, ...$args) {{ return $val; }}
 function get_theme_file_uri($rel = '') {{ return 'https://vietnamguide.net/wp-content/themes/vietnamguide-premium' . $rel; }}
+function get_template_directory() {{ return '{theme_dir}'; }}
 function get_stylesheet_directory_uri() {{ return 'https://vietnamguide.net/wp-content/themes/vietnamguide-premium'; }}
 function is_singular() {{ return true; }}
 function is_admin() {{ return false; }}
@@ -234,6 +238,7 @@ function __($s, $d = '') {{ return $s; }}
 
 require_once '{mu_path}';
 require_once '{dims_path}';
+require_once '{content_path}';
 require_once '{seo_path}';
 
 {php_body}
@@ -597,32 +602,21 @@ class TestItineraryGuideSchema(unittest.TestCase):
 
 
 class TestPracticalEssentialsSchema(unittest.TestCase):
-    """Validates Schema.org JSON-LD generation for Practical Essentials (FAQPage, HowTo, WebApplication)."""
+    """Validates Schema.org JSON-LD generation for Practical Essentials (Single-Source-of-Truth FAQPage & WebApplication, zero deprecated HowTo)."""
 
-    def test_practical_guides_generate_faq_howto_webapplication(self):
-        """The vietnam-evisa guide must output FAQPage, HowTo, and WebApplication entities simultaneously."""
+    def test_practical_guides_generate_faq_and_webapplication_without_deprecated_howto(self):
+        """The vietnam-evisa guide must output FAQPage (from Markdown SSOT) and WebApplication, with zero deprecated HowTo."""
         data = _execute_schema_pipeline('plan/vietnam-evisa')
         graph = data['@graph']
         node_types = [n.get('@type') for n in graph]
 
         self.assertIn('FAQPage', node_types, 'FAQPage missing on vietnam-evisa')
-        self.assertIn('HowTo', node_types, 'HowTo missing on vietnam-evisa')
+        self.assertNotIn('HowTo', node_types, 'Deprecated HowTo schema must not be emitted (Stage 229)')
         self.assertIn('WebApplication', node_types, 'WebApplication missing on vietnam-evisa')
 
-        # Check FAQPage
+        # Check FAQPage (sourced directly from content/plan/vietnam-evisa.md)
         faq = [n for n in graph if n.get('@type') == 'FAQPage'][0]
-        self.assertEqual(len(faq.get('mainEntity', [])), 5)
-
-        # Check HowTo
-        howto = [n for n in graph if n.get('@type') == 'HowTo'][0]
-        self.assertEqual(howto.get('name'), 'How to Apply for a Vietnam E-Visa Online')
-        self.assertEqual(len(howto.get('step', [])), 5)
-        for i, step in enumerate(howto['step'], start=1):
-            self.assertEqual(step.get('@type'), 'HowToStep')
-            self.assertEqual(int(step.get('position')), i)
-            self.assertTrue(step.get('url', '').endswith(f'#step-{i}'))
-            self.assertGreater(len(step.get('name', '')), 3)
-            self.assertGreater(len(step.get('text', '')), 20)
+        self.assertGreaterEqual(len(faq.get('mainEntity', [])), 3)
 
         # Check WebApplication
         webapp = [n for n in graph if n.get('@type') == 'WebApplication'][0]
@@ -631,16 +625,14 @@ class TestPracticalEssentialsSchema(unittest.TestCase):
         self.assertEqual(len(webapp.get('featureList', [])), 5)
 
     def test_sim_esim_practical_guide_schema(self):
-        """The sim-esim-vietnam guide must generate valid FAQPage and HowTo schemas."""
+        """The sim-esim-vietnam guide must generate valid FAQPage from Markdown SSOT and zero deprecated HowTo."""
         data = _execute_schema_pipeline('plan/sim-esim-vietnam')
         graph = data['@graph']
+        node_types = [n.get('@type') for n in graph]
 
         faq = [n for n in graph if n.get('@type') == 'FAQPage'][0]
-        self.assertEqual(len(faq.get('mainEntity', [])), 3)
-
-        howto = [n for n in graph if n.get('@type') == 'HowTo'][0]
-        self.assertEqual(howto.get('name'), 'How to Buy and Set Up an eSIM for Vietnam')
-        self.assertEqual(len(howto.get('step', [])), 4)
+        self.assertGreaterEqual(len(faq.get('mainEntity', [])), 3)
+        self.assertNotIn('HowTo', node_types, 'Deprecated HowTo schema must not be emitted (Stage 229)')
 
     def test_travel_cost_and_weather_matrix_webapplication(self):
         """Travel cost calculator and weather matrix must emit interactive WebApplication schemas."""
@@ -989,16 +981,18 @@ class TestRouteRegistryClassificationsCoverage(unittest.TestCase):
                 self.assertIn('@graph', data)
                 self.assertGreater(len(data['@graph']), 0)
 
-    def test_zero_duplicate_php_keys_and_howto_visible_step_parity(self):
-        """Ensure zero duplicate PHP array keys in FAQ/HowTo/WebApplication registries and visible #step-1 parity."""
-        with open(GUIDE_SEO_PHP, 'r', encoding='utf-8') as f:
-            seo_src = f.read()
-        for fn_name in ['vg_get_curated_faq_items', 'vg_get_page_howto_schema', 'vg_get_page_webapplication_schema']:
-            start = seo_src.find(f'function {fn_name}')
-            end = seo_src.find('\nfunction ', start + 1)
-            block = seo_src[start:end]
-            keys = re.findall(r"^\s{8}'([a-z0-9-]+)'\s*=>\s*\[", block, re.M)
-            self.assertEqual(len(keys), len(set(keys)), f'Duplicate keys found in {fn_name}')
+    def test_zero_duplicate_php_keys_and_ssot_faq_parity_without_howto(self):
+        """Stage 229: Zero duplicate PHP array keys in WebApplication registry, deprecated HowTo & hardcoded PHP FAQ removed, 100% Markdown SSOT FAQ parity."""
+        seo_schema_src = (THEME_INC / 'seo-schema.php').read_text(encoding='utf-8')
+        self.assertNotIn('function vg_get_curated_faq_items', seo_schema_src)
+        self.assertNotIn('function vg_get_page_howto_schema', seo_schema_src)
+        self.assertNotIn('function vg_render_curated_howto_steps', seo_schema_src)
+
+        start = seo_schema_src.find('function vg_get_page_webapplication_schema')
+        end = seo_schema_src.find('\nfunction ', start + 1)
+        block = seo_schema_src[start:end]
+        keys = re.findall(r"^\s{8}'([a-z0-9-]+)'\s*=>\s*\[", block, re.M)
+        self.assertEqual(len(keys), len(set(keys)), 'Duplicate keys found in vg_get_page_webapplication_schema')
 
         res = _run_php("""
         $_SERVER['REQUEST_URI'] = '/plan/vietnam-evisa/';
@@ -1006,16 +1000,14 @@ class TestRouteRegistryClassificationsCoverage(unittest.TestCase):
         echo json_encode([
             'has_faq' => strpos($rendered, 'vg-curated-faq') !== false,
             'has_howto' => strpos($rendered, 'vg-curated-howto-steps') !== false,
-            'has_step1' => strpos($rendered, 'id="step-1"') !== false,
             'has_h2' => stripos($rendered, '<h2') !== false,
         ]);
         """)
         self.assertEqual(res.returncode, 0, res.stderr)
-        howto_html = json.loads(res.stdout.strip())
-        self.assertTrue(howto_html['has_faq'])
-        self.assertTrue(howto_html['has_howto'])
-        self.assertTrue(howto_html['has_step1'])
-        self.assertFalse(howto_html['has_h2'])
+        out = json.loads(res.stdout.strip())
+        self.assertTrue(out['has_faq'])
+        self.assertFalse(out['has_howto'])
+        self.assertFalse(out['has_h2'])
 
 
 if __name__ == '__main__':

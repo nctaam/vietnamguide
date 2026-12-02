@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1542
 ---
-
 # Where to Stay in Kon Tum (2026): Best River & Town Stays
 
 Kon Tum sits at 525 meters elevation inside a wide alluvial basin carved by the westward-flowing Dak Bla River. Unlike the chilly pine ridges of [Mang Den](/destinations/mang-den-travel-guide/) 55 km northeast on National Highway 24 (`QL24`), Kon Tum City warms to 28°C to 33°C during the day and cools to 18°C to 22°C after sunset. Most travelers treat the provincial capital of [Kon Tum](/destinations/where-to-stay-in-kon-tum/) as a two-night cultural anchor between [Pleiku](/destinations/where-to-stay-in-pleiku/) (48 km south on `QL14`, 55 minutes by car) and the high-altitude passes leading toward Quang Ngai or Kham Duc.
@@ -38,7 +37,7 @@ If you want reliable air conditioning, an elevator, and a balcony overlooking th
 * **Indochine Hotel Kon Tum (`30 Bach Dang Street`):** Priced at **750,000 to 1,450,000 VND ($30.00 to $58.00 USD)** per night including a Vietnamese buffet breakfast (`Phở khô`, baguette with fried eggs, and local Robusta coffee). Superior and Deluxe River View rooms on the 4th to 6th floors look directly across the Dak Bla channel. It remains the most dependable full-service three-star hotel in the city for business travelers and families.
 * **Konklor Hotel & Riverview Boutique Properties (`Nguyen Hue` & `Bach Dang`):** Rooms run **550,000 to 950,000 VND ($22.00 to $38.00 USD)** per night. Ask specifically for an upper-floor river-facing room rather than a rear window facing interior courtyard walls.
 
-> **Field Note:** During the dry season from November through March, the Dak Bla River drops to reveal wide sandbars, and afternoon temperatures hit 32°C. However, riverfront cafes along `Bach Dang` play amplified acoustic music on Saturday and Sunday evenings until 22:00. Request a room on floor 4 or higher with double-glazed balcony doors if you go to sleep early.
+> **Noise note:** During the dry season from November through March, the Dak Bla River drops to reveal wide sandbars, and afternoon temperatures hit 32°C. However, riverfront cafes along `Bach Dang` play amplified acoustic music on Saturday and Sunday evenings until 22:00. Request a room on floor 4 or higher with double-glazed balcony doors if you go to sleep early.
 
 ---
 

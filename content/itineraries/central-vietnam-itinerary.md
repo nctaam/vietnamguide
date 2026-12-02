@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
 word_count: 1861
 ---
-
 # Central Vietnam Itinerary (2026): The 5 to 7-Day Heritage Route
 
 Vietnam's central coastline forms the cultural and historical heart of the country. Pinched between the jagged spine of the Truong Son Mountains and the South China Sea, this narrow coastal corridor contains the highest concentration of UNESCO World Heritage sites in Southeast Asia. Within a driving radius of just 140 kilometers, you can explore the imperial palaces of the Nguyen Dynasty, ride coastal rail tracks over ocean cliffs, commission bespoke tailoring in a 16th-century merchant port, and walk among 1,000-year-old Hindu brick towers.
@@ -31,7 +30,7 @@ Day 7: Extension: Son Tra Peninsula & Ba Na Hills -> Final Departure
 
 ---
 
-## Route Architecture: 5-Day Core vs. 7-Day Extended
+## 5-Day Core vs. 7-Day Extended Route
 
 Depending on your holiday schedule, the Central Heritage corridor flexes naturally between a focused five-day cultural loop and an expanded seven-day coastal exploration:
 

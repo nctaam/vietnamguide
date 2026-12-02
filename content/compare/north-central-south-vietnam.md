@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1698
 ---
-
 ## Quick Verdict: Which Region Should You Visit First?
 
 Stretching 1,650 km along the eastern edge of the Indochinese Peninsula—and 1,726 km along the Reunification Express rail spine—Vietnam divides into three distinct macro-regions: **Northern Vietnam** (*Miền Bắc*), **Central Vietnam** (*Miền Trung*), and **Southern Vietnam** (*Miền Nam*). Choosing where to start depends on your trip length, seasonal weather window, and appetite for overland transit.

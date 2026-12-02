@@ -7,14 +7,13 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1684
+word_count: 1627
 ---
-
 # Vietnam Plug Adapter & Electricity Guide (2026): Outlets
 
 Packing the wrong power setup for Vietnam rarely ruins a trip through a dead phone battery. It usually happens in 5 seconds at a bathroom mirror when a traveler plugs a single-voltage North American hair tool into a 220-volt wall plate and smells scorched plastic. Across all 63 provinces, from Hanoi Old Quarter hotels 400 meters from Hoan Kiem Lake to beach resorts along a 12 km stretch of Phu Quoc, the national grid delivers twice the electrical pressure of outlets in the United States, Canada, or Japan.
 
-Most portable electronics handle that jump automatically. High-wattage heating appliances and 3-prong grounded laptop cords do not. Knowing how Vietnamese hybrid wall receptacles grip different pin shapes—and why a 25,000 VND ($1.00 USD) local adapter beats bulky universal blocks—keeps every battery charged from 14-hour sleeper trains to mountain homestays.
+Most portable electronics handle that jump automatically. High-wattage heating appliances and 3-prong grounded laptop cords do not. Knowing how Vietnamese hybrid wall receptacles grip different pin shapes (and why a 25,000 VND ($1.00 USD) local adapter beats bulky universal blocks) keeps every battery charged from 14-hour sleeper trains to mountain homestays.
 
 ## 1. Vietnam's Electrical Grid Standard (220V / 50Hz Single-Phase AC)
 
@@ -46,7 +45,7 @@ Look closely at the brass contacts inside each slot. The opening is stamped with
 Problems start the moment your power cord has a third grounding pin. Older 2-hole wall plates in Hanoi Old Quarter tube houses, rural Ninh Binh homestays 6 km outside Tam Coc, and Reunification Express (`SE1/SE3`) sleeper train cabins lack a bottom grounding hole.
 
 * **North American 3-Prong (`Type B`):** Heavy laptop power bricks (such as Dell, HP, Lenovo, or older MacBook extension cords) feature two flat parallel blades plus a round bottom grounding pin. That third pin blocks the plug from entering 2-slot Sino or Panasonic faceplates. Carry a 3-prong-to-2-prong grounding adapter or swap to a 2-pin figure-8 power lead (`25,000 VND` / `$1.00 USD`).
-* **British 3-Rectangular-Pin (`Type G`):** You will find dedicated 3-hole `Type G` outlets or universal multi-country sockets primarily in 5-star international properties charging `3,500,000 VND` to `7,000,000 VND` ($140.00 to $280.00 USD) per night—such as the InterContinental, JW Marriott, or Sofitel Legend Metropole—plus modern business hotels built after 2020. Everywhere else, UK travelers must use a `Type G` to `Type C` round-pin adapter.
+* **British 3-Rectangular-Pin (`Type G`):** You will find dedicated 3-hole `Type G` outlets or universal multi-country sockets primarily in 5-star international properties charging `3,500,000 VND` to `7,000,000 VND` ($140.00 to $280.00 USD) per night (such as the InterContinental, JW Marriott, or Sofitel Legend Metropole) plus modern business hotels built after 2020. Everywhere else, UK travelers must use a `Type G` to `Type C` round-pin adapter.
 * **Australian Angled 3-Pin (`Type I`):** Diagonal flat blades do not align with standard Vietnamese hybrid slots. Pack two compact `Type I` to `Type C` adapters before departure.
 
 ### The Loose Wall Socket Problem & Why a 65W–100W GaN Charger + Type C Adapter Wins
@@ -96,6 +95,8 @@ Airport security x-ray operators at Noi Bai (`HAN`), Tan Son Nhat (`SGN`), Da Na
 2. **Capacity Limits (`<= 100Wh` Standard Limit):** Power banks rated up to **`100Wh`** (equivalent to **`~27,000 mAh at 3.7V`**) are permitted in cabin baggage without airline approval (up to 4 packs per passenger). Units rated between `100Wh` and `160Wh` require explicit check-in counter approval, and any battery exceeding `160Wh` is banned from passenger aircraft.
 3. **Legible Factory Markings Required:** Security screeners at `SGN` and `HAN` Domestic Terminals routinely confiscate older power banks if the printed `Wh` or `mAh` capacity label has rubbed off. Furthermore, under updated 2026 in-flight cabin safety protocols, passengers are prohibited from actively charging devices with a power bank during takeoff, landing, or while the power bank is tucked inside an overhead bin.
 
+Check [Vietnam SIM Card: Airport vs City Stores Guide (2026)](/plan/vietnam-sim-card-airport-vs-city/), [SIM and eSIM in Vietnam: Traveler Connectivity Guide](/plan/sim-esim-vietnam/), and [Vietnam Airport Arrival Checklist](/plan/vietnam-airport-arrival-checklist/) before booking overnight rooms or intercity tickets along this corridor.
+
 ## Frequently Asked Questions
 
 ### Do I need a plug adapter for Vietnam if I am traveling from the US or Europe?
@@ -106,11 +107,3 @@ No. A plug adapter only changes the physical pin shape; it does not reduce Vietn
 
 ### Where can I buy a cheap plug adapter or USB-C charger in Hanoi or Ho Chi Minh City?
 Skip overpriced airport kiosks (`250,000 VND` / `$10.00 USD`). Walk 5 minutes to any **Điện Máy Xanh**, **FPT Shop**, **Thế Giới Di Động**, or hardware shop (`Tiệm điện nước`), where a `Type C` adapter costs `15,000–35,000 VND` ($0.60–$1.40 USD) and `20W–65W` Anker, Baseus, or Ugreen USB-C chargers cost `180,000–650,000 VND` ($7.20–$26.00 USD).
-
----
-
-## Related Vietnam Planning & Route Field Guides
-
-- [Vietnam SIM Card: Airport vs City Stores Guide (2026)](/plan/vietnam-sim-card-airport-vs-city/): Vietnam SIM card guide: buying at Noi Bai or Tan Son Nhat airport kiosks vs official Viettel and Vinaphone city shops, prices, and eSIM activation.
-- [SIM and eSIM in Vietnam: Traveler Connectivity Guide](/plan/sim-esim-vietnam/): Choose SIM and eSIM in Vietnam with device checks, local number needs, airport setup, coverage, hotspot tethering, roaming backup, and live signal checks.
-- [Vietnam Airport Arrival Checklist](/plan/vietnam-airport-arrival-checklist/): Use this Vietnam airport arrival checklist to handle documents, luggage, SIM or eSIM, small cash, verified transport, scams, and first-night decisions.

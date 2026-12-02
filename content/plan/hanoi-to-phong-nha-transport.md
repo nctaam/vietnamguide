@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
 word_count: 1486
 ---
-
 ## The 500 km Corridor: Direct Road to Son Trach vs Rail & Air via Dong Hoi
 
 Covering the 500 km corridor from Hanoi south to Phong Nha-Ke Bang National Park in Quang Binh Province requires choosing between a single-seat overnight highway coach and a two-stage transit via Dong Hoi city. Phong Nha's gateway town of Son Trach sits 45 km inland along Provincial Road DT20 (`Đường 20 Quyết Thắng`) near the Son River. It has neither a commercial airport nor a passenger railway station.

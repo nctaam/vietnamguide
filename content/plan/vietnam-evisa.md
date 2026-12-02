@@ -6,13 +6,12 @@ description: "Vietnam e-visa application guide: official portal link, exact fees
 travel_cluster: "national_circuit"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 10
-word_count: 1971
+reading_time_minutes: 9
+word_count: 1886
 ---
-
 # Vietnam E-Visa Guide (2026): Official evisa.gov.vn Portal, Fees & Photo Rules
 
-**Quick Verdict**: Citizens of every nation and territory worldwide qualify for Vietnam's **90-day Electronic Visa (e-Visa)** under Law No. 23/2023/QH15 and Resolution 127/NQ-CP. Applying directly through the Vietnam Immigration Department's official portal at **https://evisa.gov.vn** (or its Vietnamese mirror **https://thithucdientu.gov.vn**) costs **$25.00 USD (635,000 VND)** for a single-entry permit or **$50.00 USD (1,270,000 VND)** for a multiple-entry permit, with processing completed in **3 to 5 working days (72 to 120 hours)**. Never pay $85.00 to $165.00 USD (2,150,000 to 4,200,000 VND) to commercial lookalike agencies buying Google Search ads. Before starting an application, verify whether your passport belongs to the **16 European and Asian countries granted 45-day visa-free entry** under Resolutions 128/NQ-CP and 229/NQ-CP (covering the UK, France, Germany, Italy, Spain, Denmark, Sweden, Norway, Finland, Russia, Belarus, Japan, South Korea, and—through August 2028—Poland, Czechia, and Switzerland). Passport holders from the **United States, Canada, Australia, New Zealand, Ireland, and India** must hold a printed e-Visa prior to boarding any mainland-bound flight, unless flying non-stop into **Phu Quoc International Airport (PQC)** for an island-only stay of 30 days or less.
+**Quick Verdict**: Citizens of every nation and territory worldwide qualify for Vietnam's **90-day Electronic Visa (e-Visa)** under Law No. 23/2023/QH15 and Resolution 127/NQ-CP. Applying directly through the Vietnam Immigration Department's official portal at **https://evisa.gov.vn** (or its Vietnamese mirror **https://thithucdientu.gov.vn**) costs **$25.00 USD (635,000 VND)** for a single-entry permit or **$50.00 USD (1,270,000 VND)** for a multiple-entry permit, with processing completed in **3 to 5 working days (72 to 120 hours)**. Never pay $85.00 to $165.00 USD (2,150,000 to 4,200,000 VND) to commercial lookalike agencies buying Google Search ads. Before starting an application, verify whether your passport belongs to the **16 European and Asian countries granted 45-day visa-free entry** under Resolutions 128/NQ-CP and 229/NQ-CP (covering the UK, France, Germany, Italy, Spain, Denmark, Sweden, Norway, Finland, Russia, Belarus, Japan, South Korea, and, through August 2028, Poland, Czechia, and Switzerland). Passport holders from the **United States, Canada, Australia, New Zealand, Ireland, and India** must hold a printed e-Visa prior to boarding any mainland-bound flight, unless flying non-stop into **Phu Quoc International Airport (PQC)** for an island-only stay of 30 days or less.
 
 ```
 [PASSPORT NATIONALITY CHECK] ---> Citizen of 16 Visa-Free Nations (UK/DE/FR/IT/ES/PL/CZ/CH/JP/KR)?
@@ -54,7 +53,7 @@ The Vietnam Immigration Department (*Cục Quản lý Xuất nhập cảnh — B
 | Service Channel | Single-Entry Cost (USD / VND) | Multiple-Entry Cost (USD / VND) | Turnaround Time | When to Use This Channel |
 | :--- | :--- | :--- | :--- | :--- |
 | **Official Portal (`evisa.gov.vn`)** | $25.00 USD (635,000 VND) | $50.00 USD (1,270,000 VND) | 3 – 5 working days (72 – 120 hrs) | Standard choice for 99% of travelers applying 10 to 60 days ahead |
-| **Copycat Ad Sites (`.com` / `.org`)** | $79.00 – $125.00 USD (2,000,000 – 3,175,000 VND) | $115.00 – $165.00 USD (2,920,000 – 4,190,000 VND) | 3 – 5 working days (72 – 120 hrs) | **Never use**—they simply re-type your form into `evisa.gov.vn` |
+| **Copycat Ad Sites (`.com` / `.org`)** | $79.00 – $125.00 USD (2,000,000 – 3,175,000 VND) | $115.00 – $165.00 USD (2,920,000 – 4,190,000 VND) | 3 – 5 working days (72 – 120 hrs) | **Never use**: they simply re-type your form into `evisa.gov.vn` |
 | **24-Hour Rush Expedite Agent** | $85.00 – $110.00 USD (2,160,000 – 2,795,000 VND) | $120.00 – $145.00 USD (3,050,000 – 3,685,000 VND) | 8 – 24 hours (1 business day) | Only if your flight departs within 36 hours and status is still "In Processing" |
 | **4-Hour Airport Emergency Push** | $145.00 – $195.00 USD (3,685,000 – 4,950,000 VND) | $175.00 – $230.00 USD (4,445,000 – 5,840,000 VND) | 2 – 4 hours (same-day rush) | Emergency rescue when denied check-in at your departure airport |
 
@@ -67,7 +66,7 @@ The Vietnam Immigration Department (*Cục Quản lý Xuất nhập cảnh — B
 
 ## 3. The 4 Mechanical Errors That Trigger Rejection or Denied Boarding
 
-Over 90% of e-Visa rejections (*"Request for Amendment"*) and airport check-in denials stem from four preventable data mismatches. Airline gate systems match your printed e-Visa PDF character-for-character against your passport's **ICAO Machine Readable Zone (MRZ)**—the two lines of `<<<` chevrons printed along the bottom 2.0 cm strip of your bio page.
+Over 90% of e-Visa rejections (*"Request for Amendment"*) and airport check-in denials stem from four preventable data mismatches. Airline gate systems match your printed e-Visa PDF character-for-character against your passport's **ICAO Machine Readable Zone (MRZ)**, the two lines of `<<<` chevrons printed along the bottom 2.0 cm strip of your bio page.
 
 | Error Category | Common Applicant Mistake | Exact `evisa.gov.vn` Specification | Penalty at Portal or Airport Desk |
 | :--- | :--- | :--- | :--- |
@@ -77,7 +76,7 @@ Over 90% of e-Visa rejections (*"Request for Amendment"*) and airport check-in d
 | **4. Swapped DD/MM/YYYY Dates** | US travelers entering `05/11/2026` for May 11, which the portal reads as November 5. | Every date box uses **DD/MM/YYYY (Day / Month / Year)**. | E-Visa validity starts 6 months late; airline refuses boarding for your May flight. |
 
 > [!WARNING]
-> **Pad Your Validity Window by 1 Day Before and 5 Days After**: You may enter Vietnam **on or after** 00:01 AM on the `"Valid From"` date printed on your e-Visa—never 30 minutes earlier—and must clear exit immigration before 23:59 PM on the `"Valid Until"` date. Because long-haul flights from Los Angeles, London, or Sydney sometimes land 45 minutes early before midnight, set your `"Grant E-Visa Valid From"` date **1 full day (24 hours) prior** to your scheduled arrival, and set the `"Valid Until"` date **5 to 10 days after** your return flight. You receive up to **90 days** for the exact same **$25.00 USD** single-entry or **$50.00 USD** multiple-entry fee.
+> **Pad Your Validity Window by 1 Day Before and 5 Days After**: You may enter Vietnam **on or after** 00:01 AM on the `"Valid From"` date printed on your e-Visa, never 30 minutes earlier, and must clear exit immigration before 23:59 PM on the `"Valid Until"` date. Because long-haul flights from Los Angeles, London, or Sydney sometimes land 45 minutes early before midnight, set your `"Grant E-Visa Valid From"` date **1 full day (24 hours) prior** to your scheduled arrival, and set the `"Valid Until"` date **5 to 10 days after** your return flight. You receive up to **90 days** for the exact same **$25.00 USD** single-entry or **$50.00 USD** multiple-entry fee.
 
 ---
 
@@ -105,24 +104,24 @@ When crossing overland by bus, train, or Mekong River boat, select the exact bor
 - **Cambodia Land & River Borders**: **Moc Bai (Tay Ninh)** (70 km northwest of Ho Chi Minh City on Highway QL22; 2.0 hours from Saigon, 6.0 hours total bus from Phnom Penh costing **600,000 to 750,000 VND / $24.00 to $30.00 USD**); **Song Tien (An Giang)** (28 km upstream from Chau Doc; 5.0-hour Mekong speedboat from Phnom Penh costing **850,000 to 1,100,000 VND / $34.00 to $44.00 USD**); **Ha Tien (Kien Giang)** (8.0 km from Ha Tien pier; 1.5 hours from Kampot/Kep costing **250,000 VND / $10.00 USD**); **Tinh Bien (An Giang)**; **Xa Mat (Tay Ninh)**; **Hoa Lu (Binh Phuoc)**; and **Le Thanh (Gia Lai)**.
 - **Laos Land Borders**: **Lao Bao (Quang Tri)** (80 km west of Dong Ha on Highway QL9; 6.5-hour bus between Hue and Savannakhet costing **450,000 VND / $18.00 USD**); **Cau Treo (Ha Tinh)** (105 km west of Vinh; 10-hour sleeper bus to Vientiane costing **650,000 to 800,000 VND / $26.00 to $32.00 USD**); **Tay Trang (Dien Bien)** (35 km west of Dien Bien Phu; 7.0-hour mountain bus from Muang Khua costing **380,000 VND / $15.20 USD**); **Cha Lo (Quang Binh)**; **Bo Y (Kon Tum)**; **Nam Can (Nghe An)**; and **Na Meo (Thanh Hoa)**.
 - **China Land & Rail Borders**: **Huu Nghi (Lang Son)** (170 km northeast of Hanoi, 3.0 hours via CT01 expressway for **300,000 VND / $12.00 USD**); **Lao Cai International Border Gate** (35 km downhill from Sa Pa, 150-meter pedestrian bridge across the Nam Thi River from Hekou, open 07:00 to 22:00); and **Mong Cai (Quang Ninh)** (180 km east of Ha Long Bay, 2.5 hours via expressway).
-- **13 International Seaports**: Cruise ship passengers arriving on ocean liners must select the exact port of call: **Hon Gai / Ha Long (Quang Ninh)**, **Hai Phong**, **Chan May (Thua Thien Hue — 60 km from Hue, 45 km from Da Nang)**, **Da Nang (Tien Sa Port — 10 km from downtown)**, **Nha Trang**, **Cam Ranh**, **Vung Tau**, **Ho Chi Minh City (including Phu My Port 65 km southeast of District 1, 75 minutes by shuttle)**, **Duong Dong (Phu Quoc)**, **Quy Nhon**, **Dung Quat**, **Vung Ang**, or **Nghi Son**.
+- **13 International Seaports**: Cruise ship passengers arriving on ocean liners must select the exact port of call: **Hon Gai / Ha Long (Quang Ninh)**, **Hai Phong**, **Chan May (Thua Thien Hue, 60 km from Hue, 45 km from Da Nang)**, **Da Nang (Tien Sa Port, 10 km from downtown)**, **Nha Trang**, **Cam Ranh**, **Vung Tau**, **Ho Chi Minh City (including Phu My Port 65 km southeast of District 1, 75 minutes by shuttle)**, **Duong Dong (Phu Quoc)**, **Quy Nhon**, **Dung Quat**, **Vung Ang**, or **Nghi Son**.
 
 ---
 
 ## 5. Step-by-Step Application Protocol & Photo Specifications (2026)
 
-1. **Step 1 — Shoot Two Compliant JPEG Files (Under 2 MB / 2,048 KB Each)**:
+1. **Step 1: Shoot Two Compliant JPEG Files (Under 2 MB / 2,048 KB Each)**:
    - **Portrait File (`4x6 cm` / `400x600 px` to `800x1200 px`)**: Stand 1.5 meters in front of a plain white wall in daylight. Remove eyeglasses, tinted lenses, hats, and earrings. Wear a dark collared shirt so your shoulders contrast cleanly against the white backdrop. Keep a neutral, closed-mouth expression.
    - **Passport Bio Page File (Landscape `.jpg`)**: Photograph the full plastic data page flat under indirect light so zero flash glare obscures your hologram face or the two-line `P<...` MRZ code across the bottom 20 mm margin.
-2. **Step 2 — Complete the Form at `https://evisa.gov.vn` & Audit OCR Fields**: Upload both `.jpg` files. The portal's Optical Character Recognition (OCR) scanner auto-populates your passport number and name. Verify every character manually—confirming digit `0` and letter `O` are not swapped and that your **First + Middle Names** both appear in the `Given Name` field. For *"Intended Temporary Residential Address"*, paste the street address, ward, and province of your first-night hotel (e.g., *22 Hang Be Street, Hoan Kiem District, Ha Noi*); once inside Vietnam, you can change hotels freely without amending your visa.
-3. **Step 3 — Pay the $25.00 or $50.00 USD Fee & Save Your Registration Code**: Copy your alphanumeric registration code (`E26...`) before entering the payment screen. Pay **$25.00 USD (635,000 VND)** for single entry or **$50.00 USD (1,270,000 VND)** for multiple entry using a Visa, Mastercard, or JCB card with 3-D Secure (3DS) OTP enabled.
-4. **Step 4 — Check Status After 72 to 120 Hours & Print 2 A4 Copies**: Processing takes **3 to 5 Vietnamese working days** (excluding Saturdays, Sundays, the 7-day Tet Lunar New Year break, April 30 – May 1 holidays, and September 2 National Day). Return to **`evisa.gov.vn -> Search`**, download the signed PDF, and **print two physical A4 copies** (black-and-white or color).
+2. **Step 2: Complete the Form at `https://evisa.gov.vn` & Audit OCR Fields**: Upload both `.jpg` files. The portal's Optical Character Recognition (OCR) scanner auto-populates your passport number and name. Verify every character manually, confirming digit `0` and letter `O` are not swapped and that your **First + Middle Names** both appear in the `Given Name` field. For *"Intended Temporary Residential Address"*, paste the street address, ward, and province of your first-night hotel (e.g., *22 Hang Be Street, Hoan Kiem District, Ha Noi*); once inside Vietnam, you can change hotels freely without amending your visa.
+3. **Step 3: Pay the $25.00 or $50.00 USD Fee & Save Your Registration Code**: Copy your alphanumeric registration code (`E26...`) before entering the payment screen. Pay **$25.00 USD (635,000 VND)** for single entry or **$50.00 USD (1,270,000 VND)** for multiple entry using a Visa, Mastercard, or JCB card with 3-D Secure (3DS) OTP enabled.
+4. **Step 4: Check Status After 72 to 120 Hours & Print 2 A4 Copies**: Processing takes **3 to 5 Vietnamese working days** (excluding Saturdays, Sundays, the 7-day Tet Lunar New Year break, April 30 – May 1 holidays, and September 2 National Day). Return to **`evisa.gov.vn -> Search`**, download the signed PDF, and **print two physical A4 copies** (black-and-white or color).
 
 ---
 
 ## 6. Overstay Fines & Extension Rules (Decree 144/2021/ND-CP)
 
-Tourist e-Visas (90 days) and unilateral visa exemptions (45 days) **cannot be extended inside Vietnam**. Travelers wishing to stay longer must exit the country before 23:59 PM on their permitted expiration date—either via a 2-hour flight to Bangkok or Kuala Lumpur (**1,800,000 to 3,200,000 VND / $72.00 to $128.00 USD** round-trip) or a same-day border run to Moc Bai (70 km from Saigon) or Lao Bao (80 km from Dong Ha). Overstaying even by 24 hours triggers mandatory administrative fines under **Decree 144/2021/ND-CP**:
+Tourist e-Visas (90 days) and unilateral visa exemptions (45 days) **cannot be extended inside Vietnam**. Travelers wishing to stay longer must exit the country before 23:59 PM on their permitted expiration date, either via a 2-hour flight to Bangkok or Kuala Lumpur (**1,800,000 to 3,200,000 VND / $72.00 to $128.00 USD** round-trip) or a same-day border run to Moc Bai (70 km from Saigon) or Lao Bao (80 km from Dong Ha). Overstaying even by 24 hours triggers mandatory administrative fines under **Decree 144/2021/ND-CP**:
 
 | Overstay Duration | Statutory Fine Range (VND) | Equivalent Fine (USD) | Immigration Consequence at Exit Gate |
 | :--- | :--- | :--- | :--- |
@@ -134,28 +133,21 @@ Tourist e-Visas (90 days) and unilateral visa exemptions (45 days) **cannot be e
 
 ---
 
+Review [Money in Vietnam: Cash, Cards & Zero-Fee ATMs](/plan/money-cash-cards-atms/), [SIM & eSIM in Vietnam](/plan/sim-esim-vietnam/), and [Using Grab in Vietnam](/plan/grab-in-vietnam-guide/) to align departure windows and accommodation zones across connected stops.
+
 ## 7. Frequently Asked Questions
 
 ### Can I enter Vietnam at a different airport than the one printed on my e-Visa?
-**No—always match your ticketed arrival port to your e-Visa entry checkpoint.** While immigration supervisors inside Vietnam (`HAN`, `SGN`, `DAD`) occasionally permit entry after airline schedule disruptions, international check-in agents at your departure airport routinely deny boarding if your flight lands in Ho Chi Minh City (`SGN`) while your e-Visa specifies Noi Bai Airport (`HAN`). If you change your flight route more than 7 days before departure, pay **$25.00 USD (635,000 VND)** to file a fresh e-Visa showing the new airport.
+**No, always match your ticketed arrival port to your e-Visa entry checkpoint.** While immigration supervisors inside Vietnam (`HAN`, `SGN`, `DAD`) occasionally permit entry after airline schedule disruptions, international check-in agents at your departure airport routinely deny boarding if your flight lands in Ho Chi Minh City (`SGN`) while your e-Visa specifies Noi Bai Airport (`HAN`). If you change your flight route more than 7 days before departure, pay **$25.00 USD (635,000 VND)** to file a fresh e-Visa showing the new airport.
 
 ### Do overland border officers charge extra stamping fees on top of the $25.00 USD e-Visa?
 Statutorily, entering or exiting Vietnam with a printed e-Visa at any of the 16 land border gates costs **0 VND ($0.00 USD)** at the booth. At smaller crossings in Cambodia or Laos, bus conductors sometimes ask passengers for **20,000 to 50,000 VND ($0.80 to $2.00 USD)** to batch-process passports; walk up to the immigration window yourself with your printed A4 e-Visa and boarding ticket to receive your stamp for **0 VND**.
 
 ### How does the 30-day Phu Quoc visa exemption work if my flight connects in Hanoi or Saigon?
-To qualify for the **$0.00 USD 30-day Phu Quoc Island exemption** without a mainland e-Visa, you must fly directly into Phu Quoc (`PQC`) from outside Vietnam (such as Singapore `SIN`, Kuala Lumpur `KUL`, Seoul `ICN`, Bangkok `BKK`, or Taipei `TPE`). If you book separate domestic tickets connecting through Hanoi (`HAN`, where walking from International Terminal 2 to Domestic Terminal 1 covers 850 meters outside customs) or Ho Chi Minh City (`SGN`, where Terminal 2 to Terminal 1 is 350 meters landside), you must pass mainland immigration to claim your bags—meaning you **must hold a valid $25.00 USD e-Visa** (or 45-day nationality exemption).
+To qualify for the **$0.00 USD 30-day Phu Quoc Island exemption** without a mainland e-Visa, you must fly directly into Phu Quoc (`PQC`) from outside Vietnam (such as Singapore `SIN`, Kuala Lumpur `KUL`, Seoul `ICN`, Bangkok `BKK`, or Taipei `TPE`). If you book separate domestic tickets connecting through Hanoi (`HAN`, where walking from International Terminal 2 to Domestic Terminal 1 covers 850 meters outside customs) or Ho Chi Minh City (`SGN`, where Terminal 2 to Terminal 1 is 350 meters landside), you must pass mainland immigration to claim your bags, meaning you **must hold a valid $25.00 USD e-Visa** (or 45-day nationality exemption).
 
 ### Do children and infants need their own separate $25.00 USD e-Visa?
-**Yes, whenever a child or infant travels on an individual passport.** Every traveler holding a distinct passport book—even a 6-month-old infant—must have an independent **$25.00 USD (635,000 VND)** single-entry or **$50.00 USD (1,270,000 VND)** multiple-entry application submitted with their own passport number and 4x6 cm white-background portrait photo. The *"Under 14 years old accompanying child included in parent's passport"* section on the `evisa.gov.vn` form applies strictly to legacy passports where the child has no separate passport book and is physically endorsed inside the parent's document.
+**Yes, whenever a child or infant travels on an individual passport.** Every traveler holding a distinct passport book, even a 6-month-old infant, must have an independent **$25.00 USD (635,000 VND)** single-entry or **$50.00 USD (1,270,000 VND)** multiple-entry application submitted with their own passport number and 4x6 cm white-background portrait photo. The *"Under 14 years old accompanying child included in parent's passport"* section on the `evisa.gov.vn` form applies strictly to legacy passports where the child has no separate passport book and is physically endorsed inside the parent's document.
 
 ### What if I hold dual citizenship or need to use an Airport Visa Approval Letter?
 Always board your flight and clear Vietnamese immigration using the **exact same passport** whose number and ICAO MRZ code appear on your printed e-Visa PDF (or use your UK, EU, Japanese, or Korean passport if claiming the **$0.00 USD 45-day visa-free stamp**). Travelers who forgot to apply in time and purchased an emergency **Airport Visa on Arrival Approval Letter** ($95.00 to $150.00 USD through a licensed agency) must report to the **Visa on Arrival / Landing Visa window** located 50 meters before the main immigration queues at Noi Bai (`HAN`), Tan Son Nhat (`SGN`), Da Nang (`DAD`), or Cam Ranh (`CXR`). Bring two printed 4x6 cm passport photos (or pay **$5.00 USD / 125,000 VND** at the terminal photo booth), complete Form NA1, and pay the statutory **$25.00 USD** single-entry or **$50.00 USD** multiple-entry stamping fee in crisp, untorn US dollar banknotes or Vietnamese Dong cash (**635,000 to 1,270,000 VND**).
-
----
-
-## Related Arrival, Money & Practical Planning Guides
-- [Money in Vietnam: Cash, Cards & Zero-Fee ATMs](/plan/money-cash-cards-atms/) — Using VPBank (0 VND fee, 10,000,000 VND limit), avoiding TPBank's 55,000 VND fee, and gold shop USD exchanges.
-- [SIM & eSIM in Vietnam](/plan/sim-esim-vietnam/) — Viettel vs Vinaphone 4G/5G coverage, passport registration rules, and city store tariffs (150,000 to 250,000 VND).
-- [Using Grab in Vietnam](/plan/grab-in-vietnam-guide/) — Pre-departure 3DS card setup, exact airport pickup pillars at HAN/SGN/DAD, and Xanh SM electric taxis.
-- [Hanoi Airport to Old Quarter Transport Guide](/plan/hanoi-airport-to-old-quarter/) — Express Bus 86 (45,000 VND, 45 mins) vs GrabCar (300,000 VND) from Noi Bai Terminal 2.
-- [Phu Quoc Travel Guide](/destinations/phu-quoc-travel-guide/) — Direct international flights into PQC, 30-day visa-free rules, and island logistics.

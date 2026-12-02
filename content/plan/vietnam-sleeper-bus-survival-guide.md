@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 12
 word_count: 2391
 ---
-
 # Vietnam Sleeper Bus Survival Guide (2026): Bunks & Tips
 
 Overnight sleeper buses form the operational backbone of intercity overland travel across Vietnam. Where the single-track Reunification Express railway bypasses highland towns entirely (including Sapa, Ha Giang, Phong Nha, and Da Lat), long-distance sleeper coaches climb steep mountain passes at 22:00 and drop passengers in town centers by 05:30 the following morning. Booking an overnight coach saves a hotel bill of 400,000 VND to 850,000 VND ($16.00 to $34.00 USD) per night while preserving 8 hours of daylight for sightseeing.

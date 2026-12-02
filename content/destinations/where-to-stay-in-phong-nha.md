@@ -6,10 +6,9 @@ description: "Decide where to stay in Phong Nha with our lodging guide: Son Trac
 travel_cluster: "phong_nha_caves"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1514
+reading_time_minutes: 7
+word_count: 1411
 ---
-
 # Where to Stay in Phong Nha: Son Trach & Valleys
 
 Picking the right base around **Phong Nha – Ke Bang National Park** (UNESCO World Heritage Cave Kingdom in Quang Binh Province) determines whether you wake up beside a tranquil turquoise river or spend 900,000 VND ($36 USD) per day commuting back and forth from Dong Hoi. Although booking platforms often label the entire region "Phong Nha," lodging is spread across four distinct micro-zones along the **Son River (Sông Sơn)** and provincial highway **DT20**: the walkable main strip of **Son Trach Town**, the quiet karst-edge hamlets of **Cu Lac and Gia Tinh**, the pepper-and-peanut farmlands of **Bong Lai Valley (Thung Lũng Bồng Lai)**, and the coastal transit hub of **Dong Hoi City (45 km southeast)**. Matching your hotel to your cave schedule is critical, especially if you have an **07:30–08:00 AM expedition pickup** with **Oxalis Adventure** or **Jungle Boss**.
@@ -76,6 +75,8 @@ Cross the Son River suspension bridge east of Son Trach and the landscape shifts
 
 ---
 
+Check [Da Nang to Phong Nha Transport (2026): Train vs Bus](/plan/da-nang-to-phong-nha-transport/), [Ninh Binh to Phong Nha Transport (2026): Bus vs Train](/plan/ninh-binh-to-phong-nha-transport/), and [Phong Nha to Hue Transport: Bus, Train & DMZ Car (2026)](/plan/phong-nha-to-hue-transport/) before booking overnight rooms or intercity tickets along this corridor.
+
 ## Frequently Asked Questions
 
 ### Where should I stay in Phong Nha for an Oxalis or Jungle Boss cave expedition?
@@ -86,12 +87,3 @@ Yes, if you stay in **Son Trach Town** or **Cu Lac**. From Son Trach, you can wa
 
 ### How many nights should I book in Phong Nha?
 Book **2 nights** if you are visiting the show caves (**Phong Nha Cave, Paradise Cave, Dark Cave, and Bong Lai Valley**), or **3 to 4 nights** (1 night before + 1–2 nights in the jungle + 1 recovery night at a riverside pool lodge) if you are tackling an overnight cave trek like **Hang En (2D1N)** or **Hang Pygmy (2D1N)**.
-
----
-
-## Related Phong Nha & North-Central Field Guides
-
-- [Da Nang to Phong Nha Transport (2026): Train vs Bus](/plan/da-nang-to-phong-nha-transport/): Da Nang to Phong Nha transport guide: Reunification Express train to Dong Hoi vs direct sleeper buses and private cars. Schedules, fares, and cave advice.
-- [Ninh Binh to Phong Nha Transport (2026): Bus vs Train](/plan/ninh-binh-to-phong-nha-transport/): Ninh Binh to Phong Nha transport: direct overnight sleeper buses vs trains to Dong Hoi with local taxi transfers. 2026 ticket fares, schedules, and advice.
-- [Phong Nha to Hue Transport: Bus, Train & DMZ Car (2026)](/plan/phong-nha-to-hue-transport/): Complete Phong Nha to Hue transport guide: compare direct tourist buses, Dong Hoi heritage trains, and scenic DMZ private cars via Vinh Moc tunnels.
-- [Dong Hoi to Phong Nha Transport (2026): Bus vs Taxi](/plan/dong-hoi-to-phong-nha-transport/): Bus B4 (50,000 VND, 75 mins) from Dong Hoi station vs taxis (350,000-450,000 VND, 45 mins) covering 45 km to Phong Nha town. 2026 schedules and transit tips.

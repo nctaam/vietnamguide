@@ -97,6 +97,16 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
         cls.guide_css = (ASSETS_DIR / 'css' / 'guide-experience.css').read_text(encoding='utf-8')
         cls.interactive_js = (ASSETS_DIR / 'js' / 'guide-interactive.js').read_text(encoding='utf-8')
         cls.guide_js = (ASSETS_DIR / 'js' / 'guide-experience.js').read_text(encoding='utf-8')
+        cls.toolkit_core_js = (ASSETS_DIR / 'js' / 'toolkit-core.js').read_text(encoding='utf-8')
+        cls.toolkit_js_map = {
+            'visa': (ASSETS_DIR / 'js' / 'toolkit-visa-checker.js').read_text(encoding='utf-8'),
+            'cost': (ASSETS_DIR / 'js' / 'toolkit-cost-calculator.js').read_text(encoding='utf-8'),
+            'route': (ASSETS_DIR / 'js' / 'toolkit-route-budget.js').read_text(encoding='utf-8'),
+            'season': (ASSETS_DIR / 'js' / 'toolkit-season-matrix.js').read_text(encoding='utf-8'),
+            'airport': (ASSETS_DIR / 'js' / 'toolkit-airport-navigator.js').read_text(encoding='utf-8'),
+            'packing': (ASSETS_DIR / 'js' / 'toolkit-packing-checklist.js').read_text(encoding='utf-8'),
+            'itinerary': (ASSETS_DIR / 'js' / 'toolkit-itinerary-finder.js').read_text(encoding='utf-8'),
+        }
 
     @classmethod
     def tearDownClass(cls):
@@ -332,6 +342,7 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
             "require 'wordpress/wp-content/themes/vietnamguide-premium/inc/guide-visa-checker.php';\n"
             "echo vg_render_visa_checker_html();\n"
         )
+        self.assertNotIn('<script>', vc_html.lower())
 
         full_doc = f"""<!doctype html>
         <html lang="en">
@@ -344,6 +355,8 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
         </head>
         <body>
             {vc_html}
+            <script>{self.toolkit_core_js}</script>
+            <script>{self.toolkit_js_map['visa']}</script>
         </body>
         </html>"""
 
@@ -390,6 +403,7 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
             "require 'wordpress/wp-content/themes/vietnamguide-premium/inc/guide-cost-calculator.php';\n"
             "echo vg_render_cost_calculator_html();\n"
         )
+        self.assertNotIn('<script', calc_html.lower())
         full_doc = f"""<!doctype html>
         <html lang="en">
         <head>
@@ -401,6 +415,8 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
         </head>
         <body>
             {calc_html}
+            <script>{self.toolkit_core_js}</script>
+            <script>{self.toolkit_js_map['cost']}</script>
         </body>
         </html>"""
 
@@ -439,6 +455,7 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
             "require 'wordpress/wp-content/themes/vietnamguide-premium/inc/guide-season-matrix.php';\n"
             "echo vg_render_season_matrix_html();\n"
         )
+        self.assertNotIn('<script>', sm_html.lower())
         full_doc = f"""<!doctype html>
         <html lang="en">
         <head>
@@ -450,6 +467,8 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
         </head>
         <body>
             {sm_html}
+            <script>{self.toolkit_core_js}</script>
+            <script>{self.toolkit_js_map['season']}</script>
         </body>
         </html>"""
 
@@ -497,6 +516,7 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
             "require 'wordpress/wp-content/themes/vietnamguide-premium/inc/guide-airport-navigator.php';\n"
             "echo vg_render_airport_navigator_html();\n"
         )
+        self.assertNotIn('<script>', an_html.lower())
         full_doc = f"""<!doctype html>
         <html lang="en">
         <head>
@@ -508,6 +528,8 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
         </head>
         <body>
             {an_html}
+            <script>{self.toolkit_core_js}</script>
+            <script>{self.toolkit_js_map['airport']}</script>
         </body>
         </html>"""
 
@@ -546,6 +568,7 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
             "require 'wordpress/wp-content/themes/vietnamguide-premium/inc/guide-packing-checklist.php';\n"
             "echo vg_render_packing_checklist();\n"
         )
+        self.assertNotIn('<script', pc_html.lower())
         full_doc = f"""<!doctype html>
         <html lang="en">
         <head>
@@ -557,6 +580,8 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
         </head>
         <body>
             {pc_html}
+            <script>{self.toolkit_core_js}</script>
+            <script>{self.toolkit_js_map['packing']}</script>
         </body>
         </html>"""
 
@@ -590,6 +615,7 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
             "require 'wordpress/wp-content/themes/vietnamguide-premium/inc/guide-itinerary-finder.php';\n"
             "echo vg_render_itinerary_finder_html();\n"
         )
+        self.assertNotIn('<script', it_html.lower())
         full_doc = f"""<!doctype html>
         <html lang="en">
         <head>
@@ -601,6 +627,8 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
         </head>
         <body>
             {it_html}
+            <script>{self.toolkit_core_js}</script>
+            <script>{self.toolkit_js_map['itinerary']}</script>
         </body>
         </html>"""
 
@@ -653,6 +681,8 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
         </head>
         <body>
             {calc_html}
+            <script>{self.toolkit_core_js}</script>
+            <script>{self.toolkit_js_map['cost']}</script>
         </body>
         </html>"""
 
@@ -673,6 +703,8 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
         </head>
         <body>
             {vc_html}
+            <script>{self.toolkit_core_js}</script>
+            <script>{self.toolkit_js_map['visa']}</script>
         </body>
         </html>"""
 
@@ -687,6 +719,8 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
         </head>
         <body>
             {pc_html}
+            <script>{self.toolkit_core_js}</script>
+            <script>{self.toolkit_js_map['packing']}</script>
             <script>{self.guide_js}</script>
         </body>
         </html>"""

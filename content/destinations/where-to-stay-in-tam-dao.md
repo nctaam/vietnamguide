@@ -7,9 +7,8 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1619
+word_count: 1512
 ---
-
 # Where to Stay in Tam Dao (2026): Hotels & Chalets
 
 Altitude and proximity make **Tam Dao** (*Thị trấn Tam Đảo*, Vinh Phuc Province) Hanoi's fastest cool-air escape. Founded by French colonial planners in 1904 at 900m to 950m elevation inside the 36,883-hectare **Tam Dao National Park** (*Vườn Quốc Gia Tam Đảo*), the ridge town stays 6°C to 8°C cooler than the Red River Delta year-round, averaging 18°C to 22°C even when July heat in Hanoi hits 36°C. Better yet, reaching the summit requires no overnight train: the town sits just 75 km (1h 30m to 1h 45m) north of Hanoi's Old Quarter and only 50 km (55 minutes) northwest of **Noi Bai International Airport (`HAN`)** via the CT05 Expressway and National Highway QL2B. Door-to-door 9-seat limousine vans operated by **Nhat Nam Limousine**, **Tien Thinh**, and **Green Limousine** run hourly from Hanoi for 150,000 to 200,000 VND ($6 to $8 USD) per seat.
@@ -93,6 +92,8 @@ Because Tam Dao sits directly in the path of moist Gulf of Tonkin air currents r
 
 ---
 
+Consult [Hanoi to Tam Dao Transport (2026): Bus, Van & Bike](/plan/hanoi-to-tam-dao-transport/), [Where to Stay in Bac Ha (2026): Town vs Village Stays](/destinations/where-to-stay-in-bac-ha/), and [Where to Stay in Cao Bang (2026): City vs Waterfall](/destinations/where-to-stay-in-cao-bang/) for neighboring fares, timetables, and neighborhood comparisons.
+
 ## Frequently Asked Questions
 
 ### How far is Tam Dao from Hanoi and Noi Bai Airport (HAN)?
@@ -106,12 +107,3 @@ At 900m elevation, outdoor pools like the cliff-edge infinity pool at **Belveder
 
 ### When is the best time to book Tam Dao for cloud hunting (Săn mây) and low prices?
 Book a **Sunday to Thursday** stay between **October and April** for the thickest morning cloud inversions (*Săn mây* at 05:45 to 07:30 AM along Khu 2 / Quán Gió) and room rates 35% to 45% cheaper than Friday and Saturday nights. From May to August, Tam Dao acts as a cool 20°C summer retreat from Hanoi's 36°C heatwaves.
-
----
-
-## Related Far North Frontier Field Guides
-
-- [Hanoi to Tam Dao Transport (2026): Bus, Van & Bike](/plan/hanoi-to-tam-dao-transport/): Old Quarter pickup limousines (2 hours, 160,000-200,000 VND) vs Bus 58 and motorbike climbs up Tam Dao Mountain (75 km). 2026 schedules and traffic advice.
-- [Where to Stay in Bac Ha (2026): Town vs Village Stays](/destinations/where-to-stay-in-bac-ha/): Where to stay in Bac Ha: town center hotels vs ethnic Hmong homestays with 2026 VND room rates, Sunday market advice, and Ban Pho village valley lodging.
-- [Where to Stay in Cao Bang (2026): City vs Waterfall](/destinations/where-to-stay-in-cao-bang/): Bang River hotels in Cao Bang City vs Nguom Ngao and Ban Gioc waterfall stone homestays 85 km away in Trung Khanh. 2026 room rates and border tips.
-- [Where to Stay in Dien Bien Phu (2026): Valley Hotels](/destinations/where-to-stay-in-dien-bien-phu/): Muong Thanh valley hotels near A1 Hill (350,000-800,000 VND) vs French battlefield guesthouses and suburban eco-homestays. 2026 room rates and travel advice.

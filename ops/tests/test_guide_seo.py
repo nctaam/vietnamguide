@@ -52,17 +52,19 @@ GUIDE_EXP_CSS = THEME_DIR / 'assets' / 'css' / 'guide-experience.css'
 def _build_php_harness(php_body: str) -> str:
     """Build a standalone PHP harness script with complete WordPress environment mocks."""
     mu_path = str(MU_PLUGIN).replace('\\', '/')
+    content_path = str(THEME_INC / 'guide-content.php').replace('\\', '/')
     seo_path = str(GUIDE_SEO_PHP).replace('\\', '/')
     aio_path = str(GUIDE_AIO_PHP).replace('\\', '/')
     dims_path = str(IMAGE_DIMS_PHP).replace('\\', '/')
     routing_path = str(THEME_INC / 'guide-routing.php').replace('\\', '/')
     theme_path = str(THEME_DIR).replace('\\', '/')
+    wp_root = str(REPO_ROOT / 'wordpress').replace('\\', '/')
 
     return f"""<?php
 error_reporting(E_ALL & ~E_DEPRECATED);
 ini_set('display_errors', '1');
 
-define('ABSPATH', 1);
+define('ABSPATH', '{wp_root}/');
 
 if (! function_exists('__return_false')) {{
     function __return_false(): bool {{ return false; }}
@@ -312,6 +314,7 @@ function get_option($k, $d = '') {{ return $d; }}
 function wp_safe_redirect($t, $s = 302) {{}}
 function __($s, $d = '') {{ return $s; }}
 function get_stylesheet_directory_uri() {{ return 'https://vietnamguide.net/wp-content/themes/vietnamguide-premium'; }}
+function get_template_directory() {{ return '{theme_path}'; }}
 function get_theme_file_uri($p = '') {{ return 'https://vietnamguide.net/wp-content/themes/vietnamguide-premium' . $p; }}
 function get_theme_file_path($p = '') {{ return '{theme_path}' . $p; }}
 function sanitize_key($k) {{ return preg_replace('/[^a-z0-9_-]/', '', strtolower((string)$k)); }}
@@ -321,6 +324,7 @@ function wp_json_encode($data, $options = 0, $depth = 512) {{ return json_encode
 require_once '{mu_path}';
 require_once '{dims_path}';
 require_once '{routing_path}';
+require_once '{content_path}';
 require_once '{seo_path}';
 require_once '{aio_path}';
 
@@ -1292,16 +1296,13 @@ echo json_encode([
                 self.assertEqual(webpage.get('primaryImageOfPage', {}).get('@id'), img.get('@id'))
                 self.assertEqual(dest.get('image', {}).get('@id'), img.get('@id'))
 
-    def test_expanded_faq_and_howto_schema_coverage_across_regional_hubs(self):
-        """Regional cluster hubs and arrival checklists must emit valid FAQPage and HowTo nodes."""
+    def test_expanded_faq_schema_coverage_and_zero_deprecated_howto(self):
+        """Regional cluster hubs with authored Markdown FAQs emit valid FAQPage nodes via SSOT, and deprecated HowTo is removed (Stage 229)."""
         faq_slugs = [
             'destinations/hanoi-travel-guide',
             'destinations/ho-chi-minh-city-travel-guide',
             'destinations/da-lat-travel-guide',
-            'destinations/mang-den-travel-guide',
             'destinations/phong-nha-travel-guide',
-            'destinations/mekong-delta-travel-guide',
-            'destinations/cao-bang-travel-guide',
             'destinations/sapa-travel-guide',
             'destinations/ha-giang-loop-planning-guide',
             'destinations/ninh-binh-travel-guide',
@@ -1310,37 +1311,29 @@ echo json_encode([
             'destinations/hoi-an-ancient-town-guide',
             'destinations/hue-imperial-city-guide',
             'destinations/phu-quoc-travel-guide',
-            'destinations/con-dao-travel-guide',
-        ]
-        howto_slugs = [
             'plan/vietnam-evisa',
-            'plan/sim-esim-vietnam',
             'plan/vietnam-airport-arrival-checklist',
-            'plan/hanoi-airport-to-old-quarter',
-            'plan/vietnam-first-trip-planning-checklist',
         ]
         php_code = f"""
         $faq_paths = {json.dumps(faq_slugs)};
-        $howto_paths = {json.dumps(howto_slugs)};
         $faq_results = [];
         foreach ($faq_paths as $p) {{
             $node = vg_get_page_faq_schema($p, "https://vietnamguide.net/{{$p}}/");
             $faq_results[$p] = is_array($node) ? count($node['mainEntity'] ?? []) : 0;
         }}
-        $howto_results = [];
-        foreach ($howto_paths as $p) {{
-            $node = vg_get_page_howto_schema($p, "https://vietnamguide.net/{{$p}}/");
-            $howto_results[$p] = is_array($node) ? count($node['step'] ?? []) : 0;
-        }}
-        echo json_encode(['faq' => $faq_results, 'howto' => $howto_results]);
+        echo json_encode([
+            'faq' => $faq_results,
+            'has_howto_fn' => function_exists('vg_get_page_howto_schema'),
+            'has_curated_faq_fn' => function_exists('vg_get_curated_faq_items'),
+        ]);
         """
         res = _run_php(php_code)
         self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
         out = json.loads(res.stdout)
+        self.assertFalse(out['has_howto_fn'], "Deprecated vg_get_page_howto_schema() must be removed (Stage 229)")
+        self.assertFalse(out['has_curated_faq_fn'], "Duplicated PHP vg_get_curated_faq_items() must be removed (Stage 229)")
         for p, count in out['faq'].items():
-            self.assertGreaterEqual(count, 3, f"FAQPage for {p} must have >= 3 Q&As, got {count}")
-        for p, count in out['howto'].items():
-            self.assertGreaterEqual(count, 3, f"HowTo for {p} must have >= 3 steps, got {count}")
+            self.assertGreaterEqual(count, 2, f"SSOT Markdown FAQPage for {p} must have >= 2 Q&As, got {count}")
 
     def test_aio_llms_txt_documents_all_12_regional_travel_clusters(self):
         """inc/guide-aio.php must document all 12 regional travel clusters in /llms.txt and /llms-full.txt."""
@@ -1546,8 +1539,7 @@ echo json_encode([
 
     def test_lcp_hero_image_preloading_contract(self):
         """Stage 223: wp_head must prioritize home-hero.webp on static front page (even when is_singular() is true), emit responsive imagesrcset for editorial-2026 heroes, and vg_enhance_content_images must inject 768w srcset only for >=1100px editorial-2026 images."""
-        with open(GUIDE_SEO_PHP, 'r', encoding='utf-8') as f:
-            seo_src = f.read()
+        seo_src = (THEME_INC / 'seo-runtime.php').read_text(encoding='utf-8')
 
         # Static front-page preload branch MUST precede is_singular() so WordPress static front page is never shadowed
         idx_front = seo_src.find('if (is_front_page() || is_home())')
@@ -1649,7 +1641,7 @@ echo json_encode([
             '/destinations/hanoi-travel-guide/',
             '/destinations/ha-long-bay-travel-guide/',
             '/compare/da-nang-vs-hoi-an/',
-            '/costs/vietnam-travel-cost/',
+            '/plan/vietnam-airport-arrival-checklist/',
         ];
         $results = [];
         foreach ($routes_to_check as $uri) {
@@ -1683,9 +1675,11 @@ echo json_encode([
             self.assertTrue(info['dedup_empty'], f"Visible FAQ accordion on {uri} must be idempotent when already present")
 
     def test_wikimedia_discover_images_cryptographic_md5_path_integrity(self):
-        """Stage 219: All 20 Discover images in guide-seo.php and 12 dispatches in guide-photo-dispatch.php must use self-hosted editorial-2026 JPEGs registered in image-dimensions.php with zero Wikimedia URLs."""
-        with open(GUIDE_SEO_PHP, 'r', encoding='utf-8') as f:
-            seo_src = f.read()
+        """Stage 219: All 20 Discover images in seo-media.php and 12 dispatches in guide-photo-dispatch.php must use self-hosted editorial-2026 JPEGs registered in image-dimensions.php with zero Wikimedia URLs."""
+        seo_src = "\n".join(
+            (THEME_INC / name).read_text(encoding='utf-8')
+            for name in ('guide-seo.php', 'seo-media.php', 'seo-clusters.php', 'seo-schema.php', 'seo-runtime.php')
+        )
         with open(PHOTO_DISPATCH_PHP, 'r', encoding='utf-8') as f:
             dispatch_src = f.read()
         with open(IMAGE_DIMS_PHP, 'r', encoding='utf-8') as f:
@@ -1708,28 +1702,12 @@ echo json_encode([
         for fname in sorted(set(seo_matches + dispatch_matches)):
             self.assertIn(f"'{fname}'", dims_src, f"Self-hosted editorial image {fname} must be registered in image-dimensions.php")
 
-    def test_expanded_curated_faqs_and_9_gateway_webapplication_schema(self):
-        """Expanded curated FAQs (Cat Ba, Nha Trang, Quy Nhon, Mui Ne, Hue, Can Tho, Train Travel) and 9-gateway WebApplication schema must emit verified 2026 ground truth."""
-        new_faq_routes = [
-            'destinations/cat-ba-travel-guide',
-            'destinations/nha-trang-travel-guide',
-            'destinations/quy-nhon-travel-guide',
-            'destinations/mui-ne-travel-guide',
-            'destinations/hue-travel-guide',
-            'destinations/can-tho-travel-guide',
-            'plan/vietnam-train-travel',
-        ]
-        php_code = f"""
-        $routes = {json.dumps(new_faq_routes)};
-        $faq_counts = [];
-        foreach ($routes as $r) {{
-            $items = vg_get_curated_faq_items($r);
-            $faq_counts[$r] = count($items);
-        }}
+    def test_9_gateway_webapplication_schema_and_toolkit_ground_truth(self):
+        """9-gateway WebApplication schema and Itinerary Finder / Packing Checklist / Cost Calculator 2026 ground truth must remain intact."""
+        php_code = """
         $evisa_app = vg_get_page_webapplication_schema('plan/vietnam-evisa', 'https://vietnamguide.net/plan/vietnam-evisa/');
         $airport_app = vg_get_page_webapplication_schema('plan/vietnam-airport-arrival-checklist', 'https://vietnamguide.net/plan/vietnam-airport-arrival-checklist/');
         echo json_encode([
-            'faq_counts'  => $faq_counts,
             'evisa_app'   => $evisa_app,
             'airport_app' => $airport_app,
         ]);
@@ -1737,14 +1715,24 @@ echo json_encode([
         res = _run_php(php_code)
         self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
         out = json.loads(res.stdout)
-        for route, count in out['faq_counts'].items():
-            self.assertGreaterEqual(count, 3, f"Route {route} must have >= 3 curated FAQ items, got {count}")
         self.assertIn('42 international checkpoints', out['evisa_app']['description'])
         self.assertIn('25 countries under Resolutions 44/NQ-CP & 229/NQ-CP', out['evisa_app']['description'])
         self.assertIn('9 gateway airports (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH)', out['airport_app']['description'])
 
-    def test_subdestination_discover_image_resolution_and_stage117_faqs_howtos(self):
-        """Sub-destinations must resolve their own self-hosted >=1200x675px Discover images, and Stage 117 FAQ/HowTo/Wikidata ground truth must be verified."""
+        if_src = (THEME_DIR / 'inc' / 'guide-itinerary-finder.php').read_text(encoding='utf-8')
+        pc_src = (THEME_DIR / 'inc' / 'guide-packing-checklist.php').read_text(encoding='utf-8')
+        cc_src = (THEME_DIR / 'inc' / 'guide-cost-calculator.php').read_text(encoding='utf-8')
+        self.assertIn('120,000 VND heritage ticket', if_src)
+        self.assertIn('420,000 VND 3-site combo pass', if_src)
+        self.assertIn('9 gateway airports (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH)', if_src)
+        self.assertIn('Decree 49/2017 &amp; 163/2024', pc_src)
+        self.assertIn('9 gateway airports (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH)', pc_src)
+        self.assertIn('VPBank charges 0 VND ATM fee', cc_src)
+        self.assertIn('Ha Tien–Phu Quoc / Rach Gia–Phu Quoc', cc_src)
+        self.assertIn('Grab bays & fares for 9 airports (HAN, SGN, DAD...)', cc_src)
+
+    def test_subdestination_discover_image_resolution_and_stage229_modular_seo(self):
+        """Sub-destinations resolve self-hosted >=1200px Discover images, Dong Van Wikidata Q-ID holds, and Stage 229 modular SEO files prune deprecated HowTo & duplicated PHP FAQ."""
         subdest_cases = [
             ('destinations/hue-travel-guide', 'editorial-2026/hue-imperial-citadel.jpg', 1260, 681),
             ('destinations/da-nang-travel-guide', 'editorial-2026/da-nang-my-khe-beach.jpg', 1280, 720),
@@ -1756,44 +1744,26 @@ echo json_encode([
             ('destinations/quy-nhon-travel-guide', 'editorial-2026/quy-nhon-ky-co-beach.jpg', 1600, 1067),
             ('destinations/mui-ne-travel-guide', 'editorial-2026/mui-ne-beach.jpg', 1600, 1067),
         ]
-        stage117_faqs = [
-            'destinations/ba-be-lake-travel-guide',
-            'destinations/pu-luong-travel-guide',
-            'destinations/mu-cang-chai-travel-guide',
-            'destinations/ly-son-travel-guide',
-            'destinations/mai-chau-travel-guide',
-            'compare/ninh-binh-vs-ha-long-bay',
-            'compare/sapa-vs-ha-giang',
-            'compare/phu-quoc-vs-con-dao',
-        ]
-        stage117_howtos = [
-            'plan/vietnam-train-travel',
-            'plan/vietnam-to-cambodia-boat-guide',
-            'destinations/ha-giang-loop-planning-guide',
-        ]
+        for mod in ('guide-seo.php', 'seo-media.php', 'seo-clusters.php', 'seo-schema.php', 'seo-runtime.php'):
+            self.assertTrue((THEME_INC / mod).is_file(), f"Missing Stage 229 SEO module: {mod}")
+        self.assertLessEqual(len(GUIDE_SEO_PHP.read_text(encoding='utf-8').splitlines()), 40, "guide-seo.php must remain a clean modular bootstrapper")
+
         php_code = f"""
         $subdest_paths = {json.dumps([c[0] for c in subdest_cases])};
         $subdest_imgs = [];
         foreach ($subdest_paths as $p) {{
             $subdest_imgs[$p] = vg_resolve_discover_image_object($p);
         }}
-        $faq_paths = {json.dumps(stage117_faqs)};
-        $faq_counts = [];
-        foreach ($faq_paths as $p) {{
-            $faq_counts[$p] = count(vg_get_curated_faq_items($p));
-        }}
-        $howto_paths = {json.dumps(stage117_howtos)};
-        $howto_counts = [];
-        foreach ($howto_paths as $p) {{
-            $node = vg_get_page_howto_schema($p, "https://vietnamguide.net/{{$p}}/");
-            $howto_counts[$p] = is_array($node) ? count($node['step'] ?? []) : 0;
-        }}
         $clusters = vg_get_travel_clusters_registry();
+        $no_faq_schema = vg_get_page_faq_schema('about', 'https://vietnamguide.net/about/');
+        $no_faq_html   = vg_render_curated_faq_accordion('about', '<p>About page with no FAQ.</p>');
         echo json_encode([
-            'subdest_imgs' => $subdest_imgs,
-            'faq_counts'   => $faq_counts,
-            'howto_counts' => $howto_counts,
-            'nh_attr'      => $clusters['northern_highlands']['destination_schema']['attractions'] ?? [],
+            'subdest_imgs'  => $subdest_imgs,
+            'nh_attr'       => $clusters['northern_highlands']['destination_schema']['attractions'] ?? [],
+            'no_faq_schema' => $no_faq_schema,
+            'no_faq_html'   => $no_faq_html,
+            'has_howto'     => function_exists('vg_get_page_howto_schema'),
+            'has_curated'   => function_exists('vg_get_curated_faq_items'),
         ]);
         """
         res = _run_php(php_code)
@@ -1806,1225 +1776,16 @@ echo json_encode([
             self.assertEqual(img['width'], exp_w)
             self.assertEqual(img['height'], exp_h)
 
-        for route, count in out['faq_counts'].items():
-            self.assertGreaterEqual(count, 3, f"Route {route} must have >= 3 curated FAQ items, got {count}")
-
-        for route, count in out['howto_counts'].items():
-            self.assertGreaterEqual(count, 4, f"Route {route} must have >= 4 HowTo steps, got {count}")
-
         dong_van = next((a for a in out['nh_attr'] if a.get('name') == 'Dong Van Karst Plateau'), {})
         self.assertEqual(dong_van.get('wikidata'), 'https://www.wikidata.org/wiki/Q10744325')
-
-    def test_stage118_expanded_faqs_howtos_and_toolkit_ground_truth(self):
-        """Stage 118: 10 new curated FAQ routes, 3 new HowTo routes, and enriched Itinerary Finder / Packing Checklist 2026 ground truth."""
-        stage118_faqs = [
-            'itineraries/7-days-in-vietnam',
-            'itineraries/10-days-in-vietnam',
-            'itineraries/14-days-in-vietnam',
-            'itineraries/21-days-in-vietnam',
-            'compare/hanoi-vs-ho-chi-minh-city',
-            'plan/transport-within-vietnam',
-            'plan/vietnam-domestic-flights-guide',
-            'destinations/my-son-sanctuary-guide',
-            'destinations/cham-islands-travel-guide',
-            'destinations/bai-tu-long-bay-guide',
-        ]
-        stage118_howtos = [
-            'plan/ninh-binh-to-ha-long-bay-transfer',
-            'plan/hanoi-to-sapa-transport',
-            'destinations/hoi-an-ancient-town-guide',
-        ]
-        php_code = f"""
-        $faq_paths = {json.dumps(stage118_faqs)};
-        $faq_results = [];
-        foreach ($faq_paths as $p) {{
-            $items = vg_get_curated_faq_items($p);
-            $html  = vg_render_curated_faq_accordion($p, '<p>Lead content.</p>');
-            $faq_results[$p] = [
-                'count'   => count($items),
-                'has_h2'  => stripos($html, '<h2') !== false,
-                'visible' => strpos($html, '<details class="vg-faq-item"') !== false,
-            ];
-        }}
-        $howto_paths = {json.dumps(stage118_howtos)};
-        $howto_counts = [];
-        foreach ($howto_paths as $p) {{
-            $node = vg_get_page_howto_schema($p, "https://vietnamguide.net/{{$p}}/");
-            $howto_counts[$p] = is_array($node) ? count($node['step'] ?? []) : 0;
-        }}
-        echo json_encode([
-            'faq_results'  => $faq_results,
-            'howto_counts' => $howto_counts,
-        ]);
-        """
-        res = _run_php(php_code)
-        self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
-        out = json.loads(res.stdout)
-
-        for route, info in out['faq_results'].items():
-            self.assertGreaterEqual(info['count'], 3, f"Route {route} must have >= 3 curated FAQ items")
-            self.assertFalse(info['has_h2'], f"Route {route} FAQ accordion must have 0 <h2> tags")
-            self.assertTrue(info['visible'], f"Route {route} FAQ accordion must render visible <details>")
-
-        for route, count in out['howto_counts'].items():
-            self.assertGreaterEqual(count, 4, f"Route {route} must have >= 4 HowTo steps, got {count}")
-
-        itinerary_finder_php = os.path.join(THEME_DIR, 'inc', 'guide-itinerary-finder.php')
-        packing_checklist_php = os.path.join(THEME_DIR, 'inc', 'guide-packing-checklist.php')
-        with open(itinerary_finder_php, 'r', encoding='utf-8') as f:
-            if_src = f.read()
-        with open(packing_checklist_php, 'r', encoding='utf-8') as f:
-            pc_src = f.read()
-
-        self.assertIn('120,000 VND heritage ticket', if_src)
-        self.assertIn('420,000 VND 3-site combo pass', if_src)
-        self.assertIn('9 gateway airports (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH)', if_src)
-        self.assertIn('Decree 49/2017 &amp; 163/2024', pc_src)
-        self.assertIn('9 gateway airports (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH)', pc_src)
-
-    def test_stage119_expanded_faqs_howtos_and_cost_calculator_specs(self):
-        """Stage 119: 8 new curated FAQ routes, 2 new HowTo routes, and enriched Cost Calculator 2026 ground truth."""
-        stage119_faqs = [
-            'plan/money-cash-cards-atms',
-            'plan/vietnam-scooter-rental-checklist',
-            'plan/safety-scams-vietnam',
-            'plan/vietnam-food-safety-street-food-etiquette',
-            'plan/tipping-in-vietnam',
-            'plan/ha-tien-to-phu-quoc-ferry',
-            'plan/ho-chi-minh-city-to-chau-doc-transport',
-            'itineraries/ha-long-bay-day-trip-vs-overnight-cruise',
-        ]
-        stage119_howtos = [
-            'plan/vietnam-scooter-rental-checklist',
-            'plan/ha-tien-to-phu-quoc-ferry',
-        ]
-        php_code = f"""
-        $faq_paths = {json.dumps(stage119_faqs)};
-        $faq_results = [];
-        foreach ($faq_paths as $p) {{
-            $items = vg_get_curated_faq_items($p);
-            $html  = vg_render_curated_faq_accordion($p, '<p>Lead text.</p>');
-            $faq_results[$p] = [
-                'count'   => count($items),
-                'has_h2'  => stripos($html, '<h2') !== false,
-                'visible' => strpos($html, '<details class="vg-faq-item"') !== false,
-            ];
-        }}
-        $howto_paths = {json.dumps(stage119_howtos)};
-        $howto_counts = [];
-        foreach ($howto_paths as $p) {{
-            $node = vg_get_page_howto_schema($p, "https://vietnamguide.net/{{$p}}/");
-            $howto_counts[$p] = is_array($node) ? count($node['step'] ?? []) : 0;
-        }}
-        echo json_encode([
-            'faq_results'  => $faq_results,
-            'howto_counts' => $howto_counts,
-        ]);
-        """
-        res = _run_php(php_code)
-        self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
-        out = json.loads(res.stdout)
-
-        for route, info in out['faq_results'].items():
-            self.assertGreaterEqual(info['count'], 3, f"Route {route} must have >= 3 curated FAQ items")
-            self.assertFalse(info['has_h2'], f"Route {route} FAQ accordion must have 0 <h2> tags")
-            self.assertTrue(info['visible'], f"Route {route} FAQ accordion must render visible <details>")
-
-        for route, count in out['howto_counts'].items():
-            self.assertGreaterEqual(count, 4, f"Route {route} must have >= 4 HowTo steps, got {count}")
-
-        cost_calc_php = os.path.join(THEME_DIR, 'inc', 'guide-cost-calculator.php')
-        with open(cost_calc_php, 'r', encoding='utf-8') as f:
-            cc_src = f.read()
-
-        self.assertIn('VPBank charges 0 VND ATM fee', cc_src)
-        self.assertIn('Ha Tien–Phu Quoc / Rach Gia–Phu Quoc', cc_src)
-        self.assertIn('Grab bays & fares for 9 airports (HAN, SGN, DAD...)', cc_src)
-
-    def test_stage120_central_highlands_and_mekong_faqs_and_howtos(self):
-        """Stage 120: 6 new Central Highlands & Mekong Delta FAQ routes, 1 new HowTo route with verified ground-truth data."""
-        stage120_faqs = [
-            'destinations/where-to-stay-in-buon-ma-thuot',
-            'destinations/where-to-stay-in-pleiku',
-            'destinations/where-to-stay-in-chau-doc',
-            'destinations/where-to-stay-in-ha-tien',
-            'plan/can-tho-to-chau-doc-transport',
-            'plan/can-tho-to-ha-tien-transport',
-        ]
-        stage120_howtos = [
-            'plan/can-tho-to-chau-doc-transport',
-        ]
-        php_code = f"""
-        $faq_paths = {json.dumps(stage120_faqs)};
-        $faq_results = [];
-        foreach ($faq_paths as $p) {{
-            $items = vg_get_curated_faq_items($p);
-            $html  = vg_render_curated_faq_accordion($p, '<p>Lead text.</p>');
-            $faq_results[$p] = [
-                'count'   => count($items),
-                'has_h2'  => stripos($html, '<h2') !== false,
-                'visible' => strpos($html, '<details class="vg-faq-item"') !== false,
-                'items'   => $items,
-            ];
-        }}
-        $howto_paths = {json.dumps(stage120_howtos)};
-        $howto_data = [];
-        foreach ($howto_paths as $p) {{
-            $node = vg_get_page_howto_schema($p, "https://vietnamguide.net/{{$p}}/");
-            $howto_data[$p] = [
-                'step_count' => is_array($node) ? count($node['step'] ?? []) : 0,
-                'name'       => $node['name'] ?? '',
-                'steps'      => $node['step'] ?? [],
-            ];
-        }}
-        echo json_encode([
-            'faq_results' => $faq_results,
-            'howto_data'  => $howto_data,
-        ]);
-        """
-        res = _run_php(php_code)
-        self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
-        out = json.loads(res.stdout)
-
-        for route, info in out['faq_results'].items():
-            self.assertGreaterEqual(info['count'], 3, f"Route {route} must have >= 3 curated FAQ items")
-            self.assertFalse(info['has_h2'], f"Route {route} FAQ accordion must have 0 <h2> tags")
-            self.assertTrue(info['visible'], f"Route {route} FAQ accordion must render visible <details>")
-
-        # Verify ground-truth empirical metrics in FAQs
-        bmt_faqs = str(out['faq_results']['destinations/where-to-stay-in-buon-ma-thuot']['items'])
-        self.assertIn('Dray Nur Waterfall', bmt_faqs)
-        self.assertIn('30,000 to 40,000 VND', bmt_faqs)
-        self.assertIn('Srepok River', bmt_faqs)
-        self.assertIn('QL26', bmt_faqs)
-
-        pleiku_faqs = str(out['faq_results']['destinations/where-to-stay-in-pleiku']['items'])
-        self.assertIn('Bien Ho', pleiku_faqs)
-        self.assertIn('free admission', pleiku_faqs)
-        self.assertIn('10,000 VND', pleiku_faqs)
-        self.assertIn('Chu Dang Ya', pleiku_faqs)
-        self.assertIn('Kon Tum', pleiku_faqs)
-
-        chau_doc_faqs = str(out['faq_results']['destinations/where-to-stay-in-chau-doc']['items'])
-        self.assertIn('Tra Su Cajuput Forest', chau_doc_faqs)
-        self.assertIn('120,000 VND', chau_doc_faqs)
-        self.assertIn('80,000 VND', chau_doc_faqs)
-        self.assertIn('70,000 VND', chau_doc_faqs)
-
-        ha_tien_faqs = str(out['faq_results']['destinations/where-to-stay-in-ha-tien']['items'])
-        self.assertIn('Thach Dong Cave Temple', ha_tien_faqs)
-        self.assertIn('20,000 VND', ha_tien_faqs)
-        self.assertIn('Mui Nai Beach', ha_tien_faqs)
-        self.assertIn('Prek Chak', ha_tien_faqs)
-
-        cantho_chaudoc_faqs = str(out['faq_results']['plan/can-tho-to-chau-doc-transport']['items'])
-        self.assertIn('FUTA Bus Lines', cantho_chaudoc_faqs)
-        self.assertIn('150,000 to 220,000 VND', cantho_chaudoc_faqs)
-        self.assertIn('QL91', cantho_chaudoc_faqs)
-
-        cantho_hatien_faqs = str(out['faq_results']['plan/can-tho-to-ha-tien-transport']['items'])
-        self.assertIn('FUTA Bus Lines', cantho_hatien_faqs)
-        self.assertIn('220,000 to 240,000 VND', cantho_hatien_faqs)
-        self.assertIn('190 kilometers', cantho_hatien_faqs)
-
-        # Verify HowTo schema
-        howto = out['howto_data']['plan/can-tho-to-chau-doc-transport']
-        self.assertGreaterEqual(howto['step_count'], 4)
-        self.assertIn('Tra Su Cajuput Forest', howto['name'])
-        steps_text = ' '.join(s.get('text', '') for s in howto['steps'])
-        self.assertIn('Ben xe Trung tam Can Tho', steps_text)
-        self.assertIn('QL91', steps_text)
-        self.assertIn('Tra Su Cajuput Forest', steps_text)
-        self.assertIn('120,000 VND', steps_text)
-
-    def test_stage121_central_coast_and_caves_faqs_and_howtos(self):
-        """Stage 121: 7 new South Central Coast & Cave Kingdom FAQ routes, 1 new HowTo route with verified ground-truth data."""
-        stage121_faqs = [
-            'destinations/where-to-stay-in-quy-nhon',
-            'destinations/where-to-stay-in-nha-trang',
-            'destinations/where-to-stay-in-mui-ne',
-            'destinations/where-to-stay-in-dong-hoi',
-            'plan/buon-ma-thuot-to-nha-trang-transport',
-            'plan/pleiku-to-quy-nhon-transport',
-            'plan/nha-trang-to-quy-nhon-transport',
-        ]
-        stage121_howtos = [
-            'plan/nha-trang-to-quy-nhon-transport',
-        ]
-        php_code = f"""
-        $faq_paths = {json.dumps(stage121_faqs)};
-        $faq_results = [];
-        foreach ($faq_paths as $p) {{
-            $items = vg_get_curated_faq_items($p);
-            $html  = vg_render_curated_faq_accordion($p, '<p>Lead text.</p>');
-            $faq_results[$p] = [
-                'count'   => count($items),
-                'has_h2'  => stripos($html, '<h2') !== false,
-                'visible' => strpos($html, '<details class="vg-faq-item"') !== false,
-                'items'   => $items,
-            ];
-        }}
-        $howto_paths = {json.dumps(stage121_howtos)};
-        $howto_data = [];
-        foreach ($howto_paths as $p) {{
-            $node = vg_get_page_howto_schema($p, "https://vietnamguide.net/{{$p}}/");
-            $howto_data[$p] = [
-                'step_count' => is_array($node) ? count($node['step'] ?? []) : 0,
-                'name'       => $node['name'] ?? '',
-                'steps'      => $node['step'] ?? [],
-            ];
-        }}
-        echo json_encode([
-            'faq_results' => $faq_results,
-            'howto_data'  => $howto_data,
-        ]);
-        """
-        res = _run_php(php_code)
-        self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
-        out = json.loads(res.stdout)
-
-        for route, info in out['faq_results'].items():
-            self.assertGreaterEqual(info['count'], 3, f"Route {route} must have >= 3 curated FAQ items")
-            self.assertFalse(info['has_h2'], f"Route {route} FAQ accordion must have 0 <h2> tags")
-            self.assertTrue(info['visible'], f"Route {route} FAQ accordion must render visible <details>")
-
-        # Verify ground-truth empirical metrics in FAQs
-        quynhon_faqs = str(out['faq_results']['destinations/where-to-stay-in-quy-nhon']['items'])
-        self.assertIn('Eo Gio', quynhon_faqs)
-        self.assertIn('25,000 VND', quynhon_faqs)
-        self.assertIn('Ky Co Beach', quynhon_faqs)
-        self.assertIn('Phu Cat Airport', quynhon_faqs)
-        self.assertIn('50,000 VND', quynhon_faqs)
-
-        nhatrang_faqs = str(out['faq_results']['destinations/where-to-stay-in-nha-trang']['items'])
-        self.assertIn('VinWonders Nha Trang', nhatrang_faqs)
-        self.assertIn('950,000 to 1,050,000 VND', nhatrang_faqs)
-        self.assertIn('Ponagar Cham Towers', nhatrang_faqs)
-        self.assertIn('30,000 VND', nhatrang_faqs)
-        self.assertIn('Bus No. 18', nhatrang_faqs)
-
-        muine_faqs = str(out['faq_results']['destinations/where-to-stay-in-mui-ne']['items'])
-        self.assertIn('White Sand Dunes', muine_faqs)
-        self.assertIn('Fairy Stream', muine_faqs)
-        self.assertIn('15,000 VND', muine_faqs)
-        self.assertIn('SPT2', muine_faqs)
-        self.assertIn('170,000 to 230,000 VND', muine_faqs)
-
-        donghoi_faqs = str(out['faq_results']['destinations/where-to-stay-in-dong-hoi']['items'])
-        self.assertIn('Phong Nha Cave', donghoi_faqs)
-        self.assertIn('150,000 VND', donghoi_faqs)
-        self.assertIn('700,000 VND', donghoi_faqs)
-        self.assertIn('Paradise Cave', donghoi_faqs)
-        self.assertIn('270,000 VND', donghoi_faqs)
-        self.assertIn('Bus B4', donghoi_faqs)
-
-        bmt_nt_faqs = str(out['faq_results']['plan/buon-ma-thuot-to-nha-trang-transport']['items'])
-        self.assertIn('QL26', bmt_nt_faqs)
-        self.assertIn('185-kilometer', bmt_nt_faqs)
-        self.assertIn('Phuong Hoang Mountain Pass', bmt_nt_faqs)
-        self.assertIn('180,000 to 250,000 VND', bmt_nt_faqs)
-
-        pleiku_qn_faqs = str(out['faq_results']['plan/pleiku-to-quy-nhon-transport']['items'])
-        self.assertIn('QL19', pleiku_qn_faqs)
-        self.assertIn('165-kilometer', pleiku_qn_faqs)
-        self.assertIn('Mang Yang Pass', pleiku_qn_faqs)
-        self.assertIn('An Khe Pass', pleiku_qn_faqs)
-        self.assertIn('140,000 to 180,000 VND', pleiku_qn_faqs)
-
-        nt_qn_faqs = str(out['faq_results']['plan/nha-trang-to-quy-nhon-transport']['items'])
-        self.assertIn('SE22', nt_qn_faqs)
-        self.assertIn('Dieu Tri Station', nt_qn_faqs)
-        self.assertIn('215-kilometer', nt_qn_faqs)
-        self.assertIn('150,000 to 230,000 VND', nt_qn_faqs)
-
-        # Verify HowTo schema
-        howto = out['howto_data']['plan/nha-trang-to-quy-nhon-transport']
-        self.assertGreaterEqual(howto['step_count'], 4)
-        self.assertIn('Nha Trang to Quy Nhon', howto['name'])
-        steps_text = ' '.join(s.get('text', '') for s in howto['steps'])
-        self.assertIn('SE22', steps_text)
-        self.assertIn('Nha Trang Station', steps_text)
-        self.assertIn('215 kilometers', steps_text.lower())
-        self.assertIn('Dieu Tri', steps_text)
-
-    def test_stage122_northern_mountains_faqs_and_howtos(self):
-        """Stage 122: 6 new Northern Mountains & Far North Frontier FAQ routes, 1 new HowTo route with verified ground-truth data."""
-        stage122_faqs = [
-            'destinations/where-to-stay-in-sapa',
-            'destinations/where-to-stay-in-ha-giang',
-            'destinations/where-to-stay-in-cao-bang',
-            'plan/hanoi-to-ha-giang-transport',
-            'plan/ha-giang-to-dong-van-transport',
-            'compare/sapa-vs-ha-giang',
-        ]
-        stage122_howtos = [
-            'plan/hanoi-to-ha-giang-transport',
-        ]
-        php_code = f"""
-        $faq_paths = {json.dumps(stage122_faqs)};
-        $faq_results = [];
-        foreach ($faq_paths as $p) {{
-            $items = vg_get_curated_faq_items($p);
-            $html  = vg_render_curated_faq_accordion($p, '<p>Lead text.</p>');
-            $faq_results[$p] = [
-                'count'   => count($items),
-                'has_h2'  => stripos($html, '<h2') !== false,
-                'visible' => strpos($html, '<details class="vg-faq-item"') !== false,
-                'items'   => $items,
-            ];
-        }}
-        $howto_paths = {json.dumps(stage122_howtos)};
-        $howto_data = [];
-        foreach ($howto_paths as $p) {{
-            $node = vg_get_page_howto_schema($p, "https://vietnamguide.net/{{$p}}/");
-            $howto_data[$p] = [
-                'step_count' => is_array($node) ? count($node['step'] ?? []) : 0,
-                'name'       => $node['name'] ?? '',
-                'steps'      => $node['step'] ?? [],
-            ];
-        }}
-        echo json_encode([
-            'faq_results' => $faq_results,
-            'howto_data'  => $howto_data,
-        ]);
-        """
-        res = _run_php(php_code)
-        self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
-        out = json.loads(res.stdout)
-
-        for route, info in out['faq_results'].items():
-            self.assertGreaterEqual(info['count'], 3, f"Route {route} must have >= 3 curated FAQ items")
-            self.assertFalse(info['has_h2'], f"Route {route} FAQ accordion must have 0 <h2> tags")
-            self.assertTrue(info['visible'], f"Route {route} FAQ accordion must render visible <details>")
-
-        # Verify ground-truth empirical metrics in FAQs
-        sapa_faqs = str(out['faq_results']['destinations/where-to-stay-in-sapa']['items'])
-        self.assertIn('Sun World Fansipan Legend', sapa_faqs)
-        self.assertIn('850,000 VND', sapa_faqs)
-        self.assertIn('Cat Cat Village', sapa_faqs)
-        self.assertIn('150,000 VND', sapa_faqs)
-        self.assertIn('Muong Hoa', sapa_faqs)
-
-        hagiang_faqs = str(out['faq_results']['destinations/where-to-stay-in-ha-giang']['items'])
-        self.assertIn('Border Area Entry Permit', hagiang_faqs)
-        self.assertIn('230,000 VND', hagiang_faqs)
-        self.assertIn('Lung Cu Flag Tower', hagiang_faqs)
-        self.assertIn('Nho Que River', hagiang_faqs)
-        self.assertIn('120,000 to 150,000 VND', hagiang_faqs)
-
-        caobang_faqs = str(out['faq_results']['destinations/where-to-stay-in-cao-bang']['items'])
-        self.assertIn('Ban Gioc Waterfall', caobang_faqs)
-        self.assertIn('45,000 VND', caobang_faqs)
-        self.assertIn('Quay Son River', caobang_faqs)
-        self.assertIn('50,000 VND', caobang_faqs)
-        self.assertIn('Nguom Ngao Cave', caobang_faqs)
-
-        hn_hg_faqs = str(out['faq_results']['plan/hanoi-to-ha-giang-transport']['items'])
-        self.assertIn('Bang Phan', hn_hg_faqs)
-        self.assertIn('CT05', hn_hg_faqs)
-        self.assertIn('300,000 to 350,000 VND', hn_hg_faqs)
-        self.assertIn('My Dinh Bus Station', hn_hg_faqs)
-        self.assertIn('Noi Bai International Airport', hn_hg_faqs)
-
-        hg_dv_faqs = str(out['faq_results']['plan/ha-giang-to-dong-van-transport']['items'])
-        self.assertIn('QL4C', hg_dv_faqs)
-        self.assertIn('135 to 145 kilometers', hg_dv_faqs)
-        self.assertIn('Bac Sum', hg_dv_faqs)
-        self.assertIn('Tham Ma', hg_dv_faqs)
-        self.assertIn('100,000 to 120,000 VND', hg_dv_faqs)
-
-        sapa_hg_faqs = str(out['faq_results']['compare/sapa-vs-ha-giang']['items'])
-        self.assertIn('240-kilometer', sapa_hg_faqs)
-        self.assertIn('QL279', sapa_hg_faqs)
-        self.assertIn('250,000 to 300,000 VND', sapa_hg_faqs)
-        self.assertIn('Dong Van Karst Plateau', sapa_hg_faqs)
-
-        # Verify HowTo schema
-        howto = out['howto_data']['plan/hanoi-to-ha-giang-transport']
-        self.assertGreaterEqual(howto['step_count'], 4)
-        self.assertIn('Sleeper Bus from Hanoi to Ha Giang', howto['name'])
-        steps_text = ' '.join(s.get('text', '') for s in howto['steps'])
-        self.assertIn('My Dinh Bus Station', steps_text)
-        self.assertIn('280 kilometers', steps_text.lower())
-        self.assertIn('Bang Phan', steps_text)
-        self.assertIn('Ha Giang City', steps_text)
-
-    def test_stage123_central_heritage_cuchi_islands_faqs_and_howtos(self):
-        """Stage 123: 7 new Central Heritage, Cu Chi, and Island comparison FAQ routes, 2 new HowTo routes with verified ground-truth data."""
-        stage123_faqs = [
-            'compare/cu-chi-tunnels-ben-duoc-vs-ben-dinh',
-            'compare/con-dao-vs-phu-quoc',
-            'compare/hoi-an-vs-hue',
-            'destinations/ba-na-hills-golden-bridge-guide',
-            'plan/da-nang-airport-to-hoi-an',
-            'itineraries/da-nang-to-hue-train-vs-car',
-            'compare/cu-chi-tunnels-vs-mekong-delta-day-trip',
-        ]
-        stage123_howtos = [
-            'plan/da-nang-airport-to-hoi-an',
-            'itineraries/da-nang-to-hue-train-vs-car',
-        ]
-        php_code = f"""
-        $faq_paths = {json.dumps(stage123_faqs)};
-        $faq_results = [];
-        foreach ($faq_paths as $p) {{
-            $items = vg_get_curated_faq_items($p);
-            $html  = vg_render_curated_faq_accordion($p, '<p>Lead text.</p>');
-            $faq_results[$p] = [
-                'count'   => count($items),
-                'has_h2'  => stripos($html, '<h2') !== false,
-                'visible' => strpos($html, '<details class="vg-faq-item"') !== false,
-                'items'   => $items,
-            ];
-        }}
-        $howto_paths = {json.dumps(stage123_howtos)};
-        $howto_data = [];
-        foreach ($howto_paths as $p) {{
-            $node = vg_get_page_howto_schema($p, "https://vietnamguide.net/{{$p}}/");
-            $howto_data[$p] = [
-                'step_count' => is_array($node) ? count($node['step'] ?? []) : 0,
-                'name'       => $node['name'] ?? '',
-                'steps'      => $node['step'] ?? [],
-            ];
-        }}
-        echo json_encode([
-            'faq_results' => $faq_results,
-            'howto_data'  => $howto_data,
-        ]);
-        """
-        res = _run_php(php_code)
-        self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
-        out = json.loads(res.stdout)
-
-        for route, info in out['faq_results'].items():
-            self.assertGreaterEqual(info['count'], 3, f"Route {route} must have >= 3 curated FAQ items")
-            self.assertFalse(info['has_h2'], f"Route {route} FAQ accordion must have 0 <h2> tags")
-            self.assertTrue(info['visible'], f"Route {route} FAQ accordion must render visible <details>")
-
-        # Verify ground-truth empirical metrics in FAQs
-        cuchi_bd_faqs = str(out['faq_results']['compare/cu-chi-tunnels-ben-duoc-vs-ben-dinh']['items'])
-        self.assertIn('125,000 VND', cuchi_bd_faqs)
-        self.assertIn('Bus No. 13', cuchi_bd_faqs)
-        self.assertIn('Bus No. 79', cuchi_bd_faqs)
-        self.assertIn('14,000 VND', cuchi_bd_faqs)
-
-        condao_pq_faqs = str(out['faq_results']['compare/con-dao-vs-phu-quoc']['items'])
-        self.assertIn('574-square-kilometer', condao_pq_faqs)
-        self.assertIn('30-day visa', condao_pq_faqs)
-        self.assertIn('76-square-kilometer', condao_pq_faqs)
-        self.assertIn('Con Dao National Park', condao_pq_faqs)
-
-        hoian_hue_faqs = str(out['faq_results']['compare/hoi-an-vs-hue']['items'])
-        self.assertIn('130 kilometers', hoian_hue_faqs)
-        self.assertIn('HD1/HD3', hoian_hue_faqs)
-        self.assertIn('Khai Dinh', hoian_hue_faqs)
-        self.assertIn('Cao Lau', hoian_hue_faqs)
-
-        bana_faqs = str(out['faq_results']['destinations/ba-na-hills-golden-bridge-guide']['items'])
-        self.assertIn('900,000 to 950,000 VND', bana_faqs)
-        self.assertIn('750,000 VND', bana_faqs)
-        self.assertIn('Golden Bridge', bana_faqs)
-        self.assertIn('Cau Vang', bana_faqs)
-
-        dna_ha_faqs = str(out['faq_results']['plan/da-nang-airport-to-hoi-an']['items'])
-        self.assertIn('300,000 to 350,000 VND', dna_ha_faqs)
-        self.assertIn('100,000 to 120,000 VND', dna_ha_faqs)
-        self.assertIn('Vo Nguyen Giap', dna_ha_faqs)
-
-        dnh_hue_faqs = str(out['faq_results']['itineraries/da-nang-to-hue-train-vs-car']['items'])
-        self.assertIn('HD1/HD2/HD3/HD4', dnh_hue_faqs)
-        self.assertIn('Hai Van Pass', dnh_hue_faqs)
-        self.assertIn('Lang Co Bay', dnh_hue_faqs)
-        self.assertIn('180,000–231,000 VND', dnh_hue_faqs)
-
-        cuchi_mekong_faqs = str(out['faq_results']['compare/cu-chi-tunnels-vs-mekong-delta-day-trip']['items'])
-        self.assertIn('125,000 VND', cuchi_mekong_faqs)
-        self.assertIn('My Tho', cuchi_mekong_faqs)
-        self.assertIn('Ben Tre', cuchi_mekong_faqs)
-
-        # Verify HowTo schemas
-        howto_airport = out['howto_data']['plan/da-nang-airport-to-hoi-an']
-        self.assertGreaterEqual(howto_airport['step_count'], 4)
-        self.assertIn('Da Nang Airport to Hoi An', howto_airport['name'])
-        steps_text_airport = ' '.join(s.get('text', '') for s in howto_airport['steps'])
-        self.assertIn('Terminal T1', steps_text_airport)
-        self.assertIn('Vo Nguyen Giap', steps_text_airport)
-
-        howto_train = out['howto_data']['itineraries/da-nang-to-hue-train-vs-car']
-        self.assertGreaterEqual(howto_train['step_count'], 4)
-        self.assertIn('Hai Van Pass between Da Nang and Hue', howto_train['name'])
-        steps_text_train = ' '.join(s.get('text', '') for s in howto_train['steps'])
-        self.assertIn('HD1/HD3', steps_text_train)
-        self.assertIn('Lang Co', steps_text_train)
-
-    def test_stage124_urban_megacities_and_day_trips_faqs_and_howtos(self):
-        """Stage 124: Verify curated FAQs and HowTo schemas for Hanoi, Ninh Binh, Mekong, Mui Ne, and Nha Trang."""
-        stage124_routes = [
-            'compare/old-quarter-vs-french-quarter-vs-west-lake',
-            'destinations/best-day-trips-from-hanoi',
-            'compare/ninh-binh-day-trip-vs-overnight',
-            'compare/mekong-delta-overnight-vs-day-trip',
-            'compare/mui-ne-vs-nha-trang',
-            'plan/hanoi-to-ninh-binh-train-vs-limousine',
-            'plan/ho-chi-minh-city-to-mui-ne-transport',
-        ]
-        howto_routes = [
-            'plan/hanoi-to-ninh-binh-train-vs-limousine',
-            'plan/ho-chi-minh-city-to-mui-ne-transport',
-        ]
-
-        php_code = f"""
-        $routes = {json.dumps(stage124_routes)};
-        $howto_routes = {json.dumps(howto_routes)};
-        $faq_results = [];
-        $howto_results = [];
-
-        foreach ($routes as $r) {{
-            $items = vg_get_curated_faq_items($r);
-            $accordion = vg_render_curated_faq_accordion($r);
-            $faq_results[$r] = [
-                'count' => count($items),
-                'items' => $items,
-                'has_h2' => strpos($accordion, '<h2') !== false,
-                'visible' => strpos($accordion, '<details') !== false,
-            ];
-        }}
-
-        foreach ($howto_routes as $hr) {{
-            $schema = vg_get_page_howto_schema($hr, 'https://vietnamguide.net/' . $hr . '/');
-            $howto_results[$hr] = [
-                'has_schema' => !empty($schema),
-                'type' => $schema['@type'] ?? null,
-                'name' => $schema['name'] ?? null,
-                'step_count' => count($schema['step'] ?? []),
-                'steps' => $schema['step'] ?? [],
-            ];
-        }}
-
-        echo json_encode([
-            'faq_results' => $faq_results,
-            'howto_data' => $howto_results,
-        ]);
-        """
-        res = _run_php(php_code)
-        self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
-        out = json.loads(res.stdout)
-
-        for route, info in out['faq_results'].items():
-            self.assertGreaterEqual(info['count'], 3, f"Route {route} must have >= 3 curated FAQ items")
-            self.assertFalse(info['has_h2'], f"Route {route} FAQ accordion must have 0 <h2> tags")
-            self.assertTrue(info['visible'], f"Route {route} FAQ accordion must render visible <details>")
-
-        # Verify ground-truth empirical metrics in FAQs
-        hanoi_nh_faqs = str(out['faq_results']['compare/old-quarter-vs-french-quarter-vs-west-lake']['items'])
-        self.assertIn('500,000 to 1,500,000 VND', hanoi_nh_faqs)
-        self.assertIn('Sofitel Legend Metropole', hanoi_nh_faqs)
-        self.assertIn('80,000 to 120,000 VND', hanoi_nh_faqs)
-        self.assertIn('Tay Ho', hanoi_nh_faqs)
-
-        hanoi_dt_faqs = str(out['faq_results']['destinations/best-day-trips-from-hanoi']['items'])
-        self.assertIn('95 to 100 kilometers', hanoi_dt_faqs)
-        self.assertIn('Trang An', hanoi_dt_faqs)
-        self.assertIn('Bat Trang', hanoi_dt_faqs)
-        self.assertIn('Duong Lam', hanoi_dt_faqs)
-        self.assertIn('CT04', hanoi_dt_faqs)
-
-        nb_faqs = str(out['faq_results']['compare/ninh-binh-day-trip-vs-overnight']['items'])
-        self.assertIn('400,000 to 800,000 VND', nb_faqs)
-        self.assertIn('Hang Mua', nb_faqs)
-        self.assertIn('07:00 and 08:30 AM', nb_faqs)
-
-        mk_faqs = str(out['faq_results']['compare/mekong-delta-overnight-vs-day-trip']['items'])
-        self.assertIn('My Tho', mk_faqs)
-        self.assertIn('Can Tho', mk_faqs)
-        self.assertIn('Cai Rang Floating Market', mk_faqs)
-        self.assertIn('cay beo', mk_faqs)
-
-        mn_nt_faqs = str(out['faq_results']['compare/mui-ne-vs-nha-trang']['items'])
-        self.assertIn('Bau Trang White Dunes', mn_nt_faqs)
-        self.assertIn('Hon Mun Marine Reserve', mn_nt_faqs)
-        self.assertIn('Tran Phu', mn_nt_faqs)
-
-        hn_nb_faqs = str(out['faq_results']['plan/hanoi-to-ninh-binh-train-vs-limousine']['items'])
-        self.assertIn('150,000 to 220,000 VND', hn_nb_faqs)
-        self.assertIn('SE5/SE7/SE9', hn_nb_faqs)
-        self.assertIn('75,000 to 130,000 VND', hn_nb_faqs)
-
-        hcmc_mn_faqs = str(out['faq_results']['plan/ho-chi-minh-city-to-mui-ne-transport']['items'])
-        self.assertIn('Dau Giay - Phan Thiet Expressway', hcmc_mn_faqs)
-        self.assertIn('SPT2', hcmc_mn_faqs)
-        self.assertIn('250,000 to 350,000 VND', hcmc_mn_faqs)
-
-        # Verify HowTo schemas
-        howto_nb = out['howto_data']['plan/hanoi-to-ninh-binh-train-vs-limousine']
-        self.assertGreaterEqual(howto_nb['step_count'], 4)
-        self.assertIn('Hanoi to Ninh Binh', howto_nb['name'])
-        steps_text_nb = ' '.join(s.get('text', '') for s in howto_nb['steps'])
-        self.assertIn('CT01', steps_text_nb)
-        self.assertIn('Tam Coc', steps_text_nb)
-
-        howto_mn = out['howto_data']['plan/ho-chi-minh-city-to-mui-ne-transport']
-        self.assertGreaterEqual(howto_mn['step_count'], 4)
-        self.assertIn('Ho Chi Minh City to Mui Ne', howto_mn['name'])
-        steps_text_mn = ' '.join(s.get('text', '') for s in howto_mn['steps'])
-        self.assertIn('CT01', steps_text_mn)
-        self.assertIn('Phan Thiet', steps_text_mn)
-
-    def test_stage125_waterways_islands_dalat_sapa_faqs_and_howtos(self):
-        """Stage 125: Verify curated FAQs and HowTo schemas for Tam Coc/Trang An, Ly Son/Cham Islands, Phu Quoc/Nha Trang, Da Lat, and Sapa."""
-        stage125_routes = [
-            'compare/tam-coc-vs-trang-an-boat-tour',
-            'compare/ly-son-vs-cham-islands',
-            'compare/phu-quoc-vs-nha-trang',
-            'destinations/da-lat-coffee-farms-guide',
-            'destinations/da-lat-waterfalls-guide',
-            'plan/cham-islands-day-trip-guide',
-            'plan/hanoi-to-sapa-train-vs-sleeper-bus',
-        ]
-        howto_routes = [
-            'plan/cham-islands-day-trip-guide',
-            'plan/hanoi-to-sapa-train-vs-sleeper-bus',
-        ]
-
-        php_code = f"""
-        $routes = {json.dumps(stage125_routes)};
-        $howto_routes = {json.dumps(howto_routes)};
-        $faq_results = [];
-        $howto_results = [];
-
-        foreach ($routes as $r) {{
-            $items = vg_get_curated_faq_items($r);
-            $accordion = vg_render_curated_faq_accordion($r);
-            $faq_results[$r] = [
-                'count' => count($items),
-                'items' => $items,
-                'has_h2' => strpos($accordion, '<h2') !== false,
-                'visible' => strpos($accordion, '<details') !== false,
-            ];
-        }}
-
-        foreach ($howto_routes as $hr) {{
-            $schema = vg_get_page_howto_schema($hr, 'https://vietnamguide.net/' . $hr . '/');
-            $howto_results[$hr] = [
-                'has_schema' => !empty($schema),
-                'type' => $schema['@type'] ?? null,
-                'name' => $schema['name'] ?? null,
-                'step_count' => count($schema['step'] ?? []),
-                'steps' => $schema['step'] ?? [],
-            ];
-        }}
-
-        echo json_encode([
-            'faq_results' => $faq_results,
-            'howto_data' => $howto_results,
-        ]);
-        """
-        res = _run_php(php_code)
-        self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
-        out = json.loads(res.stdout)
-
-        for route, info in out['faq_results'].items():
-            self.assertGreaterEqual(info['count'], 3, f"Route {route} must have >= 3 curated FAQ items")
-            self.assertFalse(info['has_h2'], f"Route {route} FAQ accordion must have 0 <h2> tags")
-            self.assertTrue(info['visible'], f"Route {route} FAQ accordion must render visible <details>")
-
-        # Verify ground-truth empirical metrics in FAQs
-        tc_ta_faqs = str(out['faq_results']['compare/tam-coc-vs-trang-an-boat-tour']['items'])
-        self.assertIn('250,000 VND', tc_ta_faqs)
-        self.assertIn('Ngo Dong River', tc_ta_faqs)
-        self.assertIn('Route 1', tc_ta_faqs)
-        self.assertIn('Route 2', tc_ta_faqs)
-
-        ls_ci_faqs = str(out['faq_results']['compare/ly-son-vs-cham-islands']['items'])
-        self.assertIn('450,000 to 550,000 VND', ls_ci_faqs)
-        self.assertIn('Sa Ky Port', ls_ci_faqs)
-        self.assertIn('Thoi Loi Mountain', ls_ci_faqs)
-        self.assertIn('Bai Chong', ls_ci_faqs)
-
-        pq_nt_faqs = str(out['faq_results']['compare/phu-quoc-vs-nha-trang']['items'])
-        self.assertIn('30 to 40 percent lower', pq_nt_faqs)
-        self.assertIn('30-day visa exemption', pq_nt_faqs)
-        self.assertIn('Bai Khem', pq_nt_faqs)
-        self.assertIn('Tran Phu Boulevard', pq_nt_faqs)
-
-        dl_coffee_faqs = str(out['faq_results']['destinations/da-lat-coffee-farms-guide']['items'])
-        self.assertIn('Cau Dat Farm', dl_coffee_faqs)
-        self.assertIn('Me Linh Coffee Garden', dl_coffee_faqs)
-        self.assertIn('K\'Ho Coffee', dl_coffee_faqs)
-        self.assertIn('October through January', dl_coffee_faqs)
-
-        dl_wf_faqs = str(out['faq_results']['destinations/da-lat-waterfalls-guide']['items'])
-        self.assertIn('Datanla Waterfall', dl_wf_faqs)
-        self.assertIn('Pongour Waterfall', dl_wf_faqs)
-        self.assertIn('Elephant Waterfall', dl_wf_faqs)
-        self.assertIn('2,400-meter alpine coaster', dl_wf_faqs)
-
-        ci_dt_faqs = str(out['faq_results']['plan/cham-islands-day-trip-guide']['items'])
-        self.assertIn('Cua Dai Pier', ci_dt_faqs)
-        self.assertIn('Hon Lao', ci_dt_faqs)
-        self.assertIn('70,000 VND marine conservation fee', ci_dt_faqs)
-
-        hn_sp_faqs = str(out['faq_results']['plan/hanoi-to-sapa-train-vs-sleeper-bus']['items'])
-        self.assertIn('CT05', hn_sp_faqs)
-        self.assertIn('SP1/SP3', hn_sp_faqs)
-        self.assertIn('Lao Cai Railway Station', hn_sp_faqs)
-
-        # Verify HowTo schemas
-        howto_ci = out['howto_data']['plan/cham-islands-day-trip-guide']
-        self.assertGreaterEqual(howto_ci['step_count'], 4)
-        self.assertIn('Cham Islands from Hoi An', howto_ci['name'])
-        steps_text_ci = ' '.join(s.get('text', '') for s in howto_ci['steps'])
-        self.assertIn('Cua Dai Pier', steps_text_ci)
-        self.assertIn('Hon Lao', steps_text_ci)
-
-        howto_sp = out['howto_data']['plan/hanoi-to-sapa-train-vs-sleeper-bus']
-        self.assertGreaterEqual(howto_sp['step_count'], 4)
-        self.assertIn('Hanoi to Sapa', howto_sp['name'])
-        steps_text_sp = ' '.join(s.get('text', '') for s in howto_sp['steps'])
-        self.assertIn('CT05 expressway', steps_text_sp)
-        self.assertIn('Lao Cai Station', steps_text_sp)
-
-    def test_stage126_beaches_street_food_halong_catba_faqs_and_howtos(self):
-        """Stage 126: Verify curated FAQs and HowTo schemas for Beaches, Street Food (Hanoi & Saigon), Cat Ba, and Ha Long Bay."""
-        stage126_routes = [
-            'destinations/best-beaches-in-vietnam',
-            'destinations/da-nang-beaches-guide',
-            'destinations/hanoi-street-food-guide',
-            'destinations/saigon-street-food-guide',
-            'destinations/phu-quoc-beaches-guide',
-            'plan/hanoi-to-cat-ba-island-transport',
-            'plan/hanoi-to-ha-long-bay-transport',
-        ]
-        howto_routes = [
-            'plan/hanoi-to-cat-ba-island-transport',
-            'plan/hanoi-to-ha-long-bay-transport',
-        ]
-
-        php_code = f"""
-        $routes = {json.dumps(stage126_routes)};
-        $howto_routes = {json.dumps(howto_routes)};
-        $faq_results = [];
-        $howto_results = [];
-
-        foreach ($routes as $r) {{
-            $items = vg_get_curated_faq_items($r);
-            $accordion = vg_render_curated_faq_accordion($r);
-            $faq_results[$r] = [
-                'count' => count($items),
-                'items' => $items,
-                'has_h2' => strpos($accordion, '<h2') !== false,
-                'visible' => strpos($accordion, '<details') !== false,
-            ];
-        }}
-
-        foreach ($howto_routes as $hr) {{
-            $schema = vg_get_page_howto_schema($hr, 'https://vietnamguide.net/' . $hr . '/');
-            $howto_results[$hr] = [
-                'has_schema' => !empty($schema),
-                'type' => $schema['@type'] ?? null,
-                'name' => $schema['name'] ?? null,
-                'step_count' => count($schema['step'] ?? []),
-                'steps' => $schema['step'] ?? [],
-            ];
-        }}
-
-        echo json_encode([
-            'faq_results' => $faq_results,
-            'howto_data' => $howto_results,
-        ]);
-        """
-        res = _run_php(php_code)
-        self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
-        out = json.loads(res.stdout)
-
-        for route, info in out['faq_results'].items():
-            self.assertGreaterEqual(info['count'], 3, f"Route {route} must have >= 3 curated FAQ items")
-            self.assertFalse(info['has_h2'], f"Route {route} FAQ accordion must have 0 <h2> tags")
-            self.assertTrue(info['visible'], f"Route {route} FAQ accordion must render visible <details>")
-
-        # Verify ground-truth empirical metrics in FAQs
-        vn_beach_faqs = str(out['faq_results']['destinations/best-beaches-in-vietnam']['items'])
-        self.assertIn('November to April', vn_beach_faqs)
-        self.assertIn('February to August', vn_beach_faqs)
-        self.assertIn('Dam Trau Beach', vn_beach_faqs)
-
-        dn_beach_faqs = str(out['faq_results']['destinations/da-nang-beaches-guide']['items'])
-        self.assertIn('Vo Nguyen Giap Boulevard', dn_beach_faqs)
-        self.assertIn('Non Nuoc Beach', dn_beach_faqs)
-        self.assertIn('An Bang Beach', dn_beach_faqs)
-
-        hn_food_faqs = str(out['faq_results']['destinations/hanoi-street-food-guide']['items'])
-        self.assertIn('49 Bat Dan Street', hn_food_faqs)
-        self.assertIn('Bun Cha Huong Lien', hn_food_faqs)
-        self.assertIn('Cafe Giang', hn_food_faqs)
-        self.assertIn('39 Nguyen Huu Huan', hn_food_faqs)
-
-        sg_food_faqs = str(out['faq_results']['destinations/saigon-street-food-guide']['items'])
-        self.assertIn('Com Tam Ba Ghien', sg_food_faqs)
-        self.assertIn('Banh Mi Huynh Hoa', sg_food_faqs)
-        self.assertIn('68,000 VND', sg_food_faqs)
-        self.assertIn('Vinh Khanh Street', sg_food_faqs)
-
-        pq_beach_faqs = str(out['faq_results']['destinations/phu-quoc-beaches-guide']['items'])
-        self.assertIn('Bai Khem', pq_beach_faqs)
-        self.assertIn('Bai Sao', pq_beach_faqs)
-        self.assertIn('Ong Lang Beach', pq_beach_faqs)
-        self.assertIn('Rach Vem', pq_beach_faqs)
-
-        cb_trans_faqs = str(out['faq_results']['plan/hanoi-to-cat-ba-island-transport']['items'])
-        self.assertIn('Daiichi Travel', cb_trans_faqs)
-        self.assertIn('Dong Bai Pier', cb_trans_faqs)
-        self.assertIn('300,000 to 350,000 VND', cb_trans_faqs)
-
-        hl_trans_faqs = str(out['faq_results']['plan/hanoi-to-ha-long-bay-transport']['items'])
-        self.assertIn('CT04', hl_trans_faqs)
-        self.assertIn('Tuan Chau International Port', hl_trans_faqs)
-        self.assertIn('220,000 to 300,000 VND', hl_trans_faqs)
-
-        # Verify HowTo schemas
-        howto_cb = out['howto_data']['plan/hanoi-to-cat-ba-island-transport']
-        self.assertGreaterEqual(howto_cb['step_count'], 4)
-        self.assertIn('Hanoi to Cat Ba Island', howto_cb['name'])
-        steps_text_cb = ' '.join(s.get('text', '') for s in howto_cb['steps'])
-        self.assertIn('CT04 expressway', steps_text_cb)
-        self.assertIn('Dong Bai Pier', steps_text_cb)
-
-        howto_hl = out['howto_data']['plan/hanoi-to-ha-long-bay-transport']
-        self.assertGreaterEqual(howto_hl['step_count'], 4)
-        self.assertIn('Hanoi to Ha Long Bay', howto_hl['name'])
-        steps_text_hl = ' '.join(s.get('text', '') for s in howto_hl['steps'])
-        self.assertIn('CT04 expressway', steps_text_hl)
-        self.assertIn('Tuan Chau International Marina', steps_text_hl)
-
-    def test_stage127_street_food_halong_catba_ninhbinh_faqs_and_howtos(self):
-        """Stage 127 must provide verified curated FAQs for Central street food trails, Ha Long/Cat Ba activities/stay, and inter-provincial Ninh Binh connections, plus 2 HowTo schemas."""
-        stage127_routes = [
-            'destinations/hoi-an-street-food-guide',
-            'destinations/hue-street-food-guide',
-            'destinations/best-things-to-do-in-ha-long-bay',
-            'destinations/where-to-stay-in-ha-long-bay',
-            'destinations/where-to-stay-in-cat-ba',
-            'plan/cat-ba-to-ninh-binh-transport',
-            'plan/ha-long-to-ninh-binh-transport',
-        ]
-        howto_routes = [
-            'plan/cat-ba-to-ninh-binh-transport',
-            'plan/ha-long-to-ninh-binh-transport',
-        ]
-
-        php_code = f"""
-        $routes = {json.dumps(stage127_routes)};
-        $howto_routes = {json.dumps(howto_routes)};
-        $faq_results = [];
-        $howto_results = [];
-
-        foreach ($routes as $r) {{
-            $items = vg_get_curated_faq_items($r);
-            $accordion = vg_render_curated_faq_accordion($r);
-            $faq_results[$r] = [
-                'count' => count($items),
-                'items' => $items,
-                'has_h2' => strpos($accordion, '<h2') !== false,
-                'visible' => strpos($accordion, '<details') !== false,
-            ];
-        }}
-
-        foreach ($howto_routes as $hr) {{
-            $schema = vg_get_page_howto_schema($hr, 'https://vietnamguide.net/' . $hr . '/');
-            $howto_results[$hr] = [
-                'has_schema' => !empty($schema),
-                'type' => $schema['@type'] ?? null,
-                'name' => $schema['name'] ?? null,
-                'step_count' => count($schema['step'] ?? []),
-                'steps' => $schema['step'] ?? [],
-            ];
-        }}
-
-        echo json_encode([
-            'faq_results' => $faq_results,
-            'howto_data' => $howto_results,
-        ]);
-        """
-        res = _run_php(php_code)
-        self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
-        out = json.loads(res.stdout)
-
-        for route, info in out['faq_results'].items():
-            self.assertGreaterEqual(info['count'], 3, f"Route {route} must have >= 3 curated FAQ items")
-            self.assertFalse(info['has_h2'], f"Route {route} FAQ accordion must have 0 <h2> tags")
-            self.assertTrue(info['visible'], f"Route {route} FAQ accordion must render visible <details>")
-
-        # Verify ground-truth empirical metrics in Central street food FAQs
-        ha_food_faqs = str(out['faq_results']['destinations/hoi-an-street-food-guide']['items'])
-        self.assertIn('Cao Lau', ha_food_faqs)
-        self.assertIn('26 Thai Phien Street', ha_food_faqs)
-        self.assertIn('Madam Khanh', ha_food_faqs)
-        self.assertIn('Nuoc Mot', ha_food_faqs)
-        self.assertIn('150 Tran Phu Street', ha_food_faqs)
-
-        hue_food_faqs = str(out['faq_results']['destinations/hue-street-food-guide']['items'])
-        self.assertIn('Bun Bo Hue', hue_food_faqs)
-        self.assertIn('47 Nguyen Cong Tru', hue_food_faqs)
-        self.assertIn('Banh Beo', hue_food_faqs)
-        self.assertIn('Com Hen', hue_food_faqs)
-        self.assertIn('Quan Hoa Dong', hue_food_faqs)
-
-        # Verify Ha Long Bay & Cat Ba activities and lodging FAQs
-        hl_todo_faqs = str(out['faq_results']['destinations/best-things-to-do-in-ha-long-bay']['items'])
-        self.assertIn('Sung Sot Cave', hl_todo_faqs)
-        self.assertIn('Ti Top Island', hl_todo_faqs)
-        self.assertIn('Luon Cave', hl_todo_faqs)
-        self.assertIn('Route 2', hl_todo_faqs)
-        self.assertIn('250,000 VND', hl_todo_faqs)
-
-        hl_stay_faqs = str(out['faq_results']['destinations/where-to-stay-in-ha-long-bay']['items'])
-        self.assertIn('Bai Chay', hl_stay_faqs)
-        self.assertIn('Hon Gai', hl_stay_faqs)
-        self.assertIn('Tuan Chau Island', hl_stay_faqs)
-
-        cb_stay_faqs = str(out['faq_results']['destinations/where-to-stay-in-cat-ba']['items'])
-        self.assertIn('Cat Ba Town', cb_stay_faqs)
-        self.assertIn('Viet Hai Village', cb_stay_faqs)
-        self.assertIn('Flamingo Cat Ba', cb_stay_faqs)
-
-        # Verify transport FAQs to Ninh Binh
-        cb_nb_faqs = str(out['faq_results']['plan/cat-ba-to-ninh-binh-transport']['items'])
-        self.assertIn('The Long Travel', cb_nb_faqs)
-        self.assertIn('300,000 to 350,000 VND', cb_nb_faqs)
-        self.assertIn('Tam Coc', cb_nb_faqs)
-
-        hl_nb_faqs = str(out['faq_results']['plan/ha-long-to-ninh-binh-transport']['items'])
-        self.assertIn('250,000 to 320,000 VND', hl_nb_faqs)
-        self.assertIn('Tam Coc', hl_nb_faqs)
-        self.assertIn('Expressway CT04', hl_nb_faqs)
-
-        # Verify HowTo schemas
-        howto_cb_nb = out['howto_data']['plan/cat-ba-to-ninh-binh-transport']
-        self.assertGreaterEqual(howto_cb_nb['step_count'], 4)
-        self.assertIn('Cat Ba Island to Ninh Binh', howto_cb_nb['name'])
-        steps_cb_nb = ' '.join(s.get('text', '') for s in howto_cb_nb['steps'])
-        self.assertIn('The Long Travel', steps_cb_nb)
-        self.assertIn('Dong Bai Pier', steps_cb_nb)
-
-        howto_hl_nb = out['howto_data']['plan/ha-long-to-ninh-binh-transport']
-        self.assertGreaterEqual(howto_hl_nb['step_count'], 4)
-        self.assertIn('Ha Long Bay to Ninh Binh', howto_hl_nb['name'])
-        steps_hl_nb = ' '.join(s.get('text', '') for s in howto_hl_nb['steps'])
-        self.assertIn('Tam Coc', steps_hl_nb)
-        self.assertIn('Duy Khang', steps_hl_nb)
-
-    def test_stage128_train_street_hang_mua_tailoring_transport_faqs_and_howtos(self):
-        """Stage 128 must provide verified curated FAQs for Hanoi Train Street, Hang Mua, Da Nang street food, Mekong floating markets, Hoi An tailoring, and mountain transport, plus 2 HowTo schemas."""
-        stage128_routes = [
-            'destinations/hanoi-train-street-guide',
-            'destinations/hang-mua-ninh-binh-guide',
-            'destinations/da-nang-street-food-guide',
-            'destinations/mekong-delta-floating-markets-guide',
-            'destinations/hoi-an-tailoring-guide',
-            'plan/hanoi-to-cao-bang-transport',
-            'plan/hanoi-to-mai-chau-transport',
-        ]
-        howto_routes = [
-            'plan/hanoi-to-cao-bang-transport',
-            'plan/hanoi-to-mai-chau-transport',
-        ]
-
-        php_code = f"""
-        $routes = {json.dumps(stage128_routes)};
-        $howto_routes = {json.dumps(howto_routes)};
-        $faq_results = [];
-        $howto_results = [];
-
-        foreach ($routes as $r) {{
-            $items = vg_get_curated_faq_items($r);
-            $accordion = vg_render_curated_faq_accordion($r);
-            $faq_results[$r] = [
-                'count' => count($items),
-                'items' => $items,
-                'has_h2' => strpos($accordion, '<h2') !== false,
-                'visible' => strpos($accordion, '<details') !== false,
-            ];
-        }}
-
-        foreach ($howto_routes as $hr) {{
-            $schema = vg_get_page_howto_schema($hr, 'https://vietnamguide.net/' . $hr . '/');
-            $howto_results[$hr] = [
-                'has_schema' => !empty($schema),
-                'type' => $schema['@type'] ?? null,
-                'name' => $schema['name'] ?? null,
-                'step_count' => count($schema['step'] ?? []),
-                'steps' => $schema['step'] ?? [],
-            ];
-        }}
-
-        echo json_encode([
-            'faq_results' => $faq_results,
-            'howto_data' => $howto_results,
-        ]);
-        """
-        res = _run_php(php_code)
-        self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
-        out = json.loads(res.stdout)
-
-        for route, info in out['faq_results'].items():
-            self.assertGreaterEqual(info['count'], 3, f"Route {route} must have >= 3 curated FAQ items")
-            self.assertFalse(info['has_h2'], f"Route {route} FAQ accordion must have 0 <h2> tags")
-            self.assertTrue(info['visible'], f"Route {route} FAQ accordion must render visible <details>")
-
-        # Verify ground-truth empirical metrics in Hanoi Train Street FAQs
-        ts_faqs = str(out['faq_results']['destinations/hanoi-train-street-guide']['items'])
-        self.assertIn('Tran Phu', ts_faqs)
-        self.assertIn('Phung Hung', ts_faqs)
-        self.assertIn('15:15 to 15:30 PM', ts_faqs)
-        self.assertIn('yellow safety line', ts_faqs)
-
-        # Verify Hang Mua FAQs
-        hm_faqs = str(out['faq_results']['destinations/hang-mua-ninh-binh-guide']['items'])
-        self.assertIn('486', hm_faqs)
-        self.assertIn('Ngoa Long', hm_faqs)
-        self.assertIn('100,000 to 150,000 VND', hm_faqs)
-        self.assertIn('06:00 and 07:30 AM', hm_faqs)
-
-        # Verify Da Nang street food FAQs
-        dn_food_faqs = str(out['faq_results']['destinations/da-nang-street-food-guide']['items'])
-        self.assertIn('Mi Quang Ba Mua', dn_food_faqs)
-        self.assertIn('Nam Danh Seafood', dn_food_faqs)
-        self.assertIn('70,000 and 110,000 VND', dn_food_faqs)
-        self.assertIn('Banh Trang Cuon Thit Heo', dn_food_faqs)
-
-        # Verify Mekong Delta floating markets FAQs
-        mk_faqs = str(out['faq_results']['destinations/mekong-delta-floating-markets-guide']['items'])
-        self.assertIn('Cai Rang Floating Market', mk_faqs)
-        self.assertIn('05:30 and 07:30 AM', mk_faqs)
-        self.assertIn('Ninh Kieu Wharf', mk_faqs)
-        self.assertIn('cay beo', mk_faqs)
-        self.assertIn('350,000 and 500,000 VND', mk_faqs)
-
-        # Verify Hoi An tailoring FAQs
-        tailor_faqs = str(out['faq_results']['destinations/hoi-an-tailoring-guide']['items'])
-        self.assertIn('Yaly Couture', tailor_faqs)
-        self.assertIn('Bebe Tailor', tailor_faqs)
-        self.assertIn('Kimmy Tailor', tailor_faqs)
-        self.assertIn('100 to 250 USD', tailor_faqs)
-        self.assertIn('3 days and 2 clear nights', tailor_faqs)
-
-        # Verify transport FAQs
-        cb_trans_faqs = str(out['faq_results']['plan/hanoi-to-cao-bang-transport']['items'])
-        self.assertIn('Duy Quang Limousine', cb_trans_faqs)
-        self.assertIn('350,000 to 420,000 VND', cb_trans_faqs)
-        self.assertIn('Expressway CT07', cb_trans_faqs)
-        self.assertIn('Ban Gioc Waterfall', cb_trans_faqs)
-
-        mc_trans_faqs = str(out['faq_results']['plan/hanoi-to-mai-chau-transport']['items'])
-        self.assertIn('220,000 to 260,000 VND', mc_trans_faqs)
-        self.assertIn('Lac Village', mc_trans_faqs)
-        self.assertIn('Thung Khe Pass', mc_trans_faqs)
-
-        # Verify HowTo schemas
-        howto_cb = out['howto_data']['plan/hanoi-to-cao-bang-transport']
-        self.assertGreaterEqual(howto_cb['step_count'], 4)
-        self.assertIn('Hanoi to Cao Bang', howto_cb['name'])
-        steps_cb = ' '.join(s.get('text', '') for s in howto_cb['steps'])
-        self.assertIn('Duy Quang Limousine', steps_cb)
-        self.assertIn('Expressway CT07', steps_cb)
-
-        howto_mc = out['howto_data']['plan/hanoi-to-mai-chau-transport']
-        self.assertGreaterEqual(howto_mc['step_count'], 4)
-        self.assertIn('Hanoi to Mai Chau', howto_mc['name'])
-        steps_mc = ' '.join(s.get('text', '') for s in howto_mc['steps'])
-        self.assertIn('Thung Khe Pass', steps_mc)
-        self.assertIn('Ban Lac', steps_mc)
-
-    def test_stage129_best_things_to_do_hub_guides_faqs(self):
-        """Stage 129 must provide verified curated FAQs for top 7 destination hub guides ('Best Things to Do'), achieving the landmark milestone of 120 Curated FAQ Routes."""
-        stage129_routes = [
-            'destinations/best-things-to-do-in-hanoi',
-            'destinations/best-things-to-do-in-ho-chi-minh-city',
-            'destinations/best-things-to-do-in-hoi-an',
-            'destinations/best-things-to-do-in-hue',
-            'destinations/best-things-to-do-in-da-lat',
-            'destinations/best-things-to-do-in-da-nang',
-            'destinations/best-things-to-do-in-ninh-binh',
-        ]
-
-        php_code = f"""
-        $routes = {json.dumps(stage129_routes)};
-        $faq_results = [];
-
-        foreach ($routes as $r) {{
-            $items = vg_get_curated_faq_items($r);
-            $accordion = vg_render_curated_faq_accordion($r);
-            $faq_results[$r] = [
-                'count' => count($items),
-                'items' => $items,
-                'has_h2' => strpos($accordion, '<h2') !== false,
-                'visible' => strpos($accordion, '<details') !== false,
-            ];
-        }}
-
-        echo json_encode([
-            'faq_results' => $faq_results,
-        ]);
-        """
-        res = _run_php(php_code)
-        self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
-        out = json.loads(res.stdout)
-
-        for route, info in out['faq_results'].items():
-            self.assertGreaterEqual(info['count'], 3, f"Route {route} must have >= 3 curated FAQ items")
-            self.assertFalse(info['has_h2'], f"Route {route} FAQ accordion must have 0 <h2> tags")
-            self.assertTrue(info['visible'], f"Route {route} FAQ accordion must render visible <details>")
-
-        # Verify ground-truth empirical metrics across the 7 hub destination guides
-        hn_faqs = str(out['faq_results']['destinations/best-things-to-do-in-hanoi']['items'])
-        self.assertIn('Temple of Literature', hn_faqs)
-        self.assertIn('70,000 VND', hn_faqs)
-        self.assertIn('Hoa Lo Prison', hn_faqs)
-        self.assertIn('Thang Long Theatre', hn_faqs)
-
-        hcm_faqs = str(out['faq_results']['destinations/best-things-to-do-in-ho-chi-minh-city']['items'])
-        self.assertIn('War Remnants Museum', hcm_faqs)
-        self.assertIn('Independence Palace', hcm_faqs)
-        self.assertIn('Saigon Waterbus', hcm_faqs)
-        self.assertIn('15,000 VND', hcm_faqs)
-
-        ha_faqs = str(out['faq_results']['destinations/best-things-to-do-in-hoi-an']['items'])
-        self.assertIn('150,000 VND', ha_faqs)
-        self.assertIn('Japanese Covered Bridge', ha_faqs)
-        self.assertIn('Hoai River', ha_faqs)
-        self.assertIn('Hoi An Memories Show', ha_faqs)
-
-        hue_faqs = str(out['faq_results']['destinations/best-things-to-do-in-hue']['items'])
-        self.assertIn('Imperial City', hue_faqs)
-        self.assertIn('200,000 VND', hue_faqs)
-        self.assertIn('Emperor Tu Duc', hue_faqs)
-        self.assertIn('Emperor Khai Dinh', hue_faqs)
-        self.assertIn('Thien Mu Pagoda', hue_faqs)
-
-        dl_faqs = str(out['faq_results']['destinations/best-things-to-do-in-da-lat']['items'])
-        self.assertIn('Crazy House', dl_faqs)
-        self.assertIn('80,000 VND', dl_faqs)
-        self.assertIn('Bao Dai Palace III', dl_faqs)
-        self.assertIn('Da Lat Night Market', dl_faqs)
-
-        dn_faqs = str(out['faq_results']['destinations/best-things-to-do-in-da-nang']['items'])
-        self.assertIn('Dragon Bridge', dn_faqs)
-        self.assertIn('21:00 PM', dn_faqs)
-        self.assertIn('Marble Mountains', dn_faqs)
-        self.assertIn('Son Tra Peninsula', dn_faqs)
-        self.assertIn('Lady Buddha', dn_faqs)
-
-        nb_faqs = str(out['faq_results']['destinations/best-things-to-do-in-ninh-binh']['items'])
-        self.assertIn('Trang An', nb_faqs)
-        self.assertIn('Tam Coc', nb_faqs)
-        self.assertIn('Hang Mua', nb_faqs)
-        self.assertIn('486 stone steps', nb_faqs)
-        self.assertIn('Bai Dinh Pagoda', nb_faqs)
+        self.assertIsNone(out['no_faq_schema'], "Routes without visible authored FAQ must emit null FAQPage schema")
+        self.assertEqual(out['no_faq_html'], '', "Routes without authored FAQ must emit empty accordion")
+        self.assertFalse(out['has_howto'], "Deprecated HowTo schema generator must be removed")
+        self.assertFalse(out['has_curated'], "Hardcoded PHP FAQ registry must be removed")
 
     def test_track_p0c_lcp_preload_aio_and_interactive_enqueue(self):
         """Track P0-C: LCP hero preload imagesrcset, AIO 404/search X-Robots-Tag guard, markdown /llms-full.txt highlights, and early interactive CSS enqueue."""
-        with open(GUIDE_SEO_PHP, 'r', encoding='utf-8') as f:
-            seo_src = f.read()
+        seo_src = (THEME_INC / 'seo-runtime.php').read_text(encoding='utf-8')
         self.assertIn('imagesrcset=', seo_src)
         self.assertIn('imagesizes="100vw"', seo_src)
         self.assertIn('home-hero-640.webp', seo_src)

@@ -7,12 +7,11 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2263
+word_count: 2262
 ---
-
 # Mekong Delta Floating Markets: Cai Rang & Cai Be
 
-Spanning the southern bank of the Hau River (*Sông Hậu*, the southern distributary of the Mekong River), [Can Tho](/destinations/where-to-stay-in-can-tho/) (*Cần Thơ*) serves as the commercial, culinary, and transport capital of Vietnam's [Mekong Delta](/destinations/mekong-delta-travel-guide/). Situated 170 kilometers southwest of [Ho Chi Minh City](/destinations/ho-chi-minh-city-travel-guide/) (now a 2-hour and 45-minute drive via the CT01 Trung Luong–My Thuan–Can Tho Expressway), this river metropolis preserves the delta's flagship wholesale water exchange: **Cai Rang Floating Market** (*Chợ nổi Cái Răng*). Closer to Saigon at the 110-kilometer mark in Tien Giang province lies **Cai Be** (*Cái Bè*), where traditional river trade has shifted toward small-canal sampan excursions and orchard cycling on Tan Phong Islet.
+Spanning the southern bank of the Hau River (*Sông Hậu*, the southern distributary of the Mekong River), [Can Tho](/destinations/where-to-stay-in-can-tho/) (*Cần Thơ*) is the commercial, culinary, and transport capital of Vietnam's [Mekong Delta](/destinations/mekong-delta-travel-guide/). Situated 170 kilometers southwest of [Ho Chi Minh City](/destinations/ho-chi-minh-city-travel-guide/) (now a 2-hour and 45-minute drive via the CT01 Trung Luong–My Thuan–Can Tho Expressway), this river metropolis preserves the delta's flagship wholesale water exchange: **Cai Rang Floating Market** (*Chợ nổi Cái Răng*). Closer to Saigon at the 110-kilometer mark in Tien Giang province lies **Cai Be** (*Cái Bè*), where traditional river trade has shifted toward small-canal sampan excursions and orchard cycling on Tan Phong Islet.
 
 Unlike stationary wholesale markets on dry land, Cai Rang functions as a floating agricultural exchange where skippers from across An Giang, Dong Thap, Vinh Long, and Soc Trang moor 15-ton to 30-ton wooden barges (*ghe bầu*) stacked with pineapples, watermelons, sweet potatoes, pumpkins, and Ri6 durians. Beyond the morning market, a 48-hour delta itinerary links artisanal rice-noodle workshops, community eco-tourism on **Con Son Islet** (*Cồn Sơn*), 19th-century Franco-Vietnamese merchant estates, and the evening promenade along **Ninh Kieu Wharf** (*Bến Ninh Kiều*).
 

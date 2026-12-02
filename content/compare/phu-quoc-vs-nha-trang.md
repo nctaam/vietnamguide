@@ -7,9 +7,8 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1969
+word_count: 1909
 ---
-
 # Phu Quoc vs Nha Trang: Which Beach Is Better?
 
 When choosing a dedicated beach holiday in Vietnam, travelers compare two primary coastal hubs: **Phú Quốc**, a 574-square-kilometer island in the Gulf of Thailand off southwestern Kiên Giang Province, and **Nha Trang**, a high-rise mainland coastal city of 430,000 residents on the South Central Coast in Khánh Hòa Province.
@@ -21,14 +20,14 @@ Although both destinations offer international airports, multi-island snorkel bo
 ```
 PHU QUOC VS NHA TRANG SPATIAL & LOGISTICAL ARCHITECTURE (2026)
 ========================================================================================
-[PHÚ QUỐC ISLAND (Gulf of Thailand — 50 km North-to-South Axis)]
+[PHÚ QUỐC ISLAND (Gulf of Thailand - 50 km North-to-South Axis)]
 ├── PQC International Airport -> Dương Đông Center: 10 km north (15–20 mins)
 │   ├── Free VinBus EV1 / EV2 (0 VND) OR Grab Car (150,000–200,000 VND / $5.90–$7.85 USD)
 ├── West Coast (Sunset): Bãi Trường (20 km) & Ông Lang (Direct hotel-to-sand access)
 ├── East Coast (Powder White Sand): Bãi Sao & Bãi Khem (25 km south of Dương Đông)
 └── An Thới South Hub: Hòn Thơm Cable Car (7,899.9 meters, 650,000 VND / $25.50 USD)
 
-[NHA TRANG MAINLAND CITY (South Central Coast — 6 km Urban Crescent)]
+[NHA TRANG MAINLAND CITY (South Central Coast - 6 km Urban Crescent)]
 ├── Cam Ranh Airport (CXR) -> Trần Phú Strip: 35 km north (40–45 mins)
 │   ├── Đất Mới Bus #18 (65,000 VND / $2.55 USD) OR Grab/Taxi (300,000–380,000 VND / $11.80–$14.90)
 ├── Urban Core: High-rise hotels cross 4-lane Trần Phú Boulevard to 6 km public sand beach
@@ -43,7 +42,7 @@ PHU QUOC VS NHA TRANG SPATIAL & LOGISTICAL ARCHITECTURE (2026)
 
 The verified specification table below compares microclimates, airport transfers, visa regulations, island tours, and 2026 statutory tariffs in VND and USD.
 
-| Comparison Dimension | Phú Quốc Island (PQC — Kiên Giang) | Nha Trang City (CXR — Khánh Hòa) |
+| Comparison Dimension | Phú Quốc Island (PQC, Kiên Giang) | Nha Trang City (CXR, Khánh Hòa) |
 | :--- | :--- | :--- |
 | **Geographic Footprint** | 574 km² island in Gulf of Thailand (50 km long) | Mainland coastal city along 6 km Nha Trang Bay |
 | **Peak Dry Season Window** | **November to April** (27°C–31°C, calm flat west sea) | **January to August** (26°C–34°C, 8-month sunny window) |
@@ -77,7 +76,7 @@ Because Phú Quốc sits sheltered inside the Gulf of Thailand at 10°N latitude
 ## Airport Transfers & Visa Policy Comparison
 
 ### 1. Entry Visa Rules: 30-Day Universal Exemption vs Standard E-Visa
-- **Phú Quốc Special Economic Zone (30-Day Universal Exemption):** Under Vietnam's coastal economic zone regulations, foreign nationals of **every passport nationality** flying directly into **Phú Quốc International Airport (PQC)** from an international origin (such as Bangkok, Kuala Lumpur, Seoul, Taipei, or Singapore)—or transiting directly through the international airside zone at Hanoi (HAN) or Ho Chi Minh City (SGN) onto a connecting PQC flight—receive an automatic **30-day visa exemption at 0 USD cost**. Travelers using this exemption must remain on Phú Quốc Island for their entire stay.
+- **Phú Quốc Special Economic Zone (30-Day Universal Exemption):** Under Vietnam's coastal economic zone regulations, foreign nationals of **every passport nationality** flying directly into **Phú Quốc International Airport (PQC)** from an international origin (such as Bangkok, Kuala Lumpur, Seoul, Taipei, or Singapore), or transiting directly through the international airside zone at Hanoi (HAN) or Ho Chi Minh City (SGN) onto a connecting PQC flight, receive an automatic **30-day visa exemption at 0 USD cost**. Travelers using this exemption must remain on Phú Quốc Island for their entire stay.
 - **Nha Trang / Cam Ranh (Standard National Visa Rules):** Arriving at **Cam Ranh International Airport (CXR)** or visiting mainland cities alongside Phú Quốc requires either qualifying for a bilateral visa waiver (15 to 45 days for UK, France, Germany, Spain, Italy, Japan, South Korea, and ASEAN citizens) or obtaining a **90-day Vietnam e-Visa ($25 USD single-entry / 635,000 VND or $50 USD multiple-entry / 1,270,000 VND)** at least 5 business days prior to departure.
 
 > [!IMPORTANT]
@@ -96,13 +95,13 @@ Because Phú Quốc sits sheltered inside the Gulf of Thailand at 10°N latitude
 ## Beach Topography & Resort Layout: Island Coves vs Urban Promenade
 
 ### Phú Quốc's Three Distinct Coastlines
-1. **Bãi Trường (Long Beach — 20 km West Coast):** Runs south from Dương Đông town past PQC Airport. Resorts such as Salinda, InterContinental, and Regent sit directly on the sand with zero motorized roads between rooms and water. Ideal for afternoon swimming and 17:45 Gulf sunsets.
+1. **Bãi Trường (Long Beach, 20 km West Coast):** Runs south from Dương Đông town past PQC Airport. Resorts such as Salinda, InterContinental, and Regent sit directly on the sand with zero motorized roads between rooms and water. Ideal for afternoon swimming and 17:45 Gulf sunsets.
 2. **Bãi Sao & Bãi Khem (25 km Southeast Coast):** Located 30 minutes by taxi from Dương Đông (300,000 VND / $11.80 USD). Sheltered from west winds between May and September, these two bays feature fine white silica sand and shallow turquoise water extending 80 meters offshore. Sunbed rentals at Bãi Sao cost 100,000 to 150,000 VND ($3.90 to $5.90 USD).
 3. **Ông Lang & Cửa Cạn (8 to 14 km North of Dương Đông, 15–20 minutes):** Quieter rocky coves separated by casuarina trees and boutique eco-bungalows priced at 900,000 to 2,200,000 VND ($35.30 to $86.30 USD) per night.
 
 ### Nha Trang's 6 km Urban Strand & Bay Resorts
 1. **Trần Phú Beach (6 km Mainland Crescent):** Runs continuously through the city center. Hotels (Sheraton, Novotel, Havana, InterContinental) rise 20 to 45 stories on the landward side of **Trần Phú Boulevard**, requiring guests to use pedestrian crosswalks across 4 lanes of traffic to reach the granite beachfront park and golden sand. Because everything is concentrated inside a 2 km by 6 km grid, 200+ restaurants, pharmacies, and bars sit within a 5-minute walk.
-2. **Bãi Dài (Cam Ranh Long Beach — 20 km South of Nha Trang):** For travelers wanting Phú Quốc-style direct-to-sand resorts in Khánh Hòa (such as Alma, The Anam, or Radisson Blu), the Bãi Dài strip sits 10 km north of CXR Airport (12 minutes by taxi, 150,000 VND / $5.90 USD) with private beachfront access.
+2. **Bãi Dài (Cam Ranh Long Beach, 20 km South of Nha Trang):** For travelers wanting Phú Quốc-style direct-to-sand resorts in Khánh Hòa (such as Alma, The Anam, or Radisson Blu), the Bãi Dài strip sits 10 km north of CXR Airport (12 minutes by taxi, 150,000 VND / $5.90 USD) with private beachfront access.
 
 ---
 
@@ -156,6 +155,8 @@ Because Phú Quốc sits sheltered inside the Gulf of Thailand at 10°N latitude
 
 ---
 
+Use [Phu Quoc Beaches Guide: 7 Best Beaches & Coast Map (2026)](/destinations/phu-quoc-beaches-guide/), [Best Things to Do in Nha Trang: Beaches & Islands](/destinations/best-things-to-do-in-nha-trang/), and [Nha Trang Travel Guide: Beach, Food, Cam Ranh and Islands](/destinations/nha-trang-travel-guide/) alongside these rates to verify onward transport and base options.
+
 ## Frequently Asked Questions
 
 ### Can I visit both Phú Quốc and Nha Trang on the same trip without a visa?
@@ -166,11 +167,3 @@ Both work well depending on the month. From November to April, **Phú Quốc** o
 
 ### How much more expensive is Phú Quốc compared to Nha Trang in 2026?
 On average, accommodations, dining, and private taxis on Phú Quốc cost **25% to 40% more** than equivalent services in mainland Nha Trang because consumer supplies are barged across from Rạch Giá and Hà Tiên. However, using Phú Quốc's free **VinBus EV1/EV2** electric buses (0 VND) and eating in Dương Đông town reduces daily island spending to within 15% of Nha Trang levels.
-
----
-
-## Related Coastal & Island Field Guides
-
-- [Phu Quoc Beaches Guide: 7 Best Beaches & Coast Map (2026)](/destinations/phu-quoc-beaches-guide/): Complete Phu Quoc beaches guide: compare Sao Beach, Ong Lang sunsets, Bai Khem resorts, starfish ethics at Rach Vem, seasonal winds, and clear water.
-- [Best Things to Do in Nha Trang: Beaches & Islands](/destinations/best-things-to-do-in-nha-trang/): Explore the best things to do in Nha Trang: island snorkeling tours, Po Nagar Cham Towers, mud baths, scuba diving, and seafood feasts with 2026 prices.
-- [Nha Trang Travel Guide: Beach, Food, Cam Ranh and Islands](/destinations/nha-trang-travel-guide/): Nha Trang travel guide: urban beachfront hotels, island hopping boat tours, mud baths, diving spots, Cam Ranh airport transfers, and seasonal timing.

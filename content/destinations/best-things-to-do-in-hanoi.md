@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
 word_count: 1710
 ---
-
 # Best Things to Do in Hanoi: What Is Actually Worth Your Time
 
 Hanoi has anchored the political and intellectual life of Vietnam since Emperor Ly Thai To relocated his royal court to Thang Long along the Red River in 1010 AD. Situated 30 km south of Noi Bai International Airport (HAN) and 160 km west of Ha Long Bay via CT04, the modern capital layers 15th-century artisan guild streets, ochre-painted French colonial boulevards, and lively sidewalk noodle stalls into a compact core around Hoan Kiem Lake.

@@ -9,12 +9,11 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1599
 ---
-
 # Hoi An vs Hue: Architecture, Cuisine, Atmosphere, and Itinerary Allocation
 
 Separated by 125 km of coastal highway and the 496-meter crest of the Hải Vân Pass, [Hội An](/destinations/hoi-an-ancient-town-guide/) and [Huế](/destinations/hue-imperial-city-guide/) anchor central Vietnam's UNESCO World Heritage corridor while delivering sharply contrasting daily rhythms. Hội An evolved between the 15th and 19th centuries as Faifo, an international maritime entrepôt where Japanese merchants, Fujianese sea captains, and local artisans built timber shophouses along the Thu Bồn River. Everything inside its 2.5 km² historic core operates at pedestrian and bicycle scale, located 4.5 km from the sandy shoreline of An Bàng Beach.
 
-Huế, by contrast, served from 1802 to 1945 as the imperial capital of the thirteen Nguyễn Dynasty emperors. Its monuments span a vast geographic footprint across both banks of the Perfume River (*Sông Hương*): the 520-hectare Imperial Citadel (*Đại Nội*) enclosed by a 10 km brick rampart in the north, and seven royal mausoleums dispersed 5 km to 16 km upriver through pine hills in the south. Deciding how to split your central Vietnam days between them—or which city to prioritize on a compressed schedule—hinges on walking comfort, monument scale, culinary heat, and seasonal rain patterns across the Trường Sơn mountain divide.
+Huế, by contrast, served from 1802 to 1945 as the imperial capital of the thirteen Nguyễn Dynasty emperors. Its monuments span a vast geographic footprint across both banks of the Perfume River (*Sông Hương*): the 520-hectare Imperial Citadel (*Đại Nội*) enclosed by a 10 km brick rampart in the north, and seven royal mausoleums dispersed 5 km to 16 km upriver through pine hills in the south. Deciding how to split your central Vietnam days between them, or which city to prioritize on a compressed schedule, hinges on walking comfort, monument scale, culinary heat, and seasonal rain patterns across the Trường Sơn mountain divide.
 
 ---
 

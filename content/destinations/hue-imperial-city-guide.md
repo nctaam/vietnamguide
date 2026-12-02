@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
 word_count: 1871
 ---
-
 # Hue Imperial City Guide: How to Visit Without Rushing
 
 Hue served as the imperial capital of the Nguyen Dynasty from 1802 until Emperor Bao Dai abdicated at Ngo Mon Gate on August 30, 1945. Across those 143 years, thirteen monarchs engineered a monumental ceremonial complex along the northern bank of the Perfume River (Sông Hương), situated 100 km north of Da Nang via QL1A and the Hai Van Pass. Unlike European royal residences that concentrate court life under a single palace roof, Hue distributes throne halls, ancestral shrines, queen mother residences, and landscaped gardens across concentric walled enclosures spanning 520 hectares.
@@ -119,4 +118,4 @@ Connect your Hue Imperial City visit with regional transport, culinary stops, an
 - Compare south-bank riverside hotels against quiet garden homestays in [Where to Stay in Hue](/destinations/where-to-stay-in-hue/).
 - Weighing time allocation between central heritage towns? Read our head-to-head breakdown of [Hoi An vs Hue](/compare/hoi-an-vs-hue/).
 - Choose between coastal rail carriages and private cars over Hai Van Pass in [Da Nang to Hue Train vs Car](/itineraries/da-nang-to-hue-train-vs-car/) and [Hue to Hoi An Transport](/plan/hue-to-hoi-an-transport/).
-- Link Hue seamlessly into a 5-to-7-day regional loop using our [Central Vietnam Itinerary](/itineraries/central-vietnam-itinerary/) or head north via [Hue to Phong Nha Transport](/plan/hue-to-phong-nha-transport/).
+- Connect Hue directly into a 5-to-7-day regional loop using our [Central Vietnam Itinerary](/itineraries/central-vietnam-itinerary/) or head north via [Hue to Phong Nha Transport](/plan/hue-to-phong-nha-transport/).

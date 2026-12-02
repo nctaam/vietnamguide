@@ -7,9 +7,8 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1643
+word_count: 1553
 ---
-
 ## Corridor Overview: Meter-Gauge Railway vs Expressway CT04
 
 Two high-frequency transport arteries connect Hanoi with Hai Phong, northern Vietnam's largest port city and the primary gateway to Cat Ba Island and Lan Ha Bay. The 102 km meter-gauge Hanoi–Hai Phong railway (built in 1902 and upgraded with **Hoa Phượng Đỏ** luxury carriages) runs directly from the edge of Hanoi's Old Quarter across the historic 1,682-meter Long Bien Bridge into downtown Hai Phong at 75 Luong Khanh Thien Street. Running parallel to the south, the 6-lane Hanoi–Hai Phong Expressway (CT04 / QL5B) stretches 105.5 km from Thanh Tri Bridge to Dinh Vu Port, allowing passenger vans and expressway coaches to cruise at 120 km/h and complete the highway run in 75 minutes to 90 minutes.
@@ -91,6 +90,8 @@ Hai Phong serves two major tourist itineraries: day-trippers arriving for the cu
 
 **For Cat Ba Island Connections:** Skip the train into downtown Hai Phong if your final destination is Cat Ba Island. Instead, book an integrated **Hanoi–Cat Ba combo ticket** with **Good Morning Cat Ba**, **Cat Ba Express**, or **Daiichi Travel** for **320,000 VND to 380,000 VND** ($12.80 to $15.20). These buses stay on Expressway CT04 past downtown Hai Phong, cross the 5.44 km Tan Vu–Lach Huyen Sea Bridge onto Cat Hai Island, and transfer you across the channel via the **Dong Bai – Cai Vieng Ferry** or the **Sun World Cat Hai Cable Car** (100,000 VND / $4.00, 10 minutes), reaching Cat Ba Town in 3.5 hours total.
 
+Pair this section with [Hanoi to Cat Ba Island Transport: Bus & Ferry Guide (2026)](/plan/hanoi-to-cat-ba-island-transport/), [Hanoi to Hue Transport (2026): Train, Flight or Bus](/plan/hanoi-to-hue-transport/), and [Hanoi to Ninh Binh Transport: Train, Van or Car?](/plan/hanoi-to-ninh-binh-transport/) when finalizing your itinerary and local transfers.
+
 ## Frequently Asked Questions
 
 ### How far in advance should I book the Hoa Phượng Đỏ VIP train?
@@ -104,12 +105,3 @@ No direct rail link connects Noi Bai Airport to Hai Phong. The fastest option is
 
 ### Which Hai Phong bus station is closest to the city center and Cat Bi Airport (HPH)?
 **Thuong Ly Bus Station** (52 Hanoi Street) sits 2.5 km west of the Opera House and serves Hong Bang District hotels best. **Niem Nghia Bus Station** (275 Tran Nguyen Han) and **Vinh Niem Bus Station** (Bui Vien Boulevard) sit 3.5 km to 4.5 km south of the center and are just 5 km (12 minutes by taxi, 75,000 VND / $3.00) from **Cat Bi International Airport (HPH)**.
-
----
-
-## Related Hanoi & Northern Delta Field Guides
-
-- [Hanoi to Cat Ba Island Transport: Bus & Ferry Guide (2026)](/plan/hanoi-to-cat-ba-island-transport/): Complete Hanoi to Cat Ba island transport guide: compare tourist combo bus-and-ferry packages, private transfers, Hai Phong speedboats, and travel times.
-- [Hanoi to Hue Transport (2026): Train, Flight or Bus](/plan/hanoi-to-hue-transport/): Hanoi to Hue transport options: SE1 and SE3 overnight sleeper trains, direct domestic flights, and cabin buses compared with 2026 prices rates in VND.
-- [Hanoi to Ninh Binh Transport: Train, Van or Car?](/plan/hanoi-to-ninh-binh-transport/): Compare Hanoi to Ninh Binh transport options: evaluate train, limousine van, private car, and day tours by drop-off point, luggage space, and timing.
-- [Hanoi to Sapa Transport: Train, Cabin Bus or Private Car?](/plan/hanoi-to-sapa-transport/): Compare Hanoi to Sapa transport by train, cabin bus, limousine van, and private car using sleep, arrival hour, luggage, motion comfort, and VND fares.

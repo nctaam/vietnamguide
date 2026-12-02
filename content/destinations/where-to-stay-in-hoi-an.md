@@ -6,10 +6,9 @@ description: "Complete guide on where to stay in Hoi An: compare Ancient Town wa
 travel_cluster: "central_heritage"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1547
+reading_time_minutes: 7
+word_count: 1452
 ---
-
 # Where to Stay in Hoi An: Old Town vs Beach & Fields (2026)
 
 Picking where to stay in Hoi An comes down to a simple three-way geographical split across a compact 5 km radius: the lantern-lit pedestrian streets around the UNESCO Ancient Town, the open emerald rice paddies of Cam Chau and Cam Thanh in the middle, or the sandy shoreline of An Bang and Cua Dai beaches to the northeast. Unlike Hanoi or Ho Chi Minh City, Hoi An has no commercial airport or railway station inside town limits. Every visitor arrives via a 30 km, 45-minute road transfer south from Da Nang International Airport (DAD) or Da Nang Railway Station, costing 300,000 to 380,000 VND ($12 to $15 USD) by private 4-seat sedan.
@@ -23,13 +22,13 @@ HOI AN ACCOMMODATION CORRIDOR: TOWN, FIELDS & COAST (2026)
 ├── 400 m–800 m walk to Japanese Covered Bridge & Night Market
 ├── Curfew zone: Pedestrian-only 09:00–11:00 & 15:00–21:30 daily
        |
-       |  (2.5 km east via Hai Ba Trung or Cua Dai Road — 10 min free bicycle)
+       |  (2.5 km east via Hai Ba Trung or Cua Dai Road - 10 min free bicycle)
        v
 [Center: Cam Chau & Cam Thanh Rice Fields]
 ├── Boutique pool villas overlooking seasonal paddies & nipa palm canals
 ├── 40,000–60,000 VND ($1.60–$2.40 USD) GrabCar to either Old Town or Beach
        |
-       |  (2.0 km northeast to coast — 8 min bicycle or hotel shuttle)
+       |  (2.0 km northeast to coast - 8 min bicycle or hotel shuttle)
        v
 [East Coast: An Bang Beach, Tan Thanh & Cua Dai Riverfront]
 ├── An Bang / Tan Thanh: Swimmable sandy beach (Mar–Aug), beachfront cafes
@@ -66,7 +65,7 @@ Timing matters for paddy views. Farmers cultivate two annual rice crops: the win
 
 ## 3. An Bang Beach & Tan Thanh Fishing Village: Best for Coastal Cafes & Summer Swims
 
-Located 4.5 km northeast of the Ancient Town at the northern end of Hai Ba Trung Street, An Bang Beach and the adjacent Tan Thanh neighborhood serve as Hoi An's primary swimming coast. A pedestrian-friendly back lane—Nguyen Phan Vinh Street—runs parallel to the dunes for 1.8 km, lined with French-Vietnamese bistros, live jazz bars, seafood grills, and yoga studios.
+Located 4.5 km northeast of the Ancient Town at the northern end of Hai Ba Trung Street, An Bang Beach and the adjacent Tan Thanh neighborhood serve as Hoi An's primary swimming coast. A pedestrian-friendly back lane, Nguyen Phan Vinh Street, runs parallel to the dunes for 1.8 km, lined with French-Vietnamese bistros, live jazz bars, seafood grills, and yoga studios.
 
 Low-rise beachfront homestays and garden bungalows along Nguyen Phan Vinh charge 750,000 to 1,800,000 VND ($30 to $72 USD) per night, placing your room 80 meters from the tide line. Upscale boutique resorts with private sun loungers in Tan Thanh and southern Ha My Beach cost 2,500,000 to 5,500,000 VND ($100 to $220 USD). Most properties run two free daily shuttle vans into the Ancient Town at 10:00 and 17:00, or you can hail a 10-minute GrabCar for 75,000 to 95,000 VND ($3 to $3.80 USD). An Bang shines brightest from March through August when waves stay flat. Between October and January, winter storm surges narrow the dry sand strip behind protective geotextile sandbags.
 
@@ -78,6 +77,8 @@ Staying near Cua Dai provides a direct logistical advantage for marine excursion
 
 > [!WARNING]
 > **October & November Flood-Zone Protocol:** During peak central Vietnam monsoon weeks between mid-October and late November, upstream dam releases and high tides cause the Thu Bon River to overflow onto **Bach Dang Street, Nguyen Phuc Chu (An Hoi Islet), and low-lying sections of Cam Nam Island** by 0.5 to 1.2 meters for 48 to 72 hours at a time. When traveling in October or November, book properties on elevated ground north of **Hai Ba Trung / Ly Thuong Kiet**, in **Cam Chau**, or at **An Bang Beach**, and request a room on the 2nd floor or higher.
+
+Review [Cham Islands Travel Guide: Hoi An Day Trip or Overnight?](/destinations/cham-islands-travel-guide/), [Ly Son vs Cham Islands: Which Central Island to Pick? (2026)](/compare/ly-son-vs-cham-islands/), and [Central Vietnam Itinerary (2026): 5 to 7-Day Route](/itineraries/central-vietnam-itinerary/) to align departure windows and accommodation zones across connected stops.
 
 ## Frequently Asked Questions
 
@@ -92,12 +93,3 @@ Hoi An farmers cultivate two annual rice crops in Cam Chau and Cam Thanh. You wi
 
 ### Can cars drive to hotels inside Hoi An Ancient Town?
 No motor vehicles are permitted inside the core UNESCO pedestrian streets (Tran Phu, Nguyen Thai Hoc, Bach Dang, Nguyen Thi Minh Khai) from 09:00 to 11:00 and 15:00 to 21:30 daily. However, virtually all hotels sit just outside these barriers along Hai Ba Trung, Phan Chu Trinh, Hung Vuong, or Nguyen Phuc Chu, where airport cars and Grab taxis can drop you directly at the hotel lobby 24 hours a day.
-
----
-
-## Related Central Heritage Field Guides
-
-- [Cham Islands Travel Guide: Hoi An Day Trip or Overnight?](/destinations/cham-islands-travel-guide/): Cham Islands travel guide: speedboats from Hoi An, UNESCO biosphere marine reserve snorkeling, Bai Chong beach, homestay visits, and rough sea season advice.
-- [Ly Son vs Cham Islands: Which Central Island to Pick? (2026)](/compare/ly-son-vs-cham-islands/): Ly Son vs Cham Islands comparison: volcanic geology vs coral reef biosphere, speedboat transfers from Sa Ky or Hoi An, homestays, and 2026 VND costs.
-- [Central Vietnam Itinerary (2026): 5 to 7-Day Route](/itineraries/central-vietnam-itinerary/): Central Vietnam itinerary for 2026: practical 5 to 7-day route connecting Hue Citadel, Hai Van Pass, Da Nang beaches, and Hoi An lantern old streets.
-- [Da Nang vs Hoi An: Which Central Vietnam Base Is Better?](/compare/da-nang-vs-hoi-an/): Choose your central Vietnam base by My Khe beach access, 15-minute airport transfers, dining variety, historic ancient town streets, and regional day trips.

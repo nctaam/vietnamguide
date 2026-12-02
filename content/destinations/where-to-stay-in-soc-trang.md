@@ -6,10 +6,9 @@ description: "Where to stay in Soc Trang: central city hotels near Khmer pagodas
 travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 9
-word_count: 1727
+reading_time_minutes: 7
+word_count: 1421
 ---
-
 # Where to Stay in Soc Trang (2026): Best Hotels & Stays
 
 Soc Trang stands at the crossroad of Khmer and Vietnamese communities in the lower Mekong Delta. The town sits **230 km** (**4 hours 30 minutes to 5 hours**) southwest of Ho Chi Minh City along **National Highway 1A (QL1A)** and **60 km** (**1 hour 15 minutes**) south of Can Tho. Modern sleeper coaches operate every **30 minutes** from Western Bus Station (`Bến xe Miền Tây`) in Ho Chi Minh City for **180,000–220,000 VND ($7.20–$8.80 USD)**. Most visitors pause briefly to explore Bat Pagoda before heading onward to Can Tho or Bac Lieu. Others stay overnight to catch the **08:00 AM** or **08:30 AM** high-speed ferries from **Tran De Port (`Cảng Trần Đề`)** across to Con Dao Island. High-speed boat tickets cost **390,000–420,000 VND ($15.60–$16.80 USD)** for the **2 hours 15 minutes** crossing.
@@ -121,25 +120,4 @@ Soc Trang hotel prices remain stable through most of the year, but spike sharply
 
 ---
 
-## Frequently Asked Questions
-
-### Is it better to stay in Soc Trang city or near Tran De Port?
-Stay in **Soc Trang city (Ward 1 or Ward 3)** to tour historic Khmer pagodas, visit the night food market along the Maspero River, and dine at local noodle shops. Base yourself in **Tran De Port** only if boarding the **08:00 AM** high-speed ferry to Con Dao without a rushed pre-dawn highway transfer.
-
-### How much do hotels in Soc Trang cost per night?
-Standard air-conditioned private rooms in clean local guest houses cost between **280,000 and 420,000 VND ($11–$17 USD)** per night. Reputable **3-star** hotels like Satraco Royal or Que Toi Hotel charge between **450,000 and 1,100,000 VND ($18–$44 USD)**, which includes air-conditioning, elevator access, and daily breakfast.
-
-### How do I travel from Soc Trang city center to Tran De Port?
-A private metered taxi via Mai Linh costs **420,000–500,000 VND ($17–$20 USD)** and takes **45 to 55 minutes** along DT934. Alternatively, book a seat on the ferry shuttle minibus for **40,000–50,000 VND ($1.60–$2.00 USD)** per person, departing city hotels between **06:00 AM and 06:45 AM**.
-
-### When is the best time to visit Soc Trang for festivals?
-The premier time is November during the **Ooc Om Bok Festival**, when colorful Khmer dragon boats compete along the Maspero River. For quiet temple visits and calm ocean crossings to Con Dao, plan your stay between **January and April** during the dry season.
-
----
-
-## Related Mekong Delta Field Guides
-
-- [Tran De to Con Dao Ferry (2026): Superdong Speedboat](/plan/tran-de-to-con-dao-ferry/): Tran De to Con Dao ferry: Superdong fast speedboat schedule, 2026 ticket fares, Soc Trang pier logistics, sea conditions, and island boarding tips.
-- [Where to Stay in Con Dao (2026): Best Areas & Resorts](/destinations/where-to-stay-in-con-dao/): Where to stay in Con Dao: Con Son town heritage guesthouses vs Dat Doc bay luxury villas and quiet beaches with 2026 nightly hotel prices rates in VND.
-- [How to Get to Con Dao: Flight vs High-Speed Ferry (2026)](/plan/how-to-get-to-con-dao-flight-vs-ferry/): Discover how to get to Con Dao: flights from Saigon and Can Tho vs fast ferries from Vung Tau and Tran De. Schedules, ticket costs, and sea advice.
-- [Vung Tau to Con Dao Ferry (2026): Express Catamaran](/plan/vung-tau-to-con-dao-ferry/): Vung Tau to Con Dao ferry: Con Dao Express 36 fast catamaran timetables, 2026 ticket prices, Cau Da pier transfers, and open-ocean crossing advice.
+Pair this section with [Tran De to Con Dao Ferry (2026): Superdong Speedboat](/plan/tran-de-to-con-dao-ferry/), [Where to Stay in Con Dao (2026): Best Areas & Resorts](/destinations/where-to-stay-in-con-dao/), and [How to Get to Con Dao: Flight vs High-Speed Ferry (2026)](/plan/how-to-get-to-con-dao-flight-vs-ferry/) when finalizing your itinerary and local transfers.

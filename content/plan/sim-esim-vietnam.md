@@ -6,10 +6,9 @@ description: "Choose SIM and eSIM in Vietnam with device checks, local number ne
 travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 12
-word_count: 2338
+reading_time_minutes: 11
+word_count: 2253
 ---
-
 # SIM & eSIM in Vietnam (2026): Viettel vs Airalo, Passport Rules & Airport Traps
 
 **Quick Verdict**: Reliable 4G and 5G mobile data is mandatory in Vietnam for hailing **Grab** and **Xanh SM** rides, translating street-food menus, and navigating narrow alleyway (*hẻm*) addresses. Buying the wrong SIM card inside an airport arrival hall remains one of the most frequent travel traps of 2026. Under strict Ministry of Information and Communications (MIC) anti-fraud decrees, every domestic Vietnamese SIM or eSIM (**Viettel**, **Vinaphone**, **MobiFone**) must be registered against your **original physical passport** and a **live facial biometric photograph** at an official carrier counter.
@@ -80,7 +79,7 @@ If the `1414` text reply lists a Vietnamese local name or states that subscriber
 
 Travelers arriving in 2026 can choose between two reliable connectivity paths: installing an **international travel eSIM** via smartphone app 24 hours before takeoff, or walking into a **corporate-owned Viettel or Vinaphone transaction center** in the city with your physical passport.
 
-| Connectivity Option | Audited 2026 Price (VND & USD) | High-Speed Data Quota & Tethering | Local `+84` Number | Setup Time & Verification | Best Traveler Profile |
+| Connectivity Option | Audited 2026 Price (VND & USD) | High-Speed Data Quota & Tethering | Local `+84` Number | Setup Time & Verification | Best For |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Viettel Store Plan `SD135` + SIM** | **185,000–195,000 VND** ($7.40–$7.80 USD including 50,000 VND SIM fee) | **5 GB/day** (150 GB over 30 days), full laptop hotspot | **Yes** (`+84` local number) | 10–12 minutes in store with physical passport + live webcam photo | Best value for 10–30 day trips, Ha Giang Loop, and remote highlands. |
 | **Viettel Store Plan `V200B` + SIM** | **250,000–260,000 VND** ($10.00–$10.40 USD including 50,000 VND SIM fee) | **8 GB/day** (240 GB over 30 days) + 100 mins domestic calls | **Yes** (`+84` local number + voice minutes) | 10–12 minutes in store with physical passport + biometric scan | Digital nomads, heavy 4K video uploaders, and 30-day overland riders. |
@@ -141,6 +140,8 @@ Modern dual-SIM smartphones (iPhone XS through iPhone 17, Samsung Galaxy S21 thr
 
 ---
 
+Use [Using Grab in Vietnam (`plan/grab-in-vietnam-guide`)](/plan/grab-in-vietnam-guide/), [Vietnam E-Visa Guide (`plan/vietnam-evisa`)](/plan/vietnam-evisa/), and [Money in Vietnam: Cash, Cards & ATMs (`plan/money-cash-cards-atms`)](/plan/money-cash-cards-atms/) alongside these rates to verify onward transport and base options.
+
 ## 6. Frequently Asked Questions (SIM Cards, eSIMs & Wi-Fi in Vietnam)
 
 ### Do I need a local `+84` Vietnamese phone number for Grab, Xanh SM, or train tickets?
@@ -157,12 +158,3 @@ Modern dual-SIM smartphones (iPhone XS through iPhone 17, Samsung Galaxy S21 thr
 
 ### Will my phone connect to 5G in Vietnam in 2026?
 **Yes, across major urban centers.** Following commercial 5G spectrum rollouts on the 2600 MHz (`n41`) and 3700 MHz (`n78`) bands, **Viettel** and **Vinaphone** deliver active 5G speeds of 250 Mbps to 600 Mbps across central **Hanoi, Ho Chi Minh City, Da Nang, Hue, Nha Trang, Hai Phong, Da Lat, and Can Tho** at 0 VND ($0.00 USD) extra surcharge on standard 160,000 VND to 260,000 VND ($6.40 to $10.40 USD) data packages.
-
----
-
-## Related Practical Planning & Arrival Guides
-- [Using Grab in Vietnam (`plan/grab-in-vietnam-guide`)](/plan/grab-in-vietnam-guide/): Pre-departure 3DS card setup, airport pickup lanes at HAN/SGN/DAD, and Xanh SM electric taxis.
-- [Vietnam E-Visa Guide (`plan/vietnam-evisa`)](/plan/vietnam-evisa/): Applying on the official `evisa.gov.vn` portal ($25.00 USD single-entry / $50.00 USD multiple-entry) and 45-day visa-free rules.
-- [Money in Vietnam: Cash, Cards & ATMs (`plan/money-cash-cards-atms`)](/plan/money-cash-cards-atms/): Zero-fee VPBank ATMs (10,000,000 VND / $400.00 USD limit), avoiding 55,000 VND ($2.20 USD) ATM fees, and gold shop rates.
-- [Ha Giang Loop Safety Guide (`plan/ha-giang-safety-guide`)](/plan/ha-giang-safety-guide/): Why Viettel 4G coverage and offline Google Maps downloads are mandatory on Route QL4C and DT176.
-- [Vietnam Travel Apps Guide (`plan/vietnam-travel-apps`)](/plan/vietnam-travel-apps/): Setting up Grab, Xanh SM, Zalo, Vexere, Google Translate offline packs, and Windy weather radar.

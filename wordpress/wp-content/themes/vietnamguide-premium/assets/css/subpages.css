@@ -697,6 +697,11 @@
   box-shadow: 0 4px 16px -2px rgba(1, 45, 29, 0.04);
 }
 
+article:has(.vg-tool-share-bar) > .vg-share-bar,
+article:has(.vg-tool-share-bar) .vg-guide-article > .vg-share-bar {
+  display: none;
+}
+
 .vg-share-label {
   font-size: 12px;
   font-weight: 800;

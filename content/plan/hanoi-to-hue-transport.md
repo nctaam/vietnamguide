@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1568
 ---
-
 Traveling south from Hanoi to the former imperial capital of Hue covers a 660 km highway corridor along the CT01 North-South Expressway and National Route 1A, or a 688 km rail journey along the Reunification Express trunk line. Because that distance sits right at the threshold where daytime overland transit consumes a full vacation day, most travelers choose between three primary options: boarding an evening sleeper train from central Hanoi (13 to 13.5 hours), catching a direct domestic flight into Phu Bai International Airport (1 hour 15 minutes in the air), or booking an overnight VIP 22-cabin sleeper bus (12 to 13.5 hours).
 
 Each mode carries distinct trade-offs in terminal access, sleep quality, and total door-to-door expenditure. While an economy flight trims transit time to around 4 hours including airport transfers, the overnight Reunification Express trains (SE3, SE1, and SE19) deliver passengers directly to downtown Hue at 02 Bui Thi Xuan without paying for a hotel night or hauling luggage to suburban terminals. Below is the complete 2026 operational breakdown of schedules, verified VND and USD ticket tiers, baggage rules, and station logistics for getting from Hanoi to Hue.
@@ -46,7 +45,7 @@ Each mode carries distinct trade-offs in terminal access, sleep quality, and tot
 
 ## Option 1: Reunification Express Overnight Train (SE3, SE1, SE19)
 
-For most independent travelers, the overnight sleeper train is the most practical way to bridge the 688 km rail link between Hanoi and Hue. Trains depart from Hanoi Railway Station at 120 Le Duan in Hoan Kiem District—just 1.5 km (10 minutes by taxi for 35,000 to 50,000 VND or $1.40 to $2.00 USD) from Hoan Kiem Lake—and roll into Hue Railway Station at 02 Bui Thi Xuan on the southern bank of the Perfume River.
+For most independent travelers, the overnight sleeper train is the most practical way to bridge the 688 km rail link between Hanoi and Hue. Trains depart from Hanoi Railway Station at 120 Le Duan in Hoan Kiem District (just 1.5 km (10 minutes by taxi for 35,000 to 50,000 VND or $1.40 to $2.00 USD) from Hoan Kiem Lake) and roll into Hue Railway Station at 02 Bui Thi Xuan on the southern bank of the Perfume River.
 
 ### Key 2026 Train Schedules
 

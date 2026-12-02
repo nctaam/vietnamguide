@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
 word_count: 2902
 ---
-
 # Vietnam Coffee Guide (2026): Egg Coffee, Salt Coffee, Coconut Coffee, Phin Culture & Iconic Cafes
 
 Coffee in Vietnam is never a rushed paper cup grabbed on a morning commute. Instead, it is a slow, ritualized social architecture built around low plastic stools, shaded French-colonial courtyards, and the steady gravity drip of the aluminum **phin** filter. Introduced by French missionaries in **1857** and cultivated across the red-basalt volcanic plateaus of the Central Highlands (**Tây Nguyên**, centered on Buon Ma Thuot in Dak Lak at 500 meters to 600 meters elevation), Vietnam stands in 2026 as the world's second-largest coffee exporter (shipping over 1.7 million metric tons annually) and the number-one global producer of **Coffea canephora** (**Robusta**).

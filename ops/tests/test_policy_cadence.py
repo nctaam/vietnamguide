@@ -268,9 +268,9 @@ class TestPolicyCadence(unittest.TestCase):
                 self.assertTrue(report['passed'], f"{url} failed v11.0 quality gate")
 
     def test_seo_schema_travel_attributes(self):
-        """Verify guide-seo.php defines necessary rich travel attributes."""
+        """Verify modular SEO schema (seo-schema.php) defines necessary rich travel attributes."""
         import re
-        seo_path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', 'wordpress', 'wp-content', 'themes', 'vietnamguide-premium', 'inc', 'guide-seo.php'))
+        seo_path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', 'wordpress', 'wp-content', 'themes', 'vietnamguide-premium', 'inc', 'seo-schema.php'))
         with open(seo_path, 'r', encoding='utf-8') as f:
             content = f.read()
         self.assertTrue(re.search(r"'currenciesAccepted'\s*=>\s*'VND'", content))

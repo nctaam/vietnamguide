@@ -6,10 +6,9 @@ description: "Bang River hotels in Cao Bang City vs Nguom Ngao and Ban Gioc wate
 travel_cluster: "far_north_frontier"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1515
+reading_time_minutes: 7
+word_count: 1447
 ---
-
 # Where to Stay in Cao Bang (2026): City vs Waterfall
 
 Planning where to stay in **Cao Bang** hinges on a single geographic reality inside the **Non Nuoc Cao Bang UNESCO Global Geopark**: the provincial capital of **Cao Bang City** and the frontier valley of **Ban Gioc Waterfall (Thác Bản Giốc)** in **Trung Khanh District** sit **85 km apart**. Driving between them takes **2.0 to 2.5 hours** over the seven-tier limestone hairpins of **Ma Phuc Pass (Đèo Mã Phục)** along **QL3** and **DT206**. Travelers who book all their nights in Cao Bang City face a grueling **170 km round-trip day ride** that puts them at the waterfall after **10:30 AM**, right when tour buses arrive and midday glare flattens the cascades. A smarter route divides your nights between a staging hotel or motorbike hostel on the **Bang Giang River** in **Cao Bang City** (Night 1) and a traditional Tay stone stilt house in **Khuoi Ky Ancient Stone Village** just **2 km** from the falls (Night 2). That two-base split eliminates backtracking.
@@ -58,7 +57,7 @@ Car-free travelers can rely on Cao Bang City's public bus network. Local **Bus #
 
 ## 2. Khuoi Ky Ancient Stone Village (Làng Đá Cổ Khuổi Ky): 400-Year-Old Tay Stone Houses
 
-Situated along **DT206** in **Dam Thuy Commune (Trung Khanh District)**—just **2 km** west of **Ban Gioc Waterfall** and **1 km** from **Nguom Ngao Cave**—**Khuoi Ky Ancient Stone Village (Làng đá cổ Khuổi Ky)** is the premier overnight base in the eastern geopark. Founded during the Mac Dynasty over **400 years ago**, the village preserves **14 traditional two-story stone stilt houses (Nhà sàn đá)** built by the Tay ethnic community on limestone foundations along the **Khuoi Ky Stream**.
+Situated along **DT206** in **Dam Thuy Commune (Trung Khanh District)**, just **2 km** west of **Ban Gioc Waterfall** and **1 km** from **Nguom Ngao Cave**, **Khuoi Ky Ancient Stone Village (Làng đá cổ Khuổi Ky)** is the premier overnight base in the eastern geopark. Founded during the Mac Dynasty over **400 years ago**, the village preserves **14 traditional two-story stone stilt houses (Nhà sàn đá)** built by the Tay ethnic community on limestone foundations along the **Khuoi Ky Stream**.
 
 ### Best Khuoi Ky Stone Homestays & Nightly Rates
 - **Yen Nhi Stone Homestay, Khuoi Ky Eco Homestay, Lan's Homestay, Minh Phuong & Lang Da Homestay (400,000–1,100,000 VND / $16–$44 USD):** Upstairs in the timber loft beneath yin-yang roof tiles, individual padded floor mattresses with mosquito nets rent for **150,000–200,000 VND per person** (**$6–$8 USD**). Private stone-walled rooms and stream-view bungalows with en-suite hot showers run **400,000–1,100,000 VND**. Order a home-cooked Tay dinner by **16:00** (**150,000–200,000 VND/person**) featuring river fish, smoked sausage (**Lạp sườn**), wild **Rau dạ hiến** greens, and **Trung Khanh chestnuts (Hạt dẻ Trùng Khánh, 80,000–120,000 VND/kg)**.
@@ -87,10 +86,12 @@ Immediately east of **Ma Phuc Pass** in **Quang Uyen (35 km from Cao Bang City)*
 
 ## 5. Mountain God Eye (Tra Linh) & Bao Lac (Western Ha Giang Link)
 
-- **Mountain God Eye (Núi Mắt Thần / Thung lũng Nà Ma, Tra Linh — 35–40 km from Cao Bang City):** Famous for a **50-meter** karst hole through **Phja Piot Mountain** above seasonal pastures near **Thang Hen Lake (30,000 VND ticket)**. Avoid wild valley floor tents during summer rains (**June–August**) when underground karst streams flood the basin; sleep on higher ground at **Thang Hen Eco-Resort (600,000–1,000,000 VND)** or visit on a morning ride from Cao Bang City.
-- **Bao Lac (Thị trấn Bảo Lạc — 130 km West via Khau Coc Cha Pass):** Riders linking **Cao Bang** with **Meo Vac (Ha Giang)** tackle the **15-tier Khau Coc Cha Pass (Đèo Khau Cốc Chà)** along **QL34**. Break the **7-hour** mountain transit in **Bao Lac** at **Sunny Hotel Bao Lac** (**450,000–850,000 VND** / **$18–$34 USD**).
+- **Mountain God Eye (Núi Mắt Thần / Thung lũng Nà Ma, Tra Linh, 35–40 km from Cao Bang City):** Famous for a **50-meter** karst hole through **Phja Piot Mountain** above seasonal pastures near **Thang Hen Lake (30,000 VND ticket)**. Avoid wild valley floor tents during summer rains (**June–August**) when underground karst streams flood the basin; sleep on higher ground at **Thang Hen Eco-Resort (600,000–1,000,000 VND)** or visit on a morning ride from Cao Bang City.
+- **Bao Lac (Thị trấn Bảo Lạc, 130 km West via Khau Coc Cha Pass):** Riders linking **Cao Bang** with **Meo Vac (Ha Giang)** tackle the **15-tier Khau Coc Cha Pass (Đèo Khau Cốc Chà)** along **QL34**. Break the **7-hour** mountain transit in **Bao Lac** at **Sunny Hotel Bao Lac** (**450,000–850,000 VND** / **$18–$34 USD**).
 
 ---
+
+Consult [Where to Stay in Bac Ha (2026): Town vs Village Stays](/destinations/where-to-stay-in-bac-ha/), [Hanoi to Cao Bang Transport (2026): Limousine & Bus](/plan/hanoi-to-cao-bang-transport/), and [Cao Bang Travel Guide: Ban Gioc Waterfall & Loop Routes](/destinations/cao-bang-travel-guide/) for neighboring fares, timetables, and neighborhood comparisons.
 
 ## Frequently Asked Questions
 
@@ -102,11 +103,3 @@ No separate paid border permit is required for tourists staying in **Cao Bang Ci
 
 ### Can I reach Khuoi Ky homestays and Ban Gioc Waterfall without a motorbike?
 Yes. Board local **Bus #07** in **Cao Bang City** (runs every **30–45 minutes** from **05:30 to 17:30**, **70,000 VND** ticket, **2.5 hours**). Ask the conductor to drop you at the **Khuoi Ky Village** stone arch on **DT206** or at the **Ban Gioc Waterfall** gate **2 km** further east.
-
----
-
-## Related Far North Frontier Field Guides
-
-- [Where to Stay in Bac Ha (2026): Town vs Village Stays](/destinations/where-to-stay-in-bac-ha/): Where to stay in Bac Ha: town center hotels vs ethnic Hmong homestays with 2026 VND room rates, Sunday market advice, and Ban Pho village valley lodging.
-- [Hanoi to Cao Bang Transport (2026): Limousine & Bus](/plan/hanoi-to-cao-bang-transport/): Hanoi to Cao Bang transport guide: VIP limousine vans, overnight sleeper buses, and motorcycle routes to Ban Gioc Waterfall with 2026 bus VND fares.
-- [Cao Bang Travel Guide: Ban Gioc Waterfall & Loop Routes](/destinations/cao-bang-travel-guide/): Cao Bang travel guide: how to visit Ban Gioc Waterfall, Non Nuoc UNESCO Geopark, Nguom Ngao Cave, and integrate Cao Bang into a Northern Vietnam loop.

@@ -6,10 +6,9 @@ description: "Where to stay on Cat Ba Island: waterfront hotels in Cat Ba town, 
 travel_cluster: "ha_long_bay"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1574
+reading_time_minutes: 7
+word_count: 1480
 ---
-
 # Where to Stay on Cat Ba Island (2026): Best Areas
 
 Spanning 260 km² of rugged limestone peaks, subtropical valleys, and sheltered coves, Cat Ba Island is the largest island in the Gulf of Tonkin and a designated UNESCO Biosphere Reserve. Most travelers come here for one reason: boarding an early kayak and wooden boat excursion from Ben Beo Pier into **Lan Ha Bay**. This 7,000-hectare seascape of over 300 vegetated karst towers and white-sand beaches receives a fraction of central Ha Long Bay's cruise ship crowds.
@@ -53,15 +52,15 @@ CAT BA ISLAND ACCOMMODATION ZONES & TRANSIT CORRIDOR (2026)
 
 ## 1. Cat Ba Town Southeast Waterfront: 1 Thang 4 & Nui Ngoc Streets
 
-Roughly three-quarters of independent visitors base themselves in **Cat Ba Town** at the southeastern corner of the island. Transit logistics run like clockwork here. Integrated bus-plus-speedboat or ferry operators from Hanoi's Old Quarter—led by **Cat Ba Express, Good Morning Cat Ba, and Daiichi Travel**—complete the journey in 3.5 hours via the CT04 Expressway and the Dong Bai–Cai Vieng crossing (or the 3,955m Phu Long cable car, 100,000 to 150,000 VND standalone ticket). Total combo tickets cost 320,000 to 380,000 VND ($12.80 to $15.20 USD) per person and drop you right at your hotel lobby on **1 Thang 4 Street** or **Nui Ngoc Street**.
+Roughly three-quarters of independent visitors base themselves in **Cat Ba Town** at the southeastern corner of the island. Transit logistics run like clockwork here. Integrated bus-plus-speedboat or ferry operators from Hanoi's Old Quarter (led by **Cat Ba Express, Good Morning Cat Ba, and Daiichi Travel**) complete the journey in 3.5 hours via the CT04 Expressway and the Dong Bai–Cai Vieng crossing (or the 3,955m Phu Long cable car, 100,000 to 150,000 VND standalone ticket). Total combo tickets cost 320,000 to 380,000 VND ($12.80 to $15.20 USD) per person and drop you right at your hotel lobby on **1 Thang 4 Street** or **Nui Ngoc Street**.
 
 Nui Ngoc Street runs one block behind the promenade and acts as the island's dining and service hub. Everything is walkable. Within 300 meters, you can eat at popular traveler spots (**Yummy Restaurant**, **Quiri Pub & Cocktail Bar**, and **Casa Bonita**), withdraw cash at Agribank or VietinBank ATMs, and rent automatic scooters for 120,000 to 150,000 VND ($4.80 to $6 USD) per day. Mid-range hotels along Nui Ngoc and southern 1 Thang 4 charge 600,000 to 1,800,000 VND ($24 to $72 USD) per night.
 
-Morning boat trips start just around the headland. **Ben Beo Pier (Bến Bèo)** sits 1.5 km east of town—a 5-minute, 30,000 VND ($1.20 USD) ride by open-air electric buggy—and serves as the departure point for 08:00 Lan Ha Bay full-day kayak and Dark & Bright Cave boat tours (650,000 to 950,000 VND / $26 to $38 USD including seafood lunch and hotel pickup). Before booking along the harbor, ask the property for a 2026 balcony photo or pick a hillside floor on southern Nui Ngoc so your room looks above the central promenade rooftops.
+Morning boat trips start just around the headland. **Ben Beo Pier (Bến Bèo)** sits 1.5 km east of town (a 5-minute, 30,000 VND ($1.20 USD) ride by open-air electric buggy) and is the departure point for 08:00 Lan Ha Bay full-day kayak and Dark & Bright Cave boat tours (650,000 to 950,000 VND / $26 to $38 USD including seafood lunch and hotel pickup). Before booking along the harbor, ask the property for a 2026 balcony photo or pick a hillside floor on southern Nui Ngoc so your room looks above the central promenade rooftops.
 
 ## 2. Cat Co 1, 2 & 3 Cliffside Beach Coves: Luxury Resorts & Karst Panoramas
 
-Just 1.5 km south of Cat Ba Town via a scenic cliffside coastal walkway, three sandy coves—**Cat Co 1, Cat Co 2, and Cat Co 3**—curve into steep limestone headlands facing open Lan Ha Bay. Because these beaches look south toward offshore karst islands rather than the inner harbor, they enjoy unobstructed turquoise water views free from central bay reclamation work.
+Just 1.5 km south of Cat Ba Town via a scenic cliffside coastal walkway, three sandy coves (**Cat Co 1, Cat Co 2, and Cat Co 3**) curve into steep limestone headlands facing open Lan Ha Bay. Because these beaches look south toward offshore karst islands rather than the inner harbor, they enjoy unobstructed turquoise water views free from central bay reclamation work.
 
 Cat Ba's premier swimming beaches and five-star cliff resorts occupy these coves. Spanning the headlands above Cat Co 1 and Cat Co 2, **Flamingo Cat Ba Resorts** features green planted facades, heated indoor pools, and Japanese onsen mineral baths for 2,800,000 to 5,200,000 VND ($112 to $208 USD) per night. Over on Cat Co 3 Beach, **Hôtel Perle d'Orient Cat Ba (MGallery)** delivers French-Indochine luxury, tiered infinity pools, and private beach loungers for 3,500,000 to 6,200,000 VND ($140 to $248 USD) per night. Electric buggies and taxis wait outside both resorts, reaching Nui Ngoc restaurants in 4 minutes (50,000 VND) and Ben Beo Pier in 8 minutes (80,000 VND). Sea temperatures stay warm at 27°C to 30°C from May through October, making Cat Co ideal for early morning swims before afternoon day-trippers arrive from town.
 
@@ -86,6 +85,8 @@ Travelers debating between two nights on land in Cat Ba Town versus one night ab
 
 Overnight cruise packages cost 3,400,000 to 6,000,000 VND ($135 to $240 USD) per person all-inclusive. That price bundles an en-suite ocean-view cabin, four seafood meals, sunset and dawn kayaking through hidden lagoons, and squid fishing. While a town hotel gives you cheaper evening street food and bar options, sleeping on the water lets you kayak mirror-still karsts at 06:30 before a single day boat leaves Ben Beo harbor.
 
+Review [Cat Ba Travel Guide: Island Base, Lan Ha Bay, and Park Time](/destinations/cat-ba-travel-guide/), [Cat Ba to Ninh Binh Transport (2026): Tourist Bus Combo](/plan/cat-ba-to-ninh-binh-transport/), and [Best Islands in Vietnam: Phu Quoc, Con Dao, Cat Ba, and More](/destinations/best-islands-in-vietnam/) to align departure windows and accommodation zones across connected stops.
+
 ## Frequently Asked Questions
 
 ### What is the fastest way from Hanoi Old Quarter to Cat Ba Island hotels in 2026?
@@ -99,12 +100,3 @@ Skip mid-strip hotels directly on central **1 Thang 4 Street**, which face the c
 
 ### Should I bring cash if I stay in Viet Hai Ancient Village?
 Yes. While hotels and restaurants in Cat Ba Town and Cat Co Resorts accept Visa/Mastercard and have ATMs along Nui Ngoc and 1 Thang 4 streets, **Viet Hai Village** has zero ATM machines and intermittent card terminal connectivity. Withdraw 1,500,000 to 2,500,000 VND ($60 to $100 USD) in town before boarding the 45-minute boat from Ben Beo or starting the 12 km National Park trek.
-
----
-
-## Related Ha Long, Lan Ha & Cat Ba Field Guides
-
-- [Cat Ba Travel Guide: Island Base, Lan Ha Bay, and Park Time](/destinations/cat-ba-travel-guide/): Cat Ba travel guide: island base logistics, Lan Ha Bay boat tours, Cannon Fort, Cat Ba National Park hikes, ferry connections from Hanoi, and hotels.
-- [Cat Ba to Ninh Binh Transport (2026): Tourist Bus Combo](/plan/cat-ba-to-ninh-binh-transport/): Cat Ba to Ninh Binh transport: direct tourist bus and ferry combos via Hai Phong expressway vs private transfers. 2026 schedules, fares, and local tips.
-- [Best Islands in Vietnam: Phu Quoc, Con Dao, Cat Ba, and More](/destinations/best-islands-in-vietnam/): Best islands in Vietnam: compare Phu Quoc resort beaches, Con Dao marine tranquility, Cat Ba national park karsts, and Cham Islands diving day trips.
-- [Hanoi to Cat Ba Island Transport: Bus & Ferry Guide (2026)](/plan/hanoi-to-cat-ba-island-transport/): Complete Hanoi to Cat Ba island transport guide: compare tourist combo bus-and-ferry packages, private transfers, Hai Phong speedboats, and travel times.

@@ -7,9 +7,8 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1624
+word_count: 1560
 ---
-
 # Where to Stay in Con Dao (2026): Best Areas & Resorts
 
 Rising from the South China Sea 185 km south of Vung Tau and 85 km off the Mekong Delta coast, the Con Dao archipelago comprises 16 granite islands protected within Con Dao National Park. All visitor hotels, roads, and transport terminals sit on **Con Son Island**, the 76 km² main island. Unlike Phu Quoc, Con Son has zero high-rise mega-casinos, no multi-lane expressways, and fewer than 150 total lodging properties.
@@ -23,10 +22,10 @@ Where you book on this 15 km island dictates how you move after dark. Arrival ga
 
 | Island Zone & Location | Best For | Beach & Swimming Profile | Typical 2026 Nightly Rates (VND / USD) | Distance to Con Son Market |
 | :--- | :--- | :--- | :--- | :--- |
-| **Zone A — Con Son Town Heritage Core** (Ton Duc Thang, Pham Van Dong, Le Duan) | First-time visitors, heritage walkers, evening dining & night market | Seafront promenade behind seawall; 5–10 min walk to An Hai sand | 800,000–3,500,000 VND ($32–$140 USD) | 0.1 to 0.8 km (2–8 mins on foot) |
-| **Zone B — Lo Voi & An Hai Beach** (North & South edges of Con Son Bay, 2 km from center) | Swimmers, families, French-colonial boutique resort stays | Calm, shallow turquoise bay water sheltered by headlands | 750,000–7,800,000 VND ($30–$312 USD) | 1.5 to 3 km (5 mins by electric buggy) |
-| **Zone C — Dat Doc Bay (Bãi Đất Dốc)** (7 km northeast along airport coast road) | Ultra-luxury private pool villas, honeymooners, turtle hatcheries | Private 1.6 km golden crescent beach backed by Lo Voi peaks | 22,000,000–45,000,000 VND ($880–$1,800 USD) | 7 km northeast (12 mins by resort shuttle) |
-| **Zone D — Co Ong & Dam Trau Beach** (12–14 km north near VCS Airport) | Early-morning flight departures, sunset beach lovers, plane spotters | Deep golden sand, warm water, low-flying ATR-72 approaches | 650,000–1,800,000 VND ($26–$72 USD) | 12.5 to 14 km north (20 mins by scooter) |
+| **Zone A: Con Son Town Heritage Core** (Ton Duc Thang, Pham Van Dong, Le Duan) | First-time visitors, heritage walkers, evening dining & night market | Seafront promenade behind seawall; 5–10 min walk to An Hai sand | 800,000–3,500,000 VND ($32–$140 USD) | 0.1 to 0.8 km (2–8 mins on foot) |
+| **Zone B: Lo Voi & An Hai Beach** (North & South edges of Con Son Bay, 2 km from center) | Swimmers, families, French-colonial boutique resort stays | Calm, shallow turquoise bay water sheltered by headlands | 750,000–7,800,000 VND ($30–$312 USD) | 1.5 to 3 km (5 mins by electric buggy) |
+| **Zone C: Dat Doc Bay (Bãi Đất Dốc)** (7 km northeast along airport coast road) | Ultra-luxury private pool villas, honeymooners, turtle hatcheries | Private 1.6 km golden crescent beach backed by Lo Voi peaks | 22,000,000–45,000,000 VND ($880–$1,800 USD) | 7 km northeast (12 mins by resort shuttle) |
+| **Zone D: Co Ong & Dam Trau Beach** (12–14 km north near VCS Airport) | Early-morning flight departures, sunset beach lovers, plane spotters | Deep golden sand, warm water, low-flying ATR-72 approaches | 650,000–1,800,000 VND ($26–$72 USD) | 12.5 to 14 km north (20 mins by scooter) |
 
 ## Con Son Town Heritage Core (Ton Duc Thang Seafront, Nguyen Hue & Pham Van Dong)
 
@@ -65,6 +64,8 @@ A cluster of relaxed homestays and low-key beach hotels in Co Ong (650,000 to 1,
 2. **Match your beach orientation to the season:** From March to September, seas are glassy across all four zones (peak diving visibility of 15 to 25 meters and sea turtle nesting); from November to February, stay on the sheltered southern side of **An Hai Beach** or inside **Con Son Town** to avoid strong northeast onshore gusts.
 3. **Reserve airport or Ben Dam pier transfers 24 hours prior:** Con Dao has no Grab app; email your flight number (`VN8059` or similar) or Superdong ferry arrival time to your hotel front desk so their 40,000 to 50,000 VND shuttle van meets you at the gate.
 
+Pair this section with [Where to Stay in Soc Trang (2026): Hotels & Port Stays](/destinations/where-to-stay-in-soc-trang/), [Con Dao vs Phu Quoc: Which Vietnam Island is Better? (2026)](/compare/con-dao-vs-phu-quoc/), and [Best Beaches in Vietnam: Where to Go by Month](/destinations/best-beaches-in-vietnam/) when finalizing your itinerary and local transfers.
+
 ## Frequently Asked Questions
 
 ### Should I stay in Con Son Town or near Dam Trau Beach?
@@ -75,11 +76,3 @@ Bring at least 3,000,000 to 5,000,000 VND ($120 to $200 USD) in physical cash pe
 
 ### Can non-guests visit the beach at Six Senses Con Dao in Dat Doc Bay?
 While all beaches in Vietnam are legally public below the high-water mark, Dat Doc Bay is physically enclosed by steep mountain headlands and the private access road of Six Senses Con Dao. Non-guests cannot walk through the resort grounds without a confirmed spa or dining reservation; for open public golden sand, head 6 km further north to Dam Trau Beach or swim at An Hai Beach in town.
-
----
-
-## Related Coastal & Island Field Guides
-
-- [Where to Stay in Soc Trang (2026): Hotels & Port Stays](/destinations/where-to-stay-in-soc-trang/): Where to stay in Soc Trang: central city hotels near Khmer pagodas vs Tran De port transit stays for Con Dao ferries. 2026 room rates and travel advice.
-- [Con Dao vs Phu Quoc: Which Vietnam Island is Better? (2026)](/compare/con-dao-vs-phu-quoc/): Con Dao vs Phu Quoc comparison: compare pristine turtle beaches, national park hiking, flight logistics, luxury resorts, nightlife, and travel costs.
-- [Best Beaches in Vietnam: Where to Go by Month](/destinations/best-beaches-in-vietnam/): Discover the best beaches in Vietnam by month: compare Phu Quoc dry season in Dec–Apr, Da Nang surf swells, Con Dao turtle nesting, and flight options.

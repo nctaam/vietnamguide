@@ -9,10 +9,9 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
 word_count: 1466
 ---
-
 # Cham Islands Travel Guide: Hoi An Day Trip or Overnight?
 
-Rising out of the South China Sea `15 kilometers` (`8 nautical miles`) east of Cua Dai Beach (`Biển Cửa Đại`), the Cham Islands (`Cù Lao Chàm`) form an eight-island granitic archipelago designated as a UNESCO World Biosphere Reserve in 2009. Only the largest island—Hon Lao (`Hòn Lao`, `13.8 km²`, rising `517 meters` above the water)—is inhabited, home to roughly `2,900` residents across fishing hamlets at Bai Lang (`Bãi Làng`) and Bai Huong (`Bãi Hương`).
+Rising out of the South China Sea `15 kilometers` (`8 nautical miles`) east of Cua Dai Beach (`Biển Cửa Đại`), the Cham Islands (`Cù Lao Chàm`) form an eight-island granitic archipelago designated as a UNESCO World Biosphere Reserve in 2009. Only the largest island (Hon Lao (`Hòn Lao`, `13.8 km²`, rising `517 meters` above the water)) is inhabited, home to roughly `2,900` residents across fishing hamlets at Bai Lang (`Bãi Làng`) and Bai Huong (`Bãi Hương`).
 
 Because high-speed canoes cross from Hoi An's Cua Dai Pier (`Bến Cửa Đại`) to Bai Lang Pier in just `15 to 20 minutes`, over `90%` of visitors treat the archipelago as a `08:00–14:00` package day trip. Yet the moment the last afternoon speedboats depart back to the mainland at `14:30`, Hon Lao transforms from a busy beach-lunch hub into one of central Vietnam's quietest island communities. This destination guide compares a Hoi An day trip against an overnight homestay, detailing 2026 boat tariffs, mandatory conservation fees, reef snorkeling sites, and seasonal rough-sea port closures.
 
@@ -56,11 +55,11 @@ Staying one night in a family homestay at **Bai Lang**, **Bai Ong**, or the sout
 - **Bai Xep (`Bãi Xếp`):** A small, undeveloped cove `2 km` south of Bai Lang with no restaurants or tour buffets, backed by coastal boulders and a healthy nearshore coral shelf just `20 meters` from the sand.
 - **Bai Chong (`Bãi Chồng`):** Positioned `3 km` south of Bai Lang, known for rounded granitic boulders stacked like giant pebbles, a freshwater mountain stream, and shaded hammocks.
 - **Bai Huong (`Bãi Hương`):** A quiet fishing hamlet at the southern end of the coastal road (`5 km` from Bai Lang), ideal for travelers seeking authentic village homestays and wooden sampan coral tours off Hon Tai (`Hòn Tai`).
-- **Bai Bac (`Bãi Bắc`):** Located on the northern tip of Hon Lao (`4 km` north of Bai Lang via the forested ridge road), this secluded cove serves as a monitored sea-turtle conservation zone and hosts high-end eco-charter anchorage during calm summer months.
+- **Bai Bac (`Bãi Bắc`):** Located on the northern tip of Hon Lao (`4 km` north of Bai Lang via the forested ridge road), this secluded cove operates as a monitored sea-turtle conservation zone and hosts high-end eco-charter anchorage during calm summer months.
 
 ### Snorkeling vs. Certified SCUBA Diving Sites Around the Archipelago
 Because the Cham Islands Marine Protected Area (`Khu Bảo tồn Biển Cù Lao Chàm`) encompasses `135` species of hard and soft corals across eight granitic islands, water clarity and reef health vary significantly between standard mass-tour stops and outer island dive walls:
-- **Bai Xep (`Bãi Xếp`) & Hon Nhan (`Hòn Nhàn`):** The primary shallow-water snorkeling reefs (`2 to 6 meters` depth) used by morning high-speed canoe tours. Expect large table corals (*Acropora*), blue sea stars, and damselfish schools—best visited before `10:00` or via a private wooden sampan (`350,000–500,000 VND` chartered from Bai Lang or Bai Huong) after `14:30`.
+- **Bai Xep (`Bãi Xếp`) & Hon Nhan (`Hòn Nhàn`):** The primary shallow-water snorkeling reefs (`2 to 6 meters` depth) used by morning high-speed canoe tours. Expect large table corals (*Acropora*), blue sea stars, and damselfish schools, best visited before `10:00` or via a private wooden sampan (`350,000–500,000 VND` chartered from Bai Lang or Bai Huong) after `14:30`.
 - **Hon Dai (`Hòn Dài`) & Hon Tai (`Hòn Tai`):** Sheltered on their leeward eastern walls (`6 to 18 meters` depth), these outer islands are the main mooring zones for custom wooden boats operated by PADI and SSI dive centers out of Hoi An (`2,200,000–2,650,000 VND` for a 2-tank certified dive trip, or `2,400,000 VND` for a Discover Scuba introductory dive). During peak summer clarity (**May through August**), underwater visibility reaches `12 to 20 meters` over gorgonian sea fans, nudibranchs, moray eels, and schooling barracuda.
 
 ### Cultural Heritage Landmarks on Hon Lao Island
@@ -105,7 +104,7 @@ Use this line-item tariff ledger to budget exact mainland transfers, marine bios
 We strongly advise against planning a Cham Islands trip between **October and January**. Northeast monsoon winds create `2.0 to 3.5-meter` swells across the Cua Dai channel, underwater visibility drops below `2 meters` from river silt, and port authorities routinely ban all speedboat departures. During winter, spend your Hoi An days exploring [My Son Sanctuary](/destinations/best-things-to-do-in-hoi-an/), cycling Tra Que Village, or taking the [Cham Islands Day Trip Guide](/plan/cham-islands-day-trip-guide/) alternatives on the mainland.
 
 ### Is the wooden supply boat (`Tàu gỗ`) better than the high-speed canoe?
-The `07:30` wooden supply boat (`150,000–200,000 VND` for foreign passengers, `75 to 90 minutes` crossing) is an atmospheric way to travel alongside local market vendors and cargo sacks, but its slow hull rolls heavily in any cross-swell and its single return departure from Bai Lang leaves early at `11:30`—making it impractical for a day trip. Only take the wooden boat if you are staying overnight on a calm summer morning (**May to August**) and want the slow maritime photography experience; otherwise, take the `18-minute` high-speed canoe.
+The `07:30` wooden supply boat (`150,000–200,000 VND` for foreign passengers, `75 to 90 minutes` crossing) is an atmospheric way to travel alongside local market vendors and cargo sacks, but its slow hull rolls heavily in any cross-swell and its single return departure from Bai Lang leaves early at `11:30`, making it impractical for a day trip. Only take the wooden boat if you are staying overnight on a calm summer morning (**May to August**) and want the slow maritime photography experience; otherwise, take the `18-minute` high-speed canoe.
 
 ### Are there ATMs, pharmacies, or reliable Wi-Fi on the Cham Islands?
 Hon Lao Island has **no bank branches or ATMs**, though family homestays and seafood restaurants in Bai Lang and Bai Huong provide stable 4G mobile coverage (`Viettel` and `Vinaphone`) and fiber Wi-Fi. A small commune health clinic operates near Bai Lang Pier for basic first aid, while seasickness tablets (`thuốc chống say sóng`), sunscreen, and cash (`1,500,000–2,000,000 VND` per person) should always be purchased in Hoi An before heading to Cua Dai Pier.

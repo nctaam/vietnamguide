@@ -6,10 +6,9 @@ description: "Fast catamarans across 120 km: Superdong and Phu Quoc Express spee
 travel_cluster: "mekong_delta"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 10
-word_count: 1966
+reading_time_minutes: 9
+word_count: 1731
 ---
-
 # Rach Gia to Phu Quoc Ferry: Speedboat Schedules, Fares, and Sea Port Logistics
 
 Connecting the southern mainland of the Mekong Delta to the island of Phu Quoc, the **Rach Gia to Phu Quoc maritime corridor** spans approximately **120 kilometers** across the eastern basin of the Gulf of Thailand. For overland travelers journeying through southwestern Vietnam, high-speed passenger ferries provide an economical and scenic alternative to commercial domestic flights.
@@ -151,7 +150,7 @@ The Gulf of Thailand is an enclosed sea basin, but weather varies dramatically b
 If a July–October monsoon depression cancels high-speed catamarans out of Rach Gia Port for 24 to 72 hours, do not sit idle at the pier. Pivot rapidly to air or sheltered short-sea backups:
 
 - **Option A — Shift 90 km North to Ha Tien Port (Shorter 45 km Crossing)**: Occasionally the Port Authority halts the exposed **120 km** Rach Gia run while keeping the sheltered **45 km** (**75 minutes**) [Ha Tien to Phu Quoc Ferry](/plan/ha-tien-to-phu-quoc-ferry/) corridor open (Superdong / Phu Quoc Express **230,000 VND to 250,000 VND / $9.20–$10.00 USD**; Thanh Thoi Ro-Ro **185,000 VND / $7.40 USD**). A taxi north along QL80 takes **2.0 hours** (**950,000 VND to 1,150,000 VND / $38.00–$46.00 USD**).
-- **Option B — Direct Regional Flights via Can Tho (VCA) or HCMC (SGN) to Phu Quoc (PQC)**: When every Kien Giang port shuts down completely, take a **2.5 hours** FUTA coach (**110 km**, **140,000 VND to 170,000 VND / $5.60–$6.80 USD**) back to Can Tho for direct **55 minutes** flights from Can Tho Airport (`VCA`) to Phu Quoc (`PQC`) (**1,250,000 VND to 1,950,000 VND / $50.00–$78.00 USD**). Alternatively, **Rach Gia Airport (`VKG`)** sits just **11 km** (**20 minutes**, **140,000 VND / $5.60 USD** taxi) from the pier with **50 minutes** VASCO ATR-72 flights to Saigon (`SGN`, **1,350,000 VND to 1,850,000 VND / $54.00–$74.00 USD**), connecting straight onto hourly **60 minutes** `SGN → PQC` jets (**1,100,000 VND to 1,900,000 VND / $44.00–$76.00 USD**). Compare every mainland pier and flight fallback in our master [Phu Quoc Ferry Guide](/plan/phu-quoc-ferry-guide/).
+- **Option B: Direct Regional Flights via Can Tho (VCA) or HCMC (SGN) to Phu Quoc (PQC)**: When every Kien Giang port shuts down completely, take a **2.5 hours** FUTA coach (**110 km**, **140,000 VND to 170,000 VND / $5.60–$6.80 USD**) back to Can Tho for direct **55 minutes** flights from Can Tho Airport (`VCA`) to Phu Quoc (`PQC`) (**1,250,000 VND to 1,950,000 VND / $50.00–$78.00 USD**). Alternatively, **Rach Gia Airport (`VKG`)** sits just **11 km** (**20 minutes**, **140,000 VND / $5.60 USD** taxi) from the pier with **50 minutes** VASCO ATR-72 flights to Saigon (`SGN`, **1,350,000 VND to 1,850,000 VND / $54.00–$74.00 USD**), connecting straight onto hourly **60 minutes** `SGN → PQC` jets (**1,100,000 VND to 1,900,000 VND / $44.00–$76.00 USD**). Compare every mainland pier and flight fallback in our master [Phu Quoc Ferry Guide](/plan/phu-quoc-ferry-guide/).
 
 ---
 
@@ -173,19 +172,3 @@ Planning the return crossing from Phu Quoc back to the mainland requires attenti
 1. **Bai Vong Port Departure Timings:** Return ferries depart Bai Vong Port daily at **08:00 AM, 10:20 AM, 13:00 PM, and 14:00 PM**.
 2. **Transit Buffer from Hotels:** Duong Dong hotels sit 20 to 25 minutes from Bai Vong Port (taxi: **150,000 to 220,000 VND**). Southern resorts in An Thoi or Sunset Town require 30 to 35 minutes (taxi: **250,000 to 320,000 VND**). Schedule your checkout to reach Bai Vong Port 40 minutes before gangway closure.
 3. **Connecting Onward to Can Tho:** Upon arriving back at Rach Gia Port around 15:30 PM, take a short 10-minute taxi (**50,000 VND**) to Rach Gia Interprovincial Bus Station (*Ben Xe Rach Gia*). Hourly FUTA buses depart throughout the evening to Can Tho Central Bus Station (2.5 hours, **140,000 to 170,000 VND**), allowing travelers to settle into Mekong Delta homestays before dinner.
-
----
-
-## Frequently Asked Questions (2026)
-
-### Can I book ferry tickets online in advance?
-Yes. Reserve tickets through authorized operator websites or vetted booking platforms at least **48 hours** ahead, especially during the dry season (December to April). After payment, an electronic ticket with a QR barcode arrives by email so pier agents scan it straight from your phone screen.
-
-### Is the VIP cabin on Phu Quoc Express worth the extra cost?
-For an additional **200,000 VND (approx. $8 USD)**, the VIP class on the upper deck provides spacious, reclining leather captain chairs with extra legroom, quieter surroundings with fewer passengers, private restrooms, and direct access to the private upper viewing deck. For long-legged travelers or those seeking tranquility, the upgrade is an exceptional value.
-
-### Can foreign tourists use the 30-day Phu Quoc visa exemption when arriving by ferry from Rach Gia?
-No. The unilateral 30-day Phu Quoc visa exemption applies **only** to foreign passport holders entering Phu Quoc directly from an international territory (via direct international flight or direct cruise ship from outside Vietnam). If you enter mainland Vietnam via Hanoi, Ho Chi Minh City, or a land border to reach Rach Gia, you are already inside Vietnam under standard visa or eVisa rules.
-
-### How do I get from Can Tho to Rach Gia port?
-Frequent air-conditioned buses operated by **Phuong Trang (FUTA Bus Lines)** depart from the Can Tho Central Bus Station (*Ben Xe Trung Tam Can Tho*) every hour between 05:00 AM and 18:00 PM. The 110-kilometer trip costs **140,000 to 170,000 VND** and takes roughly 2.5 to 3.0 hours, terminating at Rach Gia Bus Station, from where a 10-minute taxi ride brings you directly to the ferry terminal.

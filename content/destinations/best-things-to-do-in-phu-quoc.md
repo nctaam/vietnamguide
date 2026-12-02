@@ -7,9 +7,8 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 18
-word_count: 3690
+word_count: 3694
 ---
-
 # Best Things to Do in Phu Quoc (2026): Hon Thom Cable Car, An Thoi Islands, Beaches & 30-Day Visa Free
 
 Floating in the warm turquoise waters of the **Gulf of Thailand (Vịnh Thái Lan)** 45 kilometers west of Ha Tien and 120 kilometers west of Rach Gia Port, **Phu Quoc (Đảo Ngọc Phú Quốc, 574 km²)** is Vietnam's largest island and the **only destination in the country with a universal 30-Day Visa-Free Direct Entry Policy for all foreign nationalities**. Passport holders from the United States, Canada, Australia, India, or any European state who fly directly into **Phu Quoc International Airport (PQC)** from an international hub (such as Bangkok, Kuala Lumpur, Singapore, Seoul, or Taipei) and stay strictly on the island receive an automatic **30-day visa-free entry stamp (0 VND / $0.00 USD)** upon arrival.
@@ -111,6 +110,8 @@ On Day 3, start at 08:00 at cliffside **Chùa Hộ Quốc (0 VND)**, tour **Phu 
 
 ---
 
+Consult [Phu Quoc Island Travel Guide (`/destinations/phu-quoc-travel-guide/`)](/destinations/phu-quoc-travel-guide/), [Where to Stay in Rach Gia: Ferry Port vs City Stays (`/destinations/where-to-stay-in-rach-gia/`)](/destinations/where-to-stay-in-rach-gia/), and [Con Dao vs Phu Quoc Island Comparison (`/compare/con-dao-vs-phu-quoc/`)](/compare/con-dao-vs-phu-quoc/) for neighboring fares, timetables, and neighborhood comparisons.
+
 ## Frequently Asked Questions (FAQ)
 
 ### Who qualifies for the 30-Day Visa-Free entry to Phu Quoc in 2026?
@@ -124,11 +125,3 @@ For **80% of first-time independent travelers**, staying in **Central Phu Quoc (
 
 ### When is the best time of year to visit Phu Quoc?
 The prime dry, sunny season in Phu Quoc runs for 6 months from **November through April** (daytime temperatures 26°C–31°C, sea surface temperature 28°C, calm turquoise water with 10-meter visibility on the West Coast and Starfish Beach, and low monthly rainfall of 30 mm to 60 mm). **May through October** brings the southwest monsoon season (hotel rates drop by 30% to 50%, saving $30.00 to $90.00 USD per night; while West Coast beaches experience afternoon rain showers and 1.2-meter waves, East Coast **Bãi Sao** and **Bãi Khem** remain sheltered and swimmable).
-
----
-
-## Related Coastal Island & Southern Delta Guides
-- [Phu Quoc Island Travel Guide (`/destinations/phu-quoc-travel-guide/`)](/destinations/phu-quoc-travel-guide/)
-- [Where to Stay in Rach Gia: Ferry Port vs City Stays (`/destinations/where-to-stay-in-rach-gia/`)](/destinations/where-to-stay-in-rach-gia/)
-- [Con Dao vs Phu Quoc Island Comparison (`/compare/con-dao-vs-phu-quoc/`)](/compare/con-dao-vs-phu-quoc/)
-- [Vietnam E-Visa Official 2026 Guide (`/plan/vietnam-evisa/`)](/plan/vietnam-evisa/)

@@ -7,9 +7,8 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1933
+word_count: 1902
 ---
-
 # Da Lat Waterfalls Guide: Top 5 Falls, Routes & Map (2026)
 
 Perched on the Lang Biang Plateau at an elevation of 1,500 meters above sea level in Lam Dong Province, the highland city of **Da Lat** sits atop a stepped volcanic fault zone where the Cam Ly and Da Nhim rivers drop 400 meters to 700 meters toward the southern plains. Cool pine-scented air (averaging 15°C to 24°C year-round with 80% relative humidity) and 1,800 millimeters of annual rainfall feed Southeast Asia's most concentrated network of granite and basalt waterfalls within a 50-kilometer radius of Xuan Huong Lake.
@@ -127,6 +126,8 @@ Rather than riding out and back twice, link Da Lat's three signature waterfalls 
 
 ---
 
+Check [Da Lat Travel Guide](/destinations/da-lat-travel-guide/), [Nha Trang Travel Guide](/destinations/nha-trang-travel-guide/), and [Using Grab in Vietnam](/plan/grab-in-vietnam-guide/) before booking overnight rooms or intercity tickets along this corridor.
+
 ## Frequently Asked Questions
 
 ### Which waterfall is best if I only have half a day in Da Lat?
@@ -140,10 +141,3 @@ Yes, when booked with one of the licensed Da Lat adventure operators (**1,950,00
 
 ### What is the best month to photograph Pongour and Datanla Waterfalls?
 Visit between **September and December** (late rainy season into early dry season). During this 4-month window, upstream highland reservoirs remain full so Pongour's entire 100-meter basalt amphitheater roars with white water, while morning skies stay crisp and sunny (18°C to 22°C) before afternoon clouds build.
-
----
-
-## Related Central Highlands & Coastal Guides
-- [Da Lat Travel Guide](/destinations/da-lat-travel-guide/): Best boutique pine-valley neighborhoods, Lang Biang Peak hikes, and night market dining.
-- [Nha Trang Travel Guide](/destinations/nha-trang-travel-guide/): Connecting from Da Lat down the 135 km Khanh Le mountain pass (QL27C) to coastal beaches.
-- [Using Grab in Vietnam](/plan/grab-in-vietnam-guide/): How to book multi-stop 8-hour GrabCar charters in Da Lat without haggling over meter fares.

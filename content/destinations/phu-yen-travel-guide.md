@@ -7,9 +7,8 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1808
+word_count: 1767
 ---
-
 # Phu Yen Travel Guide: Basalt Cliffs, Easternmost Sunrise, and Coastal Drives
 
 Phu Yen province occupies a pristine coastal expanse of south-central Vietnam, positioned between the granite massif of Cu Mong Pass to the north and the sea cliffs of Deo Ca Pass to the south. Celebrated nationally as the "Land of Yellow Flowers on Green Grass" following Victor Vu’s acclaimed 2015 cinematic adaptation, the province presents a striking juxtaposition of wild volcanic shorelines, vast lagoons, and fertile agricultural deltas nourished by the Da Rang river.
@@ -171,7 +170,7 @@ Dominating the central oceanfront square of Tuy Hoa, Nghinh Phong Tower has rapi
 
 The structure consists of twin towering stone columns: the taller pillar measures 35 meters in height, representing Father Lac Long Quan, while its 30-meter companion represents Mother Au Co. Between the columns lies a narrow pedestrian wind corridor (*khe gió*), through which coastal sea breezes funnel to create natural acoustic resonant tones. 
 
-At night, high-tech architectural illumination projects dynamic light shows across the faceted stone columns. The expansive stone plaza serves as the city's favorite evening gathering point for families, skaters, and walkers.
+At night, high-tech architectural illumination projects dynamic light shows across the faceted stone columns. The expansive stone plaza is the city's favorite evening gathering point for families, skaters, and walkers.
 
 ### Nhan Cham Tower (Tháp Nhạn)
 
@@ -352,9 +351,3 @@ The signature dish is *mắt cá ngừ đại dương* (braised ocean tuna eyes 
 |       | Evening (18:00)    | Sunset drinks at beach cafes along Doc Lap boulevard     |
 +-------+--------------------+----------------------------------------------------------+
 ```
-
----
-
-## Related Coastal & Island Field Guides
-
-- [Where to Stay in Phu Yen (2026): Best Areas & Resorts](/destinations/where-to-stay-in-phu-yen/): Where to stay in Phu Yen: Tuy Hoa city beach hotels vs Xuan Dai bay luxury villas and Bai Xep seaside resorts with 2026 nightly hotel room rates in VND.

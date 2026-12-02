@@ -7,9 +7,8 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1482
+word_count: 1406
 ---
-
 # Ly Son Island Travel Guide (2026): Volcanic Cliffs, Sa Ky Speedboat, Dao Be & Garlic Kingdom
 
 Forged by five extinct volcanic craters that erupted between **25 million and 1 million years ago** just **`15 nautical miles` (`28 kilometers`)** off the coast of Quang Ngai Province in central Vietnam, **Ly Son Island (`Đảo Lý Sơn` / `Cù Lao Ré`)** looks unlike any other island in Southeast Asia. Instead of palm-fringed resort strips, Ly Son's `10-square-kilometer` footprint presents **towering black-basalt sea cliffs (`Hang Câu` and `Đỉnh Thới Lới`)**, a natural volcanic-lava sea arch (**`Cổng Tò Vò`**), a 400-year-old pagoda carved directly inside a coastal basalt cavern (**`Chùa Hang`**), and geometric patchwork fields where farmers layer white coral sand over black volcanic soil to cultivate Vietnam's famous **single-clove "lonely garlic" (`Tỏi Cô Đơn Lý Sơn`)**.
@@ -52,25 +51,25 @@ Once your 35-minute high-speed ferry docks at the modern **Ben Dinh Passenger Po
 ### 1. Mount Thoi Loi (`Đỉnh Thới Lới`, `169m`) & The Extinct Crater Freshwater Lake
 Ride the dramatic concrete cliff road winding up the eastern flank of **Thoi Loi Mountain (`Núi Thới Lới`)**—the highest of Ly Son's five volcanic cones. At the summit rim (`169 meters` above the sea), you stand between two contrasting worlds: on your left sits a bowl-shaped **extinct volcanic caldera converted into a freshwater reservoir (`Hồ Nước Ngọt Đỉnh Thới Lới`)** that irrigates the island's garlic fields below; on your right, sheer basalt cliffs drop vertically into the sapphire-blue East Sea beside the `20-meter` national flagpole (`Cột Cờ Tổ Quốc Đảo Lý Sơn`).
 
-### 2. Hang Cau Cliffs (`Hang Câu`) — Wave-Sculpted Layered Tephra Walls
+### 2. Hang Cau Cliffs (`Hang Câu`): Wave-Sculpted Layered Tephra Walls
 Directly beneath the northeastern base of Thoi Loi volcano, thousands of years of wind and pounding surf have carved **Hang Cau (`Hang Câu`)** into undulating, overhanging ribbons of dark volcanic tuff and stratified ash layers (`rising 30 meters above a shallow coral-stone beach`). Come here between **`14:30 and 17:00 PM`** when the afternoon sun sits behind the cliff, rent a clear kayak or paddleboard (`100,000 VND/hour`), and snorkel in the shallow reef pools.
 
-### 3. Hang Pagoda (`Chùa Hang` / `Thiên Khổng Thạch Tự` — Est. 17th Century)
+### 3. Hang Pagoda (`Chùa Hang` / `Thiên Khổng Thạch Tự`: Est. 17th Century)
 Five hundred meters west of Hang Cau, a flight of stone steps shaded by ancient *Bàng Vuông* (`sea poison trees` with square lantern-shaped blossoms) descends the sea cliff into **Hang Pagoda (`Chùa Hang`)**. Founded over 400 years ago during the reign of Emperor Le Kinh Tong, the entire Buddhist sanctuary is housed inside a **`24-meter-deep`, `20-meter-wide` natural volcanic sea cave** where cool freshwater drips from the flat basalt ceiling onto stone lotus altars.
 
 ### 4. To Vo Volcanic Lava Arch (`Cổng Tò Vò`) & Duc Pagoda (`Chùa Đục`)
-On the western tip of the island (`Thôn Tây`), solidified black lava flowing from **Gieng Tien Volcano (`Núi Giếng Tiền`)** hit the cold seawater millions of years ago and eroded into **`Cổng Tò Vò`**—a `2.5-meter-high`, `20-meter-long` natural black-rock arch spanning the tide pools (`the #1 sunset silhouette spot on the island at 17:15–18:00 PM`). Immediately behind To Vo Arch, climb the 100 stone steps up the cliff face to **Duc Pagoda (`Chùa Đục`)** and the `27-meter` white **Quan Am (`Goddess of Mercy`) Statue** perched inside the mouth of Gieng Tien crater.
+On the western tip of the island (`Thôn Tây`), solidified black lava flowing from **Gieng Tien Volcano (`Núi Giếng Tiền`)** hit the cold seawater millions of years ago and eroded into **`Cổng Tò Vò`**, a `2.5-meter-high`, `20-meter-long` natural black-rock arch spanning the tide pools (`the #1 sunset silhouette spot on the island at 17:15–18:00 PM`). Immediately behind To Vo Arch, climb the 100 stone steps up the cliff face to **Duc Pagoda (`Chùa Đục`)** and the `27-meter` white **Quan Am (`Goddess of Mercy`) Statue** perched inside the mouth of Gieng Tien crater.
 
 ### 5. The Coral-Sand Garlic Fields (`Cánh Đồng Tỏi Lý Sơn`) & Whale Skeleton Temple (`Lăng Tân`)
-Looking down from Thoi Loi or Gieng Tien volcano, the island's interior resembles a giant emerald chessboard. Every September (`planting season`) through February (`harvest season`), Ly Son families haul fresh **crushed white coral sand (`cát trắng san hô`)** from the sea and spread a `5-centimeter` layer over red-black volcanic basalt clay mixed with sea-moss fertilizer to grow aromatic **Ly Son Garlic (`Tỏi Lý Sơn`)** and prized **Single-Clove "Lonely Garlic" (`Tỏi Cô Đơn`, `900,000–1,400,000 VND/kg` vs `150,000–220,000 VND/kg` for regular multi-clove Ly Son garlic)**. Along the southern harbor, stop at **Lang Tan (`Lăng Tân`)** to view the restored **`22-meter-long`, `18-ton` skeleton of a sacred baleen whale (`Cá Ông` — revered by central Vietnamese fishermen as the guardian of sailors)**.
+Looking down from Thoi Loi or Gieng Tien volcano, the island's interior resembles a giant emerald chessboard. Every September (`planting season`) through February (`harvest season`), Ly Son families haul fresh **crushed white coral sand (`cát trắng san hô`)** from the sea and spread a `5-centimeter` layer over red-black volcanic basalt clay mixed with sea-moss fertilizer to grow aromatic **Ly Son Garlic (`Tỏi Lý Sơn`)** and prized **Single-Clove "Lonely Garlic" (`Tỏi Cô Đơn`, `900,000–1,400,000 VND/kg` vs `150,000–220,000 VND/kg` for regular multi-clove Ly Son garlic)**. Along the southern harbor, stop at **Lang Tan (`Lăng Tân`)** to view the restored **`22-meter-long`, `18-ton` skeleton of a sacred baleen whale (`Cá Ông`, revered by central Vietnamese fishermen as the guardian of sailors)**.
 
 ---
 
-## Half-Day Excursion to `Đảo Bé` (`An Bình` Islet — The "Maldives of Central Vietnam")
+## Half-Day Excursion to `Đảo Bé` (`An Bình` Islet: The "Maldives of Central Vietnam")
 
 Never visit Ly Son without spending a morning (`08:00 AM to 12:30 PM`) on **Little Island (`Đảo Bé` / `Xã Đảo An Bình`)**:
 - **How the Speedboat Works**: Walk to the `Đảo Bé` jetty inside **Ben Dinh Port** at **`07:30–08:30 AM`** and buy a **`120,000–140,000 VND` (`~$5.20 USD`) round-trip composite canoe ticket**. The canoe crosses the 3-nautical-mile channel in just **`10 to 12 minutes`** and gives you a color-coded boarding token for the return boat (`11:30 AM–13:30 PM`).
-- **What to Do on `Đảo Bé`**: Hop onto an open-air electric buggy (`xe điện`, `20,000–30,000 VND`) or walk 10 minutes across the tiny island through colorful coral-stone village lanes to **`Bãi Ngang` (`Back Beach`)**—a crescent cove framed by jet-black volcanic lava boulders (`Bãi Đá Cổ`) and translucent turquoise water. Rent a wooden basket boat (`thúng chai`) and snorkel mask (`60,000–100,000 VND`) to float over shallow coral gardens and golden `rong mơ` (`sargassum seaweed`) beds, then sip iced coconut water shaded by pandanus trees (`cây dứa dại`).
+- **What to Do on `Đảo Bé`**: Hop onto an open-air electric buggy (`xe điện`, `20,000–30,000 VND`) or walk 10 minutes across the tiny island through colorful coral-stone village lanes to **`Bãi Ngang` (`Back Beach`)**, a crescent cove framed by jet-black volcanic lava boulders (`Bãi Đá Cổ`) and translucent turquoise water. Rent a wooden basket boat (`thúng chai`) and snorkel mask (`60,000–100,000 VND`) to float over shallow coral gardens and golden `rong mơ` (`sargassum seaweed`) beds, then sip iced coconut water shaded by pandanus trees (`cây dứa dại`).
 
 ---
 
@@ -89,27 +88,29 @@ Never visit Ly Son without spending a morning (`08:00 AM to 12:30 PM`) on **Litt
 Because 90% of island restaurants, ATMs (`Agribank` and `VietinBank` near the district center), scooter rentals, and the morning speedboat jetty to `Đảo Bé` cluster along the southern coast of **`Đảo Lớn`**, most travelers base themselves on the main island:
 - **Best Seafront Resort (`4-Star Comfort & Infinity Pool`)**: **Ly Son Pearl Island Hotel & Resort** (`Thôn Đông, An Hải; 1,250,000–2,300,000 VND / $50–$92 USD/night`), featuring an ocean-view infinity pool built right over the black volcanic rock reef and a full buffet breakfast.
 - **Best Mid-Range Harbor Hotels (`Walking Distance to Bến Đình Port & Night Seafood Market`)**: **Mường Thanh Holiday Lý Sơn Hotel** (`950,000–1,600,000 VND`) and **Central Ly Son Hotel** (`550,000–900,000 VND`).
-- **Best Boutique Coastal Homestays (`Near Hang Câu & Đảo Bé`)**: **Angel Ly Son Homestay**, **Bình Yên Homestay**, or rustic wooden beach bungalows on **`Đảo Bé` (`An Bình`)** (`300,000–650,000 VND/night` — note that `Đảo Bé` now has 24-hour solar/grid electricity, though dinner options after `19:00 PM` are much quieter than on `Đảo Lớn`).
+- **Best Boutique Coastal Homestays (`Near Hang Câu & Đảo Bé`)**: **Angel Ly Son Homestay**, **Bình Yên Homestay**, or rustic wooden beach bungalows on **`Đảo Bé` (`An Bình`)** (`300,000–650,000 VND/night`, note that `Đảo Bé` now has 24-hour solar/grid electricity, though dinner options after `19:00 PM` are much quieter than on `Đảo Lớn`).
 
 ---
 
 ## Step-by-Step HowTo: Planning a 2-Day / 1-Night (`or 3D2N`) Ly Son Island Itinerary
 
-### 1. First Step — Day 1 Morning: Board the `08:30 AM` Sa Ky Fast Ferry & Explore Eastern `Đảo Lớn`
+### 1. First Step: Day 1 Morning: Board the `08:30 AM` Sa Ky Fast Ferry & Explore Eastern `Đảo Lớn`
 Arrive at **`Cảng Sa Kỳ`** by `07:45 AM` with your original passport to board the `08:30 AM` high-speed ferry (`182,000–205,000 VND`), docking at `Bến Đình` on Ly Son at `09:10 AM`. Check into **Ly Son Pearl Island Hotel & Resort** (`the island's top 4-star seafront hotel with an oceanfront infinity pool, 1,200,000–2,200,000 VND/night`) or a coastal homestay near Hang Cau (`350,000–650,000 VND/night`). Rent a scooter (`150,000 VND`) and ride up **`Đỉnh Thới Lới`** crater before descending to **`Hang Câu`** and **`Chùa Hang`** in the afternoon.
 
-### 2. Second Step — Day 1 Sunset: `Cổng Tò Vò` Lava Arch, `Chùa Đục` & Ben Dinh Harbor Seafood
+### 2. Second Step: Day 1 Sunset: `Cổng Tò Vò` Lava Arch, `Chùa Đục` & Ben Dinh Harbor Seafood
 At **`16:30 PM`**, ride across the island through the coral-sand garlic fields to **`Chùa Đục`** (`climbing into Gieng Tien crater`) and watch sunset through the black basalt arch of **`Cổng Tò Vò` (`17:15–18:00 PM`)**. Spend the evening dining on grilled sea urchin, garlic stem salad (`gỏi tỏi`), and steamed squid at the open-air seafood stalls along **Ben Dinh Harbor**.
 
-### 3. Final Step — Day 2 Morning: Speedboat to `Đảo Bé` (`An Bình`) & Afternoon Ferry Back to Mainland
+### 3. Final Step: Day 2 Morning: Speedboat to `Đảo Bé` (`An Bình`) & Afternoon Ferry Back to Mainland
 Catch the **`08:00 AM` speedboat (`130,000 VND` round-trip, `12 minutes`)** from Ben Dinh across to **`Đảo Bé` (`An Bình`)**, swim and snorkel in the crystal-clear volcanic boulder cove of **`Bãi Ngang`**, return to the main island at `11:30 AM` for lunch and buying a jar of **Black Fermented Lonely Garlic (`Tỏi Đen Cô Đơn Lý Sơn`, `250,000–400,000 VND`)**, and board the **`13:30 or 15:00 PM` fast ferry** back to Sa Ky Port.
 
 ---
 
+Consult [Where to Stay in Quang Ngai (2026): City vs Sa Ky Port](/destinations/where-to-stay-in-quang-ngai/), [Where to Stay in Ly Son (2026): Big vs Small Island](/destinations/where-to-stay-in-ly-son/), and [Da Nang to Ly Son Transport (2026): Train, Bus & Ferry](/plan/da-nang-to-ly-son-transport/) for neighboring fares, timetables, and neighborhood comparisons.
+
 ## Frequently Asked Questions (FAQ)
 
 ### What are the best months to visit Ly Son Island (`Đảo Lý Sơn`)?
-The best time for calm turquoise water, guaranteed ferry schedules, and snorkeling at `Đảo Bé` is from **April through August** (`when temperatures are 28°C–33°C and seas are flat`). Landscape photographers also love **late February and March** for the vibrant **green coastal moss season (`mùa rêu xanh`)** on the volcanic rocks, while **September to February** is the garlic planting and harvesting season (`though avoid October to January when rough winter monsoon winds frequently force Sa Ky Port to cancel all boats!`).
+The best time for calm turquoise water, guaranteed ferry schedules, and snorkeling at `Đảo Bé` is from **April through August** (`when temperatures are 28°C–33°C and seas are flat`). Landscape photographers also love **late February and March** for the bright **green coastal moss season (`mùa rêu xanh`)** on the volcanic rocks, while **September to February** is the garlic planting and harvesting season (`though avoid October to January when rough winter monsoon winds frequently force Sa Ky Port to cancel all boats!`).
 
 ### How much is the ferry ticket from Sa Ky Port (`Cảng Sa Kỳ`) to Ly Son Island in 2026?
 In 2026, a one-way high-speed ferry ticket from **Sa Ky Port to Ben Dinh Port (`Ly Son`)** costs **`178,000 to 205,000 VND` (`~$7.10–$8.20 USD`) for a standard economy (`Eco`) seat** and **`220,000 to 245,000 VND` (`~$8.80–$9.80 USD`) for a VIP front-cabin seat** (`including port infrastructure fees`). The crossing takes **`30 to 40 minutes`**.
@@ -119,11 +120,3 @@ No special military permit is required for foreign tourists visiting Ly Son Isla
 
 ### How many days do you need on Ly Son Island?
 A **2-Day / 1-Night (`2D1N`)** trip is the minimum needed to see `Đỉnh Thới Lới`, `Hang Câu`, `Chùa Hang`, and `Cổng Tò Vò` on Day 1 and take the morning speedboat to **`Đảo Bé` (`An Bình`)** on Day 2. If you want a slower pace with sunrise photography at Hang Cau and an extra afternoon swimming, **3 Days / 2 Nights (`3D2N`)** is ideal.
-
----
-
-## Related Coastal & Island Field Guides
-
-- [Where to Stay in Ly Son (2026): Big vs Small Island](/destinations/where-to-stay-in-ly-son/): Where to stay in Ly Son: Big Island port hotels vs Little Island beach homestays and Mu Cu sunrise eco-lodges with 2026 room rates and island advice.
-- [Where to Stay in Quang Ngai (2026): City vs Sa Ky Port](/destinations/where-to-stay-in-quang-ngai/): Quang Ngai hotels near the station vs Sa Ky Port transit guesthouses 20 km away for 07:30 Ly Son speedboats. 2026 room rates, amenities, and transit advice.
-- [Da Nang to Ly Son Transport (2026): Train, Bus & Ferry](/plan/da-nang-to-ly-son-transport/): Express train to Quang Ngai (2.5 hours, 95,000 VND), 20 km taxi to Sa Ky Port, and 35-minute speedboat to Ly Son Island. 2026 schedules and weather tips.

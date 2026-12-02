@@ -7,9 +7,8 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1605
+word_count: 1590
 ---
-
 # Best Things to Do in Mui Ne (2026): White Sand Dunes Sunrise Jeep, Fairy Stream, Kitesurfing & Seafood
 
 Ever since the **`99-kilometer` Dau Giay–Phan Thiet Expressway (`CT01`)** opened, the coastal resort strip of **Mui Ne – Ham Tien (`Mũi Né – Hàm Tiến`, Phan Thiet City, Binh Thuan Province)** has transformed from a tiring 5-hour highway slog into Ho Chi Minh City's easiest **`2.5-to-3-hour` (`195 km`)** beach and desert escape. Sheltered by a unique rain-shadow microclimate between the Truong Son mountains and the South China Sea, Mui Ne receives **less than half the annual rainfall of Saigon (`~800 mm/year`)**, making it one of the sunniest, driest coastal pockets in Vietnam year-round.
@@ -48,7 +47,7 @@ At the northern curve of the bay (`Huỳnh Thúc Kháng Street`, `1 km` before M
 Located just `3 km` north of Mui Ne fishing village right opposite the ocean (`free entry`), the **Red Sand Dunes (`Đồi Cát Đỏ`)** are smaller than Bau Trang (`covering ~50 hectares`) but glow a deep rust-orange color at **`16:45–17:45 PM`**. If you rent a flexible plastic sand-sled from local vendors (`20,000–30,000 VND`), confirm clearly that the price covers unlimited slides for 30 minutes before handing over small cash notes.
 
 ### 5. Learn Kitesurfing, Windsurfing or Wing-Foiling (`November to March` Thermal Wind Season)
-From **November through late March (`and early April`)**, consistent `18-to-28-knot` side-onshore northeast trade winds turn the `10-kilometer` sweep of **Ham Tien Beach (`Central Mui Ne`)** and **Hon Rom / Suoi Nuoc Beach** into Southeast Asia's premier wind-sports arena. Certified IKO kitesurfing schools along **Nguyen Dinh Chieu Street**—including **C2Sky Kiteboarding Center** (`139 Nguyễn Đình Chiểu`), **Jibe's Beach Club**, **VKS (`Vietnam Kiteboarding School`)**, and **MKS (`Mui Ne Kitesurfing School`)**—offer **2-hour beginner discovery lessons (`~2,200,000–2,600,000 VND` / `$90–$105 USD`)** and **9-to-10-hour full IKO Level 1–2 certification courses (`~11,500,000–13,500,000 VND` / `$460–$540 USD`)** with radio helmets and rescue boats.
+From **November through late March (`and early April`)**, consistent `18-to-28-knot` side-onshore northeast trade winds turn the `10-kilometer` sweep of **Ham Tien Beach (`Central Mui Ne`)** and **Hon Rom / Suoi Nuoc Beach** into Southeast Asia's premier wind-sports arena. Certified IKO kitesurfing schools along **Nguyen Dinh Chieu Street** (including **C2Sky Kiteboarding Center** (`139 Nguyễn Đình Chiểu`), **Jibe's Beach Club**, **VKS (`Vietnam Kiteboarding School`)**, and **MKS (`Mui Ne Kitesurfing School`)**) offer **2-hour beginner discovery lessons (`~2,200,000–2,600,000 VND` / `$90–$105 USD`)** and **9-to-10-hour full IKO Level 1–2 certification courses (`~11,500,000–13,500,000 VND` / `$460–$540 USD`)** with radio helmets and rescue boats.
 
 ### 6. Visit the 8th-Century `Po Sah Inu` Cham Towers & `Lầu Ông Hoàng`
 Perched on **Ba Nai Hill** `7 km` west of the Ham Tien resort strip (`ticket 15,000 VND`), **Po Sah Inu (`Tháp Chăm Phố Hài`)** consists of three compact, ancient red-brick Hindu sanctuary towers built by the Champa Kingdom in the late 8th to early 9th centuries (`Hoa Lai architectural style`) to worship Lord Shiva. Combine it with nearby **Ong Hoang Villa (`Lầu Ông Hoàng`)** and the **`19-meter` Reclining Buddha atop Ta Cu Mountain (`Núi Tà Cú`, `35 km` south of Phan Thiet, cable car round-trip `250,000 VND`)**.
@@ -60,7 +59,7 @@ Located at **`360 Nguyễn Thông Street`** (right at the entrance road from Pha
 
 ## Where to Eat in Mui Ne: `Bờ Kè` Seafood Strip & Phan Thiet Local Specialties
 
-Along **`116–190 Nguyễn Đình Chiểu Street`** (the Bờ Kè Hàm Tiến Seafront Embankment), open-air restaurants display live seafood in aerated tanks where you choose by weight (always check the per-kilogram price on the board first!). Reliable, transparent favorites include **`Mr. Crab` (`112 Nguyễn Đình Chiểu`)**, **`Bờ Kè Mr. Dĩa`**, **`BiBo Quán` (`191 Nguyễn Đình Chiểu`)**, and **`Cây Bàng Restaurant` (`02–04 Nguyễn Đình Chiểu`, Phú Hài — famous since the 1990s)**. Beyond grilled seafood, be sure to taste five local Phan Thiet dishes: **`Gỏi Cá Mai`** (raw silver-fish salad rolled in rice paper with starfruit, herbs, and thick peanut-tamarind dipping sauce, `120,000–160,000 VND`), **`Lẩu Thả Phan Thiết`** (signature "flower-petal" seafood salad and hotpot arranged inside a red banana blossom, `280,000–380,000 VND` for two at Vietnam Home Restaurant, `125 Nguyễn Đình Chiểu`), **`Bánh Căn Phan Thiết`** (clay-mold mini quail-egg pancakes served with braised fish and green mango salad, `35,000–60,000 VND` at Bánh Căn Lân Nguyệt, `08 Hải Thượng Lãn Ông`), **`Dông Nướng Muối Ớt`** (grilled sand-dune butterfly lizard, `80,000–120,000 VND`), and **`Sò Điệp Nướng Mỡ Hành`** (charcoal-grilled scallops with scallion oil and peanuts).
+Along **`116–190 Nguyễn Đình Chiểu Street`** (the Bờ Kè Hàm Tiến Seafront Embankment), open-air restaurants display live seafood in aerated tanks where you choose by weight (always check the per-kilogram price on the board first!). Reliable, transparent favorites include **`Mr. Crab` (`112 Nguyễn Đình Chiểu`)**, **`Bờ Kè Mr. Dĩa`**, **`BiBo Quán` (`191 Nguyễn Đình Chiểu`)**, and **`Cây Bàng Restaurant` (`02–04 Nguyễn Đình Chiểu`, Phú Hài, famous since the 1990s)**. Beyond grilled seafood, be sure to taste five local Phan Thiet dishes: **`Gỏi Cá Mai`** (raw silver-fish salad rolled in rice paper with starfruit, herbs, and thick peanut-tamarind dipping sauce, `120,000–160,000 VND`), **`Lẩu Thả Phan Thiết`** (signature "flower-petal" seafood salad and hotpot arranged inside a red banana blossom, `280,000–380,000 VND` for two at Vietnam Home Restaurant, `125 Nguyễn Đình Chiểu`), **`Bánh Căn Phan Thiết`** (clay-mold mini quail-egg pancakes served with braised fish and green mango salad, `35,000–60,000 VND` at Bánh Căn Lân Nguyệt, `08 Hải Thượng Lãn Ông`), **`Dông Nướng Muối Ớt`** (grilled sand-dune butterfly lizard, `80,000–120,000 VND`), and **`Sò Điệp Nướng Mỡ Hành`** (charcoal-grilled scallops with scallion oil and peanuts).
 
 > [!TIP]
 > **Where to Book Your Resort on `Nguyễn Đình Chiểu Street` (West/Central vs East Strip)**: The `12-kilometer` Ham Tien beach road (`Nguyễn Đình Chiểu`) is not uniform! **West & Central Ham Tien (`Numbers 1 to 100 Nguyễn Đình Chiểu` — home to `The Anam Mui Ne`, `Anantara Mui Ne Resort`, `Sailing Club Resort`, and `Bamboo Village Beach Resort`)** has the **widest, cleanest sandy beach (`50–80 meters` of soft sand at low and high tide)**. Farther east (`Numbers 110 to 190 Nguyễn Đình Chiểu`), the concrete `Bờ Kè` seawall replaces the beach (great for budget guesthouses and seafood restaurants, but no sand at high tide), while the **Suoi Nuoc / Hon Rom Bay** east of Mui Ne (`Pandanus Resort`, `Centara Mirage`) offers quiet family resort coves.
@@ -69,10 +68,10 @@ Along **`116–190 Nguyễn Đình Chiểu Street`** (the Bờ Kè Hàm Tiến S
 
 ## Step-by-Step HowTo: Planning a 2-Day / 1-Night (`or 3D2N`) Mui Ne Escape from Saigon
 
-### 1. First Step — Day 1 Morning: `2.5-Hour` `CT01` Expressway Limousine from Saigon & Beach Afternoon
+### 1. First Step: Day 1 Morning: `2.5-Hour` `CT01` Expressway Limousine from Saigon & Beach Afternoon
 Catch a **`07:30 or 08:00 AM` VIP Limousine van (`250,000–350,000 VND`)** from Ho Chi Minh City District 1 via the **`CT01` Dau Giay–Phan Thiet Expressway** (or board the `06:40 AM` `SPT2` train from Saigon Station), checking into your **Central Ham Tien (`Nguyễn Đình Chiểu`)** resort by **`10:45 AM`**. Enjoy a beachfront lunch of **`Lẩu Thả` (`Flower Hotpot`)** and fresh coconut water, relax under the palms during the midday heat, and at **`15:00 PM`** walk barefoot up **`Suối Tiên` (`Fairy Stream`, `15,000 VND`)** before watching sunset from **`Po Sah Inu Cham Towers`** or a beachfront beanbag at **Pineapple / Hanna Beach Bar**.
 
-### 2. Second Step — Day 2 Dawn (`04:30–08:30 AM`): Private Sunrise Jeep to `Bàu Trắng` & Fishing Harbor
+### 2. Second Step: Day 2 Dawn (`04:30–08:30 AM`): Private Sunrise Jeep to `Bàu Trắng` & Fishing Harbor
 Wake up for your **`04:30 AM` private 4x4 Jeep pickup (`600,000 VND/jeep`)**. Watch the **`05:20 AM` sunrise** over the towering **White Sand Dunes (`Bàu Trắng`)**, take photos on the yellow coastal desert highway, stop at the **`Làng Chài Mũi Né` (`Fishing Harbor`) at `07:00 AM`** as the night fleet unloads, and slide down the **Red Sand Dunes** before returning to your resort at `08:30 AM` for breakfast and an afternoon `CT01` highway bus back to Saigon (or continuing north to [Da Lat](/destinations/da-lat-travel-guide/) or [Nha Trang](/destinations/nha-trang-travel-guide/)!).
 
 ---
@@ -98,6 +97,8 @@ Mui Ne's reputation as mainland Asia's wind-sports capital rests on a reliable t
 
 ---
 
+Use [Mui Ne vs Nha Trang: Which Beach Base Is Better?](/compare/mui-ne-vs-nha-trang/) alongside these rates to verify onward transport and base options.
+
 ## Frequently Asked Questions (FAQ)
 
 ### How long does it take to get from Ho Chi Minh City (`Saigon`) to Mui Ne in 2026?
@@ -111,9 +112,3 @@ Exercise caution! Local traffic police along **Nguyen Dinh Chieu Street**, the *
 
 ### How do I travel directly from Mui Ne to Da Lat or Nha Trang?
 Daily tourist sleeper buses and 9-seat VIP limousines (**Hạnh Cafe**, **Nam Á Châu**, **Phương Trang**, **Thịnh Phát**) depart right from your hotel on **Nguyen Dinh Chieu Street** to **Da Lat (`160 km` over scenic Dai Ninh Pass `QL28B`, `3.5 to 4.5 hours`, `180,000–280,000 VND`)** and to **Nha Trang (`220 km` via the new Vinh Hao–Cam Lam Expressway `CT01`, `3.5 to 4 hours`, `200,000–300,000 VND`)**.
-
----
-
-## Related Coastal & Island Field Guides
-
-- [Mui Ne vs Nha Trang: Which Beach Base Is Better?](/compare/mui-ne-vs-nha-trang/): Mui Ne vs Nha Trang: compare coastal kitesurfing and sand dunes in Mui Ne with high-rise hotels, scuba diving, and nightlife in Nha Trang for 2026.

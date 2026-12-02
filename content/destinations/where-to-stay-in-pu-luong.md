@@ -7,9 +7,8 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1656
+word_count: 1592
 ---
-
 # Where to Stay in Pu Luong (2026): Best Villages & Bases
 
 Road access and elevation split Pu Luong Nature Reserve into five distinct lodging micro-zones. Spread across 17,662 hectares of protected karst forest and agricultural basins in western Thanh Hoa Province, this reserve sits 160 to 175 km (4.0 to 4.5 hours) southwest of Hanoi via Highway QL6 and Mountain Road QL15C through Lung Van or Mai Chau. Pick a bungalow along the upper QL15C ridge in Ban Don or Ban Bang and your shared limousine bus (300,000 to 350,000 VND / $12 to $14 USD, operated daily by Pu Luong Express and Sapa Dragon Express) drops your bags directly at reception above a 300-meter terrace drop. Book a riverside stilt house inside Ban Hieu or the sinkhole floor of Ban Kho Muong without checking road grades and you face a steep 1.2 km luggage transfer by motorbike taxi because 16-seat transit vans cannot cross narrow village suspension bridges.
@@ -45,15 +44,15 @@ PU LUONG NATURE RESERVE ACCOMMODATION ZONES & QL15C CORRIDOR (2026)
 
 | Village / Stay Base | Best For | 2026 Nightly Rate Range (VND / USD) | Hanoi Limousine Van Access | Top Landmarks & Trailheads | Noise & Terrain Trade-Offs |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Zone 1 — Ban Don (Đơn Village, Thành Lâm)** | First-timers, 180-degree terrace views, infinity pools, direct bus drop-off | 1,800,000–4,200,000 VND ($72–$168 USD) retreats; 350,000–850,000 VND ($14–$34 USD) homestays | Direct door-to-door drop on QL15C by Pu Luong Express & Sapa Dragon Express (4.0–4.5 hrs) | Stepped terrace amphitheater, Ban Don suspension footbridges, valley loop trails | Dense lower-village homestays suffer heavy Friday/Saturday group karaoke until 22:30 |
-| **Zone 2 — Ban Bang & Pho Doan Edge (Bản Báng)** | Couples, quiet ridge balconies, rapid access to Pho Doan Market & waterwheels | 1,500,000–3,500,000 VND ($60–$140 USD) boutique lodges; 500,000–950,000 VND ($20–$38 USD) | Direct QL15C highway drop-off 3–4 km east of Ban Don | 10 mins to Pho Doan Market (Thu/Sun 06:00–10:00); Cham Stream waterwheels | Requires 10–15 min scooter or taxi ride (100,000–150,000 VND) to reach Ban Don cafes |
-| **Zone 3 — Ban Hieu (Hiêu Village, Cổ Lũng)** | Waterfall swimming, natural limestone pools, forest immersion, families | 500,000–1,600,000 VND ($20–$64 USD) cascade bungalows & treehouses | 16-seat vans stop at Co Lung bridge; 1.2 km walk or 50,000–80,000 VND motorbike transfer | Thac Hieu Waterfall (20,000 VND fee), upper & lower travertine swimming cascades | Narrow single-lane concrete slope; humid stream microclimate; fewer terrace panoramas |
-| **Zone 4 — Ban Kho Muong (Kho Mường)** | Budget trekkers, cave explorers, authentic White Thai stilt living | 450,000–900,000 VND ($18–$36 USD) private room; 180,000–250,000 VND ($7–$10 USD) dorm mattress | Vans stop at QL15C turnoff; steep 2.5 km (22% grade) descent by scooter or foot | Hang Doi (Bat Cave) karst cavern; mile-zero for the 14 km Kho Muong–Pho Doan trek | Isolated valley bowl; pitch-black after 19:30; zero swimming pools or western cafes |
-| **Zone 5 — Eo Ken & Peak 1,700m Zone (Eo Kến / Sơn Bá Mười)** | Cloud hunters, summit hikers, cool high-altitude escapes | 600,000–1,500,000 VND ($24–$60 USD) timber cabins & mountain guesthouses | Along upper QL15C approach from Lung Van; 15–25 mins northwest of Ban Don | Mount Pu Luong 1,700m summit trailhead (6–7 hr climb); Son Ba Muoi 1,100m plateau | 5–7°C cooler nights; steep switchbacks; fog can obscure views in January–February |
+| **Zone 1: Ban Don (Đơn Village, Thành Lâm)** | First-timers, 180-degree terrace views, infinity pools, direct bus drop-off | 1,800,000–4,200,000 VND ($72–$168 USD) retreats; 350,000–850,000 VND ($14–$34 USD) homestays | Direct door-to-door drop on QL15C by Pu Luong Express & Sapa Dragon Express (4.0–4.5 hrs) | Stepped terrace amphitheater, Ban Don suspension footbridges, valley loop trails | Dense lower-village homestays suffer heavy Friday/Saturday group karaoke until 22:30 |
+| **Zone 2: Ban Bang & Pho Doan Edge (Bản Báng)** | Couples, quiet ridge balconies, rapid access to Pho Doan Market & waterwheels | 1,500,000–3,500,000 VND ($60–$140 USD) boutique lodges; 500,000–950,000 VND ($20–$38 USD) | Direct QL15C highway drop-off 3–4 km east of Ban Don | 10 mins to Pho Doan Market (Thu/Sun 06:00–10:00); Cham Stream waterwheels | Requires 10–15 min scooter or taxi ride (100,000–150,000 VND) to reach Ban Don cafes |
+| **Zone 3: Ban Hieu (Hiêu Village, Cổ Lũng)** | Waterfall swimming, natural limestone pools, forest immersion, families | 500,000–1,600,000 VND ($20–$64 USD) cascade bungalows & treehouses | 16-seat vans stop at Co Lung bridge; 1.2 km walk or 50,000–80,000 VND motorbike transfer | Thac Hieu Waterfall (20,000 VND fee), upper & lower travertine swimming cascades | Narrow single-lane concrete slope; humid stream microclimate; fewer terrace panoramas |
+| **Zone 4: Ban Kho Muong (Kho Mường)** | Budget trekkers, cave explorers, authentic White Thai stilt living | 450,000–900,000 VND ($18–$36 USD) private room; 180,000–250,000 VND ($7–$10 USD) dorm mattress | Vans stop at QL15C turnoff; steep 2.5 km (22% grade) descent by scooter or foot | Hang Doi (Bat Cave) karst cavern; mile-zero for the 14 km Kho Muong–Pho Doan trek | Isolated valley bowl; pitch-black after 19:30; zero swimming pools or western cafes |
+| **Zone 5: Eo Ken & Peak 1,700m Zone (Eo Kến / Sơn Bá Mười)** | Cloud hunters, summit hikers, cool high-altitude escapes | 600,000–1,500,000 VND ($24–$60 USD) timber cabins & mountain guesthouses | Along upper QL15C approach from Lung Van; 15–25 mins northwest of Ban Don | Mount Pu Luong 1,700m summit trailhead (6–7 hr climb); Son Ba Muoi 1,100m plateau | 5–7°C cooler nights; steep switchbacks; fog can obscure views in January–February |
 
 ---
 
-## Zone 1 — Ban Don (Đơn Village, Thành Lâm Commune): High-Ridge Infinity Pools & Panoramic Terrace Core
+## Zone 1: Ban Don (Đơn Village, Thành Lâm Commune): High-Ridge Infinity Pools & Panoramic Terrace Core
 
 Ban Don forms the geographic and commercial centerpiece of Pu Luong Nature Reserve. Straddling Highway QL15C at 450 to 550 meters elevation, the village splits into two distinct tiers: the upper highway ridge and the lower agricultural bowl. Every major boutique eco-retreat in the reserve claims a cliffside perch along the upper QL15C rim, facing south toward a limestone amphitheater carved with hundreds of curved rice terraces.
 
@@ -67,7 +66,7 @@ Drop 150 meters down the paved footpath into lower Ban Don and nightly rates fal
 
 ---
 
-## Zone 2 — Ban Bang & Pho Doan Edge (Bản Báng): Quieter Ridge Lodges Near Waterwheels & Market
+## Zone 2: Ban Bang & Pho Doan Edge (Bản Báng): Quieter Ridge Lodges Near Waterwheels & Market
 
 Follow Highway QL15C for **3 to 4 km (8 minutes by scooter)** east of Ban Don and the terrain opens into **Ban Bang (`Bản Báng`)**. Because the valley widens here as it descends toward the Ma River basin, lodges enjoy broader horizon lines and escape the weekend tour-group congestion of central Ban Don.
 
@@ -79,7 +78,7 @@ Staying in Ban Bang cuts morning transit time to the reserve's two main low-vall
 
 ---
 
-## Zone 3 — Ban Hieu (Hiêu Village, Cổ Lũng Commune): Travertine Waterfall Cascades & Stream Bungalows
+## Zone 3: Ban Hieu (Hiêu Village, Cổ Lũng Commune): Travertine Waterfall Cascades & Stream Bungalows
 
 If your priority is swimming in natural limestone cascades rather than gazing down from a highway cliff, base yourself in **Ban Hieu (`Hiêu Village`)**. Located **12 km (25 minutes by motorbike or car)** southeast of Ban Don inside Co Lung Commune, this settlement climbs both banks of a mineralized mountain stream that forms **Hieu Waterfall (`Thác Hiêu`)**.
 
@@ -91,17 +90,17 @@ Before booking in Ban Hieu, check the last-mile access constraint. Sixteen-seat 
 
 ---
 
-## Zone 4 — Ban Kho Muong (Kho Mường): Deep Karst Sinkhole & Classic Trekking Trailhead
+## Zone 4: Ban Kho Muong (Kho Mường): Deep Karst Sinkhole & Classic Trekking Trailhead
 
 Six kilometers north of Ban Don along QL15C, a wooden sign marks the turnoff into **Ban Kho Muong**. Dropping into this basin requires riding or walking **2.5 km down a steep concrete cliff lane with 20% to 22% gradients** pinned against vertical karst walls. No commercial buses enter the bowl.
 
 Once on the valley floor, you stand inside a flat amphitheater encircled by limestone peaks and **Hang Doi (Bat Cave)**—an unlit dry karst cavern reached via a 30-minute stone staircase behind the paddies. Accommodation consists of traditional White Thai stilt houses charging **450,000 to 900,000 VND ($18 to $36 USD)** for private wooden rooms or **180,000 to 250,000 VND ($7 to $10 USD)** for dorm mats.
 
-Trekkers sleep in Kho Muong because it serves as the mile-zero launchpad for Pu Luong's classic point-to-point foot route. Starting at **07:30 AM**, hikers follow the **14 km (4.5 to 5.5 hours) trail** linking **Ban Kho Muong -> Ban Uoi (`Bản Ươi`) -> Ban Lan (`Bản Lặn`) -> Pho Doan Market -> Suoi Cham Waterwheels**, finishing with a 15-minute taxi pickup (**150,000 to 200,000 VND**) back to the upper ridge.
+Trekkers sleep in Kho Muong because it is the mile-zero launchpad for Pu Luong's classic point-to-point foot route. Starting at **07:30 AM**, hikers follow the **14 km (4.5 to 5.5 hours) trail** linking **Ban Kho Muong -> Ban Uoi (`Bản Ươi`) -> Ban Lan (`Bản Lặn`) -> Pho Doan Market -> Suoi Cham Waterwheels**, finishing with a 15-minute taxi pickup (**150,000 to 200,000 VND**) back to the upper ridge.
 
 ---
 
-## Zone 5 — Eo Ken (Eo Kến) & Son Ba Muoi: Cloud-Hunting Ridges & Mount Pu Luong (1,700m) Trailhead
+## Zone 5: Eo Ken (Eo Kến) & Son Ba Muoi: Cloud-Hunting Ridges & Mount Pu Luong (1,700m) Trailhead
 
 Travelers arriving from Mai Chau via Lung Van pass through the reserve's upper northwestern rim around **Eo Ken (`Eo Kến`)** and the high-altitude hamlets of **Son Ba Muoi (`Sơn Bá Mười`, Lung Cao Commune)** at **1,000 to 1,200 meters elevation**. Temperatures sit **5°C to 7°C cooler** than Pho Doan year-round, with timber A-frame cabins costing **600,000 to 1,500,000 VND ($24 to $60 USD)** per night.
 
@@ -114,6 +113,8 @@ Meanwhile, hikers tackling the **1,700-meter summit of Mount Pu Luong (`Đỉnh 
 > **Critical Zero-ATM Rule in Pu Luong:** There is **not a single bank branch or ATM inside Ban Don, Ban Bang, Ban Hieu, or Ban Kho Muong**. The nearest working cash machines are the **Agribank ATMs in Canh Nang Town (`Thị trấn Cành Nàng`, 15 km / 30 minutes southeast)** or in **Mai Chau Town (`38 km` northwest)**. While upper-ridge resorts accept Visa and Mastercard (with a **3% POS surcharge**), homestays, scooter rentals (**150,000 to 200,000 VND/day**), bamboo rafts, and local restaurants serving **Co Lung Roasted Duck (`Vịt Cổ Lũng`, 350,000 to 450,000 VND)** operate 100% in cash. Withdraw **2,500,000 to 4,000,000 VND ($100 to $160 USD)** per person in Hanoi before departure.
 
 ---
+
+Pair this section with [Where to Stay in Yen Minh (2026): Town vs Pine Valley](/destinations/where-to-stay-in-yen-minh/), [Pu Luong Trekking Guide (2026): Trails, Difficulty & Maps](/plan/pu-luong-trekking-routes-guide/), and [Pu Luong Travel Guide: Countryside Retreat & Logistics](/destinations/pu-luong-travel-guide/) when finalizing your itinerary and local transfers.
 
 ## Frequently Asked Questions
 
@@ -128,11 +129,3 @@ A two-night stay (3 days) is the minimum practical duration given the 4.0-to-4.5
 
 ### Can I combine Mai Chau and Pu Luong in one trip?
 Yes. Mai Chau Valley (Ban Lac) sits only **40 km (1 hour 15 minutes by private car, 600,000 to 800,000 VND / $24 to $32 USD)** northwest of Ban Don along Highway QL15C. A classic 3-to-4-night loop pairs 1 night cycling the flat valley floor of Mai Chau with 2 nights trekking the terraced ridges of Pu Luong before taking the afternoon limousine bus back to Hanoi.
-
----
-
-## Related Northern Highlands Field Guides
-
-- [Where to Stay in Yen Minh (2026): Town vs Pine Valley](/destinations/where-to-stay-in-yen-minh/): Where to stay in Yen Minh: town center guesthouses vs pine forest homestays and eco-lodges with 2026 room rates, loop amenities, and Night 1 advice.
-- [Pu Luong Trekking Guide (2026): Trails, Difficulty & Maps](/plan/pu-luong-trekking-routes-guide/): Pu Luong trekking guide: trail maps, day hikes from Ban Don to Kho Muong, Hieu Waterfall walks, local mountain guides, gear advice, and 2026 costs.
-- [Pu Luong Travel Guide: Countryside Retreat & Logistics](/destinations/pu-luong-travel-guide/): Pu Luong travel guide: plan May and Oct golden harvest season, 160 km limousine transfer from Hanoi, bamboo water wheels, homestay rates, and village treks.

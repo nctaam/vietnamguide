@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 14
 word_count: 2754
 ---
-
 August marks the late summer transition across the 1,650 km length of Vietnam. Domestic family vacation crowds taper off after August 15 as schools prepare for the new academic year. Hotel tariffs drop 20% to 35% along the coast, opening quiet beach pockets and immediate flight availability for international travelers.
 
 Central and South-Central provinces from Da Nang through Quy Nhon, Nha Trang, and Mui Ne retain sunny days, 29°C seas, and low rainfall through late August before autumn rains arrive. In northern mountain valleys, terraced rice fields in [Sa Pa](/destinations/sapa-travel-guide/), [Mu Cang Chai](/destinations/mu-cang-chai-travel-guide/), and [Ha Giang](/destinations/ha-giang-loop-planning-guide/) shift from green to lime-gold, initiating the photography season across high ridges. In southern lowlands, the southwest monsoon brings predictable 50-minute afternoon showers while the annual high-water season (*mùa nước nổi*) enters the upper [Mekong Delta](/destinations/mekong-delta-travel-guide/). Compare adjacent summer conditions in [Vietnam in July](/plan/vietnam-in-july/) and [Vietnam in September](/plan/vietnam-in-september/) when planning [your seasonal Vietnam route](/plan/best-time-to-visit-vietnam/).

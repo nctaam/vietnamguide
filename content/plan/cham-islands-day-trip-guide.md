@@ -6,10 +6,9 @@ description: "Complete Cham Islands day trip guide: speedboats from Cua Dai pier
 travel_cluster: "central_heritage"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1508
+reading_time_minutes: 7
+word_count: 1411
 ---
-
 # Cham Islands (Cu Lao Cham) Day Trip Guide from Hoi An (2026): Cua Dai Speedboat, Snorkeling & Fees
 
 Rising directly out of the East Sea just **`15 to 18 kilometers` (`8 nautical miles`) offshore** from Hoi An's Cua Dai estuary, the **Cham Islands (`Cù Lao Chàm`)** form a granite archipelago of eight rugged islands designated in 2009 as a **UNESCO World Biosphere Reserve (`Khu Dự Trữ Sinh Quyển Thế Giới Cù Lao Chàm`)**. While the mainland beaches of Hoi An (`An Bàng` and `Cửa Đại`) have golden river-silt sand and gentle surf with modest underwater visibility, crossing the open channel to **Hon Lao (`Hòn Lao`, the main inhabited island)** and **Hon Dai (`Hòn Dài`)** puts you over clear, coral-ringed coves with **`10 to 20 meters` of summer water visibility**, white-sand bays (`Bãi Ông`, `Bãi Chồng`, `Bãi Xếp`), and a centuries-old fishing community (`Bãi Làng`).
@@ -62,7 +61,7 @@ Every domestic and international passenger stepping onto **Hon Lao (`Bãi Làng`
 
 A classic `08:30–14:30` Cham Islands excursion splits into three distinct chapters across the archipelago:
 
-### 1. Cultural & Heritage Walk in `Bãi Làng` (Main Fishing Village — `09:00–10:15 AM`)
+### 1. Cultural & Heritage Walk in `Bãi Làng` (Main Fishing Village: `09:00–10:15 AM`)
 All speedboats dock first at the crescent harbor of **Bai Lang (`Bãi Làng`)** on the western shore of Hon Lao:
 - **Marine Protected Area Museum (`Nhà Bảo Tồn Biển`)**: Overview of the archipelago's 311 coral species, giant clams, and swiftlet bird's-nest (`yến sào`) harvesting caves.
 - **200-Year-Old Champa Ancient Well (`Giếng Cổ Chăm` / `Giếng Xóm Cấm`)**: A brick-lined freshwater well built by early Cham seafarers just meters from the salty shoreline that has never run dry, even during peak summer droughts.
@@ -91,19 +90,21 @@ Ninety percent of visitors to the Cham Islands arrive at `09:00 AM` and depart o
 
 ## Step-by-Step HowTo: Planning Your Cham Islands Day Trip from Hoi An or Da Nang
 
-### 1. First Step — Verify the Marine Forecast & Choose Your Boat Style (`Apr–Aug`)
+### 1. First Step: Verify the Marine Forecast & Choose Your Boat Style (`Apr–Aug`)
 Check that winds are calm (`under 12 knots`), then choose between:
 - **Standard All-Inclusive Speedboat Day Tour (`600k–850k VND`)** if you want hotel pickup, cultural sightseeing at `Bãi Làng`, a 40-minute snorkel, and a beach seafood lunch back at your Hoi An hotel by `15:00 PM`.
 - **Dedicated Snorkel/Dive Boat (`950k–1.25M VND`)** if your #1 priority is extended coral reef time with proper fins.
 - **DIY Speedboat + Scooter (`400k VND` boat + `150k VND` scooter on Hon Lao)** if you want to skip the tour groups and ride the coastal cliff road from `Bãi Làng` to `Bãi Xếp`, `Eo Gió`, and quiet `Bãi Hương` fishing village on your own.
 
-### 2. Second Step — Pack Reef-Safe Sunscreen, a Reusable Bag & Motion Sickness Tablets
+### 2. Second Step: Pack Reef-Safe Sunscreen, a Reusable Bag & Motion Sickness Tablets
 Bring a cloth tote bag (**zero plastic bags**), reef-safe sunscreen, a rashguard shirt, **`200,000–400,000 VND` in small cash notes** for cold coconuts (`30,000 VND`) or extra grilled sea urchins (`40,000–60,000 VND each`), and sit in the **back rows (`stern`) of the speedboat** if you are prone to motion sickness, as the bow bounces hard over Cua Dai estuary waves!
 
-### 3. Final Step — Arrive at Cua Dai Pier (`Cảng Cửa Đại`) by `08:15 AM`
+### 3. Final Step: Arrive at Cua Dai Pier (`Cảng Cửa Đại`) by `08:15 AM`
 If traveling independently from Hoi An (`6 km` / `12 minutes` from Old Town, `85,000–110,000 VND` via GrabCar) or Da Nang (`30 km` / `45 minutes`), reach **Cua Dai Tourist Pier** by **`08:15 AM`** to clear the Border Guard manifest for the `08:30–09:00 AM` speedboat departures.
 
 ---
+
+Review [Cham Islands Travel Guide: Hoi An Day Trip or Overnight?](/destinations/cham-islands-travel-guide/), [Ly Son vs Cham Islands: Which Central Island to Pick? (2026)](/compare/ly-son-vs-cham-islands/), and [Best Things to Do in Hue: What Is Actually Worth Your Time](/destinations/best-things-to-do-in-hue/) to align departure windows and accommodation zones across connected stops.
 
 ## Frequently Asked Questions (FAQ)
 
@@ -118,12 +119,3 @@ In 2026, the mandatory **Cham Islands UNESCO Biosphere Reserve entrance ticket c
 
 ### Can you stay overnight on the Cham Islands instead of doing a day trip?
 Yes! Once the last tourist speedboats depart back to Cua Dai Pier at `14:30 PM`, the islands become wonderfully quiet. You can stay in a clean, air-conditioned family homestay in **Bai Lang (`Bãi Làng`)** or **Bai Huong (`Bãi Hương`)** for **`350,000 to 650,000 VND` (`~$14–$26 USD`) per night**, rent a motorbike (`150,000 VND/day`) to watch sunset at **Eo Gio (`Eo Gió`)**, eat fresh squid with local fishermen on the harbourfront, and take the next afternoon's speedboat back to Hoi An.
-
----
-
-## Related Central Heritage Field Guides
-
-- [Cham Islands Travel Guide: Hoi An Day Trip or Overnight?](/destinations/cham-islands-travel-guide/): Cham Islands travel guide: speedboats from Hoi An, UNESCO biosphere marine reserve snorkeling, Bai Chong beach, homestay visits, and rough sea season advice.
-- [Ly Son vs Cham Islands: Which Central Island to Pick? (2026)](/compare/ly-son-vs-cham-islands/): Ly Son vs Cham Islands comparison: volcanic geology vs coral reef biosphere, speedboat transfers from Sa Ky or Hoi An, homestays, and 2026 VND costs.
-- [Best Things to Do in Hue: What Is Actually Worth Your Time](/destinations/best-things-to-do-in-hue/): Best things to do in Hue: UNESCO Imperial Citadel walking tours, 200,000 VND royal tomb combo tickets, Perfume River boats, and royal court food costs.
-- [Hoi An vs Hue: Which Central Vietnam Stop Is Better?](/compare/hoi-an-vs-hue/): Hoi An vs Hue comparison: evaluate UNESCO heritage sites, 125 km train transit over Hai Van Pass, street food costs, walking comfort, and travel pace.

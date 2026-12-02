@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
 word_count: 1775
 ---
-
 # Da Nang vs Hoi An: Which Central Vietnam Base Is Better?
 
 Separated by just 30 kilometers of flat coastal road along the South China Sea, the central Vietnamese destinations of **Da Nang** and **Hoi An** present one of the most common accommodation and itinerary dilemmas in Southeast Asia.
@@ -151,7 +150,7 @@ Both cities showcase central Vietnamese gastronomy, but their specialties highli
 
 ### Dining in Da Nang
 Da Nang is famous for informal, high-volume dining halls and oceanfront seafood:
-- **Seafood by the Kilo**: Open-air seafood establishments along Hoang Sa and Vo Nguyen Giap—such as *Quán Bé Mặn*—feature dozens of aerated seawater tanks. Customers select live mantis shrimp, blue swimming crab, sweet clams, or red snapper, which are weighed and priced by the kilogram before being grilled over charcoal, wok-tossed with tamarind, or steamed with lemongrass.
+- **Seafood by the Kilo**: Open-air seafood establishments along Hoang Sa and Vo Nguyen Giap, such as *Quán Bé Mặn*, feature dozens of aerated seawater tanks. Customers select live mantis shrimp, blue swimming crab, sweet clams, or red snapper, which are weighed and priced by the kilogram before being grilled over charcoal, wok-tossed with tamarind, or steamed with lemongrass.
 - **Mì Quảng**: Wide flat rice noodles tinted yellow with turmeric, moistened with a small ladle of concentrated pork and shrimp bone broth, and topped with braised pork belly, fresh river shrimp, crushed roasted peanuts, and toasted sesame rice crackers (*bánh tráng mè*).
 - **Bánh Xèo**: At celebrated back-alley institutions like *Bánh Xèo Bà Dưỡng*, crisp golden rice pancakes stuffed with pork and shrimp are cut into strips, wrapped in dry rice paper with fresh herbs, and dipped into a rich, warm pork-liver and peanut sauce.
 

@@ -7,9 +7,8 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1620
+word_count: 1516
 ---
-
 # Where to Stay in Can Tho (2026): Best Areas & Hotels
 
 As the commercial and waterway capital of the Mekong Delta, Can Tho sits 170 km southwest of Ho Chi Minh City along the broad western branch of the Mekong—known locally as the Hau River (`Sông Hậu`). Since the completion of the My Thuan 2 Bridge and the continuous Trung Luong–My Thuan–Can Tho Expressway (`CT01`), overland transit from Saigon takes just 3.0 to 3.5 hours instead of the old 5-hour highway crawl. `FUTA Bus Lines` (`Phuong Trang`) runs luxury 34-berth sleeper buses every 30 minutes from Mien Tay Bus Station to Can Tho Central Bus Station for 165,000 to 180,000 VND ($6.60 to $7.20 USD), and the ticket price includes a free `FUTA` shuttle van drop-off straight to your hotel door.
@@ -68,7 +67,7 @@ If you are staying in Can Tho for one or two nights and want effortless evening 
 
 Travelers who dislike urban concrete and want to wake up inside the real delta countryside should skip downtown and book along the shaded fruit-orchard canals of **Cai Rang** and **Ba Lang**, located 6 to 9 km upstream of Ninh Kieu Wharf. Because these eco-lodges sit right along the Can Tho and Ba Lang river tributaries immediately south of **Cai Rang Floating Market**, you can sleep until 05:15 AM, step onto a wooden sampan at your resort's private dock at **05:30 AM**, and glide among the wholesale produce barges within **5 to 10 minutes**.
 
-After breakfast—or a bowl of floating-boat `hủ tiếu` noodles (40,000 VND / $1.60 USD)—most properties provide complimentary bicycles so you can pedal along car-free 2-meter-wide concrete paths under jackfruit, pomelo, and star-apple trees.
+After breakfast (or a bowl of floating-boat `hủ tiếu` noodles (40,000 VND / $1.60 USD)) most properties provide complimentary bicycles so you can pedal along car-free 2-meter-wide concrete paths under jackfruit, pomelo, and star-apple trees.
 * **Luxury Canal Retreat:** **Can Tho Ecolodge** (`Ba Lang Ward`, 2,400,000 to 4,200,000 VND / $96.00 to $168.00 USD) features 48 palm-thatched cottages built with recycled local cajeput wood, a large central swimming pool, and direct canal boat departures.
 * **Boutique Waterway Lodges:** **Bamboo Eco Village** (1,800,000 to 2,800,000 VND / $72.00 to $112.00 USD), **Mekong Silt Ecolodge** (1,400,000 to 2,500,000 VND / $56.00 to $100.00 USD), **Nguyen Shack**, and **Green Village Mekong** (900,000 to 1,600,000 VND / $36.00 to $64.00 USD) offer open-air bamboo bungalows, outdoor garden showers, and cooking classes. Note that riding into Ninh Kieu Wharf for dinner takes 15 to 20 minutes and costs **100,000 to 140,000 VND ($4.00 to $5.60 USD)** each way by GrabCar.
 
@@ -98,6 +97,8 @@ For just **20,000 VND ($0.80 USD) round-trip**, the 5-minute ferry crosses to **
 
 ---
 
+Check [Mekong Delta Overnight vs Day Trip: Which Is Worth It?](/compare/mekong-delta-overnight-vs-day-trip/), [Mekong Delta Travel Guide: Day Trip, Overnight or Skip?](/destinations/mekong-delta-travel-guide/), and [Can Tho to Ca Mau Transport (2026): Bus vs Van](/plan/can-tho-to-ca-mau-transport/) before booking overnight rooms or intercity tickets along this corridor.
+
 ## Frequently Asked Questions
 
 ### Should I stay at Ninh Kieu Wharf or an eco-lodge near Cai Rang Floating Market?
@@ -111,12 +112,3 @@ At the official Ninh Kieu Tourist Pier ticket counter, a private wooden sampan f
 
 ### How do I get from Ho Chi Minh City to my hotel in Can Tho?
 Take a `FUTA Bus Lines` (`Phuong Trang`) sleeper bus from Saigon's Mien Tay Bus Station (departures every 30 minutes, **165,000 to 180,000 VND / $6.60 to $7.20 USD**, 3.0 to 3.5 hours via the `CT01` expressway and My Thuan 2 Bridge). Upon arrival at Can Tho Central Bus Station, show your ticket at the `FUTA` dispatch desk for a **free shuttle van transfer** directly to any hotel in Ninh Kieu or Cai Rang.
-
----
-
-## Related Mekong Delta Field Guides
-
-- [Mekong Delta Overnight vs Day Trip: Which Is Worth It?](/compare/mekong-delta-overnight-vs-day-trip/): Decide between Mekong Delta overnight vs day trip: choose a quick day tour, Can Tho stay, deeper river route, or clean skip by timing and 2026 comfort.
-- [Mekong Delta Travel Guide: Day Trip, Overnight or Skip?](/destinations/mekong-delta-travel-guide/): Mekong Delta travel guide: floating markets in Can Tho, Ben Tre riverboat day trips, homestays in Vinh Long, Chau Doc border routes, and transfer logistics.
-- [Can Tho to Ca Mau Transport (2026): Bus vs Van](/plan/can-tho-to-ca-mau-transport/): Futa express buses (150,000 VND, 3.5 hours) vs limousine minivans covering 150 km south via Highway 1A. 2026 departure times, ticket fares, and Dat Mui tips.
-- [Ho Chi Minh City to Can Tho: Limousine, Bus & Car](/plan/ho-chi-minh-city-to-can-tho-transport/): Ho Chi Minh City to Can Tho transport guide: limousine vans, express buses, and private car options with travel times, station advice, and 2026 VND fares.

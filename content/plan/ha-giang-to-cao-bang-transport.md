@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1551
 ---
-
 # Ha Giang to Cao Bang Transport: Mountain Buses, Motorbike Routes, and Pass Logistics
 
 Connecting the extreme northern karst plateau of Ha Giang with the forested waterfalls of Cao Bang, the corridor across **National Highway QL34** represents one of the most rugged and visually dramatic mountain traverses in Southeast Asia. Spanning between **240 and 260 kilometers**, this route links the UNESCO geoparks of **Dong Van** and **Non Nuoc Cao Bang**.
@@ -130,7 +129,7 @@ Distance: 115 – 135 km | Riding Time: 4.0 – 5.0 hours
 ### Overnighting in Bao Lac and the Five-Day Market
 Bao Lac is a quiet frontier town situated on the confluence of the Gam and Neo rivers. Recommended guesthouses include Song Gam Hotel, Bao Lac Homestay, and Duc Tai Guesthouse, offering clean private rooms with hot showers and air conditioning for **250,000 to 450,000 VND ($10 to $18 USD)** per night.
 
-If timing permits, synchronize your arrival with the **Bao Lac Central Market**, held strictly every five days on the 5th, 10th, 15th, 20th, 25th, and 30th days of the lunar calendar. Ethnic minorities from remote highland valleys—including the **Black Lolo** (*Lo Lo Den*) wearing intricate geometric patchwork dresses, the San Chi, Tay, and H'mong—gather to trade water buffalo, mountain piglets, wild forest honey, and hand-beaten agricultural knives.
+If timing permits, synchronize your arrival with the **Bao Lac Central Market**, held strictly every five days on the 5th, 10th, 15th, 20th, 25th, and 30th days of the lunar calendar. Ethnic minorities from remote highland valleys (including the **Black Lolo** (*Lo Lo Den*) wearing intricate geometric patchwork dresses, the San Chi, Tay, and H'mong) gather to trade water buffalo, mountain piglets, wild forest honey, and hand-beaten agricultural knives.
 
 ---
 
@@ -175,7 +174,7 @@ Traveling across Highway QL34 demands careful mechanical and logistical preparat
 
 ## 2026 QL34 Kilometer Splits, Sleeper Bus Realities & Ma Pi Leng Detour Distances
 
-Distance signs alone mislead drivers on QL34 because average speeds rarely exceed 32 km/h to 38 km/h across river canyons and karst passes. Use these exact 2026 kilometer and timing splits—especially between **Bao Lac, Tinh Tuc, and Nguyen Binh** and along the **Ma Pi Leng / Meo Vac** loop link—to avoid getting caught out after dark.
+Distance signs alone mislead drivers on QL34 because average speeds rarely exceed 32 km/h to 38 km/h across river canyons and karst passes. Use these exact 2026 kilometer and timing splits (especially between **Bao Lac, Tinh Tuc, and Nguyen Binh** and along the **Ma Pi Leng / Meo Vac** loop link) to avoid getting caught out after dark.
 
 | Route Segment or Detour | Road Distance | Typical Ride / Drive Time | 2026 Tariff Benchmark (VND / USD) | Tactical Routing Note |
 | :--- | :--- | :--- | :--- | :--- |

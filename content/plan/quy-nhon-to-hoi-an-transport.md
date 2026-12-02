@@ -6,10 +6,9 @@ description: "Quy Nhon to Hoi An transport: trains from Dieu Tri to Tra Kieu, li
 travel_cluster: "central_heritage"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1589
+reading_time_minutes: 7
+word_count: 1476
 ---
-
 # Quy Nhon to Hoi An Transport (2026): Train, Bus & Car
 
 The northbound journey from Quy Nhon in Binh Dinh Province to Hoi An Ancient Town in Quang Nam covers 295 km along Vietnam's South Central Coast. Neither city has a commercial airport inside its municipal boundary, and neither sits directly on the main North-South Reunification Express railway line. Every overland option requires either a station transfer, a highway drop-off, or a private door-to-door charter.
@@ -97,13 +96,3 @@ A private car with an experienced driver is the only true door-to-door link from
 2. **Reserve Tickets 5 to 7 Days Ahead:** Soft-seat allocations for Tra Kieu sell out on weekends. Book via `dsvn.vn`, 12Go Asia, or Baolau (25,000 to 45,000 VND fee).
 3. **Confirm Your Hoi An Drop-Off Zone:** Check our [Where to Stay in Hoi An](/destinations/where-to-stay-in-hoi-an/) guide to see if your hotel is inside the pedestrian Old Quarter or along An Bang Beach (5 km east).
 4. **Reverse Direction Planning:** For southbound schedules, consult our [Hoi An to Quy Nhon Transport](/plan/hoi-an-to-quy-nhon-transport/) guide.
-
----
-
-## Frequently Asked Questions (FAQ)
-
-### Is there a direct flight from Quy Nhon to Hoi An or Da Nang?
-No. Zero direct flights operate between Quy Nhon's Phu Cat Airport (UIH, 32 km north) and Da Nang Airport (DAD, 30 km north of Hoi An). Connecting via Ho Chi Minh City takes 5.5 to 7.5 hours and costs 2,400,000 to 4,200,000 VND ($96.00 to $168.00 USD).
-
-### Should I alight at Tra Kieu or Da Nang Station for Hoi An?
-Alight at Tra Kieu on morning train SE22 (arriving 10:10), cutting rail time to 4.5 hours and your taxi ride to 22 km (30 minutes, 250,000 to 300,000 VND). Stay onboard to Da Nang if you arrive after dark or need express trains SE2, SE4, or SE6, where 24-hour taxis wait outside the gate.

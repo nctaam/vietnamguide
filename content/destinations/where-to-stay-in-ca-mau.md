@@ -6,10 +6,9 @@ description: "Where to stay in Ca Mau: central city hotels along Quan Lo canal v
 travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 9
-word_count: 1732
+reading_time_minutes: 8
+word_count: 1518
 ---
-
 # Where to Stay in Ca Mau (2026): City Hotels to Dat Mui Eco-Lodges
 
 Choosing where to stay in Ca Mau Province requires solving a 110 km geographic divide. Ca Mau City sits in the continental interior of the Mekong Delta, 305 km southwest of Ho Chi Minh City along National Route QL1A. In contrast, the southern continental terminus of Vietnam at Cape Ca Mau (Mui Ca Mau) lies inside Dat Mui Commune, accessible either via a 2-hour passenger speedboat from Ca Mau City or a 110 km drive along the Ho Chi Minh Highway. Travelers splitting their stay between downtown commercial hotels and remote mangrove eco-lodges gain access to both morning seafood wholesale markets and isolated coastal waterways.
@@ -155,19 +154,3 @@ Ca Mau remains one of the safest provinces in southern Vietnam regarding violent
 - **Crab Weight Scale Manipulation:** Unscrupulous street stalls sometimes tie heavy soaked ropes around crab claws, adding up to 300 grams of paid weight per crustacean. Insist on inspecting crabs tied with slim nylon strings, or dine at established city venues like Quan Cua Thu Thiet on Nguyen Trai.
 - **Brackish Water Corrosion:** Saltwater humidity near Dat Mui accelerates motorcycle chain rust and oxidizes smartphone charging ports. Wipe electronics down with dry microfiber towels nightly.
 - **Mosquito & Dengue Protection:** Mangrove swamps host dense populations of black flies and Aedes mosquitoes. Apply DEET repellent containing 25% or higher concentration before 17:00.
-
----
-
-## Frequently Asked Questions
-
-### Should I stay in Ca Mau City or sleep at Dat Mui?
-Single-night visitors should base themselves in Ca Mau City for dependable air conditioning, diverse seafood dining, and fast access to early-morning express buses. Travelers with two or more nights can reserve their second night at a Dat Mui mangrove stilt homestay to watch the dawn over the East Sea and explore tidal waterways by boat.
-
-### How do I travel between Ca Mau City center and Dat Mui?
-Two viable transit corridors link the city to the cape. Travelers can board the public scheduled passenger launch from Ly Bon Pier for 140,000 VND, reaching Dat Mui in two hours via wide river estuaries. Alternatively, highway travelers can hire private meter taxis down National Route QL1A and the Ho Chi Minh Highway for approximately 1,100,000 VND to complete the 110 km journey in 2.5 hours.
-
-### Can I withdraw cash at ATMs near Cape Ca Mau?
-Banking services in Dat Mui are extremely limited. There is an Agribank ATM in Nam Can town 52 km north, but cash machines in Dat Mui village frequently run out of bills or reject international debit cards. Travelers should withdraw at least 1,500,000 VND in cash while in downtown Ca Mau City before heading south.
-
-### Is tap water safe for brushing teeth in Dat Mui homestays?
-No. Water supplies in coastal mangrove settlements are brackish and drawn from shallow underground aquifers or rain cisterns. Use bottled drinking water for drinking and brushing teeth to avoid bacterial stomach infections.

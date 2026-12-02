@@ -7,12 +7,11 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2019
+word_count: 2004
 ---
-
 # Nha Trang Travel Guide: Beach, Food, Cam Ranh and Islands
 
-Khanh Hoa's provincial capital arcs around a deep, crescent-shaped bay along Vietnam's south-central coast, 400 km northeast of Ho Chi Minh City via the CT01 expressway. Shielded from open ocean swells by 19 offshore granite islands—led by the 32-square-kilometer barrier of Hon Tre Island—Nha Trang Bay receives 260 to 280 sunny days per year and records an annual rainfall of roughly 1,350 mm. A 6.2 km municipal sand beach runs directly alongside Tran Phu Boulevard, backed by dive shops, fresh shellfish stalls, Cham brick sanctuaries, and geothermal mud springs.
+Khanh Hoa's provincial capital arcs around a deep, crescent-shaped bay along Vietnam's south-central coast, 400 km northeast of Ho Chi Minh City via the CT01 expressway. Shielded from open ocean swells by 19 offshore granite islands, led by the 32-square-kilometer barrier of Hon Tre Island, Nha Trang Bay receives 260 to 280 sunny days per year and records an annual rainfall of roughly 1,350 mm. A 6.2 km municipal sand beach runs directly alongside Tran Phu Boulevard, backed by dive shops, fresh shellfish stalls, Cham brick sanctuaries, and geothermal mud springs.
 
 Planning a trip here requires understanding how sharply the coastline splits into distinct zones. Central Tran Phu Boulevard is a high-density corridor of 40-story hotel towers, neon seafood plazas, and nightclubs catering to domestic families, Korean golfers, and long-stay expats. Drive 25 km south over the Cu Hin coastal pass toward Cam Ranh International Airport (CXR), however, and the high-rises vanish completely along the 17 km powder-sand sweep of Bai Dai (Long Beach).
 
@@ -133,6 +132,8 @@ Because Khanh Hoa province sits at the northern edge of Vietnam's south-central 
 
 ---
 
+Consult [Where to Stay in Cam Ranh (2026): Bai Dai Beach Resorts](/destinations/where-to-stay-in-cam-ranh/) for neighboring fares, timetables, and neighborhood comparisons.
+
 ## 7. Frequently Asked Questions
 
 ### How many days should I allocate to Nha Trang?
@@ -143,9 +144,3 @@ Base yourself in **central Nha Trang (Tran Phu Boulevard)** if you want to walk 
 
 ### Are Hon Mun coral reefs open for scuba diving in 2026?
 Yes, regulated outer reef sites around Hon Mun, Madonna Rock, Moray Beach, and neighboring Hon Rom remain open to licensed PADI and SSI dive operators under the Khanh Hoa Bay Management Board's conservation zoning. To protect shallow regenerating staghorn coral beds, unguided mass-tour helmet walking is restricted to designated sandy platforms off Hon Tam and Mini Beach.
-
----
-
-## Related Coastal & Island Field Guides
-
-- [Where to Stay in Cam Ranh (2026): Bai Dai Beach Resorts](/destinations/where-to-stay-in-cam-ranh/): Bai Dai beachfront resorts 10 minutes from CXR Airport vs central Cam Ranh hotels and transit guesthouses. 2026 rates, transfers, and beach access.

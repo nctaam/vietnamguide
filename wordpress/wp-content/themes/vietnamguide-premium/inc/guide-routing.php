@@ -485,7 +485,11 @@ function vg_get_guide_path(?WP_Post $post = null): string
         return '';
     }
 
-    return trim((string) get_page_uri($post), '/');
+    if (function_exists('get_page_uri')) {
+        return trim((string) get_page_uri($post), '/');
+    }
+
+    return trim((string) ($post->post_name ?? ''), '/');
 }
 
 function vg_get_guide_type(?WP_Post $post = null): ?string

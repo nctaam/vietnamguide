@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 17
 word_count: 3368
 ---
-
 September marks a decisive seasonal transition across the **1,650 km** length of Vietnam. Domestic summer vacations end right after the September 2 National Day holiday, cutting beach resort crowds by **40% to 55%**. Northern highland valleys at **1,000 meters to 1,800 meters** altitude turn bright gold for the annual autumn rice harvest. At the same time, East Sea winds shift northeast and bring heavy rain to central coastal provinces.
 
 Planning a September route requires matching regional microclimates with smart transport buffers. Northern provinces enter crisp autumn clarity after mid-month. That shift opens prime trekking conditions along **15 km to 25 km** mountain trails. Southern provinces experience the late southwest monsoon with predictable **45-minute to 75-minute** afternoon showers and high-water boat tours across the Mekong Delta. Because the central coastline from Hue to Da Nang and Hoi An faces rising storm risks after September 15, travelers who track meteorological models and combine northern harvest circuits with southern delta routes unlock dramatic landscapes alongside shoulder-season room rates starting at **450,000 VND to 1,200,000 VND ($18.00 to $48.00 USD)** per night.

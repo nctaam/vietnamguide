@@ -6,10 +6,9 @@ description: "Decide where to stay in Mui Ne: Nguyen Dinh Chieu resort strip, Ha
 travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 9
-word_count: 1709
+reading_time_minutes: 7
+word_count: 1407
 ---
-
 # Where to Stay in Mui Ne: Beach Resorts & Coast Areas
 
 Stretching across an 18 km arc of palm-fringed shoreline between Phan Thiet City and the red sand headlands of Hon Rom, Mui Ne no longer requires a five-hour highway crawl behind slow freight trucks. Since the opening of the 99 km Dau Giay–Phan Thiet Expressway (CT01), door-to-door limousine vans from Ho Chi Minh City reach the beach strip in 2.5 to 3 hours for 200,000 to 350,000 VND ($8 to $14 USD) per seat. Rail passengers can instead board the morning SPT2 train departing Saigon Station at 06:40 and arriving at Phan Thiet Station at 10:35 for 185,000 to 265,000 VND ($7.40 to $10.60 USD), followed by a 20-minute taxi ride (180,000 VND) east to the coast.
@@ -23,11 +22,11 @@ Geography governs every hotel booking along this bay. Most visitors assume "Mui 
 
 | Coastal Zone & Street Range | Best For | Beach & Swimming Quality | Typical 2026 Nightly Rates (VND / USD) | Distance to Fairy Stream |
 | :--- | :--- | :--- | :--- | :--- |
-| **Zone A — West Ham Tien** (#1 to #100 Nguyen Dinh Chieu) | Luxury beach resorts, families, swimmers, IKO kitesurfing | Wide golden sand all day; sheltered by Phu Hai headland | 2,200,000–6,500,000 VND ($88–$260 USD) | 5 to 7 km east (10 mins by taxi) |
-| **Zone B — Central & East Ham Tien** (#101 to #190+ Nguyen Dinh Chieu) | Budget travelers, Bo Ke seafood dining, social cafes | Narrow sand; high tide hits the seawall between #110 and #170 | 550,000–1,500,000 VND ($22–$60 USD) | 0.2 to 3.5 km (walkable from East Ham Tien) |
-| **Zone C — Phu Hai Headland** (Km 8–9 Nguyen Thong Street) | Cliffside ocean views, golfers, quiet couples | Rocky coves and elevated seawalls; calm morning pockets | 1,800,000–4,200,000 VND ($72–$168 USD) | 9 to 11 km east (18 mins by taxi) |
-| **Zone D — Mui Ne Village & Hon Rom** (Huynh Thuc Khang Street, 8–15 km east) | Sunrise dune photographers, harbor markets, budget resorts | Sheltered fishing anchorage in town; windy surf at Hon Rom | 450,000–3,200,000 VND ($18–$128 USD) | 1.5 to 6 km west (5 mins by scooter) |
-| **Zone E — Tien Thanh & Ke Ga Coast** (20–30 km south of Phan Thiet) | Weekend expressway drivers from Saigon, private villa retreats | Long, uncrowded golden beach with heavier afternoon shorebreak | 2,400,000–9,500,000 VND ($96–$380 USD) | 35 to 45 km north (50 mins by car) |
+| **Zone A: West Ham Tien** (#1 to #100 Nguyen Dinh Chieu) | Luxury beach resorts, families, swimmers, IKO kitesurfing | Wide golden sand all day; sheltered by Phu Hai headland | 2,200,000–6,500,000 VND ($88–$260 USD) | 5 to 7 km east (10 mins by taxi) |
+| **Zone B: Central & East Ham Tien** (#101 to #190+ Nguyen Dinh Chieu) | Budget travelers, Bo Ke seafood dining, social cafes | Narrow sand; high tide hits the seawall between #110 and #170 | 550,000–1,500,000 VND ($22–$60 USD) | 0.2 to 3.5 km (walkable from East Ham Tien) |
+| **Zone C: Phu Hai Headland** (Km 8–9 Nguyen Thong Street) | Cliffside ocean views, golfers, quiet couples | Rocky coves and elevated seawalls; calm morning pockets | 1,800,000–4,200,000 VND ($72–$168 USD) | 9 to 11 km east (18 mins by taxi) |
+| **Zone D: Mui Ne Village & Hon Rom** (Huynh Thuc Khang Street, 8–15 km east) | Sunrise dune photographers, harbor markets, budget resorts | Sheltered fishing anchorage in town; windy surf at Hon Rom | 450,000–3,200,000 VND ($18–$128 USD) | 1.5 to 6 km west (5 mins by scooter) |
+| **Zone E: Tien Thanh & Ke Ga Coast** (20–30 km south of Phan Thiet) | Weekend expressway drivers from Saigon, private villa retreats | Long, uncrowded golden beach with heavier afternoon shorebreak | 2,400,000–9,500,000 VND ($96–$380 USD) | 35 to 45 km north (50 mins by car) |
 
 ## West Ham Tien (#1 to #100 Nguyen Dinh Chieu): Best Wide-Sand Beach & Low-Rise Resorts
 
@@ -72,22 +71,4 @@ Drivers exiting the Phan Thiet intersection of the CT01 Expressway often turn so
 2. **Match your dates to the wind calendar:** From November to March, strong afternoon winds make West Ham Tien ideal for kitesurfers but choppy for casual swimmers after 11:00 AM; April to October brings calmer seas.
 3. **Avoid weekend expressway surges:** Because Ho Chi Minh City residents drive here in 2.5 hours via CT01, Friday and Saturday night resort rates jump 25% to 40%.
 
-## Frequently Asked Questions
-
-### Which side of Nguyen Dinh Chieu Street is directly on the beach?
-Even-numbered addresses (#2 through #190 Nguyen Dinh Chieu) sit directly on the ocean side of the road. Odd-numbered addresses (#1 through #189) sit on the inland side; while they cost 30% to 45% less, you must cross the road and walk through public beach lanes.
-
-### Is it better to stay in Ham Tien or Mui Ne Fishing Village?
-Book **West or Central Ham Tien** (#1 to #140 Nguyen Dinh Chieu) if you want walkable access to restaurants, specialty coffee shops, spas, and wide sandy swimming beaches. Choose **Mui Ne Fishing Village or Hon Rom** only if you prefer an all-inclusive pool resort or a quiet base right beside the morning harbor market and Red Sand Dunes.
-
-### How much does it cost to get around Mui Ne between hotels and the sand dunes?
-Metered Mai Linh and Sun Taxis charge 14,000 to 16,000 VND ($0.55 to $0.65 USD) per kilometer, making a 6 km hop along Nguyen Dinh Chieu cost 85,000 to 100,000 VND ($3.40 to $4.00 USD). Local Bus #1 also runs the entire strip every 30 minutes from 05:30 AM to 06:30 PM for 13,000 to 35,000 VND ($0.50 to $1.40 USD), while 125cc scooters rent for 150,000 to 200,000 VND ($6.00 to $8.00 USD) per day.
-
----
-
-## Related Coastal & Island Field Guides
-
-- [Mui Ne vs Nha Trang: Which Beach Base Is Better?](/compare/mui-ne-vs-nha-trang/): Mui Ne vs Nha Trang: compare coastal kitesurfing and sand dunes in Mui Ne with high-rise hotels, scuba diving, and nightlife in Nha Trang for 2026.
-- [Best Things to Do in Mui Ne: Sand Dunes & Coastal Bays](/destinations/best-things-to-do-in-mui-ne/): The best things to do in Mui Ne: White and Red Sand Dunes sunrise tours, Fairy Stream walks, fishing harbor seafood, and kitesurfing with VND costs.
-- [Ho Chi Minh City to Mui Ne: Express Bus, Train & Car](/plan/ho-chi-minh-city-to-mui-ne-transport/): Compare Ho Chi Minh City to Mui Ne transport options via the new expressway: limousine buses, coastal trains to Phan Thiet, private cars, and travel times.
-- [Da Lat to Mui Ne Transport (2026): Bus, Van & Car](/plan/da-lat-to-mui-ne-transport/): Tourist coaches and limousine vans descending Dai Ninh Pass across 155 km (4 hours, 180,000-240,000 VND) via Highway 28B. 2026 schedules and local tips.
+Consult [Mui Ne vs Nha Trang: Which Beach Base Is Better?](/compare/mui-ne-vs-nha-trang/), [Best Things to Do in Mui Ne: Sand Dunes & Coastal Bays](/destinations/best-things-to-do-in-mui-ne/), and [Ho Chi Minh City to Mui Ne: Express Bus, Train & Car](/plan/ho-chi-minh-city-to-mui-ne-transport/) for neighboring fares, timetables, and neighborhood comparisons.

@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
 word_count: 2070
 ---
-
 # Vietnam Rainy Season Travel: Flexible Route Guide (2026)
 
 Planning a trip across Vietnam between May and December requires reading regional topography rather than canceling your holiday. Vietnam does not share a single monsoon clock. Stretching 1,650 km from the 3,143-meter granite peaks of Lao Cai on the Chinese border down to the equatorial waters of the Gulf of Thailand, the country spans four asynchronous rainfall regimes divided by the Truong Son mountain chain (`Dãy Trường Sơn`). When afternoon squalls drop 350 mm of July rain across Ho Chi Minh City and Sa Pa, central coastal beaches in Da Nang, Hoi An, Quy Nhon, and Nha Trang bask under dry 33°C sunshine with less than 65 mm of monthly precipitation. October flips that pattern upside down. As autumn typhoons soak Hue and Hoi An, northern valleys in Ninh Binh and Ha Giang enter their crispest 24°C trekking window while the south-central rain-shadow coast of Phan Rang and Mui Ne stays remarkably dry.

@@ -7,9 +7,8 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1461
+word_count: 1400
 ---
-
 # Con Dao vs Phu Quoc (2026): Remote Marine Sanctuary vs Mega-Resort Island
 
 Southern Vietnam's two premier island escapes sit on opposite sides of the Mekong Delta peninsula—and they could not be more different in scale, atmosphere, or ecological character. **Phu Quoc (`Đảo Phú Quốc`, `574 km²`)**, tucked into the warm, sheltered waters of the **Gulf of Thailand** (`45 km` west of Ha Tien), is Vietnam's largest and most commercialized resort island. It boasts an international airport (`PQC`) with a **unique 30-day visa-free exemption**, five-star beachfront hotel strips (`Long Beach`, `Bai Kem`, `Bai Sao`), the world's longest three-wire sea-crossing cable car (**Hon Thom Cable Car, `7,899.9 meters`**), and large-scale entertainment complexes (`Sunset Town`, `VinWonders`, `Grand World`).
@@ -20,7 +19,7 @@ Southern Vietnam's two premier island escapes sit on opposite sides of the Mekon
 
 ## 2026 Head-to-Head Comparison Matrix: Con Dao vs Phu Quoc
 
-| Decision Dimension | **Con Dao Archipelago (`CSH` — South China Sea)** | **Phu Quoc Island (`PQC` — Gulf of Thailand)** | Winner / Verdict |
+| Decision Dimension | **Con Dao Archipelago (`CSH`, South China Sea)** | **Phu Quoc Island (`PQC`, Gulf of Thailand)** | Winner / Verdict |
 | :--- | :--- | :--- | :--- |
 | **Island Scale & Population** | `76 km²` across 16 islands (`~12,000 residents`); quiet, uncrowded coastal roads | `574 km²` (`~180,000 residents`); urban Duong Dong center + north/south resort towns | **Con Dao** for solitude & nature; **Phu Quoc** for variety & dining |
 | **Flight & Ferry Access (2026)** | **ATR-72 turboprop flights** from `SGN` (`50 min`, `1.6M–2.4M VND` one-way) or `VCA` (`Can Tho`), OR **High-Speed Ferry** from **Tran De (`2.5 hrs`, `310k–390k VND`)** / **Vung Tau (`3.75 hrs`, `790k–1.2M VND`)** | **25+ daily Airbus A320/A321/B787 flights** from `SGN` (`55 min`, `850k–1.6M VND`), `HAN` (`2 hrs`), `DAD`, plus direct international flights (`ICN`, `BKK`, `SIN`, `KUL`, `TPE`) | **Phu Quoc** (cheaper, higher-capacity jets & direct international routes) |
@@ -57,7 +56,7 @@ The single most important scientific fact when comparing Con Dao and Phu Quoc is
 3. **Bay Canh Island Snorkeling & Mangrove Eco-Tour**: Charter a National Park speedboat or join a small-group day boat (`650,000–950,000 VND` / `$26–$38 USD`) to snorkel over brain and staghorn coral gardens at **Hon Bay Canh (`Hòn Bảy Cạnh`)** and **Hon Tai (`Hòn Tài`)**.
 
 ### Phu Quoc's Resort & Entertainment Highlights
-1. **Hon Thom 3-Wire Sea-Crossing Cable Car (`Cáp Treo Hòn Thơm` — `7,899.9m`)**: Departing from Sunset Town (`An Thới`) at the southern tip of Phu Quoc, this engineering marvel glides high above emerald fishing fleets and coral reefs across four islands in **15 minutes**. In 2026, a round-trip ticket (including Aquatopia Water Park entry) costs **`650,000 to 750,000 VND` (`~$26.00–$30.00 USD`) for adults** and `500,000–600,000 VND` for children (`1.0m–1.4m`).
+1. **Hon Thom 3-Wire Sea-Crossing Cable Car (`Cáp Treo Hòn Thơm`, `7,899.9m`)**: Departing from Sunset Town (`An Thới`) at the southern tip of Phu Quoc, this engineering marvel glides high above emerald fishing fleets and coral reefs across four islands in **15 minutes**. In 2026, a round-trip ticket (including Aquatopia Water Park entry) costs **`650,000 to 750,000 VND` (`~$26.00–$30.00 USD`) for adults** and `500,000–600,000 VND` for children (`1.0m–1.4m`).
 2. **Bai Sao (`Star Beach`) & Bai Kem (`Cream Beach`)**: Located on the southeastern coast (`25 km` south of Duong Dong), **Bai Sao** and neighboring **Bai Kem** (home to the Bill Bensley-designed *JW Marriott Phu Quoc Emerald Bay*) feature powder-white silica sand and shallow, child-safe turquoise water.
 3. **Ong Lang Beach & Rach Vem Starfish Coast**: For travelers who want Phu Quoc's flight convenience without the theme-park crowds of Grand World or Sunset Town, base yourself in the boutique **Ong Lang Beach (`Bãi Ông Lăng`)** pocket (`7 km` north of Duong Dong), where low-rise resorts sit beneath casuarina pines and coconut palms.
 
@@ -80,25 +79,27 @@ For **Phu Quoc (`PQC`)**, logistics are effortless: over **25 daily narrow-body 
 - **Where to Stay on Phu Quoc**: Avoid the empty theme-park streets of Grand World or Sunset Town unless you are visiting specifically for VinWonders or the Hon Thom Cable Car. Instead, pick **Ong Lang Beach (`Bãi Ông Lăng`, `$55–$160 USD/night`)** for quiet boutique charm, **Central Long Beach (`Trần Hưng Đạo`, `$45–$180 USD/night`)** for walkable beachfront seafood bars and night market access, or **Bai Kem (`Bãi Kem`, `$250–$750 USD/night`)** for five-star white-sand luxury (`JW Marriott`, `New World`, `Premier Residences`).
 
 ### Realistic Daily Island Costs (2026)
-On **Phu Quoc**, GrabCar and Xanh SM electric taxis operate island-wide (`80,000–180,000 VND` for most trips), motorbike rentals cost **`130,000–160,000 VND/day`**, and a fresh seafood dinner at Duong Dong Night Market or a Long Beach bistro runs **`250,000–450,000 VND` (`$10–$18 USD`) per person**. On **Con Dao**, there is no Grab app—visitors rent automatic scooters (**`120,000–150,000 VND/day`**) to cruise the virtually traffic-free coastal road between Ben Dam Port and Co Ong Airport, or ride local green electric buggies (`20,000–30,000 VND/km`) around Con Son Town.
+On **Phu Quoc**, GrabCar and Xanh SM electric taxis operate island-wide (`80,000–180,000 VND` for most trips), motorbike rentals cost **`130,000–160,000 VND/day`**, and a fresh seafood dinner at Duong Dong Night Market or a Long Beach bistro runs **`250,000–450,000 VND` (`$10–$18 USD`) per person**. On **Con Dao**, there is no Grab app, visitors rent automatic scooters (**`120,000–150,000 VND/day`**) to cruise the virtually traffic-free coastal road between Ben Dam Port and Co Ong Airport, or ride local green electric buggies (`20,000–30,000 VND/km`) around Con Son Town.
 
 ---
 
-## Practical Decision Framework: Choosing Your Southern Vietnam Island
+## Choosing Your Southern Vietnam Island
 
-### 1. First Step — Check Your Calendar Month
+### 1. First Step: Check Your Calendar Month
 - **Visiting Nov, Dec, Jan, Feb, or Early Mar**: Choose **Phu Quoc** for sunny skies and flat-calm seas on Long Beach and Ong Lang.
 - **Visiting Apr, May, Jun, Jul, Aug, or Sep**: Choose **Con Dao** for calm ocean crossings, 25-meter diving visibility, and green sea turtle nesting (`May–Sep`).
 
-### 2. Second Step — Match Your Travel Group & Priorities
+### 2. Second Step: Match Your Travel Group & Priorities
 - **Traveling with Young Children, Seniors, or Seeking 5-Star Resort Value**: Choose **Phu Quoc** (`Bai Kem`, `Ong Lang`, or `Long Beach`).
 - **Traveling as a Couple, Diver, History Enthusiast, or Nature Purist**: Choose **Con Dao** (`Con Son Town`, `Dam Trau`, or `Six Senses Con Dao`).
 
-### 3. Final Step — Lock In Your Island Transport
+### 3. Final Step: Lock In Your Island Transport
 - For **Con Dao**, reserve your `SGN -> CSH` ATR-72 flight (`1.6M–2.4M VND`) or `Tran De -> Ben Dam` ferry (`310k–390k VND`) at least 30 days ahead.
 - For **Phu Quoc**, book a direct domestic flight or utilize the **30-day visa-free international arrival rule** at `PQC`.
 
 ---
+
+Pair this section with [Best Islands in Vietnam: Phu Quoc, Con Dao, Cat Ba, and More](/destinations/best-islands-in-vietnam/), [Best Beaches in Vietnam: Where to Go by Month](/destinations/best-beaches-in-vietnam/), and [Phu Quoc vs Nha Trang: Which Beach Is Better?](/compare/phu-quoc-vs-nha-trang/) when finalizing your itinerary and local transfers.
 
 ## Frequently Asked Questions (FAQ)
 
@@ -109,15 +110,7 @@ On **Phu Quoc**, GrabCar and Xanh SM electric taxis operate island-wide (`80,000
 Foreign travelers of **all nationalities** flying **directly into Phu Quoc International Airport (`PQC`)** from an international origin (or transiting airside through `HAN`/`SGN` without entering domestic Vietnam) receive an **automatic 30-day visa-free stay exclusively for Phu Quoc Island**. This special island exemption does **not** apply to **Con Dao (`CSH`)**, which requires a standard Vietnam visa-free waiver (for eligible 45-day passport holders) or a `$25 USD` Vietnam e-Visa.
 
 ### When is sea turtle nesting season in Con Dao?
-Wild green sea turtles (`Chelonia mydas`) nest on the beaches of **Con Dao National Park**—primarily on **Bay Canh Island (`Hòn Bảy Cạnh`)** and **Hon Cau**—from **May through September**, with peak egg-laying and baby hatchling releases occurring in **June, July, and August**.
+Wild green sea turtles (`Chelonia mydas`) nest on the beaches of **Con Dao National Park**, primarily on **Bay Canh Island (`Hòn Bảy Cạnh`)** and **Hon Cau**, from **May through September**, with peak egg-laying and baby hatchling releases occurring in **June, July, and August**.
 
 ### How long is the ferry to Con Dao vs the ferry to Phu Quoc?
 To **Phu Quoc**, the fast ferry takes **`1 hour 15 minutes` from Ha Tien (`230,000–250,000 VND`)** or **`2 hours 15 minutes` from Rach Gia (`330,000–340,000 VND`)** across sheltered Gulf of Thailand waters. To **Con Dao**, the shortest ocean catamaran crossing is **`2 hours 30 minutes` from Tran De Port in Soc Trang (`310,000–390,000 VND`)** or **`3 hours 45 minutes` from Vung Tau (`790,000–1,200,000 VND`)** across the open South China Sea.
-
----
-
-## Related Coastal & Island Field Guides
-
-- [Best Islands in Vietnam: Phu Quoc, Con Dao, Cat Ba, and More](/destinations/best-islands-in-vietnam/): Best islands in Vietnam: compare Phu Quoc resort beaches, Con Dao marine tranquility, Cat Ba national park karsts, and Cham Islands diving day trips.
-- [Best Beaches in Vietnam: Where to Go by Month](/destinations/best-beaches-in-vietnam/): Discover the best beaches in Vietnam by month: compare Phu Quoc dry season in Dec–Apr, Da Nang surf swells, Con Dao turtle nesting, and flight options.
-- [Phu Quoc vs Nha Trang: Which Beach Is Better?](/compare/phu-quoc-vs-nha-trang/): Phu Quoc vs Nha Trang: compare island resort relaxation with active city-beach energy, water sports, dining scenes, direct flights, and rainy seasons.

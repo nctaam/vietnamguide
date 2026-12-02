@@ -6,10 +6,9 @@ description: "Where to stay in Ho Chi Minh City: choose District 1, District 3, 
 travel_cluster: "southern_delta"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1558
+reading_time_minutes: 7
+word_count: 1487
 ---
-
 # Where to Stay in Ho Chi Minh City: Best Areas & Hotels
 
 Choosing your hotel base in Ho Chi Minh City determines how much time you spend walking shaded boulevards versus sitting in humid motorbike traffic. Saigon sprawls across nineteen urban districts and the eastern municipal city of Thu Duc, yet ninety percent of short-stay visitors sleep within a compact 6 km radius stretching from Tan Son Nhat International Airport (SGN) southeast to the Saigon River bend. Since the commercial launch of Metro Line 1 between Ben Thanh Underground Station and Suoi Tien, crossing from eastern riverside neighborhoods into the colonial core takes 12 minutes instead of 40 minutes by car.
@@ -38,7 +37,7 @@ Skip low-floor rooms facing Nguyen Hue Boulevard on weekends. Municipal concerts
 
 ## 2. Ben Thanh & Tao Dan Park Edge (Ben Thanh Ward, District 1)
 
-Stretching west from Ben Thanh Market toward the 10-hectare canopy of Tao Dan Park, Ben Thanh Ward serves as the practical workhorse of District 1. If your itinerary includes early group pickups for the Cu Chi Tunnels (70 km northwest, 1.5 hours) or Mekong Delta boat trips to Ben Tre (85 km south, 2 hours), ninety percent of tour vans collect passengers directly along Le Thanh Ton, Ly Tu Trong, and Thu Khoa Huan streets between 07:00 and 07:45.
+Stretching west from Ben Thanh Market toward the 10-hectare canopy of Tao Dan Park, Ben Thanh Ward is the practical workhorse of District 1. If your itinerary includes early group pickups for the Cu Chi Tunnels (70 km northwest, 1.5 hours) or Mekong Delta boat trips to Ben Tre (85 km south, 2 hours), ninety percent of tour vans collect passengers directly along Le Thanh Ton, Ly Tu Trong, and Thu Khoa Huan streets between 07:00 and 07:45.
 
 This grid divides into two micro-zones. The eastern alleys around 15A and 15B Le Thanh Ton house Little Tokyo, where ramen counters, izakayas, and Japanese spas operate until 01:00 AM alongside business hotels charging 1,200,000 VND to 2,100,000 VND ($48 USD to $85 USD). Western blocks bordering Tao Dan Park along Truong Dinh deliver quieter mornings where locals practice tai chi at 06:00. Clean three-star hotels here cost 950,000 VND to 1,600,000 VND ($38 USD to $64 USD) per night, keeping you 350 meters from Ben Thanh Metro Line 1 Station.
 
@@ -60,13 +59,15 @@ District 3 excels for couples and slow travelers staying 3 days to 7 days. Bouti
 
 Wrapped inside a wide bend of the Saigon River 5 km northeast of downtown, Thao Dien functions as a leafy riverside village. Today, the elevated Thao Dien and An Phu stations on Metro Line 1 carry passengers straight into Ben Thanh Underground Station in 12 minutes for a flat 12,000 VND ($0.48 USD) fare, bypassing Saigon Bridge traffic.
 
-Inside the peninsula, Xuan Thuy and Quoc Huong streets host international bistros, sourdough bakeries, and craft breweries. Boutique riverfront resorts—including Villa Song Saigon and Mia Saigon—price luxury rooms and suites from 2,900,000 VND to 5,800,000 VND ($115 USD to $232 USD) and run 15 minutes speedboat shuttles to Bach Dang Wharf, while modern serviced apartments rent for 1,200,000 VND to 2,400,000 VND ($48 USD to $96 USD) per night.
+Inside the peninsula, Xuan Thuy and Quoc Huong streets host international bistros, sourdough bakeries, and craft breweries. Boutique riverfront resorts, including Villa Song Saigon and Mia Saigon, price luxury rooms and suites from 2,900,000 VND to 5,800,000 VND ($115 USD to $232 USD) and run 15 minutes speedboat shuttles to Bach Dang Wharf, while modern serviced apartments rent for 1,200,000 VND to 2,400,000 VND ($48 USD to $96 USD) per night.
 
-## 6. Tan Son Nhat Airport Area (SGN — Truong Son & Bach Dang, Tan Binh)
+## 6. Tan Son Nhat Airport Area (SGN: Truong Son & Bach Dang, Tan Binh)
 
 Located 7 km northwest of District 1, Tan Son Nhat International Airport (SGN) sits right inside the urban grid. Midday GrabCar rides from downtown take 22 minutes (110,000 VND to 150,000 VND / $4.40 USD to $6.00 USD), but rush-hour gridlock between 07:00 and 09:00 or 16:30 and 19:00 stretches that drive to 55 minutes.
 
 Book an airport room in Tan Binh District only for arrivals after 23:30 or flights before 07:30 AM. Soundproof transit hotels along Truong Son and Bach Dang streets stand 800 meters to 2.0 km (5 minutes to 10 minutes) from Terminals 1, 2, and 3, charging 600,000 VND to 1,300,000 VND ($24 USD to $52 USD) per night. Daytime flyers can catch Airport Bus #109 (15,000 VND) or Bus #152 (5,000 VND) straight to Ben Thanh Market in 35 minutes.
+
+Consult [Ho Chi Minh City to Mui Ne: Express Bus, Train & Car](/plan/ho-chi-minh-city-to-mui-ne-transport/), [Ho Chi Minh City in 2 Days (2026): 48-Hour Itinerary](/itineraries/ho-chi-minh-city-in-2-days/), and [Best Things to Do in Ho Chi Minh City (2026 Guide)](/destinations/best-things-to-do-in-ho-chi-minh-city/) for neighboring fares, timetables, and neighborhood comparisons.
 
 ## Frequently Asked Questions
 
@@ -78,11 +79,3 @@ Pick **District 1** for stays of 1 night to 2 nights when you want immediate doo
 
 ### How much does a good hotel cost in Ho Chi Minh City in 2026?
 Private budget rooms in quiet Co Giang or Co Bac alleys cost **550,000 VND to 950,000 VND** ($22 USD to $38 USD). Mid-range four-star hotels in District 1 and District 3 run **1,300,000 VND to 2,600,000 VND** ($52 USD to $105 USD), while five-star heritage icons range from **3,500,000 VND to 9,500,000 VND** ($140 USD to $380 USD) per night.
-
----
-
-## Related Ho Chi Minh City & Southern Field Guides
-
-- [Ho Chi Minh City to Mui Ne: Express Bus, Train & Car](/plan/ho-chi-minh-city-to-mui-ne-transport/): Compare Ho Chi Minh City to Mui Ne transport options via the new expressway: limousine buses, coastal trains to Phan Thiet, private cars, and travel times.
-- [Ho Chi Minh City in 2 Days (2026): 48-Hour Itinerary](/itineraries/ho-chi-minh-city-in-2-days/): Plan Ho Chi Minh City in 2 days without wasted travel: District 1 colonial sights, War Remnants Museum, Cholon pagodas, rooftop sunset, and street food.
-- [Best Things to Do in Ho Chi Minh City (2026 Guide)](/destinations/best-things-to-do-in-ho-chi-minh-city/): Discover the best things to do in Ho Chi Minh City: war history museums, rooftop cafes, street food alleys, and day trips with 2026 prices rates in VND.

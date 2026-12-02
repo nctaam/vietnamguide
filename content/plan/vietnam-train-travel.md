@@ -6,13 +6,12 @@ description: "Complete Vietnam train travel guide: compare 4-berth soft sleepers
 travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 9
-word_count: 1701
+reading_time_minutes: 8
+word_count: 1638
 ---
-
 # Vietnam Train Travel: 2026 Reunification Express, Sleeper Cabins & Scenic Routes
 
-Stretching 1,726 kilometers from Hanoi Railway Station (120 Le Duan) to Saigon Railway Station (01 Nguyen Thong, District 3), Vietnam's single-track meter-gauge North–South Railway (Đường sắt Thống Nhất)—universally known in English as the Reunification Express—is the most atmospheric overland spine in Southeast Asia. While domestic Airbus A321 jets connect Hanoi, Da Nang, and Ho Chi Minh City in eighty minutes, Vietnam Railways (Đường sắt Việt Nam) carries you straight along cliffside ocean ledges on the Hai Van Pass, past karst monoliths in Ninh Binh, and right into city-center stations while saving a night of hotel accommodation on overnight legs.
+Stretching 1,726 kilometers from Hanoi Railway Station (120 Le Duan) to Saigon Railway Station (01 Nguyen Thong, District 3), Vietnam's single-track meter-gauge North–South Railway (Đường sắt Thống Nhất), universally known in English as the Reunification Express, is the most atmospheric overland spine in Southeast Asia. While domestic Airbus A321 jets connect Hanoi, Da Nang, and Ho Chi Minh City in eighty minutes, Vietnam Railways (Đường sắt Việt Nam) carries you straight along cliffside ocean ledges on the Hai Van Pass, past karst monoliths in Ninh Binh, and right into city-center stations while saving a night of hotel accommodation on overnight legs.
 
 Riding the rails in Vietnam requires understanding one critical operational reality: "Reunification Express" is not a single luxury train, but a corridor shared by multiple train numbers with vastly different carriage ages, speeds, and privately chartered sleeper cars. This 2026 guide breaks down every train code, bunk layout, coastal seating side, and official booking channel.
 
@@ -22,9 +21,9 @@ Riding the rails in Vietnam requires understanding one critical operational real
 
 | Cabin Class & Vietnamese Code | Berth / Seat Configuration | 2026 Typical Fare Range (Overnight Segment) | Comfort & Privacy Level | Power, Bedding & Luggage Storage | Best Route Fit |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Air-Conditioned Soft Seat (`Ghế mềm điều hòa` — `NML`)** | 64 reclining cushioned airline-style seats (`2+2` layout) per carriage | `110,000–280,000 VND` (`$4.40–$11.20 USD`) | Open carriage with overhead AC, folding tray tables, and TV screens | Shared 220V wall sockets; full-length overhead suitcase racks | Daytime hops under `4 hours` (`Hanoi–Ninh Binh` or `Hue–Da Nang`) |
-| **6-Berth Soft Sleeper (`Giường nằm khoang 6` — `BnL`)** | 6 padded bunks per lockable cabin (`3 tiers`: `Tầng 1` Lower, `Tầng 2` Middle, `Tầng 3` Upper) | `620,000–1,050,000 VND` (`$24.80–$42.00 USD`) | Tight vertical headroom (`50–60 cm`); cannot sit upright on middle or upper bunks | Clean pillow + sheet; USB/220V outlet; top bunk (`Tầng 3`) sits `50 cm` under cold AC vent | Budget backpackers or families of 5–6 booking out an entire cabin |
-| **4-Berth Soft Sleeper (`Giường nằm khoang 4` — `AnL`)** | 4 wide padded bunks (`60 x 190 cm`) per lockable cabin (`Tầng 1` Lower & `Tầng 2` Upper) | `850,000–1,450,000 VND` (`$34.00–$58.00 USD`) | **Best Overall Value**: generous sitting headroom, quiet cabin door, reading lamps | Crisp white duvet, pillow, 220V/USB sockets at each berth, `32 cm` under-bed bag space + overhead cubby | Overnight `8–16 hour` runs (`Hanoi–Hue/Da Nang` or `Saigon–Nha Trang`) |
+| **Air-Conditioned Soft Seat (`Ghế mềm điều hòa`, `NML`)** | 64 reclining cushioned airline-style seats (`2+2` layout) per carriage | `110,000–280,000 VND` (`$4.40–$11.20 USD`) | Open carriage with overhead AC, folding tray tables, and TV screens | Shared 220V wall sockets; full-length overhead suitcase racks | Daytime hops under `4 hours` (`Hanoi–Ninh Binh` or `Hue–Da Nang`) |
+| **6-Berth Soft Sleeper (`Giường nằm khoang 6`, `BnL`)** | 6 padded bunks per lockable cabin (`3 tiers`: `Tầng 1` Lower, `Tầng 2` Middle, `Tầng 3` Upper) | `620,000–1,050,000 VND` (`$24.80–$42.00 USD`) | Tight vertical headroom (`50–60 cm`); cannot sit upright on middle or upper bunks | Clean pillow + sheet; USB/220V outlet; top bunk (`Tầng 3`) sits `50 cm` under cold AC vent | Budget backpackers or families of 5–6 booking out an entire cabin |
+| **4-Berth Soft Sleeper (`Giường nằm khoang 4`, `AnL`)** | 4 wide padded bunks (`60 x 190 cm`) per lockable cabin (`Tầng 1` Lower & `Tầng 2` Upper) | `850,000–1,450,000 VND` (`$34.00–$58.00 USD`) | **Best Overall Value**: generous sitting headroom, quiet cabin door, reading lamps | Crisp white duvet, pillow, 220V/USB sockets at each berth, `32 cm` under-bed bag space + overhead cubby | Overnight `8–16 hour` runs (`Hanoi–Hue/Da Nang` or `Saigon–Nha Trang`) |
 | **Private Tourist Charter 4-Berth & VIP 2-Berth (`Lotus`, `Violette`, `Chapa`)** | Refurbished wood-paneled 4-berth or private 2-berth cabins coupled to `SE1/SE3/SE19/SP3` | `1,950,000–3,950,000 VND` (`$75.00–$160.00 USD` per berth, or `$160–$290 USD` private 2-berth) | Boutique hotel finish, thicker mattresses, private attendant, cleaner western toilets | Complimentary snack basket, water, beer/coffee, free Wi-Fi, noise-insulated walls | Couples and comfort-focused travelers wanting privacy without flying |
 | **The Vietage by Anantara (`Luxury Daytime Lounge Carriage`)** | 12 plush reserved lounge booths (`6 pairs`), marble bar, and spa treatment room | `$420.00 USD` (`~10,500,000 VND`) per person one-way | Ultra-luxury 5-star hospitality carriage attached to morning/evening coastal runs | 3-course gourmet meal, free-flow wine/cocktails, and `15-minute` head & shoulder massage | **Da Nang to Quy Nhon (`Diêu Trì`, `6 hrs`)** or **Nha Trang** luxury splurge |
 
@@ -52,7 +51,7 @@ Vietnam Railways assigns odd train numbers (**`SE1`, `SE3`, `SE5`, `SE7`, `SE19`
   - **Lower Berth (`Tầng 1`)**: Costs **50,000 VND to 90,000 VND** ($2.00–$3.60 USD) more than an upper bunk. It delivers the widest eye-level window view, zero ladder climbing, and direct access to under-bed storage (32 cm tall, fitting 24–26 inch suitcases laid flat).
   - **Upper Berth (`Tầng 2`)**: Cheaper and more private—climb the fold-out step and sleep undisturbed at 19:00 while lower-bunk passengers chat below. Large bags store in the overhead cubby above the corridor door.
 * **The 6-Berth (`BnL`) Ceiling AC Warning**: In a 6-berth cabin (3 tiers), middle (`Tầng 2`) and upper (`Tầng 3`) bunks lack sitting headroom. Moreover, the top bunk (`Tầng 3`) sits just **50 cm beneath the ceiling AC vent**, which blasts 18°C air all night—pack a hoodie and socks.
-* **VIP Private Charter Carriages (`Lotus Train`, `Chapa Express`, `Violette`, `Livitrans`, `Victoria`, `The Vietage`)**: Private operators attach 2 to 3 boutique carriages to the rear of state `SE1/SE2`, `SE3/SE4`, `SE19/SE20`, and `SP3/SP4` trains. Paying **$75.00 to $160.00 USD** (1,950,000 to 4,000,000 VND) upgrades you to wood-paneled 4-berth or VIP 2-berth cabins with hotel mattresses, free Wi-Fi, snacks/beer, and dedicated attendants—or splurge **$420.00 USD** on **The Vietage by Anantara** between Da Nang and Quy Nhon (`Diêu Trì`).
+* **VIP Private Charter Carriages (`Lotus Train`, `Chapa Express`, `Violette`, `Livitrans`, `Victoria`, `The Vietage`)**: Private operators attach 2 to 3 boutique carriages to the rear of state `SE1/SE2`, `SE3/SE4`, `SE19/SE20`, and `SP3/SP4` trains. Paying **$75.00 to $160.00 USD** (1,950,000 to 4,000,000 VND) upgrades you to wood-paneled 4-berth or VIP 2-berth cabins with hotel mattresses, free Wi-Fi, snacks/beer, and dedicated attendants, or splurge **$420.00 USD** on **The Vietage by Anantara** between Da Nang and Quy Nhon (`Diêu Trì`).
 
 ---
 
@@ -72,7 +71,7 @@ Rather than riding all 1,726 km from Hanoi to Saigon nonstop (33 hours), smart i
    - **Best Trains & Fare**: Morning **`SPT2` (06:40 departure, 3 hours 50 minutes)** to **Phan Thiet (185,000 to 265,000 VND / $7.40–$10.60 USD)** for Mui Ne beach resorts; or overnight **`SNT2` (20:30 departure, 8.5 hours)** to **Nha Trang (650,000 to 980,000 VND / $26.00–$39.20 USD)** in a 4-berth sleeper.
 
 > [!TIP]
-> **The Golden Window Rule for the Hai Van Pass (`Hue <-> Da Nang`):** To sit directly on the ocean cliff side as the train climbs the Hai Van Pass, always choose a seat or berth on the **LEFT side of the carriage when traveling South (from Hue to Da Nang)**, or on the **RIGHT side of the carriage when traveling North (from Da Nang to Hue)**. In Soft Sleeper (`AnL`) carriages, the standing corridor runs along the east/ocean side on most compositions—meaning you can stand by the wide corridor windows with your camera as the train slows to `30 km/h` around the horseshoe curves.
+> **The Golden Window Rule for the Hai Van Pass (`Hue <-> Da Nang`):** To sit directly on the ocean cliff side as the train climbs the Hai Van Pass, always choose a seat or berth on the **LEFT side of the carriage when traveling South (from Hue to Da Nang)**, or on the **RIGHT side of the carriage when traveling North (from Da Nang to Hue)**. In Soft Sleeper (`AnL`) carriages, the standing corridor runs along the east/ocean side on most compositions, meaning you can stand by the wide corridor windows with your camera as the train slows to `30 km/h` around the horseshoe curves.
 
 ---
 
@@ -83,6 +82,8 @@ Rather than riding all 1,726 km from Hanoi to Saigon nonstop (33 hours), smart i
 3. **Baggage Limits, Food Carts & Onboard Security**: Official rules allow **20 kg** of luggage per adult ticket (rarely weighed if bags fit under the 32 cm lower bunk). Onboard carts sell hot rice trays (`cơm tàu`, 50,000 VND) and every carriage has a free **95°C hot water dispenser** for instant noodles (15,000 VND), though packing fresh **`Bánh Mì` (30,000 VND), fruit, and bottled water** before boarding is far tastier. Overnight, lock the interior cabin bolt and keep your passport and phone in a pouch by your pillow.
 
 ---
+
+Use [Vietnam Night Train Safety Tips (2026): Sleeper Berths](/plan/vietnam-night-train-safety-tips/), [Da Nang to Hue Train vs Car: Hai Van Pass Guide (2026)](/itineraries/da-nang-to-hue-train-vs-car/), and [Hoi An vs Hue: Which Central Vietnam Stop Is Better?](/compare/hoi-an-vs-hue/) alongside these rates to verify onward transport and base options.
 
 ## Frequently Asked Questions
 
@@ -97,11 +98,3 @@ Flagship **`SE1/SE2`, `SE3/SE4`, and `SE19/SE20`** carriages feature a western s
 
 ### Is it better to take the overnight train or fly from Hanoi to Da Nang/Hue?
 On a 7-day trip, a 1-hour 20-minute flight (1,100,000 to 1,800,000 VND) saves time. On a 10-to-14-day trip, the **`SE19` or `SE3` overnight 4-berth sleeper (950,000 to 1,450,000 VND)** saves a hotel night, drops you in central Hue (02 Bui Thi Xuan), and crosses the **Hai Van Pass and Lang Co Bay** in morning daylight.
-
----
-
-## Related Vietnam Planning & Route Field Guides
-
-- [Vietnam Night Train Safety Tips (2026): Sleeper Berths](/plan/vietnam-night-train-safety-tips/): Vietnam night train safety tips: cabin door locks, luggage security, lower vs upper sleeper berths, food hygiene, and theft prevention for 2026 rail trips.
-- [Da Nang to Hue Train vs Car: Hai Van Pass Guide (2026)](/itineraries/da-nang-to-hue-train-vs-car/): Da Nang to Hue train vs car comparison: compare the scenic heritage train over Hai Van Pass with private car sightseeing stops, costs, and travel times.
-- [Hoi An vs Hue: Which Central Vietnam Stop Is Better?](/compare/hoi-an-vs-hue/): Hoi An vs Hue comparison: evaluate UNESCO heritage sites, 125 km train transit over Hai Van Pass, street food costs, walking comfort, and travel pace.

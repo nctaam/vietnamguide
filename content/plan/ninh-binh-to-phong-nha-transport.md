@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1670
 ---
-
 # Ninh Binh to Phong Nha Transport (2026): Bus vs Train
 
 The **405-kilometer (252-mile) overnight journey south** from **Ninh Binh (Tam Coc / Trang An)** to **Phong Nha-Ke Bang National Park (*Sơn Trạch*, Quang Binh Province)** is the classic bridge connecting Northern Vietnam with the caves and heritage cities of Central Vietnam. Rather than wasting two hours backtracking north to Hanoi to catch a flight, 95 percent of travelers continue straight down the North-South spine from Ninh Binh overnight—going to sleep after dinner in Tam Coc and waking up at the gateway to Paradise Cave and Phong Nha Cave the next morning.
@@ -33,7 +32,7 @@ Choosing between the **direct overnight VIP cabin sleeper bus** and the **overni
 
 ---
 
-## Option 1: The Overnight Sleeper Train (Ga Ninh Bình to Ga Đồng Hới) — Best for Restful Sleep & Daylight Arrival
+## Option 1: The Overnight Sleeper Train (Ga Ninh Bình to Ga Đồng Hới): Best for Restful Sleep & Daylight Arrival
 
 If you want to sleep on a full-length 180-centimeter flat mattress, have guaranteed access to carriage restrooms and washbasins throughout the night, and arrive at a civilized morning hour (06:30 to 08:30 AM in Phong Nha), the train is well worth the morning road connection from Dong Hoi.
 
@@ -63,7 +62,7 @@ Stepping outside **Dong Hoi Railway Station (*Ga Đồng Hới*)**, travelers co
 
 ---
 
-## Option 2: Direct VIP 22/24-Cabin & Sleeper Buses (320,000 VND–600,000 VND) — Best for Zero Transfers
+## Option 2: Direct VIP 22/24-Cabin & Sleeper Buses (320,000 VND–600,000 VND): Best for Zero Transfers
 
 Solo travelers and budget backpackers often skip the Dong Hoi transfer completely. Direct overnight coaches collect passengers straight from **Tam Coc Wharf** and drop them on main street **DT20** in **Son Trach (Phong Nha)**.
 
@@ -81,9 +80,9 @@ Solo travelers and budget backpackers often skip the Dong Hoi transfer completel
 
 Waking up in Son Trach at 07:30 AM gives you a full sightseeing day inside [Phong Nha-Ke Bang National Park](/destinations/phong-nha-travel-guide/). Leave heavy suitcases at reception, rent a 110cc scooter (**150,000 VND / $6.00 USD** per day plus 40,000 VND fuel) or join a small-group van, and budget against official 2026 park tariffs:
 
-- **Paradise Cave (*Động Thiên Đường* — 22 km west of Son Trach, 30 minutes)**: Statutory 2026 entrance fee is **270,000 VND ($10.60 USD)** per adult (children 1.1 m–1.3 m: **135,000 VND / $5.30 USD**). Add **25,000 VND ($1.00 USD)** each way for the **1.6 km** forest electric buggy from the ticket gate to the 524-step climb.
-- **Phong Nha Water Cave (Son River Boat Wharf in central Son Trach — 500 meters walk)**: Admission costs **150,000 VND ($5.90 USD)** per adult plus a **550,000 VND ($21.60 USD)** mandatory 12-seat wooden dragon boat charter split among passengers on the **30 minutes** upriver approach.
-- **Dark Cave (*Hang Tối* — 25 km west of Son Trach, 35 minutes)**: Full adventure pass including the 400-meter river zipline, kayaking, and underground mud bath costs **450,000 VND ($17.70 USD)** per person. For multi-day jungle expeditions into Tu Lan or Hang En, see [Phong Nha Cave Treks](/plan/phong-nha-cave-treks/).
+- **Paradise Cave (*Động Thiên Đường*, 22 km west of Son Trach, 30 minutes)**: Statutory 2026 entrance fee is **270,000 VND ($10.60 USD)** per adult (children 1.1 m–1.3 m: **135,000 VND / $5.30 USD**). Add **25,000 VND ($1.00 USD)** each way for the **1.6 km** forest electric buggy from the ticket gate to the 524-step climb.
+- **Phong Nha Water Cave (Son River Boat Wharf in central Son Trach, 500 meters walk)**: Admission costs **150,000 VND ($5.90 USD)** per adult plus a **550,000 VND ($21.60 USD)** mandatory 12-seat wooden dragon boat charter split among passengers on the **30 minutes** upriver approach.
+- **Dark Cave (*Hang Tối*, 25 km west of Son Trach, 35 minutes)**: Full adventure pass including the 400-meter river zipline, kayaking, and underground mud bath costs **450,000 VND ($17.70 USD)** per person. For multi-day jungle expeditions into Tu Lan or Hang En, see [Phong Nha Cave Treks](/plan/phong-nha-cave-treks/).
 - **Continuing South to Hue**: After 2 nights in the caves, take the direct daily tourist bus (**210 km**, **4.5 hours**, **250,000 VND to 350,000 VND / $10.00–$14.00 USD**) covered in [Phong Nha to Hue Transport](/plan/phong-nha-to-hue-transport/).
 
 ---
@@ -111,7 +110,7 @@ Daytime transit consumes nearly a full vacation day (**7.5 to 8.5 hours** door-t
 Select 22-cabin VIP coaches (*HK Buslines* and *Hung Long*) carry compact chemical toilets near the rear steps, whereas standard Queen Cafe and Camel Travel buses generally do not. Every coach still pauses for **two 20-minute highway rest stops** (around 23:00 PM in Thanh Hoa/Nghe An and 02:00 AM in Ha Tinh). Need guaranteed all-night restroom access? Book the **SE1, SE3, or SE19 sleeper train**, where every carriage provides two unlocked washrooms.
 
 ### Can I start a Phong Nha cave tour the same morning my train or sleeper bus arrives?
-Yes. Day tours to **Paradise Cave (270,000 VND)** and **Dark Cave (450,000 VND)**—as well as multi-day **Oxalis Adventure** (*Tu Lan*, *Hang En*) and **Jungle Boss** treks—run Son Trach hotel pickups between **07:45 AM and 08:30 AM**, timed directly around the 04:00 AM sleeper buses and the 05:20–06:05 AM SE3/SE19 rail arrivals into Dong Hoi.
+Yes. Day tours to **Paradise Cave (270,000 VND)** and **Dark Cave (450,000 VND)** (as well as multi-day **Oxalis Adventure** (*Tu Lan*, *Hang En*) and **Jungle Boss** treks) run Son Trach hotel pickups between **07:45 AM and 08:30 AM**, timed directly around the 04:00 AM sleeper buses and the 05:20–06:05 AM SE3/SE19 rail arrivals into Dong Hoi.
 
 ### How much does the 45 km transfer from Dong Hoi Railway Station to Son Trach cost?
 Public **Bus B4** costs **35,000 VND to 45,000 VND ($1.40–$1.80 USD)** per person and takes **70 minutes** from Ly Thuong Kiet Street (**800 meters** outside the station). A private 4-seat car arranged by your Phong Nha homestay runs **380,000 VND to 450,000 VND ($15.20–$18.00 USD)** and completes the **45 km** drive in **45 minutes**.

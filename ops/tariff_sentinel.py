@@ -200,16 +200,17 @@ EXPECTED_TRAVEL_CLUSTERS: list[str] = [
 
 
 def audit_travel_clusters(theme_inc_dir: Path = DEFAULT_THEME_INC_DIR) -> dict[str, Any]:
-    guide_seo_path = theme_inc_dir / 'guide-seo.php'
+    clusters_path = theme_inc_dir / 'seo-clusters.php'
+    guide_seo_path = clusters_path if clusters_path.is_file() else (theme_inc_dir / 'guide-seo.php')
     if not guide_seo_path.is_file():
         return {
             'cluster_count': 0,
             'expected_count': len(EXPECTED_TRAVEL_CLUSTERS),
             'verified_clusters': [],
             'missing_clusters': EXPECTED_TRAVEL_CLUSTERS[:],
-            'geo_coordinate_errors': ['guide-seo.php missing'],
-            'journey_link_errors': ['guide-seo.php missing'],
-            'path_mapping_errors': ['guide-seo.php missing'],
+            'geo_coordinate_errors': ['seo-clusters.php / guide-seo.php missing'],
+            'journey_link_errors': ['seo-clusters.php / guide-seo.php missing'],
+            'path_mapping_errors': ['seo-clusters.php / guide-seo.php missing'],
         }
 
     content = guide_seo_path.read_text(encoding='utf-8')
@@ -311,6 +312,10 @@ THEME_DRIFT_SCAN_FILES: list[str] = [
     'homepage-data.php',
     'guide-cost-calculator.php',
     'guide-seo.php',
+    'seo-media.php',
+    'seo-clusters.php',
+    'seo-schema.php',
+    'seo-runtime.php',
     'guide-aio.php',
     'guide-interactive-map.php',
     'guide-photo-dispatch.php',

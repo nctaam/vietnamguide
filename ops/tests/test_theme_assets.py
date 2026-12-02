@@ -317,9 +317,13 @@ class TestThemeAssetsPipeline(unittest.TestCase):
 
         homepage_css = (THEME_ASSETS / 'css' / 'homepage.css').read_text(encoding='utf-8')
         packing_css = (THEME_ASSETS / 'css' / 'toolkit-packing-checklist.css').read_text(encoding='utf-8')
-        self.assertIn('.vg-ref-ledger', homepage_css)
+        toolkit_core_css = (THEME_ASSETS / 'css' / 'toolkit-core.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-ref-ledger', toolkit_core_css)
+        self.assertNotIn('.vg-ref-ledger', homepage_css)
         self.assertIn('body:has(.vg-guide-experience) .vg-back-to-top', homepage_css)
-        self.assertIn('.vg-pwa-banner', homepage_css)
+        self.assertNotIn('.vg-pwa-banner', homepage_css)
+        self.assertNotIn('.vg-floating-dock', homepage_css)
+        self.assertNotIn('.vg-qr-modal', homepage_css)
         self.assertIn('.vg-hp-field', homepage_css)
         self.assertIn('.vg-checklist-noscript', packing_css)
         self.assertNotIn('.vg-checklist-noscript', homepage_css)
@@ -433,6 +437,7 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         $GLOBALS['vg_is_search'] = false;
         $GLOBALS['vg_current_post'] = null;
         $GLOBALS['vg_enqueued_styles'] = [];
+        $GLOBALS['vg_enqueued_scripts'] = [];
 
         function is_front_page(): bool { return (bool) $GLOBALS['vg_is_front']; }
         function is_404(): bool { return (bool) $GLOBALS['vg_is_404']; }
@@ -455,7 +460,9 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         function wp_enqueue_style(string $handle, string $src = '', array $deps = [], string $ver = ''): void {
             $GLOBALS['vg_enqueued_styles'][$handle] = ['src' => $src, 'deps' => $deps, 'ver' => $ver];
         }
-        function wp_enqueue_script(string $handle, string $src = '', array $deps = [], string $ver = '', bool $in_footer = false): void {}
+        function wp_enqueue_script(string $handle, string $src = '', array $deps = [], string $ver = '', bool $in_footer = false): void {
+            $GLOBALS['vg_enqueued_scripts'][$handle] = ['src' => $src, 'deps' => $deps, 'ver' => $ver, 'in_footer' => $in_footer];
+        }
 
         require get_theme_file_path('/functions.php');
 
@@ -477,6 +484,9 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         vg_enqueue_toolkit_style('visa-checker');
         $out['enqueued_handles'] = array_keys($GLOBALS['vg_enqueued_styles']);
         $out['visa_ver_len'] = strlen($GLOBALS['vg_enqueued_styles']['vietnamguide-toolkit-visa-checker']['ver'] ?? '');
+        $out['enqueued_script_handles'] = array_keys($GLOBALS['vg_enqueued_scripts']);
+        $out['visa_js_ver_len'] = strlen($GLOBALS['vg_enqueued_scripts']['vietnamguide-toolkit-visa-checker']['ver'] ?? '');
+        $out['visa_js_in_footer'] = (bool) ($GLOBALS['vg_enqueued_scripts']['vietnamguide-toolkit-visa-checker']['in_footer'] ?? false);
 
         echo json_encode($out);
         """
@@ -494,6 +504,9 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         self.assertEqual(data['custom_shortcode'], ['packing-checklist'])
         self.assertEqual(data['enqueued_handles'], ['vietnamguide-toolkit-core', 'vietnamguide-toolkit-visa-checker'])
         self.assertEqual(data['visa_ver_len'], 64)
+        self.assertEqual(data['enqueued_script_handles'], ['vietnamguide-toolkit-core', 'vietnamguide-toolkit-visa-checker'])
+        self.assertEqual(data['visa_js_ver_len'], 64)
+        self.assertTrue(data['visa_js_in_footer'])
 
     def test_stage225_zero_cls_header_hero_contrast_and_toolkit_container_queries(self):
         """Stage 225: Enforce zero-CLS Homepage header (@media scripting: none), dark-hero .vg-kicker WCAG AAA contrast, container-query overflow prevention across Cost/Visa/Season toolkits, and search/404 pattern dequeue."""
@@ -560,6 +573,31 @@ class TestThemeAssetsPipeline(unittest.TestCase):
 
         visa_css = (THEME_ASSETS / 'css' / 'toolkit-visa-checker.css').read_text(encoding='utf-8')
         self.assertIn('.vg-vc-btn-official {', visa_css)
+
+    def test_stage227_228_trimmed_homepage_css_and_cached_external_toolkit_js(self):
+        """Stage 227-228: homepage.css <= 52 KB raw, duplicate share bar hidden on toolkit pages, and all 8 toolkit JS modules exist & are deferred."""
+        hp_bytes = (THEME_ASSETS / 'css' / 'homepage.css').stat().st_size
+        self.assertLessEqual(hp_bytes, 52_000, f"Stage 227 homepage.css budget exceeded (<= 52,000 B): {hp_bytes:,} B")
+
+        sub_css = (THEME_ASSETS / 'css' / 'subpages.css').read_text(encoding='utf-8')
+        self.assertIn('article:has(.vg-tool-share-bar) > .vg-share-bar', sub_css)
+
+        seo_php = (THEME_ASSETS.parent / 'inc' / 'seo-runtime.php').read_text(encoding='utf-8')
+        expected_js = [
+            'toolkit-core',
+            'toolkit-cost-calculator',
+            'toolkit-route-budget',
+            'toolkit-season-matrix',
+            'toolkit-visa-checker',
+            'toolkit-airport-navigator',
+            'toolkit-itinerary-finder',
+            'toolkit-packing-checklist',
+        ]
+        for slug in expected_js:
+            js_path = THEME_ASSETS / 'js' / f'{slug}.js'
+            self.assertTrue(js_path.is_file(), f"Missing external toolkit JS module: {js_path}")
+            self.assertGreater(js_path.stat().st_size, 1000, f"Toolkit JS module unexpectedly tiny: {js_path}")
+            self.assertIn(f"'vietnamguide-{slug}'", seo_php, f"vg_defer_theme_scripts must defer vietnamguide-{slug}")
 
 
 if __name__ == '__main__':

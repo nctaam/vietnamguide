@@ -7,9 +7,8 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1646
+word_count: 1553
 ---
-
 # Where to Stay in Nha Trang: Best Areas & Hotels
 
 Protected by 19 offshore islands, Nha Trang Bay records 300+ sunny days per year and enjoys a dry swimming season from January through August. Water temperatures hold at 26°C to 32°C. While Central Vietnam neighbors further north battle winter surf in January and February, Khanh Hoa Province wakes up to calm mornings and clear visibility across the coral reefs of Hon Mun and Hon Tam.
@@ -27,7 +26,7 @@ Geography defines your trip here. First-time visitors often book a beachfront re
 > [!TIP]
 > **Cam Ranh Airport (CXR) Transit Math:** Cam Ranh International Airport sits 35 km (40 minutes) south of downtown Nha Trang via Cu Hin Pass. Skip 450,000 VND curb touts and board **Dat Moi Airport Bus #18** at Arrivals Pillar 4 for 65,000 VND ($2.60 USD); it runs every 30 minutes (05:30–21:30), drops directly along Tran Phu Boulevard, and terminates on Yersin Street. A private GrabCar to Central Tran Phu costs 280,000–350,000 VND ($11.20–$14.00 USD).
 
-## 1. Central Tran Phu Beachfront (Loc Tho Ward — 2/4 Square & Agarwood Tower)
+## 1. Central Tran Phu Beachfront (Loc Tho Ward: 2/4 Square & Agarwood Tower)
 
 Curving 6 km along the bay, **Tran Phu Boulevard** forms Nha Trang's signature urban shoreline. Its prime central stretch in **Loc Tho Ward** clusters around **2/4 Square** (*Quảng trường 2/4*) and the pink lotus spire of **Agarwood Tower** (*Tháp Trầm Hương*). A 60 meters wide municipal park shaded by casuarina pines and coconut palms separates the four-lane coastal avenue from the golden sand. Dawn brings out the crowds. Locals swim at 05:30 in calm 27°C bay water while lifeguards staff watchtowers until 18:00 and attendants rent padded sunbeds under thatched umbrellas for 50,000–100,000 VND ($2–$4 USD).
 
@@ -62,7 +61,9 @@ No public road separates these resorts from the surf. Gated five-star complexes 
 
 Offshore islands and roadless peninsulas split into two boat-only tiers. Facing the city, **Hon Tre Island** (**Vinpearl Resort** and **Nha Trang Marriott Resort**) and **Hon Tam Resort** run complimentary 10-minute speedboats 24/7 from Vinh Truong Pier, charging 2,400,000–5,200,000 VND ($96–$208 USD) per night with easy access to the VinWonders theme park, championship golf course, and Hon Tam's terraced island mineral mud bath complex.
 
-Eighteen kilometers north across Nha Phu Lagoon lies roadless **Ninh Van Bay**, reached via a 15-minute to 20-minute private speedboat from a mainland lounge jetty. Ultra-luxury eco-retreats here—**Six Senses Ninh Van Bay**, **L'Alya Ninh Van Bay**, and **An Lam Retreats**—command 8,500,000–28,000,000 VND ($340–$1,120 USD) per night for granite-boulder and overwater pool villas perched above private coral reefs.
+Eighteen kilometers north across Nha Phu Lagoon lies roadless **Ninh Van Bay**, reached via a 15-minute to 20-minute private speedboat from a mainland lounge jetty. Ultra-luxury eco-retreats here (**Six Senses Ninh Van Bay**, **L'Alya Ninh Van Bay**, and **An Lam Retreats**) command 8,500,000–28,000,000 VND ($340–$1,120 USD) per night for granite-boulder and overwater pool villas perched above private coral reefs.
+
+Review [Mui Ne vs Nha Trang: Which Beach Base Is Better?](/compare/mui-ne-vs-nha-trang/), [Phu Quoc vs Nha Trang: Which Beach Is Better?](/compare/phu-quoc-vs-nha-trang/), and [Nha Trang Travel Guide: Beach, Food, Cam Ranh and Islands](/destinations/nha-trang-travel-guide/) to align departure windows and accommodation zones across connected stops.
 
 ## Frequently Asked Questions
 
@@ -74,12 +75,3 @@ January through August is dry season. Backed by 300+ sunny days per year, Nha Tr
 
 ### How do I get from Cam Ranh Airport (CXR) to Central Nha Trang hotels?
 Walk outside CXR Terminal T1 or T2 to **Pillar 4** and board orange **Dat Moi Airport Bus #18** (65,000 VND / $2.60 USD per ticket, departing every 30 minutes from 05:30 to 21:30), which drives 35 km north in 40 minutes and drops passengers right along Tran Phu Boulevard before ending on Yersin Street. Prefer a direct car? A private GrabCar costs 280,000–350,000 VND ($11.20–$14.00 USD) including airport tolls.
-
----
-
-## Related Coastal & Island Field Guides
-
-- [Mui Ne vs Nha Trang: Which Beach Base Is Better?](/compare/mui-ne-vs-nha-trang/): Mui Ne vs Nha Trang: compare coastal kitesurfing and sand dunes in Mui Ne with high-rise hotels, scuba diving, and nightlife in Nha Trang for 2026.
-- [Phu Quoc vs Nha Trang: Which Beach Is Better?](/compare/phu-quoc-vs-nha-trang/): Phu Quoc vs Nha Trang: compare island resort relaxation with active city-beach energy, water sports, dining scenes, direct flights, and rainy seasons.
-- [Nha Trang Travel Guide: Beach, Food, Cam Ranh and Islands](/destinations/nha-trang-travel-guide/): Nha Trang travel guide: urban beachfront hotels, island hopping boat tours, mud baths, diving spots, Cam Ranh airport transfers, and seasonal timing.
-- [Best Things to Do in Nha Trang: Beaches & Islands](/destinations/best-things-to-do-in-nha-trang/): Explore the best things to do in Nha Trang: island snorkeling tours, Po Nagar Cham Towers, mud baths, scuba diving, and seafood feasts with 2026 prices.

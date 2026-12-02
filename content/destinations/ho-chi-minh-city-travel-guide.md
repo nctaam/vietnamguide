@@ -7,9 +7,8 @@ travel_cluster: "southern_delta"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 17
-word_count: 3395
+word_count: 3386
 ---
-
 # Ho Chi Minh City Travel Guide: Districts, Food & Routes (2026)
 
 Sprawling across the low alluvial plains of the Saigon River (`Sông Sài Gòn`) 80 kilometers inland from the East Sea, **Ho Chi Minh City (`Thành phố Hồ Chí Minh`, universally called Saigon / `Sài Gòn` in daily conversation)** operates as Vietnam's commercial powerhouse, aviation hub, and culinary dynamo. Home to 9.5 million residents across a 2,095 km² metropolitan basin, the southern metropolis pairs 19th-century French civic architecture and 18th-century Cantonese incense temples with the 461.2-meter **Landmark 81** skyscraper, leafy mid-century modernist villas, and the newly operational **19.7-kilometer Metro Line 1 (`Bến Thành – Suối Tiên`)**.
@@ -189,13 +188,15 @@ HO CHI MINH CITY SOUTHERN TRAVEL NETWORK
 
 ---
 
+Check [Best Things to Do in Ho Chi Minh City (2026) (`/destinations/best-things-to-do-in-ho-chi-minh-city/`)](/destinations/best-things-to-do-in-ho-chi-minh-city/), [Where to Stay in Ho Chi Minh City: District 1 vs District 3 vs Thao Dien (`/destinations/where-to-stay-in-ho-chi-minh-city/`)](/destinations/where-to-stay-in-ho-chi-minh-city/), and [Best Day Trips from Ho Chi Minh City: Cu Chi Tunnels & Mekong Delta (`/destinations/best-day-trips-from-ho-chi-minh-city/`)](/destinations/best-day-trips-from-ho-chi-minh-city/) before booking overnight rooms or intercity tickets along this corridor.
+
 ## Frequently Asked Questions (FAQ)
 
 ### Is Ho Chi Minh City safe for solo travelers, and how do I avoid phone snatching?
 **Yes, violent crime against travelers in Ho Chi Minh City is exceedingly rare**, and solo visitors safely walk through District 1, District 3, and Thao Dien every evening. The single street hazard to guard against is **opportunistic drive-by smartphone snatching (`cướp giật`)** by tandem motorbike riders along curbsides in **District 1 (`Bui Vien`, `Pham Ngu Lao`, `Nguyen Hue`, `Ben Thanh Market`) and District 3**. Follow two simple habits: **always step 2.0 meters back from the street curb against a building wall** before pulling out your phone to check Google Maps or Grab, and wear a **zippered crossbody bag across your chest** on the away-from-traffic side.
 
 ### Should I visit the Ben Duoc or Ben Dinh section of the Cu Chi Tunnels?
-If you have the choice, **choose `Bến Dược` (70 km northwest of District 1, admission `90,000–110,000 VND` / `$3.60–$4.40 USD`) over `Bến Đình` (55 km northwest, admission `125,000 VND` / `$5.00 USD`)**. While 90% of big-bus package tours stop at closer *Ben Dinh* (where tunnels have been widened for heavy tourist crowds and shooting-range noise echoes across the forest), **Ben Duoc** sits only 15 kilometers (20 minutes) farther north, serves as the authentic Viet Cong Saigon-Gia Dinh Military Zone headquarters, has 80% fewer tourists, and includes the monumental **Ben Duoc Memorial Temple**.
+If you have the choice, **choose `Bến Dược` (70 km northwest of District 1, admission `90,000–110,000 VND` / `$3.60–$4.40 USD`) over `Bến Đình` (55 km northwest, admission `125,000 VND` / `$5.00 USD`)**. While 90% of big-bus package tours stop at closer *Ben Dinh* (where tunnels have been widened for heavy tourist crowds and shooting-range noise echoes across the forest), **Ben Duoc** sits only 15 kilometers (20 minutes) farther north, preserves the authentic Viet Cong Saigon-Gia Dinh Military Zone headquarters, has 80% fewer tourists, and includes the monumental **Ben Duoc Memorial Temple**.
 
 ### What is the best way to travel from Ho Chi Minh City to the Mekong Delta, Mui Ne, and Da Lat in 2026?
 - **Ho Chi Minh City to Can Tho / Mekong Delta (`170 km`, `3.0 to 3.5 hours` via full CT01 Expressway):** Board an air-conditioned **Phuong Trang (FUTA) or Vu Linh Limousine bus (`165,000 VND to 250,000 VND` / `$6.60 to $10.00 USD`)** from **Mien Tay Bus Station (`Bến xe Miền Tây`, 395 Kinh Duong Vuong, Binh Tan District, a 25-minute Grab ride costing 110,000–140,000 VND / $4.40–$5.60 USD from District 1)**.
@@ -207,12 +208,3 @@ If you have the choice, **choose `Bến Dược` (70 km northwest of District 1,
 
 ### What is the practical difference between staying in District 1 vs District 3?
 **District 1 (`Quận 1`)** is Saigon's high-energy financial, monumental, and nightlife hub, placing you within a **300-meter to 900-meter walk** of the Opera House, Nguyen Hue Promenade, Ben Thanh Market, and Metro Line 1, at the cost of higher hotel rates (**850,000–3,500,000 VND / $34.00–$140.00 USD**) and busier sidewalks. **District 3 (`Quận 3`)** starts literally across the street (`Nguyễn Thị Minh Khai`) and offers **20% to 30% lower hotel rates (550,000–1,250,000 VND / $22.00–$50.00 USD)**, wider tree-shaded avenues, preserved 1930s French villas, and Saigon's best local coffee shops and Vietnamese restaurants, while still keeping you a **5-minute, 40,000 VND ($1.60 USD) GrabCar ride** from the District 1 riverfront.
-
----
-
-## Related Ho Chi Minh City & Southern Vietnam Guides
-- [Where to Stay in Ho Chi Minh City: District 1 vs District 3 vs Thao Dien (`/destinations/where-to-stay-in-ho-chi-minh-city/`)](/destinations/where-to-stay-in-ho-chi-minh-city/)
-- [Best Things to Do in Ho Chi Minh City (2026) (`/destinations/best-things-to-do-in-ho-chi-minh-city/`)](/destinations/best-things-to-do-in-ho-chi-minh-city/)
-- [Best Day Trips from Ho Chi Minh City: Cu Chi Tunnels & Mekong Delta (`/destinations/best-day-trips-from-ho-chi-minh-city/`)](/destinations/best-day-trips-from-ho-chi-minh-city/)
-- [Ho Chi Minh City in 2 Days: Step-by-Step Itinerary (`/itineraries/ho-chi-minh-city-in-2-days/`)](/itineraries/ho-chi-minh-city-in-2-days/)
-- [Hanoi vs Ho Chi Minh City: Which Gateway Needs More Days? (`/compare/hanoi-vs-ho-chi-minh-city/`)](/compare/hanoi-vs-ho-chi-minh-city/)

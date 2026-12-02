@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
 word_count: 1854
 ---
-
 # Vietnam Travel Guide: First Trip Planning Order
 
 Geography dictates everything here. Vietnam stretches **1,650 km** from the Chinese border down to the Gulf of Thailand, tracing an S-shaped coastal corridor that crosses three distinct climate zones and two major river deltas. Most first-time trips fail for one reason: overpacking the schedule. Travelers glance at a map, underestimate mountain highway speeds of 45 km/h, and cram eight cities into ten days.
@@ -22,15 +21,15 @@ Plan in reverse. Start with your total nights on the ground, match that window t
 
 ## Step 1: Match Trip Length to Regional Geography (The Anti-Overpacking Rule)
 
-Distance in Vietnam is measured in hours, not kilometers. Count every intercity transfer—whether a 1 hour 20 minute domestic hop or a 3.5-hour limestone valley drive—as a half-day commitment once airport buffers and hotel check-ins are included.
+Distance in Vietnam is measured in hours, not kilometers. Count every intercity transfer, whether a 1 hour 20 minute domestic hop or a 3.5-hour limestone valley drive, as a half-day commitment once airport buffers and hotel check-ins are included.
 
 ### 7 to 9 Days: Commit to One Single Region
 
 Short trips demand geographic discipline. Pick **one region only** and explore its core hubs without boarding multiple domestic flights:
 
 - **Option A — Northern Vietnam (`Hanoi + Karst Bays + Valleys`)**: Base yourself in **Hanoi for 3 nights**, transfer 100 km south to **Ninh Binh for 2 nights** among the Trang An and Tam Coc river caves, and sail **Ha Long Bay or Lan Ha Bay for 2 nights** aboard an overnight vessel. Travelers with 9 full days can add **Sapa for 2 nights** via the 5.5-hour Noi Bai–Lao Cai highway.
-- **Option B — Central Coast (`Da Nang + Hoi An + Hue`)**: Spend **4 nights in Hoi An or Da Nang** splitting time between the ancient lantern quarters and My Khe Beach, add day excursions to **Ba Na Hills** or the **Cham Islands**, and ride the scenic coastal rail 105 km north over the Hai Van Pass into **Hue for 2 nights**.
-- **Option C — Southern Tropical Circuit (`Saigon + Mekong + Island`)**: Allocate **3 nights in Ho Chi Minh City** (including a morning speedboat to the Cu Chi Tunnels), travel 2.5 hours south into the **Mekong Delta (`Ben Tre` and `Can Tho`) for 2 nights**, and fly 55 minutes to **Phu Quoc or Con Dao for 3 nights**.
+- **Option B: Central Coast (`Da Nang + Hoi An + Hue`)**: Spend **4 nights in Hoi An or Da Nang** splitting time between the ancient lantern quarters and My Khe Beach, add day excursions to **Ba Na Hills** or the **Cham Islands**, and ride the scenic coastal rail 105 km north over the Hai Van Pass into **Hue for 2 nights**.
+- **Option C: Southern Tropical Circuit (`Saigon + Mekong + Island`)**: Allocate **3 nights in Ho Chi Minh City** (including a morning speedboat to the Cu Chi Tunnels), travel 2.5 hours south into the **Mekong Delta (`Ben Tre` and `Can Tho`) for 2 nights**, and fly 55 minutes to **Phu Quoc or Con Dao for 3 nights**.
 
 ### 12 to 14 Days: The Classic North-to-South Spine
 
@@ -40,7 +39,7 @@ Two weeks is the sweet spot for a first visit. Connect **two to three regional h
 
 Three weeks unlocks Vietnam's frontier mountains and subterranean river systems. Start with the **Ha Giang Loop (3 to 4 days by Easy Rider motorbike)** or **Sapa's Muong Hoa Valley (2 to 3 days)**, link Hanoi and Lan Ha Bay with **Ninh Binh (2 nights)**, stop at **Phong Nha-Ke Bang National Park (2 nights)** for Paradise Cave and Hang En expeditions, continue through **Hue (2 nights)** and **Hoi An (3 nights)**, and finish with **Ho Chi Minh City (3 nights)** plus a southern beach retreat in **Phu Quoc, Con Dao, or Quy Nhon (3 nights)**.
 
-| Trip Duration | Optimal Route Architecture | Max Domestic Flights | Recommended Hubs & Night Allocation |
+| Trip Duration | Recommended Route Sequence | Max Domestic Flights | Recommended Hubs & Night Allocation |
 | :--- | :--- | :--- | :--- |
 | **7–9 Days** | Single-Region Deep Focus | `0–1 flight` | **North**: Hanoi (`3N`) + Ninh Binh (`2N`) + Lan Ha Bay (`2N`) + optional Sapa (`2N`) |
 | **12–14 Days** | Classic 3-Region Open-Jaw Spine | `1–2 flights` | Hanoi (`3N`) + Bay (`2N`) + Ninh Binh (`2N`) + Hoi An/Da Nang (`3–4N`) + HCMC/Mekong (`3N`) |
@@ -64,8 +63,8 @@ Ask "When is the best month to visit Vietnam?" and you will get three different 
 
 Check your passport bio-page first. Vietnam Immigration requires **at least 6 months of remaining passport validity** beyond your arrival date and **2 blank visa pages** for physical entry and exit stamps.
 
-- **90-Day Official e-Visa (`$25.00 / $50.00 USD`)**: Citizens of all nationalities—including the United States, Canada, Australia, New Zealand, Ireland, and India—can apply online for a **90-day e-Visa** under Resolution 127/NQ-CP. Statutory fees are **$25.00 USD (`635,000 VND`)** for single entry or **$50.00 USD (`1,270,000 VND`)** for multiple entry. Submit directly via **`evisa.gov.vn`** or **`thithucdientu.gov.vn`** at least 10 to 15 working days ahead (processing takes **72 to 120 hours**), skipping copycat brokers charging `$80.00 to $160.00 USD`; see our step-by-step [Vietnam E-Visa Guide](/plan/vietnam-evisa/).
-- **45-Day Visa-Free Exemption (`Resolution 44/NQ-CP (2025–2028)` & `Resolution 229/NQ-CP`)**: Passport holders from **13 core countries** under **Resolution 44/NQ-CP (2025–2028)**—the **United Kingdom, Germany, France, Italy, Spain, Denmark, Sweden, Norway, Finland, Russia, Japan, South Korea, and Belarus**—plus **12 European nations** under **Resolution 229/NQ-CP (August 2025–August 2028)** (**Switzerland, Netherlands, Belgium, Poland, Czech Republic, Hungary, Luxembourg, Romania, Slovakia, Slovenia, Bulgaria, and Croatia**) receive an automatic **45-day visa-free stamp** at `$0.00 USD` across all international gates. ASEAN citizens receive 14 to 30 days visa-free.
+- **90-Day Official e-Visa (`$25.00 / $50.00 USD`)**: Citizens of all nationalities (including the United States, Canada, Australia, New Zealand, Ireland, and India) can apply online for a **90-day e-Visa** under Resolution 127/NQ-CP. Statutory fees are **$25.00 USD (`635,000 VND`)** for single entry or **$50.00 USD (`1,270,000 VND`)** for multiple entry. Submit directly via **`evisa.gov.vn`** or **`thithucdientu.gov.vn`** at least 10 to 15 working days ahead (processing takes **72 to 120 hours**), skipping copycat brokers charging `$80.00 to $160.00 USD`; see our step-by-step [Vietnam E-Visa Guide](/plan/vietnam-evisa/).
+- **45-Day Visa-Free Exemption (`Resolution 44/NQ-CP (2025–2028)` & `Resolution 229/NQ-CP`)**: Passport holders from **13 core countries** under **Resolution 44/NQ-CP (2025–2028)** (the **United Kingdom, Germany, France, Italy, Spain, Denmark, Sweden, Norway, Finland, Russia, Japan, South Korea, and Belarus**) plus **12 European nations** under **Resolution 229/NQ-CP (August 2025–August 2028)** (**Switzerland, Netherlands, Belgium, Poland, Czech Republic, Hungary, Luxembourg, Romania, Slovakia, Slovenia, Bulgaria, and Croatia**) receive an automatic **45-day visa-free stamp** at `$0.00 USD` across all international gates. ASEAN citizens receive 14 to 30 days visa-free.
 - **Phu Quoc 30-Day Island Exemption**: Any foreign traveler flying **directly into Phu Quoc International Airport (`PQC`)** from an international origin (such as Singapore, Bangkok, Kuala Lumpur, Seoul, or Taipei) and remaining solely on Phu Quoc Island qualifies for a **30-day visa-free stay**. Visiting Hanoi, Da Nang, or Ho Chi Minh City afterward requires a standard e-Visa.
 - **Mandatory Customs Bans (`Resolution 173/2024/QH15`)**: Under National Assembly **Resolution 173/2024/QH15** (effective since January 1, 2025), Vietnam enforces a **total nationwide ban on e-cigarettes, vapes, heated tobacco devices (`IQOS`), and e-liquids**. Airport X-ray scanners confiscate all vaping hardware on arrival. Likewise, **camera drones (`flycams`) require an individual military flight permit** from the Ministry of National Defence; unpermitted drones are impounded at customs until your departure flight.
 
@@ -87,9 +86,9 @@ Using the 2026 benchmark exchange rate of **~25,400 VND = $1 USD**, Vietnam deli
 
 ## Step 5: Master the Transport Hierarchy and Pre-Flight Setup
 
-Pick the right vehicle for every distance bracket. Over distances above 500 km—such as Hanoi to Da Nang (`760 km`) or Da Nang to Ho Chi Minh City (`960 km`)—**1 hour 20 minute domestic flights** beat overland transit every time. **Vietnam Airlines** (`1,350,000 to 2,400,000 VND` one-way) includes a **23 kg checked bag** and a **10 kg carry-on** with strong on-time performance, whereas budget carrier **Vietjet Air** (`850,000 to 1,650,000 VND`) strictly weighs carry-on bags at **7 kg** at the boarding gate.
+Pick the right vehicle for every distance bracket. Over distances above 500 km, such as Hanoi to Da Nang (`760 km`) or Da Nang to Ho Chi Minh City (`960 km`), **1 hour 20 minute domestic flights** beat overland transit every time. **Vietnam Airlines** (`1,350,000 to 2,400,000 VND` one-way) includes a **23 kg checked bag** and a **10 kg carry-on** with strong on-time performance, whereas budget carrier **Vietjet Air** (`850,000 to 1,650,000 VND`) strictly weighs carry-on bags at **7 kg** at the boarding gate.
 
-For medium-distance overnight links (`Hanoi/Ninh Binh to Dong Hoi or Hue`) and scenic coastal stretches (`Hue to Da Nang` over the **Hai Van Pass** on the **HD1/HD2 Heritage Train**, `180,000 to 231,000 VND`), book **4-berth soft-sleeper cabins (`Khoang 4 điều hòa`, `950,000 to 1,450,000 VND`)** directly on the official state railway portal **`dsvn.vn`**. Where rail tracks do not reach—such as Hanoi to **Sapa (`5.5 hours`)** or **Ha Giang (`6 hours`)**—book **22-cabin VIP single-pod sleeper buses** (`400,000 to 550,000 VND`) or **9-seat DCar Limousine vans** (`350,000 to 450,000 VND`) via **Vexere (`vexere.com`)**.
+For medium-distance overnight links (`Hanoi/Ninh Binh to Dong Hoi or Hue`) and scenic coastal stretches (`Hue to Da Nang` over the **Hai Van Pass** on the **HD1/HD2 Heritage Train**, `180,000 to 231,000 VND`), book **4-berth soft-sleeper cabins (`Khoang 4 điều hòa`, `950,000 to 1,450,000 VND`)** directly on the official state railway portal **`dsvn.vn`**. Where rail tracks do not reach, such as Hanoi to **Sapa (`5.5 hours`)** or **Ha Giang (`6 hours`)**, book **22-cabin VIP single-pod sleeper buses** (`400,000 to 550,000 VND`) or **9-seat DCar Limousine vans** (`350,000 to 450,000 VND`) via **Vexere (`vexere.com`)**.
 
 Before boarding your international flight, complete three digital tasks at home:
 

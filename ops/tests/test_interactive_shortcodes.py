@@ -15,6 +15,8 @@ THEME_INC = os.path.join(REPO_ROOT, 'wordpress', 'wp-content', 'themes', 'vietna
 THEME_DIR = os.path.join(REPO_ROOT, 'wordpress', 'wp-content', 'themes', 'vietnamguide-premium')
 HTACCESS_FILE = os.path.join(REPO_ROOT, 'wordpress', '.htaccess')
 
+THEME_JS = os.path.join(THEME_DIR, 'assets', 'js')
+
 FILES = {
     'visa_checker': os.path.join(THEME_INC, 'guide-visa-checker.php'),
     'season_matrix': os.path.join(THEME_INC, 'guide-season-matrix.php'),
@@ -23,17 +25,48 @@ FILES = {
     'airport_navigator': os.path.join(THEME_INC, 'guide-airport-navigator.php'),
     'packing_checklist': os.path.join(THEME_INC, 'guide-packing-checklist.php'),
 }
+JS_FILES = {
+    'visa_checker': [os.path.join(THEME_JS, 'toolkit-core.js'), os.path.join(THEME_JS, 'toolkit-visa-checker.js')],
+    'season_matrix': [os.path.join(THEME_JS, 'toolkit-core.js'), os.path.join(THEME_JS, 'toolkit-season-matrix.js')],
+    'cost_calculator': [os.path.join(THEME_JS, 'toolkit-core.js'), os.path.join(THEME_JS, 'toolkit-cost-calculator.js'), os.path.join(THEME_JS, 'toolkit-route-budget.js')],
+    'itinerary_finder': [os.path.join(THEME_JS, 'toolkit-core.js'), os.path.join(THEME_JS, 'toolkit-itinerary-finder.js')],
+    'airport_navigator': [os.path.join(THEME_JS, 'toolkit-core.js'), os.path.join(THEME_JS, 'toolkit-airport-navigator.js')],
+    'packing_checklist': [os.path.join(THEME_JS, 'toolkit-core.js'), os.path.join(THEME_JS, 'toolkit-packing-checklist.js')],
+}
 SEO_FILE = os.path.join(THEME_INC, 'guide-seo.php')
+SEO_MODULE_FILES = [
+    os.path.join(THEME_INC, 'guide-seo.php'),
+    os.path.join(THEME_INC, 'seo-media.php'),
+    os.path.join(THEME_INC, 'seo-clusters.php'),
+    os.path.join(THEME_INC, 'seo-schema.php'),
+    os.path.join(THEME_INC, 'seo-runtime.php'),
+]
+
+
+def _read_all_seo_modules() -> str:
+    parts = []
+    for p in SEO_MODULE_FILES:
+        with open(p, 'r', encoding='utf-8') as f:
+            parts.append(f.read())
+    return "\n".join(parts)
 
 
 class TestInteractiveShortcodes(unittest.TestCase):
 
     def setUp(self):
+        self.php_contents = {}
         self.contents = {}
         for key, path in FILES.items():
             self.assertTrue(os.path.isfile(path), f"Missing file: {path}")
             with open(path, 'r', encoding='utf-8') as f:
-                self.contents[key] = f.read()
+                php_text = f.read()
+            self.php_contents[key] = php_text
+            combined = [php_text]
+            for js_path in JS_FILES.get(key, []):
+                self.assertTrue(os.path.isfile(js_path), f"Missing external toolkit JS file: {js_path}")
+                with open(js_path, 'r', encoding='utf-8') as jf:
+                    combined.append(jf.read())
+            self.contents[key] = "\n".join(combined)
 
     def test_shortcodes_registered(self):
         """All 6 components must register their corresponding shortcode."""
@@ -226,8 +259,7 @@ class TestInteractiveShortcodes(unittest.TestCase):
     def test_schema_geocoordinates_coverage(self):
         """Destination schema must feature GeoCoordinates (latitude, longitude) for rich snippets."""
         self.assertTrue(os.path.isfile(SEO_FILE), f"Missing SEO file: {SEO_FILE}")
-        with open(SEO_FILE, 'r', encoding='utf-8') as f:
-            seo_content = f.read()
+        seo_content = _read_all_seo_modules()
         self.assertIn('GeoCoordinates', seo_content, "Schema must generate GeoCoordinates type.")
         self.assertIn("'latitude'", seo_content, "Cluster registry must specify latitude.")
         self.assertIn("'longitude'", seo_content, "Cluster registry must specify longitude.")
@@ -250,16 +282,14 @@ class TestInteractiveShortcodes(unittest.TestCase):
 
     def test_schema_postal_address_and_map(self):
         """TouristDestination schema must feature PostalAddress (addressRegion, addressCountry) and hasMap."""
-        with open(SEO_FILE, 'r', encoding='utf-8') as f:
-            seo_content = f.read()
+        seo_content = _read_all_seo_modules()
         self.assertIn('PostalAddress', seo_content, "Schema must generate PostalAddress type.")
         self.assertIn("'addressRegion'", seo_content, "Cluster registry must specify addressRegion.")
         self.assertIn("'hasMap'", seo_content, "Destination node must feature hasMap property.")
 
     def test_schema_wikidata_knowledge_graph_links(self):
         """TouristDestination schema must feature canonical Wikidata and Wikipedia sameAs links."""
-        with open(SEO_FILE, 'r', encoding='utf-8') as f:
-            seo_content = f.read()
+        seo_content = _read_all_seo_modules()
         self.assertIn("'wikidata'", seo_content)
         self.assertIn("'wikipedia'", seo_content)
         self.assertIn('https://www.wikidata.org/wiki/Q1858', seo_content)  # Hanoi
@@ -332,9 +362,8 @@ class TestInteractiveShortcodes(unittest.TestCase):
             )
 
     def test_rss_feed_page_inclusion(self):
-        """guide-seo.php must filter main RSS query to include 'page' post type."""
-        with open(SEO_FILE, 'r', encoding='utf-8') as f:
-            seo_code = f.read()
+        """seo-runtime.php must filter main RSS query to include 'page' post type."""
+        seo_code = _read_all_seo_modules()
         self.assertIn("['page', 'post']", seo_code, "Main RSS query must include pages and posts.")
 
     def test_mobile_qr_share_integration(self):
@@ -354,7 +383,8 @@ class TestInteractiveShortcodes(unittest.TestCase):
     def test_reading_experience_and_floating_dock(self):
         """Guide experience template and assets must implement reading progress and floating dock."""
         guide_part = os.path.join(THEME_DIR, 'template-parts', 'guide-page.php')
-        css_file = os.path.join(THEME_DIR, 'assets', 'css', 'homepage.css')
+        guide_css_file = os.path.join(THEME_DIR, 'assets', 'css', 'guide-experience.css')
+        toolkit_core_css_file = os.path.join(THEME_DIR, 'assets', 'css', 'toolkit-core.css')
         analytics_file = os.path.join(THEME_DIR, 'inc', 'guide-analytics.php')
 
         with open(guide_part, 'r', encoding='utf-8') as f:
@@ -362,11 +392,14 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertIn('vg-reading-progress', gp_code, "guide-page.php must contain reading progress bar.")
         self.assertIn('vg-floating-dock', gp_code, "guide-page.php must contain floating tactical dock.")
 
-        with open(css_file, 'r', encoding='utf-8') as f:
-            css_code = f.read()
-        self.assertIn('.vg-reading-progress', css_code, "CSS must style reading progress.")
-        self.assertIn('.vg-floating-dock', css_code, "CSS must style floating dock.")
-        self.assertIn('.vg-qr-modal', css_code, "CSS must style QR modal.")
+        with open(guide_css_file, 'r', encoding='utf-8') as f:
+            guide_css = f.read()
+        self.assertIn('.vg-reading-progress', guide_css, "guide-experience.css must style reading progress.")
+        self.assertIn('.vg-floating-dock', guide_css, "guide-experience.css must style floating dock.")
+
+        with open(toolkit_core_css_file, 'r', encoding='utf-8') as f:
+            tk_css = f.read()
+        self.assertIn('.vg-qr-modal', tk_css, "toolkit-core.css must style QR modal.")
 
         with open(analytics_file, 'r', encoding='utf-8') as f:
             analytics_code = f.read()
@@ -383,11 +416,8 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertIn('access=editorial', ht_code, ".htaccess must protect wp-login.php with editorial access key.")
 
     def test_search_engine_discovery_and_auto_ping(self):
-        """guide-seo.php must implement Webmaster verification tags, endpoints, and non-blocking Auto-Ping engine."""
-        seo_file = os.path.join(THEME_DIR, 'inc', 'guide-seo.php')
-        self.assertTrue(os.path.isfile(seo_file), f"Missing guide-seo.php at {seo_file}")
-        with open(seo_file, 'r', encoding='utf-8') as f:
-            seo_code = f.read()
+        """Modular SEO runtime must implement Webmaster verification tags, endpoints, and non-blocking Auto-Ping engine."""
+        seo_code = _read_all_seo_modules()
 
         # 1. Webmaster meta verification tags
         self.assertIn('google-site-verification', seo_code, "Must output google-site-verification meta tag.")
@@ -459,19 +489,24 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertTrue(os.path.isfile(functions_file), f"Missing {functions_file}")
         with open(functions_file, 'r', encoding='utf-8') as f:
             func_code = f.read()
+        with open(SEO_FILE, 'r', encoding='utf-8') as f:
+            seo_boot_code = f.read()
 
         inc_files = glob.glob(os.path.join(THEME_INC, '*.php'))
         found_shortcodes = []
         for path in inc_files:
-            rel_inc = '/inc/' + os.path.basename(path)
+            base = os.path.basename(path)
+            rel_inc = '/inc/' + base
             with open(path, 'r', encoding='utf-8') as f:
                 code = f.read()
             shortcodes = re.findall(r"add_shortcode\(\s*['\"]([^'\"]+)['\"]", code)
             if shortcodes:
-                self.assertIn(
-                    rel_inc,
-                    func_code,
-                    f"File {rel_inc} registers shortcode(s) {shortcodes} but is not required in functions.php"
+                loaded_via_functions = (rel_inc in func_code) or (
+                    '/inc/guide-seo.php' in func_code and f"/{base}'" in seo_boot_code
+                )
+                self.assertTrue(
+                    loaded_via_functions,
+                    f"File {rel_inc} registers shortcode(s) {shortcodes} but is not required via functions.php"
                 )
                 found_shortcodes.extend(shortcodes)
 
@@ -1043,23 +1078,17 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertIn('guide-interactive.css', sw_code)
         self.assertIn('guide-interactive.js', sw_code)
 
-        # 5. Interactive toolkits P1/P2 fixes
-        if_path = os.path.join(THEME_DIR, 'inc', 'guide-itinerary-finder.php')
-        with open(if_path, 'r', encoding='utf-8') as f:
-            if_code = f.read()
+        # 5. Interactive toolkits P1/P2 fixes (Stage 228: HTML in PHP + JS in cached external toolkit-*.js)
+        if_code = self.contents['itinerary_finder']
         self.assertIn('data-value="food"', if_code)
         self.assertNotIn("['classic', 'highlights']", if_code)
         self.assertNotIn("['classic', 'slow', 'grand']", if_code)
 
-        an_path = os.path.join(THEME_DIR, 'inc', 'guide-airport-navigator.php')
-        with open(an_path, 'r', encoding='utf-8') as f:
-            an_code = f.read()
+        an_code = self.contents['airport_navigator']
         self.assertIn('Phu Quoc International (PQC):', an_code)
         self.assertNotIn("prompt('Copy", an_code)
 
-        pc_path = os.path.join(THEME_DIR, 'inc', 'guide-packing-checklist.php')
-        with open(pc_path, 'r', encoding='utf-8') as f:
-            pc_code = f.read()
+        pc_code = self.contents['packing_checklist']
         self.assertNotIn('window.confirm(', pc_code)
         self.assertNotIn("prompt('Copy", pc_code)
 
@@ -1067,13 +1096,11 @@ class TestInteractiveShortcodes(unittest.TestCase):
         with open(vc_path, 'rb') as f:
             vc_bytes = f.read()
         self.assertNotIn(b'\r\n', vc_bytes)
-        vc_code = vc_bytes.decode('utf-8')
+        vc_code = self.contents['visa_checker']
         self.assertIn('minExpiry.setMonth(minExpiry.getMonth() + 6)', vc_code)
 
-        # 6. guide-seo.php: Wikidata entity IDs and 2026 tariffs (live-API-verified Q-IDs)
-        seo_path = os.path.join(THEME_DIR, 'inc', 'guide-seo.php')
-        with open(seo_path, 'r', encoding='utf-8') as f:
-            seo_code = f.read()
+        # 6. Modular SEO engine: Wikidata entity IDs and 2026 tariffs (live-API-verified Q-IDs)
+        seo_code = _read_all_seo_modules()
         self.assertIn('https://www.wikidata.org/wiki/Q1968747', seo_code)  # Ba Be National Park
         self.assertIn('https://www.wikidata.org/wiki/Q10748377', seo_code)  # Bich Dong Pagoda
         self.assertIn('https://www.wikidata.org/wiki/Q703871', seo_code)  # War Remnants Museum
@@ -1117,9 +1144,7 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertNotIn('Q185625', mu_code)
         self.assertNotIn('Q36173', mu_code)
 
-        seo_path = os.path.join(THEME_DIR, 'inc', 'guide-seo.php')
-        with open(seo_path, 'r', encoding='utf-8') as f:
-            seo_code = f.read()
+        seo_code = _read_all_seo_modules()
         self.assertIn('https://www.wikidata.org/wiki/Q192721', seo_code)
         self.assertIn('https://www.wikidata.org/wiki/Q1877', seo_code)
         self.assertNotIn('Q185625', seo_code)
@@ -1145,6 +1170,22 @@ class TestInteractiveShortcodes(unittest.TestCase):
             gi_css = f.read()
         self.assertIn('@keyframes vgDispatchFadeIn', gi_css)
         self.assertIn('@media print', gi_css)
+
+    def test_stage228_zero_inline_executable_scripts_in_toolkit_php(self):
+        """Stage 228: All 6 toolkit PHP files must emit 0 inline executable <script> tags (only application/json data islands allowed)."""
+        script_re = re.compile(r'<script\b([^>]*)>', re.IGNORECASE)
+        for key, php_text in self.php_contents.items():
+            exec_scripts = []
+            for m in script_re.finditer(php_text):
+                attrs = m.group(1) or ''
+                if re.search(r'type\s*=\s*["\']application/json["\']', attrs, re.IGNORECASE):
+                    continue
+                exec_scripts.append(m.group(0))
+            self.assertEqual(
+                exec_scripts,
+                [],
+                f"{key} PHP still contains inline executable <script> tag(s): {exec_scripts}",
+            )
 
 
 if __name__ == '__main__':

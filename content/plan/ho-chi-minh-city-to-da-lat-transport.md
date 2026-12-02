@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1598
 ---
-
 # Ho Chi Minh City to Da Lat: Bus, Flight & Car
 
 Trading the tropical heat of the southern delta for the pine-forested hills of Lam Dong Province requires climbing **1,500m** in elevation across **305 km** of highway and mountain switchbacks. No railway connects the two cities. Instead, travelers choose between frequent overnight sleeper coaches, luxury 22-cabin and 24-cabin highway buses, short domestic flights into Lien Khuong Airport (**DLI**), or door-to-door private cars.

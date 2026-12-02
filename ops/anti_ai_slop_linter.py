@@ -233,6 +233,16 @@ TIER12_PATTERNS = [
     (r"\bdive\s+(?:headfirst\s+)?into\s+the\s+vibrant\s+culture\b", "dive into the vibrant culture (travel cliché)"),
 ]
 
+TIER13_PATTERNS = [
+    (r"\b(?:bustling|vibrant|hidden\s+gems?|nestled|tapestry|unforgettable|seamlessly|delve[ds]?|testament|picturesque|mesmerizing|enchanting|captivating)\b", "standalone AI-slop adjective/verb (Stage 230)"),
+    (r"\belevat(?:e|es|ing)\s+(?:your|the)\s+(?:trip|stay|journey|experience|itinerary|meal|visit)\b", "elevate your trip/experience (marketing slop)"),
+    (r"\b(?:decision-first|planning\s+friction|route\s+friction|route\s+architecture|traveler\s+profile|pacing\s+logic|routing\s+logic|corridor\s+logic|decision\s+framework|execution\s+friction)\b", "robotic meta-jargon (Stage 230)"),
+    (r"\bfield\s+note:", "formulaic 'Field note:' prefix (Stage 230)"),
+    (r"(?:^|[.!?;,]\s*)whether\s+you(?:'re|\s+are)\b", "formulaic 'whether you are/you're' framing (Stage 230)"),
+    (r"\b(?:serves\s+as|stands\s+as|boasts\s+a|offers\s+a\s+blend\s+of)\b", "formulaic linking verb 'serves as / stands as / boasts a' (Stage 230)"),
+    (r"\brewards\s+travelers\s+who\b", "formulaic 'rewards travelers who' cliché (Stage 230)"),
+]
+
 
 def count_syllables(word):
     """Estimate English syllables for Flesch readability calculation."""
@@ -533,6 +543,20 @@ def analyze_text(text, source_name="direct_input"):
                 'snippet': f"...{snippet}..."
             })
 
+    tier13_violations = []
+    for pattern, name in TIER13_PATTERNS:
+        matches = list(re.finditer(pattern, plain_text, re.IGNORECASE | re.MULTILINE))
+        for m in matches:
+            start = max(0, m.start() - 30)
+            end = min(len(plain_text), m.end() + 30)
+            snippet = plain_text[start:end].replace("\n", " ")
+            tier13_violations.append({
+                'severity': 'S1_TIER13_DEEP_SLOP_JARGON',
+                'phrase': name,
+                'matched_text': m.group(0),
+                'snippet': f"...{snippet}..."
+            })
+
 
     # Adjective clustering analysis (detect 3+ hyperbolic adjectives within sliding 150-word window)
     adjective_cluster_violations = []
@@ -760,6 +784,7 @@ def analyze_text(text, source_name="direct_input"):
     base_score -= len(tier10_violations) * 15
     base_score -= len(tier11_violations) * 15
     base_score -= len(tier12_violations) * 15
+    base_score -= len(tier13_violations) * 15
     base_score -= len(syntactic_monotony_violations) * 15
     base_score -= len(adjective_cluster_violations) * 10
     base_score -= len(repetitive_openers_violations) * 10
@@ -812,6 +837,7 @@ def analyze_text(text, source_name="direct_input"):
     has_tier10_violations = (len(tier10_violations) >= 1)
     has_tier11_violations = (len(tier11_violations) >= 1)
     has_tier12_violations = (len(tier12_violations) >= 1)
+    has_tier13_violations = (len(tier13_violations) >= 1)
     has_syntactic_monotony = (len(syntactic_monotony_violations) >= 1)
     has_repetitive_openers = (len(repetitive_openers_violations) >= 1)
     has_repetitive_bigrams = (len(repetitive_bigram_violations) >= 1)
@@ -828,6 +854,7 @@ def analyze_text(text, source_name="direct_input"):
         (not has_tier10_violations) and
         (not has_tier11_violations) and
         (not has_tier12_violations) and
+        (not has_tier13_violations) and
         (not has_syntactic_monotony) and
         (final_score >= 80)
     )
@@ -864,6 +891,7 @@ def analyze_text(text, source_name="direct_input"):
         'tier10_count': len(tier10_violations),
         'tier11_count': len(tier11_violations),
         'tier12_count': len(tier12_violations),
+        'tier13_count': len(tier13_violations),
         'syntactic_monotony_count': len(syntactic_monotony_violations),
         'adjective_cluster_count': len(adjective_cluster_violations),
         'repetitive_openers_count': len(repetitive_openers_violations),
@@ -884,6 +912,7 @@ def analyze_text(text, source_name="direct_input"):
         'tier10_violations': tier10_violations,
         'tier11_violations': tier11_violations,
         'tier12_violations': tier12_violations,
+        'tier13_violations': tier13_violations,
         'syntactic_monotony_violations': syntactic_monotony_violations,
         'adjective_cluster_violations': adjective_cluster_violations,
 

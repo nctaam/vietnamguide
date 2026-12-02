@@ -7,9 +7,8 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 13
-word_count: 2620
+word_count: 2566
 ---
-
 # 14 Days in Vietnam: The Definitive Two-Week Route Guide
 
 A two-week holiday represents the ultimate canvas for exploring Vietnam. Fourteen days provides the necessary operational margin to experience four distinct UNESCO World Heritage sites, both historic capitals, northern mountain karst formations, central coastal trading ports, and southern riverine networks without frantic daily checkouts.
@@ -88,7 +87,7 @@ Devote your first full day to the intellectual and political heart of Vietnam:
 - **08:30 – Temple of Literature (*Van Mieu*)**: Explore the five stone courtyards of Vietnam's first imperial university, built in 1070 under Emperor Ly Thanh Tong. Walk among the 82 doctoral turtle stelae and admire the timber architecture of the Khue Van Cac pavilion (70,000 VND entrance).
 - **11:00 – Hoa Lo Prison Memorial**: Examine the French colonial prison built in 1896, documenting Vietnamese anticolonial struggles and the subsequent confinement of American aviators (50,000 VND entrance; audio guide strongly recommended at 50,000 VND).
 - **13:00 – Charcoal-Grilled Pork Lunch**: Feast on *bun cha* at Bun Cha Ta (21 Nguyen Huu Huan) for 70,000 VND.
-- **15:00 – Vietnam Museum of Ethnology**: Travel 20 minutes to Cau Giay district (60,000 VND Grab car) to explore outdoor traditional dwellings—including an authentic tall communal house (*nha rong*) and Ede longhouse—representing Vietnam's ethnic diversity (40,000 VND entrance).
+- **15:00 – Vietnam Museum of Ethnology**: Travel 20 minutes to Cau Giay district (60,000 VND Grab car) to explore outdoor traditional dwellings, including an authentic tall communal house (*nha rong*) and Ede longhouse, representing Vietnam's ethnic diversity (40,000 VND entrance).
 - **19:00 – Water Puppet Artistry**: Watch traditional agrarian water puppetry accompanied by live folk instruments at the Thang Long Water Puppet Theatre (100,000–200,000 VND).
 
 ### Day 3: Karst Grottoes and Dragon Summit in Ninh Binh
@@ -171,7 +170,7 @@ Venture inland to Vietnam's most significant ancient religious site:
 Transfer to Da Nang Airport (45 minutes, 300,000 VND) for your flight to Ho Chi Minh City.
 
 - **10:00 – Flight DAD to SGN**: Board an 85-minute direct flight to Tan Son Nhat Airport (850,000–1,500,000 VND).
-- **12:30 – Arrival in District 1**: Settle into your hotel. The transition from peaceful Hoi An to Vietnam's southern commercial powerhouse is striking: glass skyscrapers, bustling expressways, and vibrant urban energy.
+- **12:30 – Arrival in District 1**: Settle into your hotel. The transition from peaceful Hoi An to Vietnam's southern commercial powerhouse is striking: glass skyscrapers, dense expressways, and nonstop street traffic.
 - **14:00 – Colonial Architecture Walk**: Stroll along Dong Khoi Street. View the Saigon Opera House, Notre-Dame Cathedral exterior (under structural restoration until 2027), and the 1891 Central Post Office with its grand arched interior (free entry).
 - **16:00 – War Remnants Museum**: Examine comprehensive photographic galleries, military aircraft, and historic exhibits on Vo Van Tan Street (60,000 VND entrance).
 - **19:30 – Broken Rice Dinner**: Dine at Com Tam Ba Ghiền (84 Dang Van Ngu) for charcoal-grilled pork chops with broken rice (65,000–85,000 VND).
@@ -236,6 +235,8 @@ Depending on which month you travel, small adjustments ensure the best weather c
 
 ---
 
+Consult [Vietnam Travel Guide: First Trip Planning Order](/plan/vietnam-travel-guide/), [7 Days in Vietnam: Best One-Week Itinerary](/itineraries/7-days-in-vietnam/), and [Tet in Vietnam Travel Guide: Dates, Closures and Routes](/plan/tet-in-vietnam-travel-guide/) for neighboring fares, timetables, and neighborhood comparisons.
+
 ## Frequently Asked Questions
 
 ### Can I add Sapa into a 14-day Vietnam itinerary?
@@ -246,11 +247,3 @@ Travel with a medium rolling suitcase or a 40-to-50-liter travel backpack. Becau
 
 ### Is the tap water safe to drink during the trip?
 Do not drink tap water in Vietnam. Reputable hotels provide complimentary sealed glass or recyclable bottles daily. Sealed bottled water is available at every street corner for 10,000 to 15,000 VND. Ice cubes in established cafes and restaurants are produced industrially from purified water and are generally safe.
-
----
-
-## Related Vietnam Planning & Route Field Guides
-
-- [Vietnam Travel Guide: First Trip Planning Order](/plan/vietnam-travel-guide/): Complete Vietnam travel guide for first-timers: step-by-step route planning, visa rules, regional climates, daily budgets, transport, and cultural norms.
-- [7 Days in Vietnam: Best One-Week Itinerary](/itineraries/7-days-in-vietnam/): Plan 7 days in Vietnam with focused one-week routes covering the north (Hanoi, Ha Long Bay, Ninh Binh) or central region without rushing transfers.
-- [Tet in Vietnam Travel Guide: Dates, Closures and Routes](/plan/tet-in-vietnam-travel-guide/): Authoritative Tet in Vietnam travel guide: exact dates, transport pressure, changed opening hours, holiday etiquette, cash needs, and route decisions.

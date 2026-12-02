@@ -6,10 +6,9 @@ description: "Highway 14 route across 180 km: shared limousines (3.5 hours, 180,
 travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1612
+reading_time_minutes: 7
+word_count: 1472
 ---
-
 # Buon Ma Thuot to Pleiku Transport (2026): Bus vs Van
 
 Traveling north from Buon Ma Thuot to Pleiku covers **180 km** across the heart of Vietnam's Central Highlands along National Highway **QL14** (also designated as Asian Highway **AH17** and part of the Ho Chi Minh Highway corridor). The four-lane asphalt highway climbs gradually from Buon Ma Thuot in Dak Lak Province (**536m** elevation) across rolling red basalt plateaus planted with robusta coffee, black pepper, and rubber trees to Pleiku in Gia Lai Province (**750m** elevation). No commercial rail lines serve either highland capital, and flying between the two airports requires a detour via Ho Chi Minh City or Hanoi. Road transit handles 100% of passenger movement along this backbone route.
@@ -95,16 +94,4 @@ Provincial patrol officers (*CSGT*) in both Dak Lak and Gia Lai enforce speed li
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### Can I travel from Buon Ma Thuot to Pleiku and fly out of Pleiku Airport (PXU) the same day?
-Yes. Pleiku Airport (**PXU**) lies **6 km** north of downtown Pleiku, and most limousine vans (**Rung Thong**, **Thu Duc**, **Minh Quoc**) will drop you directly at the **PXU** terminal gate for no extra fee or a small **30,000 VND** (**$1.20 USD**) surcharge. Book a van departing Buon Ma Thuot at least **5.5 to 6 hours** before your scheduled flight takeoff.
-
-### When is the best time of year for the Highway 14 drive?
-The dry season from **November to April** brings clear skies, cool mornings (**16°C to 19°C** in Pleiku), and white coffee blossoms in **February and March**. During the rainy season (**May to October**), afternoon downpours hit between **14:00 and 18:00**, washing slick red basalt clay onto **QL14** shoulders—book morning departures (**07:00 to 09:30**) for dry road conditions.
-
----
-
-## Related Central Highlands Field Guides
-
-- [Buon Ma Thuot to Nha Trang Transport (2026): Bus & Car](/plan/buon-ma-thuot-to-nha-trang-transport/): Highway 26 transit across 185 km: limousine vans (3.5-4 hours, 200,000 VND) vs local buses over Phoenix Pass. 2026 timetables and departure points.
+Pair this section with [Buon Ma Thuot to Nha Trang Transport (2026): Bus & Car](/plan/buon-ma-thuot-to-nha-trang-transport/) when finalizing your itinerary and local transfers.

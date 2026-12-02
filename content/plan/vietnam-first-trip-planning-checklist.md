@@ -7,9 +7,8 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1485
+word_count: 1433
 ---
-
 # Vietnam First Trip Planning Checklist
 
 **Quick Verdict**: Preparing for your first trip to Vietnam follows a four-stage countdown from **90 days before departure down to your first 60 minutes on the ground**. Start at **60 to 90 days out** by booking an **open-jaw multi-city flight** (*Arrive Hanoi `HAN` / Depart Ho Chi Minh City `SGN`* or reverse) to save **1 full day** and **$60 to $110 USD (`1,500,000 to 2,750,000 VND`)** across the country's **1,650 km** S-curve. At **30 to 45 days out**, submit your **$25 USD** single-entry or **$50 USD** multiple-entry **90-day e-Visa** exclusively on **`evisa.gov.vn`** and reserve capacity-capped bottlenecks like **Ha Long / Lan Ha Bay cruises**, **Oxalis Phong Nha cave treks**, and **Reunification Express 4-berth soft sleepers (`AnL`)**. Between **7 and 14 days out**, verify SMS OTPs on **Grab** while still on your home mobile network, pack **two fee-free debit cards** for **`0 VND`-fee VPBank and TPBank ATMs**, and check **1968 Vienna Convention IDP** rules. Finally, in the last **48 hours**, pack power banks (`<= 100Wh`) in carry-on bags only, leave vapes at home under **Resolution 173/2024/QH15**, and inspect your purple immigration entry stamp at the airport.
@@ -57,9 +56,9 @@ Enforce the **"Maximum 4 Bases in 10 Days / 5 Bases in 14 Days" Rule**. Every in
 
 Four to six weeks before departure is the hard deadline for border paperwork and capacity-capped transport. Inspect your physical passport first.
 
-Your passport must hold **at least 6 months (`180 days`) of validity** beyond your arrival date and contain **2 blank visa pages**. Citizens of the **13 unilateral visa-exempt nations**—**UK, Germany, France, Italy, Spain, Denmark, Sweden, Norway, Finland, Russia, Japan, South Korea, and Belarus**—receive a free **45-day visa-free entry stamp** (`$0 USD`) on arrival. Travelers flying directly into **Phu Quoc (`PQC`)** from abroad without entering mainland Vietnam also qualify for a **30-day island exemption**.
+Your passport must hold **at least 6 months (`180 days`) of validity** beyond your arrival date and contain **2 blank visa pages**. Citizens of the **13 unilateral visa-exempt nations** (**UK, Germany, France, Italy, Spain, Denmark, Sweden, Norway, Finland, Russia, Japan, South Korea, and Belarus**) receive a free **45-day visa-free entry stamp** (`$0 USD`) on arrival. Travelers flying directly into **Phu Quoc (`PQC`)** from abroad without entering mainland Vietnam also qualify for a **30-day island exemption**.
 
-All other travelers—including **US, Canadian, Australian, and New Zealand** passport holders, or anyone staying up to **90 days**—must obtain an official e-Visa:
+All other travelers (including **US, Canadian, Australian, and New Zealand** passport holders, or anyone staying up to **90 days**) must obtain an official e-Visa:
 
 1. **Apply Only on the Official Portal**: Submit your application exclusively via the Ministry of Public Security portal at **`evisa.gov.vn`**. Third-party clone sites charge `$85 to $160 USD` for the same document.
 2. **Official Fees & Turnaround**: The **single-entry e-Visa costs `$25 USD` (`625,000 VND`)** and the **multiple-entry e-Visa costs `$50 USD` (`1,250,000 VND`)**, valid up to **90 days**, with **3 to 5 business days (`72 to 120 hours`)** processing.
@@ -122,6 +121,8 @@ Upon landing at `HAN`, `SGN`, or `DAD`, execute four steps in your first 60 minu
 
 ---
 
+Use [Vietnam Scooter Rental Checklist (2026): Bike Checks](/plan/vietnam-scooter-rental-checklist/), [Vietnam Airport Arrival Checklist](/plan/vietnam-airport-arrival-checklist/), and [Best Vietnam Routes for First-Time Visitors: Planning Guide](/plan/best-vietnam-routes-first-time-visitors/) alongside these rates to verify onward transport and base options.
+
 ## Frequently Asked Questions
 
 ### How far in advance should I apply for a Vietnam e-Visa in 2026?
@@ -135,11 +136,3 @@ Home SMS verification is mandatory. Linking a foreign Visa or Mastercard inside 
 
 ### What is the easiest mistake to avoid with Vietnamese Dong banknotes?
 Watch the blue polymer bills closely. The **`500,000 VND` note (`~$20.00 USD`)** and the **`20,000 VND` note (`~$0.80 USD`)** share a nearly identical cyan-blue color, while the **`100,000 VND` note (`~$4.00 USD`)** and **`10,000 VND` note (`~$0.40 USD`)** both look greenish-yellow. Store `500,000 VND` bills in a separate zippered compartment and count every zero under bright light before paying taxi drivers or street vendors.
-
----
-
-## Related Vietnam Planning & Route Field Guides
-
-- [Vietnam Airport Arrival Checklist](/plan/vietnam-airport-arrival-checklist/): Use this Vietnam airport arrival checklist to handle documents, luggage, SIM or eSIM, small cash, verified transport, scams, and first-night decisions.
-- [Vietnam Scooter Rental Checklist (2026): Bike Checks](/plan/vietnam-scooter-rental-checklist/): Vietnam scooter rental checklist: brake testing, tire checks, blue card papers, helmet safety, damage video recording, and deposit rules for 2026 travel.
-- [Best Vietnam Routes for First-Time Visitors: Planning Guide](/plan/best-vietnam-routes-first-time-visitors/): Plan the best Vietnam routes for first-time visitors: compare 10-day and 14-day circuits, domestic flight connections, train costs, and travel budgets.

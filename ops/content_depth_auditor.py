@@ -34,6 +34,12 @@ DEFAULT_MIN_HLS = 95.0
 DEFAULT_MIN_EMPIRICAL_SIGNALS = 80
 DEFAULT_MIN_INTERNAL_LINKS = 3
 DEFAULT_MIN_FAQ_QAS = 2
+DEFAULT_MAX_EM_DASHES = 2
+
+DUPLICATE_RELATED_H2_REGEX = re.compile(
+    r"^##\s+(?:Related\b[^\n]*|Next Steps\s*&\s*Related[^\n]*|Where to Go Next[^\n]*|Connected Guides[^\n]*|Continue Planning[^\n]*)$",
+    re.MULTILINE | re.IGNORECASE,
+)
 
 MANDATORY_FRONTMATTER_FIELDS = [
     "title",
@@ -332,13 +338,24 @@ def audit_markdown_file(
             f"Missing editorial callout/pro-tip blockquote: required >= {DEFAULT_MIN_BLOCKQUOTES}"
         )
 
-    if not elements["has_faq"]:
-        errors.append(
-            "Missing dedicated FAQ H2 section (required for FAQPage schema & AIO instant answers)"
-        )
-    elif elements.get("faq_qa_count", 0) < DEFAULT_MIN_FAQ_QAS:
+    # Stage 229-230 Single Source of Truth: FAQ H2 is optional on narrow sub-guides where main body prose
+    # already answers logistics; whenever an FAQ H2 IS authored, it must contain >= 2 extractable Q&As.
+    if elements["has_faq"] and elements.get("faq_qa_count", 0) < DEFAULT_MIN_FAQ_QAS:
         errors.append(
             f"Insufficient extractable Q&A items under FAQ H2: found {elements.get('faq_qa_count', 0)}, required >= {DEFAULT_MIN_FAQ_QAS}"
+        )
+
+    # Stage 230 Anti-AI-Slop & De-Duplication Rules:
+    # 1. Zero duplicate '## Related ...' H2 sections (guide-page.php already renders <nav class="vg-guide-related">)
+    if DUPLICATE_RELATED_H2_REGEX.search(body):
+        errors.append(
+            "Duplicate '## Related ...' H2 section detected (redundant with guide-page.php <nav class='vg-guide-related'>)"
+        )
+    # 2. Strict em-dash budget (<= 2 per article)
+    em_dash_count = body.count("—")
+    if em_dash_count > DEFAULT_MAX_EM_DASHES:
+        errors.append(
+            f"Excessive em-dash count: found {em_dash_count}, maximum allowed is {DEFAULT_MAX_EM_DASHES}"
         )
 
     # 3b. Markdown Table Column Consistency (outside fenced code blocks)
@@ -422,6 +439,13 @@ def audit_markdown_file(
                 f"Anti-AI Slop Tier 1 clichés detected ({tier1_count}): {', '.join(tier1_phrases)}"
             )
 
+        tier13_count = slop_report.get("tier13_count", 0)
+        if tier13_count > 0:
+            tier13_phrases = [v.get("matched_text", "") for v in slop_report.get("tier13_violations", [])]
+            errors.append(
+                f"Anti-AI Slop Tier 13 slop/meta-jargon/cliché detected ({tier13_count}): {', '.join(tier13_phrases)}"
+            )
+
         if hls_score < min_hls:
             errors.append(
                 f"Human-Likeness Score (HLS) below threshold: {hls_score:.1f}/100 (required >= {min_hls:.1f})"
@@ -436,6 +460,7 @@ def audit_markdown_file(
         "relative_path": str(file_path.relative_to(OPS_DIR.parent).as_posix()) if file_path.is_relative_to(OPS_DIR.parent) else str(file_path),
         "passed": passed,
         "word_count": word_count,
+        "em_dash_count": em_dash_count,
         "internal_links": len(unique_internal_targets),
         "internal_link_targets": sorted(unique_internal_targets),
         "frontmatter": frontmatter,
@@ -446,6 +471,8 @@ def audit_markdown_file(
             "hls_score": slop_report.get("hls_score", 100.0) if slop_report else 100.0,
             "tier1_count": slop_report.get("tier1_count", 0) if slop_report else 0,
             "tier1_violations": slop_report.get("tier1_violations", []) if slop_report else [],
+            "tier13_count": slop_report.get("tier13_count", 0) if slop_report else 0,
+            "tier13_violations": slop_report.get("tier13_violations", []) if slop_report else [],
         },
         "errors": errors,
         "warnings": warnings,

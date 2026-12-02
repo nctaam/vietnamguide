@@ -7,15 +7,14 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1570
+word_count: 1511
 ---
-
 # Where to Stay in Vietnam: Base Decision Guide
 
 **Quick Verdict**: Choosing where to stay in Vietnam is a logistical decision about **"Base Job" (`Nhiệm Vụ Của Điểm Dừng`)**, not just star ratings. Location dictates your morning rhythm. In **Hanoi**, book your first 2 to 3 nights inside **Hoan Kiem District (`Saint Joseph's Cathedral / Old Quarter Edge / French Quarter`, `950,000 to 3,200,000 VND`)** because Ha Long and Lan Ha Bay cruise limousines (`07:45 to 08:30`) only pick up door-to-door inside Hoan Kiem. In **Ho Chi Minh City**, base in **Ben Nghe / Dong Khoi (District 1)** or **District 3 (`850,000 to 2,800,000 VND`)**, or stay in riverside **Thao Dien** and ride **Metro Line 1 (`7,000 to 20,000 VND`, `12 minutes`)** downtown. Central Vietnam rewards consolidation. Pick **one single base** between **Da Nang (`My Khe Beach`, `6 km` from `DAD`)** and **Hoi An (`Cam Chau / An Bang`, `30 km` south)** unless your trip exceeds 12 days, using a **`35-minute` `300,000 to 350,000 VND` Grab** to visit the neighbor. Finally, always pay the **`150,000 to 350,000 VND/night` upgrade** for an **"Exterior Street View" or "Balcony" room** to avoid Vietnam's dark tube-house airshaft windows.
 
 ```
-MASTER BASE DECISION FRAMEWORK BY FUNCTIONAL JOB
+MASTER BASE COMPARISON BY TRIP PRIORITY
 ===================================================================================
 [1. TOUR PICKUP & ARRIVAL HUBS]
   |-- Hanoi: Hoan Kiem (Cathedral / French Quarter) --> Free 07:45-08:30 Cruise Door-to-Door Pickup
@@ -54,7 +53,7 @@ Central Vietnam and Ninh Binh present a classic trap: splitting nights between t
 Apply the **12-Day Threshold Rule** when choosing between **Da Nang** and **Hoi An**:
 
 * **Base in Da Nang (`My Khe Beach / An Thuong Quarter`, `850,000 to 2,500,000 VND`)** if you prioritize a **6 km (`15-minute`, `80,000 VND` Grab) transfer from Da Nang Airport (`DAD`)** or railway station, modern 20-story oceanfront towers with reliable elevators, rooftop infinity pools, wide surf beaches, and late-night seafood restaurants.
-* **Base in Hoi An (`Cam Chau Rice Paddies / An Bang Beach / Minh An Edge`, `800,000 to 2,400,000 VND`)**—located **`30 km` south of `DAD` (`45 minutes`, `320,000 to 380,000 VND` Grab)**—if you want low-rise yellow heritage architecture, free hotel bicycles across green rice fields, tailor fittings, and lantern-lit riverside strolls.
+* **Base in Hoi An (`Cam Chau Rice Paddies / An Bang Beach / Minh An Edge`, `800,000 to 2,400,000 VND`):** located **`30 km` south of `DAD` (`45 minutes`, `320,000 to 380,000 VND` Grab)**—if you want low-rise yellow heritage architecture, free hotel bicycles across green rice fields, tailor fittings, and lantern-lit riverside strolls.
 * **When to Split vs Consolidate**: Only split **`2 nights Da Nang + 2 nights Hoi An`** if your total Vietnam itinerary is **12 days or longer**. On a standard 7-to-10-day trip, pick **ONE base for 3 to 4 nights** and take a **`35-minute` `300,000 to 350,000 VND` (`$12 to $14 USD`) GrabCar** along the coastal highway to visit the other town for sunset and dinner.
 
 In **Ninh Binh (`95 km` / `1.5 hours` south of Hanoi)**, every traveler faces a sharp choice between social convenience and karst solitude across a **`6 km` radius**:
@@ -85,7 +84,7 @@ Run every hotel reservation through five structural checks before entering your 
 5. **The October–November River Flood Elevation Rule (`Hoi An`, `Hue`, `Phong Nha`)**: During peak central autumn rains (`October to mid-November`), the Thu Bon River in Hoi An and Son River in Phong Nha periodically rise **`1.5m to 2.5m`**, submerging ground-floor lobbies on **`Bach Dang Street` and `An Hoi Islet`**. Book **upper-floor rooms (`Floor 2+`)** or stay on higher ground in **`Cam Chau` / `An Bang Beach` (Hoi An)** and **`Chay Lap` (Phong Nha)**.
 
 > [!IMPORTANT]
-> **Pro Tip — The 60-Second Google Maps Street View & Recent Review Audit**: Before booking any Vietnamese urban hotel, search its reviews for the four words **"window," "noise," "construction," and "heater."** Drop the yellow Google Street View peg outside the front door to check that the lane is wide enough (`>= 3.5m`) for a GrabCar to pull up to the curb with your luggage.
+> **Pro Tip: The 60-Second Google Maps Street View & Recent Review Audit**: Before booking any Vietnamese urban hotel, search its reviews for the four words **"window," "noise," "construction," and "heater."** Drop the yellow Google Street View peg outside the front door to check that the lane is wide enough (`>= 3.5m`) for a GrabCar to pull up to the curb with your luggage.
 
 ---
 
@@ -102,6 +101,8 @@ Run every hotel reservation through five structural checks before entering your 
 
 ---
 
+Check [Best Vietnam Cities for First-Time Visitors: Route Guide](/plan/best-vietnam-cities-for-first-time-visitors/), [Where to Stay in Hai Phong (2026): Hotels & Districts](/destinations/where-to-stay-in-hai-phong/), and [Vietnam Airport Arrival Checklist](/plan/vietnam-airport-arrival-checklist/) before booking overnight rooms or intercity tickets along this corridor.
+
 ## Frequently Asked Questions
 
 ### Is it better to stay in Hanoi's Old Quarter or West Lake (Tay Ho) for a first visit?
@@ -115,11 +116,3 @@ Blame narrow colonial plot taxes. Historic urban land rules created **tube house
 
 ### Should I stay in Tam Coc or Trang An when visiting Ninh Binh?
 Choose **Tam Coc Village Core** if you are visiting for 1 to 2 nights without a motorbike and want to walk to 40+ dinner restaurants, cafes, and ATMs at night. Book a lodge in **Trang An or Hang Mua Valley (`4 to 6 km` away)** if you want dramatic limestone cliffs surrounding a quiet pool bungalow and are happy taking a **`60,000 to 90,000 VND` (`10-minute`) Grab** into Tam Coc for evening meals.
-
----
-
-## Related Vietnam Planning & Route Field Guides
-
-- [Best Vietnam Cities for First-Time Visitors: Route Guide](/plan/best-vietnam-cities-for-first-time-visitors/): Choose the best Vietnam cities for first-time visitors by route role, airport arrival logic, culinary culture, beach comfort, day trips, and pacing.
-- [Where to Stay in Hai Phong (2026): Hotels & Districts](/destinations/where-to-stay-in-hai-phong/): French Quarter boutique hotels near the Opera House vs Le Hong Phong business towers 5 km from Cat Bi Airport. 2026 room rates and food tour local tips.
-- [Vietnam Airport Arrival Checklist](/plan/vietnam-airport-arrival-checklist/): Use this Vietnam airport arrival checklist to handle documents, luggage, SIM or eSIM, small cash, verified transport, scams, and first-night decisions.

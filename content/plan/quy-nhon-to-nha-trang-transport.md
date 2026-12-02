@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
 word_count: 1919
 ---
-
 # Quy Nhon to Nha Trang Transport (2026): Train vs Bus
 
 Moving south along the South-Central Coast from Quy Nhon in Binh Dinh Province to Nha Trang in Khanh Hoa Province covers 215 km by highway or 219 km by rail. Both corridors trace some of the sharpest granite headlands and turquoise bays in central Vietnam, crossing Phu Yen Province before entering northern Khanh Hoa around Van Phong Bay.
@@ -62,7 +61,7 @@ Travelers celebrating a special occasion can book **The Vietage by Anantara**, a
 
 ## Option 2: VIP Limousine Vans & Sleeper Buses via QL1D and QL1A
 
-If you want to skip the 11 km taxi backtrack to Dieu Tri Station, road operators depart directly from **Quy Nhon Central Bus Station** (*Ben Xe Trung Tam Quy Nhon*, `71 Tay Son Street`, Ghenh Rang Ward)—located just 2.5 km from Quy Nhon Beach—or pick up passengers from downtown hotels.
+If you want to skip the 11 km taxi backtrack to Dieu Tri Station, road operators depart directly from **Quy Nhon Central Bus Station** (*Ben Xe Trung Tam Quy Nhon*, `71 Tay Son Street`, Ghenh Rang Ward), located just 2.5 km from Quy Nhon Beach, or pick up passengers from downtown hotels.
 
 Road coaches exit southern Quy Nhon via the scenic 33 km **National Highway QL1D** cliff road past Bai Xep and Song Cau before joining upgraded four-lane **Highway QL1A** through Phu Yen. Instead of climbing the hairpin switchbacks of Deo Ca Pass (which used to add 45 minutes of slow mountain driving), all buses now pass through the **4.1 km Deo Ca Road Tunnel** (*Ham duong bo Deo Ca*), cutting total highway travel time to **4 to 4.5 hours**.
 

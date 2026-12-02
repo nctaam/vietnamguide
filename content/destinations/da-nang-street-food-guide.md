@@ -6,10 +6,9 @@ description: "Complete Da Nang street food guide: where to eat authentic mi quan
 travel_cluster: "central_heritage"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 10
-word_count: 1945
+reading_time_minutes: 9
+word_count: 1880
 ---
-
 # Da Nang Street Food Guide: Seafood, Mi Quang & Gems (2026)
 
 Positioned on the central Vietnamese coast where the Hàn River empties into the East Sea, **Da Nang** operates as the culinary hub of the Quảng Nam–Đà Nẵng cultural basin. While northern Hanoi focuses on clear bone broths and southern Ho Chi Minh City favors sweet coconut reductions, Da Nang street cooking is built on coastal seafood salinity, concentrated turmeric and peanut oils, fiery green bird's eye chilies (*ớt xanh*), and fermented anchovy sauce (*mắm nêm*).
@@ -28,7 +27,7 @@ DA NANG STREET FOOD GEOGRAPHY & DISTRICT CORRIDORS (2026)
 ├── Pork Roll Specialists: Quán Mậu (35 Đỗ Thúc Tịnh, 6 km south) & Đại Lộc (97 Trưng Nữ Vương)
 └── Chợ Cồn Street Food Court (290 Hùng Vương, 15:00–18:30 outdoor snack alley)
        |
-       +---> (Cross Dragon Bridge / Cầu Rồng — 666 meters across Hàn River)
+       +---> (Cross Dragon Bridge / Cầu Rồng - 666 meters across Hàn River)
        v
 [East Bank: Sơn Trà & Mỹ Khê Coastline (Night Markets & Live Seafood Tanks)]
 ├── Sơn Trà Night Market (Mai Hắc Đế & Lý Nam Đế, 400 meters from Dragon Bridge east head)
@@ -106,7 +105,7 @@ Located at the end of a 120-meter residential alley off Hoàng Diệu Street (1.
 
 ### Chợ Cồn Street Food Arcade (290 Hùng Vương Street)
 Situated 1.8 km northwest of Dragon Bridge at the intersection of Hùng Vương and Ông Ích Khiêm streets, **Chợ Cồn** is Da Nang's highest-density local food market. It splits into two distinct eating zones:
-1. **Indoor Pavilion (Court 15A, 07:00 – 18:00):** Features two famous **Kem Bơ** (Avocado Ice Cream) stalls—**Kem Bơ Cô Vân** and **Kem Bơ Cô Cúc**—serving whipped butter-avocado puree topped with coconut ice cream and toasted dried coconut flakes for 20,000 to 25,000 VND ($0.80 to $1.00 USD) per glass. Adjacent counters serve *bún mắm nêm* and *bánh bột lọc* for 25,000 to 35,000 VND ($1.00 to $1.40 USD).
+1. **Indoor Pavilion (Court 15A, 07:00 – 18:00):** Features two famous **Kem Bơ** (Avocado Ice Cream) stalls, **Kem Bơ Cô Vân** and **Kem Bơ Cô Cúc**, serving whipped butter-avocado puree topped with coconut ice cream and toasted dried coconut flakes for 20,000 to 25,000 VND ($0.80 to $1.00 USD) per glass. Adjacent counters serve *bún mắm nêm* and *bánh bột lọc* for 25,000 to 35,000 VND ($1.00 to $1.40 USD).
 2. **Outdoor Afternoon Street Food Alley (15:00 – 18:30):** Under a corrugated metal roof along the market's side lane, 40 vendors sell **Ốc Hút** (spicy lemongrass river snails sucked from their shells, 30,000 to 50,000 VND / $1.20 to $2.00 USD per plate), *ram cuốn cải* (crispy spring rolls wrapped in mustard greens, 25,000 VND / $1.00 USD), and *chè chuối nướng* (grilled banana in coconut cream, 15,000 VND / $0.60 USD).
 
 ### Evening Night Markets (17:30 – 23:30)
@@ -146,6 +145,8 @@ Follow this optimized itinerary to sample 6 signature dishes across West Bank H�
 
 ---
 
+Review [Hoi An Street Food Guide: 9 Essential Dishes & Stalls (2026)](/destinations/hoi-an-street-food-guide/), [Best Things to Do in Da Nang: Beaches & Mountains](/destinations/best-things-to-do-in-da-nang/), and [Da Nang vs Hoi An: Which Central Vietnam Base Is Better?](/compare/da-nang-vs-hoi-an/) to align departure windows and accommodation zones across connected stops.
+
 ## Frequently Asked Questions
 
 ### How can I avoid tourist overcharging at Da Nang beachfront seafood restaurants?
@@ -156,11 +157,3 @@ Crushed peanuts (*đậu phộng*), peanut oil (*dầu phụng*), and fermented 
 
 ### Is Chợ Cồn or Sơn Trà Night Market better for first-time visitors?
 **Chợ Cồn** (especially between 15:00 and 18:00) is far superior for authentic central Vietnamese dishes eaten by Da Nang residents at 20,000 to 45,000 VND ($0.80 to $1.80 USD). **Sơn Trà Night Market** (17:30 to 24:00) is geared toward evening visitors walking to the Dragon Bridge, offering grilled seafood skewers and fruit smoothies in an open pedestrian street.
-
----
-
-## Related Central Heritage Field Guides
-
-- [Hoi An Street Food Guide: 9 Essential Dishes & Stalls (2026)](/destinations/hoi-an-street-food-guide/): Complete Hoi An street food guide: where to eat Cao Lau, Mi Quang, White Rose dumplings, Madam Khanh banh mi, night market snacks, and hygiene tips.
-- [Best Things to Do in Da Nang: Beaches & Mountains](/destinations/best-things-to-do-in-da-nang/): Explore the best things to do in Da Nang: My Khe Beach, Marble Mountains, Dragon Bridge, Ba Na Hills, and local street food with 2026 prices in VND.
-- [Da Nang vs Hoi An: Which Central Vietnam Base Is Better?](/compare/da-nang-vs-hoi-an/): Choose your central Vietnam base by My Khe beach access, 15-minute airport transfers, dining variety, historic ancient town streets, and regional day trips.

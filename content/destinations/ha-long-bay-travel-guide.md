@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
 word_count: 1816
 ---
-
 # Ha Long Bay Travel Guide: Cruise, Timing, and Route Fit (2026)
 
 Rising from the shallow continental shelf of the Gulf of Tonkin in northeastern Vietnam, **Ha Long Bay** spans `1,553 square kilometers` and contains `1,969` monolithic limestone karst islets, sea arches, and phreatic caves formed over `500 million years`. First inscribed as a UNESCO World Heritage Site in 1994 for natural aesthetics and expanded in 2000 for karst geomorphology, the boundary was formally enlarged in September 2023 to incorporate the neighboring [Cat Ba Archipelago](/destinations/cat-ba-travel-guide/) (`Lan Ha Bay`) in Hai Phong Province.

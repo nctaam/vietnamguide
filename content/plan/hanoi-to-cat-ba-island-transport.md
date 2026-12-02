@@ -7,9 +7,8 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1606
+word_count: 1563
 ---
-
 # Hanoi to Cat Ba Island Transport: Tourist Combo Bus, Dong Bai Ferry, and Cable Car
 
 Covering a total distance of 155 to 160 kilometers, traveling from Hanoi to Cat Ba Island requires crossing land, an ocean shipping channel, and the mountainous island interior. While the journey involves three separate transport phases, it has become one of northern Vietnam's most integrated travel corridors thanks to **"Tourist Combo Bus"** services.
@@ -20,7 +19,7 @@ This guide provides practical data for traveling from Hanoi to Cat Ba Town: tran
 
 ---
 
-## Route Architecture: The Three Travel Legs
+## The Three Travel Legs
 
 The journey from Hanoi to Cat Ba breaks into three mandatory phases:
 
@@ -168,6 +167,8 @@ Travelers concluding their island stay who need to reach **Noi Bai International
 
 ---
 
+Check [Hanoi to Mu Cang Chai Transport (2026): Bus vs Van](/plan/hanoi-to-mu-cang-chai-transport/), [Hanoi to Hai Phong Transport (2026): Train vs Van](/plan/hanoi-to-hai-phong-transport/), and [Cat Ba to Ninh Binh Transport (2026): Tourist Bus Combo](/plan/cat-ba-to-ninh-binh-transport/) before booking overnight rooms or intercity tickets along this corridor.
+
 ## Frequently Asked Questions
 
 ### Can I book a single ticket that includes hotel pickup and drop-off?
@@ -178,11 +179,3 @@ Dong Bai Pier features wider vehicle holding bays and modern berthing docks comp
 
 ### What should I do if a typhoon warning halts ferry operations?
 During tropical storms (primarily July and August), maritime authorities issue sailing suspensions (*lệnh cấm biển*), shutting down passenger speedboats, cable cars, and vehicle ferries. Bus operators will cancel bookings with full refunds or hold passengers in Hai Phong City until the maritime ban is lifted.
-
----
-
-## Related Hanoi & Northern Delta Field Guides
-
-- [Hanoi to Mu Cang Chai Transport (2026): Bus vs Van](/plan/hanoi-to-mu-cang-chai-transport/): Compares limousine vans, overnight sleeper coaches, and private cars crossing Khau Pha Pass during terrace harvest months.
-- [Hanoi to Hai Phong Transport (2026): Train vs Van](/plan/hanoi-to-hai-phong-transport/): Weighs daily rail departures from Hanoi Central and Long Bien (2.5 hours, 95,000 VND) against 80-minute 5B Expressway vans (150,000 VND).
-- [Cat Ba to Ninh Binh Transport (2026): Tourist Bus Combo](/plan/cat-ba-to-ninh-binh-transport/): Explains direct island-to-karst ferry-and-bus transfers via the Hai Phong expressway versus private car charters.

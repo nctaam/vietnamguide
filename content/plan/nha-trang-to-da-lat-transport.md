@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
 word_count: 1453
 ---
-
 # Nha Trang to Da Lat Transport (2026): Bus vs Van
 
 No trains or commercial flights link Nha Trang with Da Lat. Every traveler makes the **135 km (84-mile)** climb by road along **National Route 27C (QL27C)**, linking coastal Khanh Hoa at sea level with the pine-covered Langbiang Plateau at **1,500 meters**. Locals call QL27C the **"Sea and Flower Highway"** (*Con đường nối Biển và Hoa*).
@@ -50,7 +49,7 @@ Watch the transition across Stage 2 carefully. Between **Km 38 (Khanh Vinh)** an
 
 ---
 
-## Option 1: 9-Seat VIP Limousine Vans (190,000 VND–280,000 VND) — Schedules & Operators
+## Option 1: 9-Seat VIP Limousine Vans (190,000 VND–280,000 VND): Schedules & Operators
 
 Solo travelers and couples almost always prefer a **9-seat or 11-seat Ford Transit / Hyundai Solati VIP Limousine** over a high-deck coach. Lower center of gravity means noticeably gentler cornering through the 35 switchbacks of Khanh Le Pass.
 
@@ -64,7 +63,7 @@ Solo travelers and couples almost always prefer a **9-seat or 11-seat Ford Trans
 
 ---
 
-## Option 2: FUTA Bus Lines (Phương Trang, 165,000–190,000 VND) — Best for Heavy Luggage & Door-to-Door Shuttles
+## Option 2: FUTA Bus Lines (Phương Trang, 165,000–190,000 VND): Best for Heavy Luggage & Door-to-Door Shuttles
 
 If you are traveling with oversized **28-inch suitcases** (which can be tight inside the rear trunk of a 9-seat limousine van), Vietnam's orange national carrier **FUTA Bus Lines (*Phương Trang*)** is the gold standard:
 - **2026 Fare & Schedule**: **165,000 to 190,000 VND ($6.60–$7.60 USD)**, departing every **60 minutes between 06:30 AM and 18:00 PM**.

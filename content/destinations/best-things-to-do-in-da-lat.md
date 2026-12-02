@@ -7,9 +7,8 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1875
+word_count: 1874
 ---
-
 # Best Things to Do in Da Lat: Highlands & Waterfalls (2026)
 
 Positioned at an altitude of 1,500 meters upon the Lang Biang plateau in southern Vietnam's Central Highlands, **Da Lat** offers a dramatic climatic and topographic contrast to the tropical coastal lowlands. Known historically as a French hill station established in the early 20th century, the city balances crisp mountain air, fragrant pine forests, and sweeping lake valleys with high-adrenaline adventure sports and a burgeoning specialty Arabica coffee industry.
@@ -101,7 +100,7 @@ Paddling early between 06:30 and 08:30 AM reveals glassy waters free of wind cho
 
 ## 4. High-Octane Canyoning and Alpine Coasters at Datanla Falls
 
-Located 5 kilometers south along the winding asphalt of Prenn Pass, **Datanla Waterfall** serves as Da Lat's primary adventure hub. Rather than walking down steep concrete pathways, visitors reach the lower tiered falls via Vietnam's longest alpine coaster track.
+Located 5 kilometers south along the winding asphalt of Prenn Pass, **Datanla Waterfall** is Da Lat's primary adventure hub. Rather than walking down steep concrete pathways, visitors reach the lower tiered falls via Vietnam's longest alpine coaster track.
 
 The motorized sleds utilize individual hand brakes, enabling riders to control their descent speed through 2,400 meters of spiral curves, forest tunnels, and sweeping pine turns. Roundtrip coaster passes cost 200,000 to 250,000 VND.
 

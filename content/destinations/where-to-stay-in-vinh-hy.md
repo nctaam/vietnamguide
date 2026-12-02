@@ -6,10 +6,9 @@ description: "Amanoi cliffside villas ($1,000+ USD) vs Vinh Hy fishing village h
 travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1551
+reading_time_minutes: 7
+word_count: 1486
 ---
-
 # Where to Stay in Vinh Hy (2026): Luxury vs Village
 
 Carved into the granite flanks of the **Nui Chua UNESCO World Biosphere Reserve** (*Vườn Quốc Gia Núi Chúa*) in Ninh Hai District, Ninh Thuan Province, **Vinh Hy Bay** stages the sharpest accommodation contrast in Vietnam. High on the granite ridge above the bay sits **Amanoi**, where cliffside pavilions and private pool villas command **28,000,000–95,000,000+ VND ($1,100–$3,800+ USD)** per night. Directly below those same cliffs, the **300m semicircular bay ring** of **Vinh Hy Fishing Village** (*Thôn Vĩnh Hy, Xã Vĩnh Hải*) rents family homestays for **300,000–500,000 VND** and boutique harbor hotels for **350,000–1,800,000 VND ($14–$72 USD)**—less than 2% of Amanoi's nightly rate while sharing the exact same turquoise bay.
@@ -61,10 +60,12 @@ Five to seven kilometers south of Vinh Hy on **DT702**, **Thai An Village** (*Th
 Travelers wanting a walk-in sandy swimming beach compare two neighboring zones along **DT702**:
 
 ### North on DT702 (12–18 km toward Cam Ranh): Bai Kinh & Binh Tien Beach
-Twelve kilometers north of Vinh Hy on **DT702** sits **Bai Kinh** (*Bãi Kinh*, **20,000 VND / $0.80 USD** entry), a turquoise swimming lagoon that serves as the **10-minute boat gateway** (**100,000 VND** round-trip private canoe or 40,000 VND wooden ferry) to lobster-farming **Binh Hung Island** (*Đảo Bình Hưng*, homestays and **An Hill** at 500,000–1,500,000 VND). Six kilometers farther north curves the quiet crescent of **Binh Tien Beach** (*Bãi biển Bình Tiên*, 18 km north of Vinh Hy).
+Twelve kilometers north of Vinh Hy on **DT702** sits **Bai Kinh** (*Bãi Kinh*, **20,000 VND / $0.80 USD** entry), a turquoise swimming lagoon that acts as the **10-minute boat gateway** (**100,000 VND** round-trip private canoe or 40,000 VND wooden ferry) to lobster-farming **Binh Hung Island** (*Đảo Bình Hưng*, homestays and **An Hill** at 500,000–1,500,000 VND). Six kilometers farther north curves the quiet crescent of **Binh Tien Beach** (*Bãi biển Bình Tiên*, 18 km north of Vinh Hy).
 
 ### South on DT702 (30 km near Phan Rang): Ninh Chu Beach Resorts
 Thirty kilometers south of Vinh Hy, **Ninh Chu Beach** (*Bãi biển Ninh Chữ*) offers a wide 10 km sandy swimming beach lined with full-service resorts (**Hoan My Resort Ninh Chu**, **Saigon Ninh Chu**, and **TTC Resort**, **1,300,000–2,800,000 VND / $52–$112 USD**). Basing at Ninh Chu provides direct beach swimming, 20-minute taxi access from **Thap Cham Railway Station** (*Ga Tháp Chàm*), and easy visits to the 13th-century **Po Klong Garai Cham Towers** (**20,000 VND** entry).
+
+Review [Where to Stay in Phan Rang (2026): Hotels & Resorts](/destinations/where-to-stay-in-phan-rang/), [Mekong Delta Travel Guide: Day Trip, Overnight or Skip?](/destinations/mekong-delta-travel-guide/), and [Phong Nha to Hue Transport: Bus, Train & DMZ Car (2026)](/plan/phong-nha-to-hue-transport/) to align departure windows and accommodation zones across connected stops.
 
 ## Frequently Asked Questions
 
@@ -76,11 +77,3 @@ From **Cam Ranh International Airport (CXR)**, drive **60 km (1 hour 15 minutes)
 
 ### When is the best month to visit Vinh Hy Bay and Hang Rai?
 With **under 700mm of annual rain** and **300+ sunny days**, Vinh Hy stays dry from **January through September**. **March to August** delivers flat, crystal-clear water for glass-bottom coral boats, while **October and November** swells create dramatic wave cascades over the fossilized coral shelf at **Hang Rai** (40,000 VND).
-
----
-
-## Related Coastal & Island Field Guides
-
-- [Where to Stay in Phan Rang (2026): Hotels & Resorts](/destinations/where-to-stay-in-phan-rang/): Where to stay in Phan Rang: Ninh Chu beach resorts vs central city hotels near Cham towers and Vinh Hy villas. 2026 room rates, areas, and local advice.
-- [Mekong Delta Travel Guide: Day Trip, Overnight or Skip?](/destinations/mekong-delta-travel-guide/): Mekong Delta travel guide: floating markets in Can Tho, Ben Tre riverboat day trips, homestays in Vinh Long, Chau Doc border routes, and transfer logistics.
-- [Phong Nha to Hue Transport: Bus, Train & DMZ Car (2026)](/plan/phong-nha-to-hue-transport/): Complete Phong Nha to Hue transport guide: compare direct tourist buses, Dong Hoi heritage trains, and scenic DMZ private cars via Vinh Moc tunnels.

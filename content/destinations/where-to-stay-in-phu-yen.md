@@ -6,10 +6,9 @@ description: "Where to stay in Phu Yen: Tuy Hoa city beach hotels vs Xuan Dai ba
 travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1548
+reading_time_minutes: 7
+word_count: 1484
 ---
-
 # Where to Stay in Phu Yen (2026): Best Areas & Resorts
 
 Stretching **90 km** along South-Central Vietnam's basalt coastline between Quy Nhon (100 km north) and Nha Trang (120 km south via the 4.1 km **Deo Ca Road Tunnel**), Phu Yen Province pairs hexagonal volcanic cliffs with empty golden coves and floating seafood lagoons. Hotel rates and live-tank seafood dinners run 35% to 50% cheaper than in Khanh Hoa or Da Nang. Dry beach weather holds from **March through August**. Daytime highs sit at 28°C to 34°C while gentle turquoise swells lap against the black lava boulders of Bai Xep and Hon Yen.
@@ -66,6 +65,8 @@ Sixty to 68 km north of Tuy Hoa (and just 35 km south of Quy Nhon), **Song Cau T
 
 Thirty to 35 km south of Tuy Hoa at the foot of **Deo Ca Pass**, granite cliffs frame **Mui Dien Lighthouse** (*Mũi Điện / Mũi Đại Lãnh*, 20,000 VND / $0.80 USD ticket) and pristine **Bai Mon Beach** (*Bãi Môn*). Hikers start climbing the 1.2 km stone stair trail at **05:00 AM** to catch mainland Vietnam's earliest sunrise at 05:15–05:30 AM before swimming in Bai Mon's freshwater-fed cove. Five kilometers farther south, **Vung Ro Bay** (*Vịnh Vũng Rô*) commemorates the historic **Ho Chi Minh Trail at Sea "No-Number Ships"** (0 VND) and hosts floating aquaculture rafts (**Bè nổi Vũng Rô**) serving live lobster (1,000,000–1,350,000 VND/kg) and cobia hotpot (250,000–350,000 VND). Because local lodging is limited to highway guesthouses (350,000–750,000 VND) or Bai Mon tent camping (80,000–150,000 VND), most visitors sleep in **Tuy Hoa** and take a 04:15 AM taxi (400,000–550,000 VND round-trip) south.
 
+Review [Phu Yen Travel Guide: Coastal Drive, Cliffs & Tips (2026)](/destinations/phu-yen-travel-guide/), [Quy Nhon to Phu Yen Coastal Drive: Route & Stops (2026)](/plan/quy-nhon-to-phu-yen-coastal-drive/), and [Where to Stay in Cam Ranh (2026): Bai Dai Beach Resorts](/destinations/where-to-stay-in-cam-ranh/) to align departure windows and accommodation zones across connected stops.
+
 ## Frequently Asked Questions
 
 ### Should I stay in Tuy Hoa City or at a Bai Xep beach resort?
@@ -76,11 +77,3 @@ It sits closer to Quy Nhon. Downtown Quy Nhon is 35 km north, **Dieu Tri Station
 
 ### How many days do I need for Phu Yen's North and South loops?
 Three days and two nights cover both halves cleanly. Spend Day 1 on the Northern Loop (**Bai Xep**, **O Loan Lagoon** blood cockles, **Mang Lang Church**, and **Ganh Da Dia**), and Day 2 on a 04:15 AM sunrise trip to **Mui Dien Lighthouse**, **Bai Mon**, and **Vung Ro Bay** floating rafts.
-
----
-
-## Related Coastal & Island Field Guides
-
-- [Phu Yen Travel Guide: Coastal Drive, Cliffs & Tips (2026)](/destinations/phu-yen-travel-guide/): Complete Phu Yen travel guide: explore Ganh Da Dia basalt cliffs, Mui Dien lighthouse, Bai Xep beach, O Loan lagoon seafood, routes, and coastal drives.
-- [Quy Nhon to Phu Yen Coastal Drive: Route & Stops (2026)](/plan/quy-nhon-to-phu-yen-coastal-drive/): Complete Quy Nhon to Phu Yen coastal drive guide: 100 km scenic route via QL1D, Ganh Da Dia basalt rocks, Ky Co beach, car rental rates, and stops.
-- [Where to Stay in Cam Ranh (2026): Bai Dai Beach Resorts](/destinations/where-to-stay-in-cam-ranh/): Bai Dai beachfront resorts 10 minutes from CXR Airport vs central Cam Ranh hotels and transit guesthouses. 2026 rates, transfers, and beach access.

@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 14
 word_count: 2891
 ---
-
 October brings sharp meteorological contrast across the 1,650 km length of Vietnam. Northern provinces welcome crisp autumn conditions with dropping humidity, whereas Central Vietnam faces peak annual rainfall, severe urban inundation, and tropical storm disruptions along the coast. Meanwhile, Southern Vietnam transitions out of southwest monsoon moisture, with Mekong waterways reaching peak seasonal depth and southern islands recording calmer seas.
 
 Understanding regional boundaries dictates whether an autumn itinerary succeeds. Route planning during [Vietnam's seasonal transitions](/plan/best-time-to-visit-vietnam/) requires strict geographic segmentation rather than continuous overland transit. Compare conditions against [Vietnam in September](/plan/vietnam-in-september/) and [Vietnam in November](/plan/vietnam-in-november/) when your travel dates straddle month-end boundaries.

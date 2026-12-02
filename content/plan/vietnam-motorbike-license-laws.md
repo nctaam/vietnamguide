@@ -7,9 +7,8 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1643
+word_count: 1591
 ---
-
 # Vietnam Motorbike License Laws (2026): IDP & Legal Rules
 
 Renting a scooter in Vietnam is effortless. Riding one legally is not. Across Hanoi, Ha Giang, Da Nang, and Phu Quoc, guesthouses and beachfront shops will gladly hand you the keys to a `110cc` **Honda Wave** or `125cc` **Honda AirBlade** for **150,000 VND per day** (`$6.00 USD`) in exchange for a passport photocopy and zero questions about your driving credentials. That casual rental counter transaction creates a dangerous legal illusion.
@@ -46,7 +45,7 @@ Vietnam acceded to the **1968 Vienna Convention on Road Traffic** on August 20, 
 | Traveler Nationality / Issuing Country | IDP Treaty Issued at Home | Legal for 110cc–150cc+ Bikes in Vietnam? | 2026 Actionable Protocol for Tourists |
 | :--- | :--- | :--- | :--- |
 | **France, Germany, Italy, Switzerland, Austria, Poland, Czechia, Sweden, Norway, Finland, Denmark, Belgium** | **1968 Vienna Convention** | **Yes** (if holding a valid home **Category A1/A** motorcycle license) | Obtain your official **1968 IDP** (`€10–€25` / `$11–$27 USD`) before departure and carry your physical national plastic card. |
-| **United Kingdom** (`PayPoint / Post Office`) | Issues **both 1949 and 1968** IDPs | **Yes — ONLY with the 1968 version** + full UK motorcycle entitlement (`Category A1/A2/A`) | Request the **1968 Vienna IDP** (`£5.50` / `$7.00 USD`) at a participating UK PayPoint store. A UK CBT certificate alone is **invalid** abroad. |
+| **United Kingdom** (`PayPoint / Post Office`) | Issues **both 1949 and 1968** IDPs | **Yes: ONLY with the 1968 version** + full UK motorcycle entitlement (`Category A1/A2/A`) | Request the **1968 Vienna IDP** (`£5.50` / `$7.00 USD`) at a participating UK PayPoint store. A UK CBT certificate alone is **invalid** abroad. |
 | **South Korea, Thailand, Philippines** | **1968 Vienna Convention** (or ASEAN Mutual Recognition) | **Yes** (with full domestic motorcycle license) | Carry both your physical home motorcycle card and your **1968 IDP** (or official ASEAN English-translated license). |
 | **United States (`AAA`), Canada (`CAA`), Australia (`AAA / NRMA / RACV`), New Zealand (`AA`), Ireland, Japan, Singapore** | **1949 Geneva Convention ONLY** | **NO** (1949 IDP is **invalid** at all Vietnamese police checkpoints) | Do **not** self-ride `110cc+` bikes. Rent a **49cc petrol scooter**, a **VinFast Evo200 Lite (`< 50 km/h`)**, or hire an **Easy Rider** (`1,200,000–1,600,000 VND/day`). |
 | **China (`PRC`)** | Non-signatory to both 1949 and 1968 Conventions | **NO** on a tourist visa | Use sub-`50cc` electric/petrol scooters, GrabBike, or chartered cars (`1,100,000–1,600,000 VND/day`). |
@@ -69,7 +68,7 @@ On January 1, 2025, **Decree 168/2024/ND-CP** replaced the old Decree 100/2019/N
 | **No Valid License / Unrecognized 1949 IDP (`50cc–125cc` / Category A1)** | **`2,000,000–4,000,000 VND`** | **`$80–$160 USD`** | **7-day vehicle impoundment** (`Tạm giữ phương tiện`) |
 | **No Valid License / Unrecognized 1949 IDP (`Over 125cc` / Category A)** | **`6,000,000–8,000,000 VND`** | **`$240–$315 USD`** | **7-day vehicle impoundment**; applies to `150cc` Honda XR150L / Winner X |
 | **Rental Shop / Owner Handing Bike to Unlicensed Rider** | **`4,000,000–6,000,000 VND`** (individual) / **`8M–12M VND`** (company) | **`$160–$240 USD`** (`$315–$470` company) | Rental shops increasingly pass this fine directly onto the renter's deposit |
-| **Blood Alcohol Concentration (`> 0.00% BAC` — Tier 1: `<= 0.25 mg/L` breath)** | **`2,000,000–3,000,000 VND`** | **`$80–$120 USD`** | **Zero-tolerance (`Nồng độ cồn = 0`)**; **7-day bike seizure** |
+| **Blood Alcohol Concentration (`> 0.00% BAC`, Tier 1: `<= 0.25 mg/L` breath)** | **`2,000,000–3,000,000 VND`** | **`$80–$120 USD`** | **Zero-tolerance (`Nồng độ cồn = 0`)**; **7-day bike seizure** |
 | **Blood Alcohol Concentration (Tier 2 & 3 or Refusing Breathalyzer)** | **`6,000,000–10,000,000 VND`** | **`$240–$400 USD`** | Immediate **7-day bike seizure** and license confiscation |
 | **Running a Red or Yellow Traffic Light (`Vượt đèn đỏ`)** | **`4,000,000–6,000,000 VND`** | **`$160–$240 USD`** | Up from `800k–1M VND` in 2024; heavily monitored by AI traffic cameras |
 | **Using a Handheld Phone or Headphones While Riding** | **`800,000–1,000,000 VND`** | **`$32–$40 USD`** | Mount your phone on a handlebar bracket for offline GPS navigation |
@@ -91,7 +90,7 @@ Expect daily **CSGT** checkpoints at four major tourist corridors in 2026:
 
 ## 4. The $50,000+ USD Travel Insurance Exclusion & 3 Legal Alternatives
 
-A **2,000,000 to 4,000,000 VND** (`$80 to $160 USD`) traffic ticket is minor compared to the medical insurance trap. Every international travel insurance policy—including **SafetyWing**, **World Nomads**, **Allianz**, **AXA**, and **Cover-More**—contains a mandatory **"Motorbike & Scooter Licensing Clause."**
+A **2,000,000 to 4,000,000 VND** (`$80 to $160 USD`) traffic ticket is minor compared to the medical insurance trap. Every international travel insurance policy (including **SafetyWing**, **World Nomads**, **Allianz**, **AXA**, and **Cover-More**) contains a mandatory **"Motorbike & Scooter Licensing Clause."**
 
 Read the fine print carefully. Coverage for motorbike accidents applies **only** if you hold both a valid motorcycle license in your home country for that specific engine displacement **and** a locally legal permit in the host country (**1968 IDP** in Vietnam). If an American, Australian, Canadian, or unlicensed European rider slides out on wet limestone pavement and suffers a compound fracture or head injury, the insurer requests your **Category A/A1 license and 1968 IDP** before approving hospital guarantees. Without both documents, the claim is denied. Surgical fixation at **FV Hospital in Ho Chi Minh City** or **Vinmec International Hospital in Hanoi** runs **`$12,000 to $35,000 USD`**, while an ICU air-ambulance jet evacuation to Bangkok or Singapore costs **`$50,000 to $120,000 USD`**.
 
@@ -99,7 +98,7 @@ Read the fine print carefully. Coverage for motorbike accidents applies **only**
 
 Holders of a **1949 IDP** (`US, AU, CA, NZ, IE, JP, SG`) or a car-only license have three 100% legal options that preserve medical insurance coverage:
 
-1. **Rent a Sub-50cc Petrol Scooter (`49cc`) or `< 4 kW` Electric Scooter**: Two-wheelers under `50cc`—such as the **49cc Honda Cub**, **SYM Elite 50**, or **VinFast Evo200 Lite** e-scooter (`< 50 km/h`, **150 km** range)—require **no driver's license** for riders aged `>= 16`. Rentals cost **120,000 to 180,000 VND/day** (`$4.75 to $7.10 USD/day`) in **Hoi An**, **Da Nang**, **Ninh Binh**, and **Phu Quoc**. Flat coastal roads and rice-paddy lanes suit them best, whereas steep Ha Giang mountain passes require larger engines.
+1. **Rent a Sub-50cc Petrol Scooter (`49cc`) or `< 4 kW` Electric Scooter**: Two-wheelers under `50cc` (such as the **49cc Honda Cub**, **SYM Elite 50**, or **VinFast Evo200 Lite** e-scooter (`< 50 km/h`, **150 km** range)) require **no driver's license** for riders aged `>= 16`. Rentals cost **120,000 to 180,000 VND/day** (`$4.75 to $7.10 USD/day`) in **Hoi An**, **Da Nang**, **Ninh Binh**, and **Phu Quoc**. Flat coastal roads and rice-paddy lanes suit them best, whereas steep Ha Giang mountain passes require larger engines.
 2. **Ride Pillion with a Licensed Local Easy Rider (`Ha Giang Loop & Hai Van Pass`)**: Hiring an **Easy Rider** costs **1,200,000 to 1,600,000 VND/day** (`$48 to $64 USD/day`) on the **Ha Giang Loop** or **Hai Van Pass**. Your local driver holds a valid Vietnamese **Category A1/A** license. Your medical insurance stays 100% valid as a helmeted passenger (`người ngồi sau`).
 3. **Combine GrabBike / Xanh SM Bike with Chartered Private Cars**: Short city hops on **GrabBike** or **Xanh SM Bike** cost **15,000 to 45,000 VND** (`$0.60 to $1.80 USD` for **2 to 6 km**). Chartering a **4-seat car with a private driver** for **80 to 150 km** countryside routes runs **1,100,000 to 1,600,000 VND/day** (`$43 to $64 USD/day`).
 
@@ -116,6 +115,8 @@ Even fully legal riders carrying a **1968 Vienna IDP** and a home **Category A**
 
 ---
 
+Use [Vietnam Scooter Rental Checklist (2026): Bike Checks](/plan/vietnam-scooter-rental-checklist/), [Vietnam Travel Insurance & Health Guide: What to Cover](/plan/health-travel-insurance-vietnam/), and [Vietnam in August: Monsoon Surf, Rice Green & Heat](/plan/vietnam-in-august/) alongside these rates to verify onward transport and base options.
+
 ## Frequently Asked Questions
 
 ### Can I legally ride a 110cc or 125cc scooter in Vietnam with a US (AAA), Australian, or Canadian (CAA) International Driving Permit?
@@ -126,11 +127,3 @@ No license is required. Under Vietnam's **2024 Law on Road Traffic Order and Saf
 
 ### How can long-term expats or digital nomads obtain a legal Vietnamese motorbike license?
 Holders of a **Temporary Residence Card (`TRC`)** or visa valid for **at least 3 months (`90 days`)** have two legal paths. If you already hold a national motorcycle license from home, you can convert it directly into a Vietnamese **Category A1 or A** PET card at the **Department of Transport (`Sở GTVT`) or Traffic Police** for **135,000 VND** (`$5.30 USD`) with no riding test. If you only hold a foreign car license (`Category B`), you skip the written theory exam and only take the **15-minute figure-eight practical riding test (`Vòng số 8`)** at a local test center (`~1,200,000–1,800,000 VND` total).
-
----
-
-## Related Vietnam Planning & Route Field Guides
-
-- [Vietnam Scooter Rental Checklist (2026): Bike Checks](/plan/vietnam-scooter-rental-checklist/): Vietnam scooter rental checklist: brake testing, tire checks, blue card papers, helmet safety, damage video recording, and deposit rules for 2026 travel.
-- [Vietnam Travel Insurance & Health Guide: What to Cover](/plan/health-travel-insurance-vietnam/): Vietnam travel insurance and health guide: international hospital networks in Hanoi and HCMC, motorbike injury coverage rules, vaccines, and pharmacies.
-- [Vietnam in August: Monsoon Surf, Rice Green & Heat](/plan/vietnam-in-august/): Plan Vietnam in August by region: central coast dry sunshine, northern mountain rice terraces, afternoon monsoon rain windows, and 2026 rail transport.

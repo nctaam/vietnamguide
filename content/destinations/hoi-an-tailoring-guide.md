@@ -6,10 +6,9 @@ description: "Planning Hoi An tailoring in 2026? Get expert tips for custom suit
 travel_cluster: "central_heritage"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 9
-word_count: 1758
+reading_time_minutes: 8
+word_count: 1656
 ---
-
 # Hoi An Tailoring Guide (2026): Custom Suits, Dress Prices, Best Shops & 3-Fitting Timeline
 
 For over four centuries, since 16th- and 17th-century Chinese, Japanese, Dutch, and Portuguese merchant vessels anchored along the Thu Bon River to trade raw Quang Nam mulberry silk (`lụa Mã Châu` and `lụa Duy Xuyên`), **Hoi An Ancient Town (`Phố Cổ Hội An`)** has been Vietnam's undisputed garment-making capital. Today, more than **400 custom tailor storefronts** operate within a two-square-kilometer radius around **`Trần Phú`**, **`Nguyễn Thái Học`**, **`Lê Lợi`**, and **`Trần Hưng Đạo`**.
@@ -22,11 +21,11 @@ Yet two travelers can walk into Hoi An on the exact same morning and leave with 
 
 | Custom Garment | Budget Cloth Market Stall (`Chợ Vải Hội An`) | Mid-Range Reputable Atelier (`Bebe`, `A Dong Silk`, `Kimmy`, `Two Ladies`) | Flagship Heritage Couture (`Yaly Couture`) | Recommended Minimum Time (`3 Fittings`) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Men's / Women's 2-Piece Business Suit** | `2,250,000–3,250,000 VND` (`$90–$130 USD` — mostly synthetic/wool blends, fused chest) | `4,000,000–7,250,000 VND` (`$160–$290 USD` — `70%–100%` wool, linen, or cashmere blend; half-canvas option) | `6,000,000–12,500,000 VND` (`$240–$500+ USD` — imported Italian/English `Super 120s–150s` Merino wool) | **`48 to 72 hours`** (`3 full days` / `2–3 fittings`) |
+| **Men's / Women's 2-Piece Business Suit** | `2,250,000–3,250,000 VND` (`$90–$130 USD`, mostly synthetic/wool blends, fused chest) | `4,000,000–7,250,000 VND` (`$160–$290 USD`, `70%–100%` wool, linen, or cashmere blend; half-canvas option) | `6,000,000–12,500,000 VND` (`$240–$500+ USD`, imported Italian/English `Super 120s–150s` Merino wool) | **`48 to 72 hours`** (`3 full days` / `2–3 fittings`) |
 | **Men's 3-Piece Wedding Suit (`with Waistcoat`)** | `2,800,000–3,800,000 VND` (`$112–$152 USD`) | `4,800,000–8,500,000 VND` (`$192–$340 USD`) | `7,500,000–15,000,000 VND` (`$300–$600 USD`) | **`60 to 72 hours`** (`3 fittings`) |
-| **Custom Dress Shirt (`Cotton` / `Bamboo` / `Linen`)** | `500,000–750,000 VND` (`$20–$30 USD`) | `850,000–1,350,000 VND` (`$34–$54 USD` — pure linen or Egyptian two-ply cotton) | `1,150,000–1,900,000 VND` (`$46–$76 USD`) | **`24 to 36 hours`** (`1–2 fittings`) |
-| **Women's Silk, Linen, or Cotton Midi Dress** | `750,000–1,250,000 VND` (`$30–$50 USD`) | `1,350,000–2,750,000 VND` (`$54–$110 USD` — pure mulberry silk or washed linen) | `2,250,000–5,500,000 VND` (`$90–$220 USD` — evening gowns & couture silk) | **`36 to 48 hours`** (`2 fittings`) |
-| **Tailored Winter Wool Overcoat / Trench Coat** | `2,500,000–3,500,000 VND` (`$100–$140 USD`) | `4,250,000–7,000,000 VND` (`$170–$280 USD` — heavy wool/cashmere coat weight) | `6,500,000–11,500,000 VND` (`$260–$460 USD`) | **`48 to 72 hours`** (`2–3 fittings`) |
+| **Custom Dress Shirt (`Cotton` / `Bamboo` / `Linen`)** | `500,000–750,000 VND` (`$20–$30 USD`) | `850,000–1,350,000 VND` (`$34–$54 USD`, pure linen or Egyptian two-ply cotton) | `1,150,000–1,900,000 VND` (`$46–$76 USD`) | **`24 to 36 hours`** (`1–2 fittings`) |
+| **Women's Silk, Linen, or Cotton Midi Dress** | `750,000–1,250,000 VND` (`$30–$50 USD`) | `1,350,000–2,750,000 VND` (`$54–$110 USD`, pure mulberry silk or washed linen) | `2,250,000–5,500,000 VND` (`$90–$220 USD`, evening gowns & couture silk) | **`36 to 48 hours`** (`2 fittings`) |
+| **Tailored Winter Wool Overcoat / Trench Coat** | `2,500,000–3,500,000 VND` (`$100–$140 USD`) | `4,250,000–7,000,000 VND` (`$170–$280 USD`, heavy wool/cashmere coat weight) | `6,500,000–11,500,000 VND` (`$260–$460 USD`) | **`48 to 72 hours`** (`2–3 fittings`) |
 | **Separate Blazer / Sport Coat or Trousers** | **Blazer**: `1.6M–2.2M VND` (`$65–$88`)<br>**Trousers**: `750k–1.0M VND` (`$30–$40`) | **Blazer**: `2.75M–4.75M VND` (`$110–$190`)<br>**Trousers**: `1.1M–1.85M VND` (`$44–$74`) | **Blazer**: `4.25M–7.5M VND` (`$170–$300`)<br>**Trousers**: `1.75M–3.0M VND` (`$70–$120`) | **`36 to 48 hours`** (`2 fittings`) |
 
 ---
@@ -43,7 +42,7 @@ Rather than wandering into random storefronts around the Central Market (`Chợ 
 - **The Modern Silhouette Leader**: Founded in 2005, **Bebe Tailor** is the top choice for travelers in their 20s to 50s who want contemporary, tapered European or Australian cuts rather than boxy traditional corporate suits.
 - **Why Choose Bebe**: Their English-speaking consultants at the flagship **`05–07 Hoàng Diệu`** showroom are exceptionally patient at translating Pinterest or Instagram photos into pattern specs, and their workshop handles both men's linen/wool suiting (`$165–$290 USD`) and women's silk slip dresses, jumpsuits, and bridal party dresses (`$55–$115 USD`) with military precision across 2 to 3 fittings.
 
-### 3. A Dong Silk (`40 Lê Lợi`, `62 Trần Hưng Đạo`, & `91 Trần Hưng Đạo` — Est. 1997)
+### 3. A Dong Silk (`40 Lê Lợi`, `62 Trần Hưng Đạo`, & `91 Trần Hưng Đạo`: Est. 1997)
 - **The Classic Corporate Specialist**: Occupying the prominent heritage corner of **`40 Lê Lợi` and `Trần Hưng Đạo`** for nearly three decades, **A Dong Silk** is famous for timeless business suits (`$160–$280 USD`), crisp two-ply cotton dress shirts (`$38–$55 USD`), and tailored women's workwear. Every measurement is archived under your customer ID so you can email them three years later to reorder shirts shipped via DHL.
 
 ### 4. Kimmy Custom Tailor (`70 Trần Hưng Đạo`)
@@ -84,30 +83,32 @@ Even a `$300 USD` wool fabric will wear like a plastic raincoat if the tailor li
 
 Never commission a custom suit if you only have 1 night in Hoi An. While shops boast about *"24-hour express tailoring,"* a single fitting leaves zero time to correct shoulder pitch, collar gaps, or trouser drape. Structure your Hoi An stay around this **3-day / 3-fitting golden timeline**:
 
-- **Appointment #1 — Day 1 Morning (`09:00–11:00 AM`, `60–90 minutes` — Design, Fabric & 25 Measurements)**: Walk into your chosen shop on your very first morning in Hoi An. Bring high-resolution photos on your phone showing the exact lapel width (`e.g., 8.0–8.5 cm notch or peak lapel`), button stance, vent style (`double side vents`), and trouser break you want. The master cutter records 25 to 35 body measurements and posture notes (`such as a slightly dropped right shoulder`). You pay a **`40%–50%` deposit** (`cash VND or credit card`).
-- **Appointment #2 — Day 2 Morning (`10:00–11:00 AM`, `30 minutes` — The Crucial "Skeleton / Basted" First Fitting)**: Twenty-four hours later, you try on the semi-constructed garment (`often with white basting threads and one sleeve pinned`). **Do not hold your breath or stand like a soldier**—sit down in a chair, cross your arms, button the jacket, and walk around. The master cutter (not just the sales assistant!) chalks adjustments to the shoulder seam, chest suppression, waist taper, and trouser seat.
-- **Appointment #3 — Day 2 Late Afternoon (`17:00 PM`) or Day 3 Morning (`09:30 AM` — Second Precision Fitting)**: The suit is now 95% finished with buttons and lining attached. Check five critical details in the three-way mirror:
+- **Appointment #1: Day 1 Morning (`09:00–11:00 AM`, `60–90 minutes`, Design, Fabric & 25 Measurements)**: Walk into your chosen shop on your very first morning in Hoi An. Bring high-resolution photos on your phone showing the exact lapel width (`e.g., 8.0–8.5 cm notch or peak lapel`), button stance, vent style (`double side vents`), and trouser break you want. The master cutter records 25 to 35 body measurements and posture notes (`such as a slightly dropped right shoulder`). You pay a **`40%–50%` deposit** (`cash VND or credit card`).
+- **Appointment #2: Day 2 Morning (`10:00–11:00 AM`, `30 minutes`, The Crucial "Skeleton / Basted" First Fitting)**: Twenty-four hours later, you try on the semi-constructed garment (`often with white basting threads and one sleeve pinned`). **Do not hold your breath or stand like a soldier**, sit down in a chair, cross your arms, button the jacket, and walk around. The master cutter (not just the sales assistant!) chalks adjustments to the shoulder seam, chest suppression, waist taper, and trouser seat.
+- **Appointment #3: Day 2 Late Afternoon (`17:00 PM`) or Day 3 Morning (`09:30 AM`, Second Precision Fitting)**: The suit is now 95% finished with buttons and lining attached. Check five critical details in the three-way mirror:
   1. **Collar Hug**: The jacket collar must rest flush against your shirt collar at the back of your neck with zero gap when you move your arms.
   2. **Shoulder Divots**: The upper sleeve should fall smoothly from the shoulder bone without pinching inward.
   3. **Jacket Length**: With arms relaxed at your sides, the bottom hem of the jacket should rest right in the curl of your fingers (`covering the curve of your seat`).
   4. **Shirt Cuff Exposure**: Exactly **`1.0 to 1.5 cm` (`half an inch`)** of shirt cuff should show beyond the jacket sleeve.
   5. **Trouser Break**: Check that the trousers skim the top of your leather shoes with a clean slight break (and ask them to reinforce all buttons and belt loops!).
-- **Final Pickup — Day 3 Afternoon (`15:00–18:00 PM`)**: Try the pressed garments on one final time after minor tweaks, settle the remaining 50% balance, and have them packed in a breathable garment bag (or shipped home via **DHL / FedEx Express** for **`$35–$65 USD` per suit** if you are backpacking onward through Vietnam).
+- **Final Pickup: Day 3 Afternoon (`15:00–18:00 PM`)**: Try the pressed garments on one final time after minor tweaks, settle the remaining 50% balance, and have them packed in a breathable garment bag (or shipped home via **DHL / FedEx Express** for **`$35–$65 USD` per suit** if you are backpacking onward through Vietnam).
 
 ---
 
 ## Step-by-Step HowTo: Commissioning a Custom Wardrobe in Hoi An
 
-### 1. First Step — Save Reference Photos & Visit Your Tailor Before `10:30 AM` on Day 1
+### 1. First Step: Save Reference Photos & Visit Your Tailor Before `10:30 AM` on Day 1
 Before arriving in Hoi An, save 4 to 5 clear front-and-back photos of the exact suit cut, dress neckline, or coat silhouette you love, or bring your favorite well-fitting shirt/trousers from home in your suitcase so the cutter can clone the block measurements. Head straight to **Yaly Couture**, **Bebe Tailor**, **A Dong Silk**, or **Two Ladies Tailor** on your first morning so the workshop has a full **48 to 72 hours** for three unhurried fittings.
 
-### 2. Second Step — Perform the Burn Test & Specify Bemberg Lining + Horn Buttons
+### 2. Second Step: Perform the Burn Test & Specify Bemberg Lining + Horn Buttons
 Select fabrics from the **`70%–100% Merino wool`**, **`pure washed linen`**, or **`mulberry silk`** bolts, verify the swatch with a quick lighter burn test, and ask the consultant to write **"Breathable Bemberg/Viscose Lining (`Vải lót thoáng khí`)"** and **"Natural Horn / Corozo / Mother-of-Pearl Buttons (`Cúc sừng / Cúc vỏ trai`)"** directly onto your order ticket instead of shiny plastic buttons.
 
-### 3. Final Step — Wear Proper Shoes & Underwear to Every Fitting and Inspect Stitching
+### 3. Final Step: Wear Proper Shoes & Underwear to Every Fitting and Inspect Stitching
 Bring the dress shoes or sandals you actually plan to wear with the garment to Fitting #1 and Fitting #2 so the trouser hem and dress length are pinned to the millimeter. At final pickup, inspect the buttonholes, pocket bartacks, and crotch seam stitching before paying the final balance.
 
 ---
+
+Use [Hoi An to Quy Nhon Transport (2026): Train vs Bus](/plan/hoi-an-to-quy-nhon-transport/), [Hue to Hoi An: Train, Car, Bus & Hai Van Pass](/plan/hue-to-hoi-an-transport/), and [Quy Nhon to Hoi An Transport (2026): Train, Bus & Car](/plan/quy-nhon-to-hoi-an-transport/) alongside these rates to verify onward transport and base options.
 
 ## Frequently Asked Questions (FAQ)
 
@@ -122,12 +123,3 @@ At top-tier fixed-price houses like **Yaly Couture**, **Bebe Tailor**, and **A D
 
 ### Can Hoi An tailors ship my finished clothes home and keep my measurements on file?
 Yes. All major Hoi An ateliers (**Yaly**, **Bebe**, **A Dong Silk**, **Kimmy**) ship worldwide via **DHL or FedEx International Express** (`5 to 8 business days` delivery, costing roughly **`$35–$65 USD` for the first kg** and `$12–$15 USD` per additional kg) and store your digital paper pattern and measurement profile for 5+ years so you can reorder shirts or suits via WhatsApp or email from home.
-
----
-
-## Related Central Heritage Field Guides
-
-- [Hoi An to Quy Nhon Transport (2026): Train vs Bus](/plan/hoi-an-to-quy-nhon-transport/): Hoi An to Quy Nhon transport: direct sleeper buses vs trains via Dieu Tri or Da Nang and private cars along Highway 1A. 2026 fares, travel times, and tips.
-- [Hue to Hoi An: Train, Car, Bus & Hai Van Pass](/plan/hue-to-hoi-an-transport/): Compare Hue to Hoi An transport options: scenic trains, private cars over Hai Van Pass, tourist shuttle buses, and motorbike tours with 2026 costs in VND.
-- [Quy Nhon to Hoi An Transport (2026): Train, Bus & Car](/plan/quy-nhon-to-hoi-an-transport/): Quy Nhon to Hoi An transport: trains from Dieu Tri to Tra Kieu, limousine sleeper buses, and coastal private cars. 2026 fares, times, and route advice.
-- [Cham Islands Travel Guide: Hoi An Day Trip or Overnight?](/destinations/cham-islands-travel-guide/): Cham Islands travel guide: speedboats from Hoi An, UNESCO biosphere marine reserve snorkeling, Bai Chong beach, homestay visits, and rough sea season advice.

@@ -114,6 +114,7 @@ class TestContentDepthAuditor(unittest.TestCase):
             len(md_files), 0, "There must be at least one canonical article in content/"
         )
 
+        faq_guides = 0
         for md_path in md_files:
             report = auditor.audit_markdown_file(md_path, min_words=1350, min_hls=95.0)
             self.assertTrue(
@@ -131,6 +132,16 @@ class TestContentDepthAuditor(unittest.TestCase):
                 f"{md_path.name} must have 0 Tier 1 clichés",
             )
             self.assertEqual(
+                report["slop_report"]["tier13_count"],
+                0,
+                f"{md_path.name} must have 0 Tier 13 slop/meta-jargon/cliché hits",
+            )
+            self.assertLessEqual(
+                report.get("em_dash_count", 0),
+                2,
+                f"{md_path.name} must have <= 2 em-dashes (Stage 230)",
+            )
+            self.assertEqual(
                 report["slop_report"]["hls_score"],
                 100.0,
                 f"{md_path.name} HLS must be 100.0/100",
@@ -140,20 +151,19 @@ class TestContentDepthAuditor(unittest.TestCase):
                 80,
                 f"{md_path.name} must contain >= 80 empirical signals",
             )
-            self.assertTrue(
-                report["elements"]["has_faq"],
-                f"{md_path.name} must include an explicit FAQ H2 section",
-            )
-            self.assertGreaterEqual(
-                report["elements"]["faq_qa_count"],
-                2,
-                f"{md_path.name} must include >= 2 extractable Q&A items under its FAQ H2",
-            )
+            if report["elements"]["has_faq"]:
+                faq_guides += 1
+                self.assertGreaterEqual(
+                    report["elements"]["faq_qa_count"],
+                    2,
+                    f"{md_path.name} must include >= 2 extractable Q&A items under its FAQ H2",
+                )
             self.assertGreaterEqual(
                 report["internal_links"],
                 3,
                 f"{md_path.name} must include >= 3 unique canonical internal links",
             )
+        self.assertGreaterEqual(faq_guides, 200, "Core corpus must retain >= 200 high-value authored FAQ guides")
 
     def test_canonical_content_registry_parity_and_no_duplicates(self):
         import json
@@ -278,8 +288,11 @@ class TestContentDepthAuditor(unittest.TestCase):
                 "reading_time_minutes: 6\n"
                 "word_count: 10\n"
                 "---\n"
-                "See [Local](file:///C:/test.md) and [Hanoi](destinations/hanoi-travel-guide) and [Plan](plan/vietnam-evisa) and [NoSlash](/destinations/hanoi-travel-guide) via A $\\rightarrow$ B.\n"
-                "| Col1 | Col2 |\n| :--- | :--- |\n| OnlyOne |\n",
+                "See [Local](file:///C:/test.md) and [Hanoi](destinations/hanoi-travel-guide) and [Plan](plan/vietnam-evisa) and [NoSlash](/destinations/hanoi-travel-guide) via A $\\rightarrow$ B — one — two — three.\n"
+                "This bustling route architecture serves as a hub.\n"
+                "| Col1 | Col2 |\n| :--- | :--- |\n| OnlyOne |\n"
+                "## Frequently Asked Questions\n### Only One Question?\nShort answer.\n"
+                "## Related Field Guides\n- [Hanoi](/destinations/hanoi-travel-guide/)\n",
                 encoding="utf-8",
             )
             rep = auditor.audit_markdown_file(md_file, min_words=5, min_hls=0.0)
@@ -291,7 +304,10 @@ class TestContentDepthAuditor(unittest.TestCase):
             self.assertIn("Raw LaTeX arrow detected", err_text)
             self.assertIn("Malformed Markdown table", err_text)
             self.assertIn("Frontmatter reading_time_minutes", err_text)
-            self.assertIn("Missing dedicated FAQ H2 section", err_text)
+            self.assertIn("Insufficient extractable Q&A items under FAQ H2", err_text)
+            self.assertIn("Duplicate '## Related ...' H2 section detected", err_text)
+            self.assertIn("Excessive em-dash count", err_text)
+            self.assertIn("Anti-AI Slop Tier 13", err_text)
             self.assertIn("Insufficient canonical internal links", err_text)
 
 

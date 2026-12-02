@@ -9,10 +9,9 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1539
 ---
-
 Dong Hoi functions as the coastal rail and air gateway to Quang Binh province, positioned 45 km south of the world-famous cave networks in [Phong Nha-Ke Bang](/destinations/phong-nha-travel-guide/). Most international travelers treat Dong Hoi as an arrival junction before boarding an organized bus up the Son River valley. Choosing to base yourself in Dong Hoi instead offers distinct advantages: authentic coastal seafood dining, wide sandy beaches, and quiet seaside promenades absent from mountain settlements. 
 
-Understanding the urban geography prevents logistical mistakes. Dong Hoi is split down the center by the Nhat Le River. The western bank holds the bustling administrative center, the historic Quang Binh Gate, and the railway station. Across the river lies the sandbar peninsula of Bao Ninh, bordered by the South China Sea. Deciding where to sleep depends on whether you prioritize early cave tour departures, beach leisure, or quick connections via [Dong Hoi to Phong Nha transport](/plan/dong-hoi-to-phong-nha-transport/) and [Dong Hoi to Hue transport](/plan/dong-hoi-to-hue-transport/).
+Understanding the urban geography prevents logistical mistakes. Dong Hoi is split down the center by the Nhat Le River. The western bank holds the main administrative center, the historic Quang Binh Gate, and the railway station. Across the river lies the sandbar peninsula of Bao Ninh, bordered by the South China Sea. Deciding where to sleep depends on whether you prioritize early cave tour departures, beach leisure, or quick connections via [Dong Hoi to Phong Nha transport](/plan/dong-hoi-to-phong-nha-transport/) and [Dong Hoi to Hue transport](/plan/dong-hoi-to-hue-transport/).
 
 ## Dong Hoi Neighborhood Breakdown
 
@@ -63,7 +62,7 @@ These properties lie 15 km to 35 km northwest of Dong Hoi, closer to the limesto
 | **City Center & Station** | Late train arrivals, budget dining | 250,000 – 850,000 VND | $ 10 – $ 34 | 2.5 km – 4 km | 500 m – 2 km (5 mins drive) |
 | **Outskirts & QL1A Corridor** | Rural serenity, early cave access | 800,000 – 2,800,000 VND | $ 32 – $ 112 | 15 km – 35 km | 20 km – 35 km (30 mins drive) |
 
-> **Field Note:** Expedition outfits like Oxalis Adventure and Jungle Boss operate early morning shuttle pickups for multi-day cave treks in Phong Nha. If you book tours into Tu Lan, Son Doong, or Hang En, driver pickups from Dong Hoi beachfront hotels occur sharply between 06:00 and 06:45. Booking a hotel on Bao Ninh Peninsula requires notifying your operator 24 hours in advance to confirm your bridge crossing route.
+> **Pickup logistics:** Expedition outfits like Oxalis Adventure and Jungle Boss operate early morning shuttle pickups for multi-day cave treks in Phong Nha. If you book tours into Tu Lan, Son Doong, or Hang En, driver pickups from Dong Hoi beachfront hotels occur sharply between 06:00 and 06:45. Booking a hotel on Bao Ninh Peninsula requires notifying your operator 24 hours in advance to confirm your bridge crossing route.
 
 ## Transit Connections & Neighborhood Logistics
 

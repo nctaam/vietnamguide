@@ -7,9 +7,8 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1689
+word_count: 1626
 ---
-
 # Ha Giang to Dong Van Transport (2026): Bus vs Motorbike
 
 Crossing from Ha Giang City to the Dong Van Karst Plateau requires climbing 135 km to 148 km of steep limestone switchbacks along National Highway QL4C. No railway or airport serves this border frontier. The road gains over 1,385 m of vertical elevation before dropping into the stone valley of Dong Van at 1,025 m. Every traveler must choose between five road modes: local 29-seat County minibuses, 9-seat VIP limousine vans, self-drive manual or semi-automatic motorbikes, Easy Rider pillion chauffeurs, or 7-seat SUV charters.
@@ -22,7 +21,7 @@ National Highway QL4C, known locally as the Happiness Road (Đường Hạnh Ph�
 
 During the first 18 km out of Ha Giang City, the road follows gentle valley contours past Thon Tha. At Km 19, the gradient tilts upward at 10% for the 12 km climb over Bac Sum Pass (Dốc Bắc Sum, 850 m). A short valley floor follows. The highway then ascends to Quan Ba Heaven Gate (Cổng Trời Quản Bạ) at Km 46, reaching 1,500 m above sea level before descending into Tam Son Town at Km 49.
 
-Beyond Tam Son, QL4C drops sharply down Can Ty Pass (Dốc Cán Tỷ, Km 62 to Km 75) to cross the Mien River iron bridge at 420 m elevation. High-altitude pine forests line the next climb into Yen Minh Town at Km 98, which serves as the primary midday refueling and lunch hub. If rockslides block the main QL4C canyon north of Yen Minh, local vans divert onto Provincial Road DT176 via Mau Due and Meo Vac, adding 32 km and 90 minutes to the journey.
+Beyond Tam Son, QL4C drops sharply down Can Ty Pass (Dốc Cán Tỷ, Km 62 to Km 75) to cross the Mien River iron bridge at 420 m elevation. High-altitude pine forests line the next climb into Yen Minh Town at Km 98, which acts as the primary midday refueling and lunch hub. If rockslides block the main QL4C canyon north of Yen Minh, local vans divert onto Provincial Road DT176 via Mau Due and Meo Vac, adding 32 km and 90 minutes to the journey.
 
 When QL4C remains open, vehicles depart Yen Minh and tackle the 9-hairpin ascent of Tham Ma Slope (Dốc Thẩm Mã) at Km 110. Next comes the 9-tier ramp of Chin Khoanh (Dốc Chín Khoanh, 1,380 m) at Km 116. The final 25 km cross the high karst plateau past Pho Cao, Sung La Valley (Km 121), and the Sa Phin junction (Km 125, 1,420 m, site of the Vuong Family Palace) before dropping into Dong Van Old Quarter at Km 140.
 
@@ -62,7 +61,7 @@ Public routes originate at Ha Giang Provincial Bus Station (Bến xe khách Hà 
 
 Three primary transport companies run daily departures on the Ha Giang–Dong Van corridor:
 
-1. **Quang Nghi Transport (Nhà xe Quang Nghị — Hotline `0915 448 933`):** Operates 16-seat Ford Transit vans (150,000 VND / $6.00 USD) and 9-seat VIP Limousines (200,000 VND to 250,000 VND / $8.00 to $10.00 USD) at 07:00, 08:30, 13:00, and 14:30, with free hostel pickups in Ha Giang City.
+1. **Quang Nghi Transport (Nhà xe Quang Nghị, Hotline `0915 448 933`):** Operates 16-seat Ford Transit vans (150,000 VND / $6.00 USD) and 9-seat VIP Limousines (200,000 VND to 250,000 VND / $8.00 to $10.00 USD) at 07:00, 08:30, 13:00, and 14:30, with free hostel pickups in Ha Giang City.
 2. **Cau Me Bus Company (Nhà xe Cầu Mè):** Runs 29-seat County coasters departing Cau Me Terminal at 05:00, 06:30, and 11:30 daily for 120,000 VND ($4.80 USD) paid in cash on board.
 3. **A Sinh & Ngoc Cuong (Nhà xe A Sinh / Ngọc Cường):** Depart at 07:30 and 12:30 from Cau Me Station for 130,000 VND to 150,000 VND ($5.20 to $6.00 USD), pausing at Km 0 to collect pre-booked riders.
 
@@ -84,7 +83,7 @@ Public buses do not pause at viewpoints along QL4C. Riding a motorbike lets you 
        │             └── Prefer enclosed cabin? ──► Quang Nghi Limousine (220,000 VND) or 7-Seat SUV (2,000,000 VND)
 ```
 
-Established shops in Ha Giang City—including QT Motorbikes, Jasmine Hostel, Ha Giang Epic, and Hong Hao—rent three motorbike classes:
+Established shops in Ha Giang City (including QT Motorbikes, Jasmine Hostel, Ha Giang Epic, and Hong Hao) rent three motorbike classes:
 
 * **110cc Semi-Automatic (Honda Wave RSX, Honda Blade):** 180,000 VND to 220,000 VND ($7.20 to $8.80 USD) per day. Features a 4-speed rotary foot shifter without a hand clutch and strong engine braking in Gear 1 and Gear 2.
 * **150cc Manual Underbones (Honda Winner X, Yamaha Exciter 150):** 280,000 VND to 350,000 VND ($11.20 to $14.00 USD) per day with a 6-speed manual clutch and dual disc brakes.
@@ -103,9 +102,11 @@ During the cold mist season from November to February, temperatures at Sa Phin d
 
 1. **Step 1 — Reorganize Luggage in Ha Giang City (04:00 – 07:00):** Store 20-kg suitcases free at your hostel depot, pack a 10-kg daypack, and eat phở (40,000 VND / $1.60 USD) before departure.
 2. **Step 2 — Climb Bac Sum Pass to Quan Ba (07:30 – 09:30):** Depart by 07:30 to beat quarry trucks and stop for 25 minutes at Quan Ba Heaven Gate (Km 46, 1,500 m) overlooking Twin Fairy Mountains.
-3. **Step 3 — Cross Can Ty Pass to Yen Minh (09:30 – 12:30):** Descend Can Ty Pass in low gear to the Mien River Gorge, climb the pine ridge, and stop in Yen Minh Town (Km 98) for a 45-minute lunch (80,000 VND / $3.20 USD).
-4. **Step 4 — Ascend Tham Ma Slope to Sa Phin (12:30 – 15:30):** Climb the 9 switchbacks of Tham Ma Slope (Km 110), visit Lung Cam Village in Sung La (Km 121, ticket 20,000 VND / $0.80 USD), and tour the Vuong Family Palace at Sa Phin (Km 125, ticket 30,000 VND / $1.20 USD).
-5. **Step 5 — Reach Dong Van Before Dusk (15:30 – 16:45):** Finish the last 15 km into Dong Van Old Quarter before 17:00 to avoid dense valley fog.
+3. **Step 3: Cross Can Ty Pass to Yen Minh (09:30 – 12:30):** Descend Can Ty Pass in low gear to the Mien River Gorge, climb the pine ridge, and stop in Yen Minh Town (Km 98) for a 45-minute lunch (80,000 VND / $3.20 USD).
+4. **Step 4: Ascend Tham Ma Slope to Sa Phin (12:30 – 15:30):** Climb the 9 switchbacks of Tham Ma Slope (Km 110), visit Lung Cam Village in Sung La (Km 121, ticket 20,000 VND / $0.80 USD), and tour the Vuong Family Palace at Sa Phin (Km 125, ticket 30,000 VND / $1.20 USD).
+5. **Step 5: Reach Dong Van Before Dusk (15:30 – 16:45):** Finish the last 15 km into Dong Van Old Quarter before 17:00 to avoid dense valley fog.
+
+Review [Where to Stay in Ha Giang (2026): Loop Bases & Stays](/destinations/where-to-stay-in-ha-giang/), [Ha Giang Easy Rider vs Self-Drive: Motorbike Route Guide](/compare/ha-giang-easy-rider-vs-self-drive/), and [Where to Stay in Dong Van (2026): Hotels & Homestays](/destinations/where-to-stay-in-dong-van/) to align departure windows and accommodation zones across connected stops.
 
 ## Frequently Asked Questions (FAQ)
 
@@ -120,11 +121,3 @@ Belt-driven scooters (Honda AirBlade, Vision, Lead) lack manual gears and provid
 
 ### Are there working ATMs and petrol stations between Ha Giang City and Dong Van?
 Yes, at 45 km to 50 km intervals. Agribank operates ATMs in Tam Son Town (Km 49), Yen Minh Town (Km 98), and Dong Van Town (Km 140) with per-transaction limits of 3,000,000 VND to 5,000,000 VND ($120.00 to $200.00 USD). State Petrolimex stations sit in those same four towns.
-
----
-
-## Related Northern Highlands Field Guides
-
-- [Where to Stay in Ha Giang (2026): Loop Bases & Stays](/destinations/where-to-stay-in-ha-giang/): Where to stay in Ha Giang and the loop: city staging hostels, Dong Van old town homestays, Meo Vac clay lodges, and Du Gia waterfall stays in 2026.
-- [Ha Giang Easy Rider vs Self-Drive: Motorbike Route Guide](/compare/ha-giang-easy-rider-vs-self-drive/): Decide between Ha Giang easy rider vs self-drive: compare tour costs, 1968 IDP license rules, road hazards, physical fatigue, and passenger safety.
-- [Where to Stay in Dong Van (2026): Hotels & Homestays](/destinations/where-to-stay-in-dong-van/): Old Quarter stone houses and 150,000-350,000 VND dorms vs Ma Pi Leng canyon cliffside homestays. 2026 room rates, mountain lodges, and Loop advice.

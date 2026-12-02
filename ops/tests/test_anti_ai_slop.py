@@ -570,6 +570,26 @@ class TestAntiAiSlopLinter(unittest.TestCase):
                 )
                 self.assertTrue(item.get('passed', False), f"UI template {item['file']} did not pass")
 
+    def test_stage230_tier13_deep_slop_meta_jargon_and_cliche_detection(self):
+        """Stage 230 (v13.0): Must detect standalone AI slop, robotic meta-jargon, Field note:, and serves as / stands as clichés."""
+        slop_sample = (
+            "Field note: This route architecture serves as a bustling gateway for every traveler profile. "
+            "Whether you are visiting for three days or ten, this vibrant hub seamlessly elevates your trip "
+            "and rewards travelers who follow our decision framework."
+        )
+        rep = linter.analyze_text(slop_sample, source_name="test-stage230-tier13")
+        self.assertGreaterEqual(rep.get('tier13_count', 0), 7, f"Expected >= 7 Tier 13 hits, got {rep.get('tier13_count')}")
+        self.assertFalse(rep['passed'], "Stage 230 Tier 13 slop/meta-jargon text must fail")
+
+        clean_sample = (
+            "Hanoi trains depart Ga Ha Noi (120 Le Duan) daily at 06:00 and 19:20 for Ninh Binh and Hue. "
+            "Confirm with the station agent whether you are boarding the 4-berth soft sleeper (680,000 VND) "
+            "or a daytime soft seat (310,000 VND), and inspect the elevated concrete platform signage."
+        )
+        clean_rep = linter.analyze_text(clean_sample, source_name="test-stage230-clean")
+        self.assertEqual(clean_rep.get('tier13_count', 0), 0, f"Clean factual prose triggered Tier 13: {clean_rep.get('tier13_violations')}")
+        self.assertTrue(clean_rep['passed'])
+
 
 if __name__ == '__main__':
     unittest.main()

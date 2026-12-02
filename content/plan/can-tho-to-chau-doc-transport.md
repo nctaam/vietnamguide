@@ -6,15 +6,14 @@ description: "Can Tho to Chau Doc transport: Futa express buses vs shared limous
 travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 9
-word_count: 1725
+reading_time_minutes: 8
+word_count: 1564
 ---
-
 # Can Tho to Chau Doc Transport: Bus, Limousine, and Cambodia Speedboat Guide
 
 Traveling from Can Tho northwest toward the Cambodian border brings passengers to Chau Doc, a vital riverine trading post situated along the Bassac River (Song Hau) in An Giang Province. Spanning 120 km along National Route 91 (Quoc Lo 91 or QL91), this overland corridor links the central delta with the border crossing at Vinh Xuong - Kaam Samnor and the pilgrimage sites around Sam Mountain (Nui Sam). The route traverses fertile agricultural districts, moving through O Mon, Thot Not, and the provincial capital of Long Xuyen before reaching Chau Doc.
 
-Overland travelers can choose from scheduled intercity coaches, 9-seat executive limousine vans, private car transfers, and self-directed motorcycle rides. FUTA Bus Lines (Phuong Trang) operates reliable hourly departures between the two cities, while private shared minivans offer rapid transit without long terminal detours. In addition, Chau Doc serves as the primary embarkation point for international riverine speedboats bound for Phnom Penh. This guide provides exact 2026 fares, terminal protocols, road conditions, border scam warnings, and onward transit logistics.
+Overland travelers can choose from scheduled intercity coaches, 9-seat executive limousine vans, private car transfers, and self-directed motorcycle rides. FUTA Bus Lines (Phuong Trang) operates reliable hourly departures between the two cities, while private shared minivans offer rapid transit without long terminal detours. In addition, Chau Doc is the primary embarkation point for international riverine speedboats bound for Phnom Penh. This guide provides exact 2026 fares, terminal protocols, road conditions, border scam warnings, and onward transit logistics.
 
 ---
 
@@ -149,19 +148,3 @@ Chau Doc represents the primary gateway for international river travel into Camb
 
 ### Sam Mountain Excursions (Nui Sam)
 Located 6 km southwest of central Chau Doc, Sam Mountain hosts revered religious monuments including Ba Chua Xu Temple and Tay An Pagoda. Local metered taxis charge 90,000 to 110,000 VND each way. If taking a scenic cable car to the summit (Cap treo Nui Sam), round-trip tickets cost 150,000 VND ($6.00 USD) per adult.
-
----
-
-## Frequently Asked Questions
-
-### What is the earliest bus departure from Can Tho to Chau Doc?
-FUTA Bus Lines operates its first express coach from Ben xe Trung tam Can Tho at 06:00 daily. Limousine operators like Thao Nga start service slightly earlier, with initial passenger pickups commencing at 05:30.
-
-### Can I catch the 07:30 Phnom Penh speedboat on the same morning I leave Can Tho?
-No. Because overland travel from Can Tho to Chau Doc requires 2.5 to 3 hours, departing Can Tho at dawn does not leave enough margin for immigration check-in at 07:00. Plan to travel to Chau Doc the day before and stay overnight at a local riverside hotel.
-
-### Where do express buses drop passengers in Chau Doc?
-Coaches arrive at Ben xe Chau Doc on National Route 91 in Vinh My Ward, approximately 2 km from the riverfront center. Shared limousines offer the added convenience of dropping passengers directly at hotels inside the urban district.
-
-### How much does a metered taxi cost from Chau Doc center to Sam Mountain?
-A metered taxi ride from central Chau Doc to the foot of Sam Mountain (a distance of 6 km) costs between 90,000 and 110,000 VND ($3.60–$4.40 USD) one-way via Mai Linh Taxi.

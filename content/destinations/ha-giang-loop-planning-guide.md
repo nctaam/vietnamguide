@@ -9,12 +9,11 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
 word_count: 1831
 ---
-
 # Ha Giang Loop Planning Guide: Safety, Scenery, Route Fit
 
 Winding across Vietnam's northernmost frontier along the Yunnan (China) border, the **Ha Giang Loop** traverses the `2,356-square-kilometer` **Dong Van Karst Plateau UNESCO Global Geopark**. Unlike the commercial valley floors of [Sa Pa](/destinations/sapa-travel-guide/) (`240 km` west via `QL279` and `QL4D`), Ha Giang presents a vertical topography of `400-million-year-old` Devonian limestone peaks, `800-meter-deep` river gorges, and narrow shelf roads chiseled directly into sheer cliff faces. Respect the gradient here.
 
-The canonical loop covers `350 km` (extending to `400–420 km` with border detours), starting and finishing at **Km 0 Milestone** in **Ha Giang City** (`300 km` north of [Hanoi](/destinations/hanoi-travel-guide/) along National Route `QL2` and the `CT05` expressway corridor, taking `6.0 to 6.5 hours` by sleeper coach). Most of the circuit follows National Route **QL4C**—historically named the **Happiness Road** (*Con Đường Hạnh Phúc*)—which was hand-cut by `1,300` youth volunteers and `1,000+` ethnic minority laborers over `6 years` between September 1959 and March 1965.
+The canonical loop covers `350 km` (extending to `400–420 km` with border detours), starting and finishing at **Km 0 Milestone** in **Ha Giang City** (`300 km` north of [Hanoi](/destinations/hanoi-travel-guide/) along National Route `QL2` and the `CT05` expressway corridor, taking `6.0 to 6.5 hours` by sleeper coach). Most of the circuit follows National Route **QL4C**, historically named the **Happiness Road** (*Con Đường Hạnh Phúc*), which was hand-cut by `1,300` youth volunteers and `1,000+` ethnic minority laborers over `6 years` between September 1959 and March 1965.
 
 Completing this mountain circuit safely requires mechanical preparation. This 2026 planning guide details verified point-to-point distances (`km`), pass elevations (`meters`), admission and boat tariffs (`VND` and `$USD`), **Frontier Area Permit** rules at `296 Tran Phu`, and **1968 IDP** licensing enforcement across all four northern border districts.
 

@@ -6,13 +6,12 @@ description: "Highway 14 public bus line (50 mins, 35,000 VND) vs airport taxis 
 travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 10
-word_count: 2064
+reading_time_minutes: 8
+word_count: 1595
 ---
-
 # Pleiku to Kon Tum Transport (2026): Bus, Taxi & Ride
 
-Connecting the provincial capitals of Gia Lai and Kon Tum provinces is the easiest overland transit in the Central Highlands. Only 48 km to 50 km of smooth, four-lane asphalt separates central Pleiku from the northern banks of the Dak Bla River in Kon Tum City. The entire route follows upgraded National Highway QL14—designated regionally as Asian Highway AH17—across rolling red-basalt plateaus at elevations between 520m and 780m. Because Kon Tum Province lacks a commercial civilian airport, Pleiku Airport (PXU) functions as the primary aviation gateway for both Kon Tum City and the pine-forested hill station of Mang Den at 1,200m elevation.
+Connecting the provincial capitals of Gia Lai and Kon Tum provinces is the easiest overland transit in the Central Highlands. Only 48 km to 50 km of smooth, four-lane asphalt separates central Pleiku from the northern banks of the Dak Bla River in Kon Tum City. The entire route follows upgraded National Highway QL14, designated regionally as Asian Highway AH17, across rolling red-basalt plateaus at elevations between 520m and 780m. Because Kon Tum Province lacks a commercial civilian airport, Pleiku Airport (PXU) functions as the primary aviation gateway for both Kon Tum City and the pine-forested hill station of Mang Den at 1,200m elevation.
 
 Geography works in the flyer's favor here. Pleiku Airport (PXU) sits at Thong Nhat Ward on the northern fringe of Pleiku, 6 km north of the city center along Pham Van Dong Boulevard. When you walk out of the PXU arrivals hall, you are already positioned on the northern approach to Highway QL14, leaving just 42 km of direct driving to reach Kon Tum's Wooden Church and riverside quarter. Transit takes 45 minutes by taxi or 50 to 60 minutes by local public bus.
 
@@ -39,7 +38,7 @@ Public buses rarely excel in rural Vietnam, yet the Pleiku–Kon Tum corridor is
 
 ### Schedule, Route, and Boarding Points
 
-Buses depart every 20 to 30 minutes continuously from 05:15 until 18:30 daily. The southern origin is **Duc Long Gia Lai Bus Station** (*Bến xe Đức Long Gia Lai*, 43 Ly Nam De Street, Tra Ba Ward, roughly 4.5 km southeast of downtown Pleiku). Rather than backtracking south to Duc Long Station, travelers staying in central Pleiku—as detailed in our [Where to Stay in Pleiku](/destinations/where-to-stay-in-pleiku/) guide—can board along the northbound trunk corridor:
+Buses depart every 20 to 30 minutes continuously from 05:15 until 18:30 daily. The southern origin is **Duc Long Gia Lai Bus Station** (*Bến xe Đức Long Gia Lai*, 43 Ly Nam De Street, Tra Ba Ward, roughly 4.5 km southeast of downtown Pleiku). Rather than backtracking south to Duc Long Station, travelers staying in central Pleiku, as detailed in our [Where to Stay in Pleiku](/destinations/where-to-stay-in-pleiku/) guide, can board along the northbound trunk corridor:
 
 1. **Hung Vuong & Nguyen Tat Thanh Intersection:** Wait at the marked bus shelter 200m north of the central Pleiku roundabout between 05:30 and 18:30.
 2. **Pham Van Dong Boulevard (Airport Turnoff):** Flyers carrying a single daypack can walk 650m straight out of the Pleiku Airport (PXU) terminal down Road 17/3 to the Pham Van Dong intersection. Flag any northbound yellow-and-white or green-and-white Kon Tum coaster bus passing the junction.
@@ -49,7 +48,7 @@ Buses depart every 20 to 30 minutes continuously from 05:15 until 18:30 daily. T
 
 Tickets are sold on board by the conductor in cash. For the full 48 km run from Pleiku to Kon Tum City, the 2026 flat fare is 35,000 VND ($1.40 USD), or 30,000 VND ($1.20 USD) if boarding north of the Biển Hồ junction. Conductors charge an extra 10,000 to 15,000 VND ($0.40 to $0.60 USD) if you bring a bulky 60-liter rucksack or hard-shell suitcase that occupies a floor seat.
 
-From Pleiku, the bus climbs gently through the tea estates and rubber plantations of **Chu Pah District**, crosses the provincial boundary into **Dak Ha District** (20 km south of Kon Tum), and enters Kon Tum City across the **Dak Bla Bridge** (*Cầu Đăk Bla*). You can ask the conductor to drop you off right after the bridge at the Duy Tan or Tran Hung Dao intersections—convenient for riverside hotels covered in [Where to Stay in Kon Tum](/destinations/where-to-stay-in-kon-tum/)—or ride to the northern terminus at **Kon Tum Bus Station** (*Bến xe Kon Tum*, 281 Phan Dinh Phung Street, Duy Tan Ward).
+From Pleiku, the bus climbs gently through the tea estates and rubber plantations of **Chu Pah District**, crosses the provincial boundary into **Dak Ha District** (20 km south of Kon Tum), and enters Kon Tum City across the **Dak Bla Bridge** (*Cầu Đăk Bla*). You can ask the conductor to drop you off right after the bridge at the Duy Tan or Tran Hung Dao intersections, convenient for riverside hotels covered in [Where to Stay in Kon Tum](/destinations/where-to-stay-in-kon-tum/), or ride to the northern terminus at **Kon Tum Bus Station** (*Bến xe Kon Tum*, 281 Phan Dinh Phung Street, Duy Tan Ward).
 
 ---
 
@@ -107,23 +106,3 @@ Instead of riding straight up QL14 in under an hour, depart Pleiku at 07:30 and 
 1. **Confirm Your Final Base Before Landing:** Decide whether you are sleeping in riverside Kon Tum City (42 km north of PXU) or continuing up Highway QL24 to Mang Den (95 km northeast). Sharing a 7-seat taxi with another couple cuts the per-couple cost to 250,000 VND ($10.00 USD).
 2. **Carry Small VND Notes:** Bus conductors on Pham Van Dong Street rarely have change for 500,000 VND polymer bills; keep 20,000 VND and 50,000 VND notes handy.
 3. **Request Dak Bla Bridge Drop-Off:** Ask to hop off right after crossing the Dak Bla River for central Kon Tum guesthouses instead of riding 3 km further north to the bus station.
-
----
-
-## Frequently Asked Questions (2026)
-
-### How late do public buses run from Pleiku Airport (PXU) to Kon Tum City?
-
-Northbound interprovincial coaster buses operate from 05:15 until 18:30 daily, passing the Pham Van Dong Boulevard turnoff (650m outside the PXU terminal gate) every 20 to 30 minutes for a flat 35,000 VND ($1.40 USD) cash fare. Flights landing after 18:15 miss the final bus. If your evening arrival from Ho Chi Minh City or Hanoi touches down between 18:30 and 21:00, reserve a shared 9-seat limousine seat (100,000 to 120,000 VND / $4.00 to $4.80 USD) via WhatsApp or take a fixed-rate Mai Linh or Xanh SM cab (450,000 to 510,000 VND / $18.00 to $20.40 USD) for the 42 km, 45-minute drive straight to your hotel door.
-
-### Can I go straight from Pleiku Airport to Mang Den without stopping in Kon Tum?
-
-Yes, and bypassing downtown Kon Tum trims 30 minutes of urban traffic. Mang Den sits 95 km northeast of Pleiku Airport (PXU) at 1,200m elevation via Highways QL14 and QL24, taking 1 hour 50 minutes by direct taxi (950,000 to 1,050,000 VND / $38.00 to $42.00 USD for a 4-seat sedan; 1,150,000 to 1,200,000 VND / $46.00 to $48.00 USD for a 7-seat SUV). Solo flyers pay 180,000 to 250,000 VND ($7.20 to $10.00 USD) aboard shared 9-seat limousines (Thinh Phat – Tuan Anh or Lam Sang) timed to midday landings. Map out highland pine bases and seasonal fog windows in our [Mang Den Travel Guide](/destinations/mang-den-travel-guide/).
-
-### Does Grab operate reliably between Pleiku and Kon Tum in 2026?
-
-Ride-hailing works inside both towns, yet cross-province availability remains uneven. Xanh SM electric taxis maintain far deeper 2026 fleet coverage outside Pleiku Airport (PXU) than GrabCar, posting upfront app fares of 460,000 to 510,000 VND ($18.40 to $20.40 USD) for the 42 km run to Kon Tum's Dak Bla Bridge. Return bookings from Kon Tum back to PXU on the Grab app frequently time out outside morning commuter hours. Ask your Kon Tum guesthouse to phone Mai Linh (0269 3838 383) or hold a 100,000 VND ($4.00 USD) feeder limousine seat at least 3 hours prior to airport check-in.
-
-### How do seasonal rains affect driving or motorbiking along Highway QL14?
-
-Highway QL14 between Pleiku and Kon Tum remains open year-round on smooth four-lane asphalt without steep mountain switchbacks. Riding conditions still shift sharply by calendar. From November through April, crisp dry mornings (16°C to 22°C) and clear skies make the 85 km Chu Dang Ya volcano and Yaly Dam scooter detour ideal, peaking during November's yellow wild-sunflower bloom. Between June and October, heavy Central Highlands downpours sweep Chu Pah District between 14:00 and 17:00, washing slick red clay onto backroads like DT673 and DT675—depart Pleiku by 07:30, carry a two-piece rain suit, and keep speed under 50 km/h on wet asphalt. For onward travel north over Lo Xo Pass, read [Kon Tum to Da Nang Transport](/plan/kon-tum-to-da-nang-transport/).

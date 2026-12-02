@@ -40,6 +40,14 @@ function vg_theme_asset_version(string $relativePath): string
         'assets/js/guide-experience.js' => true,
         'assets/css/guide-interactive.css' => true,
         'assets/js/guide-interactive.js' => true,
+        'assets/js/toolkit-core.js' => true,
+        'assets/js/toolkit-itinerary-finder.js' => true,
+        'assets/js/toolkit-cost-calculator.js' => true,
+        'assets/js/toolkit-route-budget.js' => true,
+        'assets/js/toolkit-season-matrix.js' => true,
+        'assets/js/toolkit-visa-checker.js' => true,
+        'assets/js/toolkit-airport-navigator.js' => true,
+        'assets/js/toolkit-packing-checklist.js' => true,
     ];
 
     if ($fallbackVersion === null) {
@@ -162,21 +170,48 @@ function vg_enqueue_toolkit_style(string $toolkitKey): void
         'airport-navigator' => '/assets/css/toolkit-airport-navigator.css',
         'packing-checklist' => '/assets/css/toolkit-packing-checklist.css',
     ];
-    if (! isset($allowed[$toolkitKey]) || ! function_exists('wp_enqueue_style')) {
+    $allowedJs = [
+        'itinerary-finder'  => '/assets/js/toolkit-itinerary-finder.js',
+        'cost-calculator'   => '/assets/js/toolkit-cost-calculator.js',
+        'route-budget'      => '/assets/js/toolkit-route-budget.js',
+        'season-matrix'     => '/assets/js/toolkit-season-matrix.js',
+        'visa-checker'      => '/assets/js/toolkit-visa-checker.js',
+        'airport-navigator' => '/assets/js/toolkit-airport-navigator.js',
+        'packing-checklist' => '/assets/js/toolkit-packing-checklist.js',
+    ];
+    if (! isset($allowed[$toolkitKey])) {
         return;
     }
-    wp_enqueue_style(
-        'vietnamguide-toolkit-core',
-        get_theme_file_uri('/assets/css/toolkit-core.css'),
-        ['vietnamguide-homepage'],
-        vg_theme_asset_version('/assets/css/toolkit-core.css')
-    );
-    wp_enqueue_style(
-        'vietnamguide-toolkit-' . $toolkitKey,
-        get_theme_file_uri($allowed[$toolkitKey]),
-        ['vietnamguide-toolkit-core'],
-        vg_theme_asset_version($allowed[$toolkitKey])
-    );
+    if (function_exists('wp_enqueue_style')) {
+        wp_enqueue_style(
+            'vietnamguide-toolkit-core',
+            get_theme_file_uri('/assets/css/toolkit-core.css'),
+            ['vietnamguide-homepage'],
+            vg_theme_asset_version('/assets/css/toolkit-core.css')
+        );
+        wp_enqueue_style(
+            'vietnamguide-toolkit-' . $toolkitKey,
+            get_theme_file_uri($allowed[$toolkitKey]),
+            ['vietnamguide-toolkit-core'],
+            vg_theme_asset_version($allowed[$toolkitKey])
+        );
+    }
+    if (function_exists('wp_enqueue_script') && isset($allowedJs[$toolkitKey])) {
+        wp_enqueue_script(
+            'vietnamguide-toolkit-core',
+            get_theme_file_uri('/assets/js/toolkit-core.js'),
+            [],
+            vg_theme_asset_version('/assets/js/toolkit-core.js'),
+            true
+        );
+        wp_enqueue_script(
+            'vietnamguide-toolkit-' . $toolkitKey,
+            get_theme_file_uri($allowedJs[$toolkitKey]),
+            ['vietnamguide-toolkit-core'],
+            vg_theme_asset_version($allowedJs[$toolkitKey]),
+            true
+        );
+    }
 }
 
 /**

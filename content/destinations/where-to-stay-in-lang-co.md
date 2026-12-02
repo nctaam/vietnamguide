@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
 word_count: 1498
 ---
-
 # Where to Stay in Lang Co (2026): Beach & Lagoon Resorts
 
 Stretched along a narrow 10 km white-sand peninsula in Phu Loc District, Thua Thien Hue Province, [Lang Co](/destinations/where-to-stay-in-lang-co/) occupies the dramatic coastal hinge between [Da Nang](/destinations/da-nang-travel-guide/) and [Hue](/destinations/hue-imperial-city-guide/). Along its eastern shore, the turquoise swells of the East Sea roll onto **Lang Co Spit** and **Canh Duong Beach**. Across its western edge, the brackish, mirror-flat waters of **Lap An Lagoon** (`Đầm Lập An`) cover 800 hectares against the forested granite walls of the Truong Son Range and **Bach Ma National Park** (28 km inland).
@@ -67,7 +66,7 @@ Because commercial trucks stay on `QL1A`, `Nguyen Van` street enjoys near-total 
 
 At low tide between 16:00 and 18:00, a curved white-sand path emerges in the center of the lagoon, allowing guests to wade 150 meters out into ankle-deep water while purple sunset light reflects off the peaks of Bach Ma. Dinner here is unbeatable for value. Along `Nguyen Van` street, over-water bamboo stilt restaurants—led by **Bé Thân**, **Bé Đen**, **Làng Chài Lăng Cô**, and **Vietpearl Seafood**—serve freshly harvested Lap An oysters (`Hàu đầm Lập An`) grilled with scallion oil and peanuts or baked with cheese for `120,000 to 160,000 VND` ($4.80 to $6.40 USD) per kilogram, steamed blood cockles (`Sò huyết đầm Lập An`) for `150,000 VND` ($6.00 USD) per plate, and sour-sweet cobia fish hotpot (`Lẩu cá bớp`) for `250,000 to 350,000 VND` ($10 to $14 USD).
 
-> **Field Note:** Lang Co experiences a sharp seasonal weather split driven by the Hai Van mountain barrier. From **April to August**, the coast bakes in 30°C to 35°C sunshine with glass-calm turquoise surf and 28°C water ideal for swimming and kayaking. Between **October and February**, the Northeast Monsoon (`Gió mùa Đông Bắc`) banks against the northern face of the Hai Van Pass, dropping air temperatures to 18°C to 23°C, bringing 1,800 mm of autumn rain, and whipping up rough 1.5-to-2.5-meter shorebreak swells where ocean swimming is restricted by red flags. During winter months, book either a heated pool villa at **Banyan Tree Lang Co** (which offers indoor thermal spa circuits) or a lagoon homestay on `Nguyen Van` street for misty mountain photography and hot seafood dinners.
+> **Seasonal weather split:** Lang Co experiences a sharp seasonal weather split driven by the Hai Van mountain barrier. From **April to August**, the coast bakes in 30°C to 35°C sunshine with glass-calm turquoise surf and 28°C water ideal for swimming and kayaking. Between **October and February**, the Northeast Monsoon (`Gió mùa Đông Bắc`) banks against the northern face of the Hai Van Pass, dropping air temperatures to 18°C to 23°C, bringing 1,800 mm of autumn rain, and whipping up rough 1.5-to-2.5-meter shorebreak swells where ocean swimming is restricted by red flags. During winter months, book either a heated pool villa at **Banyan Tree Lang Co** (which offers indoor thermal spa circuits) or a lagoon homestay on `Nguyen Van` street for misty mountain photography and hot seafood dinners.
 
 ## 4. Bach Ma National Park Gate & Canh Duong Village Stays (28 km Inland / 12 km North)
 

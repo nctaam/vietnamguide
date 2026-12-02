@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1676
 ---
-
 ## Quick Verdict: Should You Visit Vietnam in February?
 
 February delivers the most balanced nationwide weather window of the calendar year across Vietnam. Dry sunshine warms the southern beaches at 28–34°C, while the central heritage coast from Hue to Hoi An sheds its winter monsoon clouds and settles into pleasant 20–26°C days. Across the northern mountains, warming afternoon temperatures of 15–22°C coax white plum and pink peach orchards into bloom across limestone valleys at 1,000 meters to 1,600 meters elevation.

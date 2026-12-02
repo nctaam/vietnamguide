@@ -6,10 +6,9 @@ description: "Futa coaches and limousines across 190 km (4-4.5 hours, 170,000-22
 travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 10
-word_count: 1969
+reading_time_minutes: 9
+word_count: 1721
 ---
-
 # Can Tho to Ha Tien Transport: Bus Schedules, Limousines, Border Transit, and Ferry Logistics
 
 Connecting the economic center of the Mekong Delta to Vietnam's far southwestern coastal frontier, the 190-kilometer transit corridor between Can Tho and Ha Tien leads travelers to maritime piers and international border crossings. Ha Tien sits on the Gulf of Thailand in Kien Giang Province, directly adjacent to the Kingdom of Cambodia. Most travelers take this overland route for two distinct logistical reasons. Some passengers journey toward Bến tàu Hà Tiên to catch short-haul high-speed catamarans to Phu Quoc Island. Others proceed 8 kilometers past town to cross the Ha Tien / Prek Chak international border gate into Kampot Province.
@@ -165,7 +164,7 @@ Always build a 75-minute cushion between your scheduled bus arrival and ferry de
 
 ## Cross-Border Transit to Cambodia via Prek Chak
 
-Geographically, Ha Tien serves as the premier land border crossing between southern Vietnam and coastal Cambodia.
+Geographically, Ha Tien is the premier land border crossing between southern Vietnam and coastal Cambodia.
 
 ```
 +-------------------------------------------------------------------------+
@@ -202,19 +201,3 @@ After exiting Vietnam, walk 150 meters across no-man's-land to the **Prek Chak**
 2. **Strict Manifest Deadlines**: Just like in Rach Gia, harbor authorities in Ha Tien close passenger manifests 45 minutes prior to vessel departure. Have your passport and printed ticket ready before entering the pier concourse.
 3. **Rough Weather Alternatives**: When severe southwestern monsoons halt ferry departures from Rach Gia, services from Ha Tien frequently continue operating. Ha Tien's sea lane stays sheltered in the lee of Phu Quoc Island, making this route the most reliable bad-weather fallback.
 4. **Currency Exchange Cautions**: Avoid exchanging large sums of Vietnamese Dong into Cambodian Riel or US Dollars at informal street counters near the ferry terminal. Exchange rates are unfavorable. Instead, withdraw US Dollars from ATMs in Kampot or use banking facilities in central Ha Tien before crossing the border.
-
----
-
-## Frequently Asked Questions
-
-### Which is better from Can Tho to Phu Quoc: via Rach Gia or via Ha Tien?
-Selecting Rach Gia involves 2.5 to 3 hours of highway driving followed by a 2.5-hour ferry voyage. Conversely, routing via Ha Tien requires 4 to 4.5 hours on the bus, but cuts the sea crossing to just 1 hour and 15 minutes. If you are prone to motion sickness, transit via Ha Tien to minimize rough sea time. If you prefer shorter road journeys, travel via Rach Gia.
-
-### Can I catch the 09:45 AM ferry to Phu Quoc by taking the first bus from Can Tho?
-Catching this boat is feasible. The 04:30 AM FUTA express coach from Bến xe Trung tâm Cần Thơ reaches Bến xe Hà Tiên around 08:45 AM. Taking the free company shuttle van puts you at the passenger ferry pier by 09:05 AM sharp. This timing grants 40 minutes to collect boarding passes and clear manifest gates before the 09:45 AM horn sounds.
-
-### Can I bring my motorbike onto the high-speed ferry from Ha Tien to Phu Quoc?
-Motorbikes are permitted on designated vessels. Both Superdong and Thanh Thoi operate car and passenger roll-on/roll-off (RoRo) ferries from Bến phà Thạnh Thới in Ha Tien. Vehicle transport tickets cost between 80,000 VND and 120,000 VND per motorbike, depending on engine displacement. Fast catamarans like Phu Quoc Express carry only foot passengers and do not accept two-wheelers.
-
-### Are there luggage storage services available near Bến tàu Hà Tiên?
-Luggage lockers and storage points exist. Cafes and official ferry booking offices along Tran Hau and Kim Du streets offer temporary luggage storage for 20,000 VND to 30,000 VND per bag per day. This service allows travelers to explore the Ha Tien night market or visit Mac Cuu Tombs unencumbered before boarding an afternoon boat or crossing into Cambodia.

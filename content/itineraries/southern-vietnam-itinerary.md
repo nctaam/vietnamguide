@@ -7,9 +7,8 @@ travel_cluster: "southern_delta"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1774
+word_count: 1711
 ---
-
 # Southern Vietnam Itinerary (2026): 5 to 7-Day Route Guide
 
 Life in Vietnam's tropical south operates at an entirely different tempo than the Confucian north or the contemplative imperial center. Anchored by the commercial powerhouse of Ho Chi Minh City (Saigon) and fanning southwest into the vast aquatic labyrinth of the Mekong Delta, this tropical macro-region is defined by rapid economic modernization, 20th-century geopolitical conflict, and abundant agricultural life.
@@ -31,7 +30,7 @@ Day 7: Extension: Sunset Town & Seafood Night Market -> Depart PQC
 
 ---
 
-## Route Architecture: 5-Day Urban-Delta vs. 7-Day Island Extension
+## 5-Day Urban-Delta vs. 7-Day Island Extension
 
 Depending on your available travel window, the southern circuit divides cleanly into two high-yield options:
 
@@ -106,7 +105,7 @@ Dedicate your second day to modern history and Vietnam’s largest Chinatown:
 
 - **07:30 – The Historic Ben Duoc Tunnels**: Avoid commercial tour bus crowds by booking a private vehicle or specialized small-group tour to **Ben Duoc Tunnels** in Cu Chi district (70 km northwest, 125,000 VND entrance). Unlike the widened, crowded Ben Dinh site, Ben Duoc preserves authentic multi-tier tunnel networks where National Liberation Front soldiers lived and operated underground during the American War. Crawl through claustrophobic original subterranean passages, inspect camouflaged trapdoors, and taste boiled tapioca dipped in salted peanut sugar.
 - **13:00 – Return to Saigon & Southern Pancake Lunch**: Head to Banh Xeo 46A on Dinh Cong Trang Street for crispy golden *banh xeo* stuffed with prawns, pork slices, and bean sprouts, wrapped in fresh mustard leaves and herbs (80,000–120,000 VND).
-- **14:30 – War Remnants Museum**: Tour this sobering institution on Vo Van Tan Street (60,000 VND entrance). The graphic photojournalism galleries—especially the "Requiem" collection commemorating war photographers killed in action—provide essential context on modern Vietnam’s post-war resilience.
+- **14:30 – War Remnants Museum**: Tour this sobering institution on Vo Van Tan Street (60,000 VND entrance). The graphic photojournalism galleries, especially the "Requiem" collection commemorating war photographers killed in action, provide essential context on modern Vietnam’s post-war resilience.
 - **16:30 – Cholon (Chinatown) Heritage**: Take a 15-minute Grab car to District 5. Visit the 1760 **Ba Thien Hau Pagoda**, dedicated to Mazu, goddess of the sea. Admire the porcelain roof figurines and aromatic giant incense coils suspended overhead (free entry). Walk through the wholesale corridors of Binh Tay Market.
 - **20:00 – Craft Beer Exploration**: Sample craft beers fermented with tropical fruits (such as Passion Fruit Wheat or Dragonfruit IPA) at Pasteur Street Brewing (144 Pasteur) or Heart of Darkness on Ly Tu Trong.
 
@@ -176,6 +175,8 @@ Extend your southern journey by adding three nights of marine tranquility on Vie
 
 ---
 
+Review [21 Days in Vietnam: Best Three-Week Route for First Trips](/itineraries/21-days-in-vietnam/), [Best Day Trips from Ho Chi Minh City: Cu Chi or Mekong?](/destinations/best-day-trips-from-ho-chi-minh-city/), and [Ho Chi Minh City to Phu Quoc: Flights & Ferry](/plan/ho-chi-minh-city-to-phu-quoc-transport/) to align departure windows and accommodation zones across connected stops.
+
 ## Frequently Asked Questions
 
 ### Can I visit the Cai Rang floating market on a day trip from Saigon?
@@ -186,11 +187,3 @@ Ben Dinh is located closer to Saigon (50 km) and accommodates large commercial t
 
 ### Is the rainy season a bad time to visit Southern Vietnam?
 The southern rainy season runs from May to November. However, rain typically falls in intense, predictable 45-minute afternoon downpours rather than continuous grey drizzles. Mornings and early afternoons are almost always clear and sunny. Visiting during the wet season brings lush green delta orchards and significantly lower resort rates in Phu Quoc.
-
----
-
-## Related Ho Chi Minh City & Southern Field Guides
-
-- [21 Days in Vietnam: Best Three-Week Route for First Trips](/itineraries/21-days-in-vietnam/): Plan 21 days in Vietnam with a complete full-country route from North to South featuring Ha Giang Loop, Sapa, Central Heritage, Saigon, and Mekong Delta.
-- [Best Day Trips from Ho Chi Minh City: Cu Chi or Mekong?](/destinations/best-day-trips-from-ho-chi-minh-city/): Best day trips from Ho Chi Minh City: Cu Chi Tunnels 70 km transit, Ben Tre Mekong Delta boat tours, entry ticket fees, and travel schedules compared.
-- [Ho Chi Minh City to Phu Quoc: Flights & Ferry](/plan/ho-chi-minh-city-to-phu-quoc-transport/): Compare Ho Chi Minh City to Phu Quoc transport options: direct flights, bus-and-ferry routes, departure ports, ticket costs in VND, and travel times.

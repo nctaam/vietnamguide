@@ -7,12 +7,11 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1662
+word_count: 1608
 ---
-
 # Vietnam Airport Arrival Checklist: Step-by-Step Terminal Protocol for 2026
 
-Your first forty-five minutes inside a Vietnamese international terminal dictate how smoothly your trip begins. Stepping off a widebody jet into Hanoi Noi Bai (`HAN` Terminal 2), Ho Chi Minh City Tan Son Nhat (`SGN` Terminal 2), Da Nang (`DAD` Terminal 2), Cam Ranh (`CXR`), or Phu Quoc (`PQC`) places you in front of five consecutive checkpoints: passport control, customs X-ray screening, local currency withdrawal, cellular activation, and curb transport dispatch. Miss a single detail—such as a misdated purple entry stamp, a blue 500,000 VND banknote mistaken for a 20,000 VND bill, or a curb tout impersonating an app driver—and you lose an hour or $30.00 USD before reaching your hotel. Follow this chronological checklist from the jetbridge to your hotel lobby.
+Your first forty-five minutes inside a Vietnamese international terminal dictate how smoothly your trip begins. Stepping off a widebody jet into Hanoi Noi Bai (`HAN` Terminal 2), Ho Chi Minh City Tan Son Nhat (`SGN` Terminal 2), Da Nang (`DAD` Terminal 2), Cam Ranh (`CXR`), or Phu Quoc (`PQC`) places you in front of five consecutive checkpoints: passport control, customs X-ray screening, local currency withdrawal, cellular activation, and curb transport dispatch. Miss a single detail (such as a misdated purple entry stamp, a blue 500,000 VND banknote mistaken for a 20,000 VND bill, or a curb tout impersonating an app driver) and you lose an hour or $30.00 USD before reaching your hotel. Follow this chronological checklist from the jetbridge to your hotel lobby.
 
 ---
 
@@ -34,8 +33,8 @@ Walk straight from the arrival gate down the sterile corridor to the Immigration
 
 1. **Passport Validity Check**: Your passport must hold at least **6 months of remaining validity** (`>= 6 months`) beyond your arrival date and two blank pages.
 2. **90-Day Electronic Visa (`e-Visa`)**: Travelers with an official 90-day e-Visa from `evisa.gov.vn` ($25.00 USD single-entry or $50.00 USD multiple-entry) skip the Landing Visa counter and join the **"All Passports" (`Hộ chiếu nước ngoài`)** queue. Present a paper printout showing your registration code, full name, and designated entry port (`Noi Bai`, `Tan Son Nhat`, `Da Nang`, `Cam Ranh`, or `Phu Quoc`).
-3. **45-Day Unilateral Visa Exemption**: Citizens of **13 countries**—the **UK, Germany, France, Italy, Spain, Denmark, Sweden, Norway, Finland, Russia, Japan, South Korea, and Belarus**—receive a **45-day visa-free entry stamp** at zero cost ($0.00 USD). ASEAN citizens receive 14 to 30 days.
-4. **30-Day Phu Quoc (`PQC`) Direct-Flight Exemption**: Any foreign passport holder flying directly into **Phu Quoc (`PQC`)** from abroad—or transiting `HAN` or `SGN` airside without entering mainland Vietnam—receives a **30-day island-only visa exemption**. Visiting mainland Vietnam afterward requires holding a valid e-Visa before leaving the island.
+3. **45-Day Unilateral Visa Exemption**: Citizens of **13 countries** (the **UK, Germany, France, Italy, Spain, Denmark, Sweden, Norway, Finland, Russia, Japan, South Korea, and Belarus**) receive a **45-day visa-free entry stamp** at zero cost ($0.00 USD). ASEAN citizens receive 14 to 30 days.
+4. **30-Day Phu Quoc (`PQC`) Direct-Flight Exemption**: Any foreign passport holder flying directly into **Phu Quoc (`PQC`)** from abroad, or transiting `HAN` or `SGN` airside without entering mainland Vietnam, receives a **30-day island-only visa exemption**. Visiting mainland Vietnam afterward requires holding a valid e-Visa before leaving the island.
 5. **When Fast-Track ($25–$40 USD) Makes Sense**: At `SGN` T2 and `HAN` T2, queues surge during peak widebody arrival banks (**10:00 to 14:00** and **21:00 to 23:30**), when standard lines take 45 to 75 minutes. Pre-booking VIP Fast-Track ($25.00 to $40.00 USD) puts an agent at the escalator to escort you through the priority lane in 10 to 15 minutes. Outside peak hours, skip Fast-Track.
 
 > [!IMPORTANT]
@@ -45,7 +44,7 @@ Walk straight from the arrival gate down the sterile corridor to the Immigration
 
 ## Step 2: Baggage Claim & Customs Green/Red Channel Rules
 
-Down the escalators past passport control, electronic monitors list your baggage carousel. Retrieve your checked bags and approach the final Customs (`Hải quan`) X-ray machines. Every passenger—even in the **Green Channel (`Luồng Xanh` — Nothing to Declare)**—must place all suitcases and cabin backpacks onto the X-ray conveyor belt before exiting the sliding glass doors.
+Down the escalators past passport control, electronic monitors list your baggage carousel. Retrieve your checked bags and approach the final Customs (`Hải quan`) X-ray machines. Every passenger (even in the **Green Channel (`Luồng Xanh`, Nothing to Declare)**) must place all suitcases and cabin backpacks onto the X-ray conveyor belt before exiting the sliding glass doors.
 
 * **Duty-Free Allowances**: Adults aged 18 and over may import up to **1.5 liters of spirits** (`>= 20% ABV`), OR **2.0 liters of wine** (`< 20% ABV`), OR **3.0 liters of beer**, plus up to **200 cigarettes** (or 20 cigars / 250 grams of loose tobacco). Exceeding these volumes requires declaring the surplus in the **Red Channel (`Luồng Đỏ`)**.
 * **Cash Declaration Threshold**: Carrying more than **$5,000.00 USD** (or foreign currency equivalent) or more than **15,000,000 VND** in physical banknotes requires filing a Red Channel customs declaration form (`HQ/2015/KC`). Declaring carries 0 VND in tax and preserves your legal right to carry unspent currency above $5,000.00 USD back out of Vietnam.
@@ -109,6 +108,8 @@ Pillars 10-14             Walk to Domestic Car Park     to Ride-Hailing Lot
 
 ---
 
+Pair this section with [Vietnam First Trip Planning Checklist](/plan/vietnam-first-trip-planning-checklist/), [Vietnam Plug Adapter & Electricity Guide (2026): Outlets](/plan/vietnam-plug-adapter-electricity-guide/), and [Vietnam Scooter Rental Checklist (2026): Bike Checks](/plan/vietnam-scooter-rental-checklist/) when finalizing your itinerary and local transfers.
+
 ## Frequently Asked Questions
 
 ### Do I need to print my Vietnam e-Visa or can I show it on my phone?
@@ -121,12 +122,4 @@ Always carry **one crisp paper printout** of your 90-day e-Visa (`evisa.gov.vn`)
 For **00:00 to 05:00** arrivals, install a **travel eSIM** before flying, withdraw cash from 24-hour **VPBank or Vietcombank ATMs**, and hail a **24/7 GrabCar** (320,000 to 400,000 VND at `HAN`; 140,000 to 200,000 VND at `SGN`) or pre-book a hotel car ($15.00–$22.00 USD).
 
 ### Can I connect from an international arrival to a domestic flight in 90 minutes?
-**No—allow at least 3 hours (180 minutes)** at `HAN` or `SGN` to clear immigration (20 to 60 minutes), claim bags, pass customs X-ray, ride the 15-minute shuttle to the Domestic Terminal (`T1` at `HAN`, `T1/T3` at `SGN`), and check in before domestic bag drop closes **40 minutes before departure**.
-
----
-
-## Related Vietnam Planning & Route Field Guides
-
-- [Vietnam First Trip Planning Checklist](/plan/vietnam-first-trip-planning-checklist/): Prepare with our Vietnam first trip planning checklist before booking: entry checks, route shape, weather risk, cost anchors, arrival setup, and tips.
-- [Vietnam Plug Adapter & Electricity Guide (2026): Outlets](/plan/vietnam-plug-adapter-electricity-guide/): Complete Vietnam plug adapter and electricity guide: Type A, C, and F socket compatibility, 220V voltage rules, dual-voltage tech, and converter tips.
-- [Vietnam Scooter Rental Checklist (2026): Bike Checks](/plan/vietnam-scooter-rental-checklist/): Vietnam scooter rental checklist: brake testing, tire checks, blue card papers, helmet safety, damage video recording, and deposit rules for 2026 travel.
+**No, allow at least 3 hours (180 minutes)** at `HAN` or `SGN` to clear immigration (20 to 60 minutes), claim bags, pass customs X-ray, ride the 15-minute shuttle to the Domestic Terminal (`T1` at `HAN`, `T1/T3` at `SGN`), and check in before domestic bag drop closes **40 minutes before departure**.

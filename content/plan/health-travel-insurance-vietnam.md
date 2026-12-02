@@ -6,10 +6,9 @@ description: "Vietnam travel insurance and health guide: international hospital 
 travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 12
-word_count: 2312
+reading_time_minutes: 11
+word_count: 2256
 ---
-
 # Vietnam Travel Insurance & Health Guide: What to Cover
 
 Medical care in Vietnam splits sharply into two worlds. Walk into a public district hospital in a provincial town 300 km from Hanoi and you will face crowded corridors, cash-only payment desks charging 300,000 VND to 800,000 VND ($12.00 to $32.00 USD), and minimal English signage. Step inside an accredited private international hospital in Hanoi, Da Nang, or Ho Chi Minh City (such as **Hanoi French Hospital**, **FV Hospital**, or **Vinmec**) and you will be treated by French-, Australian-, or US-trained physicians with 24/7 direct-billing desks and modern diagnostic imaging.
@@ -110,6 +109,8 @@ Vietnam's retail pharmacy sector is anchored by three reliable, air-conditioned 
 
 ---
 
+Check [Tap Water in Vietnam: Drinking, Ice, Brushing Teeth (2026)](/plan/tap-water-in-vietnam/), [Grab in Vietnam: App Setup, Payments, Airports & Tips (2026)](/plan/grab-in-vietnam-guide/), and [Vietnam in November: Weather, Autumn Leaves & Tips (2026)](/plan/vietnam-in-november/) before booking overnight rooms or intercity tickets along this corridor.
+
 ## 6. Frequently Asked Questions
 
 ### What minimum coverage limits should my Vietnam travel insurance policy include?
@@ -123,11 +124,3 @@ Yes, in 95% of urban cafés and restaurants. Inspect the ice cubes inside your g
 
 ### Can I bring my own prescription medications into Vietnam?
 Yes, travelers may bring up to a **30-day personal supply** of standard prescription medications (and up to a 7-day to 10-day supply of strictly controlled psychotropic or narcotic pain medications) through customs at Noi Bai (28 km from Hanoi) or Tan Son Nhat (8 km from central HCMC), provided every medication remains in its **original pharmacy-labeled container** accompanied by a printed English doctor's prescription matching your passport name.
-
----
-
-## Related Vietnam Planning & Route Field Guides
-
-- [Tap Water in Vietnam: Drinking, Ice, Brushing Teeth (2026)](/plan/tap-water-in-vietnam/): Can you drink tap water in Vietnam? Complete guide covering bottled water, street drink ice safety, brushing teeth, boiling, and avoiding stomach illness.
-- [Grab in Vietnam: App Setup, Payments, Airports & Tips (2026)](/plan/grab-in-vietnam-guide/): Complete guide to Grab in Vietnam: foreign card setup, cash payments, airport pickup zones in Hanoi and Saigon, GrabBike safety, and app alternatives.
-- [Vietnam in November: Weather, Autumn Leaves & Tips (2026)](/plan/vietnam-in-november/): Complete Vietnam in November guide: autumn weather in Hanoi, northern rice harvest, central rain patterns, southern dry season onset, and route design.

@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1526
 ---
-
 ## The 3-Leg Multimodal Journey from Da Nang to Ly Son Island
 
 Traveling from Da Nang south to the volcanic craters and garlic fields of **Ly Son Island** (`Đảo Lý Sơn`, Quang Ngai Province) requires a three-stage overland and maritime transfer covering roughly 178 km (`150 km` by road or rail plus `15 nautical miles` / `28 km` across the open East Sea). Unlike the 20-minute tourist speedboats to the Cham Islands near Hoi An, Ly Son has no direct ferry from Da Nang. Every traveler must route through **Sa Ky Passenger Port** (`Cảng Sa Kỳ`) in Tinh Ky Commune, located 20 to 23 km northeast of Quang Ngai City.

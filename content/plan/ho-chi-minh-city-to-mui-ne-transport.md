@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1577
 ---
-
 # Ho Chi Minh City to Mui Ne: Express Bus, Train & Car
 
 Covering the **210 km** coastal corridor from Ho Chi Minh City east to Phan Thiet and the kitesurfing beaches of Mui Ne once required **5 to 5.5 hours** of stop-and-go driving along truck-choked National Highway **QL1A**. Today, the **99 km** Dau Giay–Phan Thiet Expressway (**CT01**), linked directly to the **55 km** Ho Chi Minh City–Long Thanh–Dau Giay Expressway, has slashed highway transit times down to just **2.5 to 3 hours**. That infrastructure upgrade turned Binh Thuan's red sand dunes and palm-lined resorts along **Nguyen Dinh Chieu** and **Huynh Thuc Khang** streets into an easy half-day transfer from central Saigon.

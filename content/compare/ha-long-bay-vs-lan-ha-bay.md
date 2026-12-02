@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1507
 ---
-
 # Ha Long Bay vs Lan Ha Bay: Cruise Routes, Costs, and Port Selection
 
 Choosing an overnight cruise in northern Vietnam comes down to an administrative and geographic boundary: whether to sail through the core waters of [Hạ Long Bay](/destinations/ha-long-bay-travel-guide/) under Quảng Ninh Province jurisdiction, or navigate the southern limestone archipelago of **Lan Hạ Bay** off [Cát Bà Island](/destinations/cat-ba-travel-guide/) under Hải Phòng municipality management. In September 2023, UNESCO formally united both bodies of water under the transboundary *Ha Long Bay – Cat Ba Archipelago* World Heritage designation, recognizing that both bays share the exact same 500-million-year-old drowned tower karst geology rising 80 meters to 200 meters out of the Gulf of Tonkin.

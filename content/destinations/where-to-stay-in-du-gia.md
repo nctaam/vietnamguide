@@ -7,9 +7,8 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1422
+word_count: 1421
 ---
-
 # Where to Stay in Du Gia (2026): Waterfall Homestays, Tay Stilt Houses & Valley Bases
 
 Du Gia (Dù Già) anchors the southern mountain leg of the Ha Giang Loop. Situated along provincial road DT176, this high green valley sits roughly 80 km south of [Meo Vac](/destinations/where-to-stay-in-meo-vac/) and 110 km east of Ha Giang City. Riding a 110cc or 125cc semi-automatic scooter between Meo Vac and Du Gia demands 3 to 4 hours of steady throttle work across broken mountain pavement, tight hairpin corners, and high karst passes. Alternatively, riders connecting from the east travel 55 km from Bao Lac via National Route QL34 before turning southwest onto DT176 at Mau Due (Mậu Duệ). Du Gia rests at an altitude between 450 m and 550 m above sea level, surrounded by steep limestone ridges, cascading freshwater streams, and emerald rice paddies cultivated primarily by Tay and Hmong families.
@@ -64,7 +63,7 @@ The major drawback of the commune center is relentless noise. Heavy construction
 
 ## 3. Waterfall Trail Lodges & Upper Forest Hamlets
 
-For complete natural seclusion, venture along the narrow track leading to Du Gia Waterfall (Thác Dù Già). The waterfall plunges into a deep natural pool surrounded by granite boulders roughly 3 km southeast of the village center. A handful of rustic homestays line this dirt track, nestled beneath towering wild banana groves and limestone escarpments.
+For complete natural seclusion, venture along the narrow track leading to Du Gia Waterfall (Thác Dù Già). The waterfall plunges into a deep natural pool surrounded by granite boulders roughly 3 km southeast of the village center. A handful of rustic homestays line this dirt track beneath tall wild banana groves and limestone escarpments.
 
 Accommodations along the waterfall trail offer direct foot access to the emerald swimming basins. By sleeping along this track, you can hike to the falls at 07:00, enjoying swimming in pristine mountain water before dozens of motorbike convoys arrive from Meo Vac at 11:00.
 

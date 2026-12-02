@@ -6,10 +6,9 @@ description: "Vietnam safety and scams guide: practical advice on airport taxi f
 travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 15
-word_count: 2951
+reading_time_minutes: 14
+word_count: 2887
 ---
-
 # Vietnam Safety & Scams Guide (2026): Taxi Clones, Street Hustles & Emergency Numbers
 
 **Quick Verdict**: Vietnam ranks among the safest countries in the world regarding violent street crime. Firearms are strictly prohibited under national law, physical assaults against foreign visitors are exceedingly rare, and solo travelers (including solo female travelers) routinely walk 1.5 kilometers to 3.0 kilometers through central **Hanoi, Hoi An, Da Nang, and Ho Chi Minh City** between 20:00 and 23:00 after dinner without fear of personal violence. Instead, **99% of safety incidents affecting tourists in 2026 fall into three specific operational categories**: (1) **financial street hustles** within 500 meters of Hoan Kiem Lake, Noi Bai Airport (HAN), Tan Son Nhat Airport (SGN), and Ben Thanh Market (fake airport Grab touts, clone street taxis swapping 500,000 VND / $20.00 USD bills for 20,000 VND / $0.80 USD bills, and aggressive shoe-shine or coconut vendors), (2) **opportunistic drive-by smartphone snatching** by 150cc motorbike riders along curbsides in District 1 and District 3 (Ho Chi Minh City), and (3) **unlicensed motorbike crashes and Decree 168/2024 traffic fines (4,000,000 VND to 8,000,000 VND / $160.00 to $320.00 USD)** on mountain loops such as QL4C in Ha Giang. Follow four ironclad habits: book all rides via **Grab or Xanh SM**, hold your phone **2.0 meters back from the street curb**, keep **500,000 VND ($20.00 USD) notes in a separate zippered pocket**, and walk at a **steady 1-step-per-second pace** when crossing 25 km/h scooter traffic.
@@ -118,6 +117,8 @@ Bring your stamped Ward Police report, 2 passport photos (shot in 10 minutes for
 
 ---
 
+Check [Using Grab in Vietnam (`plan/grab-in-vietnam-guide`)](/plan/grab-in-vietnam-guide/), [Ha Giang Loop Safety Guide (`plan/ha-giang-safety-guide`)](/plan/ha-giang-safety-guide/), and [Money in Vietnam: Cash, Cards & ATMs (`plan/money-cash-cards-atms`)](/plan/money-cash-cards-atms/) before booking overnight rooms or intercity tickets along this corridor.
+
 ## 8. Frequently Asked Questions (Safety & Scams in Vietnam)
 
 ### Is Vietnam safe for solo female travelers in 2026?
@@ -131,12 +132,3 @@ Bring your stamped Ward Police report, 2 passport photos (shot in 10 minutes for
 
 ### Is dengue fever or malaria a risk for tourists in Vietnam?
 **Malaria is virtually zero-risk** along Vietnam's main travel route (Hanoi, Ha Long Bay, Ninh Binh, Sapa, Hue, Da Nang, Hoi An, Nha Trang, Da Lat, Ho Chi Minh City, Can Tho, and Phu Quoc). However, **Dengue Fever** (transmitted by daytime-biting *Aedes aegypti* mosquitoes, peaking for 2 hours after dawn between **06:00 and 08:30** and 2 hours before dusk between **16:30 and 18:30** during the warm monsoon months of **May through November**, when temperatures sit at **27°C–34°C** with **200 mm to 300 mm** monthly rainfall and **80% humidity**) occurs in both cities and delta towns. Apply a **20% to 30% DEET or Picaridin repellent** (or buy local **`Soffell` or `Remos` 15% DEET spray for 35,000 VND to 45,000 VND / $1.40 to $1.80 USD** at any *Pharmacity*, *Long Chau*, or *Circle K*) to your ankles, calves, and forearms every morning at 07:00 and late afternoon at 16:00.
-
----
-
-## Related Safety, Logistics & Arrival Guides
-- [Using Grab in Vietnam (`plan/grab-in-vietnam-guide`)](/plan/grab-in-vietnam-guide/): Defeating the airport fake-Grab screenshot scam and matching yellow commercial license plates (`biển số vàng`).
-- [Ha Giang Loop Safety Guide (`plan/ha-giang-safety-guide`)](/plan/ha-giang-safety-guide/): Decree 168/2024 motorbike fines (`4,000,000–8,000,000 VND` / `$160.00–$320.00 USD`), 1968 Vienna IDP rules, and travel insurance void clauses.
-- [Money in Vietnam: Cash, Cards & ATMs (`plan/money-cash-cards-atms`)](/plan/money-cash-cards-atms/): Avoiding the `500,000 VND` ($20.00 USD) vs `20,000 VND` ($0.80 USD) cyan note switch and using zero-fee `VPBank` ATMs.
-- [SIM & eSIM in Vietnam (`plan/sim-esim-vietnam`)](/plan/sim-esim-vietnam/): Avoiding airport junk SIMs (`SIM rác`) that disconnect after 48 hours and verifying official passport registration via `1414`.
-- [Vietnam E-Visa Guide (`plan/vietnam-evisa`)](/plan/vietnam-evisa/): Avoiding `$100.00+ USD` copycat visa broker websites by applying directly at the government portal `evisa.gov.vn` (`$25.00 / $50.00 USD`).

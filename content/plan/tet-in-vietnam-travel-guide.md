@@ -7,12 +7,11 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1610
+word_count: 1555
 ---
-
 # Tet in Vietnam Travel Guide: Dates, Closures and Routes
 
-**Quick Verdict**: Traveling through **Vietnamese Lunar New Year (Tết Nguyên Đán)** rewards planned itineraries while punishing spontaneous transit hops. Every year in late January or February, roughly **15 to 20 million domestic workers and students** migrate across Vietnam's **1,726 km** rail and aviation spine within a tight **14-day window**. Do not attempt cross-country train or flight jumps during the week before **Mùng 1 Tết** or the four days immediately afterward. Instead, book all domestic flights and **SE2/SE4** sleeper trains **60 to 90 days in advance**, withdraw **3,000,000 to 5,000,000 VND ($120.00 to $200.00 USD)** in crisp banknotes by **28 Tết**, and lock in one stationary **3 to 4 night base**—such as **Hanoi's Old Quarter**, **Hoi An and Da Nang**, **Phu Quoc Island**, or a **2D1N / 3D2N Ha Long and Lan Ha Bay cruise**—spanning **29 Tết through Mùng 3 Tết**.
+**Quick Verdict**: Traveling through **Vietnamese Lunar New Year (Tết Nguyên Đán)** rewards planned itineraries while punishing spontaneous transit hops. Every year in late January or February, roughly **15 to 20 million domestic workers and students** migrate across Vietnam's **1,726 km** rail and aviation spine within a tight **14-day window**. Do not attempt cross-country train or flight jumps during the week before **Mùng 1 Tết** or the four days immediately afterward. Instead, book all domestic flights and **SE2/SE4** sleeper trains **60 to 90 days in advance**, withdraw **3,000,000 to 5,000,000 VND ($120.00 to $200.00 USD)** in crisp banknotes by **28 Tết**, and lock in one stationary **3 to 4 night base** (such as **Hanoi's Old Quarter**, **Hoi An and Da Nang**, **Phu Quoc Island**, or a **2D1N / 3D2N Ha Long and Lan Ha Bay cruise**) spanning **29 Tết through Mùng 3 Tết**.
 
 ```
 [TET PHASE TIMELINE]
@@ -62,7 +61,7 @@ Around **13:00 on Lunar New Year's Eve (29 or 30 Tết)**, metal shutters roll d
 
 For the next **48 to 72 hours**, **Hanoi's Old Quarter** and **Ho Chi Minh City's District 1** turn remarkably car-free and quiet. During **Mùng 1 and Mùng 2 Tết**, roughly **60% to 75% of family-run street-food stalls, Hoi An tailors, and state museums** (such as the **Ho Chi Minh Mausoleum** and **War Remnants Museum**) close from **30 Tết** afternoon through **Mùng 2 or Mùng 3**. Outdoor heritage landmarks like **Hue's Imperial Citadel** (**200,000 VND** entry) and **Hanoi's Temple of Literature** (**70,000 VND** entry, **08:00 to 17:00**) remain open. Every **4-to-5-star hotel restaurant**, **24-hour Circle K** convenience store, major shopping mall (**Lotte, Takashimaya**), and **30% to 40% of tourist cafes** operate daily.
 
-> **Mandatory Holiday Service Surcharge (Phụ thu Tết) Explained**: From **29 Tết through Mùng 3 Tết**, open cafes, restaurants, and Grab operators add a transparent **15% to 30% Holiday Service Surcharge (Phụ thu Tết)**—or **10,000 to 25,000 VND ($0.40 to $1.00 USD)** per noodle bowl—printed on menus. Under the Vietnam Labor Code, employers must pay staff working on official Tet days **300% legal holiday overtime wages**.
+> **Mandatory Holiday Service Surcharge (Phụ thu Tết) Explained**: From **29 Tết through Mùng 3 Tết**, open cafes, restaurants, and Grab operators add a transparent **15% to 30% Holiday Service Surcharge (Phụ thu Tết)** (or **10,000 to 25,000 VND ($0.40 to $1.00 USD)** per noodle bowl) printed on menus. Under the Vietnam Labor Code, employers must pay staff working on official Tet days **300% legal holiday overtime wages**.
 
 ### Phase C: Post-Tet Reverse Migration & Pagodas (Mùng 4 to Mùng 8 Tết)
 
@@ -107,6 +106,8 @@ Because Vietnam Railways (**SE1–SE8**) opens its Lunar New Year reservation in
 
 ---
 
+Check [Vietnam Airport Arrival Checklist](/plan/vietnam-airport-arrival-checklist/), [Vietnam in January: Weather, Routes and Tet Tips](/plan/vietnam-in-january/), and [Tipping in Vietnam: Etiquette, Rules & Amounts (2026)](/plan/tipping-in-vietnam/) before booking overnight rooms or intercity tickets along this corridor.
+
 ## Frequently Asked Questions
 
 ### Do Reunification Express trains and Grab cars still run on Mùng 1 Tết?
@@ -117,11 +118,3 @@ Overnight cruises in **Ha Long Bay and Lan Ha Bay** sail every day of the year. 
 
 ### Can I get a Vietnam e-Visa processed during the Tet holiday week?
 No. The **Vietnam Immigration Department** suspends routine **90-day e-Visa** processing (`evisa.gov.vn`, **$25.00 USD** single-entry / **$50.00 USD** multiple-entry) during the **7 to 9 day official Tet holiday**. Submit your application at least **14 to 21 days** before Tet starts.
-
----
-
-## Related Vietnam Planning & Route Field Guides
-
-- [Vietnam in January: Weather, Routes and Tet Tips](/plan/vietnam-in-january/): Plan Vietnam in January by regional dry weather, route shape, Tet holiday lead-up, northern cold fronts, transport booking pressure, and live checks.
-- [Tipping in Vietnam: Etiquette, Rules & Amounts (2026)](/plan/tipping-in-vietnam/): Complete tipping in Vietnam guide: when to tip, service charge norms for tour guides, drivers, spas, and restaurants, plus cash etiquette rates in VND.
-- [Vietnam Airport Arrival Checklist](/plan/vietnam-airport-arrival-checklist/): Use this Vietnam airport arrival checklist to handle documents, luggage, SIM or eSIM, small cash, verified transport, scams, and first-night decisions.

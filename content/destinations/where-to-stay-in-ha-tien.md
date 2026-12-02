@@ -7,9 +7,8 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1519
+word_count: 1518
 ---
-
 ## Strategic District Geography in Ha Tien
 
 Located in the far southwestern pocket of the Mekong Delta, Ha Tien sits 90 km west of Rach Gia (roughly 2 hours via National Highway `QL80`) and 90 km southwest of Chau Doc (about 2.5 hours across rural provincial roads). The town borders the Gulf of Thailand and functions simultaneously as an international border crossing into Cambodia, a departure pier for Phu Quoc Island speedboats, and a tranquil coastal riverfront retreat.
@@ -87,7 +86,7 @@ Rising dramatically from coastal waters 25 km southeast of Ha Tien, the landmark
 
 ## Regional Transport Context & Connections
 
-Ha Tien serves as a key transit crossroads in the lower Mekong Delta. Arriving from central delta hubs is outlined in our [Can Tho to Ha Tien Transport](/plan/can-tho-to-ha-tien-transport/) guide, covering the 200 km, 5-hour journey via Rach Gia along QL80. If traveling down from Cambodia via Chau Doc, see [Where to Stay in Chau Doc](/destinations/where-to-stay-in-chau-doc/) for border city hotels.
+Ha Tien is a key transit crossroads in the lower Mekong Delta. Arriving from central delta hubs is outlined in our [Can Tho to Ha Tien Transport](/plan/can-tho-to-ha-tien-transport/) guide, covering the 200 km, 5-hour journey via Rach Gia along QL80. If traveling down from Cambodia via Chau Doc, see [Where to Stay in Chau Doc](/destinations/where-to-stay-in-chau-doc/) for border city hotels.
 
 Those heading seaward should consult our [Ha Tien to Phu Quoc Ferry](/plan/ha-tien-to-phu-quoc-ferry/) timetable guide for ticket booking rules and baggage limits. For choosing accommodation on the island, refer to [Where to Stay in Phu Quoc](/destinations/where-to-stay-in-phu-quoc/).
 

@@ -7,10 +7,9 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1696
+word_count: 1630
 ---
-
-## Route Architecture: CT04 and CT06 Expressway Corridor
+## CT04 and CT06 Expressway Corridor
 
 The Hanoi–Hai Phong Expressway (CT04, commonly called National Expressway 5B) and the connecting Hai Phong–Ha Long Expressway (CT06) reshaped overland transit across northeastern Vietnam. Before September 2018, buses crawled along the 170 km Old National Route 18 (QL18) through Bac Ninh, Pha Lai, Sao Do, Dong Trieu, and Uong Bi. That legacy road required 4 hours to 4.5 hours behind slow coal trucks. Today, commercial vehicles cross the Red River at Thanh Tri Bridge, enter the 6-lane CT04 tollway at Gia Lam, cruise at 120 km/h for 105 km toward Hai Phong, cross the cable-stayed Bach Dang Bridge over the Cam River, and follow the 25 km CT06 link directly to Tuan Chau and Bai Chay.
 
@@ -92,6 +91,8 @@ At the top end, **Hai Au Aviation** operates 12-seat Cessna Grand Caravan 208B-E
 3. **Navigate Weekend Closures:** From Friday 07:00 PM through Sunday 12:00 AM, police barricade the Hoan Kiem walking zone. Drivers assign a pickup corner 150 meters to 300 meters outside the barrier (such as 162 Tran Quang Khai); keep WhatsApp active 30 minutes prior.
 4. **Coordinate Return Timing:** Overnight cruises dock between 10:45 AM and 11:30 AM. Catch the 11:45 AM return limousine to reach Hanoi by 02:30 PM.
 
+Use [Hanoi to Pu Luong Transport (2026): Shuttle vs Car](/plan/hanoi-to-pu-luong-transport/), [Best Day Trips from Hanoi: Ninh Binh, Ha Long or Stay?](/destinations/best-day-trips-from-hanoi/), and [Ha Long Bay Day Trip vs Overnight Cruise: 2026 Comparison](/itineraries/ha-long-bay-day-trip-vs-overnight-cruise/) alongside these rates to verify onward transport and base options.
+
 ## Frequently Asked Questions
 
 ### Can I do a day trip from Hanoi to Ha Long Bay and return the same evening?
@@ -105,11 +106,3 @@ Do not book a domestic flight departing before 04:30 PM or an international flig
 
 ### Do Grab or Be ride-hailing apps work for trips between Hanoi and Ha Long Bay?
 One-way **GrabCar** or **BeCar** rides from Hanoi to Ha Long Bay cost 1,450,000 VND to 1,700,000 VND ($58.00 to $68.00) on the app, excluding the 245,000 VND ($9.80) expressway tolls. However, booking a dedicated private car operator at 1,400,000 VND ($56.00) all-inclusive is much more reliable because app drivers frequently demand off-app cash surcharges for their empty return leg.
-
----
-
-## Related Hanoi & Northern Delta Field Guides
-
-- [Hanoi to Pu Luong Transport (2026): Shuttle vs Car](/plan/hanoi-to-pu-luong-transport/): Hanoi to Pu Luong transport: direct Old Quarter eco-bus shuttles vs private transfers and motorbike routes via Ban Don. 2026 fares, travel times, and tips.
-- [Best Day Trips from Hanoi: Ninh Binh, Ha Long or Stay?](/destinations/best-day-trips-from-hanoi/): Best day trips from Hanoi, compared by route job: Ninh Binh, Ha Long or Lan Ha, Bat Trang, Duong Lam, Perfume Pagoda, Ba Vi, timing, weather, and skip logic.
-- [Ha Long Bay Day Trip vs Overnight Cruise: 2026 Comparison](/itineraries/ha-long-bay-day-trip-vs-overnight-cruise/): Ha Long Bay day trip vs overnight cruise comparison: compare travel time from Hanoi, costs, karst depth, kayaking, sleeping on water, and route value.

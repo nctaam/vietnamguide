@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
 word_count: 1448
 ---
-
 # Vietnam Scooter Rental Checklist (2026): Bike Checks
 
 Bad brakes ruin trips fast. Across coastal hubs like [Da Nang](/destinations/da-nang-travel-guide/) and [Hoi An](/destinations/hoi-an-ancient-town-guide/) or mountain gateways like [Ha Giang](/destinations/ha-giang-loop-planning-guide/), sidewalk boards advertise scooters for **120,000 to 180,000 VND per day** ($4.80 to $7.20 USD), yet fleet upkeep varies wildly between professional mechanics and casual guesthouse owners. One uninspected machine can leave you stranded with a snapped drive belt on a 10 percent grade or facing a **2,000,000 VND** ($80.00 USD) dispute over pre-existing plastic scratches.

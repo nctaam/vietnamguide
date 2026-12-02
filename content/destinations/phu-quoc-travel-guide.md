@@ -7,9 +7,8 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2011
+word_count: 1977
 ---
-
 # Phu Quoc Travel Guide: Beaches, Where to Stay & Costs (2026)
 
 Resting in the warm waters of the Gulf of Thailand off the southwestern coast of Kien Giang Province, **Phu Quoc** is Vietnam's largest island, spanning 574 square kilometers (48 kilometers north to south and 25 kilometers east to west) across a spine of 603-meter forested ridges and 150 kilometers of sandy coastline. Situated 45 kilometers west of Ha Tien, 120 kilometers southwest of Rach Gia, and just 15 kilometers south of the Cambodian coast, the island pairs centuries-old anchovy fish sauce barrel houses (*nhà thùng*) and organic black pepper farms with five-star coastal resorts.
@@ -145,6 +144,8 @@ Operated by green electric transit fleet **VinBus**, three primary routes connec
 
 ---
 
+Check [Vietnam E-Visa Guide](/plan/vietnam-evisa/), [Con Dao Travel Guide](/destinations/con-dao-travel-guide/), and [Ho Chi Minh City Travel Guide](/destinations/ho-chi-minh-city-travel-guide/) before booking overnight rooms or intercity tickets along this corridor.
+
 ## Frequently Asked Questions
 
 ### How does the 30-day visa exemption work for Phu Quoc in 2026?
@@ -158,10 +159,3 @@ High-speed catamarans operated by **Superdong** and **Phu Quoc Express** sail da
 
 ### How much do direct flights from Ho Chi Minh City or Hanoi to Phu Quoc cost?
 From **Ho Chi Minh City (SGN)**, over 18 daily nonstop flights take **55 minutes** across 300 kilometers, with one-way fares ranging from **750,000 VND to 1,450,000 VND ($30.00 to $58.00 USD)**. From **Hanoi (HAN)**, nonstop flights take **125 minutes** across 1,240 kilometers and cost **1,350,000 VND to 2,600,000 VND ($54.00 to $104.00 USD)** one-way.
-
----
-
-## Related Island & Planning Guides
-- [Vietnam E-Visa Guide](/plan/vietnam-evisa/): How to combine Phu Quoc with mainland Vietnam using the official $25.00 USD 90-day e-visa portal.
-- [Con Dao Travel Guide](/destinations/con-dao-travel-guide/): Comparing Phu Quoc's resort infrastructure with Con Dao's pristine national marine park and sea turtle nesting bays.
-- [Ho Chi Minh City Travel Guide](/destinations/ho-chi-minh-city-travel-guide/): Connecting 55-minute SGN flights and Mekong Delta overland ferries to Phu Quoc.

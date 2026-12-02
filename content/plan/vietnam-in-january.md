@@ -7,14 +7,13 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1695
+word_count: 1694
 ---
-
 ## Quick Verdict: Should You Visit Vietnam in January?
 
 January divides Vietnam into three sharply contrasting climate sectors across 1,650 km of latitude. Southern beaches and delta waterways experience their absolute dry-season peak with 28–32°C sunshine and under 15mm of monthly rain. Conversely, the northern mountains face continental Siberian cold surges (*gió mùa Đông Bắc*) that push temperatures down to 3–10°C in [Sa Pa](/destinations/sapa-travel-guide/) and bring morning frost to the 3,143-meter Fansipan summit. Along the central coast, lingering monsoon winds generate 1.8-meter surf and 95–160mm of cool rain between Hue and Hoi An.
 
-In addition, late January serves as the nationwide pre-holiday migration window for Tết Nguyên Đán (falling on February 17, 2026, and February 6, 2027). Travelers who focus beach time on [Phu Quoc](/destinations/phu-quoc-travel-guide/) or Mũi Né, pack thermal layers for northern karst valleys, and reserve domestic flights and `SE1`/`SE2` sleeper berths 45 days ahead enjoy crisp highland trekking and flat turquoise southern seas without logistical bottlenecks.
+In addition, late January marks the nationwide pre-holiday migration window for Tết Nguyên Đán (falling on February 17, 2026, and February 6, 2027). Travelers who focus beach time on [Phu Quoc](/destinations/phu-quoc-travel-guide/) or Mũi Né, pack thermal layers for northern karst valleys, and reserve domestic flights and `SE1`/`SE2` sleeper berths 45 days ahead enjoy crisp highland trekking and flat turquoise southern seas without logistical bottlenecks.
 
 > [!WARNING]
 > **Pre-Tết Transport Crunch:** Starting around January 20 each year, millions of industrial workers book northbound flights and trains from Ho Chi Minh City (`SGN`) toward Hanoi (`HAN`), Da Nang (`DAD`), and Vinh (`VII`). Book all late-January domestic tickets 4 to 6 weeks in advance to avoid 250% fare spikes.

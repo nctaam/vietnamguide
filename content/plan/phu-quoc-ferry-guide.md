@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
 word_count: 1915
 ---
-
 # Phu Quoc Ferry Guide (2026): Fast Boats, Mainland Ports & Schedules
 
 Every overland journey to Phu Quoc Island funnels into a fundamental maritime choice: depart from **Rach Gia Port** (`Cảng Rạch Giá`) in central Kien Giang province or continue 90 km further northwest up the coast to **Ha Tien Port** (`Cảng Hà Tiên`) near the Cambodian border. Both mainland terminals dispatch high-speed passenger catamarans and roll-on/roll-off (Ro-Ro) vehicle ferries into **Bai Vong Port** (`Cảng Bãi Vòng`) on Phu Quoc's eastern shoreline, yet the two routes differ sharply in highway approach time, open-ocean exposure, ticket pricing, and cargo capacity.

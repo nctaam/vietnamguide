@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
 word_count: 1881
 ---
-
 # Vietnam to Cambodia Boat Guide (2026): Fast Mekong Ferry
 
 Crossing from the Mekong Delta into Cambodia by fast ferry transforms an ordinary border transit into a `135 km` riverine voyage up one of Southeast Asia's primary shipping arteries. Every morning between `07:00` and `07:30`, high-speed passenger vessels cast off from the Bassac River (Hau River) waterfront in Chau Doc, An Giang Province, and arrive at the Phnom Penh Autonomous Port on Sisowath Quay between `12:30` and `13:30`. Total transit time runs `5 to 5.5 hours`. That schedule includes `60 to 75 minutes` of mandatory immigration clearance at the twin river checkpoints of Song Tien (Vinh Xuong) on the Vietnamese side and Kaam Samnor in Cambodia's Kandal Province.
@@ -47,7 +46,7 @@ Mandarin Cruiser and Blue Cruiser fill the middle tier at `$38 to $45 USD` (`950
 
 Many first-time passengers assume Chau Doc sits directly on the main stem of the Mekong River. In reality, Chau Doc fronts the Hau River (Bassac River), the western distributary of the Mekong system. Leaving Chau Doc pier at `07:30`, your speedboat does not follow the Bassac north into Cambodia (which crosses at the local Khánh Bình – Chrey Thom gate). Instead, the captain steers east-northeast through the `16 km` Vinh An and Vinh Xuong lateral canal system.
 
-This `25-minute` canal transit is the most intimate segment of the journey. Wooden stilt houses, floating catfish (`cá tra`) cages, and local ferries line a waterway barely `60 meters` wide. Around `08:00`, the boat emerges onto the expansive Tien River—the main eastern channel of the Mekong River, over `1.2 km` wide—and turns north toward the international river boundary in Tan Chau District, An Giang Province.
+This `25-minute` canal transit is the most intimate segment of the journey. Wooden stilt houses, floating catfish (`cá tra`) cages, and local ferries line a waterway barely `60 meters` wide. Around `08:00`, the boat emerges onto the expansive Tien River (the main eastern channel of the Mekong River, over `1.2 km` wide) and turns north toward the international river boundary in Tan Chau District, An Giang Province.
 
 ## Step-by-Step River Border Clearance: Song Tien & Kaam Samnor
 
@@ -68,7 +67,7 @@ Re-boarding the boat, you cruise `1.5 km` upstream across the invisible river de
 
 In 2026, two Cambodian requirements apply here:
 1. **Cambodia Visa (e-Visa or Visa on Arrival)**: Both pre-approved e-Visas (`evisa.gov.kh`, `$36 USD`) and Visa on Arrival (`$30 USD` statutory fee + `$2–$5 USD` handling) are fully accepted at Kaam Samnor.
-2. **Cambodia e-Arrival Card**: While Cambodia rolled out the digital e-Arrival system (`arrival.gov.kh`) primarily for international airports (Phnom Penh, Siem Reap, Sihanoukville), river checkpoints at Kaam Samnor still frequently process paper arrival/departure cards handed out on the boat or use biometric tablets at the counter. Completing the free online `arrival.gov.kh` registration within `7 days` before travel—and saving the QR code offline on your phone—prevents delays if the river post enforces digital-only scanning on your travel date.
+2. **Cambodia e-Arrival Card**: While Cambodia rolled out the digital e-Arrival system (`arrival.gov.kh`) primarily for international airports (Phnom Penh, Siem Reap, Sihanoukville), river checkpoints at Kaam Samnor still frequently process paper arrival/departure cards handed out on the boat or use biometric tablets at the counter. Completing the free online `arrival.gov.kh` registration within `7 days` before travel, and saving the QR code offline on your phone, prevents delays if the river post enforces digital-only scanning on your travel date.
 
 Passengers walk up the steep metal gangway to the Cambodian immigration shed. Each traveler steps up to the biometric window for a digital webcam photograph and ten-finger scan (`2 to 3 minutes` per person). Once the crew returns your passport containing the full-page Cambodian visa sticker (if using VoA) and entry stamp showing a `30-day` stay limit, everyone boards for the final leg.
 

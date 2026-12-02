@@ -7,9 +7,8 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1811
+word_count: 1714
 ---
-
 # Con Dao Travel Guide: Best Time, Where to Stay & Costs (2026)
 
 Isolated 185 kilometers off the southern coast of mainland Vietnam in the open waters of the East Sea, the **Con Dao** archipelago comprises 16 rugged granitic islands and islets. Governed under Ba Ria - Vung Tau province, the archipelago's main landmass, **Con Son Island**, preserves a rare confluence of raw marine ecology and somber revolutionary history.
@@ -132,7 +131,7 @@ Established by the French in 1862 and expanded during the American War, the pena
 **Practical Information:** A unified multi-site heritage ticket costs **50,000 VND (~$2.00 USD)**, granting access to Phu Hai, Phu Tuong, Phu Binh, the Governor's House, and the Con Dao Museum. Operating hours are 07:30 to 11:30 and 13:30 to 17:00 daily.
 
 ### Hang Dương Cemetery & The Midnight Memorial
-Spanning 19 hectares on the edge of town, **Hang Dương Cemetery** serves as the final resting place for over 20,000 revolutionary fighters, writers, and political prisoners who died on the island. Only about 700 graves bear identified names; the remainder are marked with simple stone pillars topped with small red stars.
+Spanning 19 hectares on the edge of town, **Hang Dương Cemetery** is the final resting place for over 20,000 revolutionary fighters, writers, and political prisoners who died on the island. Only about 700 graves bear identified names; the remainder are marked with simple stone pillars topped with small red stars.
 
 The cemetery anchors a profound cultural tradition: the **midnight memorial visit**. Every evening between 22:00 and 00:30, thousands of pilgrims, veterans, and travelers gather in solemn silence around the tomb of **Võ Thị Sáu**—a legendary 19-year-old female guerrilla executed by French firing squad in 1952. Visitors bring white chrysanthemums, incense, and fruit offerings.
 
@@ -189,6 +188,8 @@ Planning daily travel expenditures on Con Dao reflects its island logistics:
 
 ---
 
+Review [How to Get to Con Dao: Flight vs High-Speed Ferry (2026)](/plan/how-to-get-to-con-dao-flight-vs-ferry/), [Con Dao vs Phu Quoc: Which Vietnam Island is Better? (2026)](/compare/con-dao-vs-phu-quoc/), and [Tran De to Con Dao Ferry (2026): Superdong Speedboat](/plan/tran-de-to-con-dao-ferry/) to align departure windows and accommodation zones across connected stops.
+
 ## Frequently Asked Questions
 
 ### How many days should I spend on Con Dao?
@@ -205,12 +206,3 @@ Distinct culinary specialties include **Mứt Hạt Bàng** (snacks crafted from
 
 ### Is motorcycle riding safe on Con Son Island?
 Yes. Traffic on Con Dao is exceptionally light compared to mainland Vietnam, with virtually zero heavy truck traffic. Roads encircling the coast are paved and offer sweeping ocean vistas. However, drivers must exercise caution regarding sudden coastal wind gusts along cliffside curves, wandering mountain monkeys on the road, and loose gravel on hillside roads near Dam Trau. Wear an approved helmet and maintain speeds under 40 km/h.
-
----
-
-## Related Coastal & Island Field Guides
-
-- [How to Get to Con Dao: Flight vs High-Speed Ferry (2026)](/plan/how-to-get-to-con-dao-flight-vs-ferry/): Discover how to get to Con Dao: flights from Saigon and Can Tho vs fast ferries from Vung Tau and Tran De. Schedules, ticket costs, and sea advice.
-- [Con Dao vs Phu Quoc: Which Vietnam Island is Better? (2026)](/compare/con-dao-vs-phu-quoc/): Con Dao vs Phu Quoc comparison: compare pristine turtle beaches, national park hiking, flight logistics, luxury resorts, nightlife, and travel costs.
-- [Tran De to Con Dao Ferry (2026): Superdong Speedboat](/plan/tran-de-to-con-dao-ferry/): Tran De to Con Dao ferry: Superdong fast speedboat schedule, 2026 ticket fares, Soc Trang pier logistics, sea conditions, and island boarding tips.
-- [Best Beaches in Vietnam: Where to Go by Month](/destinations/best-beaches-in-vietnam/): Discover the best beaches in Vietnam by month: compare Phu Quoc dry season in Dec–Apr, Da Nang surf swells, Con Dao turtle nesting, and flight options.

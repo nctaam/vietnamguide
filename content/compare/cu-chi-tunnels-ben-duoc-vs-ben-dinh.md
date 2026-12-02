@@ -7,9 +7,8 @@ travel_cluster: "southern_delta"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1772
+word_count: 1756
 ---
-
 # Ben Duoc vs Ben Dinh: Which Cu Chi Tunnels Site to Visit?
 
 Burrowed beneath the rubber plantations and iron-rich laterite soils of Ho Chi Minh City's northwestern periphery lies one of the most sophisticated subterranean guerrilla redoubts in modern military history: the Cu Chi Tunnels (*Địa đạo Củ Chi*). Spanning more than 250 kilometers of interconnected passages across three subterranean levels, the network functioned as a living fortress, logistics corridor, and operational staging base for the National Liberation Front (NLF) throughout the Second Indochina War.
@@ -97,7 +96,7 @@ Ben Dinh processes thousands of international tourists daily. Mid-morning arriva
 
 Ben Duoc presents a quiet, commemorative atmosphere. Covering 100 hectares of preserved forest, the complex center is the majestic **Ben Duoc Memorial Temple** (*Đền Tưởng niệm Liệt sĩ Bến Dược*), consecrated in 1995. Built in classical Vietnamese tripartite architectural style with multi-tiered glazed tile roofs and carved ironwood columns, the main sanctuary houses memorial steles carved with the names of 44,520 fallen revolutionary fighters, militia members, and civilian casualties who perished in the Saigon-Cholon-Gia Dinh operational theater.
 
-Visiting Ben Duoc involves walking past tranquil lotus ponds, stone stele gardens, and quiet pine groves. Domestic visitors outnumber foreign tourists, and the site serves as a place of quiet reflection and pilgrimage rather than a casual vacation excursion.
+Visiting Ben Duoc involves walking past tranquil lotus ponds, stone stele gardens, and quiet pine groves. Domestic visitors outnumber foreign tourists, and the site operates as a place of quiet reflection and pilgrimage rather than a casual vacation excursion.
 
 ---
 
@@ -182,6 +181,8 @@ Departing early from District 1 pays off immediately on Highway 22, where contai
 
 ---
 
+Check [Best Day Trips from Ho Chi Minh City: Cu Chi or Mekong?](/destinations/best-day-trips-from-ho-chi-minh-city/) before booking overnight rooms or intercity tickets along this corridor.
+
 ## Frequently Asked Questions
 
 ### Which Cu Chi Tunnels site is less crowded?
@@ -198,9 +199,3 @@ Live-fire cartridges cost approximately 60,000 VND (~$2.40 USD) per bullet for s
 
 ### Can you take a boat from Ho Chi Minh City to Cu Chi?
 Yes. Luxury high-speed riverboat operators such as Les Rives provide morning and afternoon departures from Bach Dang Wharf in central District 1. The boat trip takes roughly 75 to 80 minutes along the Saigon River, eliminating suburban highway traffic jams. Tour packages cost between 1.9 million and 2.4 million VND ($75 to $95 USD) per person, inclusive of breakfast or lunch, entrance tickets, and an English-speaking guide.
-
----
-
-## Related Ho Chi Minh City & Southern Field Guides
-
-- [Best Day Trips from Ho Chi Minh City: Cu Chi or Mekong?](/destinations/best-day-trips-from-ho-chi-minh-city/): Best day trips from Ho Chi Minh City: Cu Chi Tunnels 70 km transit, Ben Tre Mekong Delta boat tours, entry ticket fees, and travel schedules compared.

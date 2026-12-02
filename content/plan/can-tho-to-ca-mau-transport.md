@@ -6,10 +6,9 @@ description: "Futa express buses (150,000 VND, 3.5 hours) vs limousine minivans 
 travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1693
+reading_time_minutes: 7
+word_count: 1442
 ---
-
 # Can Tho to Ca Mau Transport: Bus, Limousine, and Dat Mui Transit Guide
 
 Traversing from Can Tho to Ca Mau takes travelers across the deep south of Vietnam's Mekong Delta. Covering 150 km along National Route 1A (Quoc Lo 1A or QL1A), this overland route links the delta's primary economic river hub with the southernmost provincial capital of the nation. The journey crosses flat agricultural lowlands, passing through Hau Giang and Bac Lieu provinces before arriving in Ca Mau city, the primary staging point for expeditions to the mangrove forests of Dat Mui (Cape Ca Mau).
@@ -144,31 +143,11 @@ Unlicensed transportation brokers congregate outside the entrance gates of Ben x
 Independent minivans operating as "xe du" (unregistered pirate vans) cruise QL1A looking for passengers standing roadside. They frequently quote a low initial fare of 100,000 VND, only to demand an additional 100,000 VND fee for luggage once your bags are secured on board. Always travel with verified operators like FUTA, Vu Linh, or Giap Diep.
 
 ### Onward Connections to Dat Mui (Cape Ca Mau)
-Ca Mau city serves as the departure base for Dat Mui, the southern continental tip of Vietnam marked by the National GPS Coordinate Monument 0001:
+Ca Mau city is the departure base for Dat Mui, the southern continental tip of Vietnam marked by the National GPS Coordinate Monument 0001:
 
 - **Speedboat Route (Ca Mau to Dat Mui)**: High-speed passenger launches (tau cao toc) depart from Ben tau Ly Bon (Ly Bon Boat Pier, located at the intersection of Ly Bon and Phan Ngoc Hien streets). The express river journey navigates the Ganh Hao and Cua Lon rivers, covering 110 km of waterway in 2.0 hours. One-way tickets cost 140,000 VND ($5.60 USD). Launches depart every two hours between 06:30 and 13:30.
 - **Road Route via Ho Chi Minh Highway**: Completed asphalt extensions of the Ho Chi Minh Highway connect Ca Mau city directly to Dat Mui by road (110 km). Public bus line number 12 departs Ben xe Ca Mau every 45 minutes (fare: 70,000 VND, travel time: 2.5 hours). Alternatively, private taxis charge a flat round-trip fare of 1,200,000 to 1,400,000 VND ($48.00–$56.00 USD), including three hours of driver waiting time while you explore the national park and mangrove walkways.
 
 ---
 
-## Frequently Asked Questions
-
-### What is the fastest transport option between Can Tho and Ca Mau?
-The 9-seat VIP limousine operated by Vu Linh or Giap Diep is the fastest mode. It completes the 150 km trip in 3 hours door-to-door, saving an hour compared to large sleeper buses that require separate terminal taxi connections.
-
-### Can I book FUTA bus tickets online without a Vietnamese bank card?
-Yes. International travelers can book FUTA bus tickets using foreign Visa or Mastercard credit cards directly through the official FUTA mobile app or online via the Vexere booking portal. You receive an electronic SMS and email confirmation containing an alphanumeric reservation code.
-
-### Where can I store large luggage while visiting Dat Mui from Ca Mau?
-Ben xe Ca Mau offers luggage storage lockers inside the central station management office for 30,000 VND per bag per day. Alternatively, if you book a night at an urban hotel in Ca Mau city, front desks provide complimentary luggage holding while you take a day excursion to Cape Ca Mau.
-
-### Are sleeper bunks comfortable for tall passengers over six feet?
-Standard 34-berth sleeper coaches on this route feature bunks measuring approximately 180 cm (5 feet 11 inches) in length. Taller travelers over six feet (183 cm) may find their feet touching the end compartment wall. If extra legroom is critical, book front-row captain seats in a 9-seat VIP limousine instead.
-
----
-
-## Related Mekong Delta Field Guides
-
-- [Where to Stay in Ca Mau (2026): Hotels & Eco-Lodges](/destinations/where-to-stay-in-ca-mau/): Where to stay in Ca Mau: central city hotels along Quan Lo canal vs Dat Mui mangrove eco-lodges near the southern tip. 2026 room rates and travel advice.
-- [Can Tho to Chau Doc Transport (2026): Bus vs Limousine](/plan/can-tho-to-chau-doc-transport/): Can Tho to Chau Doc transport: Futa express buses vs shared limousine minivans and private cars via Highway 91. 2026 schedules, ticket fares, and advice.
-- [Can Tho to Ha Tien Transport (2026): Bus vs Van](/plan/can-tho-to-ha-tien-transport/): Futa coaches and limousines across 190 km (4-4.5 hours, 170,000-220,000 VND) connecting to early Phu Quoc ferries. 2026 schedules and port transfer advice.
+Check [Where to Stay in Ca Mau (2026): Hotels & Eco-Lodges](/destinations/where-to-stay-in-ca-mau/), [Can Tho to Chau Doc Transport (2026): Bus vs Limousine](/plan/can-tho-to-chau-doc-transport/), and [Can Tho to Ha Tien Transport (2026): Bus vs Van](/plan/can-tho-to-ha-tien-transport/) before booking overnight rooms or intercity tickets along this corridor.

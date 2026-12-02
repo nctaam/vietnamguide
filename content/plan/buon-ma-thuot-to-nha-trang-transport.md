@@ -6,10 +6,9 @@ description: "Highway 26 transit across 185 km: limousine vans (3.5-4 hours, 200
 travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1611
+reading_time_minutes: 7
+word_count: 1454
 ---
-
 # Buon Ma Thuot to Nha Trang Transport (2026): Bus & Car
 
 Connecting the coffee capital of Buon Ma Thuot in Dak Lak Province (**536m** elevation) with the South Central Coast beach resort of Nha Trang in Khanh Hoa Province covers **185 km** east along National Highway **QL26** and **QL1A**. The route crosses fertile agricultural basins in Krong Pak, Ea Kar, and M'Drak before dropping **800m** down the winding **12 km Phoenix Pass (Đèo Phượng Hoàng)** to the coastal plain at Ninh Hoa, where vehicles turn south onto **QL1A** for the final **33 km** coastal run into Nha Trang. In addition, newly completed early-stage sections of the **Khanh Hoa – Buon Ma Thuot Expressway (CT24)**—including approach corridors toward the **1.7 km** Phuong Hoang twin mountain tunnel—have begun relieving heavy freight truck congestion on the upper pass.
@@ -86,16 +85,4 @@ Riding the **185 km** from Buon Ma Thuot to Nha Trang by motorbike takes **4.5 t
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
-### Is Phoenix Pass safe during the October to December rainy season?
-While Buon Ma Thuot enters its dry season in November, **M'Drak and Phoenix Pass** catch heavy Northeast monsoon rain and thick pea-soup fog blown inland from the East Sea between **October and late December**. Visibility on the pass can drop below **15 meters** after **15:30**. Always book a morning departure (**07:00 to 10:00**) during late autumn so your vehicle crosses Phoenix Pass in full daylight.
-
-### Can I take a limousine van directly from Buon Ma Thuot to Cam Ranh Airport (CXR)?
-Limousine vans terminate in central Nha Trang, roughly **35 km** north of Cam Ranh International Airport (**CXR**). Ask your driver to drop you at the southern end of Tran Phu Street or Nguyen Tat Thanh Boulevard in Nha Trang, where you can catch a Dat Moi airport bus (**65,000 VND** / **$2.60 USD**, **45 minutes**) or a Grab car (**300,000 to 350,000 VND** / **$12.00 to $14.00 USD**) directly to **CXR**.
-
----
-
-## Related Central Highlands Field Guides
-
-- [Da Lat to Buon Ma Thuot Transport (2026): Bus & Car](/plan/da-lat-to-buon-ma-thuot-transport/): Highway 27 highland route covering 210 km: shared limousine vans (5-6 hours, 220,000-260,000 VND) past Lak Lake vs private cars and 2026 schedules.
+Use [Da Lat to Buon Ma Thuot Transport (2026): Bus & Car](/plan/da-lat-to-buon-ma-thuot-transport/) alongside these rates to verify onward transport and base options.

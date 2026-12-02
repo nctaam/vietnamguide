@@ -7,9 +7,8 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-23"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
-word_count: 2970
+word_count: 2969
 ---
-
 # Da Nang Beaches Guide: My Khe, Non Nuoc or Hoi An Coast?
 
 The continuous shoreline stretching from Da Nang's Son Tra Peninsula south to the Thu Bon River estuary at Cua Dai forms a **30-kilometer** ribbon of fine pale quartz sand. International travel brochures often group this entire coastal corridor under the single label of My Khe. On the ground, the coast divides into six distinct maritime sectors. High-rise urban beaches along Vo Nguyen Giap Boulevard transition within **15 minutes** into gated five-star resort strands at Non Nuoc, granitic jungle coves around Son Tra, digital nomad surf breaks at An Thuong, and thatched-roof fishing villages bordering Hoi An Ancient Town.
@@ -38,7 +37,7 @@ Selecting where to book your hotel or spend your beach days depends on your trav
 
 ### My Khe & Pham Van Dong Beaches: The Serviced Urban Core
 
-Stretching **4.2 kilometers** along Vo Nguyen Giap Boulevard from East Sea Park (*Cong Vien Bien Dong*) south to Nguyen Van Thoai Street, [My Khe Beach](/destinations/best-things-to-do-in-da-nang/) serves as Vietnam's cleanest and most heavily patrolled city shoreline. Only **3.5 km** (**8 minutes** by taxi for **65,000 VND / $2.60 USD**) from Dragon Bridge (*Cau Rong*) and **6.5 km** (**15 minutes**, **110,000 VND / $4.40 USD**) from Da Nang International Airport (DAD), this sector pairs wide **60-meter to 90-meter** low-tide sandbanks with immediate city convenience.
+Stretching **4.2 kilometers** along Vo Nguyen Giap Boulevard from East Sea Park (*Cong Vien Bien Dong*) south to Nguyen Van Thoai Street, [My Khe Beach](/destinations/best-things-to-do-in-da-nang/) is Vietnam's cleanest and most heavily patrolled city shoreline. Only **3.5 km** (**8 minutes** by taxi for **65,000 VND / $2.60 USD**) from Dragon Bridge (*Cau Rong*) and **6.5 km** (**15 minutes**, **110,000 VND / $4.40 USD**) from Da Nang International Airport (DAD), this sector pairs wide **60-meter to 90-meter** low-tide sandbanks with immediate city convenience.
 
 The Management Board of Son Tra Peninsula and Da Nang Tourist Beaches operates staffed lifeguard towers along three numbered swimming zones (*Bai tam so 1, 2, 3*) plus Pham Van Dong Park from **04:30 to 19:00** between April and September (and **05:00 to 18:00** in winter). Bright yellow and red floating buoy lines cordon off swimmer-only zones **50 meters to 80 meters** offshore, physically blocking jet-skis and parasailing boats from entering bathing areas. Municipal concrete changing rooms at Pham Van Dong Park and Sao Bien charge fixed statutory rates: **5,000 VND ($0.20 USD)** for a freshwater rinse, **10,000 VND ($0.40 USD)** for soap showers, and **5,000 VND to 10,000 VND ($0.20 to $0.40 USD)** for guarded motorbike parking.
 

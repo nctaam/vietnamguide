@@ -91,9 +91,12 @@ add_action('wp_head', static function (): void {
 }, 2);
 
 /**
- * Output Mobile QR Transfer Modal and global bridge in footer.
+ * Output Mobile QR Transfer Modal and global bridge in footer (only on interactive toolkit pages).
  */
 add_action('wp_footer', static function (): void {
+    if (function_exists('wp_style_is') && ! wp_style_is('vietnamguide-toolkit-core', 'enqueued') && ! wp_style_is('vietnamguide-toolkit-core', 'done')) {
+        return;
+    }
     ?>
     <div id="vg-qr-modal" class="vg-qr-modal" role="dialog" aria-modal="true" aria-labelledby="vg-qr-modal-title" hidden>
         <div class="vg-qr-backdrop" data-vg-qr-close></div>

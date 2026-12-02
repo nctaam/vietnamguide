@@ -6,15 +6,14 @@ description: "Bus B4 (50,000 VND, 75 mins) from Dong Hoi station vs taxis (350,0
 travel_cluster: "phong_nha_caves"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 9
-word_count: 1824
+reading_time_minutes: 8
+word_count: 1535
 ---
-
 # Dong Hoi to Phong Nha Transport: Bus, Taxi, and Motorbike Route
 
-Positioned along the central coast of Vietnam, the coastal city of **Dong Hoi** (*Đồng Hới*) serves as the essential air and rail transport gateway for travelers journeying into **Phong Nha-Ke Bang National Park**. Because the rural village of **Phong Nha** (centered on Son Trach commune) possesses neither an airport nor a passenger train terminus, every independent visitor arriving by national public transport must bridge the final 45 km overland gap.
+Positioned along the central coast of Vietnam, the coastal city of **Dong Hoi** (*Đồng Hới*) is the essential air and rail transport gateway for travelers journeying into **Phong Nha-Ke Bang National Park**. Because the rural village of **Phong Nha** (centered on Son Trach commune) possesses neither an airport nor a passenger train terminus, every independent visitor arriving by national public transport must bridge the final 45 km overland gap.
 
-This transit corridor connects coastal transport hubs—specifically **Dong Hoi Railway Station** (*Ga Đồng Hới*) on the North-South mainline and **Dong Hoi Airport** (*Sân bay Đồng Hới*, code: VDH)—with the limestone karst foothills of the Annamite Range.
+This transit corridor connects coastal transport hubs (specifically **Dong Hoi Railway Station** (*Ga Đồng Hới*) on the North-South mainline and **Dong Hoi Airport** (*Sân bay Đồng Hới*, code: VDH)) with the limestone karst foothills of the Annamite Range.
 
 Travelers can choose between affordable provincial buses, fixed-rate metered taxis, shared hotel minivans, and self-drive motorbike rentals. This logistical guide provides verified timetables, fare structures, dawn arrival protocols, and route-planning advice for 2026.
 
@@ -164,29 +163,4 @@ Arriving at dawn on the SE1 or SE3 sleeper train means you can check your bag in
 | **Dark Cave (Hang Tối) Full Combo** | 21 km west of town | 30 mins drive + 3 hours | 450,000 VND ($18.00) zipline/mud/kayak | Basic kayak-only entry costs 250,000 VND ($10.00). |
 | **Phong Nha Botanical Garden** | 12 km from town | 20 mins drive + 2 hours hike | 40,000 VND ($1.60) adult entry | Easy half-day loop with Gio Waterfall trail. |
 
-Pay close attention to the revised 2026 statutory admission at **Paradise Cave**: adult tickets now stand at **270,000 VND ($10.80 USD)**—replacing the older 250,000 VND figure still quoted on outdated blogs—while children measuring 1.1 m to 1.3 m pay 135,000 VND ($5.40 USD). Larger 6-to-8-seat electric carts along the 1.6 km shaded forest approach run 150,000 VND to 250,000 VND ($6.00 to $10.00 USD). At **Phong Nha Cave**, the mandatory 550,000 VND ($22.00 USD) dragon boat charter is charged per hull rather than per guest. Pairing up with other arrivals at the Son Trach pier desk cuts your boat share under 100,000 VND ($4.00 USD). Adding Tien Son Dry Cave above the river cavern costs an extra 80,000 VND ($3.20 USD) ticket plus 50,000 VND ($2.00 USD) for boat waiting time. Plan your full cave schedule and riverside base with our [Phong Nha travel guide](/destinations/phong-nha-travel-guide/), [where to stay in Phong Nha](/destinations/where-to-stay-in-phong-nha/), and [Phong Nha cave treks guide](/plan/phong-nha-cave-treks/).
-
----
-
-## Frequently Asked Questions
-
-### Is there a direct train from Hanoi or Hue all the way to Phong Nha?
-No. The North-South railway line runs along Vietnam's coastal plain through Dong Hoi, whereas Phong Nha sits 45 km inland in the limestone karst mountains. All train passengers must disembark at **Dong Hoi Railway Station** and transfer overland via bus, taxi, or minivan.
-
-### How much should a taxi cost from Dong Hoi to Phong Nha?
-A fair, standard flat rate negotiated directly with licensed taxi drivers (Mai Linh, Sun Taxi) is **400,000 to 450,000 VND** ($16.00–$18.00 USD) for a 4-seat sedan, or **500,000 to 600,000 VND** ($20.00–$24.00 USD) for a 7-seat vehicle. Always agree on the total price before placing luggage inside the trunk.
-
-### Does Bus B4 operate on weekends and public holidays?
-Yes. Bus B4 operates 365 days a year, including Saturdays, Sundays, and major Vietnamese national holidays like Tet (Lunar New Year), though frequencies may reduce slightly during the first two days of the lunar calendar.
-
-### Can I leave my heavy luggage at Dong Hoi Railway Station?
-Dong Hoi Railway Station maintains a basic luggage storage service at the baggage parcels office beside platform 1, charging 30,000–50,000 VND per bag per day. However, unless you plan to explore Dong Hoi city on foot without staying in Phong Nha, it is far more practical to bring your luggage with you to your Phong Nha hotel.
-
-### Is the road from Dong Hoi to Phong Nha difficult to drive on a scooter?
-The road is straightforward, fully paved, and lacks steep mountain grades. The first 15 km along National Route 1A carries moderate truck and intercity coach traffic, requiring focused defensive driving. Once you turn westward onto Provincial Road DT562 at Hoan Lao, traffic thins considerably and the route becomes a peaceful, enjoyable ride through rolling countryside.
-
----
-
-## Related Phong Nha & North-Central Field Guides
-
-- [Where to Stay in Dong Hoi (2026): Nhat Le Beach & Hotels](/destinations/where-to-stay-in-dong-hoi/): Nhat Le beachfront resorts vs Dong Hoi railway station transit hotels 45 km south of Phong Nha. 2026 nightly rates, cave shuttles, and area advice.
+Pay close attention to the revised 2026 statutory admission at **Paradise Cave**: adult tickets now stand at **270,000 VND ($10.80 USD)** (replacing the older 250,000 VND figure still quoted on outdated blogs) while children measuring 1.1 m to 1.3 m pay 135,000 VND ($5.40 USD). Larger 6-to-8-seat electric carts along the 1.6 km shaded forest approach run 150,000 VND to 250,000 VND ($6.00 to $10.00 USD). At **Phong Nha Cave**, the mandatory 550,000 VND ($22.00 USD) dragon boat charter is charged per hull rather than per guest. Pairing up with other arrivals at the Son Trach pier desk cuts your boat share under 100,000 VND ($4.00 USD). Adding Tien Son Dry Cave above the river cavern costs an extra 80,000 VND ($3.20 USD) ticket plus 50,000 VND ($2.00 USD) for boat waiting time. Plan your full cave schedule and riverside base with our [Phong Nha travel guide](/destinations/phong-nha-travel-guide/), [where to stay in Phong Nha](/destinations/where-to-stay-in-phong-nha/), and [Phong Nha cave treks guide](/plan/phong-nha-cave-treks/).

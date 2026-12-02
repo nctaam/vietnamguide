@@ -7,9 +7,8 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1897
+word_count: 1872
 ---
-
 # Vietnam SIM Card: Airport vs City Stores Guide (2026)
 
 Landing at Noi Bai (`HAN`) or Tan Son Nhat (`SGN`) without mobile data creates an immediate logistical bottleneck. Free airport Wi-Fi frequently drops connection outside the glass arrival doors, exactly where you need to summon a Grab car or verify a hotel pin `28 km` away. Yet walking up to the first illuminated telecom booth in the terminal often results in paying `350,000 VND` (`$14.00 USD`) for a card that stops working after five days.
@@ -119,9 +118,9 @@ Before buying a data-only eSIM, consider your app setup. Review our [Vietnam Tra
 
 ---
 
-## 6. Step-by-Step Protocol by Traveler Profile
+## 6. Step-by-Step Setup by Arrival Style
 
-> **Field Note:** Always photograph your physical SIM plastic card frame before tossing it away. That card displays your 8-digit PUK unlock code and your printed `+84` subscriber number, which you will need if you accidentally lock your SIM PIN or top up data via a convenience store terminal.
+> **SIM backup tip:** Always photograph your physical SIM plastic card frame before tossing it away. That card displays your 8-digit PUK unlock code and your printed `+84` subscriber number, which you will need if you accidentally lock your SIM PIN or top up data via a convenience store terminal.
 
 1. **The Daytime Arrival (`07:00–19:00`) Staying `10+ Days`:** Pre-register **Grab** on your home phone number before flying. Land at `HAN` or `SGN`, connect to terminal Wi-Fi (or use a cheap `$4.50 USD` `1 GB` Airalo eSIM) to book your `45-minute` airport ride into the city (`180,000–300,000 VND` / `$7.20–$12.00 USD`). The next morning, walk `10 minutes` to an official **Viettel Store** (`26 Hang Dau` in Hanoi or `166C Tran Hung Dao` in HCMC) and pay `185,000 VND` (`$7.40 USD`) for an official passport-registered **SD135** (`5 GB/day`) SIM or eSIM.
 2. **The Midnight Arrival (`22:00–05:00`) or Short `4-Day` Trip:** Buy a local eSIM online (`$10.00–$15.00 USD`) before boarding, or use an official carrier-branded counter inside the arrival hall (`250,000–350,000 VND`). Run the `KTTK` to `191` SMS verification before stepping outside to the taxi curb.
@@ -143,9 +142,3 @@ Official **Viettel**, **Vinaphone**, and **MobiFone** prepaid plans support full
 
 ### Which carrier works best for rural Ha Giang Loop, Phong Nha, and island routes?
 Pick **Viettel** without hesitation. Across the **350 km** [Ha Giang Loop](/destinations/ha-giang-loop-planning-guide/) (including Dong Van **145 km** north of Ha Giang City and Ma Pi Leng Pass **22 km** outside Meo Vac), inland valleys **45 km** from Dong Hoi in [Phong Nha](/destinations/phong-nha-travel-guide/), and offshore islands like Con Dao (**185 km** from Vung Tau), Viettel's military-built tower network holds steady 4G signal where Vinaphone and MobiFone frequently drop out. See our full carrier comparison in [SIM & eSIM Vietnam](/plan/sim-esim-vietnam/) before locking in a multi-week mountain route.
-
----
-
-## Related Vietnam Planning & Route Field Guides
-
-- [Vietnam Airport Arrival Checklist](/plan/vietnam-airport-arrival-checklist/): Use this Vietnam airport arrival checklist to handle documents, luggage, SIM or eSIM, small cash, verified transport, scams, and first-night decisions.

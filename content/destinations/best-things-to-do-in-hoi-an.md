@@ -9,7 +9,6 @@ author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
 word_count: 1867
 ---
-
 # Best Things to Do in Hoi An: What Is Actually Worth It
 
 Between the 15th and 19th centuries, [Hoi An](/destinations/hoi-an-ancient-town-guide/) operated as Faifo, one of Southeast Asia's primary maritime trading ports. Merchant vessels from Japan, China, Portugal, the Netherlands, and India anchored along the Thu Bon River estuary (`6 km` inland from the East Sea), trading raw silk, cinnamon, ceramics, and medicinal resins. When river siltation shifted deep-water shipping `30 km` north to [Da Nang](/destinations/da-nang-travel-guide/) in the late 19th century, Hoi An bypassed industrial demolition, preserving an intact grid of more than `800` historic timber structures.
@@ -64,7 +63,7 @@ To walk the `1.5 km` heritage corridor along Tran Phu, Nguyen Thai Hoc, and Bach
 Renting a single-speed city bicycle (`30,000–50,000 VND` / `$1.20–$2.00 USD` per `24 hours`, or provided free by most mid-range homestays) unlocks the flat alluvial plains north and east of the town center.
 
 ### Stop 1: Tra Que Vegetable Village (`3.5 km` North)
-Pedal `3.5 km` north (`12 minutes` from the Old Town along Hai Ba Trung Street, turning right before the De Vong River bridge) to reach **Tra Que Vegetable Village** (*Làng rau Trà Quế*). Occupying `40 hectares` of sandy soil between the De Vong River and Tra Que Lagoon, over `200` farming households cultivate `20+` varieties of aromatic herbs—including sawtooth coriander (*ngò gai*), purple perilla (*tía tô*), fish mint (*diếp cá*), and sweet basil—without synthetic chemical fertilizers.
+Pedal `3.5 km` north (`12 minutes` from the Old Town along Hai Ba Trung Street, turning right before the De Vong River bridge) to reach **Tra Que Vegetable Village** (*Làng rau Trà Quế*). Occupying `40 hectares` of sandy soil between the De Vong River and Tra Que Lagoon, over `200` farming households cultivate `20+` varieties of aromatic herbs (including sawtooth coriander (*ngò gai*), purple perilla (*tía tô*), fish mint (*diếp cá*), and sweet basil) without synthetic chemical fertilizers.
 
 The official community entrance ticket costs `35,000 VND` (`$1.40 USD`) per person. Farmers fertilize their raised beds every morning between `06:00` and `08:00` using `300 kg` loads of organic river algae (*rong*) raked from the brackish lagoon. Visitors can join a `3.5-hour` farm-to-table cooking class (`650,000–950,000 VND` / `$25.50–$37.25 USD`), which includes a `45-minute` wet market walk, soil raking with bamboo shoulder poles (*đòn gánh*), a `20-minute` lemongrass herbal foot soak, and cooking crispy *Bánh xèo* pancakes and *Tam hữu* herb rolls.
 
