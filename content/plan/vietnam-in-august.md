@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 14
-word_count: 2769
+word_count: 2773
 ---
 August marks the late summer transition across the 1,650 km length of Vietnam. Domestic family vacation crowds taper off after August 15 as schools prepare for the new academic year. Hotel tariffs drop 20% to 35% along the coast, opening quiet beach pockets and immediate flight availability for international travelers.
 
@@ -37,7 +37,7 @@ Regional weather patterns in August reflect distinct orographic rain shadows and
 
 In the northern mountains, elevations between 1,000 meters and 1,600 meters temper the tropical heat. [Sa Pa](/destinations/sapa-travel-guide/) and [Mu Cang Chai](/destinations/mu-cang-chai-travel-guide/) record 23°C to 26°C daytime highs and crisp 17°C nights. Terraces begin turning yellow. By August 20, rice paddies across La Pan Tan, Che Cu Nha, and Muong Hoa valley shift into yellow-green hues ahead of the September harvest. Monthly rain totals 280 mm to 300 mm, falling primarily between 18:00 and 04:00, leaving 5.5 hours to 6.0 hours of morning sunshine for 12 km ridge hikes. Guided day treks in Sa Pa cost 650,000 VND ($26.00 USD) plus a 70,000 VND ($2.80 USD) village entry permit, while the Sun World Fansipan cable car (850,000 VND / $34.00 USD round-trip) ascends to the 3,143-meter summit in 20 minutes.
 
-Along the 350 km [Ha Giang Loop](/destinations/ha-giang-loop-planning-guide/) on National Route QL4C, summer rains swell waterfalls across Du Gia and keep corn and rice valleys bright green. Travelers riding 150cc manual motorcycles (350,000 VND / $14.00 USD per day) or hiring an Easy Rider guide (1,200,000 VND / $48.00 USD per day including fuel) should complete daily 90 km stages between 07:30 and 15:30 before late-afternoon clouds gather over the 1,500-meter Ma Pi Leng Pass. Boat tours through Tu San canyon on the Nho Que River cost 120,000 VND ($4.80 USD) for 45 minutes.
+Along the 350 km [Ha Giang Loop](/destinations/ha-giang-loop-planning-guide/) on National Route QL4C, summer rains swell waterfalls across Du Gia and keep corn and rice valleys bright green. Travelers riding 150cc manual motorcycles (350,000 VND / $14.00 USD per day) or hiring an Easy Rider guide (1,200,000 VND / $48.00 USD per day including fuel) should complete daily 90 km stages between 07:30 and 15:30 before late-afternoon clouds gather over the 1,500-meter Ma Pi Leng Pass. Boat tours through Tu San canyon on the Nho Que River cost 150,000 VND ($5.80 USD, inclusive of dock shuttle) for 45 minutes.
 
 Eastward in [Cao Bang](/destinations/cao-bang-travel-guide/), August brings peak water volume to Ban Gioc Waterfall along the Quay Son River, 280 km from Hanoi (6.5 hours by sleeper bus for 340,000 VND / $13.60 USD). The 300-meter-wide cascades roar with summer runoff; entry costs 45,000 VND ($1.80 USD) and bamboo rafts cost 50,000 VND ($2.00 USD) for a 30-minute ride.
 

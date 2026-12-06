@@ -40,6 +40,7 @@
   --vg-wide: 1280px;
   --vg-reading: 760px;
   --vg-header-height: 76px;
+  --vg-cookie-offset: 88px;
 }
 
 *,
@@ -2076,7 +2077,7 @@ body:has(.vg-guide-experience) .vg-back-to-top {
 }
 
 body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top {
-  bottom: 88px;
+  bottom: var(--vg-cookie-offset, 88px);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2389,7 +2390,7 @@ body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top
     height: 44px;
   }
   body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top {
-    bottom: 152px;
+    bottom: var(--vg-cookie-offset, 184px);
   }
   .vg-cookie-banner {
     padding: 12px 16px max(12px, env(safe-area-inset-bottom, 12px));

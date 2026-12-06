@@ -68,20 +68,46 @@ $footer_data = vg_homepage_data();
 </div>
 <script>
 (function() {
+    document.addEventListener('click', function(e) {
+        var btn = e.target && e.target.closest ? e.target.closest('[data-vg-print]') : null;
+        if (btn && !e._vgPrinted && !btn.hasAttribute('onclick') && typeof window.print === 'function') {
+            e._vgPrinted = true;
+            window.print();
+        }
+    });
     try {
         var consent = localStorage.getItem('vg_cookie_consent');
         var b = document.getElementById('vg-cookie-consent');
+        function syncCookieOffset() {
+            if (b && !b.hasAttribute('hidden') && !b.hasAttribute('data-vg-closing') && b.offsetHeight > 0) {
+                document.documentElement.style.setProperty('--vg-cookie-offset', (b.offsetHeight + 16) + 'px');
+            } else {
+                document.documentElement.style.removeProperty('--vg-cookie-offset');
+            }
+        }
         if (b) { b.style.display = 'none'; b.setAttribute('hidden', ''); }
         if (!consent && b) {
             b.removeAttribute('hidden');
             b.style.display = 'block';
+            syncCookieOffset();
+            document.dispatchEvent(new CustomEvent('vg:banner-shown'));
+            window.addEventListener('resize', syncCookieOffset, { passive: true });
             var acceptBtn = document.getElementById('vg-cookie-accept');
             var declineBtn = document.getElementById('vg-cookie-decline');
             function closeBanner() {
+                if (b.hasAttribute('data-vg-closing')) return;
+                var hadFocus = document.activeElement && b.contains(document.activeElement);
                 b.setAttribute('data-vg-closing', '1');
+                document.documentElement.style.removeProperty('--vg-cookie-offset');
                 document.dispatchEvent(new CustomEvent('vg:banner-closed'));
                 b.style.opacity = '0';
                 b.style.transform = 'translateY(16px)';
+                if (hadFocus) {
+                    var mainEl = document.getElementById('main');
+                    if (mainEl && typeof mainEl.focus === 'function') {
+                        mainEl.focus({ preventScroll: true });
+                    }
+                }
                 setTimeout(function() {
                     b.style.display = 'none';
                     b.setAttribute('hidden', '');
@@ -120,7 +146,7 @@ $footer_data = vg_homepage_data();
                 });
             }
             document.addEventListener('keydown', function(e) {
-                if (e.key === 'Escape' && b && !b.hasAttribute('hidden')) {
+                if (e.key === 'Escape' && b && !b.hasAttribute('hidden') && !b.hasAttribute('data-vg-closing')) {
                     closeBanner();
                 }
             });

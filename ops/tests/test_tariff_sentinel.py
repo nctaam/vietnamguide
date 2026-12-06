@@ -598,6 +598,39 @@ class TariffSentinelTests(unittest.TestCase):
             clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
             self.assertTrue(clean_res['passed'], f"Valid Round 9 facts triggered false positive: {clean_res}")
 
+    def test_round10_review_ground_truth_and_typo_drifts(self):
+        """Regression test for Round 10 verified 2026 drifts: 87 Ma May 10k adult, Nho Que 120k, Ha Giang permit 150k, Tuan Chau 40k port fee, pre-Decree 168 1M-2M fine, and corrupted toponyms."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            (tmp_content / 'round10_drifts.md').write_text(
+                "Visit Heritage House at 87 Phố Mã Mây (10,000 VND / $0.40).\n"
+                "Nho Que River boat tickets cost 120,000 VND per adult.\n"
+                "Dong Van border permit costs 150,000 VND per person.\n"
+                "Tuan Chau port terminal fee is 40,000 VND per passenger.\n"
+                "Riding without a valid driving license carries fines of 1,000,000 to 2,000,000 VND.\n"
+                "Explore Bãiài and Đoàn Văn karst valleys.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 6, f"Expected >= 6 Round 10 drifts, got: {res['drifts']}")
+
+            (tmp_content / 'round10_drifts.md').write_text(
+                "Visit Heritage House at 87 Phố Mã Mây (20,000 VND adult; 10,000 VND student/senior).\n"
+                "Nho Que River boat tickets cost 150,000 VND per adult inclusive of shuttle.\n"
+                "Dong Van border permit costs $10 USD (~250,000 VND) per person.\n"
+                "Tuan Chau port terminal fee is 60,000 VND per passenger.\n"
+                "Under Decree 168/2024/ND-CP, riding without a valid driving license carries fines of 2,000,000 to 4,000,000 VND (<=125cc) or 6,000,000 to 8,000,000 VND (>125cc).\n"
+                "Explore Bãi Dài and Đồng Văn karst valleys.\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 10 facts triggered false positive: {clean_res}")
+
 
 if __name__ == '__main__':
     unittest.main()

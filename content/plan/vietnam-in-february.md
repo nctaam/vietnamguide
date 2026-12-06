@@ -49,7 +49,7 @@ North of the 496-meter Hải Vân Pass, [Hue](/destinations/hue-imperial-city-gu
 
 ### Southern Vietnam: Peak Dry Season and Marine Clarity
 
-Southern Vietnam operates at peak dry-season stability throughout February. [Ho Chi Minh City](/destinations/ho-chi-minh-city-travel-guide/) records highs of 31–34°C with 4mm of rain. Morning walks along Đường Đồng Khởi, Phố đi bộ Nguyễn Huệ, and Chợ Lớn (6 km west, 20 minutes by taxi) stay comfortable between 07:00 and 10:30.
+Peak dry-season stability holds across Southern Vietnam throughout February. [Ho Chi Minh City](/destinations/ho-chi-minh-city-travel-guide/) records highs of 31–34°C with 4mm of rain. Morning walks along Đường Đồng Khởi, Phố đi bộ Nguyễn Huệ, and Chợ Lớn (6 km west, 20 minutes by taxi) stay comfortable between 07:00 and 10:30.
 
 Offshore islands in the Gulf of Thailand hit peak marine clarity. [Phu Quoc](/destinations/phu-quoc-travel-guide/) maintains 29–32°C air temperatures, 27°C water, and 0.5-meter swells along Bãi Sao. Snorkeling boats departing Bến An Thới (26 km south of Dương Đông, 35 minutes drive) encounter 15 meters to 20 meters of underwater visibility. On the mainland, Mũi Né (185 km east via `CT01`, 2.5 hours) delivers 26–31°C sunshine, while Côn Đảo (230 km offshore, 45 minutes flight from `SGN`) sees trade winds calm by late February.
 

@@ -215,33 +215,41 @@
 }
 
 .vg-vc-slider::-webkit-slider-runnable-track {
-  height: 6px;
-  border-radius: 3px;
+  height: 8px;
+  border-radius: var(--vg-radius-sm);
   background: var(--vg-limestone);
 }
 
 .vg-vc-slider::-moz-range-track {
-  height: 6px;
-  border-radius: 3px;
+  height: 8px;
+  border-radius: var(--vg-radius-sm);
   background: var(--vg-limestone);
 }
 
 .vg-vc-slider::-webkit-slider-thumb {
   appearance: none;
   -webkit-appearance: none;
-  width: 22px;
-  height: 22px;
+  width: 24px;
+  height: 24px;
   margin-top: -8px;
+  box-sizing: border-box;
   border-radius: 50%;
   background: var(--vg-blue);
   border: 3px solid var(--vg-white);
   box-shadow: var(--vg-shadow-sm);
   cursor: pointer;
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+
+.vg-vc-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: var(--vg-ink);
 }
 
 .vg-vc-slider::-moz-range-thumb {
-  width: 22px;
-  height: 22px;
+  width: 24px;
+  height: 24px;
+  box-sizing: border-box;
   border-radius: 50%;
   background: var(--vg-blue);
   border: 3px solid var(--vg-white);
@@ -391,8 +399,8 @@
 }
 
 .vg-vc-verdict-banner.status-evisa .vg-vc-verdict-status-badge {
-  background: var(--vg-blue, #173b56);
-  color: #ffffff;
+  background: var(--vg-blue);
+  color: var(--vg-white);
 }
 
 .vg-vc-verdict-banner.status-evisa .vg-vc-badge-dot {
@@ -411,8 +419,8 @@
 }
 
 .vg-vc-verdict-banner.status-warning .vg-vc-verdict-status-badge {
-  background: var(--vg-gold-text, #7e5802);
-  color: #ffffff;
+  background: var(--vg-gold-text);
+  color: var(--vg-white);
 }
 
 .vg-vc-verdict-banner.status-warning .vg-vc-badge-dot {
@@ -875,8 +883,8 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: var(--vg-blue, #173b56);
-  color: #ffffff;
+  background: var(--vg-blue);
+  color: var(--vg-white);
   border: none;
   border-radius: 8px;
   padding: 12px 20px;

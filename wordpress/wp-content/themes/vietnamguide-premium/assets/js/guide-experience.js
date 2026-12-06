@@ -144,18 +144,31 @@
     if (!dock || !dock.style) {
       return;
     }
-    var banner = typeof document.querySelector === 'function' ? document.querySelector('.vg-cookie-banner, .vg-pwa-banner') : null;
-    var bannerVisible = Boolean(
-      banner &&
-      typeof banner.hasAttribute === 'function' &&
-      !banner.hasAttribute('hidden') &&
-      !banner.hasAttribute('data-vg-closing') &&
-      (!banner.style || banner.style.display !== 'none') &&
-      (typeof banner.offsetHeight !== 'number' || banner.offsetHeight > 0)
-    );
-    if (bannerVisible) {
-      var bannerHeight = typeof banner.offsetHeight === 'number' && banner.offsetHeight > 0 ? banner.offsetHeight : 64;
-      dock.style.bottom = (bannerHeight + 16) + 'px';
+    var banners = [];
+    if (typeof document.querySelectorAll === 'function') {
+      banners = Array.prototype.slice.call(document.querySelectorAll('.vg-cookie-banner, .vg-pwa-banner'));
+    } else if (typeof document.querySelector === 'function') {
+      var firstBanner = document.querySelector('.vg-cookie-banner, .vg-pwa-banner');
+      if (firstBanner) banners = [firstBanner];
+    }
+    var maxBannerHeight = 0;
+    for (var i = 0; i < banners.length; i++) {
+      var banner = banners[i];
+      var isVisible = Boolean(
+        banner &&
+        typeof banner.hasAttribute === 'function' &&
+        !banner.hasAttribute('hidden') &&
+        !banner.hasAttribute('data-vg-closing') &&
+        (!banner.style || banner.style.display !== 'none') &&
+        (typeof banner.offsetHeight !== 'number' || banner.offsetHeight > 0)
+      );
+      if (isVisible) {
+        var h = typeof banner.offsetHeight === 'number' && banner.offsetHeight > 0 ? banner.offsetHeight : 64;
+        if (h > maxBannerHeight) maxBannerHeight = h;
+      }
+    }
+    if (maxBannerHeight > 0) {
+      dock.style.bottom = (maxBannerHeight + 16) + 'px';
     } else if (dock.style.bottom) {
       dock.style.bottom = '';
     }
@@ -209,6 +222,7 @@
   }
   if (typeof document.addEventListener === 'function') {
     document.addEventListener('vg:consent', syncDockClearance);
+    document.addEventListener('vg:banner-shown', syncDockClearance);
     document.addEventListener('vg:banner-closed', syncDockClearance);
   }
 
@@ -255,6 +269,7 @@
     closeBtn.addEventListener('click', function (e) {
       if (e && typeof e.stopPropagation === 'function') e.stopPropagation();
       toggleTools(false);
+      if (toolsBtn && typeof toolsBtn.focus === 'function') toolsBtn.focus();
     });
   }
 

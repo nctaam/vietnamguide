@@ -943,6 +943,62 @@ class TestThemeAssetsPipeline(unittest.TestCase):
 
         self.assertIn('body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top', homepage_css)
 
+    def test_stage236_review_a11y_print_focus_slider_aria_and_icon_unification(self):
+        """Stage 236: Zero raw hexes outside print/tokens, zero stray section-symbol icons, zero inline onclick across all PHP templates, Season Matrix 24px checkboxes & 36px reset button, slider aria-valuenow sync, dock close focus return, multi-banner dock clearance, dynamic cookie offset, non-cover .vg-guide-lede, and clean print styles."""
+        css_dir = THEME_ASSETS / 'css'
+        js_dir = THEME_ASSETS / 'js'
+        theme_root = THEME_ASSETS.parent
+
+        # 1. Zero raw hexes outside @media print & var() fallbacks across all source CSS
+        for css_path in sorted(p for p in css_dir.glob('*.css') if not p.name.endswith('.min.css')):
+            no_print = re.split(r'@media\s+print', css_path.read_text(encoding='utf-8'))[0]
+            for line_no, line in enumerate(no_print.splitlines(), 1):
+                s = line.strip()
+                if s.startswith('--') or s.startswith('/*') or s.startswith('*'):
+                    continue
+                cleaned = re.sub(r'var\([^)]+\)', '', s)
+                self.assertIsNone(
+                    re.search(r'#[0-9a-fA-F]{3,8}\b', cleaned),
+                    f"{css_path.name}:{line_no} contains raw hex outside token/var(): {s}",
+                )
+
+        # 2. Zero stray section-symbol placeholder glyphs across ALL theme PHP files
+        for php_path in sorted(theme_root.rglob('*.php')):
+            txt = php_path.read_text(encoding='utf-8')
+            self.assertNotIn('§', txt, f"{php_path.relative_to(theme_root)} contains stray '§' glyph")
+            self.assertNotIn('&sect;', txt, f"{php_path.relative_to(theme_root)} contains stray '&sect;' glyph")
+
+        # 3. WCAG 2.2 SC 2.5.8 target sizes on Season Matrix & Packing Checklist
+        sm_css = (css_dir / 'toolkit-season-matrix.css').read_text(encoding='utf-8')
+        self.assertRegex(sm_css, r'\.vg-sm-checkbox\s*\{[^}]*width:\s*24px;\s*height:\s*24px;')
+        self.assertRegex(sm_css, r'\.vg-sm-btn-reset\s*\{[^}]*min-height:\s*36px;')
+        pc_css = (css_dir / 'toolkit-packing-checklist.css').read_text(encoding='utf-8')
+        self.assertRegex(pc_css, r'\.vg-checklist-btn-text\s*\{[^}]*min-height:\s*36px;')
+
+        # 4. Slider aria-valuenow sync & unified 24px thumbs
+        calc_js = (js_dir / 'toolkit-cost-calculator.js').read_text(encoding='utf-8')
+        vc_js = (js_dir / 'toolkit-visa-checker.js').read_text(encoding='utf-8')
+        self.assertIn("setAttribute('aria-valuenow', String(state.days))", calc_js)
+        self.assertIn("setAttribute('aria-valuenow', String(currentDuration))", vc_js)
+
+        # 5. Dynamic cookie offset, multi-banner dock clearance, focus restoration, .vg-guide-lede & print collapse
+        footer_php = (theme_root / 'footer.php').read_text(encoding='utf-8')
+        self.assertIn('--vg-cookie-offset', footer_php)
+        self.assertIn('vg:banner-shown', footer_php)
+        self.assertIn('[data-vg-print]', footer_php)
+
+        homepage_css = (css_dir / 'homepage.css').read_text(encoding='utf-8')
+        self.assertIn('var(--vg-cookie-offset, 184px)', homepage_css)
+
+        ge_js = (js_dir / 'guide-experience.js').read_text(encoding='utf-8')
+        self.assertIn("querySelectorAll('.vg-cookie-banner, .vg-pwa-banner')", ge_js)
+        self.assertIn('vg:banner-shown', ge_js)
+
+        ge_css = (css_dir / 'guide-experience.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-guide-lede', ge_css)
+        self.assertIn('.vg-guide-experience::before', ge_css.split('@media print')[1])
+        self.assertIn('min-height: 0 !important;', ge_css.split('@media print')[1])
+
 
 if __name__ == '__main__':
     unittest.main()

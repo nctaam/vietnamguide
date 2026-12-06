@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1476
+word_count: 1484
 ---
 # Where to Stay on Cat Ba Island (2026): Best Areas
 
@@ -45,7 +45,7 @@ CAT BA ISLAND ACCOMMODATION ZONES & TRANSIT CORRIDOR (2026)
 | **Cat Co 1, 2 & 3 Cliffside Beach Coves** | Swimmers, families, couples, unobstructed karst views | 2,800,000–6,200,000 VND ($112–$248 USD) | 2.5 km to Ben Beo Pier (8 min buggy/taxi); direct elevator access to sand | Zero reclamation clutter; open Lan Ha Bay views; busy beach afternoons May–Aug |
 | **Tung Dinh Street & Cannon Fort Hillside** | Light sleepers, backpackers, mid-range value | 450,000–1,200,000 VND ($18–$48 USD) | 1.8 km to Ben Beo Pier; 10 min walk to Nui Ngoc restaurants | Quiet lake and limestone hill views away from waterfront karaoke speakers |
 | **Viet Hai Village & Xuan Dam Eco-Valleys** | Trekkers, cyclists, nature seekers, digital detox | 500,000–1,900,000 VND ($20–$76 USD) | Viet Hai: 45 min boat from Ben Beo; Xuan Dam: 12 km northwest of town | Car-free valley silence inside UNESCO Biosphere; no nightlife or ATMs |
-| **Overnight Lan Ha Bay Boutique Cruises** | Honeymooners, kayakers, 2-day/1-night splurge | 3,400,000–6,000,000 VND ($135–$240 USD) per person (all-inclusive) | Embarks from Ben Beo Pier (11:30–12:00) or Got / Tuan Chau piers | Anchors in silent Three Peaches (Ba Trai Dao) or Viet Hai lagoons |
+| **Overnight Lan Ha Bay Boutique Cruises** | Honeymooners, kayakers, 2-day/1-night splurge | 3,400,000–6,000,000 VND ($135–$240 USD) per person (all-inclusive) | Embarks from Ben Beo Pier (11:30–12:00) or Dong Bai / Tuan Chau piers | Anchors in silent Three Peaches (Ba Trai Dao) or Viet Hai lagoons |
 
 > [!WARNING]
 > **Crucial 2026 Cat Ba Town Waterfront Reality Check:** A massive central bay reclamation project occupies the former inner harbor directly in front of **1 Thang 4 Street**. While town remains the easiest base for restaurants, ATMs, and bus drop-offs, central 1 Thang 4 hotels now overlook construction infill rather than fishing boats. Pick hotels on the southern **Nui Ngoc / Tung Dinh hillside** or **Cat Co 1, 2 & 3 coves** if you want natural water views!
@@ -81,7 +81,7 @@ Deep inside a limestone valley surrounded by primary jungle sits **Viet Hai Anci
 
 ## 5. Overnight Lan Ha Bay Boutique Cruises: Sleeping on the Bay
 
-Travelers debating between two nights on land in Cat Ba Town versus one night aboard a boat should weigh the after-hours calm of **Lan Ha Bay**. Embarking from **Ben Beo Pier** (or Got / Tuan Chau marinas), smaller **10-to-25-cabin wooden and steel junks** sail past day-boat crowds to drop anchor in secluded southern lagoons near **Three Peaches Beach (Ba Trái Đào)** and **Viet Hai**.
+Travelers debating between two nights on land in Cat Ba Town versus one night aboard a boat should weigh the after-hours calm of **Lan Ha Bay**. Embarking from **Ben Beo Pier** (or Dong Bai / Tuan Chau marinas, after Got Pier closed in March 2024), smaller **10-to-25-cabin wooden and steel junks** sail past day-boat crowds to drop anchor in secluded southern lagoons near **Three Peaches Beach (Ba Trái Đào)** and **Viet Hai**.
 
 Overnight cruise packages cost 3,400,000 to 6,000,000 VND ($135 to $240 USD) per person all-inclusive. That price bundles an en-suite ocean-view cabin, four seafood meals, sunset and dawn kayaking through hidden lagoons, and squid fishing. While a town hotel gives you cheaper evening street food and bar options, sleeping on the water lets you kayak mirror-still karsts at 06:30 before a single day boat leaves Ben Beo harbor.
 

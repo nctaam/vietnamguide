@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1682
+word_count: 1687
 ---
 November divides Vietnam into three contrasting climate zones across its 1,650 km coastline. Northern provinces enjoy dry autumn air and clear mountain views. Southern provinces exit the monsoon and enter sunny dry-season conditions. Caught between them, Central Vietnam endures its wettest month, marked by heavy downpours and flooding in Hue and Hoi An.
 
@@ -34,7 +34,7 @@ Clear skies make the north Vietnam's premier outdoor zone in November.
 
 Hanoi enters its late-autumn season. Deciduous dracontomelon (*cay sau*) trees shed yellow leaves along Phan Dinh Phung Street and around Hoan Kiem Lake. Morning walks require only a light sweater. Transit from Noi Bai Airport (HAN) into the Old Quarter covers 30 km and takes 55 minutes via Express Bus 86 for 45,000 VND, or 40 minutes by GrabCar for 280,000 VND ($11.20). Hot egg coffee costs 45,000 VND. Guided 3-hour walking food tours run 650,000 VND.
 
-Along the northern border, Ha Giang hosts the Buckwheat Flower Festival (*Le hoi Hoa Tam Giac Mach*) throughout November. Valleys across Quan Ba, Dong Van, and Meo Vac turn pink. Nightly VIP buses depart Hanoi's My Dinh Station at 21:00, covering 300 km to Ha Giang City in 6.5 hours for 350,000 VND. Riding the 350 km Ha Giang Loop over the 1,500-meter Ma Pi Leng Pass takes 3 to 4 days. Motorbike rentals cost 200,000 VND per day, whereas hiring an Easy Rider guide costs 1,350,000 VND ($54.00) daily. Down in Tu San Canyon, 45-minute Nho Que River boat rides cost 120,000 VND.
+Along the northern border, Ha Giang hosts the Buckwheat Flower Festival (*Le hoi Hoa Tam Giac Mach*) throughout November. Valleys across Quan Ba, Dong Van, and Meo Vac turn pink. Nightly VIP buses depart Hanoi's My Dinh Station at 21:00, covering 300 km to Ha Giang City in 6.5 hours for 350,000 VND. Riding the 350 km Ha Giang Loop over the 1,500-meter Ma Pi Leng Pass takes 3 to 4 days. Motorbike rentals cost 200,000 VND per day, whereas hiring an Easy Rider guide costs 1,350,000 VND ($54.00) daily. Down in Tu San Canyon, 45-minute Nho Que River boat rides cost 150,000 VND (inclusive of round-trip dock shuttle).
 
 Sapa enters peak cloud-hunting (*san may*) season. Cold night air traps dense cloud inversions inside Muong Hoa Valley at 1,200 meters, while peaks stay sunlit. Taking the 6.2 km Fansipan cable car (850,000 VND round-trip, 20 minutes) carries visitors to the 3,143-meter summit. Overnight Chapa Express sleeper trains (SP3) depart Ga Ha Noi at 22:00, reaching Lao Cai 296 km away in 8 hours for 780,000 VND, followed by a 35 km, 55-minute climb to Sapa via Public Bus #01 (26,000–28,000 VND) or a shared minivan (90,000–200,000 VND). Note also that November 24 is Vietnam Culture Day (a statutory public holiday under Resolution 80-NQ/TW), which increases domestic weekend demand in Hanoi and northern highland towns.
 

@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1505
+word_count: 1506
 ---
 # Where to Stay in Meo Vac (2026): Pa Vi Hexagonal H'Mong Village, Chung Pua Heritage & Nho Que Canyon
 
@@ -15,7 +15,7 @@ Sitting **22 km (45–60 minutes)** southeast of Dong Van across the **1,500m cr
 
 Geography explains the shift. Staying in **Pa Vi Village** places you **4 km (10 minutes)** from the **Ta Lang / Xin Cai Boat Ticket Station (Bến thuyền Tà Làng / Xín Cái)**, allowing you to board the first **07:30 AM** emerald boat cruise through **Tu San Canyon (Hẻm vực Tu Sản, 800m sheer limestone cliffs)** on the **Nho Que River (Sông Nho Quế)** before **10:00 AM** tour buses clog the pier. Yet Pa Vi carries a major acoustic catch: its hexagonal courtyards act as giant sound amplifiers for Easy Rider backpacker karaoke parties that run until **22:30–23:00**.
 
-> **Acoustic & Boat Timing Strategy:** If you want dead-quiet sleep in a museum-grade 100-year-old H'Mong courtyard mansion, skip the backpacker party hexagons of Pa Vi and book **Auberge de Meo Vac (Nhà cổ Chúng Pủa)** in Meo Vac Town (**5 km** away), or reserve an enclosed boutique wing inside **Meo Vac Clay House** at the entrance of Pa Vi. Whichever zone you choose, depart for the **Nho Que River Ta Lang Ticket Station (120,000 VND/person round-trip electric shuttle + motorboat ticket)** between **07:30 and 08:30 AM**, when direct morning sun illuminates the canyon walls and wait times are zero.
+> **Acoustic & Boat Timing Strategy:** If you want dead-quiet sleep in a museum-grade 100-year-old H'Mong courtyard mansion, skip the backpacker party hexagons of Pa Vi and book **Auberge de Meo Vac (Nhà cổ Chúng Pủa)** in Meo Vac Town (**5 km** away), or reserve an enclosed boutique wing inside **Meo Vac Clay House** at the entrance of Pa Vi. Whichever zone you choose, depart for the **Nho Que River Ta Lang Ticket Station (150,000 VND/person adult round-trip electric shuttle + motorboat ticket)** between **07:30 and 08:30 AM**, when direct morning sun illuminates the canyon walls and wait times are zero.
 
 ---
 
@@ -59,7 +59,7 @@ Every Sunday from **05:00 to 11:00 AM**, the **Meo Vac Sunday Market (Chợ phi�
 
 ## 3. Ta Lang & Nho Que 1 Reservoir Waterfront (Thôn Tà Làng)
 
-Instead of taking the cooperative electric shuttle bus (**120,000 VND/person** combined bus + motorboat round-trip package) down from the highway junction at **Pa Vi / Xin Cai (Bến thuyền Tà Làng / Xín Cái)**, experienced motorbike riders can descend the steep **8 km** concrete road with **48 tight hairpin switchbacks** straight to **Ta Lang Village (Thôn Tà Làng)** on the bank of the **Nho Que 1 Hydroelectric Reservoir**. Because the canyon descent hits a **25% gradient**, solo and pillion riders must keep semi-automatic and manual bikes locked in **1st gear (Số 1)** and alternate front and rear brakes to prevent brake fade. Passenger cars and **16-seat Ford Transit vans** cannot descend to the water.
+Instead of taking the cooperative electric shuttle bus (**150,000 VND/person** adult combined shuttle + motorboat round-trip package) down from the highway junction at **Pa Vi / Xin Cai (Bến thuyền Tà Làng / Xín Cái)**, experienced motorbike riders can descend the steep **8 km** concrete road with **48 tight hairpin switchbacks** straight to **Ta Lang Village (Thôn Tà Làng)** on the bank of the **Nho Que 1 Hydroelectric Reservoir**. Because the canyon descent hits a **25% gradient**, solo and pillion riders must keep semi-automatic and manual bikes locked in **1st gear (Số 1)** and alternate front and rear brakes to prevent brake fade. Passenger cars and **16-seat Ford Transit vans** cannot descend to the water.
 
 Sleeping right on the emerald river bank lets you rent a kayak (**100,000–150,000 VND / $4–$6 USD** per kayak) at **06:30 AM** and paddle between the **800m vertical cliffs of Tu San Canyon (Hẻm vực Tu Sản)** in mirror-flat water before the first commercial diesel boats start their engines at **07:30 AM**.
 

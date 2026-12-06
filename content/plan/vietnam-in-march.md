@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
-word_count: 2970
+word_count: 2974
 ---
 March represents one of the most balanced weather windows across the 1,650 km expanse of Vietnam. Spring arrives nationwide. Northern winter drizzle abates, replaced by mild warmth and mountain blossoms across high passes, while central coastal provinces enjoy clear skies and calm seas, and southern islands enter their sunny late-dry season.
 
@@ -35,7 +35,7 @@ National weather patterns split into six distinct ecological zones during March.
 
 ### Northern Highlands: Sa Pa, Ha Giang, Mu Cang Chai, and Cao Bang
 
-Winter chill recedes from the northern frontier during the first 10 days of March. Along the 350 km [Ha Giang Loop](/destinations/ha-giang-loop-planning-guide/) on National Route QL4C through Quan Ba, Yen Minh, and Dong Van, afternoon temperatures climb to 20°C, though overnight lows at 1,400 meters elevation still dip to 9°C. Pink peach blossoms (*hoa đào*) and white plum flowers (*hoa mận*) frame stone walls in Pho Bang and Lung Cu, where the flagpole entry ticket costs 40,000 VND ($1.60 USD). Boat rides through the 800-meter-deep Tu San canyon on the Nho Que River cost 120,000 VND ($4.80 USD) for a 45-minute excursion.
+Winter chill recedes from the northern frontier during the first 10 days of March. Along the 350 km [Ha Giang Loop](/destinations/ha-giang-loop-planning-guide/) on National Route QL4C through Quan Ba, Yen Minh, and Dong Van, afternoon temperatures climb to 20°C, though overnight lows at 1,400 meters elevation still dip to 9°C. Pink peach blossoms (*hoa đào*) and white plum flowers (*hoa mận*) frame stone walls in Pho Bang and Lung Cu, where the flagpole entry ticket costs 40,000 VND ($1.60 USD). Boat rides through the 800-meter-deep Tu San canyon on the Nho Que River cost 150,000 VND ($5.80 USD, inclusive of dock shuttle) for a 45-minute excursion.
 
 Over in [Sa Pa](/destinations/sapa-travel-guide/), daytime highs reach 18°C to 21°C with 55 mm of total monthly rain across 6 light shower days. Morning valley fog lifts by 09:30, opening 20 km views across the Muong Hoa valley. Guided 15 km day treks from Y Linh Ho to Ta Van cost 650,000 VND ($26.00 USD) plus a 70,000 VND ($2.80 USD) village entry ticket. Sun World Fansipan cable car tickets cost 850,000 VND ($34.00 USD) round-trip for the 20-minute ascent to 3,143 meters, where rhododendron forests (*hoa đỗ quyên*) begin blooming at 2,200 meters altitude.
 

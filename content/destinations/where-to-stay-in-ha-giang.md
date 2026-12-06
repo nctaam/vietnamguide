@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1409
+word_count: 1408
 ---
 # Where to Stay in Ha Giang (2026): Loop Bases & Stays
 
@@ -68,7 +68,7 @@ At **1,025 meters above sea level**, **Dong Van** is the commercial and historic
 
 ## 4. Night 2: Meo Vac & Pa Vi H'Mong Cultural Village (km 170)
 
-After crossing the **20 km Ma Pi Leng Pass (Đèo Mã Pì Lèng)** and taking a **120,000 VND boat cruise** (plus 30,000 VND electric shuttle) through **Tu San Canyon (Hẻm Tu Sản)** on the emerald **Nho Que River**, most riders descend into the valley of **Meo Vac** for Night 2. Because Dong Van and Meo Vac lie only 25 km apart, staying in Meo Vac allows you to linger on the Ma Pi Leng Skywalk until golden hour without backtracking.
+After crossing the **20 km Ma Pi Leng Pass (Đèo Mã Pì Lèng)** and taking a **150,000 VND combined boat cruise and round-trip electric shuttle** through **Tu San Canyon (Hẻm Tu Sản)** on the emerald **Nho Que River**, most riders descend into the valley of **Meo Vac** for Night 2. Because Dong Van and Meo Vac lie only 25 km apart, staying in Meo Vac allows you to linger on the Ma Pi Leng Skywalk until golden hour without backtracking.
 
 ### Navigating Pa Vi's Noise vs. Historic Clay Architecture
 - **Pa Vi H'Mong Cultural Village (Làng Văn Hóa Pả Vi Hạ, 550,000–1,600,000 VND / $22–$64 USD):** Built in three large hexagonal clusters at the eastern foot of Ma Pi Leng (5 km from Meo Vac town), Pa Vi features traditional H'Mong timber frames and tiled roofs. **Critical Noise Warning:** The central hexagon hosts large 20–40 rider backpacker groups that blast outdoor speakers and toast corn wine (rượu ngô / "Happy Water") until 22:30–23:00. Independent travelers seeking sleep should book outer-ring properties like **Meo Vac Clay House** (1,100,000–1,600,000 VND) or **Mong Lodge**, which enforce strict quiet hours and offer private sauna rooms.

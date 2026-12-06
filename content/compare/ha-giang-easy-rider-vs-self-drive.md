@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1783
+word_count: 1789
 ---
 # Ha Giang Easy Rider vs Self-Drive: Motorbike Route Guide
 
@@ -132,7 +132,7 @@ Understanding where expenses accrue helps determine whether the convenience of a
 - **Daily RON 95 Fuel**: Steep highland climbs burn roughly 3.5 to 4.5 liters daily at 21,500 VND to 23,000 VND per liter, averaging 85,000 VND ($3.40) to 110,000 VND ($4.40) per day or 360,000 VND ($14.40) across the 400 km circuit.
 - **Mandatory Border Zone Permit**: Foreigner immigration permit required for Dong Van, Meo Vac, Yen Minh, and Quan Ba border districts costs **230,000 VND ($9.20)** at the Ha Giang Immigration Office or Dong Van police desk.
 - **Accommodations**: Homestay private room or dorm bed in Yen Minh, Dong Van, and Du Gia runs 180,000 VND ($7.20) to 380,000 VND ($15.20) per night; 3-night total: 600,000 VND ($24.00) to 1,140,000 VND ($45.60).
-- **Meals, Sightseeing & Minor Repairs**: Budget 250,000 VND ($10.00) to 350,000 VND ($14.00) daily for meals (1,200,000 VND / $48.00 total), plus Nho Que River boat tickets (120,000 VND / $4.80), Hmong King Palace (30,000 VND / $1.20), Lung Cu Flag Tower (40,000 VND / $1.60), and roadside tube puncture patches (50,000 VND / $2.00, 20 minutes).
+- **Meals, Sightseeing & Minor Repairs**: Budget 250,000 VND ($10.00) to 350,000 VND ($14.00) daily for meals (1,200,000 VND / $48.00 total), plus Nho Que River boat tickets (150,000 VND / $5.80 inclusive of shuttle), Hmong King Palace (30,000 VND / $1.20), Lung Cu Flag Tower (40,000 VND / $1.60), and roadside tube puncture patches (50,000 VND / $2.00, 20 minutes).
 - **Total Self-Drive Cost**: Approximately **3,250,000 VND to 4,850,000 VND ($130.00 to $194.00)**, assuming zero mechanical damage or police fines.
 
 ### 2026 Stage-by-Stage Loop Distance, Riding Time & Daily Fuel Ledger (4D3N)
@@ -142,7 +142,7 @@ Understanding where expenses accrue helps determine whether the convenience of a
 | **Pre-Loop: Hanoi → Ha Giang VIP Cabin Bus** | 300 km | 6.5 hours | Included in bus fare | 350,000 VND ($14.00) each way via Expressway CT05 & QL2 |
 | **Day 1: Ha Giang → Quan Ba → Yen Minh** | 100 km | 4.5 hours | 90,000 VND ($3.50) | Border permit $10 USD (~250,000–260,000 VND); CSGT check at km 5 |
 | **Day 2: Yen Minh → Lung Cu → Dong Van** | 105 km | 5.0 hours | 100,000 VND ($4.00) | Hmong King Palace 30,000 VND ($1.20); Lung Cu 40,000 VND ($1.60) |
-| **Day 3: Dong Van → Ma Pi Leng → Du Gia** | 110 km | 5.5 hours | 110,000 VND ($4.40) | Ma Pi Leng 20 km cliff road; Nho Que boat 120,000 VND ($4.80, 60 mins) |
+| **Day 3: Dong Van → Ma Pi Leng → Du Gia** | 110 km | 5.5 hours | 110,000 VND ($4.40) | Ma Pi Leng 20 km cliff road; Nho Que boat 150,000 VND ($5.80, 60 mins incl. shuttle) |
 | **Day 4: Du Gia → Lung Tam → Ha Giang** | 85 km | 4.0 hours | 80,000 VND ($3.20) | Gravel switchbacks on DT176; Du Gia waterfall 15 mins walk |
 
 ### Easy Rider Tour Itemized Budget (4 Days / 3 Nights)
@@ -153,7 +153,7 @@ Understanding where expenses accrue helps determine whether the convenience of a
   - Certified full-face helmets, elbow guards, knee armor, and heavy rain ponchos.
   - 3 nights of private or dorm accommodations in partner homestays across Yen Minh, Dong Van, and Du Gia.
   - Family-style communal breakfasts, highland lunches, and hotpot dinners.
-  - Mandatory **$10 USD (~250,000–260,000 VND)** provincial border permit plus the 120,000 VND ($4.60) Nho Que River boat ticket.
+  - Mandatory **$10 USD (~250,000–260,000 VND)** provincial border permit plus the 150,000 VND ($5.80) Nho Que River boat ticket (inclusive of shuttle).
   - Luggage storage in Ha Giang City or trailing support-van bag transfer.
 - **Value Calculation**: Paying an extra $100.00 to $120.00 over four days buys licensed legal compliance, intact medical evacuation insurance, ethnic minority interpretation, and zero mechanical risk across 400 km of alpine passes. Before booking, cross-check route conditions in our [Ha Giang Loop Planning Guide](/destinations/ha-giang-loop-planning-guide/), [Ha Giang Safety Guide](/plan/ha-giang-safety-guide/), and [Vietnam Motorbike License Laws](/plan/vietnam-motorbike-license-laws/).
 

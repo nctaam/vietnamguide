@@ -64,6 +64,10 @@ const vcRootEl = document.getElementById('vg-visa-checker');
             const exemptionDays = countryInfo.days || 0;
             const isExempt = cat.startsWith('exemption_') && (currentDuration <= exemptionDays) && (currentEntry === 'single');
 
+            if (durationSlider) {
+                durationSlider.setAttribute('aria-valuenow', String(currentDuration));
+            }
+
             // Reset verdict classes
             verdictCard.classList.remove('status-exempt', 'status-evisa', 'status-warning');
 

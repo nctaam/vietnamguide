@@ -133,12 +133,12 @@ class TestAgSearchClient(unittest.TestCase):
             "200,000 / 150,000 VND",
             "120,000 / 150,000 VND",
             "300,000 / 250,000 / 150,000 VND",
-            "310,000 / 550,000",
+            "310,000 / 610,000–810,000 VND",
             "150,000 / 270,000 / 450,000 VND",
             "70,000 / 100,000 / 50,000 VND",
             "850,000 / 1,000,000 / 850,000 VND",
             "340,000 / 390,000 VND",
-            "45,000 / 120,000 VND",
+            "45,000 / 150,000 VND",
         ):
             self.assertIn(expected_tariff, content)
         self.assertEqual(len(re.findall(r"<h2\b", content, re.IGNORECASE)), 0)

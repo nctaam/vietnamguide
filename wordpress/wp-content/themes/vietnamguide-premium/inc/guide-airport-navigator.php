@@ -558,7 +558,7 @@ function vg_get_airport_navigator_dataset(): array
                 'id' => 'note_switch',
                 'title' => 'The 500,000 VND vs 20,000 VND Color Switch',
                 'severity' => 'High',
-                'icon' => '§',
+                'icon' => '!',
                 'pattern' => 'The 500,000 VND note (highest denomination, ~$20 USD) and the 20,000 VND note (~$0.80 USD) share an identical cyan/blue color palette. In dim vehicle lighting, the driver takes your 500k note, quickly drops it between the seats, flashes a 20k note, and angrily demands: "You only gave me 20k!"',
                 'antidote' => 'Always separate your notes beforehand. When paying cash, hold the note up, look the driver in the eye, and clearly announce: "Here is five hundred thousand VND" before handing it over.',
             ],
@@ -566,7 +566,7 @@ function vg_get_airport_navigator_dataset(): array
                 'id' => 'hotel_closed',
                 'title' => '"Your Hotel Is Closed / On Fire" Diversion',
                 'severity' => 'Medium',
-                'icon' => '§',
+                'icon' => '!',
                 'pattern' => 'During transit from the airport, the driver claims your booked hotel is closed for government inspection, undergoing noisy construction, or burned down yesterday. They offer to take you to a "much better, cheaper" hotel where they pocket a 40% kickback.',
                 'antidote' => 'Never accept route deviations. Insist firmly: "Take me to my address, my friend is already waiting for me at reception." Call your hotel reception directly if in doubt.',
             ],
@@ -883,10 +883,10 @@ function vg_render_airport_navigator_html(): string
                 <span><?php esc_html_e('Copy Airport Link', 'vietnamguide-premium'); ?></span>
             </button>
             <a href="#" class="vg-btn-share vg-btn-share--wa" id="vg-an-share-wa" target="_blank" rel="noopener noreferrer">
-                <span>WhatsApp ↗</span>
+                <span>WhatsApp</span>
             </a>
             <a href="#" class="vg-btn-share vg-btn-share--tg" id="vg-an-share-tg" target="_blank" rel="noopener noreferrer">
-                <span>Telegram ↗</span>
+                <span>Telegram</span>
             </a>
             <button type="button" class="vg-btn-share vg-btn-share--qr" id="vg-an-share-qr" aria-label="<?php esc_attr_e('Show QR code for mobile', 'vietnamguide-premium'); ?>">
                 <span><?php esc_html_e('QR to Phone', 'vietnamguide-premium'); ?></span>

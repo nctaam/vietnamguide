@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
-word_count: 2934
+word_count: 2925
 ---
 October brings sharp meteorological contrast across the 1,650 km length of Vietnam. Northern provinces welcome crisp autumn conditions with dropping humidity, whereas Central Vietnam faces peak annual rainfall, severe urban inundation, and tropical storm disruptions along the coast. Meanwhile, Southern Vietnam transitions out of southwest monsoon moisture, with Mekong waterways reaching peak seasonal depth and southern islands recording calmer seas.
 
@@ -38,7 +38,7 @@ October stands out as a premier month for [Northern Vietnam travel](/plan/best-t
 
 [Sa Pa](/destinations/sapa-travel-guide/) enters its primary autumn trekking window. Daytime temperatures average 18°C, while clear nights bring 11°C chills above 1,600 meters elevation. Trails spanning 12 km to 18 km through Lao Chai, Ta Van, and Muong Hoa valley remain firm. Guided trekking permits through Hoang Lien National Park cost 70,000 VND ($2.80 USD) per person, while licensed Hmong mountain guides charge 650,000 VND ($26.00 USD) for a 6-hour day hike. Sun World Fansipan Legend cable car tickets cost 850,000 VND ($34.00 USD) per adult return, plus 200,000 VND ($8.00 USD) for the 2 km Muong Hoa monorail and 170,000 VND ($6.80 USD) for the summit funicular, reaching the 3,143-meter peak in 20 minutes.
 
-On the [Ha Giang Loop](/destinations/ha-giang-loop-planning-guide/), October initiates buckwheat flower season (*hoa tam giác mạch*) across the Dong Van Karst Plateau Geopark. Fields throughout Quan Ba, Yen Minh, and Sung La turn pink and white along the 350 km circuit. Ma Pi Leng Pass along QL4C provides clear views down to the Nho Que River canyon 800 meters below. Tu San Alley boat excursions cost 120,000 VND ($4.80 USD) per passenger for a 45-minute trip, plus 30,000 VND ($1.20 USD) for the 3 km electric shuttle down to the pier. VIP cabin sleeper buses operated by Bang Phan depart Hanoi at 21:00, completing the 290 km run to Ha Giang City in 6 hours for 350,000 VND ($14.00 USD) per berth.
+On the [Ha Giang Loop](/destinations/ha-giang-loop-planning-guide/), October initiates buckwheat flower season (*hoa tam giác mạch*) across the Dong Van Karst Plateau Geopark. Fields throughout Quan Ba, Yen Minh, and Sung La turn pink and white along the 350 km circuit. Ma Pi Leng Pass along QL4C provides clear views down to the Nho Que River canyon 800 meters below. Tu San Canyon boat excursions cost 150,000 VND ($5.80 USD) per adult inclusive of the 3 km round-trip electric shuttle down to the pier. VIP cabin sleeper buses operated by Bang Phan depart Hanoi at 21:00, completing the 290 km run to Ha Giang City in 6 hours for 350,000 VND ($14.00 USD) per berth.
 
 Further south, [Pu Luong](/destinations/pu-luong-travel-guide/) in Thanh Hoa province enters its second annual rice harvest during mid-to-late October. Limestone valleys at 400 meters to 800 meters elevation stay mild at 24°C. Limousine vans from Hanoi travel 160 km in 4 hours for 320,000 VND ($12.80 USD), and eco-lodge bungalows overlooking Ban Don terraces cost 950,000 VND ($38.00 USD) to 1,800,000 VND ($72.00 USD) per night.
 

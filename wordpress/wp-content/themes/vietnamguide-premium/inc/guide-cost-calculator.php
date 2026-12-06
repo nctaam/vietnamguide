@@ -314,8 +314,8 @@ function vg_render_cost_calculator_html(): string
                                     <tr>
                                         <th scope="row"><?php esc_html_e('Ha Long Bay', 'vietnamguide-premium'); ?></th>
                                         <td><?php esc_html_e('Day Sightseeing Routes 1 & 2 / Overnight Conservation Pass', 'vietnamguide-premium'); ?></td>
-                                        <td>310,000 / 550,000–750,000 VND</td>
-                                        <td><?php esc_html_e('Includes 250,000 VND bay sightseeing fee + 60,000 VND Tuan Chau / Halong port passenger fee', 'vietnamguide-premium'); ?></td>
+                                        <td>310,000 / 610,000–810,000 VND</td>
+                                        <td><?php esc_html_e('Includes bay sightseeing/overnight permit (250,000 day; 550,000 1-night; 750,000 2-night) + 60,000 VND Tuan Chau / Halong port passenger fee', 'vietnamguide-premium'); ?></td>
                                     </tr>
                                     <tr>
                                         <th scope="row"><?php esc_html_e('Phong Nha-Ke Bang', 'vietnamguide-premium'); ?></th>
@@ -356,8 +356,8 @@ function vg_render_cost_calculator_html(): string
                                     <tr>
                                         <th scope="row"><?php esc_html_e('Far North Frontier', 'vietnamguide-premium'); ?></th>
                                         <td><?php esc_html_e('Ban Gioc Waterfall (Cao Bang) / Nho Que River Boat (Tu San)', 'vietnamguide-premium'); ?></td>
-                                        <td>45,000 / 120,000 VND</td>
-                                        <td><?php esc_html_e('Quay Son bamboo raft optional (50,000 VND); Nho Que ticket includes electric shuttle to dock', 'vietnamguide-premium'); ?></td>
+                                        <td>45,000 / 150,000 VND</td>
+                                        <td><?php esc_html_e('Quay Son bamboo raft optional (50,000 VND); Nho Que 150,000 VND adult ticket (80,000 VND child <=1.2m) includes round-trip shuttle to dock', 'vietnamguide-premium'); ?></td>
                                     </tr>
                                 </tbody>
                             </table>

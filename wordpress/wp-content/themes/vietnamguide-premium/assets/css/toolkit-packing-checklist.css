@@ -106,12 +106,15 @@
 }
 
 .vg-checklist-btn-text {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
   background: none;
   border: none;
   color: var(--vg-muted, #555e65);
   font-size: 0.82rem;
   cursor: pointer;
-  padding: 4px 8px;
+  padding: 6px 10px;
   text-decoration: underline;
   transition: color 0.15s ease;
 }
@@ -122,6 +125,7 @@
 }
 
 .vg-checklist-btn-print {
+  min-height: 36px;
   background: var(--vg-white);
   border: 1px solid var(--vg-limestone, #e5ded1);
   border-radius: 6px;

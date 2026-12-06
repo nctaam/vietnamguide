@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1718
+word_count: 1728
 ---
 # Best Things to Do in Hanoi: What Is Actually Worth Your Time
 
@@ -25,7 +25,7 @@ The matrix below benchmarks Hanoi's eight premier attractions by district addres
 
 | Attraction & Street Address | Distance from Hoan Kiem Lake | 2026 Adult Tariff (VND / USD) | Optimal Arrival Window | Time Needed |
 | :--- | :--- | :--- | :--- | :--- |
-| **Old Quarter Guild Walk & 87 Phố Mã Mây** | 0.5 km north | Free street walk; House 10,000 VND ($0.40) | 06:15 to 08:30 before truck deliveries | 120 minutes |
+| **Old Quarter Guild Walk & 87 Phố Mã Mây** | 0.5 km north | Free street walk; House 20,000 VND ($0.80) | 06:15 to 08:30 before truck deliveries | 120 minutes |
 | **Temple of Literature (58 Phố Quốc Tử Giám)** | 2.2 km west | 70,000 VND ($2.80); Student 35,000 VND ($1.40) | 08:00 to 09:45 daily (Night tour 19:00) | 90 minutes |
 | **Hoa Lo Prison Relic (1 Phố Hỏa Lò)** | 0.8 km southwest | 50,000 VND ($2.00) + Audio 50,000 VND ($2.00) | 13:00 to 14:45 during hot midday sun | 90 minutes |
 | **Ho Chi Minh Mausoleum & Stilt House (Ba Đình)** | 2.8 km northwest | Mausoleum 0 VND; Gardens 40,000 VND ($1.60) | 07:30 to 09:30 (Tue, Wed, Thu, Sat, Sun) | 120 minutes |
@@ -38,7 +38,7 @@ The matrix below benchmarks Hanoi's eight premier attractions by district addres
 
 Spanning 100 hectares immediately north of Hoan Kiem Lake, the **Old Quarter** has operated as Hanoi's commercial workshop since the 15th century. Artisans from surrounding Red River Delta villages established specialized trade streets bearing the prefix *Hàng* ("merchandise"):
 - **Active Craft Corridors:** Walk along **Phố Hàng Bạc** (where silversmiths have cast bullion and jewelry for 500 years), **Phố Hàng Mã** (packed with red paper lanterns and votive offerings), **Phố Hàng Thiếc** (where tinsmiths hammer galvanized sheet metal on the curb), and **Phố Lãn Ông** (scented with cinnamon bark, star anise, and dried medicinal roots).
-- **Tube House Architecture (87 Phố Mã Mây):** Because dynastic property taxes were levied strictly on street-front width, merchants built "tube houses" (*nhà ống*) measuring only 3 m wide along the pavement but stretching 45 m to 60 m deep through open-air internal courtyards. Pay **10,000 VND ($0.40)** to enter the restored 1890s merchant residence at 87 Phố Mã Mây (open 08:00 to 17:00).
+- **Tube House Architecture (87 Phố Mã Mây):** Because dynastic property taxes were levied strictly on street-front width, merchants built "tube houses" (*nhà ống*) measuring only 3 m wide along the pavement but stretching 45 m to 60 m deep through open-air internal courtyards. Pay **20,000 VND ($0.80)** per adult (10,000 VND student/senior; free under 16) to enter the restored 1890s merchant residence at 87 Phố Mã Mây (open 08:00 to 17:00).
 
 > [!TIP]
 > Set your alarm for **06:00** to walk Hoan Kiem Lake and the Old Quarter before traffic peaks at 07:45. At dawn, temperatures sit 5°C cooler, flower vendors cycle past with baskets of lotus buds, and you can eat a steaming bowl of beef noodle soup (*phở bò*, 60,000 VND / $2.40) at Phở Gia Truyền (49 Phố Bát Đàn) without waiting 30 minutes in line.
@@ -73,13 +73,13 @@ From **19:00 Friday through 24:00 Sunday**, police close the 1.7 km road loop ar
 
 ## Step-by-Step Logistics: 48-Hour Hanoi Sightseeing & Transit Sequence
 
-1. **Day 1 Morning (06:30 to 11:30):** Walk Hoan Kiem Lake and the Old Quarter guild streets (2 hours), eat *phở bò* (60,000 VND / $2.40), visit Heritage House at 87 Phố Mã Mây (10,000 VND / $0.40), and tour the Temple of Literature (70,000 VND / $2.80) from 09:30 to 11:00.
+1. **Day 1 Morning (06:30 to 11:30):** Walk Hoan Kiem Lake and the Old Quarter guild streets (2 hours), eat *phở bò* (60,000 VND / $2.40), visit Heritage House at 87 Phố Mã Mây (20,000 VND / $0.80), and tour the Temple of Literature (70,000 VND / $2.80) from 09:30 to 11:00.
 2. **Day 1 Afternoon & Evening (13:00 to 20:00):** Tour Hoa Lo Prison (100,000 VND / $4.00 with audio guide) for 90 minutes, drink *cà phê trứng* (egg coffee, 35,000 VND / $1.40) at Cafe Giảng (39 Phố Nguyễn Hữu Huân), watch the 17:20 Thang Long Water Puppet show (150,000 VND / $6.00), and eat charcoal-grilled *bún chả* (60,000 VND / $2.40).
 3. **Day 2 Morning & Afternoon (07:30 to 16:30):** Queue at the Ho Chi Minh Mausoleum (0 VND) & Presidential Palace Stilt House (40,000 VND / $1.55) at 07:30, walk 600 m to the Imperial Citadel of Thang Long (100,000 VND / $3.85) at 09:30, and take a 20 minutes Grab ride (120,000 VND / $4.60) to the Vietnam Museum of Ethnology (40,000 VND / $1.55) for 2.5 hours.
 
 ## Cost Breakdown: 2026 Hanoi Monument Admissions, Food & Transit Tariffs
 
-- **All-In 2-Day Monument Ticket Total:** 410,000 VND ($15.80) per adult covering Temple of Literature (70,000 VND), Hoa Lo Prison + Audio (100,000 VND), Ho Chi Minh Gardens (40,000 VND), Imperial Citadel (100,000 VND), Ngoc Son Temple (50,000 VND), Ma May House (10,000 VND), and Museum of Ethnology (40,000 VND).
+- **All-In 2-Day Monument Ticket Total:** 420,000 VND ($16.15) per adult covering Temple of Literature (70,000 VND), Hoa Lo Prison + Audio (100,000 VND), Ho Chi Minh Gardens (40,000 VND), Imperial Citadel (100,000 VND), Ngoc Son Temple (50,000 VND), Ma May House (20,000 VND), and Museum of Ethnology (40,000 VND).
 - **Noi Bai Airport (HAN) to Old Quarter (30 km):** Route 86 Express Bus costs **45,000 VND ($1.80)** one-way (50 minutes); Grab 4-seat car costs **260,000 VND to 320,000 VND ($10.40 to $12.80)** including the 15,000 VND ($0.60) toll.
 - **Street Food & Cafe Benchmarks:** Beef *phở* or *bún chả* costs 50,000 VND to 75,000 VND ($2.00 to $3.00); *bánh mì* runs 25,000 VND to 40,000 VND ($1.00 to $1.60); turmeric *chả cá* fish skillet costs 150,000 VND to 180,000 VND ($6.00 to $7.20); egg coffee costs 35,000 VND to 45,000 VND ($1.40 to $1.80).
 

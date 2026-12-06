@@ -375,7 +375,7 @@ function vg_render_visa_checker_html(): string
                 <!-- Card 1: Statutory Entry Requirements -->
                 <div class="vg-vc-card">
                     <div class="vg-vc-card-head">
-                        <span class="vg-vc-card-icon">&sect;</span>
+                        <span class="vg-vc-card-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
                         <div class="vg-vc-card-title">Mandatory Entry Rules</div>
                     </div>
                     <ul class="vg-vc-rule-list" id="vg-vc-rule-list">
@@ -413,7 +413,7 @@ function vg_render_visa_checker_html(): string
                 <!-- Card 2: Interactive Passport Expiration Validator -->
                 <div class="vg-vc-card">
                     <div class="vg-vc-card-head">
-                        <span class="vg-vc-card-icon">&sect;</span>
+                        <span class="vg-vc-card-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
                         <div class="vg-vc-card-title">Passport Expiry Calculator</div>
                     </div>
                     <p class="vg-vc-card-sub">Test if your actual passport meets the 6-month rule based on your intended arrival date:</p>
@@ -437,7 +437,7 @@ function vg_render_visa_checker_html(): string
                 <!-- Card 3: E-Visa Photo & Document Specifications -->
                 <div class="vg-vc-card" id="vg-vc-photo-card">
                     <div class="vg-vc-card-head">
-                        <span class="vg-vc-card-icon">&sect;</span>
+                        <span class="vg-vc-card-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
                         <div class="vg-vc-card-title">Document &amp; Photo Standards</div>
                     </div>
                     <div class="vg-vc-specs-row">
@@ -491,7 +491,7 @@ function vg_render_visa_checker_html(): string
             <div class="vg-vc-checkpoints-section">
                 <details class="vg-vc-details">
                     <summary class="vg-vc-details-summary">
-                        <span class="vg-vc-summary-icon">&sect;</span>
+                        <span class="vg-vc-summary-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
                         <span class="vg-vc-summary-text">View All 83 Approved E-Visa Entry &amp; Exit Border Gates</span>
                         <span class="vg-vc-summary-pill">83 Ports Total</span>
                     </summary>
@@ -571,7 +571,7 @@ function vg_render_visa_checker_html(): string
             <!-- Copy Action Bar -->
             <div class="vg-vc-action-bar">
                 <button type="button" id="vg-vc-copy-summary" class="vg-vc-btn-copy">
-                    <span class="vg-vc-copy-icon">&sect;</span>
+                    <span class="vg-vc-copy-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></span>
                     <span id="vg-vc-copy-label">Copy Visa Requirements Summary</span>
                 </button>
                 <span class="vg-vc-copy-hint">Copy formatted requirements checklist to clipboard for your travel notes.</span>

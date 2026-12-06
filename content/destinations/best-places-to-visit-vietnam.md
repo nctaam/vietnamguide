@@ -27,7 +27,7 @@ This destination shortlist ranks the 12 best places to visit in Vietnam using ve
 | **1. Hanoi** | North (`HAN`) | `3 nights` | Oct–Dec; Mar–Apr | Old Quarter street food, Temple of Literature (`70,000 VND`), Hoa Lo (`50,000 VND`) |
 | **2. Ninh Binh** (`Tràng An` / `Tam Cốc`) | North (`95 km` south of `HAN`) | `2 nights` | Oct–Nov; Mar–May | Trang An karst boat caves (`300,000 VND`), Hang Mua viewpoint (`150,000 VND`), cycling lanes |
 | **3. Ha Long / Lan Ha Bay** (`Cát Bà`) | North (`155 km` east of `HAN`) | `2 days / 1 night` | Oct–Nov; Mar–May | Overnight bay cruise (`3,500,000+ VND`) or Cat Ba–Lan Ha kayaking day boat (`750,000 VND`) |
-| **4. Ha Giang Loop** (`Đoàn Văn` / `Mèo Vạc`) | Far North (`300 km` from `HAN`) | `3–4 nights` | Sep–Nov; Mar–May | Ma Pi Leng Pass (`1,500m`), Nho Que River boat (`120,000 VND`), Easy Rider (`5,500,000 VND`) |
+| **4. Ha Giang Loop** (`Đồng Văn` / `Mèo Vạc`) | Far North (`300 km` from `HAN`) | `3–4 nights` | Sep–Nov; Mar–May | Ma Pi Leng Pass (`1,500m`), Nho Que River boat (`150,000 VND` incl. shuttle), Easy Rider (`5,500,000 VND`) |
 | **5. Sa Pa** (`Lào Cai`) | Northwest (`315 km` from `HAN`) | `2–3 nights` | Sep–Oct (Harvest); Mar–May | Muong Hoa rice terraces (`150,000 VND`), Fansipan Cable Car (`3,143m`, `850,000 VND`) |
 | **6. Phong Nha-Ke Bang** (`Quảng Trị`, formerly `Quảng Bình`) | North-Central (`VDH`) | `2–3 nights` | Feb–Aug | Paradise Cave (`270,000 VND`), Phong Nha boat cave (`150,000 VND`), expedition caving |
 | **7. Hue** (`Cố đô Huế`) | Central (`HUI`) | `2 nights` | Jan–Aug | Imperial Citadel (`200,000 VND`), Royal Tombs (`150,000 VND` each), Perfume River cuisine |

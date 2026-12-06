@@ -778,6 +778,47 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
             re.IGNORECASE,
         ),
     ),
+    (
+        'Stale 87 Ma May Heritage House adult ticket 10,000 VND (official adult ticket is 20,000 VND; 10,000 VND is student/senior concession)',
+        re.compile(
+            rf'(?:87\s+Ph[ốo]\s+M[ãa]\s+M[âa]y|Ma\s+May\s+House)(?:(?!student|senior){_S}){{0,60}}\b10,000\s*VND\b(?!\s*(?:\([^)]*\))?\s*(?:student|senior|concession))',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Nho Que River boat ticket 120,000 VND (2026 adult ticket including electric shuttle is 150,000 VND)',
+        re.compile(
+            rf'(?:Nho\s+Que|Tu\s+San\s+Canyon){_S}{{0,160}}\b120,000(?:\s*[\-–—]\s*150,000)?\s*VND\b|\b120,000\s*VND\s+boat\s+cruise{_S}{{0,80}}(?:Tu\s+San|Nho\s+Que)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Ha Giang / Dong Van border permit 150,000 VND (statutory foreign border permit fee is $10 USD / ~230k–260k VND)',
+        re.compile(
+            rf'(?:border|Karst\s+Plateau)\s+permit(?:(?!plus|Nho\s+Que){_S}){{0,45}}\b150,000\s*VND\b(?!{_S}{{0,30}}Nho\s+Que)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Tuan Chau Port passenger fee 40,000 VND (2026 passenger port fee is 60,000 VND)',
+        re.compile(
+            rf'Tuan\s+Chau{_S}{{0,70}}\b40,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale pre-Decree 168/2024 unlicensed motorbike fine 1,000,000–2,000,000 VND (2025–2026 statutory fine is 2M–4M VND <=125cc / 6M–8M VND >125cc)',
+        re.compile(
+            rf'(?:without\s+a\s+valid|no\s+valid|unlicensed|invalid\s+IDP|driving\s+license){_S}{{0,90}}1,000,000\s*(?:to|[\-–—])\s*2,000,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Corrupted Vietnamese toponym (Bãiài / Đoàn Văn instead of Bãi Dài / Đồng Văn)',
+        re.compile(
+            r'Bãiài|Đoàn\s+Văn',
+        ),
+    ),
 ]
 
 _DEFUNCT_PROVINCE_NAMES = (

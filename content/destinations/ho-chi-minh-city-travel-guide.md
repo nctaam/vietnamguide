@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 18
-word_count: 3561
+word_count: 3580
 ---
 # Ho Chi Minh City Travel Guide: Districts, Food & Routes (2026)
 
@@ -204,7 +204,7 @@ If you have the choice, **choose `Bến Dược` (70 km northwest of District 1,
 - **Ho Chi Minh City to Da Lat (`305 km`):** Either take a **50-minute direct flight from SGN to Lien Khuong Airport (`DLI`, `850,000 VND to 1,600,000 VND` / `$32.70 to $61.55 USD`; reopened August 19, 2026 after runway rehabilitation)** or ride a **22-cabin VIP overnight or daytime sleeper bus (`350,000 VND to 480,000 VND` / `$13.45 to $18.45 USD` via Phuong Trang FUTA, Tien Oanh, or Long Van Limousine, `6.0 to 6.5 hours`)**.
 
 ### Can I use credit cards and Apple Pay for daily expenses in Ho Chi Minh City?
-**Yes, at 70% of urban businesses.** Contactless **Visa, Mastercard, and Apple Pay / Google Pay** work without surcharge at hotels, shopping malls (*Takashimaya, Vincom Center, Diamond Plaza*), supermarkets, chain coffee shops (*Highlands, Phuc Long, Katinat*), convenience stores (*Circle K, GS25, 7-Eleven*), and **Metro Line 1 fare gates (`6,000–20,000 VND` / `$0.24–$0.80 USD`)**. You can also link your foreign Visa or Mastercard directly inside the **Grab** and **Xanh SM** apps. However, traditional street-food stalls (*cơm tấm*, *bánh mì Huỳnh Hoa*, *ốc Vĩnh Khánh*), wet markets, and Bus 109/152 conductors remain **100% cash-only**, so carry **300,000 VND to 600,000 VND ($12.00 to $24.00 USD)** in small **10,000, 20,000, 50,000, and 100,000 VND polymer notes** (withdrawn fee-free at any **VPBank ATM** in District 1; note TPBank now charges ~50,000–55,000 VND on foreign cards).
+**Yes, at 70% of urban businesses.** Contactless **Visa, Mastercard, and Apple Pay / Google Pay** work without surcharge at hotels, shopping malls (*Takashimaya, Vincom Center, Diamond Plaza*), supermarkets, chain coffee shops (*Highlands, Phuc Long, Katinat*), convenience stores (*Circle K, GS25, 7-Eleven*), and **Metro Line 1 fare gates (`6,000–20,000 VND` / `$0.24–$0.80 USD`)**. You can also link your foreign Visa or Mastercard directly inside the **Grab** and **Xanh SM** apps. However, traditional street-food stalls (*cơm tấm*, *bánh mì Huỳnh Hoa*, *ốc Vĩnh Khánh*), wet markets, and small Bus 109 onboard ticket payments still rely heavily on cash (while Bus 152 and Metro Line 1 accept contactless bank cards, MultiGo, and QR codes), so carry **300,000 VND to 600,000 VND ($11.50 to $23.00 USD)** in small **10,000, 20,000, 50,000, and 100,000 VND polymer notes** (withdrawn fee-free at any **VPBank ATM** in District 1; note TPBank now charges ~50,000–55,000 VND on foreign cards).
 
 ### What is the practical difference between staying in District 1 vs District 3?
 **District 1 (`Quận 1`)** is Saigon's high-energy financial, monumental, and nightlife hub, placing you within a **300-meter to 900-meter walk** of the Opera House, Nguyen Hue Promenade, Ben Thanh Market, and Metro Line 1, at the cost of higher hotel rates (**850,000–3,500,000 VND / $34.00–$140.00 USD**) and busier sidewalks. **District 3 (`Quận 3`)** starts literally across the street (`Nguyễn Thị Minh Khai`) and offers **20% to 30% lower hotel rates (550,000–1,250,000 VND / $22.00–$50.00 USD)**, wider tree-shaded avenues, preserved 1930s French villas, and Saigon's best local coffee shops and Vietnamese restaurants, while still keeping you a **5-minute, 40,000 VND ($1.60 USD) GrabCar ride** from the District 1 riverfront.

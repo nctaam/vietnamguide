@@ -90,7 +90,7 @@
 .vg-guide-experience .vg-guide-hero:not(.wp-block-cover):not(.vg-guide-hero-cover):not(:has(.wp-block-cover)):not(:has(.vg-guide-hero-cover)) h1,
 .vg-guide-experience .vg-guide-hero:not(.wp-block-cover):not(.vg-guide-hero-cover):not(:has(.wp-block-cover)):not(:has(.vg-guide-hero-cover)) .vg-guide-title {
   color: var(--vg-ink);
-  font-size: clamp(38px, 5.2vw, 68px);
+  font-size: clamp(32px, 5.2vw, 68px);
   line-height: 1.04;
 }
 
@@ -105,6 +105,7 @@
 }
 
 .vg-guide-experience .vg-guide-hero:not(.wp-block-cover):not(.vg-guide-hero-cover):not(:has(.wp-block-cover)):not(:has(.vg-guide-hero-cover)) .vg-guide-lead,
+.vg-guide-experience .vg-guide-hero:not(.wp-block-cover):not(.vg-guide-hero-cover):not(:has(.wp-block-cover)):not(:has(.vg-guide-hero-cover)) .vg-guide-lede,
 .vg-guide-experience .vg-guide-hero:not(.wp-block-cover):not(.vg-guide-hero-cover):not(:has(.wp-block-cover)):not(:has(.vg-guide-hero-cover)) .vg-lede {
   max-width: 720px;
   margin: 18px 0 0;
@@ -1407,8 +1408,15 @@
     font-size: 11pt !important;
   }
 
+  .vg-guide-experience::before {
+    display: none !important;
+  }
+
   .vg-site-header,
   .vg-site-footer,
+  .vg-cookie-banner,
+  .vg-back-to-top,
+  .vg-guide-breadcrumb,
   .vg-reading-progress,
   .vg-floating-dock,
   .vg-guide-dock,
@@ -1422,6 +1430,27 @@
   .vg-related-cards,
   .vg-share-bar {
     display: none !important;
+  }
+
+  .vg-guide-experience .vg-guide-hero-cover,
+  .vg-guide-experience .wp-block-cover {
+    min-height: 0 !important;
+    padding: 0 0 16pt !important;
+    background: none !important;
+    color: #111 !important;
+  }
+
+  .vg-guide-experience .vg-guide-hero-inner {
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .vg-guide-experience .vg-guide-hero h1,
+  .vg-guide-experience .vg-guide-hero .vg-guide-title,
+  .vg-guide-experience .vg-guide-hero p,
+  .vg-guide-experience .vg-guide-hero .vg-kicker {
+    color: #111 !important;
+    text-shadow: none !important;
   }
 
   .vg-guide-spine,
@@ -1451,7 +1480,13 @@
   }
 
   .vg-decision-table,
-  .vg-guide-article .wp-block-table,
+  .vg-guide-article .wp-block-table {
+    page-break-inside: auto;
+    break-inside: auto;
+  }
+
+  .vg-decision-table tr,
+  .vg-guide-article .wp-block-table tr,
   .vg-proof-panel {
     page-break-inside: avoid;
     break-inside: avoid;

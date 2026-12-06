@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 14
-word_count: 2820
+word_count: 2821
 ---
 June brings Vietnam into full tropical summer across its 1,650 km coastline. As school terms conclude in Hanoi and Ho Chi Minh City at the end of May, domestic family tourism rises across coastal resort towns. Navigating [Vietnam in June](/plan/best-time-to-visit-vietnam/) requires matching regional microclimates with deliberate morning timing.
 
@@ -37,7 +37,7 @@ Topography creates sharp regional climate contrasts across Vietnam throughout Ju
 
 While northern lowlands heat up, elevations between 1,200 meters and 1,600 meters keep the northern mountains 8°C to 10°C cooler. In [Sa Pa](/destinations/sapa-travel-guide/) and [Mu Cang Chai](/destinations/mu-cang-chai-travel-guide/), daytime highs average 24°C to 26°C with 17°C nights and 6.0 hours of daily sunshine. Having flooded during the May water-pouring season (*mùa nước đổ*), terraced slopes glow bright green with young rice shoots. Monthly rainfall reaches 240 mm, falling mainly as overnight or late-afternoon showers. Morning hikes of 12 km through Lao Chai and Ta Van proceed under clear skies for 650,000 VND ($26.00 USD) with a local Hmong guide plus a 70,000 VND ($2.80 USD) village ticket. Seeking cooler air at 3,143 meters? The Sun World Fansipan cable car (850,000 VND / $34.00 USD round-trip, 20 minutes) lifts visitors into 12°C alpine breezes.
 
-Along the 350 km [Ha Giang Loop](/destinations/ha-giang-loop-planning-guide/), June brings lush karst valleys and full river levels in the Nho Que gorge (boat ticket 120,000 VND / $4.80 USD for 45 minutes). VIP sleeper buses from Hanoi cover the 290 km route to Ha Giang City in 6 hours for 350,000 VND ($14.00 USD), and 3-day guided Easy Rider motorbike tours cost 3,600,000 VND ($144.00 USD) to 4,500,000 VND ($180.00 USD).
+Along the 350 km [Ha Giang Loop](/destinations/ha-giang-loop-planning-guide/), June brings lush karst valleys and full river levels in the Nho Que gorge (boat + shuttle ticket 150,000 VND / $5.80 USD for 45 minutes). VIP sleeper buses from Hanoi cover the 290 km route to Ha Giang City in 6 hours for 350,000 VND ($14.00 USD), and 3-day guided Easy Rider motorbike tours cost 3,600,000 VND ($144.00 USD) to 4,500,000 VND ($180.00 USD).
 
 Further south in [Pu Luong](/destinations/pu-luong-travel-guide/) (160 km southwest of Hanoi, 4 hours by limousine van for 320,000 VND / $12.80 USD), early June marks the conclusion of the spring rice harvest across Ban Don and Kho Muong valleys at 700 meters elevation, where hillside eco-retreats cost 950,000 VND ($38.00 USD) per night during summer weekdays.
 

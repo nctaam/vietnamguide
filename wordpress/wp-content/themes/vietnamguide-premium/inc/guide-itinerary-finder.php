@@ -133,7 +133,7 @@ function vg_get_itinerary_finder_catalog(): array
             'route_summary'   => 'Hanoi &rarr; Ha Giang &rarr; Dong Van &rarr; Ma Pi Leng Pass &rarr; Du Gia',
             'description'     => "Vietnam's 350 km northernmost karst circuit across Quan Ba, Yen Minh, Dong Van, and Meo Vac (reached by 6-hour VIP cabin bus from Hanoi; requires the \$10 USD / ~250,000–260,000 VND border permit and 1968 IDP or local Easy Rider).",
             'highlights'      => [
-                'Riding Ma Pi Leng Pass (1,500m) and boating Tu San Canyon on the Nho Que River (120,000–150,000 VND)',
+                'Riding Ma Pi Leng Pass (1,500m) and boating Tu San Canyon on the Nho Que River (150,000 VND incl. shuttle)',
                 'Exploring Dong Van UNESCO Global Karst Plateau Geopark and Hmong King Palace (30,000 VND)',
                 'Overnight Tay and Dao stilt-house homestays and Du Gia mountain waterfall swim',
             ],
@@ -301,7 +301,7 @@ function vg_render_itinerary_finder_html(): string
                         </span>
                         <div class="vg-finder-card-links">
                             <a href="<?php echo esc_url(home_url($item['season_url'] ?? '/plan/best-time-to-visit-vietnam/')); ?>" class="vg-finder-weather-link vg-synergy-bridge" title="<?php esc_attr_e('Check best month and weather for this route', 'vietnamguide-premium'); ?>">
-                                <span aria-hidden="true">&sect;</span> <?php esc_html_e('Weather', 'vietnamguide-premium'); ?>
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/></svg> <?php esc_html_e('Weather', 'vietnamguide-premium'); ?>
                             </a>
                             <a href="<?php echo esc_url($item['url']); ?>" class="vg-finder-cta">
                                 <?php echo esc_html($item['cta_label']); ?> <span aria-hidden="true">&rarr;</span>

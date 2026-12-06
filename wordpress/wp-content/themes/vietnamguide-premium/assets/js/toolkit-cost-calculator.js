@@ -187,6 +187,10 @@ var rootEl = document.getElementById('vg-cost-calculator');
             if (daysDisplay) {
                 daysDisplay.textContent = state.days + ' Days';
             }
+            var daysSlider = document.getElementById('vg-calc-days-slider');
+            if (daysSlider) {
+                daysSlider.setAttribute('aria-valuenow', String(state.days));
+            }
 
             var totalDisplay = document.getElementById('vg-calc-total-display');
             var convertedDisplay = document.getElementById('vg-calc-total-converted-display');

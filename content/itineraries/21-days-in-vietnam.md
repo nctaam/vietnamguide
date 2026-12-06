@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2115
+word_count: 2119
 ---
 # 21 Days in Vietnam: The Definitive Three-Week Route Guide
 
@@ -95,7 +95,7 @@ Land at Noi Bai International Airport (HAN) and transfer 45 minutes into the his
 Board an evening VIP cabin sleeper bus (300,000–350,000 VND) or depart at 06:30 AM on Day 3 via luxury limousine van to Ha Giang City (300 km, 6 hours).
 
 - **Day 3 (Ha Giang to Dong Van)**: Meet your experienced local driver ("Easy Rider") or mount your semi-automatic motorbike. Ride north along National Route 4C ("The Road to Happiness"). Ascend the winding Bac Sum Pass and marvel at Quan Ba Heaven Gate and the Twin Fairy Mountains. Pass through the pine forests of Yen Minh, conquer the 9 hairpin turns of Tham Ma Slope, and tour the 1902 **Vuong Family Palace** (*Dinh Vua Meo*, 30,000 VND) in Sa Phin. Sleep in the ancient stone quarter of Dong Van town.
-- **Day 4 (Dong Van, Lung Cu & Ma Pi Leng Pass)**: Drive north to the **Lung Cu National Flag Tower** (40,000 VND) overlooking the Chinese border. In the afternoon, conquer the legendary **Ma Pi Leng Pass** (1,490 meters altitude), carved into vertical limestone walls above the jade-green Nho Que River. Descend by motorbike to the river wharf and take a wooden boat cruise through Tu San Canyon (120,000–150,000 VND), the deepest canyon in Southeast Asia. Sleep in Meo Vac or the pastoral valley of Du Gia.
+- **Day 4 (Dong Van, Lung Cu & Ma Pi Leng Pass)**: Drive north to the **Lung Cu National Flag Tower** (40,000 VND) overlooking the Chinese border. In the afternoon, conquer the legendary **Ma Pi Leng Pass** (1,490 meters altitude), carved into vertical limestone walls above the jade-green Nho Que River. Descend by motorbike to the river wharf and take a wooden boat cruise through Tu San Canyon (150,000 VND adult inclusive of round-trip electric shuttle), the deepest canyon in Southeast Asia. Sleep in Meo Vac or the pastoral valley of Du Gia.
 - **Day 5 (Du Gia Waterfalls to Ha Giang City & Hanoi Return)**: Swim in the clear pools of Du Gia Waterfall. Complete the loop through scenic mountain terraces back to Ha Giang City. Board a comfortable limousine bus back to Hanoi, arriving around 22:00.
 
 > [!WARNING]
