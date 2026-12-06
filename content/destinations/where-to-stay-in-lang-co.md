@@ -6,12 +6,12 @@ description: "Canh Duong beach villas at Banyan Tree and Angsana vs Lap An oyste
 travel_cluster: "far_north_frontier"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1498
+reading_time_minutes: 8
+word_count: 1500
 ---
 # Where to Stay in Lang Co (2026): Beach & Lagoon Resorts
 
-Stretched along a narrow 10 km white-sand peninsula in Phu Loc District, Thua Thien Hue Province, [Lang Co](/destinations/where-to-stay-in-lang-co/) occupies the dramatic coastal hinge between [Da Nang](/destinations/da-nang-travel-guide/) and [Hue](/destinations/hue-imperial-city-guide/). Along its eastern shore, the turquoise swells of the East Sea roll onto **Lang Co Spit** and **Canh Duong Beach**. Across its western edge, the brackish, mirror-flat waters of **Lap An Lagoon** (`Đầm Lập An`) cover 800 hectares against the forested granite walls of the Truong Son Range and **Bach Ma National Park** (28 km inland).
+Stretched along a narrow 10 km white-sand peninsula in Phu Loc District, Hue City (formerly Thua Thien Hue), [Lang Co](/destinations/where-to-stay-in-lang-co/) occupies the dramatic coastal hinge between [Da Nang](/destinations/da-nang-travel-guide/) and [Hue](/destinations/hue-imperial-city-guide/). Along its eastern shore, the turquoise swells of the East Sea roll onto **Lang Co Spit** and **Canh Duong Beach**. Across its western edge, the brackish, mirror-flat waters of **Lap An Lagoon** (`Đầm Lập An`) cover 800 hectares against the forested granite walls of the Truong Son Range and **Bach Ma National Park** (28 km inland).
 
 Location dictates your entire stay here. **Da Nang International Airport (`DAD`)** lies just 30 km south (40 to 45 minutes by private car, 450,000 to 600,000 VND / $18 to $24 USD) if your driver takes the 6.28 km **Hai Van Tunnel** (`Hầm Hải Vân`, toll fee 110,000 VND per car), or 55 to 70 minutes over the switchbacks of the 21 km **Hai Van Pass** (`Đèo Hải Vân`, `QL1A`) rising to 496 meters elevation. In the opposite direction, the Imperial Citadel of [Hue](/destinations/hue-imperial-city-guide/) sits 65 km north (1 hour 15 minutes via `QL1A` through Phu Bai Tunnel and Phuoc Tuong Tunnel, 700,000 to 850,000 VND / $28 to $34 USD by taxi), while **Hue Phu Bai Airport (`HUI`)** is 50 km north (50 minutes).
 
@@ -54,7 +54,7 @@ For travelers who want to wake up on the famous 10 km sandbar directly beneath t
 * **Thanh Tam Seaside Resort** (`850,000–1,650,000 VND` / `$34–$66 USD` per night; 392 Lac Long Quan): A practical three-star coastal option right next door with direct sand access, a 25-meter pool, and family quad rooms popular with domestic road-trippers driving between [Where to Stay in Da Nang](/destinations/where-to-stay-in-da-nang/) and [Where to Stay in Hue](/destinations/where-to-stay-in-hue/).
 * **Nirvana Spa & Resort** (`950,000–1,800,000 VND` / `$38–$72 USD` per night; 130 Lac Long Quan): Located 3 km farther north up the spit where beach crowds thin out completely, offering spacious sea-facing duplex suites and quiet morning swims from April through August.
 
-Staying on `Lac Long Quan` puts you within 1.5 km of **Lang Co Railway Station** (`Ga Lăng Cô`), where regional heritage trains (`HĐ1/HĐ2` and `HĐ3/HĐ4` connecting Hue and Da Nang for `180,000 to 231,000 VND` / `$7.10 to $9.10 USD`) and select North–South **Reunification Express** (`SE21/SE22`) services pause right beside the lagoon before climbing the dramatic cliffside rail tracks of the Hai Van Pass.
+Staying on `Lac Long Quan` puts you within 1.5 km of **Lang Co Railway Station** (`Ga Lăng Cô`), where regional heritage trains (`HĐ1/HĐ2` and `HĐ3/HĐ4` connecting Hue and Da Nang for `207,000 to 234,000 VND` / `$8.00 to $9.00 USD`) and select North–South **Reunification Express** (`SE21/SE22`) services pause right beside the lagoon before climbing the dramatic cliffside rail tracks of the Hai Van Pass.
 
 ## 3. Lap An Lagoon & `Nguyen Van` Oyster Loop
 

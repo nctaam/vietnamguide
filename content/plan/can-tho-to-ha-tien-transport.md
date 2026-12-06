@@ -7,11 +7,11 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1721
+word_count: 1752
 ---
 # Can Tho to Ha Tien Transport: Bus Schedules, Limousines, Border Transit, and Ferry Logistics
 
-Connecting the economic center of the Mekong Delta to Vietnam's far southwestern coastal frontier, the 190-kilometer transit corridor between Can Tho and Ha Tien leads travelers to maritime piers and international border crossings. Ha Tien sits on the Gulf of Thailand in Kien Giang Province, directly adjacent to the Kingdom of Cambodia. Most travelers take this overland route for two distinct logistical reasons. Some passengers journey toward Bến tàu Hà Tiên to catch short-haul high-speed catamarans to Phu Quoc Island. Others proceed 8 kilometers past town to cross the Ha Tien / Prek Chak international border gate into Kampot Province.
+Connecting the economic center of the Mekong Delta to Vietnam's far southwestern coastal frontier, the 190-kilometer transit corridor between Can Tho and Ha Tien leads travelers to maritime piers and international border crossings. Ha Tien sits on the Gulf of Thailand in An Giang Province (formerly Kien Giang), directly adjacent to the Kingdom of Cambodia. Most travelers take this overland route for two distinct logistical reasons. Some passengers journey toward Bến tàu Hà Tiên to catch short-haul high-speed catamarans to Phu Quoc Island. Others proceed 8 kilometers past town to cross the Ha Tien / Prek Chak international border gate into Kampot Province.
 
 Transit across this southwestern territory requires careful geographic navigation. Unlike the expressway connection to Rach Gia, transit toward Ha Tien relies on regional trunk corridors like National Route 80 (QL80) and National Route N2. Road surface variations, localized town choke points, and ferry timing rules make forward planning essential. This operational guide provides verified departure timetables, exact fares in Vietnamese Dong, terminal transfer workflows, and cross-border protocols.
 
@@ -137,17 +137,17 @@ Bến tàu Hà Tiên is the closest mainland departure point to Phu Quoc Island,
 |    --> Fast Ferries to Phu Quoc:             --> Red Catamarans to PQ:  |
 |        07:15 | 08:00 | 09:45 | 13:15             07:45 | 09:00 | 11:30  |
 |        Duration: 1 hr 15 mins                    Duration: 1 hr 10 mins |
-|        Fare: 330,000 VND                         Fare: 350,000 - 390,000|
+|        Fare: 230,000 VND                         Fare: 216,000 - 250,000|
 +-------------------------------------------------------------------------+
 ```
 
 ### Superdong Fast Ferries
 
-Superdong operates fast passenger vessels between Ha Tien and Bai Vong Port. The voyage takes 1 hour and 15 minutes. Adult tickets cost 330,000 VND, while children pay 230,000 VND. Daily departure slots leave Ha Tien at 07:15, 08:00, 09:45, and 13:15. The vessel interior features cushioned airline-style seating, air-conditioning, overhead luggage racks, and clean washroom facilities.
+Superdong operates fast passenger vessels between Ha Tien and Bai Vong Port. The voyage takes 1 hour and 15 minutes. Adult tickets cost 230,000 VND (~$8.85 USD), seniors (60+) pay 195,000 VND, and children (6–11) pay 170,000 VND. Daily departure slots leave Ha Tien at 07:15, 08:00, 09:45, and 13:15. The vessel interior features cushioned airline-style seating, air-conditioning, overhead luggage racks, and clean washroom facilities.
 
 ### Fast Catamarans of Phu Quoc Express
 
-Operating sleek twin-hull vessels, Phu Quoc Express delivers passengers to Bai Vong Port in 1 hour and 10 minutes. Standard passenger tickets cost 350,000 VND, while VIP upper-deck tickets cost 390,000 VND. Morning sailings depart at 07:45, 09:00, and 11:30. These dual-hull vessels deliver superior stability, offering a calm ride even during moderate coastal swell.
+Operating sleek twin-hull vessels, Phu Quoc Express delivers passengers to Bai Vong Port in 1 hour and 10 minutes. Standard Economy passenger tickets cost 216,000 to 250,000 VND (~$8.30–$9.60 USD), while VIP upper-deck tickets cost 330,000 to 350,000 VND (~$12.70–$13.45 USD). Morning sailings depart at 07:45, 09:00, and 11:30. These dual-hull vessels deliver superior stability, offering a calm ride even during moderate coastal swell.
 
 ### 2026 Phuong Trang vs Kumho Samco Schedules & Rach Gia–Ha Tien Ferry Buffer Math
 
@@ -155,7 +155,7 @@ Choosing between the Ha Tien and Rach Gia piers comes down to highway tolerance 
 
 | Gateway Pier | Overland Distance & Bus Time | Terminal-to-Pier Hop | Sea Crossing & Ferry Fare | Recommended Buffer & Missed-Boat Fallback |
 | :--- | :--- | :--- | :--- | :--- |
-| **Ha Tien Pier (Ben tau Ha Tien)** | 190 km / 4 hours 15 mins (185,000 VND / $7.40) | 3 km / 10 mins (0 VND FUTA van or 50,000 VND / $2.00 taxi) | 45 km / 1 hour 15 mins (330,000 VND to 390,000 VND / $13.20–$15.60) | 75 mins total buffer; Tran Hau fallback hotel 350,000 VND to 550,000 VND ($14–$22) |
+| **Ha Tien Pier (Ben tau Ha Tien)** | 190 km / 4 hours 15 mins (185,000 VND / $7.10) | 3 km / 10 mins (0 VND FUTA van or 50,000 VND / $1.90 taxi) | 45 km / 1 hour 15 mins (216,000–250,000 VND Eco; 230,000 VND Superdong / $8.30–$9.60; 330,000–350,000 VND VIP) | 75 mins total buffer; Tran Hau fallback hotel 350,000 VND to 550,000 VND ($13.50–$21.15) |
 | **Rach Gia Pier (Ben tau Rach Gia)** | 115 km / 2 hours 30 mins (140,000 VND / $5.60) | 8 km / 18 mins (0 VND FUTA van or 110,000 VND / $4.40 taxi) | 120 km / 2 hours 30 mins (330,000 VND to 340,000 VND / $13.20–$13.60) | 75 mins total buffer; afternoon backup sailings end by 13:10 |
 
 Always build a 75-minute cushion between your scheduled bus arrival and ferry departure. That margin absorbs 30 minutes of QL80 roadwork delays plus the strict 45-minute manifest cutoff at the pier. After stepping ashore at Bai Vong Port on Phu Quoc, budget another 150,000 VND ($6.00 USD) per passenger for a shared minivan or 250,000 VND ($10.00 USD) for a private taxi covering the 14 km (25 minutes) run into Duong Dong Town. For vessel seat maps and seasonal swell charts, compare our [Ha Tien to Phu Quoc ferry guide](/plan/ha-tien-to-phu-quoc-ferry/), the [Can Tho to Rach Gia transport route](/plan/can-tho-to-rach-gia-transport/), and overnight hotel options in [where to stay in Ha Tien](/destinations/where-to-stay-in-ha-tien/).

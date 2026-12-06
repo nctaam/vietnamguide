@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1515
+word_count: 1518
 ---
 # Da Nang Airport (DAD) to Hoi An & My Khe Beach Transfer Guide (2026): Private Car, Grab & Shuttle Bus
 
@@ -82,7 +82,7 @@ What about the old yellow Public Bus #1 mentioned on older backpacking blogs? Be
 Before booking your transfer, check which coastal micro-zone your accommodation sits in along the `30 km` resort strip:
 1. **My Khe Beach & An Thuong Quarter (`Đà Nẵng`, `5.5 to 6.5 km`, `12–15 minutes`)**: Located immediately east of the Han River across the Dragon Bridge (`Cầu Rồng`) or Tran Thi Ly Bridge. Best reached via **live GrabCar or Xanh SM (`85,000–125,000 VND` / `$3.40–$5.00 USD`)** from the airport ride-hailing lot.
 2. **Non Nuoc Beach & Marble Mountains Resorts (`Đà Nẵng South`, `12 to 15 km`, `20–25 minutes`)**: Home to five-star beachfront properties (`Hyatt Regency`, `Melia`, `Sheraton Grand`, `Marriott Non Nuoc`). Costs **`160,000–220,000 VND` (`$6.40–$8.80 USD`)** via GrabCar or pre-booked sedan.
-3. **An Bang Beach & Tra Que Vegetable Village (`Hội An North`, `24 to 26 km`, `35–42 minutes`)**: Entering Quang Nam Province along `Lạc Long Quân` coastal road, An Bang Beach is actually **`4 km` closer to Da Nang Airport than Hoi An Ancient Town**. Pre-booked 4-seater cars charge **`250,000–300,000 VND` (`$10.00–$12.00 USD`)**, dropping you at the main An Bang beach car park (`Hai Bà Trưng` beach access lane) where resort staff meet you with luggage carts.
+3. **An Bang Beach & Tra Que Vegetable Village (`Hội An North`, `24 to 26 km`, `35–42 minutes`)**: Entering Da Nang City (formerly Quang Nam) along `Lạc Long Quân` coastal road, An Bang Beach is actually **`4 km` closer to Da Nang Airport than Hoi An Ancient Town**. Pre-booked 4-seater cars charge **`250,000–300,000 VND` (`$10.00–$12.00 USD`)**, dropping you at the main An Bang beach car park (`Hai Bà Trưng` beach access lane) where resort staff meet you with luggage carts.
 4. **Hoi An Ancient Town, Cam Pho & An Hoi (`28 to 30 km`, `40–50 minutes`)**: The historic heritage center; **`250,000–320,000 VND` (`$10.00–$12.80 USD`)** by pre-booked private car or **`340,000–410,000 VND`** by live GrabCar.
 5. **Cam Thanh Coconut Village & Cua Dai Beach (`Hội An East`, `31 to 34 km`, `45–55 minutes`)**: Located southeast of the Ancient Town toward the Thu Bon River estuary and Cham Islands ferry pier (`Cửa Đại`). Some private car operators add a small **`30,000–50,000 VND` (`$1.20–$2.00 USD`) distance supplement** (`total ~300,000–350,000 VND`) for villas deep inside the Cam Thanh nipa palm waterways.
 

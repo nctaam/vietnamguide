@@ -7,11 +7,11 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1461
+word_count: 1470
 ---
 # Can Tho to Phu Quoc Transport (2026): Direct Flights vs. Rach Gia Bus and Fast Ferry
 
-Traveling from Can Tho, the commercial heart of the Mekong Delta, to Phu Quoc Island spans 200 km by direct regional aircraft or 230–235 km across highway and sea corridors via Kien Giang Province. Because most Mekong Delta itineraries wrap up with an early morning boat tour of Cai Rang Floating Market (05:30–07:30), choosing the right departure window determines whether you reach Phu Quoc beach resorts by early afternoon or get stranded overnight on the mainland coast.
+Traveling from Can Tho, the commercial heart of the Mekong Delta, to Phu Quoc Island spans 200 km by direct regional aircraft or 230–235 km across highway and sea corridors via An Giang Province (formerly Kien Giang). Because most Mekong Delta itineraries wrap up with an early morning boat tour of Cai Rang Floating Market (05:30–07:30), choosing the right departure window determines whether you reach Phu Quoc beach resorts by early afternoon or get stranded overnight on the mainland coast.
 
 Travelers have three practical configurations in 2026: boarding the daily Vietnam Airlines / VASCO ATR-72 turboprop flight from Can Tho International Airport (VCA) to Phu Quoc International Airport (PQC) in 50–55 minutes (1,150,000–1,950,000 VND / $46–$78 USD), riding a 2.5-hour expressway bus (110 km) to Rach Gia Passenger Port to catch a 2.5-hour Superdong or Phu Quoc Express catamaran (460,000–520,000 VND / $18.40–$20.80 USD combined), or taking a 4-hour bus (190 km) to Ha Tien for the shorter 75-minute ferry crossing (386,000–450,000 VND / $15.45–$18.00 USD combined).
 
@@ -49,7 +49,7 @@ Because the ATR-72-500 has compact overhead bins and strict center-of-gravity we
 
 Can Tho International Airport (VCA) sits at 179B Le Hong Phong Street, Tra An Ward, Binh Thuy District, 10 km northwest of Ninh Kieu Quay. A metered Mai Linh, Mekong, or Xanh SM electric taxi takes 20 to 25 minutes and costs 140,000–180,000 VND ($5.60–$7.20 USD).
 
-At Phu Quoc International Airport (PQC), located 10 km south of Duong Dong town, board the **free VinBus electric shuttle (#17 or #19)** outside the arrivals curb (0 VND, every 20–30 minutes toward Duong Dong and Grand World) or take a metered taxi into Duong Dong for 150,000–220,000 VND ($6.00–$8.80 USD).
+At Phu Quoc International Airport (PQC), located 10 km south of Duong Dong town, board the **VinBus electric shuttle (#17 or #19)** outside the arrivals curb (20,000–50,000 VND since Jan 1, 2026, every 15–30 minutes toward Duong Dong and Grand World) or take a metered taxi into Duong Dong for 150,000–220,000 VND ($6.00–$8.80 USD).
 
 ---
 

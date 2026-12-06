@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1598
+word_count: 1638
 ---
 # Ho Chi Minh City to Da Lat: Bus, Flight & Car
 
@@ -58,7 +58,7 @@ Travelers taller than **1.75m** (**5 ft 9 in**) or couples seeking enclosed priv
 
 ## Option 2: Direct Flights from Tan Son Nhat (SGN) to Lien Khuong (DLI)
 
-If you suffer from motion sickness on mountain roads or prefer daytime travel without spending **7 to 8 hours** on National Highway **QL20**, flying is the fastest way into the highlands.
+If you suffer from motion sickness on mountain roads or prefer daytime travel without spending **7 to 8 hours** on National Highway **QL20**, flying is the fastest way into the highlands. *(2026 Airport Update: Following its March 4 – August 18, 2026 ACV runway rehabilitation closure, **Lien Khuong International Airport `DLI`** completed upgrades ahead of its initial August 25 projection and reopened for full commercial service at 00:00 on **August 19, 2026**.)*
 
 * **Airlines & Daily Schedules:** Vietnam Airlines (**VN**) and VietJet Air (**VJ**) operate **3 to 5** direct flights daily between Ho Chi Minh City's Tan Son Nhat International Airport (**SGN**) and Lien Khuong Airport (**DLI**). Early departures typically leave between **06:50 and 08:30**, midday planes take off around **12:45 to 14:10**, and evening services depart at **17:30 to 19:15**.
 * **Flight Time vs Total Door-to-Door Time:** Block flight time is just **50 minutes** (**35 minutes** airborne). Once you factor in a **25-minute** taxi to Tan Son Nhat, arriving **90 minutes** prior to departure for domestic security, and the **35-minute** ground transfer from Lien Khuong Airport into Da Lat, total door-to-door transit takes **3 to 3.5 hours**.
@@ -81,7 +81,7 @@ For families of three to six travelers, groups carrying golf bags or photography
 * **4-Seater Sedan (Toyota Vios / Honda City):** **2,600,000 to 2,800,000 VND** (**$104.00 to $112.00 USD**). Ideal for two passengers with two standard suitcases.
 * **7-Seater SUV / MPV (Toyota Innova Cross / Fortuner / Mitsubishi Xpander):** **2,900,000 to 3,300,000 VND** (**$116.00 to $132.00 USD**). Suited to three to five passengers with full luggage.
 * **9-Seat VIP DCar Limousine Van Charter:** **4,200,000 to 4,800,000 VND** (**$168.00 to $192.00 USD**).
-* **Recommended En-Route Sightseeing Stops:** Leaving District 1 at **07:00** gets you past the Long Thanh Expressway toll plaza before peak container truck congestion. Ask your driver to stop at **Dambri Waterfall** (*Thác Đamb'ri*, **18 km** detour off **QL20** in Bao Loc, entry **250,000 VND** / **$10.00 USD** including the alpine coaster and elevator), **Tam Chau Tea Plantation** (*Đồi Chè Tâm Châu*), or **Pongour Waterfall** (*Thác Pongour* in Duc Trong, **7 km** off **QL20**, entry **40,000 VND** / **$1.60 USD**) before ascending Prenn Pass into Da Lat by **15:00**.
+* **Recommended En-Route Sightseeing Stops:** Leaving District 1 at **07:00** gets you past the Long Thanh Expressway toll plaza before peak container truck congestion. Ask your driver to stop at **Dambri Waterfall** (*Thác Đamb'ri*, **18 km** detour off **QL20** in Bao Loc, entry **250,000 VND** / **$10.00 USD** including the alpine coaster and elevator), **Tam Chau Tea Plantation** (*Đồi Chè Tâm Châu*), or **Pongour Waterfall** (*Thác Pongour* in Duc Trong, **7 km** off **QL20**, entry **20,000 VND** / **$0.80 USD**) before ascending Prenn Pass into Da Lat by **15:00**.
 
 ---
 

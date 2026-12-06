@@ -2,12 +2,12 @@
 title: "Hanoi to Hue Transport (2026): Train, Flight or Bus"
 slug: "hanoi-to-hue-transport"
 route_path: "plan/hanoi-to-hue-transport"
-description: "Hanoi to Hue transport options: SE1 and SE3 overnight sleeper trains, direct domestic flights, and cabin buses compared with 2026 prices rates in VND."
+description: "Hanoi to Hue transport options: SE1 and SE3 overnight sleeper trains, direct domestic flights, and cabin buses compared with 2026 ticket rates in VND."
 travel_cluster: "northern_triangle"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1568
+word_count: 1571
 ---
 Traveling south from Hanoi to the former imperial capital of Hue covers a 660 km highway corridor along the CT01 North-South Expressway and National Route 1A, or a 688 km rail journey along the Reunification Express trunk line. Because that distance sits right at the threshold where daytime overland transit consumes a full vacation day, most travelers choose between three primary options: boarding an evening sleeper train from central Hanoi (13 to 13.5 hours), catching a direct domestic flight into Phu Bai International Airport (1 hour 15 minutes in the air), or booking an overnight VIP 22-cabin sleeper bus (12 to 13.5 hours).
 
@@ -109,4 +109,4 @@ Most tourist sleeper buses gather passengers at Old Quarter offices along Tran Q
 **SE3** (19:20 to 08:45) and **SE19** (19:40 to 09:15) are the top picks. SE3 uses Vietnam Railways' newest standard 4-berth carriages and holds top track priority, while SE19 couples private tourist cars (Lotus Train and Violette Train) and arrives at a relaxed morning hour.
 
 ### Can I break up the Hanoi to Hue trip halfway?
-Yes. Split the trip in Quang Binh Province using our [Hanoi to Phong Nha Transport](/plan/hanoi-to-phong-nha-transport/) guide for overnight trains and buses to the caves, followed by our [Hue to Phong Nha Transport](/plan/hue-to-phong-nha-transport/) and [Dong Hoi to Hue Transport](/plan/dong-hoi-to-hue-transport/) breakdowns for the final 166 km to 210 km leg south.
+Yes. Split the trip in Quang Tri Province (formerly Quang Binh) using our [Hanoi to Phong Nha Transport](/plan/hanoi-to-phong-nha-transport/) guide for overnight trains and buses to the caves, followed by our [Hue to Phong Nha Transport](/plan/hue-to-phong-nha-transport/) and [Dong Hoi to Hue Transport](/plan/dong-hoi-to-hue-transport/) breakdowns for the final 166 km to 210 km leg south.

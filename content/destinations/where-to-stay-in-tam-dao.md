@@ -7,11 +7,11 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1512
+word_count: 1515
 ---
 # Where to Stay in Tam Dao (2026): Hotels & Chalets
 
-Altitude and proximity make **Tam Dao** (*Thị trấn Tam Đảo*, Vinh Phuc Province) Hanoi's fastest cool-air escape. Founded by French colonial planners in 1904 at 900m to 950m elevation inside the 36,883-hectare **Tam Dao National Park** (*Vườn Quốc Gia Tam Đảo*), the ridge town stays 6°C to 8°C cooler than the Red River Delta year-round, averaging 18°C to 22°C even when July heat in Hanoi hits 36°C. Better yet, reaching the summit requires no overnight train: the town sits just 75 km (1h 30m to 1h 45m) north of Hanoi's Old Quarter and only 50 km (55 minutes) northwest of **Noi Bai International Airport (`HAN`)** via the CT05 Expressway and National Highway QL2B. Door-to-door 9-seat limousine vans operated by **Nhat Nam Limousine**, **Tien Thinh**, and **Green Limousine** run hourly from Hanoi for 150,000 to 200,000 VND ($6 to $8 USD) per seat.
+Altitude and proximity make **Tam Dao** (*Thị trấn Tam Đảo*, Phu Tho Province, formerly Vinh Phuc) Hanoi's fastest cool-air escape. Founded by French colonial planners in 1904 at 900m to 950m elevation inside the 36,883-hectare **Tam Dao National Park** (*Vườn Quốc Gia Tam Đảo*), the ridge town stays 6°C to 8°C cooler than the Red River Delta year-round, averaging 18°C to 22°C even when July heat in Hanoi hits 36°C. Better yet, reaching the summit requires no overnight train: the town sits just 75 km (1h 30m to 1h 45m) north of Hanoi's Old Quarter and only 50 km (55 minutes) northwest of **Noi Bai International Airport (`HAN`)** via the CT05 Expressway and National Highway QL2B. Door-to-door 9-seat limousine vans operated by **Nhat Nam Limousine**, **Tien Thinh**, and **Green Limousine** run hourly from Hanoi for 150,000 to 200,000 VND ($6 to $8 USD) per seat.
 
 Picking the right hillside zone in Tam Dao comes down to two variables: whether you want a full-service heated hotel near the **1906 Stone Church** (*Nhà Thờ Đá Tam Đảo*) or a glass-walled timber chalet hanging over the western cloud sea (*Săn mây*), and whether you arrive between Sunday and Thursday or on a crowded Saturday night.
 

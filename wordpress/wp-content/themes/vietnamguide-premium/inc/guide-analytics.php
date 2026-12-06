@@ -2,7 +2,7 @@
 /**
  * VietnamGuide Unified Analytics & Toolkit Engagement Telemetry Engine
  * 
- * Provides seamless GA4 measurement, privacy-first defaults, and deep interaction
+ * Provides reliable GA4 measurement, privacy-first defaults, and deep interaction
  * event tracking across all 6 interactive decision toolkits.
  *
  * @package VietnamGuide

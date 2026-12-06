@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1555
+word_count: 1553
 ---
 # Tet in Vietnam Travel Guide: Dates, Closures and Routes
 
@@ -38,10 +38,10 @@ Unlike the fixed Gregorian calendar, **Tết Nguyên Đán** tracks the lunisola
 | Lunar Year & Zodiac Sign | Kitchen Gods Day (23 Chạp / Rush Starts) | Lunar New Year's Eve (Giao Thừa / 29–30 Tết) | Tet Day 1 (Mùng 1 Tết) | Official Public Holiday Window | Reverse Migration Peak (North -> South) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **2026: Year of the Fire Horse (Bính Ngọ)** | Feb 10, 2026 | Feb 16, 2026 | **Feb 17, 2026** | **Feb 14 – Feb 22, 2026** (9 days) | Feb 20 – Feb 24, 2026 (Mùng 4–8) |
-| **2027: Year of the Fire Goat (Đinh Mùi)** | Jan 30, 2027 | Feb 5, 2027 | **Feb 6, 2027** | **Feb 3 – Feb 11, 2027** (7–9 days) | Feb 9 – Feb 14, 2027 (Mùng 4–9) |
+| **2027: Year of the Fire Goat (Đinh Mùi)** | Jan 30, 2027 | Feb 5, 2027 | **Feb 6, 2027** | **Feb 4 – Feb 10, 2027** (7 consecutive days) | Feb 9 – Feb 14, 2027 (Mùng 4–9) |
 | **2028: Year of the Earth Monkey (Mậu Thân)** | Jan 19, 2028 | Jan 25, 2028 | **Jan 26, 2028** | **Jan 24 – Feb 1, 2028** (7–9 days) | Jan 29 – Feb 3, 2028 (Mùng 4–9) |
 
-Check your international arrival date against these thresholds. In **2026 (Year of the Fire Horse / Bính Ngọ)**, **Mùng 1 Tết** fell on **February 17, 2026**, anchored by a **9-day public holiday** from **February 14 to February 22, 2026**. For upcoming trips in **2027 (Year of the Fire Goat / Đinh Mùi)**, **Mùng 1 Tết** lands on **February 6, 2027**, with the **7 to 9 day official holiday window** running from **February 3 to February 11, 2027**, preceded by **Kitchen Gods Day (Ông Công Ông Táo / 23 Chạp)** on **January 30, 2027** and **Lunar New Year's Eve (Giao Thừa / 29–30 Tết)** on **February 5, 2027**. Looking ahead to **2028 (Year of the Earth Monkey / Mậu Thân)**, **Mùng 1 Tết** arrives early on **January 26, 2028**.
+Check your international arrival date against these thresholds. In **2026 (Year of the Fire Horse / Bính Ngọ)**, **Mùng 1 Tết** fell on **February 17, 2026**, anchored by a **9-day public holiday** from **February 14 to February 22, 2026**. For upcoming trips in **2027 (Year of the Fire Goat / Đinh Mùi)**, **Mùng 1 Tết** lands on **February 6, 2027**, with the official **7-day public holiday window** running from **February 4 to February 10, 2027**, preceded by **Kitchen Gods Day (Ông Công Ông Táo / 23 Chạp)** on **January 30, 2027** and **Lunar New Year's Eve (Giao Thừa / 29–30 Tết)** on **February 5, 2027**. Looking ahead to **2028 (Year of the Earth Monkey / Mậu Thân)**, **Mùng 1 Tết** arrives early on **January 26, 2028**.
 
 ---
 
@@ -99,7 +99,7 @@ Because Vietnam Railways (**SE1–SE8**) opens its Lunar New Year reservation in
 
 ## 4. Step-by-Step Tet Cash, ATM & Cultural Etiquette Checklist
 
-1. **Withdraw 3,000,000 to 5,000,000 VND Cash by 28 Tết**: Commercial banks close for **5 days**, and street ATMs run low on **50,000 to 200,000 VND** notes during the holiday. Visit a **Vietcombank, BIDV, Techcombank, or TPBank** branch ATM (**0 to 55,000 VND** fee) **48 hours** before New Year's Eve.
+1. **Withdraw 3,000,000 to 5,000,000 VND Cash by 28 Tết**: Commercial banks close for **5 days**, and street ATMs run low on **50,000 to 200,000 VND** notes during the holiday. Visit a **VPBank** (`0 VND` fee) or **Vietcombank, BIDV, Techcombank, or TPBank** branch ATM (`50,000 to 66,000 VND` fee) **48 hours** before New Year's Eve.
 2. **Respect "Mở Hàng Đầu Năm" (First Morning Sale)**: Never haggle aggressively and walk away empty-handed from a vendor's first morning sale (**07:00 to 11:00**) on **Mùng 1 to Mùng 3**, which locals believe dictates their annual fortune.
 3. **Wear Bright Red or Yellow & Greet with "Chúc Mừng Năm Mới"**: Avoid funeral-associated all-black or stark white outfits on **Mùng 1**, and greet staff with **"Chúc Mừng Năm Mới"** ("Happy New Year").
 4. **Carry 20,000 to 50,000 VND Red Envelopes (Lì Xì)**: Handing crisp **20,000 to 50,000 VND ($0.80 to $2.00 USD)** notes in red envelopes (**Phong bao lì xì**, **15,000 VND** per pack) to hotel bellhops, housekeepers, and drivers is warmly appreciated.
@@ -114,7 +114,7 @@ Check [Vietnam Airport Arrival Checklist](/plan/vietnam-airport-arrival-checklis
 Yes. Both Vietnam Railways (**SE1–SE4** trains) and ride-hailing apps (**Grab and Xanh SM**) operate **24 hours a day** throughout Tet. Active driver supply drops by **40%** on **Mùng 1** morning, extending pickup waits from **3 minutes to 10 minutes** and adding a **15,000 to 30,000 VND** driver surcharge.
 
 ### Are Ha Long Bay cruises and Ninh Binh boat tours open during Tet?
-Overnight cruises in **Ha Long Bay and Lan Ha Bay** sail every day of the year. In **Ninh Binh**, **Tràng An and Tam Cốc** boat piers (**250,000 VND** ticket) pause briefly on **30 Tết** afternoon and **Mùng 1** morning, resuming full operations by **13:00 on Mùng 1** (avoid **Mùng 4 to Mùng 8**, when queues hit **90 to 120 minutes**).
+Overnight cruises in **Ha Long Bay and Lan Ha Bay** sail every day of the year. In **Ninh Binh**, **Tràng An** (**300,000 VND**) and **Tam Cốc** (**250,000 VND**) boat piers pause briefly on **30 Tết** afternoon and **Mùng 1** morning, resuming full operations by **13:00 on Mùng 1** (avoid **Mùng 4 to Mùng 8**, when queues hit **90 to 120 minutes**).
 
 ### Can I get a Vietnam e-Visa processed during the Tet holiday week?
 No. The **Vietnam Immigration Department** suspends routine **90-day e-Visa** processing (`evisa.gov.vn`, **$25.00 USD** single-entry / **$50.00 USD** multiple-entry) during the **7 to 9 day official Tet holiday**. Submit your application at least **14 to 21 days** before Tet starts.

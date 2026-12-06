@@ -7,11 +7,11 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1561
+word_count: 1567
 ---
 # Sapa to Mu Cang Chai Transport (2026): Bus & Route
 
-Connecting Sapa in Lao Cai Province to Mu Cang Chai in Yen Bai Province takes you across the roof of Vietnam. The 140 km mountain corridor climbs out of Sapa town at 1,500 meters, crosses the Hoang Lien Son divide at O Quy Ho Pass (2,035 meters above sea level—Vietnam's highest highway pass), plunges 1,455 vertical meters down into Lai Chau Province to the Binh Lu junction, and tracks south along National Highway QL32 through the tea valleys of Tan Uyen and Than Uyen before entering the terraced gorges of Mu Cang Chai. No rail line serves the western Yen Bai highlands. Travelers choose between morning county buses and 16-seat minivans departing Sapa Bus Station (4.5 to 5 hours, 150,000 to 300,000 VND), private car charters with photo stops at O Quy Ho and La Pan Tan (3.5 to 4.5 hours, 1,800,000 to 2,400,000 VND), or self-riding a 125cc to 150cc motorbike over two major climate zones.
+Connecting Sapa to Mu Cang Chai across expanded Lao Cai Province (which absorbed former Yen Bai in July 2025) takes you across the roof of Vietnam. The 140 km mountain corridor climbs out of Sapa town at 1,500 meters, crosses the Hoang Lien Son divide at O Quy Ho Pass (2,035 meters above sea level—Vietnam's highest highway pass), plunges 1,455 vertical meters down into Lai Chau Province to the Binh Lu junction, and tracks south along National Highway QL32 through the tea valleys of Tan Uyen and Than Uyen before entering the terraced gorges of Mu Cang Chai. No rail line serves the western Mu Cang Chai highlands. Travelers choose between morning county buses and 16-seat minivans departing Sapa Bus Station (4.5 to 5 hours, 150,000 to 300,000 VND), private car charters with photo stops at O Quy Ho and La Pan Tan (3.5 to 4.5 hours, 1,800,000 to 2,400,000 VND), or self-riding a 125cc to 150cc motorbike over two major climate zones.
 
 ```text
 +-------------------------------------------------------------------------+
@@ -33,12 +33,12 @@ Connecting Sapa in Lao Cai Province to Mu Cang Chai in Yen Bai Province takes yo
 |         |  Segment 3: National Highway QL32 South (55 km / 90 mins)     |
 |         |  Valley corridor via Tan Uyen (Km 75) & Than Uyen (Km 100)    |
 |         v                                                               |
-|  [Lai Chau - Yen Bai Border / Kim Noi: 920m]                            |
+|  [Lai Chau - Lao Cai (ex-Yen Bai) Border / Kim Noi: 920m]               |
 |         |                                                               |
 |         |  Segment 4: QL32 Highland Gorge (40 km / 75 mins)             |
 |         |  Winding ascent past Khao Mang to Mu Cang Chai Town           |
 |         v                                                               |
-|  [Mu Cang Chai Town & La Pan Tan: 1,000m (Yen Bai Province)]            |
+|  [Mu Cang Chai Town & La Pan Tan: 1,000m (Lao Cai, ex-Yen Bai)]         |
 |                                                                         |
 +-------------------------------------------------------------------------+
 ```

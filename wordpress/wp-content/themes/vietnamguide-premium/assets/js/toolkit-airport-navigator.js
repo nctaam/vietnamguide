@@ -16,6 +16,8 @@ var root = document.getElementById('airport-navigator');
 
         var currentAirport = 'HAN';
         var currentTab = 'fare-calc';
+        var currentZoneIdx = 0;
+        var pendingInitialZoneIdx = 0;
 
         // Elements
         var chips = root.querySelectorAll('.vg-an-chip');
@@ -43,19 +45,56 @@ var root = document.getElementById('airport-navigator');
         var priceBus = document.getElementById('vg-an-price-bus');
         var usdBus = document.getElementById('vg-an-usd-bus');
         var routeBus = document.getElementById('vg-an-route-bus');
+        var freqBus = document.getElementById('vg-an-freq-bus');
         var pickupText = document.getElementById('vg-an-pickup-text');
         var pickupWarning = document.getElementById('vg-an-pickup-warning');
         var step4Detail = document.getElementById('vg-an-step4-detail');
         var ariaStatus = document.getElementById('vg-an-aria-status');
 
+        function safeStr(val) {
+            return (val !== undefined && val !== null) ? String(val).trim() : '';
+        }
+
+        function resolveZoneBusFare(data, zone) {
+            var zFare = zone ? safeStr(zone.bus_fare) : '';
+            if (zFare) return zFare;
+            return (data && data.public_bus) ? safeStr(data.public_bus.fare) : '';
+        }
+
+        function updateBusFareUi(fareText) {
+            var resolvedFare = safeStr(fareText);
+            if (priceBus) priceBus.textContent = resolvedFare;
+            if (usdBus) {
+                if (!resolvedFare) {
+                    usdBus.textContent = '';
+                } else {
+                    var usdBusMatch = resolvedFare.match(/\(([^)]*\$[^)]*)\)/);
+                    if (usdBusMatch) {
+                        usdBus.textContent = usdBusMatch[1];
+                    } else if (!/\b(?:no|not|non)[\s-]+free\b|\bno\s+longer\s+free\b/i.test(resolvedFare) && /\b(?:free|complimentary)\b/i.test(resolvedFare)) {
+                        usdBus.textContent = 'Free Shuttle';
+                    } else {
+                        usdBus.textContent = '';
+                    }
+                }
+            }
+        }
+
         function updateAirport(code, isInitial) {
             var data = airportsData[code];
             if (!data) return;
             currentAirport = code;
+            var zones = Array.isArray(data.zones) ? data.zones : [];
+            var targetZone = 0;
+            if (isInitial && pendingInitialZoneIdx >= 0 && pendingInitialZoneIdx < zones.length) {
+                targetZone = pendingInitialZoneIdx;
+            }
+            pendingInitialZoneIdx = 0;
+            currentZoneIdx = targetZone;
 
             setSafeStorage('vg_user_airport', code);
             if (!isInitial) {
-                syncUrlParams({ airport: code, tab: currentTab });
+                syncUrlParams({ airport: code, tab: currentTab, zone: String(currentZoneIdx) });
             }
 
             // Update chips
@@ -67,46 +106,60 @@ var root = document.getElementById('airport-navigator');
             });
 
             // Update banner
-            if (bCode) bCode.textContent = data.code;
-            if (bName) bName.textContent = data.name;
-            if (bBadge) bBadge.textContent = data.badge;
-            if (bDist) bDist.textContent = data.distance_city;
-            if (bTime) bTime.textContent = data.travel_time;
-            if (bToll) bToll.textContent = data.toll_fee;
-            if (bTerminals) bTerminals.textContent = data.terminals;
+            if (bCode) bCode.textContent = safeStr(data.code);
+            if (bName) bName.textContent = safeStr(data.name);
+            if (bBadge) bBadge.textContent = safeStr(data.badge);
+            if (bDist) bDist.textContent = safeStr(data.distance_city);
+            if (bTime) bTime.textContent = safeStr(data.travel_time);
+            if (bToll) bToll.textContent = safeStr(data.toll_fee);
+            if (bTerminals) bTerminals.textContent = safeStr(data.terminals);
 
-            // Update taxi & bus labels
-            if (brandTaxi) brandTaxi.textContent = data.official_taxi.brand;
-            if (phonesTaxi) phonesTaxi.textContent = data.official_taxi.phones;
-            if (nameBus) nameBus.textContent = data.public_bus.name;
-            if (priceBus) priceBus.textContent = data.public_bus.fare;
-            if (usdBus) usdBus.textContent = data.public_bus.fare.indexOf('Free') !== -1 ? 'Free Shuttle' : '~' + data.public_bus.fare;
-            if (routeBus) routeBus.textContent = data.public_bus.route;
+            // Update taxi & bus labels (null-safe for partial payloads)
+            var taxi = data.official_taxi || {};
+            var pubBus = data.public_bus || {};
+            var grabPickup = data.grab_pickup || {};
+            if (brandTaxi) brandTaxi.textContent = safeStr(taxi.brand);
+            if (phonesTaxi) phonesTaxi.textContent = safeStr(taxi.phones);
+            if (nameBus) nameBus.textContent = safeStr(pubBus.name);
+            updateBusFareUi(pubBus.fare);
+            if (routeBus) routeBus.textContent = safeStr(pubBus.route);
+            if (freqBus) freqBus.textContent = safeStr(pubBus.frequency);
 
             // Update pickup info
-            if (pickupText) pickupText.textContent = data.grab_pickup.t2_international;
-            if (pickupWarning) pickupWarning.textContent = 'Advisory: ' + data.grab_pickup.warning;
-            if (step4Detail) step4Detail.textContent = data.grab_pickup.t2_international + ' Official Taxi: ' + data.official_taxi.location;
+            if (pickupText) pickupText.textContent = safeStr(grabPickup.t2_international);
+            if (pickupWarning) pickupWarning.textContent = grabPickup.warning ? ('Advisory: ' + safeStr(grabPickup.warning)) : '';
+            if (step4Detail) {
+                var step4Parts = [];
+                if (grabPickup.t2_international) step4Parts.push(safeStr(grabPickup.t2_international));
+                if (taxi.location) step4Parts.push('Official Taxi: ' + safeStr(taxi.location));
+                step4Detail.textContent = step4Parts.join(' ');
+            }
 
             // Update zone select
             if (zoneSelect) {
                 zoneSelect.innerHTML = '';
-                data.zones.forEach(function(zone, idx) {
+                zones.forEach(function(zone, idx) {
                     var opt = document.createElement('option');
                     opt.value = idx;
-                    opt.textContent = zone.name + ' (' + zone.dist + ' — ' + zone.time + ')';
+                    var zName = safeStr(zone && zone.name);
+                    var zDist = safeStr(zone && zone.dist);
+                    var zTime = safeStr(zone && zone.time);
+                    opt.textContent = (zDist || zTime) ? (zName + ' (' + zDist + ' — ' + zTime + ')') : zName;
                     zoneSelect.appendChild(opt);
                 });
-                updateZone(0);
+                if (zones.length > 0) {
+                    zoneSelect.value = String(targetZone);
+                    updateZone(targetZone, true);
+                }
             }
 
             if (ariaStatus) {
-                ariaStatus.textContent = 'Active gateway updated to ' + data.name + ' (' + data.code + '), ' + data.city;
+                ariaStatus.textContent = 'Active gateway updated to ' + safeStr(data.name) + ' (' + safeStr(data.code) + '), ' + safeStr(data.city);
             }
 
             // Update WhatsApp and Telegram share links dynamically
             var shareUrl = window.location.href;
-            var shareMsg = 'Vietnam Airport Arrival Guide for ' + data.name + ' (' + data.code + '): Verified Grab bays, official taxis & scam shields. Check here: ' + shareUrl;
+            var shareMsg = 'Vietnam Airport Arrival Guide for ' + safeStr(data.name) + ' (' + safeStr(data.code) + '): Verified Grab bays, official taxis & scam shields. Check here: ' + shareUrl;
             var waBtn = document.getElementById('vg-an-share-wa');
             var tgBtn = document.getElementById('vg-an-share-tg');
             if (waBtn) waBtn.href = 'https://api.whatsapp.com/send?text=' + encodeURIComponent(shareMsg);
@@ -116,27 +169,36 @@ var root = document.getElementById('airport-navigator');
             if (!isInitial && typeof window.vgTrack === 'function') {
                 window.vgTrack('vg_airport_view', {
                     airport: code,
-                    city: data.city,
+                    city: safeStr(data.city),
                     tab: currentTab
                 });
             }
         }
 
-        function updateZone(idx) {
+        function updateZone(idx, skipUrlSync) {
             var data = airportsData[currentAirport];
-            if (!data || !data.zones[idx]) return;
+            if (!data || !Array.isArray(data.zones) || !data.zones[idx]) return;
             var z = data.zones[idx];
+            currentZoneIdx = idx;
 
-            if (priceGrab) priceGrab.textContent = z.grab_fare;
+            var grabStr = safeStr(z.grab_fare);
+            if (priceGrab) priceGrab.textContent = grabStr;
             if (usdGrab) {
-                var usdMatch = z.grab_fare.match(/\(([^)]+)\)/);
+                var usdMatch = grabStr.match(/\(([^)]+)\)/);
                 usdGrab.textContent = usdMatch ? usdMatch[1] : '';
             }
 
-            if (priceTaxi) priceTaxi.textContent = z.taxi_fare;
+            var taxiStr = safeStr(z.taxi_fare);
+            if (priceTaxi) priceTaxi.textContent = taxiStr;
             if (usdTaxi) {
-                var usdTaxiMatch = z.taxi_fare.match(/\(([^)]+)\)/);
+                var usdTaxiMatch = taxiStr.match(/\(([^)]+)\)/);
                 usdTaxi.textContent = usdTaxiMatch ? usdTaxiMatch[1] : '';
+            }
+
+            updateBusFareUi(resolveZoneBusFare(data, z));
+
+            if (!skipUrlSync) {
+                syncUrlParams({ airport: currentAirport, tab: currentTab, zone: String(currentZoneIdx) });
             }
         }
 
@@ -193,7 +255,7 @@ var root = document.getElementById('airport-navigator');
                     p.classList.toggle('active', match);
                 });
 
-                syncUrlParams({ airport: currentAirport, tab: tabId });
+                syncUrlParams({ airport: currentAirport, tab: tabId, zone: String(currentZoneIdx) });
             });
 
             tab.addEventListener('keydown', function(e) {
@@ -237,14 +299,27 @@ var root = document.getElementById('airport-navigator');
                 var d = airportsData[currentAirport];
                 if (!d) return;
 
-                var text = 'Vietnam Airport Arrival Cheat Sheet — ' + d.code + ' (' + d.city + ')\n' +
-                           '• Terminal: ' + d.terminals + '\n' +
-                           '• Grab Pickup: ' + d.grab_pickup.t2_international + '\n' +
-                           '• Warning: ' + d.grab_pickup.warning + '\n' +
-                           '• Official Taxi: ' + d.official_taxi.brand + ' (' + d.official_taxi.phones + ')\n' +
-                           '• Statutory Airport Exit Toll: ' + d.toll_fee + '\n' +
-                           '• Express Bus: ' + d.public_bus.name + ' (' + d.public_bus.fare + ')\n' +
-                           '• Source: VietnamGuide.net Practical Concierge';
+                var grabInfo = d.grab_pickup || {};
+                var taxiInfo = d.official_taxi || {};
+                var busInfo = d.public_bus || {};
+                var zones = Array.isArray(d.zones) ? d.zones : [];
+                var activeZone = zones[currentZoneIdx] || zones[0] || null;
+                var resolvedBusFare = resolveZoneBusFare(d, activeZone);
+
+                var lines = [
+                    'Vietnam Airport Arrival Cheat Sheet — ' + safeStr(d.code) + ' (' + safeStr(d.city) + ')',
+                    '• Terminal: ' + safeStr(d.terminals),
+                    '• Grab Pickup: ' + safeStr(grabInfo.t2_international),
+                    '• Warning: ' + safeStr(grabInfo.warning),
+                    '• Official Taxi: ' + safeStr(taxiInfo.brand) + ' (' + safeStr(taxiInfo.phones) + ')',
+                    '• Statutory Airport Exit Toll: ' + safeStr(d.toll_fee)
+                ];
+                if (activeZone) {
+                    lines.push('• Selected Zone: ' + safeStr(activeZone.name) + ' (Grab: ' + safeStr(activeZone.grab_fare) + ' | Taxi: ' + safeStr(activeZone.taxi_fare) + ')');
+                }
+                lines.push('• Public Bus / Shuttle: ' + safeStr(busInfo.name) + (resolvedBusFare ? (' — ' + resolvedBusFare) : ''));
+                lines.push('• Source: VietnamGuide.net Practical Concierge');
+                var text = lines.join('\n');
 
                 function onCopySheetDone() {
                     var originalHtml = copyBtn.innerHTML;
@@ -367,6 +442,14 @@ var root = document.getElementById('airport-navigator');
                 var stored = getSafeStorage('vg_user_airport');
                 if (stored && airportsData[stored]) {
                     initialAirport = stored;
+                }
+            }
+
+            var qZone = urlParams.get('zone');
+            if (qZone !== null && qZone !== '') {
+                var parsedZone = parseInt(qZone, 10);
+                if (!isNaN(parsedZone) && parsedZone >= 0) {
+                    pendingInitialZoneIdx = parsedZone;
                 }
             }
 

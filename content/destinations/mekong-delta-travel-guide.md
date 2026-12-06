@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-23"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
-word_count: 3088
+word_count: 3096
 ---
 # Mekong Delta Travel Guide: Day Trip, Overnight or Skip?
 
@@ -35,7 +35,7 @@ Mass-market day tours frequently compress thousands of tourists into the same co
 ## 2. Day-Trip Terraces: Ben Tre vs. My Tho and Cai Be
 
 ### Ben Tre: The Coconut Kingdom (85 km from Saigon)
-If your schedule only permits 1 day out of Ho Chi Minh City, bypass My Tho on National Highway QL1A and cross the 2.8 km Rach Mieu cable-stayed bridge on Route QL60 directly into [Ben Tre](/compare/mekong-delta-overnight-vs-day-trip/). Known as Vietnam's coconut capital, Ben Tre province cultivates over 78,000 hectares of dense coconut palms threaded by narrow tidal creeks (rạch) feeding off the 70 km Ham Luong River (Sông Hàm Luông).
+If your schedule only permits 1 day out of Ho Chi Minh City, bypass My Tho on National Highway QL1A and cross the 2.8 km Rach Mieu cable-stayed bridge on Route QL60 directly into [Ben Tre](/compare/mekong-delta-overnight-vs-day-trip/). Known as Vietnam's coconut capital, Vinh Long Province (formerly Ben Tre) cultivates over 78,000 hectares of dense coconut palms threaded by narrow tidal creeks (rạch) feeding off the 70 km Ham Luong River (Sông Hàm Luông).
 
 Independent day trips from District 1 take 90 minutes to 110 minutes door-to-door covering 85 km via the Ho Chi Minh City to Trung Luong Expressway (CT01). From Ben Tre's Hung Vuong Pier or Chet Say Pier, private wooden motorboats (400,000 VND to 600,000 VND, or $16.00 to $24.00 USD for a 2.5 hours charter) cruise across the 1.2 km wide main channel before ducking into shaded tributaries.
 
@@ -44,7 +44,7 @@ Passengers then transfer to hand-paddled wooden sampans (xuồng ba lá, 200,000
 Back on dry land in Nhon Thanh or Phong Nam communes, travelers rent single-speed cruiser bicycles for 50,000 VND ($2.00 USD) to pedal 8 km to 12 km of shaded concrete village paths. Over 2 hours of flat riding, you pass brick kilns firing clay with rice husks, families weaving coir doormats from coconut husks, and open-air kitchens steaming rice paper (bánh tráng) without tour-bus crowds. A farmhouse lunch featuring crispy fried elephant-ear fish (cá tai tượng chiên xù), coconut-heart salad (gỏi củ hủ dừa), and caramelized clay-pot pork costs 150,000 VND to 250,000 VND ($6.00 to $10.00 USD) per person.
 
 ### Cai Be: The Mid-Delta Orchard Alternative (105 km)
-Located 105 km southwest of Saigon at the border of Tien Giang and Vinh Long provinces, Cai Be takes 2.0 hours by road along the CT01 Trung Luong–My Thuan Expressway. While the historic Cai Be floating market dissolved after road bridges replaced river wholesale trade, the surrounding Tan Phong Island (Cù lao Tân Phong) remains a quiet 15 km network of jackfruit, rambutan, and mandarin orchards.
+Located 105 km southwest of Saigon at the border of Dong Thap (formerly Tien Giang) and Vinh Long provinces, Cai Be takes 2.0 hours by road along the CT01 Trung Luong–My Thuan Expressway. While the historic Cai Be floating market dissolved after road bridges replaced river wholesale trade, the surrounding Tan Phong Island (Cù lao Tân Phong) remains a quiet 15 km network of jackfruit, rambutan, and mandarin orchards.
 
 Chartering a private wooden sampan at Cai Be Service Pier costs 350,000 VND to 500,000 VND ($14.00 to $20.00 USD) for 2 hours. This route includes stops at 19th-century mandarin houses along the Ba Ke Canal (admission 50,000 VND, or $2.00 USD including rambutan tea).
 
@@ -60,7 +60,7 @@ Sitting at the confluence of the Can Tho River and the 2.0 km wide Hau River (S�
 
 Reaching Can Tho from Ho Chi Minh City is now 90 minutes faster than five years ago thanks to the 6.6 km My Thuan 2 Bridge and the My Thuan–Can Tho Expressway (CT02). The 170 km highway drive from Mien Tay Bus Station (Bến xe Miền Tây, 395 Kinh Duong Vuong, Binh Tan District, 10 km west of District 1) takes 2.5 hours to 3.0 hours at 80 km/h to 100 km/h.
 
-Top limousine and sleeper operators include Phương Trang (FUTA Bus Lines, 165,000 VND to 180,000 VND, or $6.60 to $7.20 USD), Thành Bưởi (170,000 VND, or $6.80 USD), and Vũ Linh 9-seat VIP Limousine (220,000 VND to 250,000 VND, or $8.80 to $10.00 USD), departing every 20 minutes from 05:00 to 23:00.
+Top limousine and sleeper operators include Phương Trang (FUTA Bus Lines, 165,000 VND to 180,000 VND, or $6.35 to $6.90 USD), Trí Nhân / Tuấn Hưng express coaches (170,000 VND, or $6.55 USD), and Vũ Linh 9-seat VIP Limousine (220,000 VND to 250,000 VND, or $8.45 to $9.60 USD), departing every 20 minutes from 05:00 to 23:00.
 
 Timing dictates everything at Cai Rang. Wholesale trading begins at 04:30 and peaks between 05:30 and 07:30 as morning mist lifts off the 26°C river surface. By 08:30, 70% of the activity subsides. Roughly 150 to 220 wooden cargo barges (ghe bầu) weighing 15 tons to 40 tons moor along a 1.5 km stretch of the Can Tho River, stacked high with Vinh Long pomelos, Hau Giang pineapples, Tra Vinh watermelons, and Dong Thap sweet potatoes. Captains lash a sample of their cargo to a 6 meters tall bamboo pole (cây bẹo) at the bow so buyers can spot produce from 300 meters away.
 

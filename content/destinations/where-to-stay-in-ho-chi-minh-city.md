@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1487
+word_count: 1491
 ---
 # Where to Stay in Ho Chi Minh City: Best Areas & Hotels
 
@@ -51,7 +51,7 @@ Capture the transit advantages of this ward without losing sleep by booking 300 
 
 ## 4. District 3 (Vo Van Tan, Tu Xuong, Nguyen Thi Minh Khai & Turtle Lake)
 
-Cross Nguyen Thi Minh Khai Street north from Independence Palace and the urban texture shifts immediately. District 3 preserves Saigon's densest canopy of giant dipterocarp trees, yellow French colonial villas, and narrow culinary alleys. The War Remnants Museum at 28 Vo Van Tan (40,000 VND admission, open 07:30 to 17:30) and the fountain plaza of Turtle Lake (*Ho Con Rua*) anchor the southern blocks, while pink Tan Dinh Church sits 1.2 km northeast.
+Cross Nguyen Thi Minh Khai Street north from Independence Palace and the urban texture shifts immediately. District 3 preserves Saigon's densest canopy of giant dipterocarp trees, yellow French colonial villas, and narrow culinary alleys. The War Remnants Museum at 28 Vo Van Tan (60,000 VND admission effective Oct 1, 2026, open 07:30 to 17:30) and the fountain plaza of Turtle Lake (*Ho Con Rua*) anchor the southern blocks, while pink Tan Dinh Church sits 1.2 km northeast.
 
 District 3 excels for couples and slow travelers staying 3 days to 7 days. Boutique aparthotels, villa conversions, and serviced studios on Tu Xuong, Vo Van Tan, and Nguyen Thi Minh Khai cost 850,000 VND to 1,900,000 VND ($34 USD to $76 USD) per night. Within 300 meters of Turtle Lake, specialty roasteries pour Da Lat Arabica coffee for 55,000 VND ($2.20 USD), and family kitchens serve crab noodle soup (*banh canh cua*) for 60,000 VND ($2.40 USD). Reaching Dong Khoi takes 15 minutes on foot or 6 minutes in a 35,000 VND ($1.40 USD) GrabCar.
 

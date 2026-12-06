@@ -91,7 +91,7 @@ function vg_get_travel_clusters_registry(): array
                 'addressRegion' => 'Quang Ninh',
                 'geo'          => ['latitude' => 20.9101, 'longitude' => 107.1839],
                 'name'         => 'Ha Long Bay & Lan Ha Bay',
-                'description'  => 'UNESCO World Heritage marine wonder characterized by thousands of soaring limestone karsts, secluded floating fishing villages, and emerald sea channels.',
+                'description'  => 'UNESCO World Heritage limestone seascape comprising 1,969 karst islets, sheltered lagoons, floating aquaculture villages, and navigable emerald channels.',
                 'wikidata'     => 'https://www.wikidata.org/wiki/Q190128',
                 'wikipedia'    => 'https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay',
                 'tourist_type' => ['Marine cruise tourism', 'Nature & landscapes', 'Sea kayaking', 'UNESCO heritage'],
@@ -136,7 +136,7 @@ function vg_get_travel_clusters_registry(): array
                     'url'     => '/destinations/cat-ba-travel-guide/',
                     'transit' => '1 hr ferry from bay port',
                     'badge'   => 'Island Adventure',
-                    'desc'    => 'Hiking coastal rainforest trails, rock climbing limestone crags, and Cannon Fort sunsets.',
+                    'desc'    => 'Hiking coastal rainforest trails, rock climbing limestone crags, and Cat Co cliff sunsets.',
                 ],
                 [
                     'name'    => 'Bai Tu Long Bay Pristine Karsts',
@@ -195,7 +195,7 @@ function vg_get_travel_clusters_registry(): array
                     'url'     => '/destinations/phong-nha-travel-guide/',
                     'transit' => '7 hrs via Sleeper Train',
                     'badge'   => 'Cave Exploration',
-                    'desc'    => 'Transition south toward the world\'s most spectacular underground river cave systems.',
+                    'desc'    => 'Transition south toward Phong Nha-Ke Bang\'s vast subterranean river and karst cave systems.',
                 ],
                 [
                     'name'    => 'Hanoi Old Quarter',
@@ -220,7 +220,7 @@ function vg_get_travel_clusters_registry(): array
             'hub'                => 'Da Nang',
             'hub_url'            => '/destinations/da-nang-travel-guide/',
             'destination_schema' => [
-                'addressRegion' => 'Da Nang, Hoi An & Thua Thien Hue',
+                'addressRegion' => 'Da Nang City & Hue City',
                 'geo'          => ['latitude' => 15.8801, 'longitude' => 108.338],
                 'name'         => 'Da Nang, Hoi An & Hue',
                 'description'  => 'Central Vietnam\'s cultural and coastal heartland, spanning the royal palaces of Hue, the lantern-lit UNESCO trading lanes of Hoi An, and the beaches and Marble Mountains of Da Nang.',
@@ -359,10 +359,10 @@ function vg_get_travel_clusters_registry(): array
             'hub'                => 'Sa Pa & Ha Giang',
             'hub_url'            => '/destinations/sapa-travel-guide/',
             'destination_schema' => [
-                'addressRegion' => 'Lao Cai & Ha Giang',
+                'addressRegion' => 'Lao Cai & Tuyen Quang (formerly Ha Giang)',
                 'geo'          => ['latitude' => 22.3364, 'longitude' => 103.8438],
                 'name'         => 'Sa Pa & Northern Highlands',
-                'description'  => 'Vietnam\'s dramatic northern mountain frontier, showcasing Fansipan summit, sculpted rice terraces, colorful ethnic hill-tribe markets, and the epic Ha Giang karst loop.',
+                'description'  => 'Vietnam\'s northern mountain frontier linking Fansipan summit (3,143m), terraced rice valleys, highland ethnic markets, and the 350 km Ha Giang karst loop.',
                 'wikidata'     => 'https://www.wikidata.org/wiki/Q1000140',
                 'wikipedia'    => 'https://en.wikipedia.org/wiki/Sa_Pa',
                 'tourist_type' => ['Mountain trekking', 'Adventure travel', 'Ethnic cultural immersion', 'Landscape photography'],
@@ -377,7 +377,7 @@ function vg_get_travel_clusters_registry(): array
             'trip_schema' => [
                 'name'         => 'Northern Highlands & Frontier Loop Circuit',
                 'description'  => 'An overland mountain expedition through high alpine passes, terraced amphitheaters, and remote ethnic markets across Sa Pa, Ha Giang, and Mu Cang Chai.',
-                'tourist_type' => ['Trekking enthusiasts', 'Motorcycle route riders', 'Off-the-beaten-path travelers'],
+                'tourist_type' => ['Trekking enthusiasts', 'Motorcycle route riders', 'Overland rural travelers'],
                 'stops'        => [
                     ['name' => 'Sa Pa', 'url' => '/destinations/sapa-travel-guide/'],
                     ['name' => 'Ha Giang Loop', 'url' => '/destinations/ha-giang-loop-planning-guide/'],
@@ -393,7 +393,7 @@ function vg_get_travel_clusters_registry(): array
                     'name'    => 'Ha Giang Extreme Loop',
                     'url'     => '/destinations/ha-giang-loop-planning-guide/',
                     'transit' => '6 hrs via QL279 Mountain Road',
-                    'badge'   => 'Epic Frontier',
+                    'badge'   => 'Highland Frontier',
                     'desc'    => 'Ride through Ma Pi Leng pass, Dong Van Karst Plateau, and rugged ethnic frontiers.',
                 ],
                 [
@@ -401,7 +401,7 @@ function vg_get_travel_clusters_registry(): array
                     'url'     => '/destinations/mu-cang-chai-travel-guide/',
                     'transit' => '3.5 hrs via O Quy Ho Pass',
                     'badge'   => 'Rice Amphitheaters',
-                    'desc'    => 'Witness Vietnam\'s most photogenic golden terraced hillsides and serene ethnic homestays.',
+                    'desc'    => 'Explore Mu Cang Chai\'s stepped autumn rice terraces along Khau Pha Pass and highland homestays.',
                 ],
                 [
                     'name'    => 'Pu Luong Nature Reserve',
@@ -433,7 +433,7 @@ function vg_get_travel_clusters_registry(): array
             'hub'                => 'Phu Quoc & Con Dao',
             'hub_url'            => '/destinations/phu-quoc-travel-guide/',
             'destination_schema' => [
-                'addressRegion' => 'Kien Giang & Ba Ria - Vung Tau',
+                'addressRegion' => 'An Giang (Phu Quoc, formerly Kien Giang) & Ho Chi Minh City (Con Dao, formerly Ba Ria - Vung Tau)',
                 'geo'          => ['latitude' => 10.2899, 'longitude' => 103.984],
                 'name'         => 'Phu Quoc, Con Dao & Central Coast',
                 'description'  => 'Vietnam\'s offshore islands and south-central coastal bays, pairing sandy shorelines with protected coral reefs, marine national parks, and seasonal dry-weather swimming windows.',
@@ -506,7 +506,7 @@ function vg_get_travel_clusters_registry(): array
             'hub'                => 'Da Lat & Buon Ma Thuot',
             'hub_url'            => '/destinations/da-lat-travel-guide/',
             'destination_schema' => [
-                'addressRegion' => 'Lam Dong, Dak Lak, Gia Lai & Kon Tum',
+                'addressRegion' => 'Lam Dong, Dak Lak, Gia Lai & Quang Ngai (formerly Kon Tum)',
                 'geo'          => ['latitude' => 11.9404, 'longitude' => 108.4583],
                 'name'         => 'Da Lat & Central Highlands',
                 'description'  => 'Vietnam\'s cool-climate coffee country, linking French alpine villas in Da Lat with Buon Ma Thuot\'s volcanic basalt plantations, Kon Tum\'s indigenous communal houses, and the pine forests of Mang Den.',
@@ -578,13 +578,13 @@ function vg_get_travel_clusters_registry(): array
 
         'phong_nha_caves' => [
             'id'                 => 'phong_nha_caves',
-            'name'               => 'Phong Nha & Quang Binh Cave Kingdom',
+            'name'               => 'Phong Nha & Quang Tri Cave Kingdom (formerly Quang Binh)',
             'hub'                => 'Phong Nha (Son Trach) & Dong Hoi',
             'hub_url'            => '/destinations/phong-nha-travel-guide/',
             'destination_schema' => [
-                'addressRegion' => 'Quang Binh Province',
+                'addressRegion' => 'Quang Tri Province (formerly Quang Binh)',
                 'geo'          => ['latitude' => 17.5906, 'longitude' => 106.2831],
-                'name'         => 'Phong Nha-Ke Bang & Quang Binh',
+                'name'         => 'Phong Nha-Ke Bang & Quang Tri (formerly Quang Binh)',
                 'description'  => 'An expedition circuit exploring karst formations, subterranean river grottos, primary tropical rainforests, and spelunking in UNESCO-listed Phong Nha-Ke Bang.',
                 'wikidata'     => 'https://www.wikidata.org/wiki/Q23513',
                 'wikipedia'    => 'https://en.wikipedia.org/wiki/Phong_Nha-K%E1%BA%BB_B%C3%A0ng_National_Park',
@@ -599,7 +599,7 @@ function vg_get_travel_clusters_registry(): array
                 ],
             ],
             'trip_schema' => [
-                'name'         => 'Quang Binh Subterranean Cave Kingdom & Annamite Jungle Circuit',
+                'name'         => 'Quang Tri (formerly Quang Binh) Subterranean Cave Kingdom & Annamite Jungle Circuit',
                 'description'  => 'An expedition circuit exploring karst formations, subterranean river grottos, primary tropical rainforests, and spelunking in UNESCO-listed Phong Nha-Ke Bang.',
                 'tourist_type' => ['Active adventurers', 'Spelunkers & trekkers', 'Ecotourists & photographers'],
                 'stops'        => [
@@ -610,7 +610,7 @@ function vg_get_travel_clusters_registry(): array
                 ],
             ],
             'action_schema' => [
-                'name'   => 'Explore Phong Nha & Quang Binh Cave Expeditions',
+                'name'   => 'Explore Phong Nha & Quang Tri (formerly Quang Binh) Cave Expeditions',
                 'method' => 'Subterranean Boat, Jungle Trekking & Local Transfer Shuttle',
             ],
             'journey_links' => [
@@ -651,7 +651,7 @@ function vg_get_travel_clusters_registry(): array
             'hub'                => 'Can Tho & Chau Doc',
             'hub_url'            => '/destinations/mekong-delta-travel-guide/',
             'destination_schema' => [
-                'addressRegion' => 'Can Tho, Ben Tre, An Giang, Kien Giang & Ca Mau',
+                'addressRegion' => 'Can Tho City, Vinh Long (formerly Ben Tre), An Giang (incl. former Kien Giang) & Ca Mau',
                 'geo'          => ['latitude' => 10.0452, 'longitude' => 105.7469],
                 'name'         => 'Mekong Delta Riverways',
                 'description'  => 'A waterway route across the delta, navigating morning wholesale markets, mangrove boat passages, traditional fruit orchards, and cross-border river routes into Cambodia.',
@@ -728,7 +728,7 @@ function vg_get_travel_clusters_registry(): array
             'hub'                => 'Cao Bang & Ba Be',
             'hub_url'            => '/destinations/cao-bang-travel-guide/',
             'destination_schema' => [
-                'addressRegion' => 'Cao Bang, Bac Kan, Dien Bien, Lao Cai & Thanh Hoa',
+                'addressRegion' => 'Cao Bang, Thai Nguyen (formerly Bac Kan), Dien Bien, Lao Cai & Thanh Hoa',
                 'geo'          => ['latitude' => 22.6667, 'longitude' => 106.2500],
                 'name'         => 'Cao Bang & Far North Frontier',
                 'description'  => 'An overland frontier circuit spanning the freshwater lakes of Ba Be, the tiered cascades of Ban Gioc Waterfall on the northern border, and the mountain valleys of Mai Chau and Dien Bien Phu.',

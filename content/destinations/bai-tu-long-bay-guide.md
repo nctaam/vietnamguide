@@ -39,10 +39,10 @@ BAI TU LONG BAY MARITIME TOPOGRAPHY & CRUISE CORRIDORS (2026)
 
 The specification matrix below compares the three contiguous bays of the Gulf of Tonkin across vessel density, highway transit times from Hanoi, statutory sightseeing fees, and 2026 overnight cabin rates.
 
-| Comparison Dimension | **Bai Tu Long Bay (Northeast / Route 4)** | **Central Ha Long Bay (Core UNESCO / Route 1 & 2)** | **Lan Ha Bay & Cat Ba (Southwest / Got Pier)** |
+| Comparison Dimension | **Bai Tu Long Bay (Northeast / Route 4)** | **Central Ha Long Bay (Core UNESCO / Route 1 & 2)** | **Lan Ha Bay & Cat Ba (Southwest / Dong Bai & Tuan Chau)** |
 | :--- | :--- | :--- | :--- |
 | **Overnight Boat Density** | Ultra-Low (18 to 22 overnight ships total; 3 to 6 boats per anchorage) | Very High (300+ overnight boats; 35 to 50 ships at Titop anchorage) | Moderate (55 to 75 steel ships; 15 to 25 ships per lagoon anchorage) |
-| **Departure Port & Hanoi Drive** | Ha Long Int'l Port (165 km, 2.5 hours) or Ao Tien Port (210 km, 3.0 hours) | Tuan Chau Marina (155 km, 2.3 hours) or Ha Long Int'l Port (165 km, 2.5 hrs) | Tuan Chau Marina (155 km, 2.3 hours) or Got Pier (135 km, 2.0 hours via CT04) |
+| **Departure Port & Hanoi Drive** | Ha Long Int'l Port (165 km, 2.5 hours) or Ao Tien Port (210 km, 3.0 hours) | Tuan Chau Marina (155 km, 2.3 hours) or Ha Long Int'l Port (165 km, 2.5 hrs) | Tuan Chau Marina (155 km, 2.3 hours) or Dong Bai Ferry Terminal (135 km, 2.0 hours via CT04) |
 | **Statutory Overnight Bay Fee** | 550,000 VND ($22.00 USD) to 650,000 VND ($26.00 USD) included in fare | 590,000 VND ($23.60 USD) to 790,000 VND ($31.60 USD) included in fare | 550,000 VND ($22.00 USD) to 650,000 VND ($26.00 USD) included in fare |
 | **Signature Cave, Beach & Village** | Thien Canh Son Cave (100 steps), Vung Vieng Village, Cap La, Ban Chan Beach | Sung Sot Cave (720 steps), Titop Island (400 steps), Luon Cave (120 m) | Dark & Bright Cave (100 m tunnel), Viet Hai cycling (10 km), Ba Trai Dao |
 | **Verified 2026 2D1N Cruise Tariff** | 3,850,000 VND to 6,600,000 VND ($154.00 to $264.00 USD) per adult | 3,400,000 VND to 8,000,000 VND ($136.00 to $320.00 USD) per adult | 3,750,000 VND to 8,750,000 VND ($150.00 to $350.00 USD) per adult |

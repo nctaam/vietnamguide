@@ -7,11 +7,11 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1626
+word_count: 1629
 ---
 # Hanoi to Mu Cang Chai Transport (2026): Bus vs Van
 
-Spanning 300 km northwest of Hanoi across Yen Bai Province, the journey to Mu Cang Chai (*Mù Cang Chải*) ascends from the urban delta into the rugged spine of the Hoang Lien Son range. Terraced rice fields here climb granite mountains from 800m to more than 1,700m elevation, drawing photographers worldwide during two distinct seasons: the May–June water-pouring window (*mùa nước đổ*) and the September–October golden harvest (*mùa lúa chín*). Reaching this remote upland district requires navigating either the modernized CT05 Expressway corridor or scenic National Highway QL32, culminating in the 30 km ascent over Khau Pha Pass (*Đèo Khau Phạ*), one of Vietnam's legendary mountain passes.
+Spanning 300 km northwest of Hanoi across Lao Cai Province (formerly Yen Bai), the journey to Mu Cang Chai (*Mù Cang Chải*) ascends from the urban delta into the rugged spine of the Hoang Lien Son range. Terraced rice fields here climb granite mountains from 800m to more than 1,700m elevation, drawing photographers worldwide during two distinct seasons: the May–June water-pouring window (*mùa nước đổ*) and the September–October golden harvest (*mùa lúa chín*). Reaching this remote upland district requires navigating either the modernized CT05 Expressway corridor or scenic National Highway QL32, culminating in the 30 km ascent over Khau Pha Pass (*Đèo Khau Phạ*), one of Vietnam's legendary mountain passes.
 
 Transit options have expanded significantly for 2026. Travelers can select between direct 9-seat to 11-seat VIP limousine vans, overnight cabin sleeper coaches, daytime intercity buses, or private vehicle charters. Your choice determines total travel time, physical comfort on mountain switchbacks, and whether you arrive in daylight to witness the valley panoramas or awake at sunrise already perched on the high ridge.
 

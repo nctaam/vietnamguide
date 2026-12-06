@@ -7,11 +7,11 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1956
+word_count: 1969
 ---
 # Phong Nha Cave Treks: 1 to 3-Day Expedition Guide (2026)
 
-Designated a UNESCO World Heritage site in 2003 and expanded in 2015, **Phong Nha-Ke Bang National Park** (*Vườn quốc gia Phong Nha - Kẻ Bàng*) in Quang Binh province protects the oldest major karst massif in Asia, dating back roughly 400 million years to the Paleozoic era. Spanning 123,326 hectares along the Annamite Range (*Dãy Trường Sơn*) adjacent to Laos, this subterranean landscape contains over 300 surveyed caves and grottoes carved out by the subterranean river systems of the Son and Chay rivers.
+Designated a UNESCO World Heritage site in 2003 and expanded in 2015, **Phong Nha-Ke Bang National Park** (*Vườn quốc gia Phong Nha - Kẻ Bàng*) in Quang Tri Province (formerly Quang Binh) protects the oldest major karst massif in Asia, dating back roughly 400 million years to the Paleozoic era. Spanning 123,326 hectares along the Annamite Range (*Dãy Trường Sơn*) adjacent to Laos, this subterranean landscape contains over 300 surveyed caves and grottoes carved out by the subterranean river systems of the Son and Chay rivers.
 
 The park encompasses a distinct spectrum of underground exploration. Independent day-trippers can tour massive show caves along wooden boardwalks and river dragon boats, while adventure travelers can embark on multi-day speleological expeditions into Hang En (the world's third-largest cave) or Son Doong (the world's largest known cavern).
 
@@ -33,7 +33,7 @@ For travelers visiting without advance technical trekking permits, three accessi
 | (*Động Thiên Đường*) | (~$10.60 USD)      | or 1.6 km incline  |                 | raised platform | cathedral arch|
 +----------------------+--------------------+--------------------+-----------------+-----------------+---------------+
 | Phong Nha Cave       | 150,000 VND        | Motorboat on Son   | Minimal         | 1.2 km boat row | Subterranean  |
-| (*Động Phong Nha*)   | + boat charter fee | River (550,000 VND)| (Seated cruise) | + 300m walk     | river passage |
+| (*Động Phong Nha*)   | + boat charter fee | River (700,000 VND)| (Seated cruise) | + 300m walk     | river passage |
 +----------------------+--------------------+--------------------+-----------------+-----------------+---------------+
 | Dark Cave            | 450,000 VND        | 400m river zipline | Active          | 800m unlit swim | Deep mineral  |
 | (*Hang Tối*)         | (~$18.00 USD)      | + kayak return     | (Swimming/mud)  | & muddy wading  | mud chamber   |
@@ -54,7 +54,7 @@ Discovered in 2005 by local woodcutter Ho Khanh and surveyed by the British Cave
 
 Situated 5 km upstream along the Son River, Phong Nha Cave is a classic river cavern entered exclusively by water:
 - **Entrance Ticket**: 150,000 VND ($6.00 USD) per adult; free for children under 1.3 meters.
-- **Boat Charter Fee**: 550,000 VND ($22.00 USD) per boat round-trip. Each traditional wooden dragon boat holds a maximum of 12 passengers. Solo travelers and couples can easily assemble informal groups at the central ticket dock (*Bến thuyền Du lịch Phong Nha*) along the main town strip to divide the boat charter cost, reducing individual transport fees to 46,000–55,000 VND.
+- **Boat Charter Fee**: 700,000 VND ($26.90 USD) per boat round-trip (revised October 1, 2025). Each traditional wooden dragon boat holds a maximum of 12 passengers. Solo travelers and couples can easily assemble informal groups at the central ticket dock (*Bến thuyền Du lịch Phong Nha*) along the main town strip to divide the boat charter cost, reducing individual transport fees to 46,000–55,000 VND.
 - **Navigational Protocol**: Motorboats transport visitors 30 minutes up the Son River past pastoral rural riverbanks. Upon reaching the cave mouth, the boat engine is switched off, and the boatman paddles silently by hand for 1.2 km through illuminated subterranean chambers filled with dripping stalactites. Passengers disembark near the exit to walk 300 meters across dry sandbars before boarding for the return trip.
 - **Tien Son Cave Option**: Perched 200 vertical meters directly above the water entrance of Phong Nha Cave sits **Tien Son Cave** (*Động Tiên Sơn*), a dry fossil cave known for resonant limestone columns that sound like gongs when tapped. Entry is 80,000 VND ($3.20 USD) per person, with an additional 50,000 VND boat waiting supplement. Reaching Tien Son requires climbing 330 steep stone steps.
 
@@ -101,7 +101,7 @@ Hang En ranks as the world's third-largest cavern and acts as the gateway camp a
 ### Son Doong: Strict Quotas and Booking Reality
 
 Measuring over 38.5 million cubic meters, Hang Son Doong contains underground chambers large enough to fit a Boeing 747 aircraft or a 40-story city skyscraper.
-- **Environmental Limits**: Quang Binh provincial authorities cap visitation at 1,000 guests annually to safeguard delicate cave pearls and pristine calcite formations.
+- **Environmental Limits**: Quang Tri (formerly Quang Binh) provincial authorities cap visitation at 1,000 guests annually to safeguard delicate cave pearls and pristine calcite formations.
 - **Physical Clearance**: Applicants must complete a detailed medical questionnaire verifying endurance for continuous jungle hiking, river wading, and ascending the 90-meter-tall calcite formation known as the "Great Wall of Vietnam" using mechanical climbing ascenders.
 - **Booking Window**: Oxalis opens annual permits 12 months in advance, and allocations typically sell out within weeks of release.
 
@@ -112,7 +112,7 @@ Measuring over 38.5 million cubic meters, Hang Son Doong contains underground ch
 
 ## Seasonal Weather, River Levels, and Flooding Windows
 
-Quang Binh experiences a sharp tropical monsoon climate with distinct weather phases that dictate which caves remain accessible.
+Quang Tri (formerly Quang Binh) experiences a sharp tropical monsoon climate with distinct weather phases that dictate which caves remain accessible.
 
 ```
 +----------------------------------------------------------------------------------------------------+
@@ -148,7 +148,7 @@ This structured itinerary balances self-guided show caves with rural valley cycl
 
 - **08:00 – 11:30**: Rent a semi-automatic scooter (120,000–150,000 VND) or hire an open-air electric buggy to travel 25 km west along the Ho Chi Minh Highway to Paradise Cave. Walk the 1.0 km boardwalk, taking photographs of the illuminated cathedral chambers before midday heat sets in.
 - **12:00 – 13:30**: Enjoy a lunch of charcoal-grilled local pork and morning glory vegetables at a riverside restaurant in Son Trach village (80,000–120,000 VND per person).
-- **14:00 – 16:30**: Head to the Phong Nha Tourism Center boat pier. Share a 550,000 VND dragon boat charter with fellow travelers, gliding silently inside Phong Nha Cave to inspect illuminated flowstone formations and the underground sandbar.
+- **14:00 – 16:30**: Head to the Phong Nha Tourism Center boat pier. Share a 700,000 VND dragon boat charter with fellow travelers, gliding silently inside Phong Nha Cave to inspect illuminated flowstone formations and the underground sandbar.
 - **17:00 – 19:00**: Cycle through the rural rice paddies of Bong Lai Valley or enjoy craft beer at a local garden lounge along the Son River.
 
 ### Day 2: High-Energy Adrenaline at Dark Cave and Chay River

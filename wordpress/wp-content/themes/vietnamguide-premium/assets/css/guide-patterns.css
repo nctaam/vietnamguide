@@ -138,7 +138,7 @@
 }
 
 .vg-pattern-hero .vg-pattern-kicker {
-  color: var(--vg-gold);
+  color: var(--vg-gold-light);
 }
 
 .vg-pattern-hero h2 {
@@ -502,7 +502,7 @@
 }
 
 .vg-pattern-recommendation-row .vg-pattern-kicker {
-  color: var(--vg-gold);
+  color: var(--vg-gold-light);
 }
 
 .vg-pattern-recommendation-row h2 {
@@ -603,7 +603,7 @@
 }
 
 .vg-contextual-journey__inner {
-  max-width: var(--vg-wide, 1200px);
+  max-width: var(--vg-wide, 1280px);
   margin-inline: auto;
 }
 

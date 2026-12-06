@@ -59,7 +59,7 @@ Understanding the spatial layout of central Hanoi prevents booking errors and mi
 
 Start your morning before the commuter rush around **Hoan Kiem Lake** ("Lake of the Returned Sword"). At dawn, local residents practice tai chi, ballroom dancing, and feather-shuttlecock kicking (*da cau*) beneath weeping figs and flame trees.
 
-Cross the curved scarlet timbers of the **Huc Bridge** ("Bridge of the Rising Sun") to visit **Ngoc Son Temple** (30,000 VND entrance, open 07:00–18:00). Examine the preserved specimen of the giant softshell Yangtze turtle (*Rafetus swinhoei*) displayed in the rear sanctuary, connected to the 15th-century legend of Emperor Le Loi returning his magic sword to the Golden Turtle God.
+Cross the curved scarlet timbers of the **Huc Bridge** ("Bridge of the Rising Sun") to visit **Ngoc Son Temple** (50,000 VND entrance, open 07:00–18:00). Examine the preserved specimen of the giant softshell Yangtze turtle (*Rafetus swinhoei*) displayed in the rear sanctuary, connected to the 15th-century legend of Emperor Le Loi returning his magic sword to the Golden Turtle God.
 
 ### 09:00 – Breakfast Pho and the Temple of Literature
 
@@ -109,7 +109,7 @@ Take an early Grab car (45,000 VND) to **Ba Dinh Square**, where Ho Chi Minh rea
 You will pass the grand mustard-yellow 1906 French Governor-General's Palace, which Ho Chi Minh declined to live in, before reaching his modest timber **Stilt House** (*Nha San Bac Ho*), built in 1958 beside a quiet carp pond shaded by mango and pomelo trees. Exit past the **One Pillar Pagoda** (*Chua Mot Cot*), originally constructed in 1049 by Emperor Ly Thai Tong in the shape of a lotus blossom rising from a square pond.
 
 > [!WARNING]
-> **Monday Closure Rule**: Almost all state museums in Hanoi (including the Ho Chi Minh Mausoleum, the Vietnam Museum of Ethnology, the Hoa Lo Prison interior exhibitions, and the National Museum of History) are **closed on Mondays** (and the Mausoleum is also closed on Fridays). If Day 2 of your trip falls on a Monday, swap the Museum of Ethnology from Day 2 with the Temple of Literature and Hoa Lo Prison on Day 1, as both the Temple of Literature and Hoa Lo Prison remain open 7 days a week.
+> **Monday Closure Rule**: Several state monuments and museums in Hanoi (including the Ho Chi Minh Mausoleum, the Imperial Citadel of Thang Long, the Vietnam Museum of Ethnology, and the Vietnam Fine Arts Museum) are **closed on Mondays** (and the Mausoleum is also closed on Fridays). If Day 2 of your trip falls on a Monday, swap the Museum of Ethnology from Day 2 with the Temple of Literature and Hoa Lo Prison on Day 1, as both the Temple of Literature and Hoa Lo Prison remain open 7 days a week.
 
 ### 10:30 – Vietnam Museum of Ethnology
 

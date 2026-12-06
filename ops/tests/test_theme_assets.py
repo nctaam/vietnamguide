@@ -599,6 +599,311 @@ class TestThemeAssetsPipeline(unittest.TestCase):
             self.assertGreater(js_path.stat().st_size, 1000, f"Toolkit JS module unexpectedly tiny: {js_path}")
             self.assertIn(f"'vietnamguide-{slug}'", seo_php, f"vg_defer_theme_scripts must defer vietnamguide-{slug}")
 
+    def test_stage230_unified_design_system_and_anti_slop_invariants(self):
+        """Stage 230: Unified palette tokens, color-scheme, 0 transition:all, 0 WCAG-failing slate hexes, 0 offline emojis, and 0 fake hero telemetry."""
+        css_dir = THEME_ASSETS / 'css'
+        source_css_files = sorted(p for p in css_dir.glob('*.css') if not p.name.endswith('.min.css'))
+        self.assertGreaterEqual(len(source_css_files), 14)
+
+        hp_css = (css_dir / 'homepage.css').read_text(encoding='utf-8')
+        self.assertIn('color-scheme: light;', hp_css)
+        self.assertNotIn('.vg-hero__telemetry', hp_css)
+        self.assertNotIn('.vg-hero__brand', hp_css)
+        self.assertNotIn('@keyframes vg-pulse', hp_css)
+
+        wcag_failing_hex_re = re.compile(r'#(?:718096|64748b)\b', re.IGNORECASE)
+        transition_all_re = re.compile(r'transition\s*:[^;]*\ball\b', re.IGNORECASE)
+        for css_path in source_css_files:
+            text = css_path.read_text(encoding='utf-8')
+            self.assertIsNone(
+                transition_all_re.search(text),
+                f"{css_path.name} must not use 'transition: all'; specify explicit properties.",
+            )
+            self.assertIsNone(
+                wcag_failing_hex_re.search(text),
+                f"{css_path.name} contains WCAG-failing low-contrast slate hex (#718096 / #64748b).",
+            )
+
+        visa_css = (css_dir / 'toolkit-visa-checker.css').read_text(encoding='utf-8')
+        self.assertNotIn('box-shadow: 0 0 6px #', visa_css)
+        self.assertNotIn('#1d4ed8', visa_css.lower())
+
+        theme_root = THEME_ASSETS.parent
+        repo_root = theme_root.parent.parent.parent.parent
+        front_page = (theme_root / 'front-page.php').read_text(encoding='utf-8')
+        self.assertNotIn('vg-hero__telemetry', front_page)
+        self.assertNotIn('vg-hero__brand', front_page)
+
+        functions_php = (theme_root / 'functions.php').read_text(encoding='utf-8')
+        self.assertNotIn('GAZETTEER NO. 45', functions_php)
+        self.assertNotIn('View Complete Gazetteer', functions_php)
+        self.assertIn("vg_home_url('destinations/da-nang-travel-guide')", functions_php)
+
+        # Round 5 layout cascade, specificity, off-palette hex, and anti-slop regressions
+        self.assertIn('.search-form label', hp_css)
+        s404_css = (css_dir / 'search-404.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-section h2.vg-404-card__title', s404_css)
+        self.assertIn('.vg-section h2.vg-search-tool-banner__title', s404_css)
+        self.assertIn('.vg-section h2.vg-search-empty-block__title', s404_css)
+        self.assertIn('.vg-section .vg-search-item h2', s404_css)
+
+        pack_css = (css_dir / 'toolkit-packing-checklist.css').read_text(encoding='utf-8')
+        calc_css = (css_dir / 'toolkit-cost-calculator.css').read_text(encoding='utf-8')
+        an_css = (css_dir / 'toolkit-airport-navigator.css').read_text(encoding='utf-8')
+        sm_css = (css_dir / 'toolkit-season-matrix.css').read_text(encoding='utf-8')
+        self.assertIn('text-transform: none', pack_css)
+        self.assertIn('text-transform: none', calc_css)
+        self.assertIn('var(--vg-gold-light', an_css)
+        for off_palette in ('#1a73e8', '#b06000', '#16a34a', '#b91c1c', '#0f766e', '#c6f6d5', '#6b7280'):
+            self.assertNotIn(off_palette, (an_css + visa_css + sm_css + calc_css + pack_css).lower())
+
+        map_php = (theme_root / 'inc' / 'guide-interactive-map.php').read_text(encoding='utf-8')
+        photo_php = (theme_root / 'inc' / 'guide-photo-dispatch.php').read_text(encoding='utf-8')
+        self.assertNotIn('CARTOGRAPHIC INTELLIGENCE //', map_php)
+        self.assertNotIn('Technical Optical Telemetry', photo_php)
+
+        preview_html = (repo_root / 'qa' / 'homepage-preview.html').read_text(encoding='utf-8')
+        self.assertNotIn('vg-hero__telemetry', preview_html)
+        self.assertNotIn('ENGINE 01 //', preview_html)
+        self.assertNotIn('25,420', preview_html)
+        self.assertNotIn('94.8%', preview_html)
+
+        offline_html = (repo_root / 'wordpress' / 'offline.html').read_text(encoding='utf-8')
+        emoji_re = re.compile(r'[\U0001F300-\U0001FAFF\u2600-\u27BF]|&#9888;|&#x1[fF][0-9a-fA-F]{3};|&#x2600;|&#x2708;')
+        self.assertIsNone(emoji_re.search(offline_html), "wordpress/offline.html must contain zero emojis or emoji entities.")
+        self.assertIsNone(transition_all_re.search(offline_html), "wordpress/offline.html must not use 'transition: all'.")
+        self.assertNotIn('Roboto', offline_html)
+        self.assertNotIn('onclick=', offline_html)
+        self.assertIn('tel:+84941336677', offline_html)
+
+    def test_stage231_css_token_hygiene_editorial_copy_and_lf_parity(self):
+        """Stage 231: All 14 CSS files use canonical tokens with zero undefined/legacy vars, zero AI-slop UI copy, LF rollout PHP, and gitignored .min assets."""
+        import tempfile
+        from ops.compile_route_registry import compile_route_registry
+
+        css_dir = THEME_ASSETS / 'css'
+        source_css_files = sorted(p for p in css_dir.glob('*.css') if not p.name.endswith('.min.css'))
+        self.assertEqual(len(source_css_files), 14)
+
+        hp_css = (css_dir / 'homepage.css').read_text(encoding='utf-8')
+        root_m = re.search(r':root\s*\{([^}]+)\}', hp_css, re.S)
+        self.assertIsNotNone(root_m, "homepage.css must declare :root design tokens")
+        root_vars = {
+            m.group(1): m.group(2).strip()
+            for m in re.finditer(r'(--[a-zA-Z0-9_-]+)\s*:\s*([^;]+);', root_m.group(1))
+        }
+
+        def _resolve(val: str) -> str:
+            seen: set[str] = set()
+            while val.startswith('var(') and val not in seen:
+                seen.add(val)
+                m = re.match(r'var\(\s*(--[a-zA-Z0-9_-]+)\s*\)', val)
+                if m and m.group(1) in root_vars:
+                    val = root_vars[m.group(1)]
+                else:
+                    break
+            return val
+
+        all_decls = set(root_vars.keys())
+        for css_path in source_css_files:
+            cleaned = re.sub(r'/\*.*?\*/', '', css_path.read_text(encoding='utf-8'), flags=re.S)
+            for m in re.finditer(r'(?:^|[{;\n])\s*(--[a-zA-Z0-9_-]+)\s*:\s*([^;{}]+);', cleaned):
+                all_decls.add(m.group(1))
+
+        legacy_tokens = {
+            '--vg-gold-saffron',
+            '--vg-forest',
+            '--vg-primary',
+            '--vg-navy',
+            '--vg-border-hairline',
+            '--vg-paper-tactile',
+            '--vg-canvas-light',
+            '--vg-serif',
+            '--vg-sans',
+            '--vg-font-sans',
+        }
+
+        for css_path in source_css_files:
+            raw_bytes = css_path.read_bytes()
+            self.assertNotIn(b'\r\n', raw_bytes, f"{css_path.name} must use pure LF line endings")
+            txt = raw_bytes.decode('utf-8')
+            scan_txt = txt[root_m.end():] if css_path.name == 'homepage.css' else txt
+            for m in re.finditer(r'var\(\s*(--[a-zA-Z0-9_-]+)(?:\s*,\s*([^)]+))?\s*\)', scan_txt):
+                var_name = m.group(1)
+                fallback = m.group(2).strip() if m.group(2) else None
+                if not var_name.startswith('--wp--'):
+                    self.assertIn(var_name, all_decls, f"Undefined CSS token {var_name} in {css_path.name}")
+                self.assertNotIn(var_name, legacy_tokens, f"Legacy alias {var_name} used outside :root in {css_path.name}")
+                if var_name in root_vars and fallback and fallback.startswith('#'):
+                    self.assertEqual(
+                        fallback.lower(),
+                        _resolve(root_vars[var_name]).lower(),
+                        f"Fallback hex {fallback} for {var_name} in {css_path.name} disagrees with :root",
+                    )
+
+        theme_root = THEME_ASSETS.parent
+        footer_php = (theme_root / 'footer.php').read_text(encoding='utf-8')
+        front_page = (theme_root / 'front-page.php').read_text(encoding='utf-8')
+        functions_php = (theme_root / 'functions.php').read_text(encoding='utf-8')
+        season_php = (theme_root / 'inc' / 'guide-season-matrix.php').read_text(encoding='utf-8')
+        season_js = (THEME_ASSETS / 'js' / 'toolkit-season-matrix.js').read_text(encoding='utf-8')
+        map_php = (theme_root / 'inc' / 'guide-interactive-map.php').read_text(encoding='utf-8')
+        routing_php = (theme_root / 'inc' / 'guide-routing.php').read_text(encoding='utf-8')
+        preview_html = (REPO_ROOT / 'qa' / 'homepage-preview.html').read_text(encoding='utf-8')
+
+        self.assertNotIn('Independent travel intelligence', footer_php)
+        self.assertNotIn('Practical Intelligence', front_page)
+        self.assertNotIn('Practical Intelligence', preview_html)
+        self.assertNotIn('Route Intelligence', functions_php)
+        self.assertNotIn('Interactive Travel Intelligence', season_php)
+        self.assertNotIn('weather intelligence', season_js)
+        self.assertNotIn(' // ', map_php)
+        self.assertNotIn('QUARTERLY DISPATCH //', routing_php)
+        self.assertNotIn('EDITORIAL DESK //', routing_php)
+
+        # Rollout PHP must be pure LF and compile_route_registry(--check) must reject CRLF drift
+        rollout_php = theme_root / 'inc' / 'guide-rollout.php'
+        self.assertNotIn(b'\r\n', rollout_php.read_bytes(), "inc/guide-rollout.php must use pure LF line endings")
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            ops_copy = tmp / 'route_registry.json'
+            theme_copy = tmp / 'guide-route-registry.json'
+            php_copy = tmp / 'guide-rollout.php'
+            ops_copy.write_bytes((REPO_ROOT / 'ops' / 'route_registry.json').read_bytes())
+            theme_copy.write_bytes((theme_root / 'inc' / 'guide-route-registry.json').read_bytes())
+            php_copy.write_bytes(rollout_php.read_bytes().replace(b'\n', b'\r\n'))
+            self.assertFalse(
+                compile_route_registry(ops_copy, theme_copy, php_copy, check_only=True),
+                "compile_route_registry --check must fail closed on CRLF line endings",
+            )
+            self.assertTrue(compile_route_registry(ops_copy, theme_copy, php_copy, check_only=False))
+            self.assertNotIn(b'\r\n', php_copy.read_bytes())
+            self.assertTrue(compile_route_registry(ops_copy, theme_copy, php_copy, check_only=True))
+
+        gitignore = (REPO_ROOT / '.gitignore').read_text(encoding='utf-8')
+        self.assertIn('wordpress/wp-content/themes/vietnamguide-premium/assets/**/*.min.css', gitignore)
+        self.assertIn('wordpress/wp-content/themes/vietnamguide-premium/assets/**/*.min.js', gitignore)
+
+    def test_stage232_palette_rgba_offline_aio_and_ops_registry_crlf_parity(self):
+        """Stage 232: Zero off-palette legacy rgba tints, LF guide-aio.php, clean offline/search/AIO copy, canonical map SVG hex/font, and fail-closed ops JSON CRLF check."""
+        import tempfile
+        from ops.compile_route_registry import compile_route_registry
+
+        css_dir = THEME_ASSETS / 'css'
+        legacy_rgba_re = re.compile(
+            r'rgba\(\s*(?:30,\s*107,\s*82|201,\s*148,\s*70|197,\s*160,\s*89|15,\s*23,\s*42|26,\s*32,\s*44)\b'
+        )
+        for css_path in sorted(p for p in css_dir.glob('*.css') if not p.name.endswith('.min.css')):
+            txt = css_path.read_text(encoding='utf-8')
+            self.assertIsNone(
+                legacy_rgba_re.search(txt),
+                f"{css_path.name} still contains legacy/off-palette rgba() tint",
+            )
+
+        theme_root = THEME_ASSETS.parent
+        offline_html = (REPO_ROOT / 'wordpress' / 'offline.html').read_text(encoding='utf-8')
+        self.assertNotIn('--vg-serif', offline_html)
+        self.assertIn('--vg-display', offline_html)
+        self.assertNotIn('travel intelligence', offline_html.lower())
+
+        aio_path = theme_root / 'inc' / 'guide-aio.php'
+        aio_bytes = aio_path.read_bytes()
+        self.assertNotIn(b'\r\n', aio_bytes, "inc/guide-aio.php must use pure LF line endings")
+        aio_txt = aio_bytes.decode('utf-8')
+        self.assertNotIn('Travel Intelligence', aio_txt)
+        self.assertNotIn('travel intelligence', aio_txt)
+        self.assertNotIn('Decision Engines', aio_txt)
+        self.assertNotIn('Payment Ecosystem', aio_txt)
+
+        search_php = (theme_root / 'search.php').read_text(encoding='utf-8')
+        self.assertNotIn('Interactive Budget Engine', search_php)
+        self.assertNotIn('Interactive Seasonal Engine', search_php)
+        self.assertNotIn('Interactive Preparation Engine', search_php)
+
+        airport_php = (theme_root / 'inc' / 'guide-airport-navigator.php').read_text(encoding='utf-8')
+        season_php = (theme_root / 'inc' / 'guide-season-matrix.php').read_text(encoding='utf-8')
+        self.assertNotIn('Exit Door Protocol', airport_php)
+        self.assertNotIn('Suspension Protocol', season_php)
+
+        map_php = (theme_root / 'inc' / 'guide-interactive-map.php').read_text(encoding='utf-8')
+        interactive_js = (THEME_ASSETS / 'js' / 'guide-interactive.js').read_text(encoding='utf-8')
+        self.assertNotIn('#C99446', map_php)
+        self.assertNotIn('#C99446', interactive_js)
+        self.assertNotIn('Fraunces', map_php)
+        self.assertIn('#B98739', map_php)
+        self.assertIn('#B98739', interactive_js)
+
+        # compile_route_registry --check must also fail closed when ops/route_registry.json has CRLF
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            ops_copy = tmp / 'route_registry.json'
+            theme_copy = tmp / 'guide-route-registry.json'
+            php_copy = tmp / 'guide-rollout.php'
+            canonical_ops = (REPO_ROOT / 'ops' / 'route_registry.json').read_bytes()
+            ops_copy.write_bytes(canonical_ops.replace(b'\n', b'\r\n'))
+            theme_copy.write_bytes((theme_root / 'inc' / 'guide-route-registry.json').read_bytes())
+            php_copy.write_bytes((theme_root / 'inc' / 'guide-rollout.php').read_bytes())
+            self.assertFalse(
+                compile_route_registry(ops_copy, theme_copy, php_copy, check_only=True),
+                "compile_route_registry --check must reject CRLF in ops/route_registry.json",
+            )
+
+    def test_stage233_canonical_palette_zero_legacy_navy_zero_inline_onclick_and_a11y(self):
+        """Stage 233: Zero legacy #0F2537 / rgba(15,37,55), zero doubled pseudo-classes, zero inline onclick handlers, canonical H2 hierarchy on front-page, and accessible dock nav."""
+        css_dir = THEME_ASSETS / 'css'
+        theme_root = THEME_ASSETS.parent
+        legacy_navy_re = re.compile(r'#0[fF]2537\b|rgba\(\s*15\s*,\s*37\s*,\s*55\b')
+        doubled_pseudo_re = re.compile(r'(:(?:hover|active|focus))\1\b')
+
+        for css_path in sorted(p for p in css_dir.glob('*.css') if not p.name.endswith('.min.css')):
+            raw_bytes = css_path.read_bytes()
+            self.assertNotIn(b'\r\n', raw_bytes, f"{css_path.name} must use pure LF line endings")
+            txt = raw_bytes.decode('utf-8')
+            self.assertIsNone(
+                legacy_navy_re.search(txt),
+                f"{css_path.name} still contains legacy #0F2537 or rgba(15,37,55)",
+            )
+            self.assertIsNone(
+                doubled_pseudo_re.search(txt),
+                f"{css_path.name} contains doubled pseudo-class typo",
+            )
+
+        map_php = (theme_root / 'inc' / 'guide-interactive-map.php').read_text(encoding='utf-8')
+        interactive_js = (THEME_ASSETS / 'js' / 'guide-interactive.js').read_text(encoding='utf-8')
+        self.assertIsNone(legacy_navy_re.search(map_php), "guide-interactive-map.php still contains legacy #0F2537")
+        self.assertIsNone(legacy_navy_re.search(interactive_js), "guide-interactive.js still contains legacy #0F2537")
+
+        for php_path in sorted((theme_root / 'inc').rglob('*.php')):
+            txt = php_path.read_text(encoding='utf-8')
+            self.assertIsNone(
+                re.search(r'\bonclick\s*=', txt, re.I),
+                f"{php_path.relative_to(theme_root)} contains inline onclick= handler",
+            )
+
+        guide_page_php = (theme_root / 'template-parts' / 'guide-page.php').read_text(encoding='utf-8')
+        self.assertRegex(guide_page_php, r'<nav\s+class="vg-dock-tools-grid"\s+aria-label=')
+
+        homepage_css = (css_dir / 'homepage.css').read_text(encoding='utf-8')
+        self.assertNotRegex(
+            homepage_css,
+            r'\.vg-hero__search-button:hover,\s*\.vg-hero__search-button:focus-visible\s*\{\s*background:\s*var\(--vg-blue\)',
+            ".vg-hero__search-button:hover must visually change background from resting var(--vg-blue)",
+        )
+
+        # Stage 234: WCAG 2.2 AA hover contrast on share buttons (no #25d366 1.86:1 / #0088cc 3.83:1),
+        # zero off-palette #7D2A1A, zero #000000 lightbox bg, and >= 24px mobile tap targets on wordmark/breadcrumbs/dispatch links
+        toolkit_core_css = (css_dir / 'toolkit-core.css').read_text(encoding='utf-8')
+        self.assertNotIn('#25d366', toolkit_core_css.lower())
+        self.assertNotIn('#0088cc', toolkit_core_css.lower())
+        an_css = (css_dir / 'toolkit-airport-navigator.css').read_text(encoding='utf-8')
+        self.assertNotIn('#7d2a1a', an_css.lower())
+        gi_css = (css_dir / 'guide-interactive.css').read_text(encoding='utf-8')
+        self.assertNotIn('background: #000000;', gi_css)
+        self.assertIn('min-height: 44px;', homepage_css)
+        ge_css = (css_dir / 'guide-experience.css').read_text(encoding='utf-8')
+        self.assertRegex(ge_css, r'\.vg-breadcrumb-item a\s*\{[^}]*min-height:\s*28px;')
+        self.assertRegex(gi_css, r'\.vg-dispatch-link\s*\{[^}]*min-height:\s*32px;')
+
 
 if __name__ == '__main__':
     unittest.main()

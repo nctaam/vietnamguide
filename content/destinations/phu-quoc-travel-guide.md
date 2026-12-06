@@ -7,13 +7,13 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1977
+word_count: 2030
 ---
 # Phu Quoc Travel Guide: Beaches, Where to Stay & Costs (2026)
 
-Resting in the warm waters of the Gulf of Thailand off the southwestern coast of Kien Giang Province, **Phu Quoc** is Vietnam's largest island, spanning 574 square kilometers (48 kilometers north to south and 25 kilometers east to west) across a spine of 603-meter forested ridges and 150 kilometers of sandy coastline. Situated 45 kilometers west of Ha Tien, 120 kilometers southwest of Rach Gia, and just 15 kilometers south of the Cambodian coast, the island pairs centuries-old anchovy fish sauce barrel houses (*nhà thùng*) and organic black pepper farms with five-star coastal resorts.
+Resting in the warm waters of the Gulf of Thailand off the southwestern coast of An Giang Province (formerly Kien Giang), **Phu Quoc** is Vietnam's largest island, spanning 574 square kilometers (48 kilometers north to south and 25 kilometers east to west) across a spine of 603-meter forested ridges and 150 kilometers of sandy coastline. Situated 45 kilometers west of Ha Tien, 120 kilometers southwest of Rach Gia, and just 15 kilometers south of the Cambodian coast, the island pairs centuries-old anchovy fish sauce barrel houses (*nhà thùng*) and organic black pepper farms with five-star coastal resorts.
 
-What separates Phu Quoc from mainland Vietnamese beach hubs is its statutory border regime. Under Vietnam Government Resolution 80/NQ-CP, foreign passport holders of all nationalities flying or sailing **directly** into Phu Quoc from an international port of origin receive a **30-day visa exemption** at 0 VND ($0.00 USD) fee, even if their nationality normally requires a $25.00 USD (625,000 VND) Vietnam E-Visa for mainland entry.
+What separates Phu Quoc from mainland Vietnamese beach hubs is its statutory border regime. Under Vietnam Government Resolution 80/NQ-CP, foreign passport holders of all nationalities flying or sailing **directly** into Phu Quoc from an international port of origin receive a **30-day visa exemption** at 0 VND ($0.00 USD) fee, even if their nationality normally requires a $25.00 USD (~650,000 VND) Vietnam E-Visa for mainland entry.
 
 Geography and seasonal winds divide the island into four distinct operational zones. The central-west corridor around Duong Dong Town, Long Beach (*Bãi Trường*), and Ong Lang Beach anchors the independent dining scene and 15-minute airport transfers along Highway DT975. Twenty-five kilometers south at An Thoi Port, the 7,899.9-meter Hon Thom Cable Car and white-silica coves of Bai Sao and Bai Khem shelter swimmers when summer monsoon swells hit the west coast. Up north along Routes DT45 and DT973, 31,422 hectares of UNESCO-listed Phu Quoc National Park meet the red starfish shallows of Rach Vem.
 
@@ -37,14 +37,14 @@ PHU QUOC ISLAND GEOGRAPHY & BEACH CORRIDORS
        |
        v (South: An Thoi Peninsula & Marine Reserve) (25 km - 30 km South via DT975 / DT46)
 [An Thoi Archipelago & Sun World]
-├── Hon Thom Cable Car (7,899.9m Guinness sea-crossing ropeway; 650,000 VND / $26.00 USD)
+├── Hon Thom Cable Car (7,899.9m Guinness sea-crossing ropeway; 850,000 VND / $32.70 USD)
 ├── Bai Sao & Bai Khem (25 km south: powdery white silica sand, calm May-Oct water)
 └── Coral Islands (Hon Mong Tay, Hon Gam Ghi, Hon May Rut 4-island speedboat circuits)
 ========================================================================================
 ```
 
 > [!NOTE]
-> **Strict 30-Day Phu Quoc Visa Exemption Rules**: The statutory 30-day visa waiver applies **only** if you fly directly into Phu Quoc International Airport (PQC) from abroad (such as Bangkok, Kuala Lumpur, Seoul, Taipei, or Singapore) or transit through Hanoi (HAN) / Ho Chi Minh City (SGN) on an international-to-domestic transfer where immigration clearance occurs at PQC. If you clear domestic immigration in Hanoi or Ho Chi Minh City to spend even 1 day on the mainland, you must hold a standard 45-day bilateral exemption or a $25.00 USD (625,000 VND) 90-day Vietnam E-Visa. Your passport must have 6 months validity and a confirmed return ticket departing PQC within 30 days.
+> **Strict 30-Day Phu Quoc Visa Exemption Rules**: The statutory 30-day visa waiver applies **only** if you fly directly into Phu Quoc International Airport (PQC) from abroad (such as Bangkok, Kuala Lumpur, Seoul, Taipei, or Singapore), arrive by international sea/cruise port, or transit through Hanoi (HAN) / Ho Chi Minh City (SGN) while remaining strictly inside the **international transit area** without clearing mainland immigration. Standard international-to-domestic transfers at HAN or SGN require clearing mainland immigration first—so unless you hold a 45-day unilateral exemption, an eligible bilateral waiver (14–90 days), or a $25.00 USD (~650,000 VND) 90-day Vietnam E-Visa, book a direct international arrival into PQC. Your passport must have 6 months validity and a confirmed return ticket departing PQC within 30 days.
 
 ---
 
@@ -53,11 +53,11 @@ PHU QUOC ISLAND GEOGRAPHY & BEACH CORRIDORS
 | Parameter | Field Specification | Practical Travel Implication |
 | :--- | :--- | :--- |
 | **Island Dimensions** | 574 sq km; 48 km length; 603m peak | Requires 75 minutes (65 km) to drive full length from Ganh Dau to An Thoi |
-| **Primary Airport (PQC)** | Duong To Commune (10 km south of Duong Dong) | 15 to 20 minutes (140,000–180,000 VND / $5.60–$7.20 USD by GrabCar or 0 VND VinBus) |
+| **Primary Airport (PQC)** | Duong To Commune (10 km south of Duong Dong) | 15 to 20 minutes (140,000–180,000 VND / $5.60–$7.20 USD by GrabCar or 20,000–50,000 VND VinBus) |
 | **Mainland Ferry Ports** | Bai Vong Terminal (14 km east of Duong Dong) | Ha Tien (45 km / 75 mins, 230,000 VND or $9.20 USD); Rach Gia (120 km / 135 mins, 330,000 VND or $13.20 USD) |
 | **Peak Dry Season** | November through April (26°C to 31°C) | 72% humidity, flat calm western sea on Long Beach and Ong Lang, 8 hours daily sun |
 | **Southwest Monsoon** | May through October (25°C to 32°C) | Afternoon rain (300 mm/month); west coast swells; swim at sheltered eastern Bai Sao & Bai Khem |
-| **Hon Thom Cable Car** | 7,899.9 meters (20 minutes one-way) | Adult return ticket: 650,000 VND ($26.00 USD); Child (1.0m–1.4m): 500,000 VND ($20.00 USD) |
+| **Hon Thom Cable Car** | 7,899.9 meters (20 minutes one-way) | Adult (`>=1.4m`) return ticket: 850,000 VND ($32.70 USD); Child (1.0m–1.4m): 700,000 VND ($26.90 USD; under 1.0m free) |
 | **Daily Mid-Range Budget** | 1,250,000–2,400,000 VND ($50.00–$96.00 USD) | Covers 900,000 VND ($36.00 USD) boutique resort, 150,000 VND ($6.00 USD) scooter, seafood, and tours |
 
 ---
@@ -125,17 +125,17 @@ Originated by the **Kiến Xây** family at 28 Bach Dang Street in Duong Dong, *
 Phu Quoc's EU-protected PDO fish sauce (*nước mắm Phú Quốc*) ferments wild black anchovies (*cá cơm than*) with sea salt at a 3:1 ratio inside 14-ton tropical *bời lời* wooden barrels for 12 months to 15 months. You can walk into **Khải Hoàn Barrel House** (11 Hung Vuong Street, Duong Dong) or **Phụng Hưng** (opposite Phu Quoc Prison on DT46) between 07:30 and 17:00 for **0 VND ($0.00 USD)** to inspect 80 towering wooden vats and taste amber 40°N to 43°N first-press extract (220,000 VND to 320,000 VND / $8.80 to $12.80 USD per liter).
 
 > [!TIP]
-> **Airline Fish Sauce Ban & Shipping Workaround**: Vietnam Airlines, Vietjet Air, and Bamboo Airways strictly ban glass or plastic bottles of fish sauce in both cabin bags and checked suitcases at PQC Airport due to leakage risks. If you buy 43°N bottles at Khai Hoan or Phung Hung, pay 40,000 VND ($1.60 USD) at the factory desk to have your carton shipped by road ferry directly to your hotel in Ho Chi Minh City or Hanoi within 3 days.
+> **Airline Fish Sauce Ban & Shipping Workaround**: Vietnam Airlines, Vietjet Air, and all domestic carriers strictly ban glass or plastic bottles of fish sauce in both cabin bags and checked suitcases at PQC Airport due to leakage risks. If you buy 43°N bottles at Khai Hoan or Phung Hung, pay 40,000 VND ($1.60 USD) at the factory desk to have your carton shipped by road ferry directly to your hotel in Ho Chi Minh City or Hanoi within 3 days.
 
 ---
 
-## Transportation: Free VinBus Electric Routes, Scooters & Mainland Ferries
+## Transportation: Electric VinBus Routes, Scooters & Mainland Ferries
 
-### 1. Free 24/7 VinBus Electric Bus Network (Routes 17, 19 & 20)
-Operated by green electric transit fleet **VinBus**, three primary routes connect Phu Quoc International Airport (PQC), Long Beach, Duong Dong Town, Ong Lang crossroad, and Grand World for **0 VND ($0.00 USD)**:
-- **VinBus Route 17 (PQC Airport – Long Beach – Duong Dong – Grand World)**: Runs every 15 minutes to 30 minutes from 06:00 to 23:40 (with hourly night runs). Total 42-kilometer ride takes 75 minutes and stops at Holidayense, Novotel, Salinda, Highland Bungalow, Duong Dong Center, and Ong Lang intersection.
-- **VinBus Route 19 (Intercontinental – PQC Airport – Duong Dong – Grand World)**: Runs from 06:00 to 24:00 every 20 to 30 minutes along the southern Long Beach resort strip.
-- **VinBus Route 20 (Bai Vong Ferry Port – Duong Dong – Grand World)**: Synchronized with incoming Superdong and Phu Quoc Express ferry arrivals across the 48-kilometer route (80 minutes).
+### 1. Electric VinBus Public Bus Network (Routes 17, 19 & 20)
+Operated by green electric transit fleet **VinBus**, three primary external routes connect Phu Quoc International Airport (PQC), Long Beach, Duong Dong Town, Ong Lang crossroad, and Grand World for **20,000–50,000 VND ($0.80–$2.00 USD)** per trip (paid fare collection took effect January 1, 2026; internal North Island V-series shuttles inside Grand World, VinWonders, and Vinpearl Safari remain 0 VND free):
+- **VinBus Route 17 (PQC Airport – Long Beach – Duong Dong – Grand World)**: Runs every 15 minutes to 30 minutes from 06:00 to 23:40 (with night runs). Total 42-kilometer ride takes 75 minutes and stops at Holiday Inn, Novotel, Salinda, Highland Bungalow, Duong Dong Center, and Ong Lang intersection (50,000 VND full route).
+- **VinBus Route 19 (Intercontinental – PQC Airport – Duong Dong – Grand World)**: Runs from 06:00 to 24:00 every 20 to 30 minutes along the southern Long Beach resort strip (20,000–50,000 VND).
+- **VinBus Route 20 (Bai Vong Ferry Port – Duong Dong – Grand World)**: Synchronized with incoming Superdong and Phu Quoc Express ferry arrivals across the 48-kilometer route (80 minutes, 20,000–50,000 VND).
 
 ### 2. Scooter Rental, GrabCar & Private Day Charters
 - **Automatic Scooter Rental**: 120,000 VND to 160,000 VND ($4.80 to $6.40 USD) per 24 hours for a Honda AirBlade or Vision 125cc. Filling the 4.5-liter tank with RON 95 petrol costs 95,000 VND ($3.80 USD) and covers 180 kilometers of riding along paved Routes DT45, DT46, and DT975.
@@ -149,7 +149,7 @@ Check [Vietnam E-Visa Guide](/plan/vietnam-evisa/), [Con Dao Travel Guide](/dest
 ## Frequently Asked Questions
 
 ### How does the 30-day visa exemption work for Phu Quoc in 2026?
-All foreign passport holders receive a free **30-day visa exemption** (0 VND / $0.00 USD) when flying or arriving by sea **directly** into Phu Quoc from outside Vietnam, or transiting through HAN/SGN on an international connection where border clearance takes place at Phu Quoc Airport (PQC). You must stay within Phu Quoc Island for the entire trip and show an outbound flight ticket departing PQC within 30 days. Traveling onward to Ho Chi Minh City, Can Tho, or Hanoi requires applying for a $25.00 USD (625,000 VND) Vietnam E-Visa before leaving Phu Quoc.
+All foreign passport holders receive a free **30-day visa exemption** (0 VND / $0.00 USD) when flying or arriving by sea **directly** into Phu Quoc from outside Vietnam, or transiting through HAN/SGN strictly inside the international transit area without clearing mainland immigration. You must stay within Phu Quoc Island for the entire trip and show an outbound flight ticket departing PQC within 30 days. Traveling onward to Ho Chi Minh City, Can Tho, or Hanoi requires applying for a $25.00 USD (~650,000 VND) Vietnam E-Visa (or holding an eligible unilateral/bilateral exemption) before leaving Phu Quoc.
 
 ### When is the best time of year to visit Phu Quoc beaches?
 The prime dry season runs for 6 months from **November through April**, bringing 28°C to 31°C temperatures, low 72% humidity, and glass-calm turquoise water along the 20-kilometer western coast (Long Beach and Ong Lang). If visiting during the May to October rainy season when hotel rates drop by 30% to 45%, swim at southeastern **Bai Sao** and **Bai Khem**, which remain sheltered from western swells.

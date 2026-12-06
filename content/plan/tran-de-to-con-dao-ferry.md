@@ -2,26 +2,26 @@
 title: "Tran De to Con Dao Ferry (2026): Superdong Speedboat"
 slug: "tran-de-to-con-dao-ferry"
 route_path: "plan/tran-de-to-con-dao-ferry"
-description: "Tran De to Con Dao ferry: Superdong fast speedboat schedule, 2026 ticket fares, Soc Trang pier logistics, sea conditions, and island boarding tips."
+description: "Tran De to Con Dao ferry: Superdong & Phu Quoc Express schedules, 2026 ticket fares, Can Tho (ex-Soc Trang) pier logistics, sea swell, and boarding."
 travel_cluster: "coastal_islands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1488
+reading_time_minutes: 8
+word_count: 1505
 ---
 ## Why Tran De (Soc Trang) Is the Shortest Sea Crossing to Con Dao
 
-Measured point-to-point across the southern Vietnamese shelf, **Tran De Passenger Port** (`Cảng Trần Đề`) in Soc Trang Province sits just `90 km` (`48 to 50 nautical miles`) northwest of **Ben Dam Port** (`Cảng Bến Đầm`) on Con Son Island. That distance is less than half the `185 km` open-ocean voyage on the [Vung Tau to Con Dao Ferry](/plan/vung-tau-to-con-dao-ferry/). Located at `Kinh Ba, Tran De Town` right where the silt-laden Hau River (Bassac River) empties into the South China Sea, Tran De lies `35 km` southeast of Soc Trang City and `95 km` southeast of Can Tho.
+Measured point-to-point across the southern Vietnamese shelf, **Tran De Passenger Port** (`Cảng Trần Đề`) in Can Tho City (formerly Soc Trang) sits just `90 km` (`48 to 50 nautical miles`) northwest of **Ben Dam Port** (`Cảng Bến Đầm`) on Con Son Island. That distance is less than half the `185 km` open-ocean voyage on the [Vung Tau to Con Dao Ferry](/plan/vung-tau-to-con-dao-ferry/). Located at `Kinh Ba, Tran De Town` right where the silt-laden Hau River (Bassac River) empties into the South China Sea, Tran De lies `35 km` southeast of Soc Trang City and `95 km` southeast of Can Tho.
 
-For budget travelers, Mekong Delta explorers, and anyone visiting Con Dao during the breezy autumn and winter transition months when longer routes face cancellations, Tran De is the workhorse maritime gateway. Two major ferry lines compete head-to-head on this `90 km` channel: the monohull speedboats of **Superdong (Con Dao I & II)** and the twin-hull catamarans of **Phu Quoc Express (Trung Nhi / Con Dao Express)**. Crossing times range from `1 hour 45 minutes` to `2 hours 30 minutes`, and adult one-way tickets start at `310,000 VND` (`$12.40 USD`)—making it by far the cheapest way to reach the archipelago in 2026.
+For budget travelers, Mekong Delta explorers, and anyone visiting Con Dao during the breezy autumn and winter transition months when longer routes face cancellations, Tran De is the workhorse maritime gateway. Two major ferry lines compete head-to-head on this `90 km` channel: the monohull speedboats of **Superdong (Con Dao I & II)** and the twin-hull catamarans of **Phu Quoc Express (Trung Nhi / Con Dao Express)**. Crossing times range from `1 hour 45 minutes` to `2 hours 30 minutes`, and adult one-way tickets range from `310,000 to 363,000 VND` (`$11.90–$13.95 USD` on Superdong) up to `390,000–450,000 VND` (`$15.00–$17.30 USD` on Phu Quoc Express)—making it by far the cheapest way to reach the archipelago in 2026.
 
 | Feature / Metric | Superdong Con Dao I & II | Phu Quoc Express (*Trung Nhi*) |
 | :--- | :--- | :--- |
 | **Hull Design** | Monohull Aluminum Speedboat | Twin-Hull Catamaran (`2 decks`) |
 | **Passenger Capacity** | `306 seats` (Single Class) | `598 seats` (Eco & VIP Cabins) |
 | **Crossing Duration** | `2 hours 30 minutes` | `1 hour 45 minutes` – `2 hours` |
-| **Adult Eco Ticket (Mon–Thu)** | `310,000–340,000 VND` (`$12.40–$13.60 USD`) | `390,000 VND` (`$15.60 USD`) |
-| **Adult Eco Ticket (Fri–Sun)** | `310,000–340,000 VND` (`$12.40–$13.60 USD`) | `450,000 VND` (`$18.00 USD`) |
+| **Adult Eco Ticket (Mon–Thu)** | `310,000–363,000 VND` (`$11.90–$13.95 USD`) | `390,000 VND` (`$15.00 USD`) |
+| **Adult Eco Ticket (Fri–Sun)** | `310,000–363,000 VND` (`$11.90–$13.95 USD`) | `450,000 VND` (`$17.30 USD`) |
 | **VIP Ticket (All Days)** | Not Available | `590,000 VND` (`$23.60 USD`) |
 | **Child / Senior Fare** | `220,000–260,000 VND` (`$8.80–$10.40 USD`) | `290,000–330,000 VND` (`$11.60–$13.20 USD`) |
 | **Tran De → Con Dao Times** | `08:00` and `13:15` | `08:30` (Peak summer add: `13:30`) |
@@ -38,7 +38,7 @@ Although both companies sail to the exact same pier at **Ben Dam Port** on Con S
 **Superdong** pioneered fast passenger service between Soc Trang and Con Dao, operating two Malaysian-built monohull aluminum vessels (**Superdong Con Dao I** and **Con Dao II**), each carrying `306 passengers` at `24 to 26 knots`.
 
 * **The Timetable Advantage:** Superdong is the only operator offering **two daily departures** in each direction during peak and shoulder months (`08:00` and `13:15` from Tran De; `08:00` and `13:00` from Ben Dam Port). That `13:15` afternoon sailing from Tran De is a lifesaver: it allows travelers leaving Can Tho at `09:30` or Ho Chi Minh City at `06:00` to catch a same-day ferry without taking an overnight sleeper bus.
-* **Pricing:** Flat pricing of `310,000 to 340,000 VND` (`$12.40 to $13.60 USD`) for adults and `220,000 VND` (`$8.80 USD`) for children aged `6 to 11`, with zero weekend surge markups.
+* **Pricing:** Flat pricing of `310,000 to 363,000 VND` (`$11.90 to $13.95 USD`, reflecting standard 2026 operator tariff adjustments) for adults and `220,000–260,000 VND` (`$8.45–$10.00 USD`) for children aged `6 to 11`, with zero weekend surge markups.
 * **Ride Comfort:** Because a monohull vessel rides on a single deep V-hull, it rolls side-to-side more noticeably than a wide catamaran when crossing beam swells outside the river mouth. Sit on the lower deck near the back third of the cabin to minimize vertical bounce.
 
 ### 2. Phu Quoc Express Catamaran (`Tàu hai thân Phú Quốc Express`)

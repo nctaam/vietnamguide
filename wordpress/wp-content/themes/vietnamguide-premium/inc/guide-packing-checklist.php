@@ -35,7 +35,7 @@ function vg_get_packing_checklist_catalog(): array
             'category' => 'documents',
             'category_label' => __('Documents & Money', 'vietnamguide-premium'),
             'item'     => __('Printed official Vietnam E-Visa approval letter', 'vietnamguide-premium'),
-            'context'  => __('Print 2 physical A4 copies from evisa.gov.vn or thithucdientu.gov.vn ($25 single / $50 multiple-entry, 90 days across 42 gates under Resolution 127/NQ-CP; 25 countries enjoy 45-day exemption under Resolutions 44/NQ-CP & 229/NQ-CP).', 'vietnamguide-premium'),
+            'context'  => __('Print 2 physical A4 copies from evisa.gov.vn or thithucdientu.gov.vn ($25 single / $50 multiple-entry, 90 days across 83 gates under Resolutions 127/NQ-CP & 389/NQ-CP; 24 countries enjoy 45-day unilateral exemption under Resolutions 44/NQ-CP & 229/NQ-CP).', 'vietnamguide-premium'),
             'tags'     => ['all', 'first-time', 'hagiang', 'islands', 'cities'],
         ],
         [
@@ -43,7 +43,7 @@ function vg_get_packing_checklist_catalog(): array
             'category' => 'documents',
             'category_label' => __('Documents & Money', 'vietnamguide-premium'),
             'item'     => __('Two passport-size photos (4x6 cm, white background)', 'vietnamguide-premium'),
-            'context'  => __('Required for the 230,000 VND Ha Giang border area permit, Cambodia river border crossings (Vinh Xuong / Chau Doc), and backup visa paperwork.', 'vietnamguide-premium'),
+            'context'  => __('Required for the $10 USD (~250,000–260,000 VND) Ha Giang border area permit, Cambodia river border crossings (Vinh Xuong / Chau Doc), and backup visa paperwork.', 'vietnamguide-premium'),
             'tags'     => ['all', 'first-time', 'hagiang'],
         ],
         [
@@ -59,7 +59,7 @@ function vg_get_packing_checklist_catalog(): array
             'category' => 'documents',
             'category_label' => __('Documents & Money', 'vietnamguide-premium'),
             'item'     => __('Two bank cards (Visa / Mastercard) with travel notice set', 'vietnamguide-premium'),
-            'context'  => __('Use VPBank, TPBank, or ACB ATMs for low/zero local withdrawal fees and link one card to the Grab and Xanh SM ride-hailing apps.', 'vietnamguide-premium'),
+            'context'  => __('Use VPBank ATMs (0 VND local fee, up to 10M VND limit) or ACB as backup (note TPBank now levies ~3.3% / 50,000–55,000 VND on foreign cards) and link one card to the Grab and Xanh SM ride-hailing apps.', 'vietnamguide-premium'),
             'tags'     => ['all', 'first-time', 'cities'],
         ],
         [
@@ -281,7 +281,7 @@ function vg_render_packing_checklist($attributes = []): string
                         <?php esc_html_e('Reset Checklist', 'vietnamguide-premium'); ?>
                     </button>
                     <button type="button" class="vg-checklist-btn-print" data-vg-print aria-label="<?php esc_attr_e('Print this packing checklist', 'vietnamguide-premium'); ?>">
-                        <span aria-hidden="true">§</span> <?php esc_html_e('Print Checklist', 'vietnamguide-premium'); ?>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg> <?php esc_html_e('Print Checklist', 'vietnamguide-premium'); ?>
                     </button>
                 </div>
             </div>
@@ -388,12 +388,12 @@ function vg_render_packing_checklist($attributes = []): string
                         <tr>
                             <th scope="row"><?php esc_html_e('Cabin Power Banks (CAAV)', 'vietnamguide-premium'); ?></th>
                             <td>&le; 100Wh (~27,000mAh at 3.7V)</td>
-                            <td><?php esc_html_e('Strictly carry-on cabin baggage only (zero power banks permitted in checked hold bags on Vietnam Airlines, Vietjet Air, and Bamboo Airways). Capacity markings in Wh or mAh must be legible.', 'vietnamguide-premium'); ?></td>
+                            <td><?php esc_html_e('Strictly carry-on cabin baggage only (zero power banks permitted in checked hold bags on Vietnam Airlines, Vietjet Air, and all domestic carriers). Capacity markings in Wh or mAh must be legible.', 'vietnamguide-premium'); ?></td>
                         </tr>
                         <tr>
                             <th scope="row"><?php esc_html_e('Drones / UAV Customs', 'vietnamguide-premium'); ?></th>
-                            <td><?php esc_html_e('Circular 35/2017/TT-BQP', 'vietnamguide-premium'); ?></td>
-                            <td><?php esc_html_e('Every UAV flight requires a prior Ministry of National Defence Operations Bureau license submitted 7–14 working days ahead. Unlicensed drones are routinely held at Da Nang (DAD) and Phu Quoc (PQC) customs X-ray.', 'vietnamguide-premium'); ?></td>
+                            <td><?php esc_html_e('Decree 288/2025/ND-CP &amp; Circular 35/2017/TT-BQP', 'vietnamguide-premium'); ?></td>
+                            <td><?php esc_html_e('Mandatory registration applies to all civilian UAVs (including sub-250g models) under Decree 288/2025/ND-CP; recreational sub-250g flights outside restricted zones are permit-exempt, while heavier or restricted-zone flights require a prior Ministry of National Defence license submitted 7–14 working days ahead. Unlicensed drones are routinely held at Da Nang (DAD) and Phu Quoc (PQC) customs X-ray.', 'vietnamguide-premium'); ?></td>
                         </tr>
                         <tr>
                             <th scope="row"><?php esc_html_e('Pharmacies & Emergency', 'vietnamguide-premium'); ?></th>
@@ -419,7 +419,7 @@ function vg_render_packing_checklist($attributes = []): string
                     <span class="vg-checklist-synergy-icon" aria-hidden="true">§</span>
                     <div>
                         <strong><?php esc_html_e('Visa Exemption & E-Visa Checker', 'vietnamguide-premium'); ?></strong>
-                        <p><?php esc_html_e('45-day exemption rules (25 countries), 42 port entry gates, and official $25/$50 90-day E-Visa guidelines.', 'vietnamguide-premium'); ?></p>
+                        <p><?php esc_html_e('45-day exemption rules (24 countries), 83 port entry gates, and official $25/$50 90-day E-Visa guidelines.', 'vietnamguide-premium'); ?></p>
                     </div>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-travel-cost/')); ?>" class="vg-checklist-synergy-card vg-synergy-bridge">

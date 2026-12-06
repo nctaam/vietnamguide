@@ -2,12 +2,12 @@
 title: "Cat Ba Travel Guide: Island Base, Lan Ha Bay, and Park Time"
 slug: "cat-ba-travel-guide"
 route_path: "destinations/cat-ba-travel-guide"
-description: "Cat Ba travel guide: island base logistics, Lan Ha Bay boat tours, Cannon Fort, Cat Ba National Park hikes, ferry connections from Hanoi, and hotels."
+description: "Cat Ba travel guide: island base logistics, Lan Ha Bay boat tours, Cat Co cliffs, Cat Ba National Park hikes, ferry connections from Hanoi, and hotels."
 travel_cluster: "ha_long_bay"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 12
-word_count: 2361
+reading_time_minutes: 11
+word_count: 2245
 ---
 # Cat Ba Travel Guide: Island Base, Lan Ha Bay, and Park Time
 
@@ -24,10 +24,11 @@ Planning a trip to Cat Ba in 2026 requires understanding island transport shifts
 | Site / Activity | Location & Access | Entrance Fee (VND / USD) | Typical Duration | Physical Demand | Highlights & Advice |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Lan Ha Bay Day Cruise** | Departs Ben Beo Pier (1.5 km south of town) | 650,000 VND to 950,000 VND ($26.00 to $38.00 USD) | 6.0 hours to 7.5 hours | Light to Moderate | Cai Beo floating fishing village, Ba Trai Dao swimming beaches, Bright & Dark Cave (100 meters tunnel) kayaking |
-| **Ngu Lam Peak Hike** | Cat Ba National Park Headquarters (13 km north) | 120,000 VND ($4.80 USD) adult; 60,000 VND ($2.40 USD) child | 2.5 hours to 3.5 hours | Moderate | 225 meters summit; Kim Giao forest; 360-degree panoramic view across the karst rainforest canopy |
-| **Trung Trang Cave** | 1.2 km south of National Park Headquarters | Included in 120,000 VND ($4.80 USD) park pass | 45 minutes to 60 minutes | Light | 300 meters cavern system; natural limestone draperies, cave stalactites; lit pedestrian path |
-| **Viet Hai Ancient Village** | Remote eastern valley; 45 minutes boat or 12 km trek | 30,000 VND ($1.20 USD) pier fee | 3.5 hours to 5.0 hours | Moderate | Level cycling (4.5 km path) through jungle valley; timber houses; freshwater stream fish pools |
-| **Cannon Fort Viewpoint** | Summit above Cat Ba Town (Elevation: 177m) | 50,000 VND ($2.00 USD) | 1.5 hours to 2.0 hours | Moderate walk (2.5 km) / Taxi (10 minutes) | French and Vietnamese 130mm artillery bunkers, commanding Lan Ha Bay maritime sunset views |
+| **Ngu Lam Peak Hike** | Cat Ba National Park Headquarters (13 km north) | 120,000 VND ($4.60 USD) adult central route; 60,000 VND ($2.30 USD) child; 160,000 VND ($6.15 USD) extended cross-park Viet Hai route | 2.5 hours to 3.5 hours | Moderate | 225 meters summit; Kim Giao forest; 360-degree panoramic view across the karst rainforest canopy |
+| **Trung Trang Cave** | 1.2 km south of National Park Headquarters | Included in 120,000 VND ($4.60 USD) park pass | 45 minutes to 60 minutes | Light | 300 meters cavern system; natural limestone draperies, cave stalactites; lit pedestrian path |
+| **Hospital Cave (*Hang Quân Y*)** | 8.5 km north of town along DT356 | 80,000 VND ($3.10 USD) adult; 40,000 VND ($1.55 USD) child | 45 minutes to 60 minutes | Light | Open daily 08:00–17:00; 3-story 1963–1965 concrete wartime field hospital built inside a limestone mountain |
+| **Viet Hai Ancient Village** | Remote eastern valley; 45 minutes boat or 12 km trek | 30,000 VND ($1.20 USD) pier fee (or 160,000 VND cross-park trek pass) | 3.5 hours to 5.0 hours | Moderate | Level cycling (4.5 km path) through jungle valley; timber houses; freshwater stream fish pools |
+| **Cannon Fort Viewpoint** | Summit above Cat Ba Town (Elevation: 177m) | Temporarily closed (barricaded since late 2023) | N/A (closed) | N/A | Closed to visitors for military-site conservation; use Cat Co 1–3 cliff boardwalk or Lan Ha Bay boats for sunset views |
 | **Cat Co 1 to Cat Co 3 Cliff Path** | Southern edge of Cat Ba Town (800 meters south) | 0 VND ($0.00 USD, Free Public Access) | 30 minutes to 45 minutes | Light | 450 meters concrete cantilevered footpath along sheer ocean cliffs (15 meters above surf) |
 | **Bioluminescent Night Kayak** | Departs Ben Beo Pier (17:00 to 21:00) | 750,000 VND to 950,000 VND ($30.00 to $38.00 USD) | 4.0 hours | Moderate | Evening seafood dinner on floating house, paddling 3.0 km through glowing dinoflagellate bays |
 
@@ -41,7 +42,7 @@ Most maritime exploration around Cat Ba departs from **Ben Beo Pier** (*Bến B�
 [Cat Ba Town Promenade]
          |
          v (1.5 km via electric cart / taxi: 5 minutes | 20,000 VND – 40,000 VND / $0.80 – $1.60 USD)
-[Ben Beo Harbor Terminal] (Municipal port levy: 80,000 VND / $3.20 USD included in day tour)
+[Ben Beo Harbor Terminal] (Lan Ha Bay statutory day fee: 120,000 VND / $4.60 USD adult under Hai Phong Res 47/2025, usually bundled in day tour)
          |
          +---> [Cai Beo Ancient Floating Village] (1.2 km channel | 15 minutes | 7,000-year maritime lineage)
          |
@@ -91,16 +92,17 @@ Past the intermediate timber pavilion at 165 meters altitude, the final 400 mete
 ### 2. Trung Trang Cave (*Động Trung Trang*) and Butterfly Valley Climbing
 Located 1.2 kilometers south of the park entrance along Highway DT356 (3 minutes by scooter), **Trung Trang Cave** cuts 300 meters horizontally through a limestone ridge. Lit walkways (45 minutes transit time, ceiling heights of 8 meters to 15 meters) guide visitors past active stalactites and Pleistocene fossil deposits; entry is included in the 120,000 VND ($4.80 USD) park pass. For vertical athletes, **Butterfly Valley** (*Thung Lũng Bướm*, located 9.0 kilometers northwest of town via Lien Minh village, 20 minutes drive) offers 55 bolted sport climbing routes up 20 meters to 35 meters limestone overhangs. Half-day guided climbing or deep-water soloing excursions (4.0 hours) cost 950,000 VND to 1,250,000 VND ($38.00 to $50.00 USD) per climber, including UIAA-certified harnesses, ropes, and chalk bags.
 
-> [!WARNING]
-> **Hospital Cave (*Hang Quân Y*) Closure Notice:** The 3-story reinforced concrete military hospital constructed inside a karst mountain (8.5 km north of Cat Ba Town on DT356) between 1963 and 1965 remains closed to tourists for structural safety audits. Skip roadside ticket touts near the 8.5 km marker and continue 4.5 km further north to Trung Trang Cave.
+> [!TIP]
+> **Hospital Cave (*Hang Quân Y*) Field Access:** The 3-story reinforced concrete military field hospital constructed inside a karst mountain (8.5 km north of Cat Ba Town on DT356) between 1963 and 1965 is open daily from **08:00 to 17:00** (**80,000 VND / $3.10 USD** adult, **40,000 VND / $1.55 USD** child). Arrive before 16:00 and combine it on the same DT356 scooter loop with Trung Trang Cave and the **120,000 VND** Cat Ba National Park Ngu Lam Peak trail (or **160,000 VND** for the full cross-park trek to Viet Hai Village under Hai Phong Resolution 47/2025/NQ-HĐND).
 
 ---
 
-## Cannon Fort: Heritage Artillery and Sunset Views
+## Cannon Fort (*Pháo Đài Thần Công*): 2026 Closure Status & Sunset Alternatives
 
-Perched on a steep coastal promontory 177 meters above Cat Ba Town, **Cannon Fort** (*Pháo Đài Thần Công*) was built by French colonial engineers in 1942 and used by Vietnamese coastal artillery units until 1975. The site preserves two 130mm naval defense guns, 250 meters of stone blast trenches, underground command bunkers, and twin observation decks overlooking **Ben Beo Pier** (1.5 km east) and the islands of **Lan Ha Bay**.
+Perched on a steep coastal promontory 177 meters above Cat Ba Town, **Cannon Fort** (*Pháo Đài Thần Công*, Height 177) was built in 1942 and later fortified with coastal artillery bunkers overlooking **Ben Beo Pier** and **Lan Ha Bay**.
 
-Travelers can walk 2.5 kilometers (35 minutes uphill climb at a 12% road grade) from the 1/4 Street intersection or take a motorbike taxi (10 minutes) for 30,000 VND to 40,000 VND ($1.20 to $1.60 USD) one-way. Entry costs 50,000 VND ($2.00 USD), and the summit cafe sells Vietnamese iced coffee for 35,000 VND ($1.40 USD). Arrive between 16:15 and 17:30 to watch sunset light strike the 100 meters karst spires offshore.
+> [!WARNING]
+> **Cannon Fort Remains Closed to Visitors in 2026:** The access road up Height 177 has been barricaded and closed to public tourism since late 2023 for military-site management and heritage conservation, with no active ticket booth or summit cafe. Skip informal touts offering unofficial motorbike rides up the restricted hill road. For unobstructed sunset panoramas over Lan Ha Bay, walk the free **Cat Co 1 to Cat Co 3 cliffside boardwalk** (`0 VND`), book a late-afternoon **Ben Beo bay cruise**, or hike **Ngu Lam Peak** (`120,000 VND` park pass) earlier in the afternoon.
 
 ---
 
@@ -158,9 +160,9 @@ Reaching Cat Ba Island from Hanoi (150 kilometers total distance) or Ha Long Bay
          v (CT04 Hanoi–Hai Phong Expressway + Tan Vu–Lach Huyen Sea Bridge: 120 km | 2.0 hours)
 [Dong Bai Ferry Terminal] (Cat Hai Island Mainland)
          |
-         +---> [Bay View Public Ferry] (3.2 km channel | 30 minutes | 15,000 VND / $0.60 USD foot; 45,000 VND / $1.80 USD moto)
+         +---> [Bay View Public Ferry] (3.2 km channel | 30 minutes | 12,000 VND / $0.46 USD foot; 45,000 VND / $1.75 USD moto)
          |
-         +---> [High-Speed Boat / Sun World Cable Car] (8 to 12 minutes | 60,000 VND – 100,000 VND / $2.40 – $4.00 USD)
+         +---> [High-Speed Boat / Sun World Cable Car] (8 to 12 minutes | 70,000 VND cable car / 50,000–80,000 VND speedboat)
          |
          v
 [Cai Vieng / Phu Long Port] (Northwestern Cat Ba Island)
@@ -169,9 +171,9 @@ Reaching Cat Ba Island from Hanoi (150 kilometers total distance) or Ha Long Bay
 [Cat Ba Town Center] (Total Hanoi door-to-door time: 3.5 hours | 320,000 VND – 380,000 VND / $12.80 – $15.20 USD)
 ```
 
-Following the permanent replacement of the legacy Got Terminal, mainland traffic crosses from **Dong Bai Ferry Terminal** (*Bến Phà Đồng Bài*, open 05:30 to 18:30 daily, with ferries departing every 30 minutes) across the 3.2 km Lach Huyen channel to **Cai Vieng Pier** (*Bến Cái Viềng*). Walk-on passengers pay 15,000 VND ($0.60 USD), riders with motorbikes pay 45,000 VND ($1.80 USD), and 4-to-7-seat passenger cars pay 190,000 VND ($7.60 USD) per crossing.
+Following the permanent replacement of the legacy Got Terminal, mainland traffic crosses from **Dong Bai Ferry Terminal** (*Bến Phà Đồng Bài*, open 05:30 to 18:30 daily, with ferries departing every 30 minutes) across the 3.2 km Lach Huyen channel to **Cai Vieng Pier** (*Bến Cái Viềng*). Walk-on passengers pay 12,000 VND ($0.46 USD), riders with motorbikes pay 45,000 VND ($1.75 USD), and 4-to-7-seat passenger cars pay 190,000 VND ($7.30 USD) per crossing.
 
-Alternatively, the **Sun World Cat Ba Cable Car** links Cat Hai Station to Phu Long Station across 3,955 meters of open water in 12 minutes (reaching 214.8 meters on its highest concrete tower) for 60,000 VND ($2.40 USD) one-way or 100,000 VND ($4.00 USD) round-trip. Booking a combined **bus-speedboat-bus ticket** with **Daiichi Travel, Cat Ba Express, or Good Morning Cat Ba** (320,000 VND to 380,000 VND, or $12.80 to $15.20 USD one-way) remains the fastest option (3.5 hours total door-to-door from Hanoi's Old Quarter across 150 km).
+Alternatively, the **Sun World Cat Ba Cable Car** links Cat Hai Station to Phu Long Station across 3,955 meters of open water in 12 minutes (reaching 214.8 meters on its highest concrete tower) for 70,000 VND ($2.70 USD) one-way or 140,000 VND ($5.40 USD) round-trip. Booking a combined **bus-speedboat-bus ticket** with **Daiichi Travel, Cat Ba Express, or Good Morning Cat Ba** (320,000 VND to 380,000 VND, or $12.80 to $15.20 USD one-way) remains the fastest option (3.5 hours total door-to-door from Hanoi's Old Quarter across 150 km).
 
 Travelers arriving from Ha Long City can also board the **Tuan Chau to Gia Luan Car Ferry** (45 minutes crossing, 80,000 VND or $3.20 USD per foot passenger, 100,000 VND or $4.00 USD with motorbike, departing at 07:30, 09:00, 11:30, 13:30, and 15:00). From Gia Luan Pier, a 22 km (35 minutes) public bus (40,000 VND or $1.60 USD) or private taxi (300,000 VND to 350,000 VND, or $12.00 to $14.00 USD) runs south to Cat Ba Town.
 

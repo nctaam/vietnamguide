@@ -79,7 +79,7 @@ Most island-hopping speedboats and dive vessels now depart from **Vinh Truong To
 | **I-Resort Nha Trang Mud Bath** | Vinh Ngoc Ward (7.0 km NW) | 350,000 – 400,000 VND ($14 – $16) | 180,000 – 200,000 VND ($7 – $8) | 1-to-3 person stone mud tub + mineral waterfalls + 5 hot pools |
 | **Thap Ba Hot Springs Mud Bath** | 438 Ngo Den (4.0 km North) | 250,000 – 350,000 VND ($10 – $14) | 130,000 – 180,000 VND ($5 – $7) | Shared or 2-person wooden mud tub + hot mineral swimming pool |
 | **100 Egg Mud Bath (Tram Trung)** | Phuoc Dong (8.5 km SW) | 300,000 – 350,000 VND ($12 – $14) | 200,000 VND ($8.00 USD) | Private egg-shaped stone mud tub + botanical gardens + pool |
-| **VinWonders Nha Trang (Hon Tre)** | Cau Da Cable Car Station | 950,000 VND ($38.00 USD) | 710,000 VND ($28.40 USD) | 3,320m over-sea cable car round-trip + theme & water parks |
+| **VinWonders Nha Trang (Hon Tre)** | Cau Da Cable Car Station | 1,050,000 VND ($40.40 USD) | 800,000 VND ($30.80 USD) | 3,320m over-sea cable car round-trip + theme & water parks |
 
 > [!TIP]
 > **Swimwear Warning for Geothermal Mud Tubs**: Natural mineral mud pumped at I-Resort, Thap Ba, and Hon Tam is rich in iron oxide, sulfur, and sodium silicate at 37°C to 39°C. It will permanently stain white or neon Lycra swimsuits a rusty brown hue. Wear an old black swimsuit or rent a dark cotton shorts-and-top set at the reception counter for **20,000 to 30,000 VND ($0.80 to $1.20 USD)**.

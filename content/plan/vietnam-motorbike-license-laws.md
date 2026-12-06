@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1591
+word_count: 1592
 ---
 # Vietnam Motorbike License Laws (2026): IDP & Legal Rules
 
@@ -63,7 +63,7 @@ Every one of those commercial websites sells a worthless piece of laminated card
 
 On January 1, 2025, **Decree 168/2024/ND-CP** replaced the old Decree 100/2019/ND-CP, multiplying traffic fines across Vietnam by `2x to 4x`. Police checkpoints no longer wave foreign riders through with a smile or a minor **200,000 VND** penalty.
 
-| Traffic Offense Under Decree 168/2024/ND-CP | 2026 Official Fine Range (VND) | USD Equivalent (`~25,400 VND/$1`) | Additional Legal Penalties |
+| Traffic Offense Under Decree 168/2024/ND-CP | 2026 Official Fine Range (VND) | USD Equivalent (`~26,000 VND/$1`) | Additional Legal Penalties |
 | :--- | :--- | :--- | :--- |
 | **No Valid License / Unrecognized 1949 IDP (`50cc–125cc` / Category A1)** | **`2,000,000–4,000,000 VND`** | **`$80–$160 USD`** | **7-day vehicle impoundment** (`Tạm giữ phương tiện`) |
 | **No Valid License / Unrecognized 1949 IDP (`Over 125cc` / Category A)** | **`6,000,000–8,000,000 VND`** | **`$240–$315 USD`** | **7-day vehicle impoundment**; applies to `150cc` Honda XR150L / Winner X |
@@ -82,7 +82,7 @@ Vietnam enforces a strict **0.00% Blood Alcohol Concentration (`Nồng độ c�
 Expect daily **CSGT** checkpoints at four major tourist corridors in 2026:
 
 * **Ha Giang Loop (`QL4C`)**: Permanent and mobile police teams station themselves at the **Km 0 Milestone** in Ha Giang City, the base of **Bac Sum Pass (`Km 12–15`)**, the exit of **Quan Ba Heaven Gate (`Km 46`)**, and the town entrances to **Dong Van** and **Meo Vac**.
-* **Mui Ne (`Binh Thuan Province`)**: Officers patrol the wide **DT706B coastal road** and the **Hon Rom** desert highway (**25 km** northeast of Mui Ne beach) every morning between `07:00 and 11:00`, stopping nearly all foreign riders heading toward the **White Sand Dunes (`Bàu Trắng`)**.
+* **Mui Ne (`Lam Dong Province`, formerly `Binh Thuan`)**: Officers patrol the wide **DT706B coastal road** and the **Hon Rom** desert highway (**25 km** northeast of Mui Ne beach) every morning between `07:00 and 11:00`, stopping nearly all foreign riders heading toward the **White Sand Dunes (`Bàu Trắng`)**.
 * **Da Lat (`Lam Dong Province`)**: Regular license and breathalyzer checks operate at the foot of **Prenn Pass (`QL20`)**, **Mimosa Pass**, and the multi-lane roundabouts bordering **Xuan Huong Lake**.
 * **Hai Van Pass (`Da Nang–Hue Border`)**: Checkpoints sit at the southern approach north of **Da Nang Bay** and the northern descent into **Lang Co Lagoon** across the **21 km** mountain pass.
 

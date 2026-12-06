@@ -149,7 +149,7 @@ function vg_get_cluster_default_discover_image(string $clusterId): array
             'url'     => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/phong-nha-son-river.jpg',
             'width'   => 1280,
             'height'  => 720,
-            'caption' => 'Wooden boats on the emerald Son River framed by limestone karst mountains in Phong Nha-Ke Bang, Quang Binh, Vietnam',
+            'caption' => 'Wooden boats on the emerald Son River framed by limestone karst mountains in Phong Nha-Ke Bang, Quang Tri (formerly Quang Binh), Vietnam',
         ],
         'mekong_delta' => [
             'url'     => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/mekong-delta-can-tho.jpg',
@@ -161,7 +161,7 @@ function vg_get_cluster_default_discover_image(string $clusterId): array
             'url'     => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/ha-giang-tu-san-canyon.jpg',
             'width'   => 1260,
             'height'  => 681,
-            'caption' => 'Emerald Nho Que River winding through steep limestone cliffs of Tu San Canyon below Ma Pi Leng, Ha Giang, Vietnam',
+            'caption' => 'Emerald Nho Que River winding through steep limestone cliffs of Tu San Canyon below Ma Pi Leng, Tuyen Quang (formerly Ha Giang), Vietnam',
         ],
         'national_circuit' => [
             'url'     => $heroFallback,
@@ -192,7 +192,7 @@ function vg_get_subdestination_discover_image(string $resolvedPath): ?array
             'url'     => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/hue-imperial-citadel.jpg',
             'width'   => 1260,
             'height'  => 681,
-            'caption' => 'Imperial Citadel heritage architecture and royal enclosure in Hue, Thua Thien Hue, Vietnam',
+            'caption' => 'Imperial Citadel heritage architecture and royal enclosure in Hue City, Central Vietnam',
         ];
     }
     if (str_contains($p, 'da-nang')) {
@@ -208,7 +208,7 @@ function vg_get_subdestination_discover_image(string $resolvedPath): ?array
             'url'     => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/my-son-sanctuary.jpg',
             'width'   => 1600,
             'height'  => 1143,
-            'caption' => 'Ancient Hindu red-brick temple towers at My Son Sanctuary UNESCO World Heritage Site, Quang Nam, Vietnam',
+            'caption' => 'Ancient Hindu red-brick temple towers at My Son Sanctuary UNESCO World Heritage Site, Da Nang (formerly Quang Nam), Vietnam',
         ];
     }
     if (str_contains($p, 'cat-ba') || str_contains($p, 'lan-ha')) {
@@ -232,7 +232,7 @@ function vg_get_subdestination_discover_image(string $resolvedPath): ?array
             'url'     => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/con-dao-beach.jpg',
             'width'   => 1260,
             'height'  => 681,
-            'caption' => 'Sheltered sandy bay and forested coastal headland in the Con Dao Archipelago, Ba Ria - Vung Tau, Vietnam',
+            'caption' => 'Sheltered sandy bay and forested coastal headland in the Con Dao Archipelago, Ho Chi Minh City (formerly Ba Ria - Vung Tau), Vietnam',
         ];
     }
     if (str_contains($p, 'nha-trang') || str_contains($p, 'cam-ranh')) {
@@ -248,7 +248,7 @@ function vg_get_subdestination_discover_image(string $resolvedPath): ?array
             'url'     => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/quy-nhon-ky-co-beach.jpg',
             'width'   => 1600,
             'height'  => 1067,
-            'caption' => 'Granite coastal cliffs and turquoise waters of the Eo Gio - Ky Co shoreline in Quy Nhon, Binh Dinh, Vietnam',
+            'caption' => 'Granite coastal cliffs and turquoise waters of the Eo Gio - Ky Co shoreline in Quy Nhon, Gia Lai (formerly Binh Dinh), Vietnam',
         ];
     }
     if (str_contains($p, 'mui-ne') || str_contains($p, 'phan-thiet')) {
@@ -256,7 +256,7 @@ function vg_get_subdestination_discover_image(string $resolvedPath): ?array
             'url'     => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/mui-ne-beach.jpg',
             'width'   => 1600,
             'height'  => 1067,
-            'caption' => 'Trade-wind waves and kitesurfing waters along Mui Ne coastline, Binh Thuan, Vietnam',
+            'caption' => 'Trade-wind waves and kitesurfing waters along Mui Ne coastline, Lam Dong (formerly Binh Thuan), Vietnam',
         ];
     }
 

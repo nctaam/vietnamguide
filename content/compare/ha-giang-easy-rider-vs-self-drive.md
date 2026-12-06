@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1774
+word_count: 1783
 ---
 # Ha Giang Easy Rider vs Self-Drive: Motorbike Route Guide
 
@@ -54,7 +54,7 @@ The single most critical consideration separating Easy Rider tours from self-dri
 ```
 
 ### The 1968 Vienna Convention Mandate
-Under Vietnamese transport law (Decree 100/2019/ND-CP and circular updates), Vietnam officially recognizes **only** International Driving Permits issued under the **1968 Vienna Convention on Road Traffic**. 
+Under Vietnamese transport law (Decree 168/2024/ND-CP and the 2024 Law on Road Traffic Order and Safety), Vietnam officially recognizes **only** International Driving Permits issued under the **1968 Vienna Convention on Road Traffic**.
 
 To ride legally in Vietnam on a self-drive basis:
 1. Your home country must issue the 1968 convention permit (standard across the United Kingdom and continental European nations).
@@ -140,7 +140,7 @@ Understanding where expenses accrue helps determine whether the convenience of a
 | Expedition Stage | Distance | Net Saddle Time | Daily Fuel (RON 95) | Key Sightseeing Tariffs & Hazards |
 | :--- | :--- | :--- | :--- | :--- |
 | **Pre-Loop: Hanoi → Ha Giang VIP Cabin Bus** | 300 km | 6.5 hours | Included in bus fare | 350,000 VND ($14.00) each way via Expressway CT05 & QL2 |
-| **Day 1: Ha Giang → Quan Ba → Yen Minh** | 100 km | 4.5 hours | 90,000 VND ($3.60) | Border permit 230,000 VND ($9.20); CSGT check at km 5 |
+| **Day 1: Ha Giang → Quan Ba → Yen Minh** | 100 km | 4.5 hours | 90,000 VND ($3.50) | Border permit $10 USD (~250,000–260,000 VND); CSGT check at km 5 |
 | **Day 2: Yen Minh → Lung Cu → Dong Van** | 105 km | 5.0 hours | 100,000 VND ($4.00) | Hmong King Palace 30,000 VND ($1.20); Lung Cu 40,000 VND ($1.60) |
 | **Day 3: Dong Van → Ma Pi Leng → Du Gia** | 110 km | 5.5 hours | 110,000 VND ($4.40) | Ma Pi Leng 20 km cliff road; Nho Que boat 120,000 VND ($4.80, 60 mins) |
 | **Day 4: Du Gia → Lung Tam → Ha Giang** | 85 km | 4.0 hours | 80,000 VND ($3.20) | Gravel switchbacks on DT176; Du Gia waterfall 15 mins walk |
@@ -153,7 +153,7 @@ Understanding where expenses accrue helps determine whether the convenience of a
   - Certified full-face helmets, elbow guards, knee armor, and heavy rain ponchos.
   - 3 nights of private or dorm accommodations in partner homestays across Yen Minh, Dong Van, and Du Gia.
   - Family-style communal breakfasts, highland lunches, and hotpot dinners.
-  - Mandatory **230,000 VND ($9.20)** provincial border permit plus the 120,000 VND ($4.80) Nho Que River boat ticket.
+  - Mandatory **$10 USD (~250,000–260,000 VND)** provincial border permit plus the 120,000 VND ($4.60) Nho Que River boat ticket.
   - Luggage storage in Ha Giang City or trailing support-van bag transfer.
 - **Value Calculation**: Paying an extra $100.00 to $120.00 over four days buys licensed legal compliance, intact medical evacuation insurance, ethnic minority interpretation, and zero mechanical risk across 400 km of alpine passes. Before booking, cross-check route conditions in our [Ha Giang Loop Planning Guide](/destinations/ha-giang-loop-planning-guide/), [Ha Giang Safety Guide](/plan/ha-giang-safety-guide/), and [Vietnam Motorbike License Laws](/plan/vietnam-motorbike-license-laws/).
 

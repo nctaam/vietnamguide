@@ -7,11 +7,11 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1486
+word_count: 1490
 ---
 ## The 500 km Corridor: Direct Road to Son Trach vs Rail & Air via Dong Hoi
 
-Covering the 500 km corridor from Hanoi south to Phong Nha-Ke Bang National Park in Quang Binh Province requires choosing between a single-seat overnight highway coach and a two-stage transit via Dong Hoi city. Phong Nha's gateway town of Son Trach sits 45 km inland along Provincial Road DT20 (`Đường 20 Quyết Thắng`) near the Son River. It has neither a commercial airport nor a passenger railway station.
+Covering the 500 km corridor from Hanoi south to Phong Nha-Ke Bang National Park in Quang Tri Province (formerly Quang Binh) requires choosing between a single-seat overnight highway coach and a two-stage transit via Dong Hoi city. Phong Nha's gateway town of Son Trach sits 45 km inland along Provincial Road DT20 (`Đường 20 Quyết Thắng`) near the Son River. It has neither a commercial airport nor a passenger railway station.
 
 Direct overnight VIP 22-cabin and standard sleeper buses bypass coastal Dong Hoi by following the CT01 North–South Expressway and Ho Chi Minh Highway or turning west onto DT20, dropping passengers straight along Son Trach's main hostel and hotel strip in 8.5 to 9.5 hours. Conversely, travelers taking the Reunification Express overnight train (`SE1`, `SE3`, `SE19`) from Hanoi Railway Station (120 Le Duan) or flying from Noi Bai International Airport (`HAN`) land at Dong Hoi Railway Station or Dong Hoi Airport (`VDH`) on the coast, requiring a second 45 km road transfer (50 to 75 minutes) west into the karst valley.
 
@@ -40,7 +40,7 @@ Direct overnight VIP 22-cabin and standard sleeper buses bypass coastal Dong Hoi
 | **VIP 22-Cabin Overnight Bus** | HK Buslines, Hung Long (Coop Travel), Queen Cafe VIP, Camel Travel | 8.5 – 9.5 hours direct | 480,000 – 550,000 VND ($19.20 – $22.00 USD) single; 750,000 – 850,000 VND ($30.00 – $34.00 USD) double | Hanoi Old Quarter / Nuoc Ngam Station to DT20 main street, Son Trach | Enclosed 180 cm private pod; zero transfers; early 04:00–04:30 AM arrival in Phong Nha |
 | **Standard 34/40-Berth Sleeper Bus** | Queen Cafe, Hung Long, Camel Travel, Grouptour | 9 – 9.5 hours direct | 350,000 – 420,000 VND ($14.00 – $16.80 USD) | Tran Quang Khai / Nuoc Ngam to Son Trach central strip | Lowest door-to-door fare; 3-aisle open reclining berths; cramped legroom for hikers over 175 cm |
 | **Overnight Sleeper Train (`SE1` / `SE3` / `SE19`) + Transfer** | Vietnam Railways (`dsvn.vn`), Lotus Train, Livitrans, Violette | 9.5 – 10.5 hrs rail + 50–75 mins road | 650,000 – 1,050,000 VND ($26.00 – $42.00 USD) 4-berth `AnL`; 1,450,000 – 1,750,000 VND ($58.00 – $70.00 USD) tourist car + transfer | Hanoi Station (120 Le Duan) to Dong Hoi Station + Bus B4 / taxi | Flat horizontal 190 cm mattress; civil 05:20–07:00 AM arrival; requires 45 km Dong Hoi transfer |
-| **Direct Flight (`HAN` to `VDH`) + Taxi** | Vietnam Airlines, Bamboo Airways | 1 hr 15 mins flight + 50 mins taxi | 1,200,000 – 2,400,000 VND ($48.00 – $96.00 USD) flight + 500,000 – 650,000 VND ($20.00 – $26.00 USD) car | Noi Bai Terminal 1 (`HAN`) to Dong Hoi (`VDH`) + DT20 road | Fastest daytime journey; eliminates overnight sleep loss; limited to 1–2 flights daily |
+| **Direct Flight (`HAN` to `VDH`) + Taxi** | Vietnam Airlines, Vietjet Air | 1 hr 15 mins flight + 50 mins taxi | 1,200,000 – 2,400,000 VND ($48.00 – $96.00 USD) flight + 500,000 – 650,000 VND ($20.00 – $26.00 USD) car | Noi Bai Terminal 1 (`HAN`) to Dong Hoi (`VDH`) + DT20 road | Fastest daytime journey; eliminates overnight sleep loss; limited to 1–2 flights daily |
 | **Private 4/7-Seat Car or SUV Charter** | Private Charter (via Ninh Binh & Vinh) | 7.5 – 8.5 hours direct | 5,200,000 – 6,800,000 VND ($208.00 – $272.00 USD) per vehicle | Any Hanoi hotel or Noi Bai (`HAN`) to Phong Nha lodge | Complete stop flexibility; high cost unless split across 4–6 passengers |
 
 ## Option 1: Direct Overnight VIP 22-Cabin & Standard Sleeper Buses
@@ -76,7 +76,7 @@ Once you step off at Dong Hoi Station between 05:20 AM and 06:50 AM, two road tr
 
 ## Option 3: Direct Flights from Hanoi (HAN) to Dong Hoi Airport (VDH)
 
-Flying is the fastest daytime option when you want to avoid overnight transit altogether. **Vietnam Airlines** (and seasonal **Bamboo Airways** services) operates 1 to 2 daily direct flights from **Noi Bai International Airport (`HAN` Domestic Terminal 1)** to **Dong Hoi Airport (`VDH`)**. Flight time is **1 hour 15 minutes**, with one-way fares ranging from **1,200,000 VND to 2,400,000 VND ($48.00 to $96.00 USD)** including 23 kg checked baggage on Vietnam Airlines Classic tickets.
+Flying is the fastest daytime option when you want to avoid overnight transit altogether. **Vietnam Airlines** (and **Vietjet Air** on select frequencies) operates 1 to 2 daily direct flights from **Noi Bai International Airport (`HAN` Domestic Terminal 1)** to **Dong Hoi Airport (`VDH`)**. Flight time is **1 hour 15 minutes**, with one-way fares ranging from **1,200,000 VND to 2,400,000 VND ($48.00 to $96.00 USD)** including 23 kg checked baggage on Vietnam Airlines Classic tickets.
 
 Dong Hoi Airport sits in Loc Ninh commune, 6 km north of Dong Hoi city center and **43 km east of Phong Nha town**. Because public buses do not enter the airport terminal apron, arrange a private 4-seat car (**500,000 VND to 600,000 VND / $20.00 to $24.00 USD**, 45 to 50 minutes) or book a metered Mai Linh / Sun Taxi outside arrivals to reach Son Trach. After exploring Phong Nha's caves, most southbound travelers continue 210 km down the coast via our [Hue to Phong Nha Transport](/plan/hue-to-phong-nha-transport/) and [Hanoi to Hue Transport](/plan/hanoi-to-hue-transport/) corridors.
 

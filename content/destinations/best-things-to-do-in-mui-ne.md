@@ -7,11 +7,11 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1590
+word_count: 1593
 ---
 # Best Things to Do in Mui Ne (2026): White Sand Dunes Sunrise Jeep, Fairy Stream, Kitesurfing & Seafood
 
-Ever since the **`99-kilometer` Dau Giay–Phan Thiet Expressway (`CT01`)** opened, the coastal resort strip of **Mui Ne – Ham Tien (`Mũi Né – Hàm Tiến`, Phan Thiet City, Binh Thuan Province)** has transformed from a tiring 5-hour highway slog into Ho Chi Minh City's easiest **`2.5-to-3-hour` (`195 km`)** beach and desert escape. Sheltered by a unique rain-shadow microclimate between the Truong Son mountains and the South China Sea, Mui Ne receives **less than half the annual rainfall of Saigon (`~800 mm/year`)**, making it one of the sunniest, driest coastal pockets in Vietnam year-round.
+Ever since the **`99-kilometer` Dau Giay–Phan Thiet Expressway (`CT01`)** opened, the coastal resort strip of **Mui Ne – Ham Tien (`Mũi Né – Hàm Tiến`, Phan Thiet City, Lam Dong Province, formerly Binh Thuan)** has transformed from a tiring 5-hour highway slog into Ho Chi Minh City's easiest **`2.5-to-3-hour` (`195 km`)** beach and desert escape. Sheltered by a unique rain-shadow microclimate between the Truong Son mountains and the South China Sea, Mui Ne receives **less than half the annual rainfall of Saigon (`~800 mm/year`)**, making it one of the sunniest, driest coastal pockets in Vietnam year-round.
 
 Beyond its palm-shaded resort beaches along **Nguyen Dinh Chieu Street**, Mui Ne is famous for its **Sahara-like coastal sand dunes (`Bàu Trắng` and `Đồi Cát Đỏ`)**, a barefoot walk through a red-and-white sandstone slot canyon (**`Suối Tiên` / `Fairy Stream`**), a dawn harbor packed with ratusan colorful round coracle boats (**`Làng Chài Mũi Né`**), and Asia's most reliable cross-onshore **kitesurfing and windsurfing thermal winds (`November to March`)**. Here is the complete 2026 empirical guide to tickets, private sunrise jeep rates, ATV traps to avoid, and seafood prices.
 

@@ -7,11 +7,11 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1547
+word_count: 1550
 ---
 # Where to Stay in Mang Den (2026): Pine Forest Stays
 
-Perched at 1,200 meters across the Kon Plong District plateau of Kon Tum Province, Mang Den preserves the quiet, resin-scented pine canopy that Da Lat lost to urban sprawl two decades ago. Over 80 percent of the plateau remains under primary broad-leaf forest and rows of 70-year-old three-needle red pines (`Thông ba lá`). Daytime temperatures hover between 18°C and 22°C all year, while nighttime readings dip to 14°C in summer and 8°C to 12°C from December through February.
+Perched at 1,200 meters across the Kon Plong District plateau of Quang Ngai Province (formerly Kon Tum), Mang Den preserves the quiet, resin-scented pine canopy that Da Lat lost to urban sprawl two decades ago. Over 80 percent of the plateau remains under primary broad-leaf forest and rows of 70-year-old three-needle red pines (`Thông ba lá`). Daytime temperatures hover between 18°C and 22°C all year, while nighttime readings dip to 14°C in summer and 8°C to 12°C from December through February.
 
 Because Mang Den has no airport of its own, every arrival involves a mountain climb. The town sits 55 km (1 hour 15 minutes) northeast of Kon Tum City up the winding curves of National Highway 24 (`QL24`) via the Mang Den Pass, and 100 km (2 hours 15 minutes) northeast of Pleiku Airport (`PXU`). Shared 9-seat limousine vans from Pleiku Airport charge 350,000 to 450,000 VND ($14.00 to $18.00 USD) per seat, whereas a private 4-seat car costs 900,000 to 1,100,000 VND ($36.00 to $44.00 USD). Direct overnight cabin buses from Ho Chi Minh City (`Phuong Trang`, `Phong Phu`, and `Minh Quoc` lines, 400,000 to 550,000 VND / $16.00 to $22.00 USD, 11 to 12 hours) and from Da Nang (300,000 to 380,000 VND / $12.00 to $15.20 USD, 6.5 to 7.5 hours) drop passengers directly along the central pine boulevard at 05:30 AM.
 

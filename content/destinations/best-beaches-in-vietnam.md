@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 18
-word_count: 3619
+word_count: 3624
 ---
 # 12 Best Beaches in Vietnam (2026): Where to Go by Month, Monsoon Calendar & Island Comparison
 
@@ -46,7 +46,7 @@ Because both 1.5 km crescent bays face east-southeast inside protected headlands
 ### 2. Bai Dam Trau & Hon Bay Canh: Con Dao Archipelago (Best: March to September)
 Positioned 185 km south of Vung Tau and 230 km southeast of Ho Chi Minh City, the 16-island **Con Dao National Park (Quần đảo Côn Đảo)** protects 14,000 hectares of marine coral reefs and primary forest.
 
-Travelers arrive via a 45 minutes flight from Ho Chi Minh City (SGN to VCS on Vietnam Airlines / VASCO, 1,650,000 VND to 2,400,000 VND, or $66.00 to $96.00 USD one-way) or by high-speed ferry from Tran De Port in Soc Trang (Superdong or Phu Quoc Express, 2.5 hours covering 90 km, 320,000 VND to 390,000 VND, or $12.80 to $15.60 USD) or Vung Tau Cau Da Port (3.5 hours to 4.0 hours, 790,000 VND to 950,000 VND, or $31.60 to $38.00 USD).
+Travelers arrive via a 45 minutes flight from Ho Chi Minh City (SGN to VCS on Vietnam Airlines / VASCO, 1,650,000 VND to 2,400,000 VND, or $66.00 to $96.00 USD one-way) or by high-speed ferry from Tran De Port in Can Tho City (formerly Soc Trang; Superdong 310,000–363,000 VND or Phu Quoc Express 390,000–450,000 VND, 2.5 hours covering 90 km) or Vung Tau Cau Da Port (3.5 hours to 4.0 hours, 790,000 VND to 950,000 VND, or $30.40 to $36.50 USD).
 
 - **Dam Trau Beach (Bãi Đầm Trầu)**: Located 14 km north of Con Son Town right beside Co Ong Airport (20 minutes by rented scooter at 150,000 VND, or $6.00 USD per day, or 180,000 VND, or $7.20 USD taxi), this 1.2 km arc of golden-amber sand requires 0 VND ($0.00 USD) entrance fee. Bamboo shacks grill fresh squid and parrotfish for 120,000 VND to 180,000 VND ($4.80 to $7.20 USD) while ATR-72 aircraft descend 30 meters directly overhead.
 
@@ -56,7 +56,7 @@ Travelers arrive via a 45 minutes flight from Ho Chi Minh City (SGN to VCS on Vi
 
 - **Con Dao Accommodation Tiers**: Luxury travelers stay at **Six Senses Con Dao** on privately sheltered Dat Doc Beach (18,500,000 VND, or $740.00 USD per villa night), while boutique travelers book The Secret Con Dao (2,400,000 VND, or $96.00 USD) or Poulo Condor Boutique Resort (3,200,000 VND, or $128.00 USD). Book rooms early.
 
-### 3. Bai Ky Co & Bai Xep: Quy Nhon, Binh Dinh (Best: March to August)
+### 3. Bai Ky Co & Bai Xep: Quy Nhon, Gia Lai (formerly Binh Dinh; Best: March to August)
 Situated halfway between Hoi An (300 km north, 4.5 hours drive) and Nha Trang (215 km south, 3.5 hours drive), **Quy Nhon** delivers cliff-framed turquoise coves at 40% lower prices than major resort cities. Flights from Hanoi (HAN, 95 minutes) or Saigon (SGN, 60 minutes) land at Phu Cat Airport (UIH), located 32 km northwest of town (40 minutes by airport bus for 50,000 VND, or $2.00 USD, or 300,000 VND, or $12.00 USD private taxi).
 
 - **Ky Co Cove (Bãi Kỳ Co, 25 km northeast of Quy Nhon)**: Reached via Nhon Ly fishing village (30 minutes drive across the 2.5 km Thi Nai Sea Bridge), Ky Co features a 1.0 km crescent of powdery sand and neon-blue water enclosed by 80 meters granite cliffs. Water clarity exceeds 15 meters. Board a 15 minutes local speedboat from Nhon Ly Pier (650,000 VND to 850,000 VND, or $26.00 to $34.00 USD package with coral snorkeling at **Hon Seo** and a 7-dish seafood lunch) or drive over the mountain pass (170,000 VND, or $6.80 USD), pairing your trip with the **Eo Gio** cliff walkway (2 km away, 25,000 VND, or $1.00 USD).
@@ -86,19 +86,19 @@ Shielded by Hon Tre Island and the Hon Gom Peninsula, Khanh Hoa Province logs 30
 
 - **Nha Trang Bay Offshore Islands**: In Nha Trang Bay itself, take a 20 minutes speedboat from Vinh Truong Pier to **Mini Beach (Bãi Mini on Hon Mieu, admission + sunbed 200,000 VND, or $8.00 USD)** and **Hon Tam** (mud bath + beach day pass 740,000 VND, or $29.60 USD).
 
-### 7. Dao Be (An Binh Islet, Ly Son) & Vinh Hy Bay: Quang Ngai & Ninh Thuan (Best: April to August)
+### 7. Dao Be (An Binh Islet, Ly Son) & Vinh Hy Bay: Quang Ngai & Khanh Hoa (formerly Ninh Thuan; Best: April to August)
 - **Be Island (Đảo Bé, Ly Son Volcanic Archipelago, Quang Ngai)**: From Sa Ky Port (40 km south of Chu Lai Airport VCL), board a 35 minutes Super Biển Đông hydrofoil (28 km offshore, 200,000 VND, or $8.00 USD) to Big Ly Son Island, then hop a 12 minutes speedboat (3 nautical miles, 120,000 VND, or $4.80 USD round-trip) to 0.69 km² car-free **Be Island**. Here, **Bai Ngang (Bãi Ngang)** pairs 20 meters clarity coral lagoons with 2-million-year-old black basalt lava cliffs (basket boat coral viewing 100,000 VND, or $4.00 USD).
 
-- **Vinh Hy Bay (Vịnh Vĩnh Hy) & Bai Kinh (Ninh Thuan, 60 km south of Cam Ranh Airport CXR)**: Tucked beneath the arid granite peaks of Nui Chua National Park along coastal road DT702, Ninh Thuan sits inside Vietnam's driest rain-shadow microclimate (under 750 mm of rain annually, 310 sunny days). Swim at **Bai Kinh** (entrance 20,000 VND, or $0.80 USD; 5 minutes boat across to **Binh Hung Island** for 20,000 VND, or $0.80 USD), charter a glass-bottom coral boat in Vinh Hy Bay (100,000 VND to 150,000 VND, or $4.00 to $6.00 USD), or splurge at **Amanoi** (35,000,000 VND, or $1,400.00 USD).
+- **Vinh Hy Bay (Vịnh Vĩnh Hy) & Bai Kinh (Khanh Hoa, formerly Ninh Thuan, 60 km south of Cam Ranh Airport CXR)**: Tucked beneath the arid granite peaks of Nui Chua National Park along coastal road DT702, this coastal corridor sits inside Vietnam's driest rain-shadow microclimate (under 750 mm of rain annually, 310 sunny days). Swim at **Bai Kinh** (entrance 20,000 VND, or $0.75 USD; 5 minutes boat across to **Binh Hung Island** for 20,000 VND, or $0.75 USD), charter a glass-bottom coral boat in Vinh Hy Bay (100,000 VND to 150,000 VND, or $3.85 to $5.75 USD), or splurge at **Amanoi** (35,000,000 VND, or $1,350.00 USD).
 
 ### 8. Quan Lan Island & Cat Ba / Lan Ha Bay: Northern Vietnam (Best: May to September)
 When northern summer temperatures climb to 31°C to 35°C between May and September, bypass the silty mainland water of Bai Chay in Ha Long City and ride out to the outer Gulf of Tonkin islands:
 
 - **Minh Chau & Quan Lan Beaches (Đảo Quan Lạn, Bai Tu Long Bay)**: Drive 2.5 hours east of Hanoi via the CT04/CT06 Expressway (195 km) to **Ao Tien International Port** in Van Don (limousine van 260,000 VND, or $10.40 USD), then take a 45 minutes high-speed ferry (200,000 VND, or $8.00 USD one-way) to Quan Lan. **Minh Chau Beach** offers 3.0 km of squeaky white quartz sand backed by a 100-year-old coastal *trâm* forest (Angsana Quan Lan Resort 3,600,000 VND, or $144.00 USD; boutique hotels 800,000 VND, or $32.00 USD).
 
-- **Cat Co 1, 2 & 3 (Cat Ba Island) & Ba Trai Dao (Lan Ha Bay)**: Reached in 3.5 hours from Hanoi via the Dong Bai–Cai Vieng ferry or 10 minutes Sun World Cat Ba cable car (100,000 VND, or $4.00 USD), Cat Ba features three cliff-ringed sandy coves (Cat Co 1, 2, and 3 connected by a 1.2 km cliffside walkway), while day cruises (750,000 VND to 950,000 VND, or $30.00 to $38.00 USD for 7 hours) kayak around **Ba Trai Dao (Three Peaches Beach)** and **Monkey Island**.
+- **Cat Co 1, 2 & 3 (Cat Ba Island) & Ba Trai Dao (Lan Ha Bay)**: Reached in 3.5 hours from Hanoi via the Dong Bai–Cai Vieng ferry or 10 minutes Sun World Cat Ba cable car (70,000 VND one-way, or $2.70 USD), Cat Ba features three cliff-ringed sandy coves (Cat Co 1, 2, and 3 connected by a 1.2 km cliffside walkway), while day cruises (750,000 VND to 950,000 VND, or $30.00 to $38.00 USD for 7 hours) kayak around **Ba Trai Dao (Three Peaches Beach)** and **Monkey Island**.
 
-### 9. Mui Ne & Hon Rom: Phan Thiet, Binh Thuan (Best: November to April)
+### 9. Mui Ne & Hon Rom: Phan Thiet, Lam Dong (formerly Binh Thuan; Best: November to April)
 Thanks to the completed Dau Giay–Phan Thiet Expressway (CT01), driving the 200 km from Ho Chi Minh City to **Mui Ne** now takes just 2.5 hours (limousine bus 220,000 VND to 280,000 VND, or $8.80 to $11.20 USD; train SPT2 from Saigon Station 3.8 hours, 190,000 VND, or $7.60 USD). Receiving only 800 mm of rain per year, Mui Ne stays dry throughout winter when Central Vietnam is rainy.
 
 While central Ham Tien has narrow sand at high tide, the 10 km stretch along **Phu Hai Beach** (The Anam Mui Ne 3,600,000 VND, or $144.00 USD; Sailing Club Resort 3,100,000 VND, or $124.00 USD) and **Hon Rom** offers wide golden sand and 20-knot afternoon thermals from November to March (kitesurfing lessons 1,500,000 VND, or $60.00 USD per hour; sunrise Red and White Sand Dunes jeep tour 550,000 VND, or $22.00 USD for 4 hours).
@@ -108,7 +108,7 @@ For travelers who prefer boutique sunset coves over the high-rise resorts of Lon
 
 Swim in calm 29°C dry-season water, snorkel 100 meters off the rocks, and dine barefoot at Mango Bay Resort (2,900,000 VND, or $116.00 USD), Chen Sea Resort (4,500,000 VND, or $180.00 USD), or Camia Resort (2,100,000 VND, or $84.00 USD). Further north at **Ganh Dau Cape (28 km north)**, Starfish Beach (*Rạch Vẹm*) sits just 4.0 km across the channel from Cambodia's Bokor Mountains.
 
-### 11. Ho Tram & Ho Coc: Ba Ria-Vung Tau (Best: December to May)
+### 11. Ho Tram & Ho Coc: Ho Chi Minh City (formerly Ba Ria–Vung Tau; Best: December to May)
 When you want a clean weekend beach escape from Ho Chi Minh City without boarding an airplane, skip silty Vung Tau (100 km) and drive 120 km southeast (2.0 hours via the Long Thanh Expressway and coastal Highway DT994; limousine van 180,000 VND to 220,000 VND, or $7.20 to $8.80 USD) to **Ho Tram** and **Ho Coc**.
 
 Backed by the 11,000-hectare Phuoc Buu coastal nature reserve, this 15 km quiet shoreline hosts Melia Ho Tram Beach Resort (3,500,000 VND, or $140.00 USD), InterContinental Grand Ho Tram (3,800,000 VND, or $152.00 USD), and the natural 82°C mineral pools of Binh Chau Hot Springs (18 km north, entrance + mud bath 350,000 VND, or $14.00 USD).

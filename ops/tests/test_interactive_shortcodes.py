@@ -6,6 +6,7 @@ and target slug coverage across all 4 interactive components.
 """
 import glob
 import os
+from pathlib import Path
 import re
 import subprocess
 import unittest
@@ -664,9 +665,10 @@ class TestInteractiveShortcodes(unittest.TestCase):
     def test_cost_calculator_monument_tariffs_and_route_budget_expansion(self):
         """Cost calculator must include HCMC & Trang An 2026 tariffs and expanded route budget auto-injection."""
         cc_code = self.contents['cost_calculator']
-        self.assertIn('War Remnants Museum / Independence Palace / Cu Chi Tunnels (Ben Dinh)', cc_code)
-        self.assertIn('40,000 / 40,000–65,000 / 125,000 VND', cc_code)
-        self.assertIn('Trang An 250,000–300,000 VND', cc_code)
+        self.assertIn('War Remnants Museum / Independence Palace / Cu Chi Tunnels (Ben Dinh & Ben Duoc)', cc_code)
+        self.assertIn('60,000 / 40,000–80,000 / 135,000 VND', cc_code)
+        self.assertIn('Trang An 300,000 VND', cc_code)
+        self.assertIn('Hoi An coupon covers 5 heritage sites', cc_code)
         for slug in [
             'tipping-in-vietnam',
             'ha-giang-easy-rider-vs-self-drive',
@@ -755,7 +757,7 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertIn('vg-dispatch-monument-ledger', photo_code)
         self.assertIn('wikimedia_commons_url', photo_code)
         self.assertIn('150,000 VND (Mỹ Sơn)', photo_code)
-        self.assertIn('80,000 VND (Park) / 12,000 VND (Ferry)', photo_code)
+        self.assertIn('120,000–160,000 VND (Park) / 12,000 VND (Ferry)', photo_code)
         self.assertIn('30,000 VND (Po Nagar)', photo_code)
         self.assertIn('20,000 VND (Pa Sỹ)', photo_code)
         for slug in [
@@ -969,11 +971,12 @@ class TestInteractiveShortcodes(unittest.TestCase):
         pack_code = self.contents['packing_checklist']
         self.assertIn("var allowedCategories = ['all', 'documents', 'electronics', 'clothing', 'medical', 'adventure'];", pack_code)
 
-        # 5. Visa Checker: 42 approved ports (13 airports, 16 land, 13 seaports) & initial URL guard
+        # 5. Visa Checker: 83 approved ports under Res 127 & 389 (17 airports, 27 land/rail, 39 seaports) & initial URL guard
         visa_code = self.contents['visa_checker']
-        self.assertIn('42 Ports Total', visa_code)
-        self.assertIn('13 International Airports', visa_code)
-        self.assertIn('13 International Seaports', visa_code)
+        self.assertIn('83 Ports Total', visa_code)
+        self.assertIn('17 International Airports', visa_code)
+        self.assertIn('27 Land &amp; Rail Border Gates', visa_code)
+        self.assertIn('39 International Seaports', visa_code)
         self.assertIn('function updateVisaStatus(isInitial)', visa_code)
 
         # 6. Airport Navigator: initial URL guard & aligned noscript fares
@@ -1105,7 +1108,7 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertIn('https://www.wikidata.org/wiki/Q10748377', seo_code)  # Bich Dong Pagoda
         self.assertIn('https://www.wikidata.org/wiki/Q703871', seo_code)  # War Remnants Museum
         self.assertIn('https://www.wikidata.org/wiki/Q3232879', seo_code)  # Ben Thanh Market
-        self.assertIn('53+ countries and 42 border checkpoints', seo_code)
+        self.assertIn('54+ countries and 83 border checkpoints', seo_code)
 
         # 7. homepage.css: :root defines --vg-muted, --vg-guide-muted, --vg-guide-forest
         hp_css_path = os.path.join(THEME_DIR, 'assets', 'css', 'homepage.css')
@@ -1186,6 +1189,142 @@ class TestInteractiveShortcodes(unittest.TestCase):
                 [],
                 f"{key} PHP still contains inline executable <script> tag(s): {exec_scripts}",
             )
+
+    def test_2026_multi_source_ground_truth_statutory_contracts(self):
+        """Verify 2025-2026 verified statutory data across Visa Checker (Res 389/NQ-CP 83 ports, 24 unilateral 45-day countries, Belarus/Myanmar/Panama/Kyrgyzstan bilateral rules), Airport Navigator (SGN T3 Apr 19 2025, Bus 109 15k), Itinerary Finder (Lao Cai Bus #01 26k, Heritage Train 207k-234k), Packing Checklist (Decree 288/2025/ND-CP), Season Matrix (Aug 29-Sep 2 5-day National Day + Nov 24 Culture Day), and Cost Calculator Ha Giang arithmetic parity."""
+        import json as _json
+        import shutil
+        import subprocess
+
+        # 1. Execute PHP dataset directly to verify exact Visa Checker counts & bilateral rules
+        php_bin = shutil.which('php')
+        if php_bin:
+            vc_php_path = os.path.join(THEME_INC, 'guide-visa-checker.php').replace('\\', '/')
+            php_code = (
+                "define('ABSPATH', '/'); "
+                "function add_shortcode($t, $c) {} "
+                "function add_filter($t, $c, $p=10, $a=1) {} "
+                "function add_action($t, $c, $p=10, $a=1) {} "
+                f"require '{vc_php_path}'; "
+                "$d = vg_get_visa_checker_dataset(); "
+                "$ex45 = array_keys(array_filter($d['countries'], fn($c) => $c['cat'] === 'exemption_45')); "
+                "echo json_encode(["
+                "'airports' => count($d['checkpoints']['airports']), "
+                "'land' => count($d['checkpoints']['land']), "
+                "'seaports' => count($d['checkpoints']['seaports']), "
+                "'airports_list' => $d['checkpoints']['airports'], "
+                "'seaports_list' => $d['checkpoints']['seaports'], "
+                "'portal_url' => $d['official_links']['portal_url'] ?? '', "
+                "'ex45_count' => count($ex45), "
+                "'BY' => $d['countries']['BY'] ?? null, "
+                "'MM' => $d['countries']['MM'] ?? null, "
+                "'PA' => $d['countries']['PA'] ?? null, "
+                "'KG' => $d['countries']['KG'] ?? null"
+                "]);"
+            )
+            proc = subprocess.run([php_bin, '-r', php_code], capture_output=True, text=True, check=False)
+            self.assertEqual(proc.returncode, 0, f"PHP visa dataset check failed: stdout={proc.stdout} stderr={proc.stderr}")
+            ds = _json.loads(proc.stdout)
+            self.assertEqual(ds['airports'], 17, "Res 127 + Res 389 requires exactly 17 e-Visa airports")
+            self.assertEqual(ds['land'], 27, "Res 127 + Res 389 requires exactly 27 e-Visa land/rail gates")
+            self.assertEqual(ds['seaports'], 39, "Res 127 + Res 389 requires exactly 39 e-Visa seaports")
+            self.assertEqual(ds['airports'] + ds['land'] + ds['seaports'], 83)
+            self.assertEqual(ds['ex45_count'], 24, "Res 44 (12) + Res 229 (12) = 24 unilateral 45-day countries")
+            self.assertEqual(ds['BY']['days'], 30)
+            self.assertEqual(ds['BY']['cat'], 'exemption_30')
+            self.assertEqual(ds['MM']['days'], 30)
+            self.assertEqual(ds['PA']['days'], 90)
+            self.assertEqual(ds['KG']['days'], 30)
+            self.assertEqual(ds['portal_url'], 'https://evisa.gov.vn/')
+            airports_joined = ' '.join(ds['airports_list'])
+            self.assertNotIn('Tuy Hoa', airports_joined)
+            for req_airport in ('Tho Xuan', 'Phu Cat', 'Lien Khuong', 'Vinh', 'Chu Lai', 'Long Thanh', 'Gia Binh'):
+                self.assertIn(req_airport, airports_joined)
+            seaports_joined = ' '.join(ds['seaports_list'])
+            self.assertNotIn('Cam Ranh Seaport', seaports_joined, "Cam Ranh is an airport, not a Res 127/389 approved e-Visa seaport")
+            self.assertIn('Duong Dong Seaport', seaports_joined, "Res 127/NQ-CP Seaport #13 Duong Dong Seaport must be included")
+
+        # 2. Airport Navigator: SGN T3 April 19 2025, Bus 109 15,000 VND, DLI reopened Aug 19 2026, Cat Ba cable car 70,000 VND
+        an_code = self.contents['airport_navigator']
+        self.assertIn('opened April 19, 2025', an_code)
+        self.assertIn('Bus 109: 15,000 VND', an_code)
+        self.assertIn('August 19, 2026', an_code)
+        self.assertIn('70,000 VND one-way', an_code)
+
+        # 3. Itinerary Finder: Lao Cai Bus #01 26,000 VND, Heritage Train 207,000-234,000 VND, Con Dao 60,000 VND
+        if_code = self.contents['itinerary_finder']
+        self.assertIn('Public Bus #01 costs 26,000 VND', if_code)
+        self.assertIn('207,000–234,000 VND', if_code)
+        self.assertIn('60,000 VND combined museum & prison ticket', if_code)
+
+        # 4. Packing Checklist: Decree 288/2025/ND-CP & VPBank 0 VND (TPBank ~3.3%)
+        pc_code = self.contents['packing_checklist']
+        self.assertIn('Decree 288/2025/ND-CP', pc_code)
+        self.assertIn('TPBank now levies ~3.3%', pc_code)
+
+        # 5. Season Matrix: 5-day National Day Aug 29-Sep 2 2026, Nov 24 Vietnam Culture Day (in both calendar & Nov radar), accurate 0 of 5 SSR count
+        sm_code = self.contents['season_matrix']
+        self.assertIn('Aug 29 – Sep 2, 2026', sm_code)
+        self.assertIn('Nov 24, 2026', sm_code)
+        self.assertIn('Resolution 80-NQ/TW', sm_code)
+        self.assertIn('Vietnam Culture Day (Nov 24), Ok Om Bok', sm_code)
+        self.assertIn('0 of 5 items packed (0%)', sm_code)
+
+        # 6. Cost Calculator & Route Budget JS: Ha Giang mode_a arithmetic parity, dynamic SSR, 26000 FX fallback, HCMC Oct 2026 tariffs
+        cc_code = self.contents['cost_calculator']
+        self.assertIn("'total_usd'  => 162", cc_code)
+        self.assertIn("'total_vnd'  => 4212000", cc_code)
+        self.assertIn("'trans_usd'  => 72", cc_code)
+        self.assertNotIn('40,800,000 VND', cc_code)
+        self.assertIn('170,000 VND upward / 150,000 VND downward', cc_code)
+        rb_js = Path(THEME_DIR, 'assets', 'js', 'toolkit-route-budget.js').read_text(encoding='utf-8')
+        self.assertIn('USD_TO_VND: 26000', rb_js)
+        self.assertNotIn('USD_TO_VND: 25500', rb_js)
+
+        # 7. Photo Dispatch & Interactive Map: Cham Islands 90k-100k, Datanla 80k, Fansipan flat 850k, Island Retreat typo fixed
+        pd_code = Path(THEME_DIR, 'inc', 'guide-photo-dispatch.php').read_text(encoding='utf-8')
+        self.assertIn('90,000–100,000 VND (Cù Lao Chàm)', pd_code)
+        self.assertIn('Datanla Waterfall costs 80,000 VND', pd_code)
+        self.assertIn('850,000 VND adult round-trip flat daily', pd_code)
+        self.assertNotIn('950,000 VND Saturdays', pd_code)
+        im_code = Path(THEME_DIR, 'inc', 'guide-interactive-map.php').read_text(encoding='utf-8')
+        self.assertNotIn('Retraite', im_code)
+        self.assertNotIn('both Phú Quốc, Côn Đảo, and Phú Quý', im_code)
+        self.assertIn('Explore Island Retreat Guides', im_code)
+
+        # 8. Cost Calculator SSR arithmetic parity: default line items ($473+$480+$390+$220 = $1,563) match proportion bar (30%/31%/25%/14%)
+        cc_php = self.php_contents['cost_calculator']
+        self.assertIn('id="vg-calc-total-display">$1,563</div>', cc_php)
+        self.assertIn('id="vg-amt-stay">$473</span>', cc_php)
+        self.assertIn('id="vg-pct-stay">(30%)</span>', cc_php)
+        self.assertIn('id="vg-amt-food">$480</span>', cc_php)
+        self.assertIn('id="vg-pct-food">(31%)</span>', cc_php)
+        self.assertIn('id="vg-amt-transit">$390</span>', cc_php)
+        self.assertIn('id="vg-pct-transit">(25%)</span>', cc_php)
+        self.assertIn('id="vg-amt-tours">$220</span>', cc_php)
+        self.assertIn('id="vg-pct-tours">(14%)</span>', cc_php)
+        self.assertIn('id="vg-bar-stay" style="width: 30%;"', cc_php)
+        self.assertIn('id="vg-bar-food" style="width: 31%;"', cc_php)
+        self.assertIn('id="vg-bar-transit" style="width: 25%;"', cc_php)
+        self.assertIn('id="vg-bar-tours" style="width: 14%;"', cc_php)
+
+        # 9. Airport Navigator SGN Bus 109 + Metro arithmetic, HPH Dong Bai speedboat vs combo, PQC noscript parity
+        self.assertIn('~21,000–22,000 VND total', an_code)
+        self.assertIn('Dong Bai Speedboat: 50,000–80,000 VND | Hai Phong–Cat Ba Combo: 140,000–200,000 VND', an_code)
+        self.assertIn('GrabCar/Xanh SM to Duong Dong costs 140,000–190,000 VND', an_code)
+
+        # 10. Timor-Leste ASEAN status in Visa Checker + offline.html 83 gates + MU-plugin 34-province entities
+        self.assertIn("'TL'", self.php_contents['visa_checker'])
+        self.assertIn('evisa_90_timor', self.contents['visa_checker'])
+        offline_html = Path(REPO_ROOT, 'wordpress', 'offline.html').read_text(encoding='utf-8')
+        self.assertIn('83 gates', offline_html)
+        self.assertNotIn('42 gates', offline_html)
+        mu_code = Path(REPO_ROOT, 'wordpress', 'wp-content', 'mu-plugins', 'vietnamguide-core.php').read_text(encoding='utf-8')
+        self.assertIn("'Tuyen Quang (formerly Ha Giang)'", mu_code)
+        self.assertIn("'Vinh Long (formerly Ben Tre)'", mu_code)
+        self.assertNotIn("'Ben Tre Province'", mu_code)
+        self.assertNotIn("'Mai Chau District'", mu_code)
+        self.assertNotIn("'Bac Ha District'", mu_code)
 
 
 if __name__ == '__main__':

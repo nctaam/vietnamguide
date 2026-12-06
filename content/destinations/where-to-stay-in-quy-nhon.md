@@ -7,11 +7,11 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1495
+word_count: 1498
 ---
 # Where to Stay in Quy Nhon (2026): Beach Areas & Resorts
 
-Framed by Ghenh Rang's granite headlands and the sand dunes of Phuong Mai Peninsula, Quy Nhon in Binh Dinh Province remains South-Central Vietnam's best-value coastal city. Live-tank seafood dinners and beachfront hotel rooms here cost 30%–45% less than comparable stays in Nha Trang or Da Nang. Dry beach season runs from March through August. Daytime highs sit at 28°C to 34°C while offshore winds flatten the turquoise coves of Ky Co and Hon Kho into glass.
+Framed by Ghenh Rang's granite headlands and the sand dunes of Phuong Mai Peninsula, Quy Nhon in Gia Lai Province (formerly Binh Dinh) remains South-Central Vietnam's best-value coastal city. Live-tank seafood dinners and beachfront hotel rooms here cost 30%–45% less than comparable stays in Nha Trang or Da Nang. Dry beach season runs from March through August. Daytime highs sit at 28°C to 34°C while offshore winds flatten the turquoise coves of Ky Co and Hon Kho into glass.
 
 Quy Nhon's coastline splits into an urban crescent, southern granite coves, and a dramatic peninsula across Thi Nai Lagoon. Book along the 5 km **Xuan Dieu and An Duong Vuong City Beach Crescent** for walkable seafood boulevards, fishcake noodle shops, and four-star or five-star ocean-view hotels at 750,000–2,400,000 VND ($30–$96 USD) per night. Head 12–15 km south along coastal road **QL1D** for the car-free fishing alleys of **Bai Xep** (500,000–2,800,000 VND) or the private bay luxury of **Bai Dai** (3,200,000–22,000,000 VND). Cross the 2.47 km **Thi Nai Bridge** to **Nhon Ly**, **Nhon Hai**, or **Cat Tien** for morning speedboats to Ky Co and Hon Kho Island.
 

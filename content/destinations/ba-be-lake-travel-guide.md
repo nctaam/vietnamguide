@@ -7,11 +7,11 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2166
+word_count: 2169
 ---
 # Ba Be Lake Travel Guide (2026): Boat Tours & Homestays
 
-Cradled within the jagged limestone karst towers of Bac Kan province roughly 220 kilometers north of Hanoi (4.5 hours to 5.0 hours by road), **Ba Be Lake** (*Hồ Ba Bể*) is Vietnam's largest natural freshwater mountain lake. Designated as Vietnam's third internationally significant wetland under the UNESCO Ramsar Convention in 2011, this tectonic basin spans 500 hectares (8.0 kilometers in length and 400 meters to 800 meters in width) at an elevation of 145 meters to 150 meters above sea level, encircled by primary evergreen rainforests and limestone peaks rising to 1,554 meters.
+Cradled within the jagged limestone karst towers of Thai Nguyen Province (formerly Bac Kan) roughly 220 kilometers north of Hanoi (4.5 hours to 5.0 hours by road), **Ba Be Lake** (*Hồ Ba Bể*) is Vietnam's largest natural freshwater mountain lake. Designated as Vietnam's third internationally significant wetland under the UNESCO Ramsar Convention in 2011, this tectonic basin spans 500 hectares (8.0 kilometers in length and 400 meters to 800 meters in width) at an elevation of 145 meters to 150 meters above sea level, encircled by primary evergreen rainforests and limestone peaks rising to 1,554 meters.
 
 Unlike the dense rowboat corridors of Ninh Binh or the steel cruise ship lanes of Ha Long Bay, **Ba Be National Park** (10,048 hectares total protected area) maintains a quiet, pastoral rhythm. Motorized wooden longboats navigate 300 meters subterranean river tunnels, Tay ethnic minority families host travelers in ironwood stilt houses overlooking emerald rice paddies (200,000 VND to 550,000 VND or $8.00 to $22.00 USD per night), and forest trails lead 6.0 km to 15.0 km toward waterfalls and bat-filled karst caverns.
 

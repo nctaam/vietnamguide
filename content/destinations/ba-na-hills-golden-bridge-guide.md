@@ -6,14 +6,14 @@ description: "Complete Ba Na Hills Golden Bridge guide: compare cable car ticket
 travel_cluster: "central_heritage"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 10
-word_count: 2096
+reading_time_minutes: 11
+word_count: 2154
 ---
 # Ba Na Hills Golden Bridge Guide: Cable Cars, Crowd Strategy, and Map
 
 Perched at an elevation of 1,487 meters atop Chua Mountain in the Truong Son range, Sun World Ba Na Hills sits 28 kilometers southwest of central Da Nang along the QL14B and DT602 mountain corridor. French colonial surveyors first mapped this high-altitude ridge in 1901 and constructed a sanatorium in 1919 to escape coastal heat exceeding 36°C during summer months. Over the past two decades, the 1,487-meter crest was engineered into a multi-level alpine resort linked by five aerial ropeways spanning up to 5,801 meters in length.
 
-Global recognition arrived in June 2018 with the opening of the **Golden Bridge** (*Cầu Vàng*), a 150-meter pedestrian walkway supported by two colossal fiberglass hands at 1,414 meters above sea level. Navigating this complex requires precise timing around cable car schedules running from 07:00 to 22:00, dense afternoon fog banks that cut visibility below 15 meters, and ticket tiers ranging from 900,000 VND ($36.00 USD) to 1,250,000 VND ($50.00 USD). This field guide breaks down every station transfer, 2026 tariff bracket, highway transport fare, and crowd-avoidance window.
+Global recognition arrived in June 2018 with the opening of the **Golden Bridge** (*Cầu Vàng*), a 150-meter pedestrian walkway supported by two colossal fiberglass hands at 1,414 meters above sea level. Navigating this complex requires precise timing around cable car schedules running from 07:00 to 22:00, dense afternoon fog banks that cut visibility below 15 meters, and 2026 ticket tiers ranging from 1,000,000 VND ($38.50 USD, valid for 3 consecutive days) to 1,300,000 VND ($50.00 USD with lunch buffet). This field guide breaks down every station transfer, 2026 tariff bracket, highway transport fare, and crowd-avoidance window.
 
 ```
 BA NA HILLS ELEVATION PROFILE & MOUNTAIN AXIS
@@ -59,11 +59,11 @@ Suspended along the mid-mountain contour at 1,414 meters above sea level, the Go
 | :--- | :--- | :--- |
 | **Total Bridge Length** | 150 meters (492 feet) | 8 structural bays; longest span measures 21.2 meters |
 | **Deck Width & Altitude** | 5 meters wide at 1,414m elevation | 3m pedestrian timber walkway plus dual floral borders |
-| **Adult Out-of-Province Fare** | 900,000 VND ($36.00 USD) | Includes 2-way cable car, Golden Bridge, Fantasy Park |
-| **Child Out-of-Province Fare** | 750,000 VND ($30.00 USD) | Applies to heights 1.0m to 1.4m; under 1.0m enters free |
-| **Adult Ticket + Buffet Combo** | 1,250,000 VND ($50.00 USD) | Bundles cable car admission with 350,000 VND ($14.00 USD) lunch |
-| **Child Ticket + Buffet Combo** | 950,000 VND ($38.00 USD) | Covers 1.0m–1.4m child entry plus Four Seasons buffet |
-| **Evening Ba Na By Night Combo** | 850,000 VND ($34.00 USD) | Entry after 15:00 with cable car, beer, and dinner buffet |
+| **Adult Out-of-Province Fare (3-Day Pass)** | 1,000,000 VND ($38.50 USD) | Includes unlimited cable car rides & park entry across 3 consecutive days (72h), Golden Bridge, Fantasy Park |
+| **Child / Senior Out-of-Province Fare** | 800,000 VND ($30.80 USD) | Applies to heights 1.0m to 1.4m & seniors 70+; under 1.0m enters free (also valid 3 consecutive days) |
+| **Adult Ticket + Buffet Combo** | 1,300,000 VND ($50.00 USD) | Bundles 3-day cable car admission with 350,000–380,000 VND international lunch buffet |
+| **Child Ticket + Buffet Combo** | 1,000,000 VND ($38.50 USD) | Covers 1.0m–1.4m child entry plus Four Seasons / Beer Plaza lunch buffet |
+| **Da Nang Local Resident Adult** | 640,000 VND ($24.60 USD) | Discounted local pass upon presenting valid Da Nang City permanent ID / CCCD |
 
 ### Architectural Vision & Construction
 
@@ -108,7 +108,7 @@ Above the Golden Bridge terrace, the resort splits into two main upper zones: th
 
 ### Le Jardin D'Amour, Debay Wine Cellar & Linh Ung Pagoda (Mid-Level)
 
-Walking 300 meters east from the Golden Bridge brings you into **Le Jardin D'Amour**, nine themed botanical gardens covering 21,000 square meters along the ridge. A short 4-minute ride on the **Garaventa Funicular Railway** (included free with your 900,000 VND / $36.00 USD entry ticket) connects D'Amour Station up to the historic **Debay Wine Cellar** (*Hầm Rượu Debay*).
+Walking 300 meters east from the Golden Bridge brings you into **Le Jardin D'Amour**, nine themed botanical gardens covering 21,000 square meters along the ridge. A short 4-minute ride on the **Garaventa Funicular Railway** (included free with your 1,000,000 VND / $38.50 USD entry ticket) connects D'Amour Station up to the historic **Debay Wine Cellar** (*Hầm Rượu Debay*).
 
 Excavated 100 meters deep into solid mountain granite by French colonial engineers in 1923, the 2.5-meter-wide cellar maintains a passive microclimate of 16°C to 20°C and 80% humidity year-round. Entry to the Debay tunnel is tiered in three 2026 packages:
 - **Silver Package**: 100,000 VND ($4.00 USD), including tunnel entry and 1 glass of mulled red wine or non-alcoholic grape mocktail at Bar Debay.
@@ -121,7 +121,7 @@ Five minutes south along a stone ridge path stands **Linh Ung Ba Na Pagoda** (co
 
 Board the 5-minute **Bordeaux to Louvre** cable car (672 meters) to reach the 1,487-meter summit plateau. The **French Village** (*Làng Pháp*) spans 45,300 square meters of cobblestone avenues, timber-framed cafés, and a full-scale stone replica of Paris's Saint-Denis Cathedral. Beneath the plaza lies **Fantasy Park**, a 21,000-square-meter indoor three-level amusement hall featuring a 29-meter free-fall drop tower, bumper cars, 4D/5D cinemas, and over 90 free arcade machines.
 
-Note the mandatory add-on charges inside the summit zone that are excluded from the base 900,000 VND ($36.00 USD) ticket:
+Note the mandatory add-on charges inside the summit zone that are excluded from the base 1,000,000 VND ($38.50 USD) 3-day pass:
 - **Alpine Coaster (Luge Track 1 & 2)**: 70,000 VND ($2.80 USD) per ride for adults (children under 1.4m accompanying an adult ride free). The double-rail Wiegand toboggan drops through 1,200 meters of spiraling forest helixes at speeds up to 40 km/h.
 - **Wax Museum (*Bảo Tàng Tượng Sáp*)**: 100,000 VND ($4.00 USD) per adult for 49 life-size wax figures inside Fantasy Park Level 2.
 - **Summit Dining & Beer Plaza**: Individual à la carte dishes at Brasserie or Kavkaz Vista cost 150,000 VND ($6.00 USD) to 380,000 VND ($15.20 USD), while the standalone walk-in international buffet at **Beer Plaza** or **Arapang Restaurant** (open 10:30 to 15:00) costs 350,000 VND ($14.00 USD) per adult and 210,000 VND ($8.40 USD) per child.
@@ -151,12 +151,12 @@ This field-tested 11-hour schedule sequences cable car lines to keep you ahead o
 | Time Window | Elevation & Station | Action Plan & Cost Reference |
 | :--- | :--- | :--- |
 | **06:15–06:55** | 0m to 150m (Da Nang to Base) | Depart Da Nang via private car (650,000 VND / $26.00 USD round-trip) along DT602; arrive at Hoi An Station gate. |
-| **07:00–07:25** | 150m to 1,414m (Line 1) | Scan 900,000 VND ($36.00 USD) QR ticket at turnstile opening; ride 5,261m Hoi An–Marseille cable car (17 minutes). |
+| **07:00–07:25** | 150m to 1,414m (Line 1) | Scan 1,000,000 VND ($38.50 USD) QR ticket at turnstile opening (valid 3 consecutive days); ride 5,261m Hoi An–Marseille cable car (17 minutes). |
 | **07:25–08:30** | 1,414m (Golden Bridge) | Photograph the 150m Golden Bridge deck in clear morning light with fewer than 50 visitors present. |
 | **08:30–10:00** | 1,380m–1,400m (Mid-Terrace) | Walk Le Jardin D'Amour, tour the 100m 1923 Debay Wine Cellar (100,000 VND / $4.00 USD Silver ticket), and visit the 27m Linh Ung Buddha. |
 | **10:05–10:15** | 1,414m to 1,487m (Line 2) | Ride the 672m Bordeaux–Louvre shuttle gondola (5 minutes) up to the summit while tour groups crowd the lower bridge. |
 | **10:15–12:00** | 1,487m (Summit Zone) | Ride the Alpine Coaster (70,000 VND / $2.80 USD) before queues pass 30 minutes, then explore Lunar Castle and Eclipse Square. |
-| **12:00–13:30** | 1,487m (Beer Plaza) | Enjoy the 90-dish lunch buffet at Beer Plaza or Arapang (350,000 VND / $14.00 USD standalone or included in 1,250,000 VND / $50.00 USD combo). |
+| **12:00–13:30** | 1,487m (Beer Plaza) | Enjoy the 90-dish lunch buffet at Beer Plaza or Arapang (350,000–380,000 VND / $13.50–$14.60 USD standalone or included in 1,300,000 VND / $50.00 USD combo). |
 | **13:30–16:15** | 1,487m (Fantasy Park) | Spend the misty afternoon hours inside the 3-story subterranean Fantasy Park (29m drop tower, 4D/5D cinemas, St. Denis Church). |
 | **16:30–17:30** | 1,487m to 118m (Line 3) | Descend via the 5,801m Toc Tien–L'Indochine express cable car (20 minutes) and return 28 km to Da Nang by 18:15. |
 
@@ -167,7 +167,7 @@ Pair this section with [Da Nang Travel Guide](/destinations/da-nang-travel-guide
 ## Frequently Asked Questions
 
 ### What are the exact 2026 ticket prices for Ba Na Hills and the Golden Bridge?
-For international travelers and out-of-province visitors in 2026, standard cable car admission is **900,000 VND ($36.00 USD)** for adults over 1.4 meters tall and **750,000 VND ($30.00 USD)** for children between 1.0 meter and 1.4 meters (children under 1.0 meter enter free). The all-in **Cable Car + Lunch Buffet Combo** costs **1,250,000 VND ($50.00 USD)** for adults and **950,000 VND ($38.00 USD)** for children. Residents holding permanent ID from Da Nang or Quang Nam pay a discounted local rate of 600,000 VND ($24.00 USD) for adults and 500,000 VND ($20.00 USD) for children.
+For international travelers and out-of-province visitors in 2026, standard cable car admission is **1,000,000 VND ($38.50 USD)** for adults over 1.4 meters tall and **800,000 VND ($30.80 USD)** for children between 1.0 meter and 1.4 meters as well as seniors aged 70+ (children under 1.0 meter enter free). Crucially, under Sun World's 2026 ticket policy, every standard admission ticket is automatically valid for **3 consecutive days (72 hours)** with unlimited cable car rides and park re-entries (register Face ID at the turnstile if returning on Day 2 or 3). The all-in **Cable Car + Lunch Buffet Combo** costs **1,300,000 VND ($50.00 USD)** for adults and **1,000,000 VND ($38.50 USD)** for children. Permanent residents holding Da Nang City ID/CCCD (including merged former Quang Nam residents) pay a discounted local rate starting around **640,000 VND ($24.60 USD)** for adults.
 
 ### Is the Alpine Coaster still free inside the standard Ba Na Hills ticket?
 No. Since recent tariff restructuring, the Wiegand Alpine Coaster at the summit charges a separate ticket fee of **70,000 VND ($2.80 USD)** per ride for visitors over 1.4 meters tall, while children between 1.0 meter and 1.4 meters riding in the front seat with an adult enter free. The Wax Museum charges **100,000 VND ($4.00 USD)**, and the 1923 Debay Wine Cellar charges **100,000 VND to 300,000 VND ($4.00 to $12.00 USD)** depending on your beverage selection.

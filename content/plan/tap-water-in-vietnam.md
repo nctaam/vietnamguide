@@ -7,13 +7,13 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1521
+word_count: 1528
 ---
 # Tap Water in Vietnam: Drinking, Ice, Brushing Teeth (2026)
 
 Every traveler landing in Hanoi or Ho Chi Minh City asks the same question within 30 minutes of checking into their hotel: can you drink the water from the bathroom faucet? **No. Never drink unboiled tap water anywhere in Vietnam.** Local residents do not drink straight from the tap either. Even in luxury 5-star hotels charging `4,500,000 VND` ($180.00 USD) per night 500 meters from the Saigon River, Vietnamese households and hospitality staff rely exclusively on sealed bottled water, commercial reverse-osmosis dispensers (`Bình nước 20L`), or electric kettles brought to a full rolling boil.
 
-Avoiding stomach illness in Vietnam does not require paranoia or skipping street iced coffee (`Cà phê sữa đá`, `20,000–35,000 VND` / `$0.80–$1.40 USD`). Once you understand how municipal water travels through underground pipes into rooftop storage tanks, and how to spot factory-made tube ice in 2 seconds, you can eat, drink, and stay hydrated across all 63 provinces without losing a single day of your itinerary.
+Avoiding stomach illness in Vietnam does not require paranoia or skipping street iced coffee (`Cà phê sữa đá`, `20,000–35,000 VND` / `$0.80–$1.40 USD`). Once you understand how municipal water travels through underground pipes into rooftop storage tanks, and how to spot factory-made tube ice in 2 seconds, you can eat, drink, and stay hydrated across all 34 provinces and centrally governed cities without losing a single day of your itinerary.
 
 ## 1. Why Tap Water in Vietnam Is Non-Potable Without Boiling
 
@@ -65,7 +65,7 @@ Walk 150 meters down any city street to a **Circle K**, **WinMart+**, **GS25**, 
 1. **LaVie (`Nestlé Waters`):** Vietnam's most recognizable natural mineral water (`Nước khoáng thiên nhiên`), Bottled at sources in Long An and Hung Yen with a signature **light blue cap** (or red/purple label for `LaVie Prestige`). Because it contains light natural minerals (`~150–300 mg/L` TDS), it is ideal for daily hydration during sweaty walking tours.
 2. **Aquafina (`PepsiCo Vietnam`):** Pure reverse-osmosis demineralized water (`Nước tinh khiết`) with a crisp, neutral taste and zero mineral aftertaste—best for filling hotel kettles or mixing infant formula.
 3. **Dasani (`Coca-Cola Vietnam`) & TH True Water:** Widely distributed purified water brands sold across supermarkets, airports, and train stations.
-4. **Vĩnh Hảo (`Vinh Hao`) & Đá Nhạt:** Historic Vietnamese mineral water sourced from Binh Thuan province since 1928; look for **Vĩnh Hảo Có Ga** (`10,000–14,000 VND` / `$0.40–$0.56 USD`) if you enjoy natural sparkling mineral water.
+4. **Vĩnh Hảo (`Vinh Hao`) & Đá Nhạt:** Historic Vietnamese mineral water sourced from Lam Dong Province (formerly Binh Thuan) since 1928; look for **Vĩnh Hảo Có Ga** (`10,000–14,000 VND` / `$0.40–$0.56 USD`) if you enjoy natural sparkling mineral water.
 5. **Ion Life (`Hoàng Minh`):** Popular Japanese-technology alkaline ionized water (`pH 8.5–9.5`), widely stocked in convenience stores for `7,000–10,000 VND` ($0.28–$0.40 USD).
 
 ### 2026 Retail Bottled Water Price Benchmarks

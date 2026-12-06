@@ -7,11 +7,11 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1585
+word_count: 1598
 ---
 # Nha Trang to Quy Nhon Transport: Coastal Railway, Bus & Private Car
 
-The 215-kilometer journey along Vietnam's South-Central coast between Nha Trang and Quy Nhon traces one of the country's most scenic coastal corridors. Linking Khanh Hoa province with Binh Dinh province via coastal Phu Yen, this route navigates past granite headlands, blue lagoons, and coastal fishing coves framed by the foothills of the Truong Son mountain range.
+The 215-kilometer journey along Vietnam's South-Central coast between Nha Trang and Quy Nhon traces one of the country's most scenic coastal corridors. Linking Khanh Hoa province with Gia Lai Province (formerly Binh Dinh) via coastal Phu Yen, this route navigates past granite headlands, blue lagoons, and coastal fishing coves framed by the foothills of the Truong Son mountain range.
 
 Travelers can choose between the North-South Reunification Express train—which hugs the sea cliffs and cuts through Deo Ca Pass—and high-frequency VIP limousine buses that cruise along Highway 1A and National Highway 1D. Evaluating these options depends on whether you prefer panoramic daytime train views or direct downtown-to-downtown bus transfers without changing vehicles at the Dieu Tri junction.
 
@@ -22,9 +22,9 @@ NHA TRANG TO QUY NHON TRANSIT CORRIDOR
    |
    +-- 85 km: Van Gia & Dai Lanh Beach (Northern Khanh Hoa)
    |
-   +-- 110 km: Deo Ca Mountain Pass / Road Tunnel (Khanh Hoa - Phu Yen Border)
+   +-- 110 km: Deo Ca Mountain Pass / Road Tunnel (Khanh Hoa - Dak Lak / former Phu Yen Border)
    |
-   +-- 135 km: Tuy Hoa City (Phu Yen Provincial Capital, Da Rang River Bridge)
+   +-- 135 km: Tuy Hoa City (Coastal Hub of Dak Lak / former Phu Yen, Da Rang River Bridge)
    |
    +-- 185 km: Song Cau Coconut Coast & Xuan Dai Bay
    |
@@ -203,8 +203,8 @@ Because heavy logistics traffic has shifted almost entirely to the tunnel, the o
 A self-drive motorbike journey allows riders to explore regional landmarks:
 
 - **Dai Lanh Cape & Mui Dien Lighthouse (*Hải Đăng Mũi Điện*)**: Diverging east from the base of Deo Ca Pass onto coastal road DT657 leads to Bai Mon beach and Mui Dien. Erected by French colonial engineers in 1890, the 26-meter granite lighthouse perches 110 meters above the sea. Hiking the stone pathway to the summit rewards travelers with views of the easternmost headland of mainland Vietnam (admission: 20,000 VND; scooter parking: 10,000 VND).
-- **Tuy Hoa City & Da Rang River**: Crossing the two-kilometer Da Rang bridge brings riders into Tuy Hoa, the capital of Phu Yen province. Stop at **Quán Bà Tám** (289 Le Duan street) for a bowl of *mắt cá ngừ đại dương* (ocean tuna eyes braised in Chinese medicinal herbs, 45,000 to 60,000 VND).
-- **Gành Đá Đĩa (The Cliff of Stone Plates)**: Located 35 kilometers north of Tuy Hoa in An Ninh Dong commune, this UNESCO-recognized geological wonder consists of over 35,000 basalt columns formed by ancient volcanic lava flows cooling rapidly against ocean water. The polygonal dark stone pillars interlock like a giant honeycomb projecting into the sea (admission: 40,000 VND).
+- **Tuy Hoa City & Da Rang River**: Crossing the two-kilometer Da Rang bridge brings riders into Tuy Hoa, the coastal hub of expanded Dak Lak Province (formerly the capital of Phu Yen). Stop at **Quán Bà Tám** (289 Le Duan street) for a bowl of *mắt cá ngừ đại dương* (ocean tuna eyes braised in Chinese medicinal herbs, 45,000 to 60,000 VND).
+- **Gành Đá Đĩa (The Cliff of Stone Plates)**: Located 35 kilometers north of Tuy Hoa in An Ninh Dong commune, this National Special Heritage geological wonder consists of over 35,000 basalt columns formed by ancient volcanic lava flows cooling rapidly against ocean water. The polygonal dark stone pillars interlock like a giant honeycomb projecting into the sea (admission: 40,000 VND).
 - **Highway 1D Coastal Approach**: Approaching Quy Nhon, the road tracks the edge of sea cliffs past quiet coves like Bai Xep, where boutique homestays and seafood restaurants sit steps from the surf.
 
 ---

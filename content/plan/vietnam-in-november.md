@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1635
+word_count: 1682
 ---
 November divides Vietnam into three contrasting climate zones across its 1,650 km coastline. Northern provinces enjoy dry autumn air and clear mountain views. Southern provinces exit the monsoon and enter sunny dry-season conditions. Caught between them, Central Vietnam endures its wettest month, marked by heavy downpours and flooding in Hue and Hoi An.
 
@@ -17,7 +17,7 @@ Designing a November itinerary requires treating the country as two prime zones 
 
 The northeast winter monsoon (*gio mua dong bac*) governs Vietnam's weather throughout November. Cool continental air pushes southward into the Red River Delta. In Hanoi, daytime temperatures settle between 19°C and 26°C, while monthly precipitation drops to 45 mm across 5 rain days. Relative humidity falls to 65%. Higher elevations in Sapa and Ha Giang record highs of 14°C to 20°C, whereas night skies pull temperatures down to 7°C to 11°C above 1,500 meters.
 
-As northeast winds sweep over the Gulf of Tonkin, they collide against the Truong Son range in Central Vietnam. Orographic lift triggers heavy rain across Thua Thien Hue, Da Nang, and Quang Nam. Hue and Hoi An record 620 mm to 850 mm of rainfall in November. Single depressions dump 250 mm to 400 mm within 36 hours, pushing the Perfume River and Thu Bon River past Warning Level 3.
+As northeast winds sweep over the Gulf of Tonkin, they collide against the Truong Son range in Central Vietnam. Orographic lift triggers heavy rain across Hue City (formerly Thua Thien Hue), Da Nang, and Quang Nam. Hue and Hoi An record 620 mm to 850 mm of rainfall in November. Single depressions dump 250 mm to 400 mm within 36 hours, pushing the Perfume River and Thu Bon River past Warning Level 3.
 
 Further south, the Truong Son mountains block moist northeasterly winds. Southern Vietnam transitions into its dry season. Ho Chi Minh City records 24°C to 31°C temperatures with rainfall declining to 115 mm, mostly brief 25-minute showers in early November. Along the Gulf of Thailand, Phu Quoc sees western swells drop below 0.5 meters, sea temperatures hold at 28°C, and sunshine averages 8 hours daily.
 
@@ -36,7 +36,7 @@ Hanoi enters its late-autumn season. Deciduous dracontomelon (*cay sau*) trees s
 
 Along the northern border, Ha Giang hosts the Buckwheat Flower Festival (*Le hoi Hoa Tam Giac Mach*) throughout November. Valleys across Quan Ba, Dong Van, and Meo Vac turn pink. Nightly VIP buses depart Hanoi's My Dinh Station at 21:00, covering 300 km to Ha Giang City in 6.5 hours for 350,000 VND. Riding the 350 km Ha Giang Loop over the 1,500-meter Ma Pi Leng Pass takes 3 to 4 days. Motorbike rentals cost 200,000 VND per day, whereas hiring an Easy Rider guide costs 1,350,000 VND ($54.00) daily. Down in Tu San Canyon, 45-minute Nho Que River boat rides cost 120,000 VND.
 
-Sapa enters peak cloud-hunting (*san may*) season. Cold night air traps dense cloud inversions inside Muong Hoa Valley at 1,200 meters, while peaks stay sunlit. Taking the 6.2 km Fansipan cable car (850,000 VND round-trip, 20 minutes) carries visitors to the 3,143-meter summit. Overnight Chapa Express sleeper trains (SP3) depart Ga Ha Noi at 22:00, reaching Lao Cai 296 km away in 8 hours for 780,000 VND, followed by a 35 km, 50-minute minibus ride to Sapa for 55,000 VND.
+Sapa enters peak cloud-hunting (*san may*) season. Cold night air traps dense cloud inversions inside Muong Hoa Valley at 1,200 meters, while peaks stay sunlit. Taking the 6.2 km Fansipan cable car (850,000 VND round-trip, 20 minutes) carries visitors to the 3,143-meter summit. Overnight Chapa Express sleeper trains (SP3) depart Ga Ha Noi at 22:00, reaching Lao Cai 296 km away in 8 hours for 780,000 VND, followed by a 35 km, 55-minute climb to Sapa via Public Bus #01 (26,000–28,000 VND) or a shared minivan (90,000–200,000 VND). Note also that November 24 is Vietnam Culture Day (a statutory public holiday under Resolution 80-NQ/TW), which increases domestic weekend demand in Hanoi and northern highland towns.
 
 Halong Bay and Lan Ha Bay benefit from stable weather. Daytime temperatures hover around 21°C to 24°C. Water is brisk for swimming, but ideal for kayaking through Dark and Bright Cave. Limousine vans cover the 155 km CT04 expressway from Hanoi to Tuan Chau Marina in 2.5 hours for 450,000 VND. Standard 2-day, 1-night vessels charge 3,600,000 VND ($144.00) per passenger, including the 550,000 VND overnight permit.
 
@@ -54,11 +54,11 @@ For dry highland weather, pivot inland to Da Lat at 1,500 meters elevation. Da L
 
 Dry skies make southern provinces reliable throughout November.
 
-Ho Chi Minh City enjoys sunny mornings as humidity drops to 72%. Walking routes linking Ben Thanh Market and the War Remnants Museum (entry 40,000 VND) stay dry. Evening scooter food tours cover 15 km across Districts 1, 3, and 4 in 4 hours for 950,000 VND ($38.00). Hydrofoils to Vung Tau cover 85 km in 2 hours for 320,000 VND.
+Ho Chi Minh City enjoys sunny mornings as humidity drops to 72%. Walking routes linking Ben Thanh Market and the War Remnants Museum (entry 60,000 VND, effective Oct 1, 2026) stay dry. Evening scooter food tours cover 15 km across Districts 1, 3, and 4 in 4 hours for 950,000 VND ($38.00). Hydrofoils to Vung Tau cover 85 km in 2 hours for 320,000 VND.
 
 In the Mekong Delta, floodwaters (*mua nuoc noi*) recede in November. Canals stay full, and orchards yield pomelo harvests. Futa coaches run 170 km to Can Tho in 3.5 hours for 220,000 VND. Hiring a sampan at Ninh Kieu Wharf at 05:30 costs 350,000 VND ($14.00) for a 3-hour, 16 km circuit through Cai Rang Floating Market. Ben Tre day trips (85 km south, 2 hours by road) feature 90-minute rowboat rides for 180,000 VND.
 
-Phu Quoc enters prime beach season. Western shores along Long Beach offer calm water, 29°C air, and 12-meter visibility around An Thoi. Flights from Ho Chi Minh City (SGN) to Phu Quoc (PQC) take 60 minutes for 1,250,000 VND ($50.00). Ferries from Ha Tien (45 km, 1.5 hours, 250,000 VND) and Rach Gia (120 km, 2.5 hours, 340,000 VND) run daily. Riding the 7.9 km Hon Thom cable car costs 650,000 VND round-trip (25 minutes).
+Phu Quoc enters prime beach season. Western shores along Long Beach offer calm water, 29°C air, and 12-meter visibility around An Thoi. Flights from Ho Chi Minh City (SGN) to Phu Quoc (PQC) take 60 minutes for 1,250,000 VND ($50.00). Ferries from Ha Tien (45 km, 75 minutes, 230,000 VND) and Rach Gia (120 km, 2.5 hours, 340,000 VND) run daily. Riding the 7.9 km Hon Thom cable car costs 850,000 VND round-trip (25 minutes).
 
 ## November Regional Weather and Operational Matrix
 
@@ -90,7 +90,7 @@ Ho Chi Minh City (2d) ──(170 km / 3.5h)──> Can Tho (2d)            │ (
                                               └──(1h Flight)──> Phu Quoc Island (3d)
 ```
 
-1. **Days 1–7 (Northern Circuit):** Base in Hanoi for 2 days, run a 3-day Ha Giang Loop or Sapa trek, and finish with a 2-day Lan Ha Bay cruise or Ninh Binh trip (95 km south, 1.5 hours via SE7 train for 140,000 VND; Trang An boat permit 250,000 VND).
+1. **Days 1–7 (Northern Circuit):** Base in Hanoi for 2 days, run a 3-day Ha Giang Loop or Sapa trek, and finish with a 2-day Lan Ha Bay cruise or Ninh Binh trip (95 km south, 1.5 hours via SE7 train for 140,000 VND; Trang An boat permit 300,000 VND).
 2. **Day 8 (Aviation Bridge):** Fly from Noi Bai (HAN) to Ho Chi Minh City (SGN) in 2 hours 10 minutes (1,450,000 VND / $58.00) or to Da Lat (DLI), bypassing flooded central tracks.
 3. **Days 9–14 (Southern Circuit):** Spend 2 days in Ho Chi Minh City, ride 170 km to Can Tho for Cai Rang market, and take a 55-minute flight to Phu Quoc for 3 beach days.
 

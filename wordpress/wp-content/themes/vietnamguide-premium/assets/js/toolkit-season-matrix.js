@@ -92,7 +92,7 @@ var rawDataEl = document.getElementById('vg-season-matrix-raw-data');
             // Aria live announcement
             var ariaStatus = document.getElementById('vg-season-aria-status');
             if (ariaStatus && !isInitial) {
-                ariaStatus.textContent = 'Viewing Vietnam weather intelligence for ' + m.name + ' (' + m.season_label + '). North: ' + m.north.status + ', Central: ' + m.central.status + ', South: ' + m.south.status + '. ' + m.verdict;
+                ariaStatus.textContent = 'Viewing Vietnam seasonal weather for ' + m.name + ' (' + m.season_label + '). North: ' + m.north.status + ', Central: ' + m.central.status + ', South: ' + m.south.status + '. ' + m.verdict;
             }
 
             // Verdict

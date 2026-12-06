@@ -6,14 +6,14 @@ description: "Where to stay in An Giang: Chau Doc riverfront hotels vs Sam Mount
 travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1475
+reading_time_minutes: 8
+word_count: 1518
 ---
 # Where to Stay in An Giang: Chau Doc to Long Xuyen Guide
 
-An Giang province occupies a strategically vital quadrant of the western Mekong Delta, bordering Cambodia along the Bassac River (*Sông Hậu*) corridor. Unlike the flat, monocultural fruit orchards characterizing Tien Giang or Ben Tre, An Giang combines vast alluvial floodplains, dense cajuput swamp forests, dramatic granite karst hills (*Thất Sơn* or the Seven Mountains), and an intricate demographic weave of Kinh, Khmer, Cham, and ethnic Chinese communities.
+An Giang province occupies a strategically vital quadrant of the western Mekong Delta, bordering Cambodia along the Bassac River (*Sông Hậu*) corridor. Unlike the flat, monocultural fruit orchards characterizing Dong Thap (formerly Tien Giang) or Vinh Long (formerly Ben Tre), An Giang combines vast alluvial floodplains, dense cajuput swamp forests, dramatic granite karst hills (*Thất Sơn* or the Seven Mountains), and an intricate demographic weave of Kinh, Khmer, Cham, and ethnic Chinese communities.
 
-Choosing where to base yourself across An Giang requires selecting among four distinct operational zones separated by 30 to 65 kilometers of delta highway. Travelers crossing borders into Cambodia or seeking riverboat cruises base themselves along the historic riverfront of **Châu Đốc**. Spiritual travelers and cultural photographers head 6 kilometers southwest to the granite slopes of **Núi Sam** (Sam Mountain), home to the monumental Ba Chua Xu pilgrimage shrine. Business travelers and market researchers prioritize **Long Xuyên**, the provincial capital located 60 kilometers southeast along National Route 91 (QL91), positioning themselves close to the floating market. Meanwhile, adventurous motorcyclists and eco-tourists venture into the southwestern border districts of **Tri Tôn** and **Tịnh Biên**, where Khmer pagoda complexes rise above emerald palmyra sugar palm fields (*cây thốt nốt*) and stilt houses border the flooded cajuput wetlands of Tra Su.
+Choosing where to base yourself across An Giang requires selecting among four distinct operational zones separated by 30 to 65 kilometers of delta highway. Travelers crossing borders into Cambodia or seeking riverboat cruises base themselves along the historic riverfront of **Châu Đốc**. Spiritual travelers and cultural photographers head 6 kilometers southwest to the granite slopes of **Núi Sam** (Sam Mountain), home to the monumental Ba Chua Xu pilgrimage shrine. Business travelers and market researchers prioritize **Long Xuyên**, An Giang's former provincial capital and eastern commercial hub located 60 kilometers southeast along National Route 91 (QL91) (expanded An Giang's administrative center moved to coastal Rach Gia in July 2025), positioning themselves close to the floating market. Meanwhile, adventurous motorcyclists and eco-tourists venture into the southwestern border districts of **Tri Tôn** and **Tịnh Biên**, where Khmer pagoda complexes rise above emerald palmyra sugar palm fields (*cây thốt nốt*) and stilt houses border the flooded cajuput wetlands of Tra Su.
 
 ```
 AN GIANG PROVINCIAL ACCOMMODATION & TRANSIT GEOGRAPHY
@@ -38,7 +38,7 @@ AN GIANG PROVINCIAL ACCOMMODATION & TRANSIT GEOGRAPHY
        |                                   * Khmer Village Homestays (150k-320k VND)
        |
        v  55 km southeast via QL91
-[Zone 3: Long Xuyên Provincial Capital]
+[Zone 3: Long Xuyên Commercial Hub (Former Capital)]
        |-- Tran Hung Dao Commercial Artery
        |-- Central Business Hotels (350,000 - 950,000 VND)
        +-- Long Xuyen Floating Market Terminal (5 km south on Hau River)
@@ -124,9 +124,9 @@ Accommodations split sharply by elevation:
 
 ---
 
-## Zone 3: Long Xuyên (Provincial Commercial Capital)
+## Zone 3: Long Xuyên (Eastern Commercial Hub & Former Capital)
 
-Located 60 kilometers southeast of Chau Doc along National Route 91, Long Xuyên is the administrative and commercial capital of An Giang province. With a population exceeding 300,000, it feels distinctly more metropolitan than Chau Doc.
+Located 60 kilometers southeast of Chau Doc along National Route 91, Long Xuyên is the former provincial capital and main eastern commercial hub of An Giang Province (with the expanded province's administrative center seated in coastal Rach Gia since July 2025). With a population exceeding 300,000, it feels distinctly more metropolitan than Chau Doc.
 
 ```
 LONG XUYEN URBAN AXIS

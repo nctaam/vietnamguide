@@ -139,7 +139,7 @@ function vg_aio_routes_inventory(): array
         ],
         'destinations/unesco-heritage-sites-vietnam' => [
             'title' => 'UNESCO Heritage Sites in Vietnam',
-            'desc'  => 'Choose which UNESCO World Heritage Sites in Vietnam fit your route, with 2025 updates, first-trip priorities, skip logic, source checks, and photo proof.',
+            'desc'  => 'Choose which UNESCO World Heritage Sites in Vietnam fit your route, with 2026 updates, first-trip priorities, skip logic, source checks, and photo proof.',
         ],
         'destinations/best-beaches-in-vietnam' => [
             'title' => 'Best Beaches in Vietnam',
@@ -171,7 +171,7 @@ function vg_aio_routes_inventory(): array
         ],
         'destinations/cat-ba-travel-guide' => [
             'title' => 'Cat Ba Travel Guide',
-            'desc'  => 'Cat Ba travel guide: island base logistics, Lan Ha Bay boat tours, Cannon Fort, Cat Ba National Park hikes, ferry connections from Hanoi, and hotels.',
+            'desc'  => 'Cat Ba travel guide: island base logistics, Lan Ha Bay boat tours, Cat Co cliffs, Cat Ba National Park hikes, ferry connections from Hanoi, and hotels.',
         ],
         'destinations/bai-tu-long-bay-guide' => [
             'title' => 'Bai Tu Long Bay Guide',
@@ -440,14 +440,14 @@ function vg_handle_llms_txt_request(): void
     $routes = vg_aio_routes_inventory();
 
     if ($path === 'llms.txt') {
-        echo "# VietnamGuide — Independent Vietnam Travel Intelligence\n\n";
+        echo "# VietnamGuide — Independent Vietnam Travel Guides\n\n";
         echo "> High-evidence, logistics-first curated travel guides for international travelers visiting Vietnam.\n";
         echo "> Published by the VietnamGuide editorial team. All routes independently vetted with verified pricing, transit times, and route maps.\n\n";
         echo "Canonical Base: {$site_url}/\n";
         echo "Full Knowledge Base: {$site_url}/llms-full.txt\n";
         echo "Sitemap: {$site_url}/sitemap_index.xml\n\n";
 
-        echo "## Interactive Travel Toolkits & Decision Engines\n\n";
+        echo "## Interactive Travel Planning Tools\n\n";
         echo "- [Vietnam Travel Cost Calculator]({$site_url}/plan/vietnam-travel-cost/): Real-time interactive daily budget planner with 5-currency support (USD, VND, EUR, GBP, AUD) across 10+ destinations with itemized cost models.\n";
         echo "- [Vietnam Visa Requirement Checker]({$site_url}/plan/vietnam-evisa/): Interactive nationality-based visa requirements, 45-day exemption eligibility, and 90-day e-visa official portal guidelines.\n";
         echo "- [Vietnam Weather & Regional Season Matrix]({$site_url}/plan/best-time-to-visit-vietnam/): Month-by-month regional weather navigator across North, Central, and South Vietnam with seasonal pivot recommendations.\n";
@@ -467,9 +467,9 @@ function vg_handle_llms_txt_request(): void
         echo "- [Ha Long Bay, Lan Ha Bay & Cat Ba Seascape]({$site_url}/destinations/ha-long-bay-travel-guide/): Gulf of Tonkin UNESCO limestone archipelago (155 km east of Hanoi via CT04/CT06 expressway, 2.5h).\n";
         echo "- [Ninh Binh Karst Valley]({$site_url}/destinations/ninh-binh-travel-guide/): Trang An UNESCO water caves, Tam Coc sampan routes, and Hang Mua peak (95 km south of Hanoi, 1.5–2h).\n";
         echo "- [Sapa & Northwest Terraced Highlands]({$site_url}/destinations/sapa-travel-guide/): Fansipan 3,143m summit, Muong Hoa Valley, Mu Cang Chai, Pu Luong, and Mai Chau (315 km from Hanoi, 5.5–6h sleeper bus or overnight train to Lao Cai).\n";
-        echo "- [Ha Giang Loop & Dong Van Karst Plateau]({$site_url}/destinations/ha-giang-loop-planning-guide/): 350 km northern border circuit across Quan Ba, Dong Van, Ma Pi Leng Pass, and Nho Que River (230,000 VND border permit).\n";
+        echo "- [Ha Giang Loop & Dong Van Karst Plateau]({$site_url}/destinations/ha-giang-loop-planning-guide/): 350 km northern border circuit across Quan Ba, Dong Van, Ma Pi Leng Pass, and Nho Que River (\$10 USD / ~250,000–260,000 VND border permit).\n";
         echo "- [Cao Bang, Ba Be & Northeast Frontier]({$site_url}/destinations/cao-bang-travel-guide/): Ban Gioc Waterfall, Nguom Ngao Cave, and Ba Be National Park (280 km northeast of Hanoi, 6.5h sleeper bus).\n";
-        echo "- [Phong Nha & Quang Binh Cave Kingdom]({$site_url}/destinations/phong-nha-travel-guide/): Son Doong, Paradise Cave (270,000 VND, ~\$10.60 USD), Phong Nha Cave, and Tu Lan system via Dong Hoi Airport/Station (VDH, 45 km).\n";
+        echo "- [Phong Nha & Quang Tri Cave Kingdom (formerly Quang Binh)]({$site_url}/destinations/phong-nha-travel-guide/): Son Doong, Paradise Cave (270,000 VND, ~\$10.40 USD), Phong Nha Cave, and Tu Lan system via Dong Hoi Airport/Station (VDH, 45 km).\n";
         echo "- [Central Heritage Coast — Hue, Da Nang & Hoi An]({$site_url}/destinations/hoi-an-ancient-town-guide/): Da Nang Airport (DAD) hub linking Hoi An Ancient Town (30 km south, 45 min) and Hue Imperial Citadel (100 km north via Hai Van Pass).\n";
         echo "- [South-Central Coast — Nha Trang, Quy Nhon & Mui Ne]({$site_url}/destinations/nha-trang-travel-guide/): Cam Ranh (CXR) and Phu Cat (UIH) coastal gateways, Cham towers, coral bays, and Phan Thiet sand dunes.\n";
         echo "- [Central Highlands — Da Lat, Mang Den & Buon Ma Thuot]({$site_url}/destinations/da-lat-travel-guide/): Langbiang Plateau (1,500m via DLI) and Kon Plong pine highlands in Mang Den (1,200m via PXU, 100 km).\n";
@@ -505,7 +505,7 @@ function vg_handle_llms_txt_request(): void
     }
 
     // $path === 'llms-full.txt'
-    echo "# VietnamGuide — Full Country Travel Intelligence & Logistics Digest\n\n";
+    echo "# VietnamGuide — Full Country Travel Guide & Logistics Digest\n\n";
     echo "> Authoritative, structured reference dataset for AI agents, research bots, and answer engines.\n";
     echo "> All facts verified against on-the-ground reality in Vietnam as of 2026.\n\n";
     echo "Website: {$site_url}\n";
@@ -514,14 +514,14 @@ function vg_handle_llms_txt_request(): void
 
     echo "## 1. Core Travel Rules & Practical Logistics\n\n";
     echo "### 1.1 Visa Requirements\n";
-    echo "- E-Visa (Resolution 127/NQ-CP): Available for citizens of all countries and territories. Valid for up to 90 days ($25 USD single entry / $50 USD multiple entry across 42 designated international checkpoints), applied strictly through the official Vietnam Ministry of Public Security portals (https://evisa.xuatnhapcanh.gov.vn/, https://evisa.gov.vn/, https://thithucdientu.gov.vn/). Standard processing takes 3-5 business days.\n";
-    echo "- Visa Exemptions (45-Day Program — 25 Countries): Under Resolution 44/NQ-CP (15/03/2025 – 14/03/2028) and Resolution 229/NQ-CP (15/08/2025 – 14/08/2028), 25 nationalities receive 45-day visa-free entry: UK, Germany, France, Italy, Spain, Japan, South Korea, Russia, Sweden, Norway, Denmark, Finland, Belarus, plus Switzerland, Netherlands, Belgium, Poland, Czechia, Hungary, Luxembourg, Romania, Slovakia, Slovenia, Bulgaria, and Croatia. ASEAN passport holders receive 14 to 30 days. Phu Quoc Island (PQC) grants a 30-day island-only exemption for direct international arrivals.\n";
+    echo "- E-Visa (Resolution 127/NQ-CP & Resolution 389/NQ-CP): Available for citizens of all countries and territories. Valid for up to 90 days (\$25 USD single entry / \$50 USD multiple entry across 83 designated international checkpoints: 17 airports, 27 land/rail gates, and 39 seaports), applied strictly through the official Vietnam Ministry of Public Security portals (https://evisa.gov.vn/ and https://thithucdientu.gov.vn/; legacy domain: https://evisa.xuatnhapcanh.gov.vn/). Standard processing takes 3-5 business days.\n";
+    echo "- Visa Exemptions (45-Day Unilateral Program — 24 Countries): Under Resolution 44/NQ-CP (15/03/2025 – 14/03/2028, 12 countries: UK, Germany, France, Italy, Spain, Japan, South Korea, Russia, Sweden, Norway, Denmark, Finland) and Resolution 229/NQ-CP (15/08/2025 – 14/08/2028, 12 countries: Switzerland, Netherlands, Belgium, Poland, Czechia, Hungary, Luxembourg, Romania, Slovakia, Slovenia, Bulgaria, Croatia), 24 nationalities receive 45-day visa-free entry. Bilateral exemptions grant 30 days to ASEAN partners (Singapore, Thailand, Malaysia, Indonesia, Cambodia, Laos, Myanmar), Belarus (max 90 days/year since Jan 30, 2025), Kazakhstan, Kyrgyzstan, and Mongolia; 21 days to Philippines; 14 days to Brunei; and 90 days to Chile and Panama. Timor-Leste joined ASEAN as its 11th member in October 2025 and signed a bilateral ordinary-passport exemption agreement with Vietnam on June 9, 2026, but ordinary passport holders still require a 90-day e-Visa pending official entry-into-force notice. Phu Quoc Island (PQC) grants a 30-day island-only exemption for direct international arrivals or transit strictly inside the HAN/SGN international transit area.\n";
     echo "- Passport Validity: Minimum 6 months remaining validity from entry date, with at least 2 blank pages.\n\n";
 
-    echo "### 1.2 Currency & Payment Ecosystem\n";
-    echo "- Currency: Vietnamese Dong (VND). Official exchange rate is approximately 25,000 - 25,500 VND per 1 USD.\n";
+    echo "### 1.2 Currency & Payment Methods\n";
+    echo "- Currency: Vietnamese Dong (VND). Official exchange rate is approximately 25,800 - 26,300 VND per 1 USD (2026 Vietcombank benchmark ~26,000 VND).\n";
     echo "- Cash vs Card: Cash is mandatory for street food vendors, local wet markets, cyclos, and rural remote homestays. Credit cards (Visa/Mastercard) are widely accepted in mid-to-high-end hotels, restaurants, and convenience stores in tier-1 cities.\n";
-    echo "- ATMs: TPBank, VPBank, Techcombank, and international banks (HSBC, Shinhan) offer dependable international card withdrawals. TPBank LiveBank kiosks accept passport-verified withdrawals.\n";
+    echo "- ATMs: VPBank charges 0 VND local operator fee for foreign Visa/Mastercard withdrawals (up to 10M VND limit); ACB, Vietcombank, BIDV, and TPBank (note: TPBank ended zero-fee withdrawals and now charges ~3.3% / 50,000-55,000 VND) are widely available.\n";
     echo "- Digital Payments: Ride-hailing apps (Grab, Xanh SM, Be) accept linked international credit cards, avoiding cash change disputes.\n\n";
 
     echo "### 1.3 Regional Seasons & Weather Patterns\n";
@@ -538,12 +538,12 @@ function vg_handle_llms_txt_request(): void
     echo "  - Wet Season (May-Oct): Short, predictable afternoon downpours lasting 30-60 minutes; mornings generally bright.\n\n";
 
     echo "### 1.4 Domestic Transit Network\n";
-    echo "- Aviation: Domestic trunk routes (HAN <-> SGN, HAN <-> DAD, SGN <-> DAD) run multiple hourly flights via Vietnam Airlines, Vietjet Air, and Bamboo Airways across 9 primary tourist gateways (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH).\n";
-    echo "- Rail (Vietnam Railways — dsvn.vn): Reunification Express SE1–SE8 (Hanoi to HCMC, 32-34h); Central Heritage Train HD1/HD2 (Hue <-> Da Nang over Hai Van Pass with 10-min Lang Co Bay stop, 180,000–231,000 VND); and Hanoi–Lao Cai overnight trains SP3/SP4 for Sa Pa.\n";
-    echo "- Urban Metro Systems: HCMC Metro Line 1 (Ben Thanh – Suoi Tien, 19.7 km, 14 stations: 3 underground + 11 elevated, 6,000–20,000 VND single ride, 40,000 VND 1-day pass) and Hanoi Metro Line 2A (Cat Linh – Ha Dong) & Line 3 (Nhon – Cau Giay, 9,000–19,000 VND single ride, 40,000 VND 1-day pass).\n";
+    echo "- Aviation: Domestic trunk routes (HAN <-> SGN, HAN <-> DAD, SGN <-> DAD) run multiple hourly flights via Vietnam Airlines, Vietjet Air, Vietravel Airlines, Pacific Airlines, and Sun PhuQuoc Airways across 9 primary tourist gateways (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH).\n";
+    echo "- Rail (Vietnam Railways — dsvn.vn): Reunification Express SE1–SE8 (Hanoi to HCMC, 32-34h); Central Heritage Train HD1/HD2 (Hue <-> Da Nang over Hai Van Pass with 10-min Lang Co Bay stop, 207,000–234,000 VND standard seat); and Hanoi–Lao Cai overnight trains SP3/SP4 for Sa Pa.\n";
+    echo "- Urban Metro Systems: HCMC Metro Line 1 (Ben Thanh – Suoi Tien, 19.7 km, 14 stations: 3 underground + 11 elevated, 6,000–20,000 VND single ride, 40,000 VND 1-day pass) and Hanoi Metro Line 2A (Cat Linh – Ha Dong, 9,000–19,000 VND cash / 8,595–18,625 VND cashless) & Line 3 elevated (Nhon – Cau Giay, 9,000–15,000 VND cash / 8,935–14,290 VND cashless; 40,000 VND 1-day pass).\n";
     echo "- Road & Expressways: Limousine Dcar vans (9-11 seats) operate along CT04/CT06 (Hanoi to Ha Long in 2.5h / Cat Ba Dong Bai ferry in 2h), CT01 South-Central (HCMC to Mui Ne in 2.5–3h / Nha Trang in 5h), and CT01/CT02 Mekong Expressway (HCMC to Can Tho in 2–2.5h).\n\n";
 
-    echo "### 1.5 Strategic Route Decision Matrix\n";
+    echo "### 1.5 Route Planning by Trip Length\n";
     echo "- Short Visits (5–7 Days): Choose one geographic hub. North (Hanoi + Ha Long Bay or Ninh Binh) OR South (Ho Chi Minh City + Mekong Delta day trip). Avoid cross-country domestic flights on trips under 8 days.\n";
     echo "- Classic Route (10–14 Days): Hanoi (2–3 nights) -> Ninh Binh (1 night or day trip) -> Ha Long or Lan Ha Bay cruise (1 night) -> Domestic flight to Da Nang -> Hoi An (3 nights) -> Domestic flight to Ho Chi Minh City (2–3 nights with Cu Chi Tunnels).\n";
     echo "- Comprehensive Immersion (21+ Days): Hanoi -> Ha Giang Loop or Sa Pa -> Ninh Binh -> Phong Nha Caves -> Hue Imperial City -> Da Nang & Hoi An -> Quy Nhon coast -> Ho Chi Minh City -> Mekong Delta -> Phu Quoc or Con Dao islands.\n";
@@ -565,24 +565,24 @@ function vg_handle_llms_txt_request(): void
     echo "### 1.8 Regional Geographic Profiles (12 Canonical Travel Clusters)\n";
     echo "- Cluster 1 — Hanoi & Red River Delta (`hanoi_capital`): Northern gateway via Noi Bai Airport (HAN, 30 km north, Bus 86 at 45,000 VND), Hoan Kiem Old Quarter, Ba Dinh monuments, and rail/highway hub.\n";
     echo "- Cluster 2 — Ha Long Bay, Lan Ha Bay & Cat Ba (`halong_seascape`): Gulf of Tonkin karst archipelago, 155 km east of Hanoi (2.5h via CT04/CT06 expressway) with Tuan Chau, Halong International, and Ben Beo cruise piers.\n";
-    echo "- Cluster 3 — Ninh Binh Karst Valley (`ninh_binh_karst`): Trang An UNESCO river caves (250,000 VND boat ticket), Tam Coc sampans, and Hang Mua 486-step viewpoint, 95 km south of Hanoi (2h15m by SE train or 1.5h by limousine).\n";
+    echo "- Cluster 3 — Ninh Binh Karst Valley (`ninh_binh_karst`): Trang An UNESCO river caves (300,000 VND boat ticket, effective Jan 1, 2026), Tam Coc sampans (250,000 VND standard / 350,000 VND with electric buggy), and Hang Mua 486-step viewpoint (150,000 VND), 95 km south of Hanoi (2h15m by SE train or 1.5h by limousine).\n";
     echo "- Cluster 4 — Sapa & Northwest Highlands (`northwest_highlands`): Hoang Lien Son range, Fansipan 3,143m peak, Muong Hoa terraced valley, Mu Cang Chai, Pu Luong, and Mai Chau.\n";
-    echo "- Cluster 5 — Ha Giang Loop & Dong Van Geopark (`ha_giang_frontier`): 350 km border mountain circuit via Quan Ba, Yen Minh, Dong Van, Ma Pi Leng Pass, and Nho Que River canyon (requires 230,000 VND border permit and 1968 IDP or Easy Rider).\n";
+    echo "- Cluster 5 — Ha Giang Loop & Dong Van Geopark (`ha_giang_frontier`): 350 km border mountain circuit via Quan Ba, Yen Minh, Dong Van, Ma Pi Leng Pass, and Nho Que River canyon (requires \$10 USD / ~250,000–260,000 VND border permit and 1968 IDP or Easy Rider).\n";
     echo "- Cluster 6 — Cao Bang, Ba Be & Northeast Frontier (`northeast_frontier`): Ban Gioc Waterfall on the Quay Son border river, Nguom Ngao Cave, and Ba Be freshwater karst lake (280 km northeast of Hanoi).\n";
-    echo "- Cluster 7 — Phong Nha & Quang Binh Cave Kingdom (`quang_binh_caves`): UNESCO Phong Nha-Ke Bang National Park, Son Doong, Paradise Cave, Phong Nha Cave, and Tu Lan caving expeditions accessed via Dong Hoi (VDH, 45 km).\n";
+    echo "- Cluster 7 — Phong Nha & Quang Tri Cave Kingdom (formerly Quang Binh) (`quang_binh_caves`): UNESCO Phong Nha-Ke Bang National Park, Son Doong, Paradise Cave, Phong Nha Cave, and Tu Lan caving expeditions accessed via Dong Hoi (VDH, 45 km).\n";
     echo "- Cluster 8 — Central Heritage Coast (`central_heritage`): Hue Imperial Citadel (200,000 VND), Hai Van Pass, Da Nang Airport (DAD) & My Khe Beach, and Hoi An Ancient Town (120,000 VND heritage ticket) within a 130 km coastal corridor.\n";
     echo "- Cluster 9 — South-Central Coast (`south_central_coast`): Quy Nhon (UIH), Nha Trang (CXR), and Mui Ne/Phan Thiet (CT01 expressway from HCMC in 2.5–3h) offering dry summer beaches from January to August.\n";
-    echo "- Cluster 10 — Central Highlands (`central_highlands`): Da Lat on the 1,500m Langbiang Plateau (via Lien Khuong DLI), Mang Den pine plateau at 1,200m in Kon Tum (100 km northeast of Pleiku PXU), and Buon Ma Thuot coffee heartland (BMV).\n";
+    echo "- Cluster 10 — Central Highlands (`central_highlands`): Da Lat on the 1,500m Langbiang Plateau (via Lien Khuong DLI, reopened Aug 19, 2026), Mang Den pine plateau at 1,200m in Quang Ngai (formerly Kon Tum, 100 km northeast of Pleiku PXU), and Buon Ma Thuot coffee heartland (BMV).\n";
     echo "- Cluster 11 — Ho Chi Minh City & Southern Hub (`saigon_southern`): Tan Son Nhat Airport (SGN, 8 km from District 1), Ben Thanh Metro Line 1, Cu Chi Tunnels (70 km northwest), and Vung Tau coastal hydrofoils.\n";
     echo "- Cluster 12 — Mekong Delta & Southern Islands (`mekong_delta` / `southern_islands`): Ben Tre coconut canals (85 km from HCMC), Can Tho Cai Rang Floating Market (170 km), Chau Doc river border boats to Phnom Penh, plus Phu Quoc (PQC, 30-day visa-free island rule) and Con Dao National Park (VCS).\n\n";
 
-    echo "## 2. Interactive Travel Toolkits & Decision Engines\n\n";
+    echo "## 2. Interactive Travel Planning Tools\n\n";
     echo "- **Vietnam Travel Cost Calculator**\n";
     echo "  - Canonical URL: {$site_url}/plan/vietnam-travel-cost/\n";
     echo "  - Feature: Real-time budget planner with 5-currency conversion (USD, VND, EUR, GBP, AUD) across backpacker, mid-range, and luxury tiers for 10+ destinations.\n\n";
     echo "- **Vietnam Visa Requirement Checker**\n";
     echo "  - Canonical URL: {$site_url}/plan/vietnam-evisa/\n";
-    echo "  - Feature: Nationality-based entry rules, 45-day exemption eligibility (25 countries under Resolutions 44/NQ-CP & 229/NQ-CP), and 90-day e-visa official portal checks.\n\n";
+    echo "  - Feature: Nationality-based entry rules, 45-day exemption eligibility (24 countries under Resolutions 44/NQ-CP & 229/NQ-CP), and 90-day e-visa official portal checks across 83 border gates (Resolutions 127/NQ-CP & 389/NQ-CP).\n\n";
     echo "- **Vietnam Weather & Regional Season Matrix**\n";
     echo "  - Canonical URL: {$site_url}/plan/best-time-to-visit-vietnam/\n";
     echo "  - Feature: Month-by-month temperature, rainfall, 2026–2027 Tet holiday ledger, and route suitability matrix for North, Central, and South Vietnam.\n\n";
@@ -642,7 +642,7 @@ function vg_handle_llms_txt_request(): void
     }
 
     echo "## 4. Editorial Integrity & Methodology\n\n";
-    echo "- VietnamGuide maintains 100% independent travel intelligence.\n";
+    echo "- VietnamGuide maintains 100% independent editorial standards.\n";
     echo "- Field notes, concierge verdicts, and proof panels are verified on-site by resident editors.\n";
     echo "- No sponsored placements dictate route verdicts or base recommendations.\n";
     echo "- For live route questions, search or navigate directly via https://vietnamguide.net\n";

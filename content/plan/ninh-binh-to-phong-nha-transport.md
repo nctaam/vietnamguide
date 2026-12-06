@@ -7,11 +7,11 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1670
+word_count: 1673
 ---
 # Ninh Binh to Phong Nha Transport (2026): Bus vs Train
 
-The **405-kilometer (252-mile) overnight journey south** from **Ninh Binh (Tam Coc / Trang An)** to **Phong Nha-Ke Bang National Park (*Sơn Trạch*, Quang Binh Province)** is the classic bridge connecting Northern Vietnam with the caves and heritage cities of Central Vietnam. Rather than wasting two hours backtracking north to Hanoi to catch a flight, 95 percent of travelers continue straight down the North-South spine from Ninh Binh overnight—going to sleep after dinner in Tam Coc and waking up at the gateway to Paradise Cave and Phong Nha Cave the next morning.
+The **405-kilometer (252-mile) overnight journey south** from **Ninh Binh (Tam Coc / Trang An)** to **Phong Nha-Ke Bang National Park (*Sơn Trạch*, Quang Tri Province, formerly Quang Binh)** is the classic bridge connecting Northern Vietnam with the caves and heritage cities of Central Vietnam. Rather than wasting two hours backtracking north to Hanoi to catch a flight, 95 percent of travelers continue straight down the North-South spine from Ninh Binh overnight—going to sleep after dinner in Tam Coc and waking up at the gateway to Paradise Cave and Phong Nha Cave the next morning.
 
 Choosing between the **direct overnight VIP cabin sleeper bus** and the **overnight Reunification Express sleeper train (Ga Ninh Bình to Ga Đồng Hới)** comes down to a clear trade-off: **zero transfers vs arrival hour and sleep quality**. Thanks to newly opened sections of the **North-South Expressway (CT01)** through Thanh Hoa, Nghe An, and Ha Tinh, direct sleeper buses now cover the 405 km to Phong Nha town in just **6.5 to 7.0 hours**—meaning a bus departing Tam Coc at 21:00 PM drops you on the street in Phong Nha at **03:45 to 04:30 AM**! By contrast, the overnight sleeper train rolls smoothly into **Dong Hoi Railway Station between 05:30 and 07:45 AM** in daylight, requiring a short 45-kilometer morning transfer into Phong Nha. Here is the complete 2026 comparison.
 
@@ -81,7 +81,7 @@ Solo travelers and budget backpackers often skip the Dong Hoi transfer completel
 Waking up in Son Trach at 07:30 AM gives you a full sightseeing day inside [Phong Nha-Ke Bang National Park](/destinations/phong-nha-travel-guide/). Leave heavy suitcases at reception, rent a 110cc scooter (**150,000 VND / $6.00 USD** per day plus 40,000 VND fuel) or join a small-group van, and budget against official 2026 park tariffs:
 
 - **Paradise Cave (*Động Thiên Đường*, 22 km west of Son Trach, 30 minutes)**: Statutory 2026 entrance fee is **270,000 VND ($10.60 USD)** per adult (children 1.1 m–1.3 m: **135,000 VND / $5.30 USD**). Add **25,000 VND ($1.00 USD)** each way for the **1.6 km** forest electric buggy from the ticket gate to the 524-step climb.
-- **Phong Nha Water Cave (Son River Boat Wharf in central Son Trach, 500 meters walk)**: Admission costs **150,000 VND ($5.90 USD)** per adult plus a **550,000 VND ($21.60 USD)** mandatory 12-seat wooden dragon boat charter split among passengers on the **30 minutes** upriver approach.
+- **Phong Nha Water Cave (Son River Boat Wharf in central Son Trach, 500 meters walk)**: Admission costs **150,000 VND ($5.80 USD)** per adult plus a **700,000 VND ($27.00 USD)** mandatory 12-seat wooden dragon boat charter split among passengers on the **30 minutes** upriver approach.
 - **Dark Cave (*Hang Tối*, 25 km west of Son Trach, 35 minutes)**: Full adventure pass including the 400-meter river zipline, kayaking, and underground mud bath costs **450,000 VND ($17.70 USD)** per person. For multi-day jungle expeditions into Tu Lan or Hang En, see [Phong Nha Cave Treks](/plan/phong-nha-cave-treks/).
 - **Continuing South to Hue**: After 2 nights in the caves, take the direct daily tourist bus (**210 km**, **4.5 hours**, **250,000 VND to 350,000 VND / $10.00–$14.00 USD**) covered in [Phong Nha to Hue Transport](/plan/phong-nha-to-hue-transport/).
 

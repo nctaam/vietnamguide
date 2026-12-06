@@ -4,10 +4,10 @@ slug: "ho-chi-minh-city-in-2-days"
 route_path: "itineraries/ho-chi-minh-city-in-2-days"
 description: "Plan Ho Chi Minh City in 2 days without wasted travel: District 1 colonial sights, War Remnants Museum, Cholon pagodas, rooftop sunset, and street food."
 travel_cluster: "southern_delta"
-last_verified: "2026-10-22"
+last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1830
+word_count: 1891
 ---
 # Ho Chi Minh City in 2 Days (2026): 48-Hour Itinerary
 
@@ -27,7 +27,7 @@ DAY 1: DISTRICT 1 COLONIAL CORE, WAR HISTORY & SAIGON RIVER
 19:30 - Crispy Banh Xeo 46A Dinner & Pasteur Street Craft Beer
 
 DAY 2: BEN DUOC CU CHI TUNNELS & CHOLON CHINESE HERITAGE
-07:30 - Early Departure to Ben Duoc Tunnels in Cu Chi (125k VND)
+07:30 - Early Departure to Ben Duoc Tunnels in Cu Chi (135k VND)
 12:30 - Return to District 5 (Cholon) for Cantonese Roast Duck Lunch
 14:00 - 1760 Ba Thien Hau Pagoda & Spiral Incense Coils (Free)
 15:30 - Hai Thuong Lan Ong Herbal Street & 1928 Binh Tay Market
@@ -57,7 +57,7 @@ Selecting the right base neighborhood determines your walking convenience and ev
 
 ### 08:00 – Independence Palace (Reunification Palace)
 
-Begin at 08:00 AM at the **Independence Palace** (*Dinh Doc Lap*, 135 Nam Ky Khoi Nghia, entrance 40,000 VND for main palace or 65,000 VND including the historical exhibition). Designed by Paris-trained Vietnamese architect Ngo Viet Thu and completed in 1966 on the site of the former French Norodom Palace, this mid-century modernist landmark served as the residence and command center of the President of South Vietnam until April 30, 1975, when North Vietnamese Tank 390 crashed through its wrought-iron front gates.
+Begin at 08:00 AM at the **Independence Palace** (*Dinh Doc Lap*, 135 Nam Ky Khoi Nghia, entrance 40,000 VND for main palace or 80,000 VND including the historical exhibition). Designed by Paris-trained Vietnamese architect Ngo Viet Thu and completed in 1966 on the site of the former French Norodom Palace, this mid-century modernist landmark served as the residence and command center of the President of South Vietnam until April 30, 1975, when North Vietnamese Tank 390 crashed through its wrought-iron front gates.
 
 Walk through the opulent Cabinet Room, the President's receiving chambers, and the rooftop helipad where two bomb impact circles from a 1975 air raid are marked in paint. Descend into the reinforced concrete **Underground Command Bunker**, where original map rooms, rotary military telephones, and shortwave radio transmitters remain preserved exactly as they stood in 1975.
 
@@ -94,8 +94,8 @@ At 19:30, dine at **Banh Xeo 46A** (46A Dinh Cong Trang, District 3, 80,000–12
 +-------------------------------+----------------+------------------+
 | Site / Activity               | Distance / Loc | Ticket / Fare    |
 +-------------------------------+----------------+------------------+
-| Cu Chi Tunnels (Ben Duoc)     | 70 km NW of D1 | 125,000 VND      |
-| Cu Chi Tunnels (Ben Dinh)     | 50 km NW of D1 | 125,000 VND      |
+| Cu Chi Tunnels (Ben Duoc)     | 70 km NW of D1 | 135,000 VND      |
+| Cu Chi Tunnels (Ben Dinh)     | 50 km NW of D1 | 135,000 VND      |
 | Ba Thien Hau Pagoda (1760)    | 710 Nguyen Trai| Free Admission   |
 | Binh Tay Market (1928)        | 57A Thap Muoi  | Free Admission   |
 | HCMC Metro Line 1             | Ben Thanh Stn  | 7,000-20,000 VND |
@@ -107,7 +107,7 @@ At 19:30, dine at **Banh Xeo 46A** (46A Dinh Cong Trang, District 3, 80,000–12
 Depart District 1 at 07:30 AM for the **Cu Chi Tunnels**—a 250-kilometer subterranean network of hand-dug command bunkers, field hospitals, smokeless Hoang Cam kitchens, and supply passages excavated out of iron-hard laterite clay between 1948 and 1968.
 
 > [!WARNING]
-> **Ben Duoc vs. Ben Dinh Crucial Choice**: Over 90 percent of budget tour buses go to **Ben Dinh** (50 km from Saigon), where the tunnels have been artificially widened with concrete for Western tourists and long queues form at every trapdoor. Insist on visiting **Ben Duoc** (70 km from Saigon, 125,000 VND entrance). Ben Duoc sits in dense secondary forest, receives a fraction of the crowds, preserves original multi-level clay tunnels, and features the monumental **Ben Duoc Memorial Temple**. You can reach Ben Duoc via private car (900,000–1,200,000 VND round-trip), small-group minivan tour, or public Bus 13 from 23/9 Park to Cu Chi Station (10,000 VND) followed by Bus 79 directly to Ben Duoc gate (7,000 VND).
+> **Ben Duoc vs. Ben Dinh Crucial Choice**: Over 90 percent of budget tour buses go to **Ben Dinh** (50 km from Saigon), where the tunnels have been artificially widened with concrete for Western tourists and long queues form at every trapdoor. Insist on visiting **Ben Duoc** (70 km from Saigon, 135,000 VND foreign admission). Ben Duoc sits in dense secondary forest, receives a fraction of the crowds, preserves original multi-level clay tunnels, and features the monumental **Ben Duoc Memorial Temple**. You can reach Ben Duoc via private car (900,000–1,200,000 VND round-trip), small-group minivan tour, or public Bus 13 from 23/9 Park to Cu Chi Station (10,000 VND) followed by Bus 79 directly to Ben Duoc gate (7,000 VND).
 
 Spend two hours walking the forest trails with a park guide. Inspect concealed punji-stake traps, test-fit the tiny wooden secret entrance doors covered in dried leaves, crawl a 20-to-50-meter section of original first-level tunnel, and taste steamed cassava root (*khoai mi*) dipped in crushed roasted peanuts and sesame salt.
 
@@ -134,19 +134,19 @@ Take a Grab car back to District 1 (65,000 VND) or ride **Metro Line 1** into Be
 | Expense Category | Backpacker Value (2 Persons) | Boutique Comfort (2 Persons) | Luxury Heritage (2 Persons) |
 | :--- | :--- | :--- | :--- |
 | **Accommodation (2 Nights)** | 1,100,000–1,800,000 VND ($43–$70) | 3,800,000–6,500,000 VND ($150–$255) | 13,000,000–25,000,000 VND ($510–$980) |
-| **Airport Transfers (SGN Round-trip)**| 80,000 VND ($3.20) Bus 109 / 152 | 320,000 VND ($12.50) GrabCar | 1,200,000 VND ($47) Hotel sedan |
+| **Airport Transfers (SGN Round-trip)**| 60,000 VND ($2.30) Bus 109 (0 VND Bus 152) | 320,000 VND ($12.50) GrabCar | 1,200,000 VND ($47) Hotel sedan |
 | **In-City Grab, Metro & Waterbus** | 260,000 VND ($10) Metro/Bus/Waterbus | 480,000 VND ($19) GrabCar Plus | 1,500,000 VND ($59) Private car |
 | **Cu Chi Ben Duoc Half-Day Trip** | 320,000 VND ($12.50) Bus 13+79+Tickets | 1,450,000 VND ($57) Small-group van | 4,200,000 VND ($165) Private speedboat |
 | **Food, Coffee & Rooftop Bars** | 950,000 VND ($37) street stalls | 2,800,000 VND ($110) bistros & craft beer | 9,000,000 VND ($353) Michelin dining |
 | **Museum & Palace Admissions** | 250,000 VND ($10) Palace + War Museum | 370,000 VND ($14.50) with audio guides | 1,350,000 VND ($53) + Landmark 81 |
-| **Total Estimated 2-Day Cost (VND)**| **~2,960,000 VND** | **~9,220,000 VND** | **~30,250,000 VND** |
-| **Total Estimated 2-Day Cost (USD)**| **~$116 USD** | **~$362 USD** | **~$1,186 USD** |
+| **Total Estimated 2-Day Cost (VND)**| **~2,940,000 VND** | **~9,220,000 VND** | **~30,250,000 VND** |
+| **Total Estimated 2-Day Cost (USD)**| **~$115 USD** | **~$362 USD** | **~$1,186 USD** |
 
 ---
 
 ## Step-by-Step Airport & Street Security Protocols
 
-1. **Tan Son Nhat Airport (SGN) to District 1 Transfers**: SGN sits just 7 kilometers northwest of District 1. For budget transit, walk out to the bus lane in front of International Terminal 2 and board **Airport Bus 109** (15,000–20,000 VND, runs 05:30–23:45 directly to 23/9 Park near Ben Thanh Market) or local **Bus 152** (5,000 VND + 5,000 VND per large suitcase). If booking a **GrabCar** (120,000–180,000 VND), follow the app instructions to the designated rideshare pickup columns (Columns B18–B20 at the International Terminal or the 3rd-floor deck of the TCP parking garage at the Domestic Terminal); never accept rides from unbadged drivers soliciting inside the arrivals hall, who frequently rig meters or demand 500,000 VND flat fares.
+1. **Tan Son Nhat Airport (SGN) to District 1 Transfers**: SGN sits just 7 kilometers northwest of District 1. For budget transit from International Terminal 2 or Domestic Terminal 1, walk out to **Lane B (Pillars 12–15)** and board local **Bus 152** (`0 VND` free through Dec 31, 2026 via tap/QR validation under HCMC's subsidized bus policy; standard baseline 5,000–6,000 VND + luggage fee outside the promo window, runs 05:15–19:00); domestic **Terminal 3 (`T3`)** arrivals have direct access to **Electric Airport Bus 109** (`15,000 VND` full route, runs `05:30–22:30` directly to 23/9 Park near Ben Thanh Market; T2/T1 passengers can transfer to T3 via the free inter-terminal shuttle at T2 Lane B Pillars B12–B16). If booking a **GrabCar** (120,000–180,000 VND), follow the app instructions to the designated rideshare pickup columns (Lane B/C Pillars 8–12 at International Terminal 2, Lane D1/D2 or Floors 3–5 of the TCP parking garage at Domestic Terminal 1, or the dedicated ride-hailing bay at Terminal 3); never accept rides from unbadged drivers soliciting inside the arrivals hall, who frequently rig meters or demand 500,000 VND flat fares.
 2. **Avoiding Street Scams Around Ben Thanh Market**: Around Ben Thanh Market and 23/9 Park, two classic tourist traps persist: aggressive **shoe-shiners** who point at your sneakers and begin gluing soles without permission before demanding 300,000 VND, and **roving coconut vendors** who place their bamboo carrying pole on your shoulder for a photo and then demand 150,000 VND per coconut. Politely wave your hand and keep walking without breaking stride.
 3. **Phone Snatch Prevention**: While violent crime in Ho Chi Minh City is exceptionally rare, opportunistic motorbike drive-by phone snatching occurs along busy curbs in District 1 (especially Pham Ngu Lao, Bui Vien, and Dong Khoi). Always step two meters back from the roadway curb toward a building wall when checking Google Maps or ordering a Grab ride.
 

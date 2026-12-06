@@ -6,12 +6,12 @@ description: "Compare Ho Chi Minh City to Phu Quoc transport options: direct fli
 travel_cluster: "southern_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1473
+reading_time_minutes: 8
+word_count: 1513
 ---
 # Ho Chi Minh City to Phu Quoc: Flights, Sleeper Buses, and Fast Ferries (2026 Guide)
 
-Crossing from Ho Chi Minh City to Phu Quoc Island in Kien Giang Province covers a 300 km direct air corridor or a 380–420 km combined overland-and-sea route across the Mekong Delta and the Gulf of Thailand. Because Phu Quoc sits 45 km off the southwestern coast of mainland Vietnam, every journey requires either a domestic flight or a coastal highway transfer paired with a high-speed passenger ferry.
+Crossing from Ho Chi Minh City to Phu Quoc Island in An Giang Province (formerly Kien Giang) covers a 300 km direct air corridor or a 380–420 km combined overland-and-sea route across the Mekong Delta and the Gulf of Thailand. Because Phu Quoc sits 45 km off the southwestern coast of mainland Vietnam, every journey requires either a domestic flight or a coastal highway transfer paired with a high-speed passenger ferry.
 
 Direct flights from Tan Son Nhat International Airport (SGN) to Phu Quoc International Airport (PQC) take 55–60 minutes in the air and cost 1,050,000–2,350,000 VND ($42–$94 USD) one-way. Budget travelers, motorbike riders, and passengers carrying oversized diving gear can instead take an overnight sleeper bus from Ho Chi Minh City's Western Bus Station (Ben Xe Mien Tay) to the coastal ports of Rach Gia (270 km) or Ha Tien (350 km), connecting to a morning catamaran or roll-on/roll-off car ferry for a total one-way outlay of 415,000–570,000 VND ($16.60–$22.80 USD).
 
@@ -29,25 +29,25 @@ Direct flights from Tan Son Nhat International Airport (SGN) to Phu Quoc Interna
 
 ## Option 1: Direct Flights from Tan Son Nhat (SGN) to Phu Quoc (PQC)
 
-Flying is the fastest, most reliable link between southern Vietnam's commercial hub and Phu Quoc Island. Three domestic carriers (Vietnam Airlines, VietJet Air, and Bamboo Airways) operate 12 to 18 daily departures across the 300 km route. Scheduled block time is 55 to 60 minutes, with actual airborne time averaging 42 to 45 minutes aboard Airbus A320 and A321 jets.
+Flying is the fastest, most reliable link between southern Vietnam's commercial hub and Phu Quoc Island. Domestic carriers (Vietnam Airlines, VietJet Air, Sun PhuQuoc Airways, and Vietravel Airlines) operate 12 to 18 daily departures across the 300 km route. Scheduled block time is 55 to 60 minutes, with actual airborne time averaging 42 to 45 minutes aboard Airbus A320 and A321 jets.
 
 ### Terminal Assignments and Ground Access at SGN
 
-Domestic flights at Tan Son Nhat International Airport (SGN), located 8 km north of District 1, operate across Domestic Terminal T1 and Domestic Terminal T3. Check your e-ticket carrier code carefully. Vietnam Airlines and Bamboo Airways consolidate domestic trunk operations through Terminal T3, whereas VietJet Air utilizes Terminal T1.
+Domestic flights at Tan Son Nhat International Airport (SGN), located 8 km north of District 1, operate across Domestic Terminal T1 and Domestic Terminal T3. Check your e-ticket carrier code carefully. Vietnam Airlines Group and Vietravel Airlines consolidate domestic trunk operations through Terminal T3, whereas VietJet Air utilizes Terminal T1.
 
 From central District 1 (Ben Thanh Market or Pham Ngu Lao Street), a metered Vinasun or Mai Linh 4-seat taxi to SGN costs 140,000–190,000 VND ($5.60–$7.60 USD) and takes 25 to 45 minutes. Solo travelers can ride Airport Bus #109 from Saigon Bus Station (23/9 Park) to the domestic terminals for 15,000 VND ($0.60 USD) between 05:45 and 23:30. Arrive at least 90 minutes prior to takeoff; domestic check-in counters close strictly 40 minutes before departure.
 
 ### Airfares and Baggage Allowances
 
 * **VietJet Air (Eco vs. Deluxe):** Base Eco tickets start at 1,050,000–1,450,000 VND ($42–$58 USD) one-way, including 7 kg of cabin baggage (56 x 36 x 23 cm) and zero checked bags. Adding a 20 kg checked bag online costs 210,000–260,000 VND ($8.40–$10.40 USD), compared to 500,000 VND ($20 USD) at the airport gate.
-* **Bamboo Airways:** Economy Saver fares range from 1,250,000 to 1,750,000 VND ($50–$70 USD) with 7 kg carry-on; Economy Smart tiers add a 20 kg hold bag for 1,450,000–1,900,000 VND ($58–$76 USD).
+* **Sun PhuQuoc Airways / Vietravel Airlines:** Leisure and hybrid Economy fares range from 1,150,000 to 1,750,000 VND ($44–$67 USD) with 7 kg carry-on; bundled 20 kg checked-bag tiers add roughly 190,000–280,000 VND ($7.30–$10.80 USD) when pre-booked online.
 * **Vietnam Airlines:** Full-service Economy Classic tickets cost 1,550,000–2,350,000 VND ($62–$94 USD) one-way and bundle 10 kg of cabin luggage plus one 23 kg checked bag.
 
 ### Arrival at Phu Quoc Airport (PQC) and Island Transfers
 
 Phu Quoc International Airport (PQC) sits in Duong To Commune, 10 km south of Duong Dong town center. Upon exiting the arrivals hall, travelers have two clean ground options:
 
-1. **Free VinBus Electric Shuttle (#17 and #19):** Green VinBus electric buses depart the PQC terminal curb every 20 to 30 minutes from 06:00 to 22:40. Route #17 runs north along Tran Hung Dao Street through Duong Dong, Ong Lang (18 km), and Cua Can straight to Grand World (60 minutes). Fare is 0 VND.
+1. **VinBus Electric Shuttle (#17 and #19):** Green VinBus electric buses depart the PQC terminal curb every 15 to 30 minutes from 06:00 to 23:40. Route #17 runs north along Tran Hung Dao Street through Duong Dong, Ong Lang (18 km), and Cua Can straight to Grand World (60 minutes). External public routes transitioned from free to paid on January 1, 2026: fare is 20,000–50,000 VND ($0.80–$2.00 USD) depending on distance (internal North Island V-series shuttles remain free).
 2. **Metered Taxis and Grab:** Xanh SM, Mai Linh, and Grab operate outside Gate A2. Expect to pay 150,000–220,000 VND ($6.00–$8.80 USD) for the 15-minute (10 km) ride into Duong Dong town, 250,000–320,000 VND ($10.00–$12.80 USD) to An Thoi (18 km south), or 420,000–520,000 VND ($16.80–$20.80 USD) to Ganh Dau (28 km north).
 
 ---

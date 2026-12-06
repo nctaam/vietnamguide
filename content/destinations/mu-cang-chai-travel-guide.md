@@ -7,11 +7,11 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1436
+word_count: 1439
 ---
 # Mu Cang Chai Travel Guide (2026): Golden Rice Terraces, Khau Pha Pass, Mam Xoi Hill & Hanoi Routes
 
-Carved over five centuries by Black H'mong (`H'Mông Đen`) and Thai highlanders across the steep granite flanks of the **Hoang Lien Son mountain range** at `1,000 to 1,600 meters` above sea level, **Mu Cang Chai (`Mù Cang Chải`, Yen Bai Province)** is the undisputed cathedral of terraced rice agriculture in Vietnam. Spanning more than **`7,000 hectares`** of stair-stepped paddies—with `2,200+ hectares` in **La Pan Tan (`La Pán Tẩn`)**, **Che Cu Nha (`Chế Cu Nha`)**, and **De Xu Phinh (`Dế Xu Phình`)** designated a **Special National Monument (`Di Tích Quốc Gia Đặc Biệt`)**—Mu Cang Chai delivers scale, verticality, and photographic drama that surpass even Sa Pa.
+Carved over five centuries by Black H'mong (`H'Mông Đen`) and Thai highlanders across the steep granite flanks of the **Hoang Lien Son mountain range** at `1,000 to 1,600 meters` above sea level, **Mu Cang Chai (`Mù Cang Chải`, Lao Cai Province, formerly Yen Bai)** is the undisputed cathedral of terraced rice agriculture in Vietnam. Spanning more than **`7,000 hectares`** of stair-stepped paddies—with `2,200+ hectares` in **La Pan Tan (`La Pán Tẩn`)**, **Che Cu Nha (`Chế Cu Nha`)**, and **De Xu Phinh (`Dế Xu Phình`)** designated a **Special National Monument (`Di Tích Quốc Gia Đặc Biệt`)**—Mu Cang Chai delivers scale, verticality, and photographic drama that surpass even Sa Pa.
 
 Located **`280 to 300 kilometers` (`6 to 7 hours` by road)** northwest of Hanoi along scenic **National Highway `QL32`**, reaching Mu Cang Chai takes you over the legendary **`30-kilometer` Khau Pha Pass (`Đèo Khau Phạ`, elevation `1,200m+`)**, one of Northern Vietnam's **"Four Great Mountain Passes" (`Tứ Đại Đỉnh Đèo`)**, and through the fragrant sticky-rice valley of **Tu Le (`Tú Lệ`)**. Because Mu Cang Chai sits at high altitude with cold winters, **timing is everything**: here is the complete 2026 empirical guide to the two seasonal spectacles, viewpoint logistics, `xe ôm` motorbike tariffs, and linking Mu Cang Chai directly with **Sa Pa (`160 km`)**.
 

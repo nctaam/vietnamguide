@@ -53,7 +53,7 @@ function vg_get_itinerary_finder_catalog(): array
             'route_summary'   => 'Hanoi &rarr; Ninh Binh &rarr; Ha Long &rarr; Hue &rarr; Hoi An &rarr; HCMC',
             'description'     => 'Designed for travelers who prioritize cultural depth over rushed transits. Adds Ninh Binh karst river valleys (2h from Hanoi), direct 3.5h transfers to Ha Long Bay, and the scenic HĐ1/HĐ2 Hai Van Pass train between Hue and Da Nang.',
             'highlights'      => [
-                '2.5-hour sampan paddle through limestone caves in Trang An or Tam Coc (250,000 VND)',
+                '2.5-hour sampan paddle through limestone caves in Trang An (300,000 VND) or Tam Coc (250,000 VND standard / 350,000 VND with electric buggy)',
                 'Hue Imperial Citadel and Royal Tombs (420,000 VND 3-site combo pass)',
                 'Cycling through Tra Que vegetable village and Hoi An paddies to An Bang Beach (4.5 km)',
             ],
@@ -74,7 +74,7 @@ function vg_get_itinerary_finder_catalog(): array
             'description'     => 'A compact, zero-domestic-flight Northern Triangle circuit linking Hanoi (Noi Bai Express Bus 86, 45,000 VND), Ninh Binh (95 km south), and Ha Long / Lan Ha Bay via 2-to-3.5-hour expressway limousine hops.',
             'highlights'      => [
                 'Old Quarter 36 Guilds street food walk and Temple of Literature (70,000 VND) in Hanoi',
-                '486-step Hang Mua viewpoint (100,000 VND) and Trang An cave sampan (250,000 VND) in Ninh Binh',
+                '486-step Hang Mua viewpoint (150,000 VND) and Trang An cave sampan (300,000 VND) in Ninh Binh',
                 'Sunrise kayaking and cave excursions across Ha Long or Lan Ha Bay',
             ],
             'url'             => '/itineraries/7-days-in-vietnam/',
@@ -94,7 +94,7 @@ function vg_get_itinerary_finder_catalog(): array
             'description'     => 'The comprehensive 3-week expedition spanning 1,726 km from northern highland terraces (Sapa SP3/SP4 sleeper or Ha Giang Loop) and Phong Nha caves down to Central Heritage cities and Mekong Delta floating waterways.',
             'highlights'      => [
                 'Trekking 12–15 km through Muong Hoa Valley and ethnic homestays in Sapa',
-                'Hai Van Pass coastal railway (HĐ1/HĐ2, 180,000–231,000 VND) between Hue and Da Nang',
+                'Hai Van Pass coastal railway (HĐ1/HĐ2, 207,000–234,000 VND) between Hue and Da Nang',
                 '5:30 AM Cai Rang Floating Market sampan (350,000–500,000 VND) in Can Tho, Mekong Delta',
             ],
             'url'             => '/itineraries/21-days-in-vietnam/',
@@ -131,7 +131,7 @@ function vg_get_itinerary_finder_catalog(): array
             'gateway_label'   => 'Hanoi',
             'gateway_value'   => 'hanoi',
             'route_summary'   => 'Hanoi &rarr; Ha Giang &rarr; Dong Van &rarr; Ma Pi Leng Pass &rarr; Du Gia',
-            'description'     => "Vietnam's 350 km northernmost karst circuit across Quan Ba, Yen Minh, Dong Van, and Meo Vac (reached by 6-hour VIP cabin bus from Hanoi; requires the 230,000 VND border permit and 1968 IDP or local Easy Rider).",
+            'description'     => "Vietnam's 350 km northernmost karst circuit across Quan Ba, Yen Minh, Dong Van, and Meo Vac (reached by 6-hour VIP cabin bus from Hanoi; requires the \$10 USD / ~250,000–260,000 VND border permit and 1968 IDP or local Easy Rider).",
             'highlights'      => [
                 'Riding Ma Pi Leng Pass (1,500m) and boating Tu San Canyon on the Nho Que River (120,000–150,000 VND)',
                 'Exploring Dong Van UNESCO Global Karst Plateau Geopark and Hmong King Palace (30,000 VND)',
@@ -155,7 +155,7 @@ function vg_get_itinerary_finder_catalog(): array
             'highlights'      => [
                 'Guided 12–15 km valley trek through Y Linh Ho, Lao Chai, and Ta Van villages',
                 'Red Dao herbal bath and Black Hmong / Giay homestays overlooking Muong Hoa stream',
-                'Ascending Mount Fansipan (3,143m) via the 3-wire cable car (800,000–850,000 VND round-trip)',
+                'Ascending Mount Fansipan (3,143m) via the 3-wire cable car (850,000 VND round-trip)',
             ],
             'url'             => '/destinations/sapa-travel-guide/',
             'season_url'      => '/plan/best-time-to-visit-vietnam/#month-sep',
@@ -175,7 +175,7 @@ function vg_get_itinerary_finder_catalog(): array
             'highlights'      => [
                 'Secluded golden-sand coves at Dam Trau Beach and sunset views along Bai Nhat',
                 'Con Dao National Park coral reef snorkeling and Bay Canh sea turtle nesting (May–Oct)',
-                'Historic Con Son heritage sites and Tiger Cages (50,000 VND combined museum ticket)',
+                'Historic Con Son heritage sites and Tiger Cages (60,000 VND combined museum & prison ticket, effective Oct 1, 2026)',
             ],
             'url'             => '/destinations/con-dao-travel-guide/',
             'season_url'      => '/plan/best-time-to-visit-vietnam/#month-dec',
@@ -333,17 +333,17 @@ function vg_render_itinerary_finder_html(): string
                 <div class="vg-finder-ledger-card">
                     <div role="heading" aria-level="3"><?php esc_html_e('Central Heritage Train (HĐ1/HĐ2/HĐ3/HĐ4: Hue ↔ Da Nang)', 'vietnamguide-premium'); ?></div>
                     <p><strong><?php esc_html_e('Official DSVN Schedule:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('From Hue: HĐ1 departs 07:45 (arrives Da Nang 10:35) & HĐ3 departs 14:25 (arrives 17:40). From Da Nang: HĐ2 departs 07:50 (arrives Hue 11:05) & HĐ4 departs 15:00 (arrives 17:45).', 'vietnamguide-premium'); ?></p>
-                    <p><strong><?php esc_html_e('Fare & Stopover:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('Includes a 10-minute scenic stop at Lang Co Station (09:12 / 16:22) and a live Ca Hue music carriage over Hai Van Pass. Official dsvn.vn ticket: 180,000–207,000 VND ($7.20–$8.30 USD) Mon–Fri; 210,000–231,000 VND ($8.40–$9.25 USD) Sat–Sun.', 'vietnamguide-premium'); ?></p>
+                    <p><strong><?php esc_html_e('Fare & Stopover:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('Includes a 10-minute scenic stop at Lang Co Station and a live Ca Hue music carriage over Hai Van Pass. Official dsvn.vn ticket: 207,000–234,000 VND (~$8–$9 USD) standard AC soft seat; 395,000–407,000 VND VIP heritage carriage.', 'vietnamguide-premium'); ?></p>
                 </div>
                 <div class="vg-finder-ledger-card">
                     <div role="heading" aria-level="3"><?php esc_html_e('Reunification Express Overnight (SE1/SE2 & SE3/SE4)', 'vietnamguide-premium'); ?></div>
-                    <p><strong><?php esc_html_e('Hanoi ↔ Hue / Da Nang:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('SE3 departs Hanoi 19:20 (arrives Hue 08:48, Da Nang 11:36); SE1 departs Hanoi 20:55; SE19 departs Hanoi 19:40. 4-berth AC soft sleeper (Khoang 4 điều hòa): 950,000–1,350,000 VND ($38–$54 USD); private VIP 2-berth/Lotus cabin: 1,650,000–2,450,000 VND ($65–$96 USD).', 'vietnamguide-premium'); ?></p>
-                    <p><strong><?php esc_html_e('Full Hanoi ↔ Saigon (1,726 km):', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('SE2 departs Saigon 20:35 / SE4 departs 19:25 (32–34 hours total). 4-berth AC soft sleeper: 2,300,000–2,800,000 VND ($92–$112 USD). Book directly at dsvn.vn.', 'vietnamguide-premium'); ?></p>
+                    <p><strong><?php esc_html_e('Hanoi ↔ Hue / Da Nang:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('SE3 departs Hanoi 19:20 (arrives Hue 08:48, Da Nang 11:36); SE1 departs Hanoi 20:55; SE19 departs Hanoi 19:40. 4-berth AC soft sleeper (Khoang 4 điều hòa): 950,000–1,350,000 VND ($37–$52 USD); private VIP 2-berth/Lotus cabin: 1,650,000–2,450,000 VND ($63–$94 USD).', 'vietnamguide-premium'); ?></p>
+                    <p><strong><?php esc_html_e('Full Hanoi ↔ Saigon (1,726 km):', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('SE2 departs Saigon 20:35 / SE4 departs 19:25 (32–34 hours total). 4-berth AC soft sleeper: 2,300,000–2,800,000 VND ($88–$108 USD). Book directly at dsvn.vn.', 'vietnamguide-premium'); ?></p>
                 </div>
                 <div class="vg-finder-ledger-card">
                     <div role="heading" aria-level="3"><?php esc_html_e('Northern Highlands Sleeper (SP3/SP4: Hanoi ↔ Lao Cai / Sa Pa)', 'vietnamguide-premium'); ?></div>
                     <p><strong><?php esc_html_e('Overnight Rail Schedule:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('SP3 departs Hanoi Station (Tran Quy Cap Gate B) at 22:00 → arrives Lao Cai Station at 05:55 (7h 55m). Return SP4 departs Lao Cai at 21:30 → arrives Hanoi at 05:25.', 'vietnamguide-premium'); ?></p>
-                    <p><strong><?php esc_html_e('Cabin Fares & Mountain Transfer:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('DSVN 4-berth sleeper: 450,000–750,000 VND ($18–$30 USD); private wood-paneled tourist cabin (Chapa / Victoria / Sapaly): 1,450,000–1,950,000 VND ($58–$78 USD). From Lao Cai Station to Sa Pa (35 km, 50 mins): Public Bus #01 costs 50,000 VND ($2 USD) or shared minivan costs 350,000 VND ($14 USD).', 'vietnamguide-premium'); ?></p>
+                    <p><strong><?php esc_html_e('Cabin Fares & Mountain Transfer:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('DSVN 4-berth sleeper: 450,000–750,000 VND ($17–$29 USD); private wood-paneled tourist cabin (Chapa / Victoria / Sapaly): 1,450,000–1,950,000 VND ($56–$75 USD). From Lao Cai Station to Sa Pa (35 km, 50 mins): Public Bus #01 costs 26,000 VND ($1 USD), shared minivan/limousine costs 90,000–200,000 VND/person ($3.50–$8 USD), or private taxi costs 350,000+ VND ($13.50+ USD).', 'vietnamguide-premium'); ?></p>
                 </div>
                 <div class="vg-finder-ledger-card">
                     <div role="heading" aria-level="3"><?php esc_html_e('Domestic Aviation Baggage & Check-in Rules (VN vs VJ)', 'vietnamguide-premium'); ?></div>
@@ -381,7 +381,7 @@ function vg_render_itinerary_finder_html(): string
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-evisa/')); ?>" class="vg-finder-tk-card vg-synergy-bridge">
                     <span class="vg-finder-tk-badge"><?php esc_html_e('Visa', 'vietnamguide-premium'); ?></span>
                     <strong><?php esc_html_e('Visa & E-Visa Checker', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Verify 45-day exemption (25 countries) vs $25/$50 90-day E-Visa across 42 checkpoints &rarr;', 'vietnamguide-premium'); ?></span>
+                    <span><?php esc_html_e('Verify 45-day exemption (24 countries) vs $25/$50 90-day E-Visa across 83 checkpoints &rarr;', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-airport-arrival-checklist/')); ?>" class="vg-finder-tk-card vg-synergy-bridge">
                     <span class="vg-finder-tk-badge"><?php esc_html_e('Transit', 'vietnamguide-premium'); ?></span>

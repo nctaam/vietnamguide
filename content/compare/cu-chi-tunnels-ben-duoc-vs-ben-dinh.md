@@ -40,7 +40,7 @@ The table below summarizes the operational, spatial, and financial parameters se
 | Assessment Dimension | Ben Dinh (Mass Tourism Sector) | Ben Duoc (Historical Memorial Sector) |
 | :--- | :--- | :--- |
 | **Distance from Central Saigon (District 1)** | 50 km northwest (~90 minutes drive) | 70 km northwest (~120 to 140 minutes drive) |
-| **Standard Foreign Entry Fee** | 125,000 to 135,000 VND (~$5.30 USD) | 125,000 to 135,000 VND (~$5.30 USD) |
+| **Standard Foreign Entry Fee** | 135,000 VND (~$5.20 USD) | 135,000 VND (~$5.20 USD) |
 | **Domestic Entry Fee** | 35,000 VND (~$1.40 USD) | 35,000 VND (~$1.40 USD) |
 | **Tunnel Shaft Modifications** | Enlarged by 20%–30% with concrete reinforcement | Largely preserved at original military dimensions |
 | **Deepest Crawl Tier Accessible** | Level 1 (roughly 3 meters below surface) | Levels 1, 2, and 3 (plunging down to 9–10 meters) |
@@ -114,7 +114,7 @@ Key financial and procedural guidelines apply across both ranges:
 
 | Activity / Fee Item (2026) | Ben Dinh Sector | Ben Duoc Sector | Operational Notes |
 | :--- | :--- | :--- | :--- |
-| **Foreign Adult Entrance** | 125,000 VND ($5.00) | 125,000 VND ($5.00) | Includes mandatory documentary screening and surface guide |
+| **Foreign Adult Entrance** | 135,000 VND ($5.20) | 135,000 VND ($5.20) | Effective Feb 1, 2026 (35k entry + 100k guide/service) |
 | **Domestic / Student Entry** | 35,000 VND ($1.40) | 35,000 VND ($1.40) | Valid Vietnamese ID or student card checked at gate |
 | **Internal Electric Buggy** | Not required (compact 400 m loop) | 5,000 VND ($0.20) per ride | Covers the 800 m forest road from parking to the tunnel gate |
 | **AK-47 / M16 Live-Fire (10 rds)** | 600,000 VND ($24.00) | 600,000 VND ($24.00) | 60,000 VND ($2.40) per round; cash or Visa accepted |

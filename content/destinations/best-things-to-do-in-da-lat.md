@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1874
+word_count: 1891
 ---
 # Best Things to Do in Da Lat: Highlands & Waterfalls (2026)
 
@@ -52,13 +52,13 @@ The reference matrix below summarizes essential Da Lat highlights, current admis
 | Highlight / Attraction | Category | Distance from Center | Operating Hours | Standard Tariff (VND) | Strategic Visitor Advice |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Lang Biang Peak** | Mountain Trek / 4x4 Run | 12 km North (Lac Duong) | 07:00 – 17:00 daily | Entry 50,000 VND; shared jeep 120,000 VND roundtrip | Book a morning jeep to Radar Peak or start the 4-hour summit hike before 08:00 AM |
-| **Robin Hill Cable Car** | Scenic Aerial Transit | 3 km South (Robin Hill) | 07:30 – 16:30 daily | Roundtrip adult 120,000 VND; one-way 100,000 VND | Board early morning to glide above mist-filled pine valleys toward Truc Lam |
+| **Robin Hill Cable Car** | Scenic Aerial Transit | 3 km South (Robin Hill) | 07:30 – 16:45 (Mon–Fri lunch break 11:45–13:00) | Roundtrip adult 150,000 VND; one-way 120,000 VND | Board early morning to glide above mist-filled pine valleys toward Truc Lam |
 | **Truc Lam Zen Monastery** | Spiritual Heritage & Gardens | 5 km South (Tuyen Lam) | 05:00 – 18:00 daily | Free admission | Maintain quiet decorum; dress modestly covering shoulders and knees |
 | **Tuyen Lam Lake** | Kayaking / Lake Cruises | 6 km South | 24/7 open access | Boat charter 300,000 – 500,000 VND; kayak rental 200,000 VND | Rent a kayak at sunrise when surface waters are glass-calm and uncrowded |
 | **Datanla Falls Coaster** | Adventure / Coaster | 5 km South (Prenn Pass) | 07:00 – 17:00 daily | Alpine coaster roundtrip 200,000 – 250,000 VND | Excellent self-controlled brakes; avoid peak weekend afternoons to bypass coaster queues |
 | **Dinh III (Bao Dai Palace)** | Royal Art Deco History | 2.5 km Southwest | 07:00 – 17:30 daily | Adult entry 50,000 VND | Fabric shoe covers provided at entry; preserve historic 1930s parquet flooring |
 | **Crazy House (Hang Nga)** | Organic Architecture | 1.5 km Southwest | 08:30 – 18:00 daily | Adult entry 80,000 VND; child 30,000 VND | Narrow elevated catwalks require flat, non-slip footwear |
-| **Da Lat Railway Station** | Colonial Industrial Relic | 2 km East | 07:00 – 17:00 daily | Station entry 20,000 VND; Trai Mat tourist train 120,000 VND | Photogenic morning light illuminates 1930s stained-glass windows in the main hall |
+| **Da Lat Railway Station** | Colonial Industrial Relic | 2 km East | 07:00 – 17:00 daily | Station entry 50,000 VND (waived with train ticket); Trai Mat tourist train 70,000–200,000+ VND one-way | Photogenic morning light illuminates 1930s stained-glass windows in the main hall |
 | **Cau Dat Tea & Coffee** | High-Altitude Agronomy | 25 km Southeast | 07:00 – 17:00 daily | Grounds entry 90,000 VND; factory tour 150,000 VND | Depart Da Lat by 05:15 AM to witness spectacular cloud inversions over the valley |
 
 ---
@@ -82,7 +82,7 @@ Independent hikers skip the jeeps altogether. Starting directly from the park ga
 
 For an effortless aerial journey across Da Lat's iconic pine forests, head 3 kilometers south of the city center to **Robin Hill (Đồi Robin)**. Here, an Austrian-engineered ropeway system transports passengers 2.3 kilometers southward across undulating forested valleys to the gates of **Truc Lam Zen Monastery**.
 
-The 12-minute gondola glide operates between 07:30 and 16:30 daily, providing sweeping views of greenhouse agricultural valleys, mountain ridges, and the sparkling waters of Tuyen Lam Lake. Roundtrip tickets cost 120,000 VND for adults and 80,000 VND for children under 1.2 meters.
+The 12-minute gondola glide operates between 07:30 and 16:45 daily (Mon–Fri lunch pause 11:30–13:00), providing sweeping views of greenhouse agricultural valleys, mountain ridges, and the sparkling waters of Tuyen Lam Lake. Official Dalattourist tickets cost **150,000 VND** round-trip (**120,000 VND** one-way) for adults and **120,000 VND** round-trip (**100,000 VND** one-way) for children (`1.0m–1.2m`; under `1.0m` free).
 
 The cable car terminates at **Thiền Viện Trúc Lâm**, Vietnam's largest Zen Buddhist monastery complex. Founded in 1993 and belonging to the Truc Lam Yen Tu Zen tradition established by 13th-century King Tran Nhan Tong, the sanctuary features manicured botanical courtyards blooming with hydrangeas, weeping pines, and serene meditation halls overlooking the lake.
 
@@ -163,15 +163,15 @@ Da Lat's steep hills and winding pine corridors make point-to-point transport pr
 | Destination (From Hoa Binh Square) | Distance | Drive Time | 2026 GrabCar / Car Fare (One-Way) | 2026 Entry & Activity Tariff (VND / USD) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Crazy House (Hang Nga)** | 1.5 km | 5 mins | 25,000 VND ($1.00) GrabCar / 18,000 VND GrabBike | 80,000 VND ($3.20) adult / 30,000 VND ($1.20) child |
-| **Da Lat Railway Station** | 2.0 km | 6 mins | 32,000 VND ($1.28) GrabCar | 20,000 VND ($0.80) station; 150,000 VND ($6.00) Trai Mat train (7 km, 30 mins) |
+| **Da Lat Railway Station** | 2.0 km | 6 mins | 32,000 VND ($1.28) GrabCar | 50,000 VND ($1.95) station entry (waived with train ticket); 150,000 VND ($5.75) Trai Mat train (7 km, 30 mins) |
 | **Dinh III (Bao Dai Palace)** | 2.5 km | 7 mins | 40,000 VND ($1.60) GrabCar | 50,000 VND ($2.00) adult entry |
-| **Robin Hill Cable Car** | 3.0 km | 8 mins | 45,000 VND ($1.80) GrabCar | 120,000 VND ($4.80) roundtrip / 100,000 VND ($4.00) one-way (2.3 km, 12 mins) |
-| **Datanla Falls & Alpine Coaster** | 5.0 km | 12 mins | 75,000 VND ($3.00) GrabCar | 50,000 VND ($2.00) gate; 250,000 VND ($10.00) Coaster 3; 350,000 VND ($14.00) high ropes |
+| **Robin Hill Cable Car** | 3.0 km | 8 mins | 45,000 VND ($1.75) GrabCar | 150,000 VND ($5.75) roundtrip / 120,000 VND ($4.60) one-way (2.3 km, 12 mins) |
+| **Datanla Falls & Alpine Coaster** | 5.0 km | 12 mins | 75,000 VND ($2.90) GrabCar | 80,000 VND ($3.10) adult gate (50,000 VND child); 250,000 VND ($9.60) Coaster 3; 360,000 VND ($13.85) high ropes |
 | **Tuyen Lam Lake Marina** | 6.0 km | 15 mins | 90,000 VND ($3.60) GrabCar | 250,000 VND ($10.00) 2-hour kayak / 400,000 VND ($16.00) boat charter |
 | **Lang Biang Base Gate** | 12.0 km | 25 mins | 170,000 VND ($6.80) GrabCar | 50,000 VND ($2.00) entry + 120,000 VND ($4.80) shared 4x4 jeep (15 mins) |
 | **Cau Dat Tea Plantation** | 25.0 km | 40 mins | 320,000 VND ($12.80) GrabCar | 90,000 VND ($3.60) grounds / 150,000 VND ($6.00) 1927 tea factory tour |
-| **Elephant Falls & Linh An Pagoda** | 28.0 km | 45 mins | 380,000 VND ($15.20) GrabCar | 30,000 VND ($1.20) falls entry; Linh An Pagoda free (0 VND) |
-| **Pongour Waterfall** | 48.0 km | 65 mins | 850,000 VND ($34.00) roundtrip private car | 50,000 VND ($2.00) conservation entry; 15 mins walk down paved path |
+| **Elephant Falls & Linh An Pagoda** | 28.0 km | 45 mins | 380,000 VND ($15.20) GrabCar | Lower falls gorge & ticket gate closed; free (0 VND) panoramic view from Linh An Pagoda |
+| **Pongour Waterfall** | 48.0 km | 65 mins | 850,000 VND ($34.00) roundtrip private car | 20,000 VND ($0.80) adult entry (10,000 VND child); 15 mins walk down paved path or 15,000 VND/way shuttle |
 
 Grouping stops along geographic spokes cuts daily Grab costs in half. Pair Elephant Falls (28 km southwest) with Pongour Falls (48 km south) via a full-day private car charter (950,000 VND / $38.00 for 8 hours), because Grab availability drops sharply outside Duc Trong town. Travelers chasing specialty Arabica roasters, cascading highland routes, or coastal transfers down Khanh Le Pass can continue with our [Da Lat Coffee Farms Guide](/destinations/da-lat-coffee-farms-guide/), [Da Lat Waterfalls Guide](/destinations/da-lat-waterfalls-guide/), [Da Lat to Nha Trang Transport](/plan/da-lat-to-nha-trang-transport/), and [Ho Chi Minh City to Da Lat Transport](/plan/ho-chi-minh-city-to-da-lat-transport/).
 

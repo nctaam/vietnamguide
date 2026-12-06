@@ -7,11 +7,11 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1582
+word_count: 1585
 ---
 # Mai Chau to Pu Luong Transport (2026): Van vs Bike
 
-Connecting Mai Chau Valley in Hoa Binh Province with Pu Luong Nature Reserve in Thanh Hoa Province requires a 45 km to 65 km road transfer across two mountain river basins. No public bus links these valleys. Despite the short distance, municipal transit stops short of the stilt-house villages of Ban Lac and the terraced ridge retreats of Ban Don. Every traveler crossing between them must pick one of four road modes: pre-booked resort limousine shuttles, private 4-seat or 7-seat car charters, self-drive 110cc motorbikes, or local pillion motorbike taxis (xe ôm).
+Connecting Mai Chau Valley in Phu Tho Province (formerly Hoa Binh) with Pu Luong Nature Reserve in Thanh Hoa Province requires a 45 km to 65 km road transfer across two mountain river basins. No public bus links these valleys. Despite the short distance, municipal transit stops short of the stilt-house villages of Ban Lac and the terraced ridge retreats of Ban Don. Every traveler crossing between them must pick one of four road modes: pre-booked resort limousine shuttles, private 4-seat or 7-seat car charters, self-drive 110cc motorbikes, or local pillion motorbike taxis (xe ôm).
 
 Direct transit from Ban Lac in Mai Chau to Ban Don in central Pu Luong takes 1.5 hours along National Highway QL15 and Provincial Highway QL15C. Shared vans charge 180,000 VND to 250,000 VND ($7.20 to $10.00 USD) per seat. Private 4-seat sedans cost 650,000 VND to 800,000 VND ($26.00 to $32.00 USD) per vehicle. This 2026 operational guide covers exact highway junctions, village-to-village distances, motorbike rental surcharges, and steep road gradients across the reserve.
 

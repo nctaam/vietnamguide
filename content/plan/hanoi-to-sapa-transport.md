@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1578
+word_count: 1586
 ---
 ## CT05 Expressway vs Hanoi–Lao Cai Railway
 
@@ -27,7 +27,7 @@ By contrast, overnight sleeper trains (`SP3` and `SP4`) run 296 km along the met
          ├── Hanoi Station B (1 Tran Quy Cap, 21:30 SP4 / 22:00 SP3)
          ├── 8 hrs Overnight Train (Chapa / Sapaly / Vic Sapa: 680,000 - 3,600,000 VND)
          └── [Lao Cai Station 05:30 - 05:55]
-                ├── Public Bus #1 (45,000 VND, 65 mins) ──────────► [Sapa Stone Church]
+                ├── Public Bus #1 (26,000–28,000 VND, 65 mins) ───► [Sapa Stone Church]
                 └── Shared Minibus (100,000 VND) / Taxi (500,000 VND) ──► [Sapa Hotels]
 ```
 
@@ -53,7 +53,7 @@ All Sapa trains board from **Hanoi Railway Station Gate B (`Ga B`, 1 Tran Quy Ca
 * **VIP 2-Berth Private Charter Cabins (Chapa Suite, Vic Sapa Train, Sapaly VIP):** Priced at 2,800,000 VND to 3,600,000 VND ($112.00 to $144.00 USD) per cabin for two passengers. Ideal for couples or solo travelers wanting a private lockable room without sharing with strangers.
 
 Because the railway ends in Lao Cai city (100 meters elevation), every rail passenger must ascend 35 km up `QL4D` to Sapa (1,550 meters). Since the opening of the **612-meter Mong Sen Viaduct** (supported by 55-meter piers), vehicles bypass the notorious three-tier hairpin switchbacks (`Dốc Ba Tầng`), trimming the climb to 50–60 minutes. Three transfer choices wait outside Lao Cai Station at 05:30:
-1. **Public Bus #1 (Lao Cai – Sapa Shuttle):** Walk 80 meters to the left side of the station plaza. Orange-and-white Bus #1 departs every 20 to 30 minutes from 05:45 until 19:00, costing **45,000 VND ($1.80 USD)** per person and dropping passengers at Sapa Stone Church in 65 minutes.
+1. **Public Bus #1 (Lao Cai – Sapa Shuttle):** Walk 80 meters to the left side of the station plaza. Orange-and-white Bus #1 departs every 20 to 30 minutes from 05:45 until 19:00, costing **26,000–28,000 VND ($1.00–$1.10 USD)** per person and dropping passengers at Sapa Stone Church in 65 minutes.
 2. **Shared 16-Seat Tourist Minibus:** Pre-booked through your train operator or purchased at the regulated station kiosk for **70,000 VND to 100,000 VND ($2.80 to $4.00 USD)** per seat, including drop-off at central Sapa hotels.
 3. **Private 4-Seat or 7-Seat Station Taxi:** Costs **450,000 VND to 600,000 VND ($18.00 to $24.00 USD)** per car for a direct 50-minute run to your hotel lobby.
 
@@ -96,7 +96,7 @@ Use [Hanoi to Sapa: Sleeper Train vs Sleeper Bus (2026)](/plan/hanoi-to-sapa-tra
 Most 22-cabin VIP buses (G8 Open Tour, Inter Bus Lines, HK Buslines) lack onboard toilets, while select **Sao Viet** coaches include a compact chemical toilet. Every bus stops twice for 20 minutes at the Km 57 and Km 171/Km 237 service plazas along `CT05`.
 
 ### How do I get from Lao Cai Train Station to Sapa town at 05:30 AM?
-Walk 80 meters left of the station exit to board **Public Bus #1** for **45,000 VND ($1.80 USD)** per person (every 20–30 minutes from 05:45, reaching Sapa Stone Church in 65 minutes). Alternatively, take a **shared 16-seat minibus for 70,000–100,000 VND ($2.80–$4.00 USD)** with hotel drop-off, or a private taxi for **450,000–600,000 VND ($18.00–$24.00 USD)**.
+Walk 80 meters left of the station exit to board **Public Bus #1** for **26,000–28,000 VND ($1.00–$1.10 USD)** per person (every 20–30 minutes from 05:45, reaching Sapa Stone Church in 65 minutes). Alternatively, take a **shared 16-seat minibus for 90,000–200,000 VND ($3.50–$7.70 USD)** with hotel drop-off, or a private taxi for **450,000–600,000 VND ($17.50–$23.00 USD)**.
 
 ### Can I go straight from Noi Bai Airport (HAN) to Sapa without entering Hanoi?
 Yes. Noi Bai Airport sits at Km 0 of the `CT05` Expressway. **Sao Viet**, **G8 Sapa Open Tour**, and **HK Buslines** pick up passengers inside Terminal 1 and Terminal 2 lanes 45 minutes after departing downtown Hanoi (420,000–500,000 VND plus a 30,000 VND airport toll surcharge).

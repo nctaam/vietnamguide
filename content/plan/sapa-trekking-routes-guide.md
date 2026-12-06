@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1546
+word_count: 1561
 ---
 # Sapa Trekking Routes Guide: Trails, Difficulty & Maps (2026)
 
@@ -76,7 +76,7 @@ Mount Fansipan is Indochina's highest peak at 3,143m above sea level. Two drasti
 
 ### Sun World Cable Car vs Ground Trekking
 
-The Sun World Fansipan Legend cable car covers 6.3 km of mountain terrain in 15 minutes to 20 minutes. Round-trip tickets cost 750,000 VND to 850,000 VND per adult, with an additional 150,000 VND funicular fare to skip the final 600 stone summit steps.
+The Sun World Fansipan Legend cable car covers 6.3 km of mountain terrain in 15 minutes to 20 minutes. Round-trip tickets cost 850,000 VND ($32.70 USD) per adult flat daily (550,000 VND child 1.0–1.4m), with an optional 170,000 VND upward (150,000 VND downward) summit funicular fare to skip the final 600 stone summit steps.
 
 Hiking requires real physical commitment and proper mountaineering gear. The Trạm Tôn pass trailhead sits at 1,900m on highway QL4D. The round-trip covers 19 km of steep ascents, metal ladders, and rocky gullies. Trekkers overnight at Base Camp 2 at 2,800m in rustic wooden bunk shacks before making the pre-dawn push to the 3,143m summit for sunrise views.
 

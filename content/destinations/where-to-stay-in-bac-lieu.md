@@ -7,11 +7,11 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1595
+word_count: 1605
 ---
 # Where to Stay in Bac Lieu (2026): Best Hotels & Stays
 
-Bac Lieu balances Southern Delta heritage with green energy infrastructure. Travelers reach the provincial capital along **National Highway 1A (QL1A)**, positioned **280 km** (**5 hours 30 minutes to 6 hours**) southwest of Ho Chi Minh City and **110 km** (**2 hours 15 minutes**) south of Can Tho. Modern sleeper coaches operated by **Phuong Trang (FUTA Bus Lines)** run departures every **45 minutes** from Western Bus Station (`Bến xe Miền Tây`) in Ho Chi Minh City for **220,000–260,000 VND ($8.80–$10.40 USD)**. Most regional travelers treat the town as a quick transit pause before driving to Ca Mau. That schedule misses the quiet charm of the city center at dusk, when the river air cools down and noodle carts open along **Tran Phu Street**.
+Bac Lieu (merged into expanded Ca Mau Province in July 2025) balances Southern Delta heritage with green energy infrastructure. Travelers reach this former provincial capital along **National Highway 1A (QL1A)**, positioned **280 km** (**5 hours 30 minutes to 6 hours**) southwest of Ho Chi Minh City and **110 km** (**2 hours 15 minutes**) south of Can Tho. Modern sleeper coaches operated by **Phuong Trang (FUTA Bus Lines)** run departures every **45 minutes** from Western Bus Station (`Bến xe Miền Tây`) in Ho Chi Minh City for **220,000–260,000 VND ($8.80–$10.40 USD)**. Most regional travelers treat the town as a quick transit pause before driving to Ca Mau. That schedule misses the quiet charm of the city center at dusk, when the river air cools down and noodle carts open along **Tran Phu Street**.
 
 Downtown hotel rooms cluster within walking distance of the historic **Bac Lieu Prince Mansion (`Nhà Công tử Bạc Liêu`)**. Coastal resorts sit **8 km to 14 km** further southeast in **Nha Mat Ward (`Phường Nhà Mát`)**, facing the mudflats and offshore wind turbines.
 

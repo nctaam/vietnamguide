@@ -7,11 +7,11 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1564
+word_count: 1581
 ---
 # Can Tho to Chau Doc Transport: Bus, Limousine, and Cambodia Speedboat Guide
 
-Traveling from Can Tho northwest toward the Cambodian border brings passengers to Chau Doc, a vital riverine trading post situated along the Bassac River (Song Hau) in An Giang Province. Spanning 120 km along National Route 91 (Quoc Lo 91 or QL91), this overland corridor links the central delta with the border crossing at Vinh Xuong - Kaam Samnor and the pilgrimage sites around Sam Mountain (Nui Sam). The route traverses fertile agricultural districts, moving through O Mon, Thot Not, and the provincial capital of Long Xuyen before reaching Chau Doc.
+Traveling from Can Tho northwest toward the Cambodian border brings passengers to Chau Doc, a vital riverine trading post situated along the Bassac River (Song Hau) in An Giang Province. Spanning 120 km along National Route 91 (Quoc Lo 91 or QL91), this overland corridor links the central delta with the border crossing at Vinh Xuong - Kaam Samnor and the pilgrimage sites around Sam Mountain (Nui Sam). The route traverses fertile agricultural districts, moving through O Mon, Thot Not, and Long Xuyen (An Giang's eastern commercial hub and former provincial capital before the administrative center shifted to coastal Rach Gia in July 2025) before reaching Chau Doc.
 
 Overland travelers can choose from scheduled intercity coaches, 9-seat executive limousine vans, private car transfers, and self-directed motorcycle rides. FUTA Bus Lines (Phuong Trang) operates reliable hourly departures between the two cities, while private shared minivans offer rapid transit without long terminal detours. In addition, Chau Doc is the primary embarkation point for international riverine speedboats bound for Phnom Penh. This guide provides exact 2026 fares, terminal protocols, road conditions, border scam warnings, and onward transit logistics.
 

@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 13
-word_count: 2511
+word_count: 2514
 ---
 # Hoi An Street Food Guide: 9 Essential Dishes & Stalls (2026)
 
@@ -106,7 +106,7 @@ Hoi An chicken rice uses free-range country hens (*gà kiến*, weighing 1.2 kg 
 - **Cơm Gà Xí (47/2 Trần Hưng Đạo Street, 200 meters from Ba Le Well):** Open 11:00 to 19:30 (8.5 hours). Street-level plastic tables serving generous portions for 35,000 VND to 45,000 VND ($1.40 to $1.80 USD).
 
 ### 2. Mì Quảng (Quang-Style Turmeric Flat Noodles)
-Originating in Quang Nam province, **Mì Quảng** features 8 mm wide rice noodles tinted yellow with fresh turmeric juice or left pure white, topped with braised river shrimp, pork belly, and whole quail eggs in 80 ml of concentrated peanut-oil and shrimp-head gravy. Every bowl is served with a 15 cm toasted black-sesame rice cracker (*bánh tráng mè*, 5,000 VND / $0.20 USD extra) that diners break directly into the bowl alongside sliced banana blossom and roasted peanuts.
+Originating in Da Nang City (formerly Quang Nam), **Mì Quảng** features 8 mm wide rice noodles tinted yellow with fresh turmeric juice or left pure white, topped with braised river shrimp, pork belly, and whole quail eggs in 80 ml of concentrated peanut-oil and shrimp-head gravy. Every bowl is served with a 15 cm toasted black-sesame rice cracker (*bánh tráng mè*, 5,000 VND / $0.20 USD extra) that diners break directly into the bowl alongside sliced banana blossom and roasted peanuts.
 - **Mì Quảng Ông Hai (6A Trương Minh Lượng Street, 700 meters east of Old Town):** Open 07:30 to 21:00 (13.5 hours); bowls cost 35,000 VND to 45,000 VND ($1.40 to $1.80 USD).
 - **Mì Quảng Dì Hát (4 Phan Châu Trinh Street, street cart):** Open 17:30 to 22:00 (4.5 hours); bowls cost 30,000 VND to 40,000 VND ($1.20 to $1.60 USD).
 

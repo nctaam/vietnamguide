@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1553
+word_count: 1554
 ---
 ## Corridor Overview: Meter-Gauge Railway vs Expressway CT04
 
@@ -40,7 +40,7 @@ Choosing between the train and an expressway van depends on your destination. If
 | **Standard & First-Class Train** (HP1/HP2, LP2/LP3, LP5/LP6, LP7/LP8) | 95,000 – 180,000 VND ($3.80 – $7.20) | 2 hours 35 mins – 2 hours 50 mins | 4 daily runs each way | Hanoi / Long Bien Station to Hai Phong Station | Budget travelers staying in Hoan Kiem, motorbike shipping |
 | **9-Seat DCar Limousine** (Hai Au VIP, Hoang Long, Anh Huy) | 220,000 – 260,000 VND ($8.80 – $10.40) | 1 hour 30 mins – 2 hours (door-to-door) | Every 60 mins (05:00 AM – 09:00 PM) | Hoan Kiem / Cau Giay pickup to any central Hai Phong hotel | Business travelers, door-to-door convenience |
 | **Expressway 5B Coach** (Hai Au Bus, Anh Huy Đất Cảng, Doan Xuan) | 120,000 – 150,000 VND ($4.80 – $6.00) | 1 hour 20 mins – 1 hour 45 mins | Every 30–45 mins (05:30 AM – 08:30 PM) | Gia Lam / Nuoc Ngam to Thuong Ly, Niem Nghia, or Vinh Niem | Fast point-to-point budget transit without pre-booking |
-| **Private 4-Seat / 7-Seat Car** (Via CT04 Expressway) | 1,100,000 – 1,450,000 VND ($44.00 – $58.00) per vehicle | 1 hour 30 mins | 24/7 On-Demand | Any Hanoi address or Noi Bai Airport (HAN) to Hai Phong or Got Pier | Families of 3–5, direct airport transfers |
+| **Private 4-Seat / 7-Seat Car** (Via CT04 Expressway) | 1,100,000 – 1,450,000 VND ($44.00 – $58.00) per vehicle | 1 hour 30 mins | 24/7 On-Demand | Any Hanoi address or Noi Bai Airport (HAN) to Hai Phong or Dong Bai Ferry Terminal | Families of 3–5, direct airport transfers |
 
 ## Vietnam Railways: Schedule, Stations & "Hoa Phượng Đỏ" Carriages
 
@@ -88,7 +88,7 @@ Hai Phong serves two major tourist itineraries: day-trippers arriving for the cu
 
 **For the Hai Phong Street Food Tour:** Take the **HP1** (06:00 AM) or **LP2** (09:25 AM) train directly to **Hai Phong Railway Station** (75 Luong Khanh Thien). Step out of the French colonial terminal and walk within 600 meters to *Bánh Đa Cua Bà Cụ* (179 Cau Dat, 45,000 VND / $1.80 per bowl), *Nem Cua Bể Thuận Yến* (88 Tran Nhat Duat, 70,000 VND / $2.80), and *Dừa Dầm Hiền Béo* (124 Lach Tray, 30,000 VND / $1.20). Alternatively, rent a motorbike outside the station gates for **120,000 VND to 150,000 VND** ($4.80 to $6.00) per day before catching the **LP5** (03:00 PM), **LP7** (06:10 PM), or **HP2** (06:40 PM) train back to Hanoi.
 
-**For Cat Ba Island Connections:** Skip the train into downtown Hai Phong if your final destination is Cat Ba Island. Instead, book an integrated **Hanoi–Cat Ba combo ticket** with **Good Morning Cat Ba**, **Cat Ba Express**, or **Daiichi Travel** for **320,000 VND to 380,000 VND** ($12.80 to $15.20). These buses stay on Expressway CT04 past downtown Hai Phong, cross the 5.44 km Tan Vu–Lach Huyen Sea Bridge onto Cat Hai Island, and transfer you across the channel via the **Dong Bai – Cai Vieng Ferry** or the **Sun World Cat Hai Cable Car** (100,000 VND / $4.00, 10 minutes), reaching Cat Ba Town in 3.5 hours total.
+**For Cat Ba Island Connections:** Skip the train into downtown Hai Phong if your final destination is Cat Ba Island. Instead, book an integrated **Hanoi–Cat Ba combo ticket** with **Good Morning Cat Ba**, **Cat Ba Express**, or **Daiichi Travel** for **320,000 VND to 380,000 VND** ($12.80 to $15.20). These buses stay on Expressway CT04 past downtown Hai Phong, cross the 5.44 km Tan Vu–Lach Huyen Sea Bridge onto Cat Hai Island, and transfer you across the channel via the **Dong Bai – Cai Vieng Ferry** or the **Sun World Cat Hai Cable Car** (70,000 VND / $2.70 one-way, 10 minutes), reaching Cat Ba Town in 3.5 hours total.
 
 Pair this section with [Hanoi to Cat Ba Island Transport: Bus & Ferry Guide (2026)](/plan/hanoi-to-cat-ba-island-transport/), [Hanoi to Hue Transport (2026): Train, Flight or Bus](/plan/hanoi-to-hue-transport/), and [Hanoi to Ninh Binh Transport: Train, Van or Car?](/plan/hanoi-to-ninh-binh-transport/) when finalizing your itinerary and local transfers.
 

@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1472
+word_count: 1475
 ---
 Covering 530 km (329 miles) along Vietnam's South Central Coast, the corridor between Da Nang and Nha Trang in Khanh Hoa Province links two of the country's largest beachfront hubs. Three transit modes compete across this distance in 2026. You can fly nonstop in 1 hour 05 minutes, ride the Reunification Express railway for 9.5 to 10.5 hours past the granite headlands of Phu Yen, or book an overnight highway sleeper coach for 9.5 to 11 hours down the CT01 and QL1A trunk roads.
 
@@ -38,7 +38,7 @@ You board at **Da Nang Railway Station** (791 Hai Phong Street, Thanh Khe Distri
 
 Six daily southbound Reunification Express trains cover the 524 km track between Da Nang and Nha Trang. Picking the right departure hour determines whether you see the ocean cliffs or dark window glass.
 
-* **SE21 (Morning Coastal Express):** Departs Da Nang around 07:55–08:05 and reaches Nha Trang between 18:15 and 18:45 (10 hours 20 minutes). Clearing Phu Yen Province between 15:00 and 17:00, it offers afternoon sunlight as the train hugs the cliff edge over Vung Ro Bay and Dai Lanh Cape (Mui Dien).
+* **SE21 (Morning Coastal Express):** Departs Da Nang around 07:55–08:05 and reaches Nha Trang between 18:15 and 18:45 (10 hours 20 minutes). Clearing Dak Lak Province (formerly Phu Yen) between 15:00 and 17:00, it offers afternoon sunlight as the train hugs the cliff edge over Vung Ro Bay and Dai Lanh Cape (Mui Dien).
 * **SE5 (Morning North-South Express):** Leaves Da Nang around 04:25 and pulls into Nha Trang at 14:10 (9 hours 45 minutes). The early boarding hour is tough, but the entire run through Quang Ngai, Binh Dinh, Phu Yen, and Van Phong Bay unfolds in daylight.
 * **SE7 (Overnight Arrival Express):** Departs Da Nang around 17:25 and reaches Nha Trang at 03:35 (10 hours 10 minutes). Avoid this slot unless you book a sleeper berth and accept a pre-dawn arrival.
 * **SE3 & SE1 (Mainline Premier Trains):** SE3 departs Da Nang around 10:45–11:00 and arrives in Nha Trang at 20:15–20:30 (9 hours 30 minutes). SE1 leaves Da Nang around 12:40 and reaches Nha Trang at 21:55 (9 hours 15 minutes). Both run the newest shock-absorbed carriages on the network, though the final 90 minutes into Khanh Hoa happen after sunset.

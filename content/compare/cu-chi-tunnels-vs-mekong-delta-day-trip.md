@@ -7,13 +7,13 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 12
-word_count: 2372
+word_count: 2390
 ---
 # Cu Chi Tunnels vs Mekong Delta Day Trip: Which Is Better?
 
 For travelers spending 2 to 4 days (48 hours to 96 hours) in Ho Chi Minh City (Saigon), selecting a rural excursion outside the urban core almost always narrows to a choice between two contrasting destinations: the subterranean battlefield fortifications of the **Cu Chi Tunnels** (50 km to 70 km northwest) or the water-coconut canals and orchard islands of the **Mekong Delta** (80 km to 95 km southwest).
 
-Both excursions depart from central District 1 between 07:00 and 08:00, yet they deliver entirely different physical and sensory experiences. Cu Chi presents a sober, close-quarters encounter with 20th-century guerrilla warfare, 3-level underground military engineering dug 3 meters to 12 meters deep, and the physical realities of the Vietnam War. A day trip to the northern Mekong Delta, visiting the river ports of **My Tho** (Tien Giang Province, 72 km southwest) or **Ben Tre** (86 km southwest across the 2.8-kilometer Rach Mieu cable-stayed bridge), immerses visitors in tropical riverine agriculture, hand-rowed wooden sampans, coconut candy workshops, and orchard lunches.
+Both excursions depart from central District 1 between 07:00 and 08:00, yet they deliver entirely different physical and sensory experiences. Cu Chi presents a sober, close-quarters encounter with 20th-century guerrilla warfare, 3-level underground military engineering dug 3 meters to 12 meters deep, and the physical realities of the Vietnam War. A day trip to the northern Mekong Delta, visiting the river ports of **My Tho** (Dong Thap Province, formerly Tien Giang, 72 km southwest) or **Ben Tre** (86 km southwest across the 2.8-kilometer Rach Mieu cable-stayed bridge), immerses visitors in tropical riverine agriculture, hand-rowed wooden sampans, coconut candy workshops, and orchard lunches.
 
 If your Saigon schedule allows only a single out-of-city excursion, choosing between them depends on your available hours, tolerance for highway driving, knee and back mobility, and interest in military history versus river ecology.
 
@@ -28,7 +28,7 @@ If your Saigon schedule allows only a single out-of-city excursion, choosing bet
 | **Transit Duration (One Way)**| 1.5 hours to 2 hours via QL22 (75 minutes by speedboat) | 1.5 hours to 2.5 hours via CT01 Expressway & QL60 |
 | **Typical Tour Duration** | Half-day: 5 hours to 6 hours (07:30–13:30 or 12:30–18:30) | Full-day: 8 hours to 9.5 hours (07:30–17:00) |
 | **Physical Demands** | Crouching, crawling 20m to 100m through 0.8m x 0.6m tunnels | Stepping down 40 cm into low wooden sampan rowboats |
-| **Official Admission Fee** | Ben Dinh: 125,000 VND ($5.00); Ben Duoc: 110,000 VND ($4.40) | My Tho / Ben Tre pier & sampan pass: 150,000 VND ($6.00) to 250,000 VND ($10.00) |
+| **Official Admission Fee** | Ben Dinh & Ben Duoc: 135,000 VND ($5.20) foreign visitor rate | My Tho / Ben Tre pier & sampan pass: 150,000 VND ($6.00) to 250,000 VND ($10.00) |
 | **Public Bus Alternative** | Bus #13 from Ben Thanh + Bus #79/94: 17,000 VND ($0.68) to 25,000 VND ($1.00) in 2.5 hrs | FUTA / Phuong Trang coach from Mien Tay Station: 95,000 VND ($3.80) to 130,000 VND ($5.20) in 2 hrs |
 | **Optional Activities** | Live-fire shooting range: 55,000 VND ($2.20) to 65,000 VND ($2.60) per bullet | Village canal bicycle ride (3 km to 5 km) & honey tea tasting |
 | **Claustrophobia Factor** | High (30°C–34°C, 85% humidity inside unlit underground shafts) | Zero (open-air 1.5 km waterways and shaded orchards) |
@@ -151,7 +151,7 @@ Match your physical preferences and Saigon time budget to the right trip:
 ```
 
 ### Choose Cu Chi Tunnels If:
-- **Your Saigon schedule is under 48 hours**: A morning Cu Chi trip (07:30 to 13:15, 5.5 hours) leaves your entire afternoon from 13:30 to 18:00 open to visit the War Remnants Museum (admission 40,000 VND / $1.60 USD, 45 minutes after seeing the tunnels), Independence Palace (admission 65,000 VND / $2.60 USD), and Ben Thanh Market.
+- **Your Saigon schedule is under 48 hours**: A morning Cu Chi trip (07:30 to 13:15, 5.5 hours) leaves your entire afternoon from 13:30 to 18:00 open to visit the War Remnants Museum (admission 60,000 VND / $2.30 USD effective Oct 1, 2026, 45 minutes after seeing the tunnels), Independence Palace (admission 40,000 VND main hall or 80,000 VND / $3.10 USD with Exhibit Building), and Ben Thanh Market.
 - **You want primary historical context**: Inspecting 3-meter-deep underground command bunkers, air-raid ventilation shafts disguised as termite mounds, and 40 cm trapdoors provides tangible context that museum photographs cannot match.
 - **You want to minimize highway sitting**: Road transit to Ben Dinh (50 km, 90 minutes) or river speedboat transit from Bach Dang Pier (75 minutes) cuts 1.5 hours to 2 hours off the total travel time of a Mekong day trip.
 
@@ -172,9 +172,9 @@ No. The active wholesale floating markets of the Mekong Delta, led by **Cai Rang
 Experiencing Cai Rang requires a **2-day/1-night trip** (staying overnight at a Ninh Kieu riverside hotel in Can Tho for 650,000 VND / $26.00 USD to 1,200,000 VND / $48.00 USD and hiring a 05:15 sampan for 350,000 VND / $14.00 USD). Day trips from Saigon reach only My Tho (72 km) and Ben Tre (86 km), which feature canal sampan rides and orchard islands rather than floating markets.
 
 ### Which Cu Chi Tunnels sector is better to visit: Ben Dinh or Ben Duoc?
-**Ben Dinh** (50 km northwest of District 1, admission **125,000 VND / $5.00 USD**, 90 minutes drive) is visited by 90% of group tours because it is 20 km closer to Saigon and features tunnel shafts widened by 25% for foreign visitors. Between 09:30 and 11:30 it can feel crowded with 15+ tour buses and loud rifle noise from the shooting range.
+**Ben Dinh** (50 km northwest of District 1, foreign admission **135,000 VND / $5.20 USD**, 90 minutes drive) is visited by 90% of group tours because it is 20 km closer to Saigon and features tunnel shafts widened by 25% for foreign visitors. Between 09:30 and 11:30 it can feel crowded with 15+ tour buses and loud rifle noise from the shooting range.
 
-**Ben Duoc** (70 km northwest via QL22 and DT15, admission **110,000 VND / $4.40 USD**, 120 minutes drive) served as the actual Saigon–Gia Dinh Regional Command headquarters. It receives 80% fewer tour groups, preserves original narrower tunnel dimensions alongside widened test segments, and includes the 45-meter-tall **Ben Duoc Memorial Temple**. If booking a VIP small-group van (950,000 VND / $38.00 USD) or private car (1,250,000 VND / $50.00 USD), choose **Ben Duoc**.
+**Ben Duoc** (70 km northwest via QL22 and DT15, foreign admission **135,000 VND / $5.20 USD**, 120 minutes drive) served as the actual Saigon–Gia Dinh Regional Command headquarters. It receives 80% fewer tour groups, preserves original narrower tunnel dimensions alongside widened test segments, and includes the 45-meter-tall **Ben Duoc Memorial Temple**. If booking a VIP small-group van (950,000 VND / $38.00 USD) or private car (1,250,000 VND / $50.00 USD), choose **Ben Duoc**.
 
 ### What should I wear and bring on a Cu Chi Tunnels or Mekong Delta day trip?
 For **Cu Chi**, wear dark, breathable cotton or quick-dry athletic clothes that can brush against red laterite soil without staining, paired with closed-toe sneakers for climbing steep earthen stairs. Apply 20% to 30% DEET mosquito repellent before entering the shaded forest, carry a 500ml bottle of water (10,000 VND / $0.40 USD), and bring a small hand towel for 85% underground humidity.

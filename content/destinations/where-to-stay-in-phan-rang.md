@@ -7,11 +7,11 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1513
+word_count: 1521
 ---
 # Where to Stay in Phan Rang (2026): Hotels & Resorts
 
-Ringed by a horseshoe of granite mountains that block inland rain clouds, [Phan Rang](/destinations/where-to-stay-in-phan-rang/) (`Phan Rang-Tháp Chàm`, capital of Ninh Thuan Province) sits inside Vietnam's driest and sunniest coastal basin. While the rest of central Vietnam deals with heavy autumn deluges, Phan Rang records just `700 to 800 mm` of annual rainfall across 300+ days of bright sunshine, feeding sprawling table-grape vineyards, salt pans, and cactus-studded sand dunes.
+Ringed by a horseshoe of granite mountains that block inland rain clouds, [Phan Rang](/destinations/where-to-stay-in-phan-rang/) (`Phan Rang-Tháp Chàm`, historic capital of former Ninh Thuan, now part of expanded Khanh Hoa Province) sits inside Vietnam's driest and sunniest coastal basin. While the rest of central Vietnam deals with heavy autumn deluges, Phan Rang records just `700 to 800 mm` of annual rainfall across 300+ days of bright sunshine, feeding sprawling table-grape vineyards, salt pans, and cactus-studded sand dunes.
 
 Geography and wind dictate where you should book your hotel. **Cam Ranh International Airport (`CXR`)** lies 60 km north (1 hour 15 minutes via National Highway `QL1A` or the scenic coastal road `DT702`, 550,000 to 750,000 VND / $22 to $30 USD by private taxi), while **Thap Cham Railway Station** (`Ga Tháp Chàm`) sits 7 km west of the city center, welcoming daily North–South **Reunification Express** (`SE1/SE2`, `SE3/SE4`, `SE21/SE22`) trains from Ho Chi Minh City (5.5 to 6 hours, 320,000 to 650,000 VND / $13 to $26 USD) and [Nha Trang](/destinations/nha-trang-travel-guide/) (2 hours, 110,000 to 220,000 VND). Meanwhile, the dramatic granite cove of [Vinh Hy](/destinations/where-to-stay-in-vinh-hy/) sits 38 km northeast along coastal road `DT702` (45 minutes by car or rented motorbike), and highland [Da Lat](/destinations/da-lat-travel-guide/) rises 110 km northwest over the 1,500-meter Ngoan Muc Pass (`Đèo Ngoạn Mục`, `QL27`).
 

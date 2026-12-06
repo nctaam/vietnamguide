@@ -81,6 +81,490 @@ class TariffSentinelTests(unittest.TestCase):
             self.assertFalse(res['passed'])
             self.assertEqual(len(res['drifts']), 3)
 
+    def test_scan_theme_for_drifts_detects_2026_statutory_regressions(self):
+        """scan_theme_for_drifts must catch plural Resolutions 128/NQ-CP, 42 ports, 25-country 45-day, Belarus 45d, Myanmar 14d, Panama 30d, Cu Chi 125k, Hon Thom 650k, Ba Na 950k, Thang Long 70k, and 63 provinces."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+            (tmp_inc / 'guide-visa-checker.php').write_text(
+                "<?php\n"
+                "$ports = '42 Ports Total';\n"
+                "$by = ['BY' => ['cat' => 'exemption_45', 'days' => 45]];\n"
+                "$mm = ['MM' => ['cat' => 'exemption_14', 'days' => 14]];\n"
+                "$pa = ['PA' => ['cat' => 'exemption_30', 'days' => 30]];\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'sample.md').write_text(
+                "Under Resolutions 128/NQ-CP, 25 countries get 45-day visa-free entry across 63 provinces.\n"
+                "Imperial Citadel of Thang Long costs 70,000 VND, Ngoc Son Temple 30,000 VND, Cu Chi Ben Dinh 125,000 VND.\n"
+                "Ba Na Hills costs 950,000 VND and Hon Thom Cable Car costs 650,000 VND.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 11)
+
+    def test_scan_theme_for_drifts_detects_deep_review_statutory_regressions(self):
+        """scan_theme_for_drifts must catch Cam Ranh Seaport, Phu Quoc domestic transit wording, deprecated primary portal_url, SGN T3 Vietjet inversion, War Remnants 40k, Independence Palace 65k, Con Dao Prison 50k, Cu Lao Cham 170k, Datanla 50k, Ha Tien 310k, Bus 86 50k, Metro 2A 15k, Cat Ba cable car 150k, Decree 168/2024/2026, Tet 2027 Feb 3-11, and Ba Be 46k."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+            (tmp_inc / 'guide-visa-checker.php').write_text(
+                "<?php\n"
+                "$port = 'Cam Ranh Seaport (Khanh Hoa)';\n"
+                "$pq = 'without leaving the domestic transit terminal';\n"
+                "$links = ['portal_url' => 'https://evisa.xuatnhapcanh.gov.vn/'];\n",
+                encoding='utf-8',
+            )
+            (tmp_inc / 'guide-photo-dispatch.php').write_text(
+                "<?php\n"
+                "$c = '170,000 VND (Cù Lao Chàm) and Datanla Waterfall costs 50,000 VND entry';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'regression.md').write_text(
+                "T3 Domestic for Vietnam Airlines and VietJet Air.\n"
+                "War Remnants Museum costs 40,000 VND and Independence Palace charges 65,000 VND.\n"
+                "Con Dao Prison Complex (50,000 VND) and Ba Be National Park (46,000 VND).\n"
+                "Ha Tien to Phu Quoc ferry 310,000 VND; Express Bus 86: 50,000 VND; Metro Line 2A costs 15,000 VND.\n"
+                "Cat Hai cable car 100,000-150,000 VND; Decree 168/2024/2026; Feb 3 – Feb 11, 2027.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 14)
+
+    def test_scan_theme_for_drifts_covers_root_templates_patterns_js_and_registry(self):
+        """scan_theme_for_drifts must scan top-level templates, patterns/*.php, assets/js/toolkit-*.js, and ops/route_registry.json for Round 2 regressions while ignoring annotated historical province labels."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            tmp_inc = root / 'inc'
+            tmp_patterns = root / 'patterns'
+            tmp_js = root / 'assets' / 'js'
+            tmp_content = root / 'content'
+            tmp_inc.mkdir(parents=True)
+            tmp_patterns.mkdir(parents=True)
+            tmp_js.mkdir(parents=True)
+            tmp_content.mkdir(parents=True)
+
+            (root / 'front-page.php').write_text(
+                "<?php\n$fx = '1 USD ≈ 25,500 VND';\n$v = 'Verify bilateral visa exemptions (up to 45 days)';\n",
+                encoding='utf-8',
+            )
+            (root / 'search.php').write_text(
+                "<?php\n$q = '25 countries under Resolutions 44/NQ-CP and 42 official entry border gates';\n",
+                encoding='utf-8',
+            )
+            (tmp_patterns / 'sample.php').write_text(
+                "<?php\n$p = 'Line 2A & Line 3 (9,000–19,000 VND)';\n",
+                encoding='utf-8',
+            )
+            (tmp_js / 'toolkit-visa-checker.js').write_text(
+                "const note = 'international-to-domestic transfer where immigration clearance occurs at PQC';\n",
+                encoding='utf-8',
+            )
+            # Ensure .min.js is skipped so drifts are not double-counted
+            (tmp_js / 'toolkit-visa-checker.min.js').write_text(
+                "const note='1 USD ≈ 25,500 VND';",
+                encoding='utf-8',
+            )
+            (tmp_inc / 'seo-clusters.php').write_text(
+                "<?php\n$c = ['addressRegion' => 'Thua Thien Hue'];\n",
+                encoding='utf-8',
+            )
+            reg_path = root / 'route_registry.json'
+            reg_path.write_text(
+                json.dumps({
+                    'routes': [
+                        {
+                            'path': 'destinations/test',
+                            'description': '200,000 VND royal tomb combo tickets with 2026 prices rates in VND and craft beer 2026 VND room prices.',
+                        }
+                    ]
+                }),
+                encoding='utf-8',
+            )
+            (tmp_content / 'regressions.md').write_text(
+                "Ha Long Bay Route 1 costs 290,000 VND; Ha Tien ferry costs 330,000–390,000 VND.\n"
+                "Tickets cost 150,000 VND ($6.00 USD) for adults; Ba Na Hills costs 900,000 VND.\n"
+                "Sleeper buses operated by Phuong Trang or Thanh Buoi; e-Visa $25 USD (635,000 VND).\n"
+                "Located in Quang Binh Province.\n"
+                "Clean annotated reference: Quang Tri Province (formerly Quang Binh).\n",
+                encoding='utf-8',
+            )
+
+            res = scan_theme_for_drifts(
+                theme_inc_dir=tmp_inc,
+                content_dir=tmp_content,
+                theme_root_dir=root,
+                registry_path=reg_path,
+            )
+            self.assertFalse(res['passed'])
+            self.assertIn('front-page.php', res['scanned_files'])
+            self.assertIn('search.php', res['scanned_files'])
+            self.assertIn('patterns/sample.php', res['scanned_files'])
+            self.assertIn('assets/js/toolkit-visa-checker.js', res['scanned_files'])
+            self.assertNotIn('assets/js/toolkit-visa-checker.min.js', res['scanned_files'])
+            self.assertIn('ops/route_registry.json', res['scanned_files'])
+            self.assertGreaterEqual(len(res['drifts']), 14)
+
+            # Verify annotated historical reference alone passes cleanly
+            (tmp_content / 'regressions.md').write_text(
+                "Quang Tri Province (formerly Quang Binh) and Hue City (formerly Thua Thien Hue) are accurate post-2025 labels.\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=root / 'empty_inc', content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Annotated historical province caused false positive: {clean_res}")
+
+    def test_scan_theme_for_drifts_closes_decimal_span_defunct_qualifier_and_pwa_blind_spots(self):
+        """Hardened sentinel must catch tariffs separated by decimal numbers (2.0 km, 1.5 hours), match-local defunct province bypasses (historic on same line + plural provinces), offline.html, vietnamguide-core.php, 8 UNESCO count, diacritic Thanh Buoi, Fansipan 950k, Phong Nha 550k boat, and Tuan Chau 40k port fee."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            tmp_inc = root / 'inc'
+            tmp_content = root / 'content'
+            tmp_wp = root / 'wordpress'
+            tmp_mu = tmp_wp / 'wp-content' / 'mu-plugins'
+            tmp_inc.mkdir(parents=True)
+            tmp_content.mkdir(parents=True)
+            tmp_mu.mkdir(parents=True)
+
+            (tmp_wp / 'offline.html').write_text(
+                "<html><body>e-Visa valid at 42 gates nationwide.</body></html>\n",
+                encoding='utf-8',
+            )
+            (tmp_mu / 'vietnamguide-core.php').write_text(
+                "<?php\n$e = ['@type' => 'AdministrativeArea', 'name' => 'Ha Giang'];\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'decimal_and_deep.md').write_text(
+                "| Imperial Citadel of Thang Long | 2.0 km | 70,000 VND |\n"
+                "| Ngoc Son Temple | 0.1 km | 30,000 VND |\n"
+                "Cu Chi Tunnels (1.5 hours, 125,000 VND) and heritage train (2.5 hours, 180,000–231,000 VND).\n"
+                "HD1 and HD3 northbound depart Hue.\n"
+                "Vietnam holds 8 UNESCO World Heritage Sites.\n"
+                "Sleeper buses operated by Phương Trang or Thành Bưởi.\n"
+                "Fansipan Legend Cable Car terminal (850,000 VND weekday / 950,000 VND Saturdays).\n"
+                "Phong Nha Cave (150,000 VND ticket plus 550,000 VND dragon boat).\n"
+                "Metro Line 2A costs 8,000–15,000 VND (day pass 30,000 VND).\n"
+                "Passengers pay a 40,000 VND ($1.60 USD) Tuan Chau municipal port fee.\n"
+                "Historic citadel in Quang Binh Province.\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'plural_province.md').write_text(
+                "Download offline navigation data for Ha Giang and Cao Bang provinces.\n",
+                encoding='utf-8',
+            )
+
+            res = scan_theme_for_drifts(
+                theme_inc_dir=tmp_inc,
+                content_dir=tmp_content,
+                wp_root_dir=tmp_wp,
+            )
+            self.assertFalse(res['passed'])
+            self.assertIn('wordpress/offline.html', res['scanned_files'])
+            self.assertIn('wordpress/wp-content/mu-plugins/vietnamguide-core.php', res['scanned_files'])
+            self.assertGreaterEqual(len(res['drifts']), 13, f"Expected >= 13 drifts, got {len(res['drifts'])}: {res['drifts']}")
+
+            # Verify valid historical artisan migration and annotated labels do not false-positive
+            (tmp_content / 'decimal_and_deep.md').write_text(
+                "Founded by 16th-century artisans migrating from Thanh Hoa and Nam Dinh provinces.\n"
+                "Quang Tri Province (formerly Quang Binh) and Tuyen Quang (formerly Ha Giang) are current.\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'plural_province.md').unlink()
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Unexpected false positive on clean historical context: {clean_res}")
+
+    def test_scan_theme_for_drifts_detects_stale_res202_provincial_capitals(self):
+        """Hardened sentinel must flag stale pre-July-2025 provincial capital claims (Tuy Hoa, Long Xuyen, Bac Lieu, Ben Tre, Kon Tum, Tam Ky, Pleiku, Can Tho) while permitting annotated historical labels and valid post-2025 centers (Dong Hoi, Rach Gia, Quy Nhon, Buon Ma Thuot, Lai Chau)."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            tmp_inc = root / 'inc'
+            tmp_content = root / 'content'
+            tmp_inc.mkdir(parents=True)
+            tmp_content.mkdir(parents=True)
+
+            (tmp_content / 'phu-yen-travel-guide.md').write_text(
+                "[Central: Tuy Hoa Provincial Capital]\n"
+                "| (Provincial Capital) | urban beach |\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'where-to-stay-in-an-giang.md').write_text(
+                "Long Xuyen is the administrative and commercial capital of An Giang province.\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'where-to-stay-in-ben-tre.md').write_text(
+                "Cross the bridge south of the provincial capital into coconut lanes.\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'where-to-stay-in-kon-tum.md').write_text(
+                "Most travelers treat the provincial capital of Kon Tum as a two-night anchor.\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'da-nang-to-quy-nhon-transport.md').write_text(
+                "Tracks pass the provincial capital of Tam Ky.\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'ho-chi-minh-city-to-can-tho-transport.md').write_text(
+                "Connecting HCMC with the provincial capital of the Mekong Delta.\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'quy-nhon-to-phu-yen-coastal-drive.md').write_text(
+                "Drive south to Tuy Hoa, the coastal capital of Dak Lak Province.\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'where-to-stay-in-pleiku.md').write_text(
+                "Pleiku is the commercial capital of Gia Lai Province.\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'nha-trang-to-quy-nhon-transport.md').write_text(
+                "+-- 135 km: Tuy Hoa City (Phu Yen Provincial Capital, Da Rang River Bridge)\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'hanoi-to-ba-be-transport.md').write_text(
+                "[Bac Kan Provincial City]\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'multi-line-and-multi-drift.md').write_text(
+                "| Tuy Hoa City         | Coast |\n"
+                "| (Provincial Capital) | 35 km |\n"
+                "Long Xuyen, the capital of An Giang, and Dong Ha, capital of Quang Tri.\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round3_factual_drifts.md').write_text(
+                "Vietnam operates three UNESCO Global Geoparks.\n"
+                "Ganh Da Dia is a UNESCO-recognized geological wonder.\n"
+                "| MobiFone | State Commission for Capital Management |\n"
+                "Watch the Dragon Bridge breathe fire on Saturday and Sunday at 21:00.\n"
+                "Ride Free VinBus Route 17 (0 VND) from PQC Airport to Grand World.\n"
+                "Hoa Lo Prison Relic (50,000 VND entry, 45,000 VND audio guide).\n",
+                encoding='utf-8',
+            )
+            (tmp_inc / 'guide-aio.php').write_text(
+                "<?php\n$d = 'Choose which UNESCO World Heritage Sites in Vietnam fit your route, with 2025 updates.';\n",
+                encoding='utf-8',
+            )
+
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            flagged_files = {d['file'] for d in res['drifts']}
+            for expected_file in [
+                'content/phu-yen-travel-guide.md',
+                'content/where-to-stay-in-an-giang.md',
+                'content/where-to-stay-in-ben-tre.md',
+                'content/where-to-stay-in-kon-tum.md',
+                'content/da-nang-to-quy-nhon-transport.md',
+                'content/ho-chi-minh-city-to-can-tho-transport.md',
+                'content/quy-nhon-to-phu-yen-coastal-drive.md',
+                'content/where-to-stay-in-pleiku.md',
+                'content/nha-trang-to-quy-nhon-transport.md',
+                'content/hanoi-to-ba-be-transport.md',
+                'content/multi-line-and-multi-drift.md',
+                'content/round3_factual_drifts.md',
+                'guide-aio.php',
+            ]:
+                self.assertIn(expected_file, flagged_files, f"Expected drift in {expected_file}, got: {res['drifts']}")
+
+            multi_drifts = [d for d in res['drifts'] if d['file'] == 'content/multi-line-and-multi-drift.md']
+            self.assertGreaterEqual(len(multi_drifts), 2, f"Expected multi-line table AND prose drifts, got: {multi_drifts}")
+            factual_drifts = [d for d in res['drifts'] if d['file'] == 'content/round3_factual_drifts.md']
+            self.assertGreaterEqual(len(factual_drifts), 6, f"Expected >= 6 factual drifts, got: {factual_drifts}")
+
+            # Verify valid post-July-2025 administrative centers and annotated former capitals pass cleanly
+            for f in tmp_content.glob('*.md'):
+                f.unlink()
+            (tmp_inc / 'guide-aio.php').unlink()
+            (tmp_content / 'where-to-stay-in-ben-tre.md').write_text(
+                "This former provincial capital (merged into Vinh Long Province in July 2025) stays compact.\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'valid-centers.md').write_text(
+                "Dong Hoi is the coastal administrative center of expanded Quang Tri Province (formerly Quang Binh).\n"
+                "Rach Gia is the administrative center of expanded An Giang Province; Long Xuyen is the former provincial capital.\n"
+                "Lai Chau City (Provincial Capital) and Quang Ngai provincial capital remain unchanged or seated centers.\n"
+                "Phan Rang (historic capital of former Ninh Thuan) and Tam Ky (former provincial capital of Quang Nam).\n"
+                "Vietnam operates four UNESCO Global Geoparks (Dong Van, Cao Bang, Dak Nong, Lang Son).\n"
+                "Ganh Da Dia is a National Special Heritage geological wonder.\n"
+                "| MobiFone | Ministry of Public Security (transferred Feb 2025) |\n"
+                "Dragon Bridge breathes fire every Friday, Saturday, and Sunday at 21:00.\n"
+                "VinBus Routes 17 & 19 charge 20,000–50,000 VND since Jan 1, 2026 (internal North Island V-shuttles remain free).\n"
+                "Hoa Lo Prison Relic costs 50,000 VND entry plus 50,000 VND audio guide.\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid post-2025 centers caused false positive: {clean_res}")
+
+    def test_round4_ground_truth_drift_rules(self):
+        """Regression test for Round 4 verified 2026 drifts: VinWonders 1.05M, Safari 950k, Landmark 81 300k/500k, Perfume Pagoda 230k, abbreviated shorthand, Bamboo Airways suspension, and Shark Jaws demolition."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            (tmp_content / 'round4_drifts.md').write_text(
+                "VinWonders Nha Trang cable car pass costs 950,000 VND adult and 710,000 VND child.\n"
+                "Vinpearl Safari Phu Quoc costs 750,000 VND adult.\n"
+                "Landmark 81 SkyView costs 810,000 VND per adult (or 420,000 VND weekday).\n"
+                "Perfume Pagoda combined ticket and boat costs 205,000 VND.\n"
+                "See Hang Mua (100k VND), Trang An Route 2 (250k), and Cu Chi Tunnels (125k).\n"
+                "Flights are operated by Vietnam Airlines, Vietjet Air, and Bamboo Airways.\n"
+                "Located 300 meters from Shark Jaws square.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 7, f"Expected >= 7 Round 4 drifts, got: {res['drifts']}")
+
+            (tmp_content / 'round4_drifts.md').write_text(
+                "VinWonders Nha Trang cable car pass costs 1,050,000 VND adult and 800,000 VND child.\n"
+                "Vinpearl Safari Phu Quoc costs 950,000 VND adult (1,500,000 VND 1-day combo with VinWonders).\n"
+                "Landmark 81 SkyView costs 300,000 VND Mon-Fri and 500,000 VND weekend.\n"
+                "Perfume Pagoda combined ticket and boat costs 230,000 VND (cable car 260,000 VND).\n"
+                "See Hang Mua (150k VND), Trang An Route 2 (300k), and Cu Chi Tunnels (135k).\n"
+                "Flights are operated by Vietnam Airlines, Vietjet Air, Vietravel Airlines, Pacific Airlines, and Sun PhuQuoc Airways.\n"
+                "Note: Bamboo Airways suspended scheduled flights in Q3 2026 while undergoing restructuring.\n"
+                "Located 300 meters south of Dong Kinh Nghia Thuc Square.\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 4 facts triggered false positive: {clean_res}")
+
+    def test_round5_ground_truth_drift_rules(self):
+        """Regression test for Round 5 verified 2026 drifts: Sun PhuQuoc 9G IATA, Cannon Fort closure, Hospital Cave open, Lan Ha 120k, Tea Resort Prenn 220k, Ga Da Lat 50k, Metro Line 3 15k cap, and abolished MOT/MIC ministries."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            (tmp_content / 'round5_drifts.md').write_text(
+                "| **Sun PhuQuoc Airways (`SPA`)** | Leisure Carrier |\n"
+                "| **Cannon Fort Viewpoint** | Summit | 50,000 VND |\n"
+                "Hospital Cave between 1963 and 1965 remains closed to tourists for structural safety audits.\n"
+                "[Ben Beo Harbor Terminal] (Municipal port levy: 80,000 VND included)\n"
+                "Prenn Waterfall (open 07:30 to 17:00, entry 50,000 VND adult).\n"
+                "| **Da Lat Railway Station** | Relic | 2 km | 07:00 | Station entry 20,000 VND |\n"
+                "Line 2A & Line 3 Nhon–Cau Giay (8.5 km): 9,000 VND ($0.35) to 19,000 VND ($0.75).\n"
+                "Verified against Ministry of Transport (MOT) and Ministry of Information and Communications (MIC).\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 8, f"Expected >= 8 Round 5 drifts, got: {res['drifts']}")
+
+            (tmp_content / 'round5_drifts.md').write_text(
+                "| **Sun PhuQuoc Airways (`9G`)** | Leisure Carrier (ICAO SPQ) |\n"
+                "| **Cannon Fort Viewpoint** | Temporarily closed (barricaded since late 2023) |\n"
+                "Hospital Cave (Hang Quan Y) is open daily 08:00-17:00 (80,000 VND adult).\n"
+                "[Ben Beo Harbor Terminal] (Lan Ha Bay statutory day fee: 120,000 VND adult under Res 47/2025)\n"
+                "Prenn Waterfall (Tea Resort Prenn) admission is 220,000 VND adult (110,000 VND child).\n"
+                "| **Da Lat Railway Station** | Relic | 2 km | 07:00 | Station entry 50,000 VND |\n"
+                "Line 2A: 9,000-19,000 VND; Line 3 Nhon–Cau Giay (8.5 km): 9,000-15,000 VND cash.\n"
+                "Verified against Ministry of Construction (MOC, incorporating former MOT) and Ministry of Science and Technology (formerly MIC).\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 5 facts triggered false positive: {clean_res}")
+
+    def test_round6_da_lat_and_lan_ha_table_drift_rules(self):
+        """Regression test for broadened Da Lat station/Elephant/Pongour/Dambri and Lan Ha 80k drift rules."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            (tmp_content / 'round6_drifts.md').write_text(
+                "| **Da Lat Railway Station** | 2.0 km | 20,000 VND ($0.80) station; 150,000 VND Trai Mat |\n"
+                "| **Elephant Falls & Linh An Pagoda** | 28 km | 30,000 VND ($1.20) falls entry; Linh An Pagoda free |\n"
+                "| **Pongour Waterfall** | 48 km | 50,000 VND ($2.00) conservation entry |\n"
+                "The general entrance ticket for the Dambri complex is 50,000–80,000 VND per person.\n"
+                "Boat trips from Ben Beo Port covering the 80,000 VND Lan Ha Bay entrance ticket.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 5, f"Expected >= 5 Round 6 drifts, got: {res['drifts']}")
+
+            (tmp_content / 'round6_drifts.md').write_text(
+                "| **Da Lat Railway Station** | 2.0 km | 50,000 VND ($1.95) station entry (waived with train ticket) |\n"
+                "| **Elephant Falls & Linh An Pagoda** | 28 km | Lower falls gorge closed; free (0 VND) view from Linh An Pagoda |\n"
+                "| **Pongour Waterfall** | 48 km | 20,000 VND ($0.80) adult entry (10,000 VND child) |\n"
+                "The all-inclusive ticket for the Dambri Eco-Tourism Complex is **250,000 VND ($9.60 USD)** adult.\n"
+                "Boat trips from Ben Beo Port covering the 120,000 VND Lan Ha Bay entrance ticket (Res. 47/2025/NQ-HDND).\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 6 facts triggered false positive: {clean_res}")
+
+    def test_round7_boost_drift_rules(self):
+        """Regression test for Round 7 verified 2026 drifts: Hai Au seaplane cessation, Bamboo shorthand at T3, Hiep Phuoc-Con Dao closure, Ha Long Bell 505 suspension, and War Remnants 40k-60k range."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            (tmp_content / 'round7_drifts.md').write_text(
+                "Terminal T3 (Vietnam Airlines Group, Bamboo, Vietravel) handles domestic departures.\n"
+                "For aerial photography, Hai Au Aviation operates 12-passenger Cessna seaplanes from Noi Bai.\n"
+                "Board the ferry from Hiep Phuoc to Con Dao which departs daily.\n"
+                "Book a Bell 505 helicopter scenic flight over Ha Long Bay for 2,400,000 VND.\n"
+                "War Remnants Museum adult admission is 40,000 VND to 60,000 VND.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 5, f"Expected >= 5 Round 7 drifts, got: {res['drifts']}")
+
+            (tmp_content / 'round7_drifts.md').write_text(
+                "Terminal T3 (Vietnam Airlines Group, Vietravel Airlines, Sun PhuQuoc Airways) handles domestic departures.\n"
+                "Hai Au Aviation permanently ceased Ha Long Bay seaplane tours on April 1, 2026.\n"
+                "The legacy Hiep Phuoc to Con Dao ferry ceased permanently and relocated to Nha Rong - Khanh Hoi Port.\n"
+                "Local Bell 505 helicopter sightseeing flights over Ha Long Bay remain suspended since April 2023.\n"
+                "War Remnants Museum adult admission is 60,000 VND effective Oct 1, 2026.\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 7 facts triggered false positive: {clean_res}")
+
+    def test_round8_sgn_bus109_bengot_tpbank_vinbus_haiau_table_drift_rules(self):
+        """Regression test for Round 8 verified 2026 drifts: Bus 109 T3-only & 22:30 cutoff, Ben Got closure, TPBank ~3.3% fee, Phu Quoc paid VinBus, Bamboo Hybrid carrier row, and Hai Au seaplane price table row."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            (tmp_content / 'round8_drifts.md').write_text(
+                "Hai Au Aviation Seaplane $160-$220 USD one-way 45 mins flight.\n"
+                "Bus 109 runs every 20-30 mins from 05:45 to 23:45 via T3/T2/T1.\n"
+                "Keep lodging near Ben Got strictly for Cat Ba transit stopovers.\n"
+                "VPBank & TPBank ATMs: 5,000,000 VND limit; 0 VND local surcharge.\n"
+                "VinBus electric shuttle network across the island is completely free of charge.\n"
+                "Bamboo Airways Hybrid regional carrier operates domestic routes.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 6, f"Expected >= 6 Round 8 drifts, got: {res['drifts']}")
+
+            (tmp_content / 'round8_drifts.md').write_text(
+                "Hai Au Aviation permanently ceased Ha Long Bay seaplane tours on April 1, 2026.\n"
+                "Bus 109 serves Domestic T3 only (no longer stops at T1/T2) from 05:30 to 22:30 for 15,000 VND.\n"
+                "Dong Bai Ferry Terminal replaced the decommissioned Ben Got pier in March 2024.\n"
+                "TPBank now charges ~3.3% on foreign cards; VPBank remains 0 VND local fee.\n"
+                "External public VinBus routes in Phu Quoc transitioned to paid 20,000-50,000 VND fares.\n"
+                "Note: Bamboo Airways suspended scheduled flights while Sun PhuQuoc Airways (9G) operates actively.\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 8 facts triggered false positive: {clean_res}")
+
 
 if __name__ == '__main__':
     unittest.main()

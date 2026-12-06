@@ -7,11 +7,11 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1442
+word_count: 1461
 ---
 # Can Tho to Ca Mau Transport: Bus, Limousine, and Dat Mui Transit Guide
 
-Traversing from Can Tho to Ca Mau takes travelers across the deep south of Vietnam's Mekong Delta. Covering 150 km along National Route 1A (Quoc Lo 1A or QL1A), this overland route links the delta's primary economic river hub with the southernmost provincial capital of the nation. The journey crosses flat agricultural lowlands, passing through Hau Giang and Bac Lieu provinces before arriving in Ca Mau city, the primary staging point for expeditions to the mangrove forests of Dat Mui (Cape Ca Mau).
+Traversing from Can Tho to Ca Mau takes travelers across the deep south of Vietnam's Mekong Delta. Covering 150 km along National Route 1A (Quoc Lo 1A or QL1A), this overland route links the delta's primary economic river hub with the southernmost provincial capital of the nation. The journey crosses flat agricultural lowlands, passing through expanded Can Tho City (including former Hau Giang and Soc Trang) into Ca Mau Province (including former Bac Lieu) before arriving in Ca Mau city, the primary staging point for expeditions to the mangrove forests of Dat Mui (Cape Ca Mau).
 
 Overland travelers can choose between scheduled express intercity coaches, 9-seat VIP limousine vans, private car charters, or self-directed motorbikes. FUTA Bus Lines (Phuong Trang) runs express sleeper and seating coaches hourly, while boutique operators like Vu Linh and Giap Diep provide direct hotel pickups and door-to-door transit. This guide outlines exact 2026 fares, terminal protocols, highway conditions, scam warnings, and onward connections to the southernmost tip of Vietnam.
 
@@ -79,7 +79,7 @@ For family units, elderly travelers, or those carrying bulky photography equipme
 - **Rates**: Standard 4-seat sedans (Toyota Vios, Hyundai Accent) charge 1,400,000 to 1,500,000 VND ($56.00–$60.00 USD) one-way, including highway tolls and fuel. Larger 7-seat SUVs (Toyota Innova, Mitsubishi Xpander) charge 1,700,000 to 1,800,000 VND ($68.00–$72.00 USD).
 - **Reliable Fleets**: Mai Linh Taxi Can Tho (0292 365 6565), Vinasun Taxi Can Tho (0292 3827 272), or GrabCar Intercity via the mobile application.
 - **Travel Time**: 2 hours 45 minutes to 3 hours.
-- **Flexibility**: Drivers allow passengers to stop at roadside landmarks, such as the Bac Lieu Wind Farm (Nha mat Bac Lieu) or the ornate Khmer pagoda of Chua Chen Kieu (Wat Sro Loun) in Soc Trang province, for an extra waiting fee of 100,000 VND per hour.
+- **Flexibility**: Drivers allow passengers to stop at roadside landmarks, such as the Bac Lieu Wind Farm (Nha mat Bac Lieu) or the ornate Khmer pagoda of Chua Chen Kieu (Wat Sro Loun) in Can Tho City (formerly Soc Trang), for an extra waiting fee of 100,000 VND per hour.
 
 ```
 +---------------------------------------------------------------------------------------------------------+
@@ -111,7 +111,7 @@ Navigating intercity transport terminals in the Mekong Delta requires following 
 
 ## Highway Conditions, Road Works, and Toll Plaza Checkpoints
 
-The 150 km drive along QL1A crosses three administrative boundaries: Can Tho City, Hau Giang Province, Bac Lieu Province, and Ca Mau Province.
+The 150 km drive along QL1A crosses expanded Can Tho City (including former Hau Giang and Soc Trang) into Ca Mau Province (including former Bac Lieu).
 
 - **Surface Quality & Geometry**: QL1A is an asphalt-paved dual carriageway with concrete medians separating opposing traffic. Speed limits sit at 80 km/h for private cars outside urban zones and 60 km/h through town centers like Nga Bay, Soc Trang, and Gia Rai. Watch for uneven asphalt settlement caused by soft alluvial soil foundations across river canal bridges.
 - **Toll Plazas**: The journey passes through two automated Electronic Toll Collection (ETC) stations: BOT Soc Trang (KM 2123+250) and BOT Bac Lieu. Private vehicle drivers must ensure their VETC or ePass tag maintains an account balance of at least 100,000 VND to avoid manual lane delays.

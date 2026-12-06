@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2157
+word_count: 2161
 ---
 # Sapa Travel Guide: Terraces, Trekking and Softer Travel
 
@@ -40,7 +40,7 @@ Morning departures between 06:30 and 07:30 from Hanoi Old Quarter arrive in Sa P
 Vietnam Railways runs two dedicated night trains between Hanoi Railway Station (boarding at **Ga B on Tran Quy Cap Street**, 400 meters behind the main Le Duan facade) and Lao Cai Station near the Chinese border. Train **SP3** departs Hanoi at 22:00 and reaches Lao Cai at 05:55; return train **SP4** leaves Lao Cai at 21:30 and arrives in Hanoi at 05:25. Private tourist carriages hooked to these locomotives charge **680,000 to 950,000 VND ($27.20 to $38.00 USD)** per berth in a 4-berth wood-paneled cabin, or **2,600,000 to 3,500,000 VND ($104.00 to $140.00 USD)** for a private 2-berth charter cabin including water, snacks, and clean duvets.
 
 Once you step off the platform at Lao Cai Station at 06:00, three uphill transfer options cover the 35 km climb to Sa Pa:
-1. **Lao Cai Public Bus Route 01**: Parked at the left edge of the station square, orange-and-white municipal buses depart every 25 to 30 minutes starting at 05:45. Tickets cost **40,000 VND ($1.60 USD)** per passenger, dropping you at Sa Pa Stone Church in 65 minutes.
+1. **Lao Cai Public Bus Route 01**: Parked at the left edge of the station square, orange-and-white municipal buses depart every 25 to 30 minutes starting at 05:45. Tickets cost **26,000–28,000 VND ($1.00–$1.10 USD)** per passenger, dropping you at Sa Pa Stone Church in 65 minutes.
 2. **Shared 16-Seat Tourist Minivans**: Regulated Ford Transit vans line the station forecourt, charging **55,000 to 70,000 VND ($2.20 to $2.80 USD)** per person for hotel drop-offs inside Sa Pa town in 50 minutes.
 3. **Private 4-Seat / 7-Seat Taxi**: Metered and fixed-tariff cars from Lao Cai Station to Sa Pa town cost **350,000 to 450,000 VND ($14.00 to $18.00 USD)**, or **500,000 to 600,000 VND ($20.00 to $24.00 USD)** if driving 46 km straight through to a homestay in Ta Van village.
 
@@ -99,10 +99,10 @@ Ascending Mount Fansipan on foot requires a 1-day or 2-day guided climb through 
 
 | Fansipan & Pass Component | Elevation Span & Length | 2026 Adult Tariff (VND / USD) | 2026 Child Tariff (1.0m – 1.4m) | Operational Notes & Transit Time |
 | :--- | :--- | :--- | :--- | :--- |
-| **Muong Hoa Funicular Train** | 1,580m to 1,650m (2.0 km) | 180,000 – 200,000 VND ($7.20 – $8.00) | 180,000 – 200,000 VND ($7.20 – $8.00) | Round-trip; 6 mins from Sun Plaza to Cable Station |
-| **Fansipan 3-Wire Cable Car** | 1,650m to 3,000m (6,292.5 m) | 800,000 – 850,000 VND ($32.00 – $34.00) | 550,000 VND ($22.00 USD) | Round-trip; 15 mins; 850,000 VND on Saturdays/holidays |
-| **Fansipan Peak Funicular (Up)** | 3,000m to 3,143m (0.4 km) | 150,000 – 170,000 VND ($6.00 – $6.80) | 150,000 – 170,000 VND ($6.00 – $6.80) | One-way climb; 2.5 mins bypassing 600 steep stone steps |
-| **Fansipan Peak Funicular (Down)** | 3,143m to 3,000m (0.4 km) | 120,000 – 150,000 VND ($4.80 – $6.00) | 120,000 – 150,000 VND ($4.80 – $6.00) | One-way descent; optional (walking down takes 20 mins) |
+| **Muong Hoa Funicular Train** | 1,580m to 1,650m (2.0 km) | 200,000 VND ($7.70) | 200,000 VND ($7.70) | Round-trip; 6 mins from Sun Plaza to Cable Station |
+| **Fansipan 3-Wire Cable Car** | 1,650m to 3,000m (6,292.5 m) | 850,000 VND ($32.70) | 550,000 VND ($21.15 USD) | Round-trip; 15 mins; 950,000 VND on Saturdays/holidays |
+| **Fansipan Peak Funicular (Up)** | 3,000m to 3,143m (0.4 km) | 170,000 VND ($6.55) | 170,000 VND ($6.55) | One-way climb; 2.5 mins bypassing 600 steep stone steps |
+| **Fansipan Peak Funicular (Down)** | 3,143m to 3,000m (0.4 km) | 150,000 VND ($5.75) | 150,000 VND ($5.75) | One-way descent; optional (walking down takes 20 mins) |
 | **Love Waterfall (Thac Tinh Yeu)** | 1,900m (14.0 km NW of town) | 75,000 VND ($3.00 USD) | 50,000 VND ($2.00 USD) | 1.5 km stone forest trail inside Hoang Lien National Park |
 | **Silver Waterfall (Thac Bac)** | 1,800m (12.0 km NW of town) | 20,000 VND ($0.80 USD) | 10,000 VND ($0.40 USD) | 200-meter roadside cascade right on National Route 4D |
 | **Rong May Glass Bridge** | 2,200m (18.0 km NW of town) | 500,000 VND ($20.00 USD) | 300,000 VND ($12.00 USD) | 300-meter cliffside elevator + glass skywalk on O Quy Ho Pass |

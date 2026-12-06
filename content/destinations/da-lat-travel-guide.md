@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1579
+word_count: 1632
 ---
 # Da Lat Travel Guide: Highlands, Coffee & Route Planning (2026)
 
@@ -55,7 +55,7 @@ The reference table below condenses essential geographical, administrative, fina
 | :--- | :--- | :--- |
 | **Geographic Coordinates** | 11.9404° N, 108.4583° E | Located 300 km northeast of Ho Chi Minh City; 135 km west of coastal Nha Trang |
 | **Average Elevation** | 1,500 meters (4,920 feet) above sea level | Lower atmospheric pressure; cooler ambient boiling point for coffee extraction; UV radiation is strong despite cool temperatures |
-| **Main Airport Gateway** | Lien Khuong International Airport (DLI) | 30 km south in Duc Trong district; 35–45 minutes by taxi or shuttle bus |
+| **Main Airport Gateway** | Lien Khuong International Airport (DLI) | 30 km south in Duc Trong; 35–45 minutes by taxi or shuttle bus (reopened Aug 19, 2026 after 4E runway upgrade) |
 | **Primary Railway Status** | Heritage tourist railway only (Trai Mat line) | The main Thap Cham–Da Lat cog line is discontinued; passenger rail connectivity requires arriving via Nha Trang or Thap Cham stations |
 | **Dry Traveling Season** | November through April | Bright clear mornings, crisp evening breezes (12°C–15°C), zero afternoon storms, ideal for canyoning and motorcycling |
 | **Monsoon Rain Season** | May through October | Frequent midday and late afternoon squalls; swollen waterfalls; mountain pass mud cautions; morning cloud inversions |
@@ -113,7 +113,7 @@ Choosing the appropriate base in Da Lat significantly impacts your travel experi
 Da Lat connects efficiently with major regional hubs via air, sleeper coach, and mountain highways.
 
 ### Flying via Lien Khuong Airport (DLI)
-Located 30 kilometers south of Da Lat along the Prenn expressway corridor, Lien Khuong Airport operates direct domestic flights to Hanoi (HAN), Ho Chi Minh City (SGN), and Da Nang (DAD) operated by Vietnam Airlines, Vietjet Air, and Bamboo Airways.
+Located 30 kilometers south of Da Lat along the Prenn expressway corridor, Lien Khuong International Airport (`DLI`) operates direct domestic flights to Hanoi (HAN), Ho Chi Minh City (SGN), and Da Nang (DAD) via Vietnam Airlines, Vietjet Air, and Vietravel Airlines. After a VND 1,032 billion Airports Corporation of Vietnam (ACV) runway rehabilitation project that suspended commercial flights from **March 4 to August 18, 2026**, the airport completed upgrades ahead of its initial August 25 projection and **officially reopened for full commercial operations at 00:00 on August 19, 2026**.
 
 Transferring from Lien Khuong to downtown Da Lat:
 - **Airport Shuttle Bus:** Airport express buses operated by Phuong Trang and airport transport companies depart directly outside the arrivals terminal following every domestic landing. Tickets cost **50,000 VND (~$2.00 USD)** per passenger, terminating at the central bus station or near Xuan Huong Lake (40–45 minutes).
@@ -121,7 +121,7 @@ Transferring from Lien Khuong to downtown Da Lat:
 
 ### Overland Bus and Limousine Routes
 High-frequency sleeper buses and 9-passenger luxury DCar limousines run continuously to Da Lat from southern and coastal urban centers:
-- **From Ho Chi Minh City (300 km via CT01 / QL20):** Takes 6.0 to 7.5 hours depending on Dau Giay–Bao Loc highway congestion. High-deck sleeper coaches (Phuong Trang, Thanh Buoi) cost **240,000 to 350,000 VND**.
+- **From Ho Chi Minh City (300 km via CT01 / QL20):** Takes 6.0 to 7.5 hours depending on Dau Giay–Bao Loc highway congestion. High-deck sleeper coaches (Phuong Trang / FUTA, Tien Oanh, Phong Phu) cost **240,000 to 350,000 VND**.
 - **From Nha Trang (135 km via QL27C Khanh Le Pass):** Takes 3.0 to 3.5 hours descending from 1,500 meters to the coast. Limousine mini-buses (Lac Hong, Cat Thien Hai) run hourly for **180,000 to 250,000 VND**.
 - **From Buon Ma Thuot (210 km via QL27):** Takes 5.5 to 6.5 hours across the central plateau via Lak Lake. Daily coaches cost **160,000 to 220,000 VND**.
 

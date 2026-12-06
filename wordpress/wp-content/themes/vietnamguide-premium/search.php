@@ -23,14 +23,14 @@ if ($q_clean !== '') {
             'type'        => 'visa',
             'badge'       => __('Interactive Planning Tool', 'vietnamguide-premium'),
             'title'       => __('Vietnam Visa Eligibility Checker', 'vietnamguide-premium'),
-            'description' => __('Check your passport nationality for 45-day visa exemptions (25 countries under Resolutions 44/NQ-CP & 229/NQ-CP), official 90-day E-visa requirements ($25/$50), and 42 official entry border gates instantly.', 'vietnamguide-premium'),
+            'description' => __('Check your passport nationality for 45-day unilateral visa exemptions (24 countries under Resolutions 44/NQ-CP & 229/NQ-CP), 14–90 day bilateral exemptions, official 90-day E-visa requirements ($25/$50), and 83 official entry border gates (Resolutions 127/NQ-CP & 389/NQ-CP) instantly.', 'vietnamguide-premium'),
             'url'         => home_url('/plan/vietnam-evisa/'),
             'cta'         => __('Launch Visa Checker', 'vietnamguide-premium'),
         ];
     } elseif (str_contains($q_clean, 'cost') || str_contains($q_clean, 'budget') || str_contains($q_clean, 'price') || str_contains($q_clean, 'money') || str_contains($q_clean, 'expensive') || str_contains($q_clean, 'dong') || str_contains($q_clean, 'vnd')) {
         $matched_toolkit = [
             'type'        => 'cost',
-            'badge'       => __('Interactive Budget Engine', 'vietnamguide-premium'),
+            'badge'       => __('Interactive Budget Tool', 'vietnamguide-premium'),
             'title'       => __('Vietnam Travel Cost Calculator', 'vietnamguide-premium'),
             'description' => __('Calculate realistic daily travel expenses across accommodation, transport, meals, and activities tailored to your trip style and group size.', 'vietnamguide-premium'),
             'url'         => home_url('/plan/vietnam-travel-cost/'),
@@ -39,7 +39,7 @@ if ($q_clean !== '') {
     } elseif (str_contains($q_clean, 'weather') || str_contains($q_clean, 'rain') || str_contains($q_clean, 'season') || str_contains($q_clean, 'climate') || str_contains($q_clean, 'monsoon') || str_contains($q_clean, 'typhoon') || str_contains($q_clean, 'when to')) {
         $matched_toolkit = [
             'type'        => 'weather',
-            'badge'       => __('Interactive Seasonal Engine', 'vietnamguide-premium'),
+            'badge'       => __('Interactive Weather Guide', 'vietnamguide-premium'),
             'title'       => __('Vietnam Season & Weather Guide', 'vietnamguide-premium'),
             'description' => __('Compare regional climate patterns month-by-month across North, Central, and South Vietnam to choose your optimal travel window.', 'vietnamguide-premium'),
             'url'         => home_url('/plan/best-time-to-visit-vietnam/'),
@@ -48,7 +48,7 @@ if ($q_clean !== '') {
     } elseif (str_contains($q_clean, 'pack') || str_contains($q_clean, 'luggage') || str_contains($q_clean, 'bag') || str_contains($q_clean, 'checklist') || str_contains($q_clean, 'cloth') || str_contains($q_clean, 'gear') || str_contains($q_clean, 'jacket') || str_contains($q_clean, 'prep')) {
         $matched_toolkit = [
             'type'        => 'packing',
-            'badge'       => __('Interactive Preparation Engine', 'vietnamguide-premium'),
+            'badge'       => __('Interactive Packing Tool', 'vietnamguide-premium'),
             'title'       => __('Vietnam Route Packing & Preparation Checklist', 'vietnamguide-premium'),
             'description' => __('Interactive 24-item travel preparation checklist covering official documents, electronics, clothing, medical essentials, and motorbike gear with browser state persistence.', 'vietnamguide-premium'),
             'url'         => home_url('/plan/vietnam-first-trip-planning-checklist/'),

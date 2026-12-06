@@ -2,12 +2,12 @@
 title: "Rach Gia to Phu Quoc Ferry: Speedboat Schedules, Fares, and Sea Port Logistics"
 slug: "rach-gia-to-phu-quoc-ferry"
 route_path: "plan/rach-gia-to-phu-quoc-ferry"
-description: "Fast catamarans across 120 km: Superdong and Phu Quoc Express speedboats (2.5 hours, 330,000-350,000 VND) from Rach Gia Port. 2026 timetables and sea tips."
+description: "Fast catamarans across 120 km: Superdong and Phu Quoc Express speedboats (2.5 hours, 315,000-354,000 VND) from Rach Gia Port. 2026 timetables and sea tips."
 travel_cluster: "mekong_delta"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1731
+word_count: 1742
 ---
 # Rach Gia to Phu Quoc Ferry: Speedboat Schedules, Fares, and Sea Port Logistics
 
@@ -25,8 +25,8 @@ Three maritime carriers serve the **120 km** Rach Gia to Phu Quoc sea corridor: 
 
 | Operator | Vessel Architecture | Transit Time (120 km) | Adult Fare (VND / USD) | VIP / Vehicle Tariff (VND / USD) | Child / Senior Concession | Key Features & Amenities |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Phu Quoc Express** | Red double-hull catamaran (European safety standard) | 2 hours 15 mins – 2 hours 25 mins | 340,000 VND ($13.60 USD) | VIP: 540,000 VND ($21.60 USD) | Senior (60+): 270,000 VND ($10.80 USD); Child (6–11): 240,000 VND ($9.60 USD) | Twin-hull wave-piercing stabilization, Rolls-Royce MTU engines, leather recliners, open observation deck |
-| **Superdong Fast Ferry** | Monohull high-speed craft | 2 hours 25 mins – 2 hours 35 mins | 330,000 VND ($13.20 USD) | Standard single class only | Senior (60+): 280,000 VND ($11.20 USD); Child (6–11): 240,000 VND ($9.60 USD) | Established carrier, enclosed air-conditioned cabin, overhead screens, beverage trolley |
+| **Phu Quoc Express** | Red double-hull catamaran (European safety standard) | 2 hours 15 mins – 2 hours 25 mins | 315,000–340,000 VND ($12.10–$13.10 USD) | VIP: 500,000–540,000 VND ($19.25–$20.75 USD) | VN Senior (60+): 265,000–270,000 VND; Child (6–11): 225,000–240,000 VND | Twin-hull wave-piercing stabilization, Rolls-Royce MTU engines, leather recliners, open observation deck |
+| **Superdong Fast Ferry** | Monohull high-speed craft | 2 hours 25 mins – 2 hours 35 mins | 324,000–354,000 VND ($12.45–$13.60 USD) | Standard single class only | VN Senior (60+): 275,000–280,000 VND; Child (6–11): 225,000–240,000 VND | Established carrier, enclosed air-conditioned cabin, overhead screens, beverage trolley |
 | **Thanh Thoi Ro-Ro Ferry** | Steel roll-on/roll-off vehicle & passenger ferry | 4.0 to 4.5 hours | 260,000 VND ($10.40 USD) | 4-Seat Car: 1,100,000–1,400,000 VND ($44–$56); Scooter: 120,000 VND ($4.80) | Child (6–11): 185,000 VND ($7.40 USD) | Carries 4-seat/7-seat cars, trucks, and motorcycles directly onto open lower vehicle deck |
 
 ---
@@ -66,7 +66,7 @@ Ferry departures run seven days a week, coordinated between morning and early af
 ```
 
 ### 1. Departure Terminal: Rach Gia Passenger Port (*Ben Tau Rach Gia*)
-The ferry terminal is situated on **Nguyen Cong Tru Street, Vinh Thanh Ward**, in the coastal city of Rach Gia, Kien Giang province. 
+The ferry terminal is situated on **Nguyen Cong Tru Street, Vinh Thanh Ward**, in the coastal city of Rach Gia, An Giang Province (formerly Kien Giang).
 - **Arrival Window:** Arrive at the passenger terminal at least **45 minutes prior to scheduled departure**. 
 - **Ticketing & Check-In:** Present your electronic ticket barcode (on smartphone) along with your original passport. Foreign travelers must show valid identification matching the name and passport number submitted during booking.
 - **Port Waiting Lounge:** The terminal provides air-conditioned waiting lounges, clean restrooms, coffee kiosks, and convenience stalls selling bottled water, fresh tropical fruit, and motion sickness medication.
@@ -95,7 +95,7 @@ Travelers heading to Phu Quoc by sea must choose between departing from **Rach G
          |                                                         |
 [Rach Gia Port Departure]                                 [Ha Tien Port Departure]
 * Sea distance: 120 km (2.5 hours)                        * Sea distance: 45 km (1 hour 15 minutes)
-* Ticket fare: 330,000 – 340,000 VND                      * Ticket fare: 230,000 – 250,000 VND
+* Ticket fare: 315,000 – 354,000 VND                      * Ticket fare: 216,000 – 250,000 VND
 * Distance from Can Tho: 110 km (2.5 hours)               * Distance from Can Tho: 190 km (4.5 hours)
 * Ideal for: Travelers coming directly from Can Tho       * Ideal for: Travelers crossing Cambodia border (Prek Chak)
 ```
@@ -113,7 +113,7 @@ Follow this verified chronological sequence for a frictionless boarding experien
 2. **Pre-Departure Terminal Arrival:** Arrive at Rach Gia Port 45 to 60 minutes prior to departure. If bringing a motorcycle, arrive 75 minutes early to secure cargo space on the aft deck and disconnect fuel feeds if requested.
 3. **Electronic Barcode Scanning:** Walk directly to the boarding turnstile; printing paper tickets is no longer mandatory. Terminal scanners read PDF QR codes directly from smartphone screens.
 4. **Stowing Heavy Baggage:** Large suitcases exceeding 10 kilograms are placed on open luggage racks immediately inside the main passenger entrance. Fasten your luggage tags and carry all electronics and passports with you to your designated seat.
-5. **Mid-Voyage Protocol:** Passengers may move around the cabin once the vessel clears harbor speed restrictions. On Phu Quoc Express catamarans, passengers can climb to the aft observation deck to view the fishing fleets of Kien Giang and isolated offshore islets.
+5. **Mid-Voyage Protocol:** Passengers may move around the cabin once the vessel clears harbor speed restrictions. On Phu Quoc Express catamarans, passengers can climb to the aft observation deck to view the fishing fleets of An Giang's coast (formerly Kien Giang) and isolated offshore islets.
 
 ---
 
@@ -150,7 +150,7 @@ The Gulf of Thailand is an enclosed sea basin, but weather varies dramatically b
 If a July–October monsoon depression cancels high-speed catamarans out of Rach Gia Port for 24 to 72 hours, do not sit idle at the pier. Pivot rapidly to air or sheltered short-sea backups:
 
 - **Option A — Shift 90 km North to Ha Tien Port (Shorter 45 km Crossing)**: Occasionally the Port Authority halts the exposed **120 km** Rach Gia run while keeping the sheltered **45 km** (**75 minutes**) [Ha Tien to Phu Quoc Ferry](/plan/ha-tien-to-phu-quoc-ferry/) corridor open (Superdong / Phu Quoc Express **230,000 VND to 250,000 VND / $9.20–$10.00 USD**; Thanh Thoi Ro-Ro **185,000 VND / $7.40 USD**). A taxi north along QL80 takes **2.0 hours** (**950,000 VND to 1,150,000 VND / $38.00–$46.00 USD**).
-- **Option B: Direct Regional Flights via Can Tho (VCA) or HCMC (SGN) to Phu Quoc (PQC)**: When every Kien Giang port shuts down completely, take a **2.5 hours** FUTA coach (**110 km**, **140,000 VND to 170,000 VND / $5.60–$6.80 USD**) back to Can Tho for direct **55 minutes** flights from Can Tho Airport (`VCA`) to Phu Quoc (`PQC`) (**1,250,000 VND to 1,950,000 VND / $50.00–$78.00 USD**). Alternatively, **Rach Gia Airport (`VKG`)** sits just **11 km** (**20 minutes**, **140,000 VND / $5.60 USD** taxi) from the pier with **50 minutes** VASCO ATR-72 flights to Saigon (`SGN`, **1,350,000 VND to 1,850,000 VND / $54.00–$74.00 USD**), connecting straight onto hourly **60 minutes** `SGN → PQC` jets (**1,100,000 VND to 1,900,000 VND / $44.00–$76.00 USD**). Compare every mainland pier and flight fallback in our master [Phu Quoc Ferry Guide](/plan/phu-quoc-ferry-guide/).
+- **Option B: Direct Regional Flights via Can Tho (VCA) or HCMC (SGN) to Phu Quoc (PQC)**: When every western An Giang (formerly Kien Giang) port shuts down completely, take a **2.5 hours** FUTA coach (**110 km**, **140,000 VND to 170,000 VND / $5.60–$6.80 USD**) back to Can Tho for direct **55 minutes** flights from Can Tho Airport (`VCA`) to Phu Quoc (`PQC`) (**1,250,000 VND to 1,950,000 VND / $50.00–$78.00 USD**). Alternatively, **Rach Gia Airport (`VKG`)** sits just **11 km** (**20 minutes**, **140,000 VND / $5.60 USD** taxi) from the pier with **50 minutes** VASCO ATR-72 flights to Saigon (`SGN`, **1,350,000 VND to 1,850,000 VND / $54.00–$74.00 USD**), connecting straight onto hourly **60 minutes** `SGN → PQC` jets (**1,100,000 VND to 1,900,000 VND / $44.00–$76.00 USD**). Compare every mainland pier and flight fallback in our master [Phu Quoc Ferry Guide](/plan/phu-quoc-ferry-guide/).
 
 ---
 

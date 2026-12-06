@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1448
+word_count: 1451
 ---
 # Vietnam Train vs Flight (2026): Travel Comparison
 
@@ -46,7 +46,7 @@ On regional hops under `300 km`, commercial flights either do not exist or lose 
 
 * **Hanoi to Ninh Binh (`115 km`, `2 hours 15 minutes`):** Express trains `SE1`, `SE3`, `SE5`, `SE7`, and `SE19` depart Hanoi Railway Station (`120 Le Duan`) throughout the morning and evening, dropping passengers at Ninh Binh Station (`01 Hoang Hoa Tham`) for `130,000–220,000 VND` (`$5.20–$8.80 USD`) in an air-conditioned soft seat (`NML`).
 * **Hanoi to Hai Phong (`102 km`, `2 hours 30 minutes`):** The dedicated `HP1`, `LP3`, `LP5`, and `LP7` commuter trains connect Hanoi (`120 Le Duan` or Long Bien Station) directly to colonial Hai Phong Station (`75 Luong Khanh Thien`) for `95,000–155,000 VND` (`$3.80–$6.20 USD`), making it the easiest link for Cat Ba Island ferries and food tours.
-* **Hue to Da Nang (`103 km`, `3 hours`):** The `HD1/HD2` and `HD3/HD4` Central Heritage Trains, alongside daily Reunification Express services, climb straight over the `496m` Hai Van Pass cliffs above Lang Co Bay. Tickets cost `180,000–231,000 VND` (`$7.10–$9.10 USD`). Neither VietJet Air nor Vietnam Airlines operates direct flights between Hue (`HUI`) and Da Nang (`DAD`).
+* **Hue to Da Nang (`103 km`, `3 hours`):** The `HD1/HD2` and `HD3/HD4` Central Heritage Trains, alongside daily Reunification Express services, climb straight over the `496m` Hai Van Pass cliffs above Lang Co Bay. Tickets cost `207,000–234,000 VND` (`$7.95–$9.00 USD` standard; `395k–407k VND` VIP). Neither VietJet Air nor Vietnam Airlines operates direct flights between Hue (`HUI`) and Da Nang (`DAD`).
 * **Da Nang to Quy Nhon (`300 km`, `5 hours`) & Quy Nhon to Nha Trang (`215 km`, `4.5 hours`):** Daytime soft-seat carriages into Dieu Tri Station (`11 km` west of Quy Nhon beach) or coastal Nha Trang Station (`17 Thai Nguyen`) cost `165,000–350,000 VND` (`$6.60–$14.00 USD`). Because Phu Cat Airport (`UIH`) sits `32 km` northwest of Quy Nhon and only connects to Hanoi and HCMC, rail is the undisputed coastal backbone.
 
 ---
@@ -73,7 +73,7 @@ Between `450 km` and `790 km`, evening departure schedules turn the Reunificatio
 
 Once rail distance crosses `900 km`, taking the train becomes a deliberate slow-travel expedition rather than a practical transit choice. Review our [Domestic Flights in Vietnam](/plan/vietnam-domestic-flights-guide/) guide for carrier rules across these trunk routes:
 
-* **Da Nang to HCMC (`935 km`, `17–19 hours` rail vs `1 hour 25 minutes` flight):** A 4-berth sleeper costs `1,050,000–1,550,000 VND` (`$42–$62 USD`). A direct flight on Vietnam Airlines, VietJet Air, Bamboo Airways, or Vietravel Airlines costs `1,100,000–2,350,000 VND` (`$44–$94 USD`) and saves a full vacation day.
+* **Da Nang to HCMC (`935 km`, `17–19 hours` rail vs `1 hour 25 minutes` flight):** A 4-berth sleeper costs `1,050,000–1,550,000 VND` (`$40–$60 USD`). A direct flight on Vietnam Airlines, VietJet Air, or Vietravel Airlines costs `1,100,000–2,350,000 VND` (`$42–$90 USD`) and saves a full vacation day.
 * **Hanoi to Nha Trang (`1,315 km`, `25–27 hours` rail vs `1 hour 50 minutes` flight):** Spending over a full day on `SE1` or `SE3` for `1,280,000–1,750,000 VND` (`$51–$70 USD`) rarely makes sense when direct flights into `CXR` cost `1,300,000–2,650,000 VND` (`$52–$106 USD`).
 * **Hanoi to HCMC (`1,726 km`, `32–34 hours` rail vs `2 hours 10 minutes` flight):** The `HAN–SGN` air corridor sees over `60 daily flights` departing every `20–30 minutes`. An end-to-end 4-berth sleeper on `SE1` or `SE3` costs `1,450,000–1,950,000 VND` (`$58–$78 USD`) and requires two nights and a full day onboard. A `2 hour 10 minute` flight costs `1,350,000–2,800,000 VND` (`$54–$112 USD`) including checked luggage. If you want the rail experience, ride Hanoi to Hue or Da Nang by train, explore Central Vietnam, and fly the remaining leg south to Saigon.
 
@@ -104,7 +104,7 @@ Vietnam Railways stations sit right inside the historic urban core:
 
 ## Weather Resiliency & Booking Strategy for 2026
 
-During the Central Vietnam typhoon and northeast monsoon season (**October to November**), crosswinds and low cloud ceilings around Phu Bai (`HUI`) and Dong Hoi (`VDH`) frequently trigger flight delays or diversions. Unless torrential flooding submerges tracks in Quang Binh or Thua Thien Hue, Vietnam Railways diesel-electric locomotives keep running when regional airports halt operations.
+During the Central Vietnam typhoon and northeast monsoon season (**October to November**), crosswinds and low cloud ceilings around Phu Bai (`HUI`) and Dong Hoi (`VDH`) frequently trigger flight delays or diversions. Unless torrential flooding submerges tracks in Quang Binh or Hue City (formerly Thua Thien Hue), Vietnam Railways diesel-electric locomotives keep running when regional airports halt operations.
 
 * **When to Book Trains:** Standard `SE1/SE3/SE19` tickets open `60–90 days` ahead on `dsvn.vn` (and English aggregators like `12Go` or `Baolau`, which add a `40,000–90,000 VND` booking fee). Lock in bottom-berth (`Tầng 1`) 4-berth sleepers `7–14 days` in advance (`30–45 days` ahead for Tet and April 30 holidays).
 * **When to Book Flights:** Domestic airfares hit their sweet spot `3–6 weeks` out. Book morning departures (`06:00–09:30 AM`) on Vietnam Airlines when schedule reliability matters, as afternoon low-cost rotations accumulate cascading `45 to 90 minute` turnaround delays by evening.
@@ -115,7 +115,7 @@ During the Central Vietnam typhoon and northeast monsoon season (**October to No
 
 1. **Step 1 — Short Northern Rail Hop (`Hanoi to Ninh Binh`):** Skip highway buses and book a `2 hour 15 minute` morning soft-seat train (`SE7` at `06:00` or `SE5` at `08:50`) from `120 Le Duan` for `140,000 VND` (`$5.60 USD`).
 2. **Step 2 — Overnight Sleeper into Central Vietnam (`Ninh Binh to Hue`):** Board `SE3` (`21:28`) or `SE19` (`21:55`) at Ninh Binh Station in a 4-berth cabin (`800,000–1,850,000 VND` / `$32–$74 USD`), waking up beside the Perfume River at `08:32 AM`.
-3. **Step 3: Coastal Pass by Daylight (`Hue to Da Nang`):** Catch the morning `HD1` (`07:45`) or afternoon `HD3` (`14:25`) Heritage Train across the `496m` Hai Van Pass for `180,000–231,000 VND` (`$7.10–$9.10 USD`), then transfer `30 km` by car (`350,000 VND`) to Hoi An.
+3. **Step 3: Coastal Pass by Daylight (`Hue to Da Nang`):** Catch the morning `HD1` (`07:45`) or afternoon `HD3` (`14:25`) Heritage Train across the `496m` Hai Van Pass for `207,000–234,000 VND` (`$8.00–$9.00 USD`), then transfer `30 km` by car (`350,000 VND`) to Hoi An.
 4. **Step 4: Fly the Southern Trunk (`Da Nang to HCMC`):** Book a `1 hour 25 minute` morning flight from Da Nang (`DAD`) to Saigon (`SGN`) on Vietnam Airlines or VietJet Air for `1,150,000–1,950,000 VND` (`$46–$78 USD`), saving `16 hours` over the southern rail leg.
 
 ---

@@ -11,10 +11,10 @@
     }
 
     var FX = {
-        USD_TO_VND: 25500,
+        USD_TO_VND: 26000,
         USD_TO_EUR: 0.92,
-        USD_TO_GBP: 0.78,
-        USD_TO_AUD: 1.52
+        USD_TO_GBP: 0.77,
+        USD_TO_AUD: 1.53
     };
 
     function onReady(fn) {
@@ -127,6 +127,17 @@
             el.textContent = message;
         }, 20);
     }
+
+    document.addEventListener('click', function (e) {
+        var target = e.target;
+        var printBtn = target && target.closest ? target.closest('[data-vg-print]') : null;
+        if (printBtn && (!e || !e._vgPrinted) && !printBtn.hasAttribute('onclick') && typeof window.print === 'function') {
+            if (e) {
+                e._vgPrinted = true;
+            }
+            window.print();
+        }
+    });
 
     window.VGToolkit = {
         FX: FX,

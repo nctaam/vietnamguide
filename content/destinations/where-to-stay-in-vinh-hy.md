@@ -7,11 +7,11 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1486
+word_count: 1489
 ---
 # Where to Stay in Vinh Hy (2026): Luxury vs Village
 
-Carved into the granite flanks of the **Nui Chua UNESCO World Biosphere Reserve** (*Vườn Quốc Gia Núi Chúa*) in Ninh Hai District, Ninh Thuan Province, **Vinh Hy Bay** stages the sharpest accommodation contrast in Vietnam. High on the granite ridge above the bay sits **Amanoi**, where cliffside pavilions and private pool villas command **28,000,000–95,000,000+ VND ($1,100–$3,800+ USD)** per night. Directly below those same cliffs, the **300m semicircular bay ring** of **Vinh Hy Fishing Village** (*Thôn Vĩnh Hy, Xã Vĩnh Hải*) rents family homestays for **300,000–500,000 VND** and boutique harbor hotels for **350,000–1,800,000 VND ($14–$72 USD)**—less than 2% of Amanoi's nightly rate while sharing the exact same turquoise bay.
+Carved into the granite flanks of the **Nui Chua UNESCO World Biosphere Reserve** (*Vườn Quốc Gia Núi Chúa*) in Ninh Hai District, Khanh Hoa Province (formerly Ninh Thuan), **Vinh Hy Bay** stages the sharpest accommodation contrast in Vietnam. High on the granite ridge above the bay sits **Amanoi**, where cliffside pavilions and private pool villas command **28,000,000–95,000,000+ VND ($1,100–$3,800+ USD)** per night. Directly below those same cliffs, the **300m semicircular bay ring** of **Vinh Hy Fishing Village** (*Thôn Vĩnh Hy, Xã Vĩnh Hải*) rents family homestays for **300,000–500,000 VND** and boutique harbor hotels for **350,000–1,800,000 VND ($14–$72 USD)**—less than 2% of Amanoi's nightly rate while sharing the exact same turquoise bay.
 
 Shielded by 1,039-meter Nui Chua Peak, this coast enjoys Vietnam's driest microclimate. Annual rainfall stays **under 700mm** across **300+ sunny days** per year. **Cam Ranh International Airport (CXR)** lies **60 km (1 hour 15 minutes)** north via **QL1A** and the dramatic coastal cliff road **DT702** (550,000–750,000 VND / $22–$30 USD by private taxi), while **Phan Rang – Thap Cham Station** (*Ga Tháp Chàm*, on the **SE1/SE2/SE3/SE4/SE21/SE22** rail line) sits **36 km (45 minutes)** southwest (380,000–450,000 VND by taxi).
 

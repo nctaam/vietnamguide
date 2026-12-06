@@ -7,11 +7,11 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 16
-word_count: 3188
+word_count: 3191
 ---
 # Hoi An Ancient Town Guide: When to Stay, Visit or Skip (2026)
 
-Positioned along the lower estuary of the Thu Bon River in Quang Nam province (**30 km** south of Da Nang International Airport), **Hoi An Ancient Town** is Southeast Asia's best-preserved 16th-to-19th-century maritime trading port. Known historically to European and Asian cartographers as *Faifo*, the port flourished for over **300 years** as an international entrepot where Japanese silver ships, Chinese junks, and Dutch merchant vessels traded silk, ceramics, cinnamon, and agarwood. Formally inscribed as a UNESCO World Heritage Site in December 1999, the **30-hectare** protected core preserves **1,107 timber-framed buildings** arranged across a riverside grid of narrow lanes.
+Positioned along the lower estuary of the Thu Bon River in Da Nang City (formerly Quang Nam) (**30 km** south of Da Nang International Airport), **Hoi An Ancient Town** is Southeast Asia's best-preserved 16th-to-19th-century maritime trading port. Known historically to European and Asian cartographers as *Faifo*, the port flourished for over **300 years** as an international entrepot where Japanese silver ships, Chinese junks, and Dutch merchant vessels traded silk, ceramics, cinnamon, and agarwood. Formally inscribed as a UNESCO World Heritage Site in December 1999, the **30-hectare** protected core preserves **1,107 timber-framed buildings** arranged across a riverside grid of narrow lanes.
 
 For travelers planning a Central Vietnam route in 2026, Hoi An requires strategic timing. Between **17:30 and 21:00**, the **800-meter** waterfront along Bach Dang Street and the An Hoi footbridge fills with day-trip tour buses arriving from Da Nang, leather boutiques, and souvenir stalls. Travelers who visit only for **3 hours** during the peak evening rush often find the core congested.
 
@@ -47,7 +47,7 @@ HOI AN HERITAGE GEOGRAPHY & PRESERVATION GRID
 
 | Parameter | Field Specification | Practical Travel Implication |
 | :--- | :--- | :--- |
-| **Geographic Coordinates** | 15.8801° N, 108.3380° E (Quang Nam Province) | Located **30 km** (**45 minutes**) south of Da Nang Airport (DAD); **125 km** (**3.0 hours**) south of Hue |
+| **Geographic Coordinates** | 15.8801° N, 108.3380° E (Da Nang City, formerly Quang Nam) | Located **30 km** (**45 minutes**) south of Da Nang Airport (DAD); **125 km** (**3.0 hours**) south of Hue |
 | **UNESCO Designation** | Inscribed in 1999 (Criteria II & V) | Protected **30-hectare** core zone containing **1,107** historic timber structures |
 | **Heritage Entry Tariff** | **120,000 VND** ($4.80 USD) international / **80,000 VND** ($3.20 USD) domestic | Coupon booklet grants entry to **5 designated monuments** selected from **21 historic sites** |
 | **Airport Transit Gateway** | Da Nang International Airport (DAD) | **40–50 minutes** by GrabCar/taxi (**300,000–380,000 VND** / $12.00–$15.20 USD) or shuttle (**140,000 VND**) |

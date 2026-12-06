@@ -7,11 +7,11 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1563
+word_count: 1566
 ---
 # Hanoi to Ba Be Lake Transport (2026): Bus & Transfers
 
-Ba Be Lake (*Hồ Ba Bể*) sits 230 kilometers north of central Hanoi inside Ba Be National Park (*Vườn Quốc Gia Ba Bể*) in Bac Kan Province. Renowned as Vietnam's largest natural alpine freshwater lake, the water basin rests 150 meters above sea level surrounded by dramatic limestone karst towers and primary evergreen rainforest. Unlike commercialised highland hubs such as Sapa or Ha Giang City, Ba Be maintains a secluded rural character. The lakeshore hamlets of Pac Ngoi (*Bản Pác Ngòi*) and Bo Lu (*Bản Bó Lù*) house traditional Tay ethnic stilt communities rather than high-rise hotel chains.
+Ba Be Lake (*Hồ Ba Bể*) sits 230 kilometers north of central Hanoi inside Ba Be National Park (*Vườn Quốc Gia Ba Bể*) in Thai Nguyen Province (formerly Bac Kan). Renowned as Vietnam's largest natural alpine freshwater lake, the water basin rests 150 meters above sea level surrounded by dramatic limestone karst towers and primary evergreen rainforest. Unlike commercialised highland hubs such as Sapa or Ha Giang City, Ba Be maintains a secluded rural character. The lakeshore hamlets of Pac Ngoi (*Bản Pác Ngòi*) and Bo Lu (*Bản Bó Lù*) house traditional Tay ethnic stilt communities rather than high-rise hotel chains.
 
 Navigating from Hanoi to this remote karst wetland requires understanding distinct transport modalities. Direct tourist minivans run door-to-door from the Hanoi Old Quarter into Pac Ngoi village. Conversely, state-run long-distance buses terminate at provincial towns like Bac Kan City (*Thành phố Bắc Kạn*) or Cho Ra (*Thị trấn Chợ Rã*), requiring secondary connections. Furthermore, river transfers via the Nang River through Puong Cave offer an extraordinary alternative entrance. This operational guide details travel routes, current 2026 fares, terminal logistics, and mountain road conditions.
 
@@ -42,10 +42,10 @@ The 230-kilometer passage northward splits into two distinctive infrastructure s
 [Thai Nguyen City Hub] (Tea plantations and iron steel industrial zone)
          |
          v (Thai Nguyen - Cho Moi Expressway / 40 km, 80 km/h)
-[Cho Moi Foothills] (Southern Bac Kan boundary)
+[Cho Moi Foothills] (Former Bac Kan boundary, northern Thai Nguyen)
          |
          v (National Route QL3 / 38 km winding river corridor)
-[Bac Kan Provincial City]
+[Bac Kan City (Northern Thai Nguyen / Former Bac Kan Capital)]
          |
          v (Provincial Highway DT258 / 56 km mountain curves via Deo Gio Pass)
 [Cho Ra District Town]
@@ -90,7 +90,7 @@ If you miss the morning direct departure to Ba Be, take any of the frequent buse
 3. **Leg 3 (Cho Ra to Pac Ngoi)**: Hire a local taxi or motorcycle taxi for the final 16 kilometers into the lakeside villages (120,000 – 180,000 VND, 25 minutes).
 
 > [!TIP]
-> **Park Entrance Ticket Gate**: Vehicles passing through the park gateway on Road DT254 stop briefly at the ranger kiosk. All international and domestic visitors must present identification and purchase the official Ba Be National Park entry ticket costing **46,000 to 60,000 VND** per adult. Keep this physical ticket stub; park rangers occasionally inspect it when boarding cruise boats at the lake docks.
+> **Park Entrance Ticket Gate**: Vehicles passing through the park gateway on Road DT254 stop briefly at the ranger kiosk. All international and domestic visitors must present identification and purchase the official Ba Be National Park entry ticket costing **70,000 VND** per adult (**40,000 VND** child). Keep this physical ticket stub; park rangers occasionally inspect it when boarding cruise boats at the lake docks.
 
 ---
 
@@ -140,7 +140,7 @@ Breaking down the northbound CT07 expressway into exact highway splits explains 
 | **Thai Nguyen → Cho Moi (Expressway)** | 40 km / 35 minutes | 35,000 VND car / 50,000 VND van | $1.40–$2.00 USD | BOT toll included in all bus & car quotes. |
 | **Cho Moi → Bac Kan City (QL3)** | 38 km / 45 minutes | 120,000 VND to 150,000 VND bus | $4.80–$6.00 USD | Hanoi → Bac Kan limousine runs 180,000 VND to 220,000 VND ($7.20–$8.80). |
 | **Bac Kan → Cho Ra → Pac Ngoi (DT258/DT254)** | 72 km (56 km + 16 km) / 1 hr 50 mins | 60,000 VND bus + 150,000 VND taxi | $2.40 + $6.00 USD | Direct Hanoi → Pac Ngoi van saves the Cho Ra transfer. |
-| **Ba Be National Park Entry Ticket** | Collected at DT254 gate | 46,000 VND to 60,000 VND | $1.85–$2.40 USD | Retain stub for boat pier ranger checks. |
+| **Ba Be National Park Entry Ticket** | Collected at DT254 gate | 70,000 VND (40,000 VND child) | $2.70 USD | Retain stub for boat pier ranger checks. |
 | **3-Hour Central Lake Boat Charter** | 3 hours (up to 12 guests) | 450,000 VND to 550,000 VND | $18.00–$22.00 USD | Covers Widow Island, An Ma Temple & Fairy Pond. |
 | **Full 6-Hour Lake, Puong Cave & Dau Dang** | 22 km water / 5–6 hours | 700,000 VND to 850,000 VND | $28.00–$34.00 USD | Split charter costs through your homestay desk. |
 | **Pac Ngoi Tay Stilt-House / Bungalow** | Per night lakeside | 400,000 VND to 850,000 VND | $16.00–$34.00 USD | Stilt-house dorm 150,000 VND ($6.00); eco-lodge 1,200,000 VND to 2,200,000 VND ($48–$88). |

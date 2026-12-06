@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 12
-word_count: 2307
+word_count: 2314
 ---
 # 10 Days in Vietnam: The Strategic First-Timer Itinerary
 
@@ -64,7 +64,7 @@ Travelers frequently debate whether to travel from north to south (Hanoi to Ho C
 | **Nights Allocated** | 3 Nights (2 Hanoi + 1 Cruise) | 3 Nights (Hoi An) | 3 Nights (District 1 / 3) |
 | **Core Character** | Ancient dynastic, mist-shrouded karst | Riverside preservation, coastal calm | High-tempo commerce, war history |
 | **Internal Transport** | Expressway shuttle van & ship | Private car & bicycle | Grab car, walking, river craft |
-| **Key Entrance Fees** | Temple of Lit (70k), Cruise ($150–$300) | Old Town (120k), My Son (150k) | War Museum (60k), Cu Chi (125k) |
+| **Key Entrance Fees** | Temple of Lit (70k), Cruise ($150–$300) | Old Town (120k), My Son (150k) | War Museum (60k), Cu Chi (135k) |
 | **Signature Dish** | *Pho bo tai lan*, *Bun cha* | *Cao lau*, *Mi Quang*, White Rose | *Com tam suon bi cha*, *Banh mi* |
 
 ---
@@ -75,7 +75,7 @@ Travelers frequently debate whether to travel from north to south (Hanoi to Ho C
 
 Touch down at Noi Bai International Airport (HAN). Collect local currency and activate cellular connectivity. Take a pre-booked airport car (300,000–350,000 VND) across the Red River into the Old Quarter.
 
-Check into your boutique hotel on Hang Gai, Hang Be, or Ma May. Spend your first afternoon strolling around Hoan Kiem Lake. Cross the scarlet Huc Bridge to visit Ngoc Son Temple (30,000 VND entrance). 
+Check into your boutique hotel on Hang Gai, Hang Be, or Ma May. Spend your first afternoon strolling around Hoan Kiem Lake. Cross the scarlet Huc Bridge to visit Ngoc Son Temple (50,000 VND entrance).
 
 By 17:30, wander through the historic 36 Guild Streets. Notice how streets still cluster around specialized trades: Hang Bac (Silverware), Hang Ma (Paper Offerings), and Hang Chieu (Mats). Dine at Bun Cha Ta (21 Nguyen Huu Huan) for grilled pork patties in fish sauce broth with fresh rice vermicelli (70,000 VND). Finish the evening with an authentic hot egg coffee (35,000 VND) at Cafe Giang, created in 1946 during wartime dairy shortages.
 
@@ -93,7 +93,7 @@ Dedicate your morning to Vietnam's dynastic scholarship and modern revolutionary
 
 Check out of your Hanoi hotel, leaving bulky heavy bags with the concierge if returning north, or bringing all luggage aboard your vessel. Board a comfortable shuttle van at 08:00 AM heading east along the CT04 Expressway to the Gulf of Tonkin (2 hours).
 
-- **12:00 – Marine Embarkation**: Board your 4-star or 5-star cruise ship at Got Pier or Tuan Chau Harbor (typical cost: 3,400,000–7,000,000 VND per cabin for 2 days/1 night all-inclusive). Sail past colossal limestone towers rising straight from emerald waters.
+- **12:00 – Marine Embarkation**: Board your 4-star or 5-star cruise ship at Tuan Chau Harbor or Dong Bai / Beo Pier (typical cost: 3,400,000–7,000,000 VND per cabin for 2 days/1 night all-inclusive). Sail past colossal limestone towers rising straight from emerald waters.
 - **14:30 – Kayaking Dark and Bright Cave**: Take a two-person sea kayak through sea-eroded arches into secluded tidal lagoons inhabited by golden-headed langurs.
 - **17:30 – Twilight on the Top Deck**: Enjoy sunset drinks while anchored in tranquil waters far from commercial freighter lanes.
 - **19:30 – Fresh Marine Seafood Dinner**: Dine on grilled tiger prawns, steamed squid, and local oysters, followed by evening squid fishing from the boat's stern.
@@ -142,7 +142,7 @@ Check out of Hoi An and transfer back to Da Nang International Airport (DAD) for
 
 Dedicate your eighth morning to the underground battlefield systems northwest of the city:
 
-- **07:30 – Departure to Ben Duoc Tunnels**: Book a small-group tour or private vehicle to **Ben Duoc Tunnels** (70 km northwest, 1.5 to 2 hours). While most tour buses visit the widened, crowded Ben Dinh site, Ben Duoc offers a vastly more authentic and less commercialized perspective with original multi-level tunnel networks (125,000 VND entrance).
+- **07:30 – Departure to Ben Duoc Tunnels**: Book a small-group tour or private vehicle to **Ben Duoc Tunnels** (70 km northwest, 1.5 to 2 hours). While most tour buses visit the widened, crowded Ben Dinh site, Ben Duoc offers a vastly more authentic and less commercialized perspective with original multi-level tunnel networks (135,000 VND foreign visitor admission).
 - **09:30 – Crawling the Underground Network**: Descend into the claustrophobic earthen passages used by National Liberation Front soldiers during the American War. Learn about camouflage trapdoors, ventilation systems disguised as termite mounds, and hospital bunkers. Sample boiled tapioca root dipped in salted peanut sugar, the staple wartime diet.
 - **13:30 – Return to Saigon**: Arrive back in District 1 in early afternoon.
 - **16:00 – Bitexco Skydeck or Saigon Waterbus**: Watch the sunset over the winding Saigon River either from the Bitexco Financial Tower observation deck (240,000 VND) or by riding the public Saigon Waterbus from Bach Dang Wharf to Binh An and back (15,000 VND each way).
@@ -152,7 +152,7 @@ Dedicate your eighth morning to the underground battlefield systems northwest of
 
 Experience the fertile waterways and agricultural heartland of the lower Mekong Basin:
 
-- **07:30 – Day Trip to Ben Tre**: Travel 85 kilometers southwest along the CT01 Expressway into Ben Tre province, the coconut capital of the Mekong Delta (1.5 to 2 hours).
+- **07:30 – Day Trip to Ben Tre**: Travel 85 kilometers southwest along the CT01 Expressway into Vinh Long Province (formerly Ben Tre), the coconut capital of the Mekong Delta (1.5 to 2 hours).
 - **09:30 – River Cruising & Narrow Canals**: Board a private motorized wooden boat along the Ham Luong River. Transition into traditional two-paddle wooden sampans (*xuong ba la*) to glide through tranquil canals shaded by overhanging water coconut palms (*dua nuoc*).
 - **12:00 – Delta Countryside Lunch**: Savor classic southern river cuisine at a local orchard: deep-fried elephant ear fish (*ca tai tuong chien xu*) served upright on wooden stands, rolled tableside in rice paper with fresh herbs and pineapple dipping sauce.
 - **14:00 – Cottage Industries**: Visit small family workshops producing warm handmade coconut candy, woven sedge sleeping mats, and wild honey tea.

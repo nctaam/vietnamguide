@@ -11,7 +11,7 @@ word_count: 1569
 ---
 # Pu Luong Nature Reserve Travel Guide (2026): Rice Terraces, Bamboo Water Wheels, Treks & Hanoi Limousines
 
-Located just **`155 to 170 kilometers` (`4 to 4.5 hours` by highway limousine)** southwest of Hanoi's Old Quarter across the border of western Thanh Hoa Province and Mai Chau (`Hoa Binh`), **Pu Luong Nature Reserve (`Khu Bảo Tồn Thiên Nhiên Pù Luông`)** spans `17,662 hectares` of forested limestone ridges, White Thai (`Thái Trắng`) and Muong stilt-house villages, and sculpted amphitheater rice terraces flanking the **`1,700-meter` summit of Mount Pu Luong (`Đỉnh Pù Luông`)**.
+Located just **`155 to 170 kilometers` (`4 to 4.5 hours` by highway limousine)** southwest of Hanoi's Old Quarter across the border of western Thanh Hoa Province and Mai Chau (`Phu Tho Province, formerly Hoa Binh`), **Pu Luong Nature Reserve (`Khu Bảo Tồn Thiên Nhiên Pù Luông`)** spans `17,662 hectares` of forested limestone ridges, White Thai (`Thái Trắng`) and Muong stilt-house villages, and sculpted amphitheater rice terraces flanking the **`1,700-meter` summit of Mount Pu Luong (`Đỉnh Pù Luông`)**.
 
 While Sa Pa and Mu Cang Chai require a `5.5-to-7-hour` highway journey north and harvest only **one rice crop per year** (`in September–October`), Pu Luong's warmer low-mountain valley floor (`300m–800m` elevation) yields **two distinct golden rice harvests every year (`late May to early June` and `late September to mid-October`)**. Even better, Pu Luong connects directly to **Ninh Binh (`Tam Coc / Trang An`, `3.5 to 4 hours` by direct shuttle)** and **Mai Chau (`1.5 hours`)**, making it the easiest authentic terrace trekking retreat to slot into a 7-to-14-day northern Vietnam itinerary. Here is the complete 2026 empirical guide.
 

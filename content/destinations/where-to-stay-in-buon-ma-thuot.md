@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1478
+word_count: 1481
 ---
 # Where to Stay in Buon Ma Thuot (2026): City & Eco-Stays
 
@@ -55,7 +55,7 @@ Just `800m` east along `Nguyen Dinh Chieu` rises the architectural centerpiece o
 
 ## 3. Dray Nur & Dray Sap Waterfall Corridor (`Sông Sêrêpốk`)
 
-Roughly `28–30 km` (`45 minutes` by road via `TL684`) south of Buon Ma Thuot, the Krong Ana ("Female River") and Krong No ("Male River") collide to form the westward-flowing **Serepok River (`Sông Sêrêpốk`)**. Here the river drops `30m` over hexagonal columns of black volcanic basalt, creating the twin curtains of **Dray Nur Waterfall (`Thác Dray Nur`, `40,000 VND` ticket)** on the Dak Lak side and **Dray Sap Waterfall (`Thác Dray Sap`, `40,000 VND` ticket)** across the suspension footbridge in Dak Nong Province, part of the UNESCO Dak Nong Global Geopark.
+Roughly `28–30 km` (`45 minutes` by road via `TL684`) south of Buon Ma Thuot, the Krong Ana ("Female River") and Krong No ("Male River") collide to form the westward-flowing **Serepok River (`Sông Sêrêpốk`)**. Here the river drops `30m` over hexagonal columns of black volcanic basalt, creating the twin curtains of **Dray Nur Waterfall (`Thác Dray Nur`, `40,000 VND` ticket)** on the Dak Lak side and **Dray Sap Waterfall (`Thác Dray Sap`, `40,000 VND` ticket)** across the suspension footbridge in Lam Dong Province (formerly Dak Nong), part of the UNESCO Dak Nong Global Geopark.
 
 Most travelers visit the falls on a half-day motorbike or taxi loop from town. However, adventure travelers can sleep right above the canyon at **Coffee Tour Resort** (`600,000–1,200,000 VND` / `$24–$48 USD`), where simple tile-roofed bungalows sit beneath shade-grown coffee trees within earshot of the rapids. Local outfitters run full-day packages from the resort (`1,200,000–1,650,000 VND/person`) that combine single-track mountain biking through red-dirt coffee estates, trekking to the emerald spring pool at **Gia Long Waterfall (`Thác Gia Long`)**, and paddling inflatable two-person kayaks down class-II Serepok whitewater before a grilled hillside chicken lunch (`Gà nướng cơm lam`).
 

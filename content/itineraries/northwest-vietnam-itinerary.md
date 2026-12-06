@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1573
+word_count: 1571
 ---
 # Northwest Vietnam Itinerary (2026): 6 to 8-Day Rice Terrace & Valley Loop
 
@@ -48,13 +48,13 @@ NORTHWEST VIETNAM 6-TO-8-DAY DUAL-CORRIDOR BLUEPRINT
 | :--- | :--- | :--- | :--- | :--- |
 | **Day 1** | Mai Chau Valley (Lac / Pom Coong) | Hanoi -> `CT02` -> `QL6` Hoa Binh -> Thung Khe Pass -> Mai Chau | `140 km` / `3.5 hrs` | Thung Khe White Stone Pass (`1,000m`), Chieu Cave (`1,200 steps`), cycling White Thai rice paddies |
 | **Day 2** | Pu Luong Nature Reserve (Don Village) | Mai Chau -> Co Luong (`QL15C`) -> Cham Stream -> Don Village | `45 km` / `1.5 hrs` | Giant bamboo waterwheels (`30,000 VND`), Suoi Cham bamboo rafting (`100,000 VND`), Kho Muong Cave |
-| **Day 3 (8-Day)** | Nghia Lo or Tu Le (Yen Bai) | Pu Luong -> Mai Chau -> Moc Chau (`QL6`) -> Phu Yen (`QL37`) -> Nghia Lo (`QL32`) | `235 km` / `6.0 hrs` | Moc Chau heart tea hills, Black River reservoir bridge (`Cầu Tạ Khoa`), Tu Le hot springs & green rice |
+| **Day 3 (8-Day)** | Nghia Lo or Tu Le (Lao Cai, formerly Yen Bai) | Pu Luong -> Mai Chau -> Moc Chau (`QL6`) -> Phu Yen (`QL37`) -> Nghia Lo (`QL32`) | `235 km` / `6.0 hrs` | Moc Chau heart tea hills, Black River reservoir bridge (`Cầu Tạ Khoa`), Tu Le hot springs & green rice |
 | **Day 4 (8-Day)** | Mu Cang Chai Town / La Pan Tan | Tu Le -> **Khau Pha Pass** (`QL32`) -> La Pan Tan -> Sang Nhu | `50 km` / `2.0 hrs` | Khau Pha Pass (`1,200m`), Raspberry Hill (`Đồi Mâm Xôi`, `xe ôm` `100,000 VND`), Horseshoe Hill (`Đồi Móng Ngựa`) |
 | **Day 5 (8-Day)** | Sapa Town or Ta Van Village | Mu Cang Chai -> Than Uyen (`QL32`) -> **O Quy Ho Pass** (`QL4D`) -> Sapa | `160 km` / `4.5–5.0 hrs` | Than Uyen tea plantations, O Quy Ho Pass (`2,035m`), Silver Waterfall (`20,000 VND`), Love Waterfall (`70,000 VND`) |
 | **Day 6 (8-Day)** | Ta Van / Lao Chai Homestay | Sapa -> Y Linh Ho -> Lao Chai -> Ta Van (Muong Hoa Valley) | `12 km` trek / `4.5 hrs` | Muong Hoa Valley entry (`75,000–150,000 VND`), Black H'Mong batik workshop, Giay village suspension bridges |
-| **Day 7 (8-Day)** | Sapa Town (or Overnight Train `SP4`) | Sapa -> Fansipan Cable Car (`3,143m`) -> Cat Cat / Moana Viewpoint | `15 km` local / `Full Day` | Sun World Fansipan Cable Car (`800,000–850,000 VND`), Muong Hoa mountain railway (`180,000 VND`) |
+| **Day 7 (8-Day)** | Sapa Town (or Overnight Train `SP4`) | Sapa -> Fansipan Cable Car (`3,143m`) -> Cat Cat / Moana Viewpoint | `15 km` local / `Full Day` | Sun World Fansipan Cable Car (`850,000 VND`), Muong Hoa mountain railway (`180,000 VND`) |
 | **Day 8 (8-Day)** | Hanoi (Arrival `14:00`) | Sapa -> Lao Cai -> `CT05` Expressway -> Noi Bai / Hanoi | `315 km` / `5.5 hrs` | Morning VIP cabin bus (`350,000–450,000 VND`) or morning arrival from `SP4` sleeper train (`05:30`) |
-| **Days 3–6 (6-Day Low Loop)** | Pu Luong (D3) -> Ninh Binh (D4–D5) -> Hanoi (D6) | Pu Luong -> Ho Chi Minh Highway -> Nho Quan -> Trang An -> `CT01` Hanoi | `145 km` + `95 km` | Hieu Waterfall (`20,000 VND`), Trang An Route 2 boat (`250,000 VND`), Mua Cave (`100,000 VND`), Bich Dong Pagoda |
+| **Days 3–6 (6-Day Low Loop)** | Pu Luong (D3) -> Ninh Binh (D4–D5) -> Hanoi (D6) | Pu Luong -> Ho Chi Minh Highway -> Nho Quan -> Trang An -> `CT01` Hanoi | `145 km` + `95 km` | Hieu Waterfall (`20,000 VND`), Trang An Route 2 boat (`300,000 VND`), Mua Cave (`150,000 VND`), Bich Dong Pagoda |
 
 ---
 
@@ -101,11 +101,11 @@ Stop at the **O Quy Ho Pass Summit / Lonely Tree Viewpoint** (`30,000 VND` inclu
 Avoid the commercialized concrete walkways of Cat Cat Village and instead depart Sapa at `08:30` with a local Black H'Mong female guide (`600,000–800,000 VND/day` booked directly via Sapa Sisters or Ethos Spirit) for a `12 km` downhill and contour trail (`75,000–150,000 VND` valley conservation ticket). Hike off-road from **Y Linh Ho** along buffalo paths above the **Muong Hoa Stream**, crossing iron suspension bridges into **Lao Chai** (Black H'Mong community) and **Ta Van** (Giay ethnic minority village), sleeping overnight in a quiet riverside bungalow in Ta Van or returning `10 km` by taxi (`200,000 VND`) to Sapa.
 
 ### Day 7: Conquering the 3,143m Roof of Indochina (`Fansipan`)
-Check the live summit webcam at **Sun Plaza** in central Sapa at `07:30`. If the peak is clear of dense cloud, ride the **Muong Hoa Monorail Funicular** (`180,000 VND` round-trip) from Sun Plaza to the cable car station, then board the three-wire **Sun World Fansipan Legend Cable Car** (**`800,000 VND`** weekday / **`850,000 VND`** weekend or holiday round-trip; `6,292.5 meters` long, climbing `1,410 vertical meters` in `15 minutes`). From the upper terminal (`2,800m`), either climb `600` stone steps past the giant bronze Amitabha Buddha statue (`21.5m` tall) or take the summit funicular (`150,000 VND` one-way up) to the **`3,143-meter` trigonometric marker**.
+Check the live summit webcam at **Sun Plaza** in central Sapa at `07:30`. If the peak is clear of dense cloud, ride the **Muong Hoa Monorail Funicular** (`200,000 VND` round-trip) from Sun Plaza to the cable car station, then board the three-wire **Sun World Fansipan Legend Cable Car** (**`850,000 VND`** adult round-trip; `6,292.5 meters` long, climbing `1,410 vertical meters` in `15 minutes`). From the upper terminal (`2,800m`), either climb `600` stone steps past the giant bronze Amitabha Buddha statue (`21.5m` tall) or take the summit funicular (`170,000 VND` one-way up / `150,000 VND` down) to the **`3,143-meter` trigonometric marker**.
 
 ### Day 8: Express Return to Hanoi via `CT05` (or Alternative Days 5–6 via Ninh Binh)
 * **8-Day High-Pass Return**: Board an `08:00` VIP 22-cabin sleeper bus (`350,000–450,000 VND` via Sao Viet, G8 Open Tour, or Inter Bus Lines) descending from Sapa to the **`CT05` Noi Bai–Lao Cai Expressway**, dropping you directly at Noi Bai Airport (`HAN`) by `13:00` or Hanoi Old Quarter by `14:00`.
-* **6-Day Low-Valley Alternative (Days 5–6 in Ninh Binh)**: If you chose the 6-day low-altitude loop from Pu Luong, drive `145 km` southeast on Day 4 along the Ho Chi Minh Highway through Cam Thuy to **Tam Coc / Trang An (Ninh Binh)** (`3.5 hours`). Spend Day 5 paddling **Trang An Route 2** (`250,000 VND`) and climbing **Mua Cave** (`100,000 VND`), then return `95 km` up the `CT01` Expressway to Hanoi on Day 6 (`1.5 hours`).
+* **6-Day Low-Valley Alternative (Days 5–6 in Ninh Binh)**: If you chose the 6-day low-altitude loop from Pu Luong, drive `145 km` southeast on Day 4 along the Ho Chi Minh Highway through Cam Thuy to **Tam Coc / Trang An (Ninh Binh)** (`3.5 hours`). Spend Day 5 paddling **Trang An Route 2** (`300,000 VND`) and climbing **Mua Cave** (`150,000 VND`), then return `95 km` up the `CT01` Expressway to Hanoi on Day 6 (`1.5 hours`).
 
 ---
 

@@ -43,7 +43,7 @@
           pin.classList.toggle('is-active', isActive);
           var circle = pin.querySelector('.vg-map-pin');
           if (circle) {
-            circle.setAttribute('fill', isActive ? '#C99446' : '#0F2537');
+            circle.setAttribute('fill', isActive ? '#B98739' : '#173B56');
           }
         });
         var statusEl = mapDesk.querySelector('[role="status"]');

@@ -7,11 +7,11 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1627
+word_count: 1632
 ---
 # Vietnam Plug Adapter & Electricity Guide (2026): Outlets
 
-Packing the wrong power setup for Vietnam rarely ruins a trip through a dead phone battery. It usually happens in 5 seconds at a bathroom mirror when a traveler plugs a single-voltage North American hair tool into a 220-volt wall plate and smells scorched plastic. Across all 63 provinces, from Hanoi Old Quarter hotels 400 meters from Hoan Kiem Lake to beach resorts along a 12 km stretch of Phu Quoc, the national grid delivers twice the electrical pressure of outlets in the United States, Canada, or Japan.
+Packing the wrong power setup for Vietnam rarely ruins a trip through a dead phone battery. It usually happens in 5 seconds at a bathroom mirror when a traveler plugs a single-voltage North American hair tool into a 220-volt wall plate and smells scorched plastic. Across all 34 provinces and centrally governed cities, from Hanoi Old Quarter hotels 400 meters from Hoan Kiem Lake to beach resorts along a 12 km stretch of Phu Quoc, the national grid delivers twice the electrical pressure of outlets in the United States, Canada, or Japan.
 
 Most portable electronics handle that jump automatically. High-wattage heating appliances and 3-prong grounded laptop cords do not. Knowing how Vietnamese hybrid wall receptacles grip different pin shapes (and why a 25,000 VND ($1.00 USD) local adapter beats bulky universal blocks) keeps every battery charged from 14-hour sleeper trains to mountain homestays.
 
@@ -89,7 +89,7 @@ In `80%` of 2-star to 4-star properties, the slot uses a simple mechanical micro
 
 ### Civil Aviation Authority of Vietnam (CAAV) Power Bank Rules at HAN, SGN, DAD & PQC
 
-Airport security x-ray operators at Noi Bai (`HAN`), Tan Son Nhat (`SGN`), Da Nang (`DAD`), and Phu Quoc (`PQC`) enforce strict **Civil Aviation Authority of Vietnam (`CAAV`)** lithium battery regulations on all Vietnam Airlines, Vietjet Air, and Bamboo Airways flights:
+Airport security x-ray operators at Noi Bai (`HAN`), Tan Son Nhat (`SGN`), Da Nang (`DAD`), and Phu Quoc (`PQC`) enforce strict **Civil Aviation Authority of Vietnam (`CAAV`)** lithium battery regulations on all Vietnam Airlines, Vietjet Air, and other domestic carrier flights:
 
 1. **Carry-On Only (Zero Checked Power Banks):** All lithium-ion power banks, spare camera batteries, and loose drone batteries must travel in your **cabin carry-on bag**. Leaving even a tiny `5,000 mAh` battery inside a checked suitcase triggers an automated hold; security officers will page you at the boarding gate 20 minutes before departure to walk back and open your bag.
 2. **Capacity Limits (`<= 100Wh` Standard Limit):** Power banks rated up to **`100Wh`** (equivalent to **`~27,000 mAh at 3.7V`**) are permitted in cabin baggage without airline approval (up to 4 packs per passenger). Units rated between `100Wh` and `160Wh` require explicit check-in counter approval, and any battery exceeding `160Wh` is banned from passenger aircraft.

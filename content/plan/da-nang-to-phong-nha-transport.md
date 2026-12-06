@@ -7,11 +7,11 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1475
+word_count: 1486
 ---
 ## The 315 km Corridor: Direct Sleeper Bus vs Dong Hoi Rail & Cave Transfer
 
-Connecting the coastal city of Da Nang with the limestone valleys of Phong Nha-Ke Bang National Park requires a 315 km journey north through Thua Thien Hue, Quang Tri, and Quang Binh provinces. Because Phong Nha town (officially **Son Trach** commune) sits 45 km inland along the Son River with neither an airport nor a railway station, travelers leaving Da Nang must weigh a single-seat highway coach against a two-leg rail-and-road combination via **Dong Hoi**.
+Connecting the coastal city of Da Nang with the limestone valleys of Phong Nha-Ke Bang National Park requires a 315 km journey north through Hue City (formerly Thua Thien Hue) and expanded Quang Tri Province (which absorbed former Quang Binh). Because Phong Nha town (officially **Son Trach** commune) sits 45 km inland along the Son River with neither an airport nor a railway station, travelers leaving Da Nang must weigh a single-seat highway coach against a two-leg rail-and-road combination via **Dong Hoi**.
 
 Three distinct routing options serve this corridor in 2026:
 
@@ -66,7 +66,7 @@ All northbound trains depart from **Da Nang Railway Station** (`791 Hải Phòng
 
 When your train arrives at **Dong Hoi Railway Station** (`Thuận Đức, Đồng Hới`), you are still 45 km southeast of Son Trach town. Complete the final leg using one of two ground options:
 
-* **Public Bus Route B4 (35,000 to 50,000 VND / $1.40 to $2.00 USD)**: Operated by the Quang Binh bus company, the green-and-yellow B4 bus runs every 60 to 90 minutes between 05:30 and 17:00. Because Bus B4 does not pull directly into the railway station forecourt, walk 1.8 km east or take a 5-minute taxi (40,000 to 50,000 VND / $1.60 to $2.00 USD) to the **Nam Ly / Tran Hung Dao Bus Stop** to flag it down. The 45 km ride to Son Trach takes 75 minutes. Note that if you take afternoon trains `SE4` or `SE2` (arriving after 18:00), Bus B4 has already finished running for the day.
+* **Public Bus Route B4 (35,000 to 50,000 VND / $1.40 to $2.00 USD)**: Operated by the regional Quang Tri (formerly Quang Binh) bus company, the green-and-yellow B4 bus runs every 60 to 90 minutes between 05:30 and 17:00. Because Bus B4 does not pull directly into the railway station forecourt, walk 1.8 km east or take a 5-minute taxi (40,000 to 50,000 VND / $1.60 to $2.00 USD) to the **Nam Ly / Tran Hung Dao Bus Stop** to flag it down. The 45 km ride to Son Trach takes 75 minutes. Note that if you take afternoon trains `SE4` or `SE2` (arriving after 18:00), Bus B4 has already finished running for the day.
 * **Private Car or Metered Taxi (500,000 to 650,000 VND / $20.00 to $26.00 USD)**: **Mai Linh**, **Sun Taxi**, and **Xanh SM** electric taxis wait outside the Dong Hoi station exit gate for every incoming train. A pre-booked private 4-seater car from your Phong Nha homestay costs 500,000 to 550,000 VND ($20.00 to $22.00 USD) and reaches Son Trach or the Bong Lai Valley in 50 minutes.
 
 ## Option 2: Direct Tourist Sleeper Buses (6–7 Hours Door-to-Door)

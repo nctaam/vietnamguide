@@ -7,7 +7,7 @@ travel_cluster: "ninh_binh"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1538
+word_count: 1539
 ---
 # Where to Stay in Tam Coc (2026): Homestays & Resorts
 
@@ -54,7 +54,7 @@ Side lanes branching into Dam Khe Trong also shelter atmospheric thatched-roof h
 
 Follow the backroad 2.5 km to 3.5 km north of Tam Coc Pier into **Khe Dau Ha Village (`Thôn Khê Đầu Hạ`)** and you arrive directly at the foot of **Mua Cave (`Hang Múa`)**. Day-trippers from Hanoi flood Hang Mua between 08:45 AM and 16:30, turning the steep **486 stone steps** up to the Lying Dragon viewpoint into a congested queue.
 
-Sleeping right beneath the mountain solves the crowd problem completely. Guests staying at **Mua Caves Ecolodge** (which sits inside the ticketed grounds and includes the **100,000 VND / $4 USD** Hang Mua entrance fee in the room rate), **Hang Mua Bamboo Homestay**, **Tam Coc Rice Fields Resort**, or **Nguyen Shack** (`700,000 to 1,800,000 VND` / `$28 to $72 USD` per night) can walk to the staircase at **06:15 AM**. You climb in cool 22°C morning shade and photograph the winding Ngo Dong River below with zero crowds, then pedal 3 km further north to board the 07:30 AM sampans at **Trang An Boat Pier** (250,000 VND).
+Sleeping right beneath the mountain solves the crowd problem completely. Guests staying at **Mua Caves Ecolodge** (which sits inside the ticketed grounds and includes the **150,000 VND / $5.75 USD** Hang Mua entrance fee in the room rate), **Hang Mua Bamboo Homestay**, **Tam Coc Rice Fields Resort**, or **Nguyen Shack** (`700,000 to 1,800,000 VND` / `$28 to $72 USD` per night) can walk to the staircase at **06:15 AM**. You climb in cool 22°C morning shade and photograph the winding Ngo Dong River below with zero crowds, then pedal 3 km further north to board the 07:30 AM sampans at **Trang An Boat Pier** (300,000 VND).
 
 ## 5. Seasonal Paddy Calendar & Winter Heating Checks
 

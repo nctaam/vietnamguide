@@ -33,7 +33,7 @@ function vg_homepage_data(): array
         'destinations' => [
             ['title' => 'Hanoi', 'best_for' => 'Street food culture, historical quarters, and primary Noi Bai (HAN) arrival via Bus 86 (45,000 VND).', 'skip_if' => 'You want a quiet coastal base.', 'url' => vg_home_url('destinations/hanoi-travel-guide')],
             ['title' => 'Hoi An', 'best_for' => 'Walkable heritage streets (120,000 VND 5-site pass), tailor workshops, and a relaxed central base.', 'skip_if' => 'You need a major-city itinerary.', 'url' => vg_home_url('destinations/best-things-to-do-in-hoi-an')],
-            ['title' => 'Ninh Binh', 'best_for' => 'Karst landscapes and Trang An sampan routes (250,000–300,000 VND) without an overnight cruise.', 'skip_if' => 'You dislike early starts and rural transfers.', 'url' => vg_home_url('destinations/ninh-binh-travel-guide')],
+            ['title' => 'Ninh Binh', 'best_for' => 'Karst landscapes and Trang An sampan routes (300,000 VND) without an overnight cruise.', 'skip_if' => 'You dislike early starts and rural transfers.', 'url' => vg_home_url('destinations/ninh-binh-travel-guide')],
             ['title' => 'Cat Ba', 'best_for' => 'An island base via the Dong Bai – Cai Vieng ferry (12,000 VND) with direct Lan Ha access.', 'skip_if' => 'You only want the classic Ha Long cruise checklist.', 'url' => vg_home_url('destinations/cat-ba-travel-guide')],
             ['title' => 'Ha Long Bay', 'best_for' => 'The classic northern seascape reached in 2.5 hours from Hanoi via the CT04/CT06 expressway.', 'skip_if' => 'You already know you want a quieter bay or a skip.', 'url' => vg_home_url('destinations/ha-long-bay-travel-guide')],
             ['title' => 'Phu Quoc', 'best_for' => 'An easy beach finish with resort choice and a 30-day island visa exemption at PQC Airport.', 'skip_if' => 'You want a culture-first final stop.', 'url' => vg_home_url('destinations/phu-quoc-travel-guide')],
@@ -44,7 +44,7 @@ function vg_homepage_data(): array
             ['title' => 'North vs Central vs South', 'verdict' => 'Anchor in one distinct climate zone before committing to a cross-country route.', 'url' => vg_home_url('compare/north-central-south-vietnam')],
         ],
         'essentials' => [
-            ['title' => 'Vietnam E-Visa', 'meta' => '90-day e-visa rules ($25 single / $50 multiple USD) and 45-day exemptions for 25 countries.', 'url' => vg_home_url('plan/vietnam-evisa')],
+            ['title' => 'Vietnam E-Visa', 'meta' => '90-day e-visa rules ($25 single / $50 multiple USD across 83 gates) and 45-day exemptions for 24 countries.', 'url' => vg_home_url('plan/vietnam-evisa')],
             ['title' => 'Best time to visit', 'meta' => 'Plan around regional monsoon calendars across North, Central, and South.', 'url' => vg_home_url('plan/best-time-to-visit-vietnam')],
             ['title' => 'Travel cost', 'meta' => 'Verified 2026 daily budgets in VND and USD across backpacker, mid-range, and comfort tiers.', 'url' => vg_home_url('plan/vietnam-travel-cost')],
             ['title' => 'SIM and eSIM', 'meta' => 'Viettel and Vinaphone 4G/5G tourist data packages (150,000–350,000 VND) from arrival.', 'url' => vg_home_url('plan/sim-esim-vietnam')],

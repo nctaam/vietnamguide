@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1902
+word_count: 1926
 ---
 # Da Lat Waterfalls Guide: Top 5 Falls, Routes & Map (2026)
 
@@ -41,11 +41,11 @@ DA LAT REGIONAL WATERFALL TOPOGRAPHY & ARTERIAL HIGHWAYS
 
 | Waterfall Name | Distance & Highway | 2026 Entry Ticket | Adventure Rides & Add-on Tariffs | Best Traveler Fit & Elevation |
 | :--- | :--- | :--- | :--- | :--- |
-| **Datanla Waterfall** (*Thác Datanla*) | 5 km south (Prenn Pass / QL20, 12 mins) | **80,000 VND** ($3.20 USD) adult; **40,000 VND** ($1.60 USD) child | 2,400m Alpine Coaster: **250,000 VND** ($10.00 USD); High Rope: **350,000 VND** ($14.00 USD); Canyoning: **1,950,000–2,250,000 VND** ($78.00–$90.00 USD) | Thrill seekers, families, first-time visitors (1,380m elevation) |
-| **Pongour Waterfall** (*Thác Pongour*) | 50 km south (QL20 in Duc Trong, 65 mins) | **40,000 VND** ($1.60 USD) adult; **20,000 VND** ($0.80 USD) child | Electric buggy shuttle: **20,000 VND** ($0.80 USD) one-way / **30,000 VND** ($1.20 USD) round-trip; Parking: **5,000 VND** ($0.20 USD) | Landscape photographers, nature walkers, motorbike loop riders (900m) |
-| **Elephant Falls** (*Thác Voi*) | 30 km southwest (DT725 in Nam Ban, 50 mins) | **30,000 VND** ($1.20 USD) at gate (0 VND inside adjacent Linh An Pagoda) | Adjacent 71m Lady Buddha at Linh An Pagoda (free); Cuong Hoan Silk tour: **20,000 VND** ($0.80 USD) | Southwestern DT725 motorbike loopers, cultural sightseers (1,050m) |
-| **Prenn Waterfall** (*Thác Prenn*) | 10 km south (Foot of Prenn Pass, 20 mins) | **50,000 VND** ($2.00 USD) adult; **25,000 VND** ($1.00 USD) child | Mini canyon cable car: **50,000 VND** ($2.00 USD); Swan boat / rowboat: **60,000 VND** ($2.40 USD) for 30 mins | Families with young kids or seniors wanting flat paths behind water (1,180m) |
-| **Dambri Waterfall** (*Thác Dambri*) | 130 km southwest (Bao Loc via QL20, 165 mins) | **200,000 VND** ($8.00 USD) adult; **100,000 VND** ($4.00 USD) child | All-inclusive pass covers 50m glass cliff elevator, 1,650m alpine coaster, Ferris wheel, and 3D cinema | Overland travelers transiting between Da Lat and Ho Chi Minh City (780m) |
+| **Datanla Waterfall** (*Thác Datanla*) | 5 km south (Prenn Pass / QL20, 12 mins) | **80,000 VND** ($3.10 USD) adult; **50,000 VND** ($1.95 USD) child | 2,400m Alpine Coaster: **250,000 VND** ($9.60 USD); High Rope: **350,000 VND** ($13.50 USD); Canyoning: **1,950,000–2,250,000 VND** ($75.00–$86.50 USD) | Thrill seekers, families, first-time visitors (1,380m elevation) |
+| **Pongour Waterfall** (*Thác Pongour*) | 50 km south (QL20 in Duc Trong, 65 mins) | **20,000 VND** ($0.80 USD) adult; **10,000 VND** ($0.40 USD) child | Electric buggy shuttle: **15,000 VND** ($0.60 USD) one-way / **30,000 VND** ($1.20 USD) round-trip; Parking: **5,000–10,000 VND** ($0.20–$0.40 USD) | Landscape photographers, nature walkers, motorbike loop riders (900m) |
+| **Elephant Falls** (*Thác Voi*) | 30 km southwest (DT725 in Nam Ban, 50 mins) | Lower gorge temporarily closed (0 VND panoramic view from adjacent Linh An Pagoda) | Adjacent 71m Lady Buddha at Linh An Pagoda (free); Cuong Hoan Silk tour: **20,000 VND** ($0.80 USD) | Southwestern DT725 motorbike loopers, cultural sightseers (1,050m) |
+| **Prenn Waterfall (*Tea Resort Prenn*)** | 10 km south (Foot of Prenn Pass, 20 mins) | **220,000 VND** ($8.45 USD) adult (`255,000 VND` holidays); **110,000 VND** ($4.25 USD) child (`1.1–1.4m`) | Electric buggy + temple complex combo: **270,000 VND** ($10.40 USD); full resort + lunch packages **440,000+ VND** | Families with young kids or seniors wanting flat resort paths behind water (1,180m) |
+| **Dambri Waterfall** (*Thác Dambri*) | 130 km southwest (Bao Loc via QL20, 165 mins) | **250,000 VND** ($9.60 USD) adult (`≥1.4m`); **150,000 VND** ($5.75 USD) child (`1.0–1.4m`) | All-inclusive pass covers 50m glass cliff elevator, 1,650m alpine coaster, Ferris wheel, and 7D cinema | Overland travelers transiting between Da Lat and Ho Chi Minh City (780m) |
 
 ---
 
@@ -78,8 +78,8 @@ Datanla's lower 3-kilometer canyon is the only government-licensed technical can
 Located 50 kilometers south of central Da Lat (65 minutes by motorbike or 50 minutes by car via Highway QL20 to the Km 260 marker in Tan Thanh Commune, Duc Trong District), **Pongour Waterfall** (*Thác Pongour*, or *Thác Bảy Tầng*) is the widest terraced cascade in the Central Highlands. Fed by the Da Nhim River below the Dai Ninh reservoir, the waterfall plunges **40 meters** down seven horizontal steps of hexagonal volcanic basalt stretching **100 meters** across a semicircular gorge.
 
 ### Walking Trails, Electric Shuttles & Seasonal Water Flow
-- **Tickets & Operating Hours**: Open daily from **07:00 to 17:00**. Entry costs **40,000 VND ($1.60 USD)** for adults and **20,000 VND ($0.80 USD)** for children. Motorbike parking at the upper pavilion costs **5,000 VND ($0.20 USD)**.
-- **Getting Down to the Riverbed**: From the ticket gate, a shaded 800-meter stone staircase winds downhill for **12 to 15 minutes** through old-growth dipterocarp trees and wild orchids. Alternatively, 14-seat electric buggies shuttle visitors down the 1.2-kilometer paved service road in 4 minutes for **20,000 VND ($0.80 USD)** one-way or **30,000 VND ($1.20 USD)** round-trip.
+- **Tickets & Operating Hours**: Open daily from **07:00 to 17:00**. Entry costs **20,000 VND ($0.80 USD)** for adults and **10,000 VND ($0.40 USD)** for children. Motorbike parking at the upper pavilion costs **5,000–10,000 VND ($0.20–$0.40 USD)**.
+- **Getting Down to the Riverbed**: From the ticket gate, a shaded 800-meter stone staircase winds downhill for **12 to 15 minutes** through old-growth dipterocarp trees and wild orchids. Alternatively, 14-seat electric buggies shuttle visitors down the 1.2-kilometer paved service road in 4 minutes for **15,000 VND ($0.60 USD)** one-way or **30,000 VND ($1.20 USD)** round-trip.
 - **Seasonal Discharge Dynamics**: Between **July and November**, monsoon rains release a booming 100-meter-wide wall of white water that fills the basin with cool spray 60 meters away. During the dry season from **January through April**, upstream hydroelectric gates divert part of the Da Nhim flow, turning the seven basalt ledges into delicate silver streams where you can walk across the flat volcanic stone shelves to the center of the amphitheater.
 
 ---
@@ -98,11 +98,11 @@ Historically, visitors paid **30,000 VND ($1.20 USD)** at the lower ticket booth
 
 ## 4. Prenn Waterfall & Dambri Waterfall (Southern Highway QL20)
 
-### Prenn Waterfall (10 km South at Foot of Prenn Pass)
-Sitting directly at the bottom of the 10-kilometer Prenn Pass (open **07:30 to 17:00**, entry **50,000 VND / $2.00 USD** adult, **25,000 VND / $1.00 USD** child), **Prenn Waterfall** drops 10 meters over a curved sandstone lip into a botanical valley at 1,180 meters elevation. A wide concrete promenade passes directly *behind* the falling water sheet, letting families and seniors photograph through the cascade without climbing slick boulders. Optional park rides include a short 300-meter cross-canyon cable car (**50,000 VND / $2.00 USD**) and rowboat rentals (**60,000 VND / $2.40 USD**).
+### Prenn Waterfall / Tea Resort Prenn (10 km South at Foot of Prenn Pass)
+Sitting directly at the bottom of the 10-kilometer Prenn Pass (open **07:30 to 17:00**), **Prenn Waterfall** has been redeveloped into the **Tea Resort Prenn** eco-complex at 1,180 meters elevation. Standard admission is now **220,000 VND ($8.45 USD)** for adults (**255,000 VND** on public holidays) and **110,000 VND ($4.25 USD)** for children between 1.1m and 1.4m (children under 1.1m enter free; electric shuttle combos start at **270,000 VND**). A wide concrete promenade passes directly *behind* the 10-meter falling water sheet alongside pine forest paths, the Au Lac temple hill, tea pavilions, and resort grounds—allowing families and seniors to photograph the cascade without climbing slick boulders.
 
 ### Dambri Waterfall (130 km Southwest in Bao Loc)
-If you are traveling overland between Da Lat and Ho Chi Minh City along Highway QL20, detour 18 kilometers northwest from Bao Loc City (130 kilometers from Da Lat) to **Dambri Waterfall** (*Thác Dambri*, open **07:00 to 17:00**). Plunging an unbroken **60 meters** down a sheer volcanic cliff inside 300 hectares of primary forest, Dambri is the tallest waterfall in Lam Dong. The **200,000 VND ($8.00 USD)** adult all-in ticket (**100,000 VND / $4.00 USD** child) includes rides on the **50-meter glass cliffside elevator**, a **1,650-meter alpine coaster** winding down to the lower Dasara falls, and a 36-meter Ferris wheel.
+If you are traveling overland between Da Lat and Ho Chi Minh City along Highway QL20, detour 18 kilometers northwest from Bao Loc City (130 kilometers from Da Lat) to **Dambri Waterfall** (*Thác Dambri*, open **07:00 to 17:00**). Plunging an unbroken **60 meters** down a sheer volcanic cliff inside 300 hectares of primary forest, Dambri is the tallest waterfall in Lam Dong. The **250,000 VND ($9.60 USD)** adult all-in ticket (`≥1.4m`; **150,000 VND / $5.75 USD** child `1.0–1.4m`, `<1.0m` free) includes rides on the **50-meter glass cliffside elevator**, a **1,650-meter alpine coaster** winding down to the lower Dasara falls, and a 36-meter Ferris wheel.
 
 ---
 
@@ -116,8 +116,8 @@ Rather than riding out and back twice, link Da Lat's three signature waterfalls 
 | **09:00–10:15** | Datanla back up Prenn Pass and west over Ta Nung Pass (DT725, 25 km, 45 mins) | Stop at **Me Linh Coffee Garden** (20 km from Da Lat) for highland arabica or weasel coffee (65,000–120,000 VND / $2.60–$4.80 USD) overlooking Cam Ly lake. |
 | **10:30–12:15** | Me Linh to Nam Ban Town (10 km on DT725, 18 mins) | View the 30m **Elephant Falls** gorge, climb around the 71m Lady Buddha at **Linh An Pagoda** (0 VND), and tour **Cuong Hoan Silk Factory** (20,000 VND / $0.80 USD). |
 | **12:15–13:15** | Nam Ban Town Lunch Stop | Eat local grilled chicken with bamboo-tube sticky rice (*gà nướng cơm lam*: 280,000 VND / $11.20 USD for two) along DT725. |
-| **13:15–14:00** | Nam Ban south via DT725 to QL20 Km 260 (28 km, 40 mins) |Scenic rural highway bypassing Lien Khuong Airport to reach Duc Trong District. |
-| **14:00–15:45** | **Pongour Waterfall** (50 km south of Da Lat) | Pay 40,000 VND ($1.60 USD) entry + 30,000 VND ($1.20 USD) round-trip electric buggy to photograph the 100m-wide, 7-tier basalt cascade. |
+| **13:15–14:00** | Nam Ban south via DT725 to QL20 Km 260 (28 km, 40 mins) | Scenic rural highway bypassing Lien Khuong Airport to reach Duc Trong District. |
+| **14:00–15:45** | **Pongour Waterfall** (50 km south of Da Lat) | Pay 20,000 VND ($0.80 USD) entry + 30,000 VND ($1.20 USD) round-trip electric buggy to photograph the 100m-wide, 7-tier basalt cascade. |
 | **15:45–17:00** | Pongour north to Da Lat via QL20 / Prenn Pass (50 km, 65 mins) | Ride the divided highway and 4-lane Prenn Pass back to Xuan Huong Lake before 17:30 dusk. |
 
 ### Transport Costs: Self-Drive Scooter vs Private 8-Hour Car Charter
@@ -131,7 +131,7 @@ Check [Da Lat Travel Guide](/destinations/da-lat-travel-guide/), [Nha Trang Trav
 ## Frequently Asked Questions
 
 ### Which waterfall is best if I only have half a day in Da Lat?
-Choose **Datanla Waterfall** (located just 5 kilometers or 12 minutes south of Da Lat Market on Prenn Pass). You can ride the 2,400-meter Alpine Coaster 3 for **250,000 VND ($10.00 USD)**, walk the pine-shaded granite tiers, and return to town within 2.5 hours. If you have 4 hours and want a massive natural cascade rather than theme-park rides, take a private taxi 50 kilometers south to **Pongour Waterfall** (entry **40,000 VND / $1.60 USD**).
+Choose **Datanla Waterfall** (located just 5 kilometers or 12 minutes south of Da Lat Market on Prenn Pass). You can ride the 2,400-meter Alpine Coaster 3 for **250,000 VND ($10.00 USD)**, walk the pine-shaded granite tiers, and return to town within 2.5 hours. If you have 4 hours and want a massive natural cascade rather than theme-park rides, take a private taxi 50 kilometers south to **Pongour Waterfall** (entry **20,000 VND / $0.80 USD**).
 
 ### Is the lower staircase at Elephant Falls open in 2026?
 The steep rock staircase descending to the base of **Elephant Falls** and Wind Cave (*Hang Gió*) is frequently closed by Lam Ha safety inspectors due to slippery moss and rockfall hazards. However, you should still include Nam Ban on your loop: walking through the adjacent **Linh An Pagoda** (entry **0 VND / $0.00 USD**) gives you direct cliffside views of the roaring 30-meter cascade alongside the 71-meter white Lady Buddha statue.

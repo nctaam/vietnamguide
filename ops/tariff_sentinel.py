@@ -30,7 +30,17 @@ if str(REPO_ROOT) not in sys.path:
 from ops.route_contract import compile_php_registry
 
 DEFAULT_REGISTRY_PATH = REPO_ROOT / 'ops' / 'route_registry.json'
-DEFAULT_THEME_INC_DIR = REPO_ROOT / 'wordpress' / 'wp-content' / 'themes' / 'vietnamguide-premium' / 'inc'
+DEFAULT_THEME_DIR = REPO_ROOT / 'wordpress' / 'wp-content' / 'themes' / 'vietnamguide-premium'
+DEFAULT_THEME_INC_DIR = DEFAULT_THEME_DIR / 'inc'
+
+THEME_ROOT_DRIFT_SCAN_FILES: list[str] = [
+    'front-page.php',
+    'search.php',
+    '404.php',
+    'header.php',
+    'footer.php',
+    'functions.php',
+]
 
 CURRENCY_PATTERN = re.compile(
     r'(?:\b\d[\d,]*\s*(?:VND|USD)\b|\$\d+|\b(?:fares?|fees?|costs?|rates?|budgets?|tickets?|permits?|tolls?|deposits?|ATMs?|cash|cards?)\b)',
@@ -48,7 +58,7 @@ CLIMATE_PATTERN = re.compile(
     re.IGNORECASE,
 )
 REGULATORY_PORTAL_PATTERN = re.compile(
-    r'(?:evisa\.xuatnhapcanh\.gov\.vn|dsvn\.vn|127/NQ-CP|128/NQ-CP|45-day|90-day|\b(?:e-visa|visa|customs|IDP|scams?|safety| UNESCO|2026)\b)',
+    r'(?:evisa\.gov\.vn|thithucdientu\.gov\.vn|evisa\.xuatnhapcanh\.gov\.vn|dsvn\.vn|127/NQ-CP|389/NQ-CP|44/NQ-CP|229/NQ-CP|45-day|90-day|\b(?:e-visa|visa|customs|IDP|scams?|safety|UNESCO|2026)\b)',
     re.IGNORECASE,
 )
 
@@ -58,7 +68,7 @@ TOOLKIT_ANCHOR_CONTRACTS: dict[str, list[str]] = {
         '50',
         '90',
         '45',
-        'evisa.xuatnhapcanh.gov.vn',
+        'evisa.gov.vn',
     ],
     'guide-cost-calculator.php': [
         'VND',
@@ -297,8 +307,8 @@ def audit_registry_parity(repo_root: Path = REPO_ROOT) -> dict[str, Any]:
             errors.append(f'SHA-256 mismatch (ops: {ops_sha}, theme: {theme_sha})')
 
         expected_php = compile_php_registry(theme_json)
-        actual_php = theme_php.read_text(encoding='utf-8')
-        if actual_php != expected_php:
+        actual_php_bytes = theme_php.read_bytes()
+        if actual_php_bytes != expected_php.encode('utf-8'):
             errors.append('inc/guide-rollout.php OPcache payload does not match compiled output')
 
     return {
@@ -320,37 +330,594 @@ THEME_DRIFT_SCAN_FILES: list[str] = [
     'guide-interactive-map.php',
     'guide-photo-dispatch.php',
     'guide-visa-checker.php',
+    'guide-airport-navigator.php',
+    'guide-itinerary-finder.php',
+    'guide-packing-checklist.php',
+    'guide-season-matrix.php',
 ]
+
+# Sentence-safe span allowing decimal periods (e.g. "2.0 km", "1.5 hours", "$46.00")
+# without crossing sentence-ending periods or newlines.
+_S = r'(?:[^\n.]|\.(?=\d))'
 
 STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     (
         'Stale Paradise Cave 250,000 VND (current tariff is 270,000 VND)',
-        re.compile(r'Paradise\s+Cave[^.\n]{0,80}\b250,000\s*VND\b', re.IGNORECASE),
+        re.compile(rf'Paradise\s+Cave(?:(?!270,000|older|formerly|replacing){_S}){{0,100}}\b250,000\s*VND\b', re.IGNORECASE),
     ),
     (
-        'Stale Central Heritage Train 110,000–180,000 VND (current tariff is 180,000–231,000 VND)',
-        re.compile(r'(?:Heritage\s+Train|H[DĐ]1/H[DĐ][23])[^.\n]{0,120}\b110,000\s*(?:[–-]|to)\s*180,000\s*VND', re.IGNORECASE),
+        'Stale Central Heritage Train 110,000–180,000 VND (current tariff is 207,000–234,000 VND)',
+        re.compile(rf'(?:Heritage\s+Train|H[DĐ]1/H[DĐ][23]){_S}{{0,160}}\b110,000\s*(?:[–-]|to)\s*180,000\s*VND', re.IGNORECASE),
     ),
     (
-        'Stale Central Heritage Train 150,000–180,000 VND (current tariff is 180,000–231,000 VND)',
-        re.compile(r'(?:Heritage\s+Train|H[DĐ]1/H[DĐ][23])[^.\n]{0,120}\b150,000\s*(?:[–-]|to)\s*180,000\s*VND', re.IGNORECASE),
+        'Stale Central Heritage Train 150,000–180,000 VND (current tariff is 207,000–234,000 VND)',
+        re.compile(rf'(?:Heritage\s+Train|H[DĐ]1/H[DĐ][23]){_S}{{0,160}}\b150,000\s*(?:[–-]|to)\s*180,000\s*VND', re.IGNORECASE),
     ),
     (
-        'Stale Central Heritage Train 150,000–210,000 VND (current tariff is 180,000–231,000 VND)',
-        re.compile(r'(?:Heritage\s+Train|H[DĐ]1/H[DĐ][23])[^.\n]{0,120}\b150,000\s*(?:[–-]|to)\s*210,000\s*VND', re.IGNORECASE),
+        'Stale Central Heritage Train 150,000–210,000 VND (current tariff is 207,000–234,000 VND)',
+        re.compile(rf'(?:Heritage\s+Train|H[DĐ]1/H[DĐ][23]){_S}{{0,160}}\b150,000\s*(?:[–-]|to)\s*210,000\s*VND', re.IGNORECASE),
+    ),
+    (
+        'Stale Central Heritage Train 180,000–231,000 VND or inverted HD1/HD3 direction (current tariff is 207,000–234,000 VND; HD1/HD3 run southbound Hue->Da Nang)',
+        re.compile(rf'(?:Heritage\s+Train|H[DĐ]1/H[DĐ][23]){_S}{{0,180}}\b180,000\s*(?:VND\s*)?(?:[–-]|to)\s*231,000\s*VND|\b231,000\s*VND\b|\bHD1\s+and\s+HD3\s+northbound\b', re.IGNORECASE),
     ),
     (
         'Stale Resolution 128/NQ-CP reference (superseded by Resolution 44/NQ-CP & Resolution 229/NQ-CP)',
-        re.compile(r'Resolution\s+128/NQ-CP', re.IGNORECASE),
+        re.compile(r'Resolutions?\s+128/NQ-CP', re.IGNORECASE),
+    ),
+    (
+        'Stale 42 e-Visa border gates (expanded to 83 gates under Resolution 389/NQ-CP on Dec 2, 2025)',
+        re.compile(r'\b42\s+(?:approved|designated|official|international)\s+(?:e-visa\s+|entry\s+|border\s+)*(?:checkpoints?|ports?|gates?)\b|\b42\s+Ports\s+Total\b|\b42\s+(?:border\s+checkpoints|gates)\b', re.IGNORECASE),
+    ),
+    (
+        'Stale 25-country 45-day unilateral exemption count (24 unilateral countries under Res 44 & 229; Belarus is 30-day bilateral)',
+        re.compile(rf'(?:45-day{_S}{{0,70}}\b25\s+(?:countries|nationalities|eligible)|\b25\s+(?:countries|nationalities)\b{_S}{{0,70}}45-day)', re.IGNORECASE),
+    ),
+    (
+        'Stale Belarus 45-day unilateral classification (30-day bilateral agreement effective Jan 30, 2025)',
+        re.compile(r"'BY'\s*=>\s*\[[^\]]*'exemption_45'", re.IGNORECASE),
+    ),
+    (
+        'Stale Myanmar 14-day exemption classification (30-day ASEAN bilateral exemption since Jan 1, 2020)',
+        re.compile(r"'MM'\s*=>\s*\[[^\]]*'exemption_14'", re.IGNORECASE),
+    ),
+    (
+        'Stale Panama 30-day exemption classification (90-day bilateral exemption)',
+        re.compile(r"'PA'\s*=>\s*\[[^\]]*'exemption_30'", re.IGNORECASE),
+    ),
+    (
+        'Stale Thang Long Imperial Citadel 70,000 VND (current tariff is 100,000 VND since Jan 1, 2025)',
+        re.compile(rf'(?:Imperial\s+Citadel(?:\s+of\s+Thang\s+Long)?|Thang\s+Long\s+(?:Imperial\s+)?Citadel)(?:(?!100,000|200,000|Temple){_S}){{0,70}}(?<![\d,])70,000\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Ngoc Son Temple 30,000 VND (current tariff is 50,000 VND)',
+        re.compile(rf'(?:Ngoc\s+Son|Ngọc\s+Sơn)\s+Temple(?:(?!50,000|coffee|egg){_S}){{0,70}}(?<![\d,])30,000\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Hon Thom Cable Car 650,000 VND (current adult tariff is 850,000 VND)',
+        re.compile(rf'(?:Hon\s+Thom|Hòn\s+Thơm)(?:(?!850,000){_S}){{0,130}}(?<![\d,])650,000\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Ba Na Hills 900,000/950,000 VND or 1,250,000 VND combo (current 2026 adult 3-day pass is 1,000,000 VND; buffet combo 1,300,000 VND)',
+        re.compile(rf'Ba\s+Na\s+Hills(?:(?!child|local|Da\s+Nang\s+resident){_S}){{0,110}}(?<![\d,])(?:900,000|950,000|1,250,000)\s*(?:VND\b|[–-]1,000,000\s*VND\b)', re.IGNORECASE),
+    ),
+    (
+        'Stale Cu Chi Tunnels 125,000 VND (current foreign tariff is 135,000 VND effective Feb 1, 2026)',
+        re.compile(rf'(?:Cu\s+Chi|Ben\s+Dinh|Ben\s+Duoc|Foreign\s+Adult\s+Entrance|Standard\s+Foreign\s+Entry\s+Fee)(?:(?!135,000){_S}){{0,150}}(?<![\d,])125,000\s*VND\b|125,000\s+to\s+135,000\s*VND', re.IGNORECASE),
+    ),
+    (
+        'Stale 63 provinces administrative count (reorganized into 34 provincial units effective July 1, 2025)',
+        re.compile(r'\b63\s+provinces\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Vietnam 8 UNESCO World Heritage Sites count (now 9 sites following July 12, 2025 Yen Tu–Vinh Nghiem–Con Son, Kiep Bac inscription)',
+        re.compile(r'\b(?:8|eight)\s+(?:inscribed\s+|official\s+)?UNESCO\s+World\b|Vietnam\s+(?:holds|has)\s+\*?\*?(?:8|eight)\s+(?:inscribed\s+)?\*?\*?UNESCO\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Hoi An 3 heritage sites claim (120,000 VND international ticket covers 5 heritage sites)',
+        re.compile(rf'Hoi\s+An{_S}{{0,50}}\b3\s+heritage\s+sites\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Lao Cai Public Bus #01 35,000–55,000 VND fare (official fare is 26,000–28,000 VND)',
+        re.compile(rf'Public\s+Bus\s+(?:#0?1|Route\s+01)(?:(?!26,000){_S}){{0,70}}\b(?:35,000|40,000|45,000|50,000|55,000)\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Tan Son Nhat Terminal T3 opening date May 2025 (opened April 19, 2025)',
+        re.compile(r'Terminal\s+T3\s*\(opened\s+May\s+2025\)', re.IGNORECASE),
+    ),
+    (
+        'Statutory error: Cam Ranh is an airport, not a Res 127/389 approved e-Visa seaport (Res 127 #13 is Duong Dong Seaport)',
+        re.compile(r'\bCam\s+Ranh\s+Seaport\b', re.IGNORECASE),
+    ),
+    (
+        'Misleading Phu Quoc 30-day visa-free transit wording (must stay inside international transit area, not domestic transit terminal)',
+        re.compile(r'domestic\s+transit\s+terminal|domestic\s+transfer\s+without\s+leaving', re.IGNORECASE),
+    ),
+    (
+        'Deprecated primary e-Visa portal_url (must point to https://evisa.gov.vn/)',
+        re.compile(r"'portal_url'\s*=>\s*'https://evisa\.xuatnhapcanh\.gov\.vn/'", re.IGNORECASE),
+    ),
+    (
+        'Inverted Tan Son Nhat Terminal T3 airline roster (Vietjet Air operates at T1, not T3)',
+        re.compile(rf'T3\s+Domestic{_S}{{0,50}}Vietnam\s+Airlines\s+and\s+VietJet\s+Air|Vietnam\s+Airlines\s*\(VN\)\s+and\s+Vietjet\s+Air\s*\(VJ\){_S}{{0,50}}Terminal\s+3', re.IGNORECASE),
+    ),
+    (
+        'Stale War Remnants Museum 40,000 VND tariff (raised to 60,000 VND effective Oct 1, 2026 under HCMC Res 29/2026/NQ-HDND)',
+        re.compile(rf'War\s+Remnants\s+Museum(?:(?!60,000|Grab){_S}){{0,75}}(?<![\d,])40,000\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Independence Palace 65,000 VND combined tariff (current combined ticket is 80,000 VND; main hall 40,000 VND)',
+        re.compile(rf'(?:Independence|Reunification)\s+Palace(?:(?!80,000){_S}){{0,110}}(?<![\d,])65,000\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Con Dao Prison 40,000/50,000 VND tariff (raised to 60,000 VND effective Oct 1, 2026 under HCMC Res 29/2026/NQ-HDND)',
+        re.compile(rf'(?:Con\s+Dao\s+Prison(?:s|\s+Complex)?|Tiger\s+Cages|Multi-Site\s+Heritage\s+Ticket)(?:(?!60,000){_S}){{0,85}}(?<![\d,])(?:40,000|50,000)\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Inflated Cu Lao Cham 170,000 VND / 100,000 VND marine fee (statutory entry 70k + eco 20k–30k = 90k–100k VND)',
+        re.compile(r'170,000\s*VND\s*\(Cù\s+Lao\s+Chàm\)|100,000\s*VND\s+marine\s+fee', re.IGNORECASE),
+    ),
+    (
+        'Stale Datanla Waterfall 50,000 VND adult entry (current adult gate is 80,000 VND; child is 50,000 VND)',
+        re.compile(rf'Datanla\s+(?:Waterfall|Falls)(?:(?!80,000){_S}){{0,75}}(?<![\d,])50,000\s*VND\s*(?:\(\$2\.00\)\s*)?(?:entry|gate)\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Ha Tien to Phu Quoc 310,000 or 330,000–390,000 VND ferry fare (official Superdong Eco is 230,000 VND; PQE Eco 216k–250k)',
+        re.compile(rf'Ha\s+Tien{_S}{{0,120}}\b(?:310,000|330,000\s*(?:[–-]|to)\s*390,000)\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Noi Bai Express Bus 86 50,000 VND fare (official fare is 45,000 VND)',
+        re.compile(rf'Express\s+Bus\s+86{_S}{{0,75}}\b50,000\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Hanoi Metro Line 2A 8,000–15,000 VND or 30,000 VND day pass (revised to Line 2A 9k–19k / Line 3 9k–15k / 40,000 VND day pass)',
+        re.compile(rf'Metro\s+Line\s+2A(?:(?!Line\s+3|19,000){_S}){{0,130}}\b15,000\s*VND\b|Metro\s+Line\s+2A{_S}{{0,160}}\b8,000\s*(?:VND\s*)?(?:[–-]|to)\s*15,000\s*VND\b|day\s+pass\s+30,000\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Sun World Cat Ba cable car 100,000–150,000 VND fare (official fare is 70,000 VND one-way)',
+        re.compile(rf'(?:Cat\s+Hai|Phu\s+Long|Cat\s+Ba){_S}{{0,60}}cable\s+car{_S}{{0,60}}(?:100,000|150,000|100k–150k)|150,000\s*VND\s+cable\s+car|150,000\s*VND\s*\(\$6\.00\s*USD\)\s*for\s*adults', re.IGNORECASE),
+    ),
+    (
+        'Stale Sun World Fansipan Cable Car 750k–850k or 950k Saturday/Holiday surcharge (2026 flat adult round-trip is 850,000 VND daily)',
+        re.compile(rf'Fansipan{_S}{{0,120}}(?:950,000\s*VND\s*(?:Saturdays|Saturday)|750,000\s*VND\s+to\s+850,000\s*VND)', re.IGNORECASE),
+    ),
+    (
+        'Stale Phong Nha Cave 550,000 VND dragon boat charter (revised to 700,000 VND effective Oct 1, 2025)',
+        re.compile(rf'(?:Boat\s+Charter\s+Fee{_S}{{0,60}}\b550,000\s*VND\b|Phong\s+Nha\s+(?:Water\s+)?Cave{_S}{{0,160}}\b550,000\s*VND{_S}{{0,90}}(?:dragon\s+)?boat|Phong\s+Nha\s+(?:Water\s+)?Cave{_S}{{0,100}}boat{_S}{{0,60}}\b550,000\s*VND\b)', re.IGNORECASE),
+    ),
+    (
+        'Stale Tuan Chau 40,000 VND passenger port fee (2026 official passenger port fee is 60,000 VND at both Tuan Chau and Ha Long Int\'l Port)',
+        re.compile(rf'40,000\s*VND{_S}{{0,45}}Tuan\s+Chau{_S}{{0,40}}port\s+fee|Tuan\s+Chau{_S}{{0,55}}40,000\s*VND{_S}{{0,40}}(?:port|pier|passenger)\s+fee', re.IGNORECASE),
+    ),
+    (
+        'Fabricated Decree 168/2024/2026 citation or stale Tet 2027 Feb 3–11 window (official Tet 2027 is Feb 4–10)',
+        re.compile(r'Decree\s+168/2024/2026|Feb(?:ruary)?\s+3\s*(?:[–-]|to)\s*Feb(?:ruary)?\s+11,\s*2027', re.IGNORECASE),
+    ),
+    (
+        'Stale Ba Be National Park 46,000 VND entry (revised to 70,000 VND adult under Res 05/2022/NQ-HDND)',
+        re.compile(rf'(?:Ba\s+Be\s+National\s+Park|Park\s+Ranger\s+Ticket\s+Kiosk){_S}{{0,160}}\b46,000\b', re.IGNORECASE),
+    ),
+    (
+        'Stale 25-country count under Resolutions 44/NQ-CP & 229/NQ-CP (24 unilateral countries total)',
+        re.compile(r'\b25\s+countries\s+under\s+Resolutions?\s+44/NQ-CP', re.IGNORECASE),
+    ),
+    (
+        'Stale USD/VND FX benchmark (25,400/25,500 VND = $1 USD or 625k/635k VND for $25 e-Visa; 2026 benchmark is ~26,000 VND)',
+        re.compile(rf'1\s*USD\s*[≈=]\s*25,[45]00\s*VND|25,[45]00\s*VND\s*[=/]\s*\$1\b|(?:e-?visa|single-entry|\$25(?:\.00)?\s*USD){_S}{{0,35}}\b(?:625,000|635,000)\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Inaccurate 45-day bilateral visa exemption wording (45-day waivers are unilateral; bilateral waivers are 14–90 days)',
+        re.compile(r'bilateral\s+visa\s+(?:exemptions?|waivers?)\s*\([^)]*45\s+days?|45-day\s+bilateral\s+(?:exemption|passport\s+waiver)', re.IGNORECASE),
+    ),
+    (
+        'Inaccurate Phu Quoc international-to-domestic transit claim (must remain inside international transit area without clearing mainland immigration)',
+        re.compile(rf'international-to-domestic\s+(?:connection|transfer){_S}{{0,90}}(?:without\s+exiting|clearance\s+occurs\s+at\s+PQC)', re.IGNORECASE),
+    ),
+    (
+        'Stale Ha Long Bay Route 1/2 290,000 VND day permit (2026 official combined fee is 310,000 VND = 250k bay + 60k port)',
+        re.compile(rf'(?:Ha\s+Long|Hạ\s+Long|Route[s]?\s+1|Quang\s+Ninh\s+overnight\s+sightseeing){_S}{{0,120}}\b290,000(?:\s*(?:[–-]|to)\s*310,000)?\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Hanoi Metro Line 2A & Line 3 lumped under single 9,000–19,000 VND range (Line 3 elevated is 9,000–15,000 VND cash / 8,935–14,290 VND cashless)',
+        re.compile(rf'Line\s+2A\s*(?:&|and)\s*Line\s+3{_S}{{0,45}}9,000[–-]19,000\s*VND', re.IGNORECASE),
+    ),
+    (
+        'Defunct Thanh Buoi / Thành Bưởi bus operator recommended as active carrier (license revoked late 2023)',
+        re.compile(rf'(?:operated\s+by|via|operators\s+include|plateau\s+include){_S}{{0,120}}Th[aà]nh\s+B[uư][oở]i|\bFUTA\s+Bus\s+Lines[^.\n]{{0,30}}Th[aà]nh\s+B[uư][oở]i\b', re.IGNORECASE),
+    ),
+    (
+        'Pre-July-2025 defunct provincial addressRegion or AdministrativeArea in JSON-LD schema (reorganized into 34 provincial units under Res 202/2025/QH15)',
+        re.compile(
+            r"(?:'addressRegion'|'AdministrativeArea',\s*'name')\s*=>\s*'(?:Thua\s+Thien[\s\-–]+Hue|Quang\s+Binh|Quang\s+Nam|Kien\s+Giang|Ba\s+Ria[\s\-–]+Vung\s+Tau|Binh\s+Dinh|Kon\s+Tum|Ha\s+Giang|Bac\s+Kan|Phu\s+Yen|Ninh\s+Thuan|Binh\s+Thuan|Dak\s+Nong|Yen\s+Bai|Hoa\s+Binh|Vinh\s+Phuc|Soc\s+Trang|Hau\s+Giang|Tien\s+Giang|Ben\s+Tre|Tra\s+Vinh|Bac\s+Lieu|Long\s+An|Binh\s+Duong|Binh\s+Phuoc|Bac\s+Giang|Hai\s+Duong|Thai\s+Binh|Nam\s+Dinh|Ha\s+Nam)[^']*'",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Route metadata error (Hue 200k royal tomb combo, duplicate "prices rates", or craft beer "room prices")',
+        re.compile(rf'200,000\s*VND\s+royal\s+tomb\s+combo|\bprices\s+rates\b|craft\s+beer{_S}{{0,140}}\broom\s+prices\b', re.IGNORECASE),
+    ),
+    (
+        'Misdesignated administrative capital under Res 202/2025/QH15 (Can Tho is a centrally-governed municipality; Dak Lak capital is Buon Ma Thuot, not Tuy Hoa)',
+        re.compile(
+            rf'\bprovincial\s+capital\s+of\s+(?:the\s+Mekong\s+Delta|C[aầ]n\s+Th[oơ]|[DĐ][aà]\s+N[aẵ]ng|H[aả]i\s+Ph[oò]ng|Hu[eế]|Ho\s+Chi\s+Minh)\b'
+            rf'|\bTuy\s+H[oò]a{_S}{{0,45}}(?:coastal\s+)?capital\s+of\s+[DĐ][aắ]k\s+L[aắ]k\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Vietnam 3 UNESCO Global Geoparks count (now 4 sites following April 2025 Lang Son UNESCO Global Geopark designation)',
+        re.compile(r'\b(?:three|3)\s+\*?\*?UNESCO\s+Global\s+Geoparks?\b', re.IGNORECASE),
+    ),
+    (
+        'Inaccurate Ganh Da Dia UNESCO attribution (National Special Heritage site under Dec 2020 PM decision, not a UNESCO site)',
+        re.compile(rf'G[aà]nh\s+[DĐ][aá]\s+[DĐ][iĩ]a{_S}{{0,100}}\bUNESCO\b', re.IGNORECASE),
+    ),
+    (
+        'Obsolete MobiFone CMSC ownership (CMSC abolished Feb 2025; MobiFone transferred to Ministry of Public Security on Feb 28, 2025)',
+        re.compile(rf'MobiFone{_S}{{0,80}}State\s+Commission\s+for\s+Capital\s+Management', re.IGNORECASE),
+    ),
+    (
+        'Incomplete Da Nang Dragon Bridge fire/water show schedule (runs Friday, Saturday, and Sunday at 21:00)',
+        re.compile(rf'Dragon\s+Bridge(?:(?!Friday){_S}){{0,120}}\bSaturday\s+(?:and|or)\s+Sunday\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Phu Quoc free / 0 VND VinBus Routes 17, 19, 20, EV1 or EV2 (external public routes became paid 20,000–50,000 VND effective Jan 1, 2026)',
+        re.compile(
+            rf'(?:\bFree(?:\s+24/7)?(?:\s+Electric)?\s+VinBus\b'
+            rf'|\bVinBus(?:\s+Free)?(?:\s+Electric)?\s+(?:Bus|Shuttle|Routes?|Lines?|Network)(?:[^\n.;]|\.(?=\d)){{0,65}}(?:\b0\s*VND\b|\(100%\s*Free\)|\(Free\)|Free\s+routes|\bEV[12]\b)'
+            rf'|\b0\s*VND(?:[^\n.;]|\.(?=\d)){{0,25}}\bVinBus\b'
+            rf'|\bVinBus\s+(?:Line|Route)s?\s+(?:17|19|20)\b(?:[^\n.;]|\.(?=\d)){{0,45}}(?:\b0\s*VND\b|\((?:100%\s*)?Free\)))',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inconsistent Hoa Lo Prison audio guide tariff (official audio guide is 50,000 VND; entry 50k + audio 50k = 100k combined)',
+        re.compile(
+            rf'Hoa\s+Lo(?:\s+Prison)?{_S}{{0,120}}(?:\b45,000\s*VND{_S}{{0,25}}audio\s+guide|\bAudio\s+100,000\s*VND|(?:plus|for)\s+\*?\*?100,000\s*VND\*?\*?{_S}{{0,30}}audio\s+guide|audio\s+guide\s+(?:for|at|costs?)\s+\*?\*?100,000\s*VND|\b150,000\s*VND{_S}{{0,35}}(?:with\s+)?audio)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale 2025 UNESCO updates description in AIO fallback (must reflect 2026 updates)',
+        re.compile(r'UNESCO\s+World\s+Heritage\s+Sites\s+in\s+Vietnam\s+fit\s+your\s+route,\s+with\s+2025\s+updates', re.IGNORECASE),
+    ),
+    (
+        'Stale VinWonders Nha Trang / Phu Quoc 950,000 VND adult or 710,000 VND child tariff (2026 official gate rate is 1,050,000 VND adult / 800,000 VND child & senior)',
+        re.compile(
+            rf'VinWonders(?:(?!1,050,000|Safari){_S}){{0,160}}(?:\b950,000\s*VND\b|\b710,000\s*VND\b)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Vinpearl Safari Phu Quoc 650,000/750,000 VND adult tariff (2026 official gate rate is 950,000 VND adult; 1,500,000 VND 1-day 2-park combo)',
+        re.compile(
+            rf'Vinpearl\s+Safari(?:(?!950,000){_S}){{0,90}}\b(?:650,000|750,000)\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Landmark 81 SkyView 810,000 VND or 420,000 VND weekday tariff (2026 official standard adult is 300,000 VND Mon-Fri / 500,000 VND weekend)',
+        re.compile(
+            rf'Landmark\s*81(?:\s+SkyView)?(?:(?!300,000){_S}){{0,150}}\b(?:810,000|420,000)\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Perfume Pagoda (Chua Huong) 205,000 VND combo or 220,000 VND cable car tariff (2026 official integrated ticket is 230,000 VND; 2-way cable car 260,000 VND)',
+        re.compile(
+            rf'(?:Perfume\s+Pagoda|Ch[uù]a\s+H[uươ]ng){_S}{{0,160}}\b205,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Abbreviated stale 2026 tariff shorthand (Hang Mua 100k -> 150k; Trang An 250k -> 300k; Cu Chi 125k -> 135k)',
+        re.compile(
+            rf'(?:(?:Hang\s+M[uú]a|Mua\s+Cave){_S}{{0,35}}\b100k\b'
+            rf'|Tr[aà]ng\s+An(?:\s+Route\s*\d)?(?:(?!300k|/|Tam\s+C[oố]c){_S}){{0,35}}\b250k\b'
+            rf'|C[uủ]\s+Chi(?:\s+Tunnels)?{_S}{{0,35}}\b125k\b)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Suspended Bamboo Airways recommended as an active scheduled carrier (suspended commercial flights Q3 2026 during restructuring)',
+        re.compile(
+            rf'(?:Vietnam\s+Airlines|VietJet\s+Air|Vietjet\s+Air|Terminal\s+(?:1|3|T1|T3)|operated\s+by|handled\s+by|via){_S}{{0,110}}Bamboo(?:\s+Airways|(?=\s*[,/&]))(?!{_S}{{0,80}}(?:suspend|discontinu|restructur|halt|ceas))',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Demolished Shark Jaws building (Ham Ca Map) referenced as active landmark (demolished Aug 2025; use Dong Kinh Nghia Thuc Square)',
+        re.compile(r'\bShark\s+Jaws\s+square\b', re.IGNORECASE),
+    ),
+    (
+        'Incorrect Sun PhuQuoc Airways IATA code SPA (official IATA code is 9G; ICAO is SPQ)',
+        re.compile(r'Sun\s+Phu\s*Quoc\s+Airways\s*\(\s*`?SPA`?\s*\)', re.IGNORECASE),
+    ),
+    (
+        'Closed Cat Ba Cannon Fort promoted as active paid attraction (closed/barricaded since late 2023 through 2026)',
+        re.compile(rf'Cannon\s+Fort(?:(?!closed|barricad){_S}){{0,90}}\b50,000\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Inverted Cat Ba Hospital Cave (Hang Quan Y) closure claim (open daily 08:00-17:00 at 80,000 VND adult)',
+        re.compile(rf'Hospital\s+Cave{_S}{{0,160}}remains\s+closed\s+to\s+tourists', re.IGNORECASE),
+    ),
+    (
+        'Stale Ben Beo / Lan Ha Bay 80,000 VND day sightseeing levy (raised to 120,000 VND adult eff. Jan 1, 2026 under Hai Phong Res 47/2025/NQ-HDND)',
+        re.compile(rf'Ben\s+Beo\s+Harbor\s+Terminal{_S}{{0,70}}\b80,000\s*VND\b|(?<![\d,])80,000\s*VND`?\s+Lan\s+Ha\s+Bay\s+entrance', re.IGNORECASE),
+    ),
+    (
+        'Stale Prenn Waterfall 50,000 VND entry (redeveloped into Tea Resort Prenn at 220,000 VND adult / 110,000 VND child)',
+        re.compile(rf'Prenn\s+Waterfall(?:(?!220,000){_S}){{0,110}}(?<![\d,])50,000\s*VND\b', re.IGNORECASE),
+    ),
+    (
+        'Stale Da Lat Railway Station 20,000 VND sightseeing entry (official entry is 50,000 VND, waived with train ticket)',
+        re.compile(rf'Da\s+Lat\s+Railway\s+Station(?:(?!50,000){_S}){{0,140}}(?:Station\s+entry\s+20,000\s*VND\b|\b20,000\s*VND(?:\s*\([^)]*\))?\s*station\b)', re.IGNORECASE),
+    ),
+    (
+        'Stale Hanoi Metro Line 3 fare lumped up to 19,000 VND (Line 3 elevated is 9,000-15,000 VND cash / 8,935-14,290 VND cashless)',
+        re.compile(rf'Line\s+3\s+Nhon[–-]Cau\s+Giay{_S}{{0,45}}9,000\s*VND{_S}{{0,25}}19,000\s*VND', re.IGNORECASE),
+    ),
+    (
+        'Abolished Vietnamese ministry cited as active 2026 authority (MOT merged into Ministry of Construction; MIC merged into Ministry of Science and Technology on Mar 1, 2025)',
+        re.compile(r'Ministry\s+of\s+Transport\s*\(MOT\)|required\s+by\s+Ministry\s+of\s+Transport\s+law|Ministry\s+of\s+Information\s+and\s+Communications\s*\(MIC\)', re.IGNORECASE),
+    ),
+    (
+        'Closed Elephant Falls (Thac Voi) promoted with active 30,000 VND gate ticket (main site closed; free overlook via Linh An Pagoda)',
+        re.compile(rf'Elephant\s+(?:Falls|Waterfall)(?:(?!historically|formerly|closed|suspended){_S}){{0,140}}(?:entrance\s+30,000\s*VND|30,000\s*VND(?:\s*\([^)]*\))?\s*falls\s+entry)', re.IGNORECASE),
+    ),
+    (
+        'Inflated Pongour Waterfall 40,000/50,000 VND adult entry (verified official adult entry is 20,000 VND; child 10,000 VND)',
+        re.compile(rf'Pongour\s+(?:Waterfall|Falls)(?:(?!20,000\s*VND\s*(?:\([^)]*\)\s*)?(?:adult|entry|conservation)){_S}){{0,140}}(?<![\d,])(?:40,000|50,000)\s*VND(?:\s*\([^)]*\))?\s*(?:adult|entry|conservation|/|\))', re.IGNORECASE),
+    ),
+    (
+        'Outdated Dambri Waterfall 50,000-80,000 or 200,000 VND adult ticket (verified all-inclusive adult ticket is 250,000 VND; child 150,000 VND)',
+        re.compile(rf'Dambri(?:\s+(?:Waterfall|complex|Eco-Tourism))?(?:(?!250,000){_S}){{0,120}}(?:50,000[–-]80,000\s*VND|\*\*200,000\s*VND(?:\s*\([^)]*\))?\*\*\s*(?:\([^)]*\)\s*)?adult)', re.IGNORECASE),
+    ),
+    (
+        'Discontinued Hai Au Aviation Ha Long Bay seaplane promoted as active service (permanently ceased April 1, 2026)',
+        re.compile(
+            rf'(?:Hai\s+Au\s+(?:Aviation|Seaplane)(?:(?!ceas|discontinu|suspend|permanently\s+stop|no\s+longer){_S}){{0,120}}(?:operates|scenic\s+flight|Cessna|Villa\s+T7|Noi\s+Bai|\$\d|one-way|mins?\s+flight)|Scheduled\s+Seaplane{_S}{{0,40}}Hai\s+Au)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Discontinued Hiep Phuoc (Nha Be) to Con Dao ferry promoted as active route (ceased permanently; relocated to Nha Rong-Khanh Hoi Port from June 2026)',
+        re.compile(
+            rf'Hiep\s+Phuoc(?:(?!ceas|discontinu|permanently\s+stop|closed|exited|former|legacy|replaced){_S}){{0,120}}(?:Con\s+Dao|Thang\s+Long){_S}{{0,80}}(?:ferry|sailing|departs|operates)(?!{_S}{{0,50}}(?:ceas|discontinu|suspend|closed|relocat|stopped|exited))',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Suspended Ha Long Bay Bell 505 helicopter sightseeing promoted as active tour (suspended since April 2023)',
+        re.compile(
+            rf'(?:Bell\s+505|Ha\s+Long\s+Bay\s+helicopter)(?:(?!suspend|crash|ceas|discontinu|no\s+longer|not\s+resum){_S}){{0,120}}(?:VND|\$\d|per\s+(?:person|seat)|minutes?\s+flight)(?!{_S}{{0,40}}(?:suspend|ceas|discontinu))',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Ambiguous War Remnants Museum 40,000 to 60,000 VND range (adult admission raised outright to 60,000 VND effective Oct 1, 2026)',
+        re.compile(
+            rf'War\s+Remnants\s+Museum{_S}{{0,260}}40,000\s*VND\s+to\s+60,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale SGN Bus 109 T1/T2 direct boarding or 23:40/23:45 cutoff (Bus 109 serves Domestic T3 only and runs 05:30-22:30)',
+        re.compile(
+            rf'(?:Bus\s+`?109`?(?:(?!no\s+longer|does\s+not|T3\s+only|shuttle){_S}){{0,140}}(?:23:4[05]|T3/T2/T1|from\s+T1/T2/T3|T2\s+Lane\s+B|Terminal\s+2\s*\(Column\s+12\))|Bus\s+`?109`?{_S}{{0,80}}(?<![\d,])20,000\s*VND)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Closed Ben Got ferry dock cited as active Cat Ba pier (permanently replaced by Dong Bai Ferry Terminal in March 2024)',
+        re.compile(
+            rf'(?<!replaced\s)(?<!former\s)(?<!decommissioned\s)(?<!old\s)\bBen\s+Got\b(?!{_S}{{0,50}}(?:replaced|decommission|closed|former))',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale TPBank zero-fee ATM claim (TPBank now charges ~3.3% on foreign cards; VPBank remains 0 VND)',
+        re.compile(
+            rf'\bTPBank\b(?:(?!ended|no\s+longer|now\s+(?:charges|levies)|3\.3%){_S}){{0,100}}(?:0\s*VND\s*(?:\(no\s+local\s+fee\)|local\s+surcharge|fee))',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Phu Quoc free VinBus claim (external public VinBus routes are paid 20,000-50,000 VND)',
+        re.compile(
+            rf'\bVinBus\b(?:(?!transitioned|paid|20,000|no\s+longer){_S}){{0,100}}completely\s+free\s+of\s+charge',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Suspended Bamboo Airways listed as active commercial carrier (absent from CAAV Winter 2026-2027 schedule)',
+        re.compile(
+            rf'\bBamboo\s+Airways\b{_S}{{0,30}}Hybrid\s+regional\s+carrier',
+            re.IGNORECASE,
+        ),
     ),
 ]
+
+_DEFUNCT_PROVINCE_NAMES = (
+    r'Qu[aả]ng\s+B[iì]nh|Qu[aả]ng\s+Nam|Ki[eê]n\s+Giang|B[aà]\s+R[iị]a[\s\-–—]+V[uũ]ng\s+T[aà]u|'
+    r'B[iì]nh\s+[DĐ][iị]nh|Kon\s+Tum|H[aà]\s+Giang|B[aắ]c\s+K[aạ]n|Ph[uú]\s+Y[eê]n|'
+    r'Ninh\s+Thu[aậ]n|B[iì]nh\s+Thu[aậ]n|[DĐ][aắ]k\s+N[oô]ng|Y[eê]n\s+B[aá]i|H[oò]a\s+B[iì]nh|'
+    r'V[iĩ]nh\s+Ph[uú]c|S[oó]c\s+Tr[aă]ng|H[aậ]u\s+Giang|Ti[eề]n\s+Giang|B[eế]n\s+Tre|'
+    r'Tr[aà]\s+Vinh|B[aạ]c\s+Li[eê]u|Long\s+An|B[iì]nh\s+D[uư][oơ]ng|B[iì]nh\s+Ph[uư][oớ]c|'
+    r'B[aắ]c\s+Giang|H[aả]i\s+D[uư][oơ]ng|Th[aá]i\s+B[iì]nh|Nam\s+[DĐ][iị]nh|H[aà]\s+Nam'
+)
+
+DEFUNCT_PROVINCE_MATCH_RE = re.compile(
+    rf'\b(?:Th[uừ]a\s+Thi[eê]n[\s\-–—]+Hu[eế]|(?:{_DEFUNCT_PROVINCE_NAMES})\s+Provinces?'
+    rf'|(?:{_DEFUNCT_PROVINCE_NAMES})(?:,\s*[A-Za-zÀ-ỹ\-]{{2,20}}(?:\s+[A-Za-zÀ-ỹ\-]{{2,20}})?){{0,3}}\s+and\s+(?:{_DEFUNCT_PROVINCE_NAMES}|[A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)\s+provinces)\b',
+    re.IGNORECASE,
+)
+
+DEFUNCT_PROVINCE_LOCAL_QUALIFIER_RE = re.compile(
+    r'\b(?:former|formerly|merged|absorbed|pre-2025|previously|Resolution\s+202|ex-)\b|\bex-(?=[A-ZÀ-Ỹ])',
+    re.IGNORECASE,
+)
+
+_FORMER_CAPITAL_CITY_NAMES = (
+    r'Tuy\s+H[oò]a|Long\s+Xuy[eê]n|B[aạ]c\s+Li[eê]u|B[eế]n\s+Tre|Tr[aà]\s+Vinh|'
+    r'Kon\s+Tum|Tam\s+K[yỳ]|Pleiku|H[aà]\s+Giang|B[aắ]c\s+K[aạ]n|L[aà]o\s+Cai|'
+    r'[DĐ][oô]ng\s+H[aà]|Phan\s+Rang(?:[\s\-–—]+Th[aá]p\s+Ch[aà]m)?|Phan\s+Thi[eế]t|'
+    r'Gia\s+Ngh[iĩ]a|[DĐ][oồ]ng\s+Xo[aà]i|T[aâ]y\s+Ninh|B[aà]\s+R[iị]a|V[uũ]ng\s+T[aà]u|'
+    r'Th[uủ]\s+D[aầ]u\s+M[oộ]t|Cao\s+L[aã]nh|S[oó]c\s+Tr[aă]ng|V[iị]\s+Thanh|'
+    r'H[aả]i\s+D[uư][oơ]ng|Th[aá]i\s+B[iì]nh|Ph[uủ]\s+L[yý]|Nam\s+[DĐ][iị]nh|'
+    r'V[iĩ]nh\s+Y[eê]n|H[oò]a\s+B[iì]nh|B[aắ]c\s+Ninh'
+)
+
+STALE_PROVINCIAL_CAPITAL_MATCH_RE = re.compile(
+    rf'(?:\b(?:{_DEFUNCT_PROVINCE_NAMES}|{_FORMER_CAPITAL_CITY_NAMES})\s+Provincial\s+(?:Capital|City)\b'
+    rf'|\b(?:{_FORMER_CAPITAL_CITY_NAMES})\b{_S}{{0,45}}\b(?:provincial(?:\s+commercial)?\s+(?:capital|city)|administrative(?:\s+and\s+commercial)?\s+(?:capital|center|centre)|(?:(?:coastal|provincial|commercial|administrative)\s+)?capital\s+of\s+(?:[DĐ][aắ]k\s+L[aắ]k|Gia\s+Lai|An\s+Giang|Qu[aả]ng\s+Ng[aã]i|Qu[aả]ng\s+Tr[iị]|L[aà]o\s+Cai|V[iĩ]nh\s+Long|C[aà]\s+Mau|[DĐ][oồ]ng\s+Th[aá]p|T[aâ]y\s+Ninh|B[aắ]c\s+Ninh|Tuy[eê]n\s+Quang|Th[aá]i\s+Nguy[eê]n|Ph[uú]\s+Th[oọ]|Ninh\s+B[iì]nh|H[uư]ng\s+Y[eê]n|[DĐ][oồ]ng\s+Nai|L[aâ]m\s+[DĐ][oồ]ng|Kh[aá]nh\s+H[oò]a|{_DEFUNCT_PROVINCE_NAMES}))\b'
+    rf'|\bprovincial\s+capital\b{_S}{{0,35}}(?:\[)?\b(?:{_FORMER_CAPITAL_CITY_NAMES})\b)',
+    re.IGNORECASE,
+)
+
+STALE_CAPITAL_LOCAL_QUALIFIER_RE = re.compile(
+    r'\b(?:former|formerly|historic\s+capital|previously|pre-2025|before\s+(?:July\s+)?2025|ex-)\b|\bex-(?=[A-ZÀ-Ỹ])',
+    re.IGNORECASE,
+)
+
+_FORMER_CAPITAL_CITY_ONLY_RE = re.compile(rf'\b(?:{_FORMER_CAPITAL_CITY_NAMES})\b', re.IGNORECASE)
+
+_FORMER_CAPITAL_FILE_SLUG_RE = re.compile(
+    r'(?:^|/)(?:where-to-stay-in-)?(?:phu-yen|tuy-hoa|long-xuyen|bac-lieu|ben-tre|tra-vinh|kon-tum|tam-ky|pleiku|'
+    r'ha-giang|dong-van|bac-kan|ba-be|mang-den|phan-rang|vinh-hy|phan-thiet|mui-ne|vung-tau|ba-ria|con-dao|'
+    r'soc-trang|vi-thanh|hai-duong|thai-binh|nam-dinh|phu-ly|hoa-binh|vinh-yen|cao-lanh|dong-ha|lao-cai|'
+    r'tay-ninh|bac-ninh|thu-dau-mot|gia-nghia|dong-xoai)(?:-|\.|$)',
+    re.IGNORECASE,
+)
+
+
+def _scan_stale_provincial_capitals(text: str, rel_name: str, drifts: list[dict[str, str]]) -> None:
+    """Detect unannotated pre-July-2025 provincial capital/city designations superseded by Resolution 202/2025/QH15."""
+    flagged_lines: set[int] = set()
+
+    def _record(line_no: int, issue: str, snippet: str) -> None:
+        if line_no in flagged_lines:
+            return
+        flagged_lines.add(line_no)
+        drifts.append({
+            'file': rel_name,
+            'issue': issue,
+            'match': snippet.strip()[:160],
+        })
+
+    for match in STALE_PROVINCIAL_CAPITAL_MATCH_RE.finditer(text):
+        line_start = text.rfind('\n', 0, match.start()) + 1
+        line_end = text.find('\n', match.end())
+        if line_end == -1:
+            line_end = len(text)
+        ctx_start = max(line_start, match.start() - 45)
+        ctx_end = min(line_end, match.end() + 45)
+        local_ctx = text[ctx_start:ctx_end]
+        if STALE_CAPITAL_LOCAL_QUALIFIER_RE.search(local_ctx):
+            continue
+        line_no = text.count('\n', 0, match.start()) + 1
+        _record(
+            line_no,
+            'Stale pre-July-2025 provincial capital designation (verify post-Res 202/2025/QH15 administrative center)',
+            local_ctx,
+        )
+
+    # Multi-line Markdown / ASCII table cells where a former capital sits on line N
+    # and "(Provincial Capital)" sits in the same cell column on line N+1.
+    lines = text.splitlines()
+    for idx in range(len(lines) - 1):
+        curr_line = lines[idx]
+        next_line = lines[idx + 1]
+        if '|' not in curr_line or '|' not in next_line:
+            continue
+        if not re.search(r'\bprovincial\s+(?:capital|city)\b', next_line, re.IGNORECASE):
+            continue
+        if STALE_CAPITAL_LOCAL_QUALIFIER_RE.search(curr_line) or STALE_CAPITAL_LOCAL_QUALIFIER_RE.search(next_line):
+            continue
+        curr_cells = curr_line.split('|')
+        next_cells = next_line.split('|')
+        for col_idx in range(min(len(curr_cells), len(next_cells))):
+            if re.search(r'\bprovincial\s+(?:capital|city)\b', next_cells[col_idx], re.IGNORECASE) and _FORMER_CAPITAL_CITY_ONLY_RE.search(curr_cells[col_idx]):
+                _record(
+                    idx + 2,
+                    'Stale pre-July-2025 multi-line table provincial capital designation (verify post-Res 202/2025/QH15 administrative center)',
+                    f'{curr_cells[col_idx].strip()} / {next_cells[col_idx].strip()}',
+                )
+                break
+
+    if '-vs-' not in rel_name.lower() and _FORMER_CAPITAL_FILE_SLUG_RE.search(rel_name):
+        for match in re.finditer(r'\bprovincial\s+(?:capital|city)\b', text, re.IGNORECASE):
+            line_start = text.rfind('\n', 0, match.start()) + 1
+            line_end = text.find('\n', match.end())
+            if line_end == -1:
+                line_end = len(text)
+            ctx_start = max(line_start, match.start() - 45)
+            ctx_end = min(line_end, match.end() + 45)
+            local_ctx = text[ctx_start:ctx_end]
+            if STALE_CAPITAL_LOCAL_QUALIFIER_RE.search(local_ctx):
+                continue
+            line_no = text.count('\n', 0, match.start()) + 1
+            _record(
+                line_no,
+                'Unannotated implicit "provincial capital" label inside a post-July-2025 merged/former-capital destination guide',
+                local_ctx,
+            )
+
+
+def _scan_defunct_provinces(text: str, rel_name: str, drifts: list[dict[str, str]]) -> None:
+    """Detect unannotated pre-July-2025 defunct province references using a match-local context window."""
+    for match in DEFUNCT_PROVINCE_MATCH_RE.finditer(text):
+        line_start = text.rfind('\n', 0, match.start()) + 1
+        line_end = text.find('\n', match.end())
+        if line_end == -1:
+            line_end = len(text)
+        ctx_start = max(line_start, match.start() - 55)
+        ctx_end = min(line_end, match.end() + 55)
+        local_ctx = text[ctx_start:ctx_end]
+        if DEFUNCT_PROVINCE_LOCAL_QUALIFIER_RE.search(local_ctx):
+            continue
+        # Historical 16th-century artisan migration (e.g. "16th-century artisans migrating from Thanh Hoa and Nam Dinh provinces")
+        if re.search(r'(?:1[56789]th-century|migrating\s+from|split\s+from)', local_ctx, re.IGNORECASE):
+            continue
+        drifts.append({
+            'file': rel_name,
+            'issue': 'Unannotated pre-July-2025 defunct provincial name in guide/theme copy (normalize to 34-province name with historical clarity)',
+            'match': local_ctx.strip()[:160],
+        })
+        break
+
+
+def _strip_code_comments(raw_text: str) -> str:
+    """Strip PHP/JS comments so historical docblocks/comments do not trigger false positives."""
+    cleaned = re.sub(r'/\*.*?\*/', ' ', raw_text, flags=re.DOTALL)
+    return re.sub(r'(^|\s)//[^\n]*', ' ', cleaned, flags=re.MULTILINE)
+
+
+def _scan_text_for_drifts(
+    text: str,
+    rel_name: str,
+    drifts: list[dict[str, str]],
+) -> None:
+    for label, pattern in STALE_THEME_DRIFT_PATTERNS:
+        match = pattern.search(text)
+        if match:
+            drifts.append({
+                'file': rel_name,
+                'issue': label,
+                'match': match.group(0).strip()[:160],
+            })
+    _scan_defunct_provinces(text, rel_name, drifts)
+    _scan_stale_provincial_capitals(text, rel_name, drifts)
 
 
 def scan_theme_for_drifts(
     theme_inc_dir: Path = DEFAULT_THEME_INC_DIR,
     content_dir: Path | None = None,
+    theme_root_dir: Path | None = None,
+    registry_path: Path | None = None,
+    wp_root_dir: Path | None = None,
 ) -> dict[str, Any]:
-    """Scan core theme PHP files and repository Markdown guides for stale tariff figures and superseded regulatory resolutions."""
+    """Scan theme PHP templates, patterns, template-parts, MU-plugin, offline PWA, JS assets, route registry, and Markdown guides for stale tariffs and superseded statutes."""
     drifts: list[dict[str, str]] = []
     scanned_files: list[str] = []
 
@@ -359,18 +926,64 @@ def scan_theme_for_drifts(
         if not file_path.is_file():
             continue
         scanned_files.append(filename)
-        raw_content = file_path.read_text(encoding='utf-8')
-        # Strip PHP/JS comments so historical docblocks/comments do not trigger false positives
-        content = re.sub(r'/\*.*?\*/', ' ', raw_content, flags=re.DOTALL)
-        content = re.sub(r'(^|\s)//[^\n]*', ' ', content, flags=re.MULTILINE)
-        for label, pattern in STALE_THEME_DRIFT_PATTERNS:
-            match = pattern.search(content)
-            if match:
-                drifts.append({
-                    'file': filename,
-                    'issue': label,
-                    'match': match.group(0),
-                })
+        content = _strip_code_comments(file_path.read_text(encoding='utf-8'))
+        _scan_text_for_drifts(content, filename, drifts)
+
+    resolved_theme_root = theme_root_dir
+    if resolved_theme_root is None and theme_inc_dir == DEFAULT_THEME_INC_DIR:
+        resolved_theme_root = DEFAULT_THEME_DIR
+
+    if resolved_theme_root is not None and resolved_theme_root.is_dir():
+        for root_file in THEME_ROOT_DRIFT_SCAN_FILES:
+            fp = resolved_theme_root / root_file
+            if fp.is_file():
+                scanned_files.append(root_file)
+                _scan_text_for_drifts(_strip_code_comments(fp.read_text(encoding='utf-8')), root_file, drifts)
+
+        for sub_dir_name in ('patterns', 'template-parts'):
+            sub_dir = resolved_theme_root / sub_dir_name
+            if sub_dir.is_dir():
+                for php_file in sorted(sub_dir.glob('*.php')):
+                    rel_name = f'{sub_dir_name}/{php_file.name}'
+                    scanned_files.append(rel_name)
+                    _scan_text_for_drifts(_strip_code_comments(php_file.read_text(encoding='utf-8')), rel_name, drifts)
+
+        js_dir = resolved_theme_root / 'assets' / 'js'
+        if js_dir.is_dir():
+            for js_file in sorted(js_dir.glob('*.js')):
+                if js_file.name.endswith('.min.js'):
+                    continue
+                rel_name = f'assets/js/{js_file.name}'
+                scanned_files.append(rel_name)
+                _scan_text_for_drifts(_strip_code_comments(js_file.read_text(encoding='utf-8')), rel_name, drifts)
+
+    resolved_wp_root = wp_root_dir
+    if resolved_wp_root is None and theme_inc_dir == DEFAULT_THEME_INC_DIR:
+        candidate_wp = REPO_ROOT / 'wordpress'
+        if candidate_wp.is_dir():
+            resolved_wp_root = candidate_wp
+
+    if resolved_wp_root is not None and resolved_wp_root.is_dir():
+        offline_html = resolved_wp_root / 'offline.html'
+        if offline_html.is_file():
+            rel_name = 'wordpress/offline.html'
+            scanned_files.append(rel_name)
+            _scan_text_for_drifts(offline_html.read_text(encoding='utf-8'), rel_name, drifts)
+
+        mu_core = resolved_wp_root / 'wp-content' / 'mu-plugins' / 'vietnamguide-core.php'
+        if mu_core.is_file():
+            rel_name = 'wordpress/wp-content/mu-plugins/vietnamguide-core.php'
+            scanned_files.append(rel_name)
+            _scan_text_for_drifts(_strip_code_comments(mu_core.read_text(encoding='utf-8')), rel_name, drifts)
+
+    resolved_registry = registry_path
+    if resolved_registry is None and theme_inc_dir == DEFAULT_THEME_INC_DIR and DEFAULT_REGISTRY_PATH.is_file():
+        resolved_registry = DEFAULT_REGISTRY_PATH
+
+    if resolved_registry is not None and resolved_registry.is_file():
+        rel_name = 'ops/route_registry.json'
+        scanned_files.append(rel_name)
+        _scan_text_for_drifts(resolved_registry.read_text(encoding='utf-8'), rel_name, drifts)
 
     resolved_content_dir = content_dir
     if resolved_content_dir is None and theme_inc_dir == DEFAULT_THEME_INC_DIR:
@@ -383,14 +996,7 @@ def scan_theme_for_drifts(
             rel_name = md_file.relative_to(resolved_content_dir.parent).as_posix()
             scanned_files.append(rel_name)
             md_text = md_file.read_text(encoding='utf-8')
-            for label, pattern in STALE_THEME_DRIFT_PATTERNS:
-                match = pattern.search(md_text)
-                if match:
-                    drifts.append({
-                        'file': rel_name,
-                        'issue': label,
-                        'match': match.group(0),
-                    })
+            _scan_text_for_drifts(md_text, rel_name, drifts)
 
     return {
         'passed': len(drifts) == 0,

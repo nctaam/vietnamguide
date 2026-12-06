@@ -7,11 +7,11 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1745
+word_count: 1749
 ---
 # Central Highlands Vietnam Itinerary (2026): 5 to 7-Day Da Lat, Buon Ma Thuot & Kon Tum Route
 
-Volcanic red-basalt plateaus, roaring Serepok River cascades, and the UNESCO-listed Space of Gong Culture define Vietnam's Central Highlands (`Tây Nguyên`) across Lam Dong, Dak Lak, Gia Lai, and Kon Tum provinces. Because over 90% of international visitors stick to the coastal strip of Highway `QL1A` and the beach resorts of Da Nang, Nha Trang, and Mui Ne, the highland interior along National Highways `QL27` and `QL14` (`Đường Hồ Chí Minh`) remains one of the least crowded overland corridors in Southeast Asia. Here, elevations between `500` and `1,500 meters` support both Vietnam's high-grown Arabica coffee estates around Da Lat and the powerhouse Robusta plantations of Buon Ma Thuot, alongside communal `nhà rông` timber halls built by Ede, M'Nong, Jrai, and Ba Na indigenous communities.
+Volcanic red-basalt plateaus, roaring Serepok River cascades, and the UNESCO-listed Space of Gong Culture define Vietnam's Central Highlands (`Tây Nguyên`) across Lam Dong, Dak Lak, Gia Lai, and western Quang Ngai (formerly Kon Tum) provinces. Because over 90% of international visitors stick to the coastal strip of Highway `QL1A` and the beach resorts of Da Nang, Nha Trang, and Mui Ne, the highland interior along National Highways `QL27` and `QL14` (`Đường Hồ Chí Minh`) remains one of the least crowded overland corridors in Southeast Asia. Here, elevations between `500` and `1,500 meters` support both Vietnam's high-grown Arabica coffee estates around Da Lat and the powerhouse Robusta plantations of Buon Ma Thuot, alongside communal `nhà rông` timber halls built by Ede, M'Nong, Jrai, and Ba Na indigenous communities.
 
 This 2026 overland blueprint details a modular **5-Day Core Highland & Coffee Route** (`Da Lat -> Lak Lake -> Buon Ma Thuot`) and a **7-Day Full Plateau Traverse** that continues north up `QL14` and `QL24` through **Pleiku, Kon Tum, and the pine forests of Mang Den**. Because commercial airports operate in Da Lat (`DLI`), Buon Ma Thuot (`BMV`), and Pleiku (`PXU`), travelers can fly open-jaw into Da Lat and out of Buon Ma Thuot or Pleiku without backtracking a single kilometer.
 

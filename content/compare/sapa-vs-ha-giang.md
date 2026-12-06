@@ -7,11 +7,11 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1445
+word_count: 1446
 ---
 # Sa Pa vs Ha Giang (2026): Terraced Trekking & Fansipan vs Karst Motorbike Loop
 
-For travelers planning a northern Vietnam itinerary with **3 to 5 days** to spare outside Hanoi, the single hardest decision is choosing between **Sa Pa (`Lào Cai Province`)** in the Northwest (`Tây Bắc`) and the **Ha Giang Loop (`Hà Giang Province`)** in the far Northeast (`Đông Bắc`). While casual travel brochures lump both regions together as "mountainous northern highlands," they deliver fundamentally opposite travel experiences, infrastructure levels, and physical demands.
+For travelers planning a northern Vietnam itinerary with **3 to 5 days** to spare outside Hanoi, the single hardest decision is choosing between **Sa Pa (`Lào Cai Province`)** in the Northwest (`Tây Bắc`) and the **Ha Giang Loop (`Tuyên Quang Province`, formerly `Hà Giang`)** in the far Northeast (`Đông Bắc`). While casual travel brochures lump both regions together as "mountainous northern highlands," they deliver fundamentally opposite travel experiences, infrastructure levels, and physical demands.
 
 **Sa Pa** is a well-connected alpine resort hub sitting at **`1,500 meters` elevation** beneath **Mount Fansipan (`3,143m`, the "Roof of Indochina")**. Reached in just **5.5 hours** via express highway limousine (`CT05`) or an atmospheric **8-hour overnight sleeper train** to Lao Cai, Sa Pa centers on **guided on-foot village trekking** through sculpted rice terraces (`Muong Hoa Valley`, `Ta Van`, `Ban Ho`), world-class engineering (**Sun World Fansipan Cable Car**, `850,000 VND`), and luxury heated mountain lodges (`Topas Ecolodge`, `Hotel de la Coupole`, `Ville De Mont`). **Ha Giang**, by contrast, is a raw **350-kilometer geological motorbike/SUV expedition** along **National Highway `QL4C`** through the **Dong Van Karst Plateau UNESCO Global Geopark**, where you spend 5 to 6 hours a day riding pillion behind a local **Easy Rider** (`1,400,000–1,800,000 VND/day`) or inside a 7-seater SUV over razor-backed limestone passes like **Ma Pi Leng (`1,500m`)** and the **Nho Que River canyon**. Here is the empirical 2026 decision matrix.
 

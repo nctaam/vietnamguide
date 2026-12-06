@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1939
+word_count: 1945
 ---
 # Mekong Delta Overnight vs Day Trip: Which Is Worth It?
 
@@ -23,12 +23,12 @@ MEKONG DELTA HIGHWAY & WATERWAY CORRIDOR ARCHITECTURE (2026)
 [Ho Chi Minh City (District 1 / Bến Xe Miền Tây Bus Terminal)]
    |
    +---> (70 km via CT01 HCMC–Trung Lương Expressway | 1.5 hours)
-   |     [DAY TRIP GATEWAY: Mỹ Tho (Tiền Giang) & Bến Tre (85 km via Rạch Miễu Bridge)]
+   |     [DAY TRIP GATEWAY: Mỹ Tho (Đồng Tháp, ex-Tiền Giang) & Bến Tre (Vĩnh Long, 85 km)]
    |     ├── Vĩnh Tràng Pagoda (0 VND entry, 3 km north of Mỹ Tho Pier)
    |     └── Unicorn Island (Cồn Thới Sơn) & Bến Tre 15–20 min hand-rowed sampan canals
    |
    +---> (110 km via CT01 & Trung Lương–Mỹ Thuận Expressway | 2.0 hours)
-   |     [MID-DELTA HUB: Cái Bè (Tiền Giang) & Vĩnh Long (135 km, An Bình Island)]
+   |     [MID-DELTA HUB: Cái Bè (Đồng Tháp, ex-Tiền Giang) & Vĩnh Long (135 km, An Bình Island)]
    |
    +---> (170 km via Trung Lương–Mỹ Thuận–Cần Thơ Expressway | 3.0–3.5 hours)
          [OVERNIGHT CAPITAL: Cần Thơ City (Ninh Kiều Pier & VCA Airport)]
@@ -62,7 +62,7 @@ The verified table below compares distances, transit durations, floating market 
 
 ## The 1-Day Excursion: Mỹ Tho (70 km) & Bến Tre (85 km) Corridor
 
-A standard 1-day excursion from Ho Chi Minh City departs District 1 between 07:30 and 08:00, traveling southwest along the **CT01 HCMC–Trung Lương Expressway**. Reaching **Mỹ Tho** in Tiền Giang Province covers 70 km and takes 1.5 hours, while crossing the 2.8 km cable-stayed **Rạch Miễu Bridge** over the Tiền River into **Bến Tre** covers 85 km in 1.75 hours.
+A standard 1-day excursion from Ho Chi Minh City departs District 1 between 07:30 and 08:00, traveling southwest along the **CT01 HCMC–Trung Lương Expressway**. Reaching **Mỹ Tho** in Dong Thap Province (formerly Tien Giang) covers 70 km and takes 1.5 hours, while crossing the 2.8 km cable-stayed **Rạch Miễu Bridge** over the Tiền River into **Bến Tre** covers 85 km in 1.75 hours.
 
 ### Verified Day-Trip Stops, Distances & Tariffs
 - **Vĩnh Tràng Pagoda (Nguyễn Trung Trực Street, Mỹ Phong, Mỹ Tho):** Located 3 km north of the 30/4 Motorboat Pier (10 minutes by coach). Built in 1849 across 2 hectares, the temple blends French neoclassical arches, Romanesque columns, and ceramic mosaic dragons alongside three giant Buddha statues measuring up to 24 meters high. Admission is **0 VND ($0.00 USD)**; open 06:30 to 19:00.
@@ -83,7 +83,7 @@ A standard 1-day excursion from Ho Chi Minh City departs District 1 between 07:3
 Committing to a 2-day, 1-night (2D1N) itinerary unlocks the central Mekong basin since the opening of the continuous **HCMC – Trung Lương – Mỹ Thuận – Cần Thơ Expressway**, which cut road travel between Saigon and **Cần Thơ** (170 km) down to **3.0 to 3.5 hours**.
 
 ### Stop 1: Cái Bè & Vĩnh Long Island Homestays (110 km – 135 km)
-Located 110 km southwest of Saigon (2 hours via expressway), **Cái Bè** (Tiền Giang) and neighboring **An Bình Island** in Vĩnh Long Province (135 km, 2.5 hours, reached via a 15-minute passenger ferry costing 10,000 VND / $0.40 USD) specialize in quiet orchard stays.
+Located 110 km southwest of Saigon (2 hours via expressway), **Cái Bè** (Đồng Tháp, formerly Tiền Giang) and neighboring **An Bình Island** in Vĩnh Long Province (135 km, 2.5 hours, reached via a 15-minute passenger ferry costing 10,000 VND / $0.40 USD) specialize in quiet orchard stays.
 - **Cycling & Canal Paddling:** Car-free brick paths wind for 12 km through rambutan, longan, and pomelo orchards. Homestays charge 550,000 to 950,000 VND ($21.60 to $37.25 USD) per night including dinner and breakfast.
 
 ### Stop 2: Cần Thơ & Cái Răng Floating Market (170 km)
@@ -156,7 +156,7 @@ Use [Mekong Delta Floating Markets: Cai Rang & Cai Be](/destinations/mekong-delt
 While technically possible by hiring a private car (2,200,000 VND / $86.30 USD round trip) departing District 1 at 03:30 AM to reach Ninh Kiều Pier by 06:30 AM, doing so requires 7 hours of highway driving in a single day after waking at 03:00 AM. Staying overnight in Cần Thơ (where 3-star riverside hotels cost 600,000 to 950,000 VND / $23.50 to $37.25 USD per night) is far more comfortable and economical.
 
 ### Is Cái Bè Floating Market still active in 2026?
-No. The historic wholesale floating market at Cái Bè (Tiền Giang) ceased regular commercial boat trading following the expansion of provincial highway networks. Cái Bè remains worthwhile for cycling on Tân Phong Island and visiting traditional rice-paper workshops, but travelers seeking a real working floating market must continue 60 km further south to **Cái Răng in Cần Thơ**.
+No. The historic wholesale floating market at Cái Bè (Đồng Tháp, formerly Tiền Giang) ceased regular commercial boat trading following the expansion of provincial highway networks. Cái Bè remains worthwhile for cycling on Tân Phong Island and visiting traditional rice-paper workshops, but travelers seeking a real working floating market must continue 60 km further south to **Cái Răng in Cần Thơ**.
 
 ### When is the best season to visit the Mekong Delta and Trà Sư Forest?
 The delta operates year-round with temperatures between 26°C and 34°C. The **high-water season (*mùa nước nổi*) from September to November** fills Trà Sư Cajuput Forest with bright green duckweed carpets and brings yellow *điên điển* flowers to local markets, while the **dry season from December to April** provides sunny skies and zero afternoon rain showers.

@@ -7,11 +7,11 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1540
+word_count: 1543
 ---
 # Where to Stay in Yen Minh (2026): Loop Guesthouses & Pine Lodges
 
-Positioned along National Route QL4C in Ha Giang Province, Yen Minh functions as the primary overnight waypoint for riders completing Day 1 of the Ha Giang Loop. Located 98 km northeast of Ha Giang City and 48 km southwest of Dong Van, Yen Minh occupies an enclosed mountain basin at an elevation of 550 meters, buffered by steep limestone ridges and terraced maize fields. Deciding where to lodge involves weighing practical access to roadside motorcycle mechanics along Highway QL4C against quiet mountain atmosphere among the hillside pine plantations of Yen Minh Pine Forest (Rừng Thông Yên Minh).
+Positioned along National Route QL4C in Tuyen Quang Province (formerly Ha Giang), Yen Minh functions as the primary overnight waypoint for riders completing Day 1 of the Ha Giang Loop. Located 98 km northeast of Ha Giang City and 48 km southwest of Dong Van, Yen Minh occupies an enclosed mountain basin at an elevation of 550 meters, buffered by steep limestone ridges and terraced maize fields. Deciding where to lodge involves weighing practical access to roadside motorcycle mechanics along Highway QL4C against quiet mountain atmosphere among the hillside pine plantations of Yen Minh Pine Forest (Rừng Thông Yên Minh).
 
 > **Doc Tham Ma Safety Warning & Fuel Strategy:** Highway QL4C between Quan Ba and Yen Minh crosses two dangerous mountain segments: Can Ty Pass (Đèo Cán Tỷ) and the steep switchbacks of Tham Ma Pass (Dốc Thẩm Mã). Trucks carrying construction aggregate struggle along these 12% grade inclines. Do not attempt descending into Yen Minh valley after 18:00; dense mountain fog and unlit switchbacks cause frequent motorbike spills. Top up your fuel tank at the Petrolimex Station No. 24 on the southern approach to Yen Minh Town. The next reliable fuel station heading north toward Sa Phin sits 28 km away across steep rocky plateaus.
 

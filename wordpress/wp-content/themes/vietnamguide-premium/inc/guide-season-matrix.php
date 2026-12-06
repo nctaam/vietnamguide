@@ -607,9 +607,9 @@ function vg_get_season_matrix_dataset(): array
                 'highlights' => 'Best island resort weather of the year begins across the South.',
             ],
             'radar' => [
-                'event' => 'Ok Om Bok Festival & Buckwheat Blooms',
+                'event' => 'Vietnam Culture Day (Nov 24), Ok Om Bok & Buckwheat Blooms',
                 'type' => 'highlight',
-                'note' => 'Khmer Moon-Worship Festival in the Mekong Delta (Soc Trang/Tra Vinh) with thrilling traditional ghe ngo boat races. Buckwheat flower peaks in Ha Giang.',
+                'note' => 'Vietnam Culture Day (Nov 24, statutory public holiday under Resolution 80-NQ/TW) brings nationwide museum programs and heightened domestic travel; Khmer Ok Om Bok ghe ngo boat races light up the Mekong Delta and buckwheat blooms peak in Ha Giang.',
             ],
             'checklist' => [
                 ['name' => 'Medium-weight fleece or warm pullover', 'category' => 'clothing', 'source' => 'bring', 'note' => 'For cool Hanoi evenings and overnight trains'],
@@ -695,7 +695,7 @@ function vg_render_season_matrix_html(): string
         <!-- Header -->
         <div class="vg-sm-header">
             <div class="vg-sm-heading-group">
-                <span class="vg-sm-badge"><?php esc_html_e('Interactive Travel Intelligence', 'vietnamguide-premium'); ?></span>
+                <span class="vg-sm-badge"><?php esc_html_e('Climate & Season Guide', 'vietnamguide-premium'); ?></span>
                 <div class="vg-sm-title" role="heading" aria-level="2"><?php esc_html_e('Vietnam Regional Weather & Packing Matrix', 'vietnamguide-premium'); ?></div>
                 <p class="vg-sm-subtitle"><?php esc_html_e('Vietnam has three distinct climate zones with opposite monsoons. Select your travel month to see real-world conditions across North, Central, and South Vietnam, route recommendations, and a smart packing checklist.', 'vietnamguide-premium'); ?></p>
             </div>
@@ -873,8 +873,8 @@ function vg_render_season_matrix_html(): string
                 <div class="vg-sm-radar-icon">&sect;</div>
                 <div class="vg-sm-radar-content">
                     <span class="vg-sm-radar-tag"><?php esc_html_e('Cultural & Festival Radar', 'vietnamguide-premium'); ?></span>
-                    <div class="vg-sm-radar-title" id="vg-radar-event" role="heading" aria-level="4">Ok Om Bok Festival & Buckwheat Blooms</div>
-                    <p class="vg-sm-radar-note" id="vg-radar-note">Khmer Moon-Worship Festival in the Mekong Delta with thrilling traditional ghe ngo boat races. Buckwheat flower peaks in Ha Giang.</p>
+                    <div class="vg-sm-radar-title" id="vg-radar-event" role="heading" aria-level="4">Vietnam Culture Day (Nov 24), Ok Om Bok &amp; Buckwheat Blooms</div>
+                    <p class="vg-sm-radar-note" id="vg-radar-note">Vietnam Culture Day (Nov 24, statutory public holiday under Resolution 80-NQ/TW) brings nationwide museum programs and heightened domestic travel; Khmer Ok Om Bok ghe ngo boat races light up the Mekong Delta and buckwheat blooms peak in Ha Giang.</p>
                 </div>
             </div>
 
@@ -888,7 +888,7 @@ function vg_render_season_matrix_html(): string
                     </div>
                     <div class="vg-sm-packing-metrics">
                         <div class="vg-sm-progress-wrap">
-                            <span class="vg-sm-progress-text" id="vg-sm-progress-count">0 of 10 items packed (0%)</span>
+                            <span class="vg-sm-progress-text" id="vg-sm-progress-count">0 of 5 items packed (0%)</span>
                             <div class="vg-sm-progress-bar" id="vg-sm-progress-bar" role="progressbar" aria-label="<?php echo esc_attr__('Seasonal packing checklist progress', 'vietnamguide-premium'); ?>" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
                                 <div class="vg-sm-progress-fill" id="vg-sm-progress-fill" style="width: 0%;"></div>
                             </div>
@@ -971,11 +971,16 @@ function vg_render_season_matrix_html(): string
                                 </tr>
                                 <tr>
                                     <th scope="row"><strong>National Day (Quốc Khánh 02/09)</strong></th>
-                                    <td><strong>Aug 30 – Sep 2, 2026</strong> (4-day statutory holiday)</td>
+                                    <td><strong>Aug 29 – Sep 2, 2026</strong> (5-day statutory holiday via working-day swap)</td>
                                     <td>State ceremonies around Ba Đình Square (Hanoi) with temporary street closures; heavy domestic demand for autumn rice-terrace routes in Sa Pa &amp; Mù Cang Chải.</td>
                                 </tr>
                                 <tr>
-                                    <th scope="row"><strong>Maritime Port Suspension Protocol (Beaufort 6+)</strong></th>
+                                    <th scope="row"><strong>Vietnam Culture Day (Ngày Văn hóa Việt Nam 24/11)</strong></th>
+                                    <td><strong>Nov 24, 2026</strong> (1-day statutory public holiday under Resolution 80-NQ/TW)</td>
+                                    <td>New nationwide paid public holiday starting 2026; expect elevated domestic attendance at major national museums, heritage citadels, and cultural venues.</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row"><strong>Maritime Port Weather Suspensions (Beaufort 6+)</strong></th>
                                     <td>Wind Force <strong>Beaufort Scale ≥ 6</strong> (<strong>≥ 39 km/h</strong> / 22 knots) or tropical depression alert</td>
                                     <td>Port authorities at Tuần Châu / Hạ Long / Bến Bèo (Cát Bà), Rạch Giá / Hà Tiên (Phú Quốc), Trần Đề / Vũng Tàu (Côn Đảo) &amp; Phan Thiết (Phú Quý) suspend overnight cruise and fast-ferry departures with full statutory refund or date rebooking.</td>
                                 </tr>

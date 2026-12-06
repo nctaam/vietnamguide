@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 12
-word_count: 2391
+word_count: 2394
 ---
 # Vietnam Sleeper Bus Survival Guide (2026): Bunks & Tips
 
@@ -51,7 +51,7 @@ New national expressways opened between 2023 and 2026 (including the CT01 Phan T
 | **Hanoi to Sapa** | CT05 Expressway + QL4D | 315 km (5.5 hrs to 6.0 hrs) | 290,000 VND to 340,000 VND ($11.60 to $13.60 USD) | 400,000 VND to 480,000 VND ($16.00 to $19.20 USD) | FUTA Ha Son, Sao Viet, Inter Bus Lines, HK Buslines |
 | **Hanoi to Ha Giang** | CT05 + QL2 | 300 km (6.0 hrs to 6.5 hrs) | 250,000 VND to 300,000 VND ($10.00 to $12.00 USD) | 380,000 VND to 520,000 VND ($15.20 to $20.80 USD) | Bang Phan, Quang Nghi, Cầu Mè, Mạnh Quân |
 | **Hanoi to Phong Nha / Dong Hoi** | CT01 + QL1A | 490 km (8.5 hrs to 9.5 hrs) | 320,000 VND to 380,000 VND ($12.80 to $15.20 USD) | 450,000 VND to 580,000 VND ($18.00 to $23.20 USD) | Camel Travel, Queen Cafe, Hung Long, Cố Hương |
-| **HCMC to Da Lat** | CT01 + QL20 (Bao Loc Pass) | 310 km (6.5 hrs to 7.5 hrs) | 290,000 VND to 320,000 VND ($11.60 to $12.80 USD) | 420,000 VND to 500,000 VND ($16.80 to $20.00 USD) | FUTA Bus Lines, Thanh Buoi, An Anh Limousine |
+| **HCMC to Da Lat** | CT01 + QL20 (Bao Loc Pass) | 310 km (6.5 hrs to 7.5 hrs) | 290,000 VND to 320,000 VND ($11.15 to $12.30 USD) | 420,000 VND to 500,000 VND ($16.15 to $19.25 USD) | FUTA Bus Lines, Tien Oanh, Long Van, An Anh Limousine |
 | **HCMC to Nha Trang** | CT01 Expressway | 430 km (5.5 hrs to 6.5 hrs) | 300,000 VND to 360,000 VND ($12.00 to $14.40 USD) | 450,000 VND to 550,000 VND ($18.00 to $22.00 USD) | FUTA Bus Lines, Binh Minh Bus, Tra Lan Vien |
 | **HCMC to Mui Ne** | CT01 Dau Giay–Phan Thiet | 215 km (3.0 hrs to 3.5 hrs) | 190,000 VND to 230,000 VND ($7.60 to $9.20 USD) | 280,000 VND to 360,000 VND ($11.20 to $14.40 USD) | FUTA Bus Lines, Kumho Samco, Hanh Cafe |
 | **Hoi An / Da Nang to Nha Trang** | QL1A Coastal Highway | 530 km (9.5 hrs to 10.5 hrs) | 350,000 VND to 420,000 VND ($14.00 to $16.80 USD) | 480,000 VND to 600,000 VND ($19.20 to $24.00 USD) | FUTA Bus Lines, Liên Hưng, Cúc Tùng, Quang Hạnh |
@@ -83,7 +83,7 @@ Street footwear never touches the carpet of a Vietnamese sleeper bus. As you ste
 Tuck your bagged shoes inside the small cubby at the far end of your footwell. Never leave loose shoes in the 35 cm aisle, or the crew will sweep them into a communal bin by the front door. Pack a pair of clean cotton crew socks in your daypack pocket before boarding so you do not walk down the cabin aisle barefoot.
 
 ### 2. Highway Rest Stops (Trạm dừng chân) and the Slipper Swap
-Long-haul buses stop for 20 minutes to 25 minutes every 3.5 hours to 4 hours at dedicated highway service plazas (*Trạm dừng chân*), such as the FUTA rest stop in Cai Be (Tien Giang, 105 km from Saigon), Madagui (Lam Dong, 150 km from Saigon), or Km57 on the CT05 Hanoi–Lao Cai Expressway. Over 70 percent of sleeper buses do not have onboard toilets; those that do only allow liquid waste.
+Long-haul buses stop for 20 minutes to 25 minutes every 3.5 hours to 4 hours at dedicated highway service plazas (*Trạm dừng chân*), such as the FUTA rest stop in Cai Be (Dong Thap, formerly Tien Giang, 105 km from Saigon), Madagui (Lam Dong, 150 km from Saigon), or Km57 on the CT05 Hanoi–Lao Cai Expressway. Over 70 percent of sleeper buses do not have onboard toilets; those that do only allow liquid waste.
 
 When the driver switches on the cabin lights and announces *"Nghỉ ngơi đi vệ sinh 20 phút"* (20-minute restroom stop), leave your laced sneakers inside their plastic bag. Walk in your socks to the front stairwell, where the co-driver sets out a plastic crate holding 40 pairs of communal rubber flip-flops (*dép nhựa*). Slip into a pair of bus sandals to walk 50 meters across the concrete lot to the restrooms (free at FUTA plazas, or 3,000 VND to 5,000 VND / $0.12 to $0.20 USD at rural stops), then drop the sandals back into the crate upon re-boarding.
 

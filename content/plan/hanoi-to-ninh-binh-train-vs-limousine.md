@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1603
+word_count: 1606
 ---
 # Hanoi to Ninh Binh: Train vs Limousine Van (2026)
 
@@ -97,7 +97,7 @@ Use [Hanoi to Ninh Binh Transport: Train, Van or Car?](/plan/hanoi-to-ninh-binh-
 If your hotel is inside urban Ninh Binh City (Thanh Binh, Dong Thanh, or Van Giang wards), the two options tie on convenience. Ninh Binh Railway Station (01 Hoang Hoa Tham Street) sits right in town, only 1.5 km to 3 km (a 35,000 VND / $1.40 taxi) from city hotels, while limousine vans also drop passengers along main municipal avenues like Tran Hung Dao Street and Luong Van Tuy Street.
 
 ### Do limousine vans stop for a toilet break between Hanoi and Ninh Binh?
-Most limousine operators make one 10-to-15-minute rest stop halfway down the CT01 expressway at the Cau Gie or Duy Tien highway service station (around Km 50 in Ha Nam Province), where restrooms cost 3,000 VND to 5,000 VND ($0.12 to $0.20) or are free with a drink purchase. Trains have free restrooms inside every carriage accessible throughout the 2-hour 12-minute journey.
+Most limousine operators make one 10-to-15-minute rest stop halfway down the CT01 expressway at the Cau Gie or Duy Tien highway service station (around Km 50 in Ninh Binh Province, formerly Ha Nam), where restrooms cost 3,000 VND to 5,000 VND ($0.12 to $0.20) or are free with a drink purchase. Trains have free restrooms inside every carriage accessible throughout the 2-hour 12-minute journey.
 
 ### Can I bring a foldable stroller or bicycle on the train or limousine van?
 Foldable strollers fit easily at the end of a soft-seat train carriage free of charge, and bicycles can be loaded into the train's dedicated luggage car (`toa hang`) for a cargo fee of 50,000 VND to 80,000 VND ($2.00 to $3.20). Limousine vans cannot carry bicycles and will charge an extra seat ticket (170,000 VND to 220,000 VND / $6.80 to $8.80) if you bring a bulky stroller alongside your suitcases.

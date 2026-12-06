@@ -135,10 +135,10 @@ def build_minified_assets(check_only: bool = False) -> dict:
             'reduction_pct': reduction,
         })
         
-        # When not check-only, write out .min file
+        # When not check-only, write out .min file with canonical LF line endings
         min_path = file_path.with_name(f"{file_path.stem}.min{file_path.suffix}")
         if not check_only:
-            min_path.write_text(minified, encoding='utf-8')
+            min_path.write_text(minified, encoding='utf-8', newline='\n')
             
     return results
 

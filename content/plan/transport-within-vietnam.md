@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1509
+word_count: 1520
 ---
 # Transport Within Vietnam (2026): Domestic Flights, Trains, VIP Buses & Cars
 
@@ -42,7 +42,7 @@ Before booking a single ticket, compare the true **door-to-door transit time** (
 
 ## 2. Domestic Flights: Choosing Between Vietnam Airlines and VietJet Air
 
-Vietnam's domestic aviation market is dominated by two giants: **Vietnam Airlines (`VN`)**, the SkyTeam national flag carrier, and **VietJet Air (`VJ`)**, a low-cost carrier operating a massive fleet of Airbus A320/A321 aircraft, supplemented by **Bamboo Airways (`QH`)**, **Pacific Airlines (`BL`)**, and **Vietravel Airlines (`VU`)**.
+Vietnam's domestic aviation market is dominated by two giants: **Vietnam Airlines (`VN`)**, the SkyTeam national flag carrier, and **VietJet Air (`VJ`)**, a low-cost carrier operating a massive fleet of Airbus A320/A321 aircraft, supplemented by **Pacific Airlines (`BL`)**, **Vietravel Airlines (`VU`)**, and newcomer **Sun PhuQuoc Airways (`9G`)** (following Bamboo Airways' Q3 2026 scheduled-service suspension during restructuring).
 
 ### Why Morning Flight Slots (`06:00–10:30 AM`) Beat Late Afternoon Flights
 Because each domestic Airbus A321 flies 6 to 8 consecutive short-haul legs per day between `HAN`, `SGN`, `DAD`, `CXR`, `PQC`, and `DLI`, any 20-minute air-traffic-control delay in Ho Chi Minh City at 09:00 AM compounds into a **`90-to-150-minute` rotational delay by `17:00–21:00 PM`**.
@@ -58,7 +58,7 @@ Stretching **`1,726 km`** from **Hanoi Railway Station (`120 Lê Duẩn`)** to *
 
 | Train Code & Route | Departure & Arrival Schedule | Best Cabin Class & Tariff (`2026`) | Why This Specific Train Worth Booking |
 | :--- | :--- | :--- | :--- |
-| **`HD1 / HD2 / HD3 / HD4` (`Hue <-> Da Nang Heritage Train`)** | `3 hours` daytime (`07:45` & `14:25` from Hue; `07:50` & `15:00` from Da Nang) | **Air-Con Soft Seat (`180,000–231,000 VND` / `$7.10–$9.10 USD`)** | Clips straight along the **Hai Van Pass** sea cliffs (`20–30 km/h`), pauses `10 minutes` at **Lang Co Bay**, and includes a live *Ca Huế* music carriage. |
+| **`HD1 / HD2 / HD3 / HD4` (`Hue <-> Da Nang Heritage Train`)** | `3 hours` daytime (`07:45` & `14:25` from Hue; `07:50` & `15:00` from Da Nang) | **Air-Con Soft Seat (`207,000–234,000 VND` / `$8.00–$9.00 USD`)** | Clips straight along the **Hai Van Pass** sea cliffs (`20–30 km/h`), pauses `10 minutes` at **Lang Co Bay**, and includes a live *Ca Huế* music carriage. |
 | **`SE1 / SE2` & `SE3 / SE4` (`Flagship Reunification Express`)** | **Hanoi -> Hue (`13.5h`) / Da Nang (`16h`)**: Departs `19:20` (`SE3`) or `20:55` (`SE1`), arrives next morning | **4-Berth Soft Sleeper (`Khoang 4 ANL`: `1,050,000–1,450,000 VND`)** |Newest state-operated wooden-veneer carriages with reading lamps, power sockets, and clean Western/squat washrooms at carriage ends. |
 | **`SE19 / SE20` (`High-Quality Hanoi <-> Da Nang`)** | Departs Hanoi `19:40`, arrives Hue `09:30` / Da Nang `12:15` | **4-Berth Soft Sleeper (`1,150,000–1,550,000 VND`)** or **VIP Charter (`Lotus`/`Violette`: `2.2M–3.5M VND`)** | Upgraded tourist-dedicated consist with freshly laundered duvets, complimentary water, and minimal noisy midnight station stops. |
 | **`SNT1 / SNT2` (`Saigon <-> Nha Trang Night Train`)** | Departs Saigon (`SGN`) `20:30`, arrives Nha Trang `05:30` (`9h`) | **4-Berth Soft Sleeper (`750,000–1,100,000 VND` / `$30–$44 USD`)** | Effortless overnight hop from HCMC to the central coast beaches without losing a single daylight hour. |

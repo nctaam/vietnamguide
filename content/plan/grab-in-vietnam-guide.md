@@ -4,10 +4,10 @@ slug: "grab-in-vietnam-guide"
 route_path: "plan/grab-in-vietnam-guide"
 description: "Complete guide to Grab in Vietnam: foreign card setup, cash payments, airport pickup zones in Hanoi and Saigon, GrabBike safety, and app alternatives."
 travel_cluster: "national_circuit"
-last_verified: "2026-10-22"
+last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1677
+reading_time_minutes: 9
+word_count: 1704
 ---
 # Using Grab in Vietnam (2026): Airport Pickups, Foreign Card Fees & Xanh SM
 
@@ -39,7 +39,7 @@ Setting up Grab correctly requires ten minutes of preparation at home before you
 | :--- | :--- | :--- | :--- | :--- |
 | **GrabBike (`Xe Ôm Công Nghệ`)** | `1` solo passenger + `1` small daypack (`<7 kg`) | `12,500–13,800 VND` (`~$0.50–$0.55 USD`) | `4,300–4,800 VND/km` (`~$0.17–$0.19 USD`) | Solo commuters slicing through 17:30 rush-hour gridlock in Hanoi or Saigon. |
 | **GrabCar 4-Seater** | `1–3` passengers (`0` suitcases) or `2` pax + `2` carry-ons | `27,000–31,000 VND` (`~$1.08–$1.24 USD`) | `9,500–11,200 VND/km` (`~$0.38–$0.45 USD`) | Compact hatchbacks (*Hyundai Grand i10*, *Kia Morning*, *VinFast Fadil*). Tight trunk space. |
-| **GrabCar Plus** | `1–3` passengers + `2` medium suitcases (`24-inch`) | `33,000–37,000 VND` (`~$1.32–$1.48 USD`) | `11,500–13,200 VND/km` (`~$0.46–$0.53 USD`) | Newer sedans (*Toyota Vios*, *Honda City*, *Mazda 3*) driven by top-rated (`4.90+★`) drivers with stronger A/C. |
+| **GrabCar Plus** | `1–3` passengers + `2` medium suitcases (`24-inch`) | `33,000–37,000 VND` (`~$1.32–$1.48 USD`) | `11,500–13,200 VND/km` (`~$0.46–$0.53 USD`) | Newer sedans (*Toyota Vios*, *Honda City*, *Mazda 3*) driven by top-rated (`4.90+ rating`) drivers with stronger A/C. |
 | **GrabCar 7-Seater (`MPV / SUV`)** | `3–4` passengers + `3–4` full suitcases (`28-inch`) | `34,000–40,000 VND` (`~$1.36–$1.60 USD`) | `12,000–14,500 VND/km` (`~$0.48–$0.58 USD`) | *Mitsubishi Xpander*, *Toyota Innova*, or *Toyota Veloz*. Mandatory for airport transfers with checked bags. |
 | **GrabRent (Hourly Charter)** | `4-seater` or `7-seater` with dedicated driver (`4h` / `8h`) | `650,000–1,450,000 VND` (`~$26–$58 USD` package) | Included up to `40–80 km` radius | Multi-stop sightseeing (e.g., Cu Chi Tunnels, Ba Na Hills, or Hue imperial royal tombs). |
 
@@ -62,14 +62,15 @@ As you step out of the sliding glass doors holding your phone, a well-dressed ma
   - **Expected Fare to Old Quarter (`Hoan Kiem`, `28 km`)**: `300,000–370,000 VND` (`~$12.00–$14.80 USD`, including the `10,000–15,000 VND` airport exit toll).
 - **Ho Chi Minh City Tan Son Nhat Airport (`SGN`)**:
   - **International Terminal (`T2`)**: Exit through the sliding doors and walk straight across the taxi lane to the outer covered island at **Column `12`**.
-  - **Domestic Terminal (`T1` / `T3`)**: Do **not** wait at the immediate arrival curb. Walk straight across the pedestrian crosswalk into the **TCP Multi-Story Parking Garage (`Nhà Xe TCP`)**, take the elevator or escalator to **Lane `D1` or `D2`** (Tech-Car Pickup Zone), and select your exact pillar number (`D1-01` to `D2-12`) inside the Grab app.
+  - **Domestic Terminal `T1` (`Vietjet Air`)**: Do **not** wait at the immediate arrival curb. Walk straight across the pedestrian crosswalk into the **TCP Multi-Story Parking Garage (`Nhà Xe TCP`)**, take the elevator or escalator to **Lane `D1` or `D2`** (Tech-Car Pickup Zone), and select your exact pillar number (`D1-01` to `D2-12`) inside the Grab app.
+  - **Domestic Terminal `T3` (`Vietnam Airlines Group`, `Vietravel Airlines`, `Sun PhuQuoc Airways`)**: Located `1.2 km` west of T1/T2; follow arrivals signage straight to T3's dedicated ground-level ride-hailing bays (do not set your pin at the T1 TCP Garage).
   - **Expected Fare to District 1 (`Ben Thanh` / `Dong Khoi`, `8 km`)**: `115,000–165,000 VND` (`~$4.60–$6.60 USD`, including the `10,000 VND` airport gate surcharge).
 - **Da Nang International Airport (`DAD`)**:
   - **International (`T2`) & Domestic (`T1`)**: Follow the overhead green signs past the traditional Mai Linh/Vinasun taxi queue to the **Designated Ride-Hailing Lot** (`120 meters` from the terminal doors).
   - **Expected Fare**: `65,000–95,000 VND` (`~$2.60–$3.80 USD`) to **My Khe Beach** (`5.5 km`); `340,000–410,000 VND` (`~$13.60–$16.40 USD`) direct to **Hoi An Ancient Town** (`29 km`).
 
 > [!IMPORTANT]
-> **The 3-Point License Plate Verification Rule**: In Vietnam, every legal commercial ride-hailing vehicle (`GrabCar`, `Xanh SM`, `Be`) is required by Ministry of Transport law to display a **yellow background license plate with black lettering (`biển số vàng`)**. Private cars have white plates. Before placing a single backpack into a trunk, check that: (1) the plate is **yellow**, (2) the exact **5-digit number** (`e.g., 30H-482.19` or `51K-910.44`) matches your Grab screen, and (3) the driver knows *your* account name without looking at your phone screen.
+> **The 3-Point License Plate Verification Rule**: In Vietnam, every legal commercial ride-hailing vehicle (`GrabCar`, `Xanh SM`, `Be`) is required by Vietnamese road transport regulations (Ministry of Public Security & Ministry of Construction) to display a **yellow background license plate with black lettering (`biển số vàng`)**. Private cars have white plates. Before placing a single backpack into a trunk, check that: (1) the plate is **yellow**, (2) the exact **5-digit number** (`e.g., 30H-482.19` or `51K-910.44`) matches your Grab screen, and (3) the driver knows *your* account name without looking at your phone screen.
 
 ---
 
@@ -94,7 +95,7 @@ While Grab dominates Vietnam's major metropolitan corridors, its driver density 
 | **Hanoi, HCMC & Da Nang** | **100% (`1–4 min` wait)** | **100% (`1–2 min` wait)** | **100% (`2–5 min` wait)** | Full saturation 24/7. Use Xanh SM during rainstorms to beat Grab's `1.6x–2.2x` dynamic surge. |
 | **Hoi An Ancient Town** | **High (`3–7 min` wait)** | **High (`2–5 min` wait)** | **High (`3–6 min` wait)** | Easy for An Bang Beach (`55,000–75,000 VND`) or Da Nang transfers (`350,000–410,000 VND`). Pedestrian core closed to cars. |
 | **Hue Imperial City** | **High (`3–6 min` wait)** | **High (`2–4 min` wait)** | **Very High (`1–4 min`)** | Xanh SM electric taxis are ubiquitous across Hue. Use **GrabRent (`4h`)** or Xanh SM package for outer royal tombs (`Minh Mang`, `Khai Dinh`). |
-| **Nha Trang, Da Lat & Phu Quoc** | **High (`3–7 min` wait)** | **High (`2–5 min` wait)** | **High (`3–7 min` wait)** | On Phu Quoc, combine Grab with the **free VinBus electric shuttle (`Routes 17 & 19`)** for Grand World / Duong Dong trips. |
+| **Nha Trang, Da Lat & Phu Quoc** | **High (`3–7 min` wait)** | **High (`2–5 min` wait)** | **High (`3–7 min` wait)** | On Phu Quoc, combine Grab with the **electric VinBus shuttle (`Routes 17 & 19`, `20,000–50,000 VND`)** for Grand World / Duong Dong trips. |
 | **Ninh Binh (`Tam Coc` / `Trang An`)** | **Low–Moderate (`8–15 min`)** | **Low** | **Moderate (in Hoa Lu city)** | Drivers accept trips *outbound* from Ninh Binh station, but getting a Grab *back* from Mua Cave or Bai Dinh Pagoda after 17:30 is unreliable. Book a hotel car or rent a bicycle/scooter. |
 | **Sapa (`Lao Cai`)** | **Very Low** | **Local `Xe Ôm` only** | **Moderate (electric buggies/taxis)** | Steep mountain villages (`Ta Van`, `Lao Chai`, `Cat Cat`) have almost zero GrabCar supply. Use licensed green electric tourist buggies (`30,000–100,000 VND`) or hotel-arranged SUVs. |
 | **Ha Giang, Pu Luong, Phong Nha & Con Dao** | **None (`0%`)** | **None (`0%`)** | **None (`0%`)** | Zero app-based ride-hailing. Rely on pre-arranged Easy Riders, lodge private transfers, or metered `Mai Linh` taxis where available. |

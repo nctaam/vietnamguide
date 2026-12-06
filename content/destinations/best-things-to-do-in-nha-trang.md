@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1607
+word_count: 1608
 ---
 # Best Things to Do in Nha Trang (2026): Po Nagar Cham Towers, Mud Baths, Island Snorkeling & Seafood
 
@@ -27,7 +27,7 @@ Beyond its high-rise beachfront promenade, Nha Trang blends **8th-century Hindu 
 | **3-Island Speedboat & Snorkeling Tour (`Vịnh Nha Trang`)** | `08:00–15:30` (Departs Vĩnh Trường Tourist Pier `Bến Tàu Du Lịch Nha Trang`) | **Shared Canoe (`Coral Bay / Bãi Tranh + Làng Chài + Hòn Tằm`)**: **`650,000–890,000 VND`** (`~$26–$36 USD`, incl. hotel pickup & lunch) | For serious scuba diving (`2 boat dives`), book a PADI center (**Sailing Club Divers** or **Angel Dive**, `1,500,000–1,900,000 VND`) |
 | **National Oceanographic Museum (`Viện Hải Dương Học`)** | `06:00–18:00` daily (`01 Cầu Đá`, `5 km` south of Tran Phu center) | **`40,000 VND`** (`~$1.60 USD`; students `20,000 VND`, children `10,000 VND`) | Founded in `1923`; features an `18-meter` humpback whale skeleton, `24,000+` marine specimens, and a walk-through reef aquarium |
 | **Long Son Pagoda (`Chùa Long Sơn`) & Giant White Buddha** | `06:00–20:00` (`22 Đường 23 Tháng 10`, near Nha Trang Train Station) | **Free (`0 VND`)** (Official motorbike parking: `5,000 VND`) | Climb `193 stone steps` to the `24-meter` hilltop Buddha (ignore street touts at the gate trying to hand you "free" incense or postcards!) |
-| **VinWonders Nha Trang (`Hon Tre Island` + Over-Sea Cable Car)** | `08:30–21:00` (Cable car & high-speed boat terminal at `Trần Phú` south) | **Full-Day All-Access + Round-Trip Cable Car**: **`950,000 VND`** (`~$38 USD` adult) / **`710,000 VND`** child (`1.0m–1.4m`) | Ride the `3,320-meter` over-sea cable car for panoramic bay views, ride the alpine coaster & waterpark, and watch the `19:30 PM` **Tata Show** |
+| **VinWonders Nha Trang (`Hon Tre Island` + Over-Sea Cable Car)** | `08:30–21:00` (Cable car & high-speed boat terminal at `Trần Phú` south) | **Full-Day All-Access + Round-Trip Cable Car**: **`1,050,000 VND`** (`~$40.40 USD` adult) / **`800,000 VND`** child (`1.0m–1.4m`) & senior (`60+`) | Ride the `3,320-meter` over-sea cable car for panoramic bay views, ride the alpine coaster & waterpark, and watch the `19:30 PM` **Tata Show** |
 
 ---
 
@@ -61,7 +61,7 @@ Founded in **`1889`** at the foot of **Trai Thuy Hill (`22 Đường 23 Tháng 1
 Right in the center of the city, **Tran Phu Beach (`Bãi Biển Trần Phú`)** offers `6 kilometers` of palm-lined parks, beach clubs (**Sailing Club Nha Trang**, **Louisiane Brewhouse** with craft beer brewed on-site), and morning swimmers (best from February to August when the water is flat and crystal clear). If you want shallow, knee-deep turquoise water and powdery chalk-white sand with zero high-rises, take a `50-minute` (`45 km`) taxi or **Bus #3** north to **Doc Let Beach (`Bãi Biển Dốc Lết`, Ninh Hoa)** or `25 km` south to **Bai Dai Beach (`Bãi Dài Cam Ranh`)**!
 
 ### 7. Ride the Over-Sea Cable Car to `VinWonders Nha Trang` (`Hon Tre Island`)
-Even if you aren't a theme-park fanatic, riding the **`3,320-meter` over-sea cable car (`950,000 VND` / `$38.00` all-inclusive adult pass; `710,000 VND` / `$28.40` child)** `50 meters` above the turquoise waters of Nha Trang Bay across to **Hon Tre Island** delivers sweeping aerial views in 12 minutes, followed by the 5-dome botanical gardens (`The World Garden`), the `120-meter` Sky Wheel, the island alpine coaster, and the `19:30 PM` `$10-million` **Tata Multimedia Show**.
+Even if you aren't a theme-park fanatic, riding the **`3,320-meter` over-sea cable car (`1,050,000 VND` / `$40.40` all-inclusive adult pass; `800,000 VND` / `$30.80` child `1.0m–1.4m` & senior `60+`)** `50 meters` above the turquoise waters of Nha Trang Bay across to **Hon Tre Island** delivers sweeping aerial views in 12 minutes, followed by the 5-dome botanical gardens (`The World Garden`), the `120-meter` Sky Wheel, the island alpine coaster, and the `19:30 PM` `$10-million` **Tata Multimedia Show**.
 
 ### 8. Explore Hon Chong Promontory (`Hòn Chồng`) & Local Morning Commerce at Dam Market (`Chợ Đầm`)
 Four kilometers north of central Tran Phu Beach (8 minutes and 55,000 VND / $2.20 by GrabCar), **Hon Chong Promontory** stacks colossal weathered granite boulders right into the surf where local acoustic musicians play traditional bamboo xylophones (`đàn đá` and `đàn t'rưng`) inside the clifftop pavilion. Admission costs **30,000 VND ($1.20)** and includes a clear coastal vista back across the curve of Nha Trang Bay toward Hon Tre Island. Pair the morning visit with a stop at **Dam Market (`Chợ Đầm`, 2 km north of the city center, free entry)**, a circular concrete market hall where Khanh Hoa fishermen trade sun-dried squid (`mực một nắng`, 450,000 VND to 650,000 VND / $18.00 to $26.00 per kg), salted mango rice paper (`bánh tráng xoài`, 40,000 VND / $1.60 per pack), and fresh tropical fruit before noon.
@@ -81,7 +81,7 @@ Nha Trang stretches linearly along the coast, so grouping northern river sights 
 | **Cam Ranh Airport (CXR) → Downtown (Private Car / Grab)** | 35 km | 40 to 45 mins | 250,000 VND ($10.00) to 380,000 VND ($15.20) | Scenic Cu Hin Pass coastal highway; fixed pre-booked rates best |
 | **Tran Phu Center → Vinh Truong Tourist Pier** | 5.0 km south | 12 mins | 70,000 VND ($2.80) GrabCar | Departure hub for Hon Mun, Coral Bay, Mini Beach, Hon Tam |
 | **Vinh Truong Pier → Hon Mun MPA Dive Boat** | 12 km offshore | 25 mins canoe | 1,500,000 VND ($60.00) to 1,900,000 VND ($76.00) | 2 guided PADI boat dives; dedicated snorkel trip 900,000 VND ($36.00) |
-| **Tran Phu Center → VinWonders Cable Car Station** | 4.5 km south | 10 mins | 65,000 VND ($2.60) GrabCar + 950,000 VND ($38.00) pass | 3,320 m cable car takes 12 mins across Nha Trang Bay |
+| **Tran Phu Center → VinWonders Cable Car Station** | 4.5 km south | 10 mins | 65,000 VND ($2.50) GrabCar + 1,050,000 VND ($40.40) pass | 3,320 m cable car takes 12 mins across Nha Trang Bay |
 | **Tran Phu Center → Po Nagar Cham Towers** | 3.0 km north | 8 mins | 45,000 VND ($1.80) GrabCar + 30,000 VND ($1.20) entry | Cross Tran Phu Bridge; combine with Thap Ba seafood lane |
 | **Po Nagar Towers → I-Resort Hot Mineral Mud Bath** | 4.0 km inland | 10 mins | 55,000 VND ($2.20) GrabCar + 400,000 VND ($16.00) tub | Total 7 km (15 mins) from downtown Tran Phu Square |
 | **Tran Phu Center → Doc Let Beach (Ninh Hoa)** | 45 km north | 55 mins | 500,000 VND ($20.00) GrabCar / 30,000 VND ($1.20) Bus #3 | Shallow white sand; depart by 08:00 AM for calm morning water |

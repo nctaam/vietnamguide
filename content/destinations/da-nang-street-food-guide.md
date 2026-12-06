@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1880
+word_count: 1888
 ---
 # Da Nang Street Food Guide: Seafood, Mi Quang & Gems (2026)
 
@@ -61,7 +61,7 @@ The verified reference table below compiles 12 signature Da Nang dishes and food
 
 ## The Provincial Icon: Mì Quảng (Quang-Style Turmeric Noodles)
 
-No dish defines Da Nang and neighboring Quảng Nam province more clearly than **Mì Quảng**. Unlike *phở* or *bún bò Huế*, which submerge noodles in 400 ml of boiling soup, Mì Quảng is constructed as a semi-dry noodle bowl irrigated by only 80 ml to 100 ml of concentrated bone and shrimp stock (*nước nhân*).
+No dish defines Da Nang and the historic Quảng Nam heartland (merged into Da Nang City in 2025) more clearly than **Mì Quảng**. Unlike *phở* or *bún bò Huế*, which submerge noodles in 400 ml of boiling soup, Mì Quảng is constructed as a semi-dry noodle bowl irrigated by only 80 ml to 100 ml of concentrated bone and shrimp stock (*nước nhân*).
 
 Cooks steam wide sheets of stone-ground rice batter coated with peanut oil infused with fried shallots, slicing them into 8 mm flat ribbons. Toppings include braised pork belly (*thịt heo*), whole red river prawns (*tôm*), shredded free-range chicken (*gà ta*), or turmeric-braised frog legs (*ếch*), accompanied by a hard-boiled quail egg, roasted peanuts, and a crisp grilled black-sesame rice cracker (*bánh tráng mè*) that diners shatter directly into the bowl.
 

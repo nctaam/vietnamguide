@@ -8,7 +8,7 @@ $footer_data = vg_homepage_data();
     <div class="vg-site-footer__inner">
         <div class="vg-site-footer__brand">
             <a class="vg-wordmark" href="<?php echo esc_url(home_url('/')); ?>">VietnamGuide.net</a>
-            <p><?php esc_html_e('Independent travel intelligence for Vietnam.', 'vietnamguide-premium'); ?></p>
+            <p><?php esc_html_e('Independent travel guides for Vietnam.', 'vietnamguide-premium'); ?></p>
         </div>
         <nav class="vg-site-footer__col" aria-label="<?php esc_attr_e('Footer navigation', 'vietnamguide-premium'); ?>">
             <span class="vg-footer-heading"><?php esc_html_e('Quick Access', 'vietnamguide-premium'); ?></span>

@@ -4,14 +4,14 @@ slug: "con-dao-travel-guide"
 route_path: "destinations/con-dao-travel-guide"
 description: "Con Dao travel guide: pristine coral reefs, sea turtle nesting seasons, historic prison sites, flights from Saigon, boutique resorts, and island weather."
 travel_cluster: "coastal_islands"
-last_verified: "2026-10-21"
+last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1714
+word_count: 1853
 ---
 # Con Dao Travel Guide: Best Time, Where to Stay & Costs (2026)
 
-Isolated 185 kilometers off the southern coast of mainland Vietnam in the open waters of the East Sea, the **Con Dao** archipelago comprises 16 rugged granitic islands and islets. Governed under Ba Ria - Vung Tau province, the archipelago's main landmass, **Con Son Island**, preserves a rare confluence of raw marine ecology and somber revolutionary history.
+Isolated 185 kilometers off the southern coast of mainland Vietnam in the open waters of the East Sea, the **Con Dao** archipelago comprises 16 rugged granitic islands and islets. Governed under Ho Chi Minh City (formerly Ba Ria–Vung Tau), the archipelago's main landmass, **Con Son Island**, preserves a rare confluence of raw marine ecology and somber revolutionary history.
 
 For over a century from 1862 until 1975, Con Dao operated as a penal colony administered first by French colonial authorities and subsequently by the South Vietnamese regime. Tens of thousands of political prisoners were incarcerated here within brutal subterranean prison compounds known worldwide as the "Tiger Cages."
 
@@ -59,10 +59,10 @@ The reference matrix below outlines core geographic, financial, transit, and con
 | **Geographic Location** | Southern East Sea (08.6833° N, 106.6000° E) | Situated 185 km south of Vung Tau; 85 km east of Tran De (Mekong Delta); 230 km from Ho Chi Minh City |
 | **Primary Airport** | Côn Đảo Airport (Cỏ Ống / VCS) | 14 km north of Con Son town; 20 minutes by taxi or resort shuttle van |
 | **Primary Sea Gateway** | Bến Đầm Port | Located 12 km southwest of town; passenger terminal for high-speed catamarans |
-| **Aviation Constraint** | Runway length restricts jets | Operated primarily by ATR-72 and Embraer E190 regional aircraft; luggage allowance is strictly 15–20 kg |
+| **Aviation Constraint** | Runway length restricts jets | Operated primarily by ATR-72 turboprops and select regional jets; luggage allowance is strictly 15–20 kg |
 | **Optimal Weather Window** | March through September | Calm seas, gentle breezes, crystal-clear water for diving; peak sea turtle nesting season |
 | **Rough Sea Window** | October through February | Strong northeast monsoon winds (*gió chướng*); rough swells; frequent ferry cancellations |
-| **Historic Prison Tariff** | Multi-Site Heritage Ticket: 50,000 VND (~$2.00 USD) | Covers Phu Hai, Phu Tuong (Tiger Cages), Phu Binh, Governor's House, and Museum |
+| **Historic Prison Tariff** | Multi-Site Heritage Ticket: 60,000 VND (~$2.30 USD, eff. Oct 1, 2026) | Covers Phu Hai, Phu Tuong (Tiger Cages), Phu Binh, Governor's House, and Museum |
 | **Daily Mid-Range Budget** | 1,200,000 – 2,400,000 VND ($48 – $96 USD) | Covers boutique hotel room, scooter rental, fuel, seafood dining, and park admission |
 
 ---
@@ -92,14 +92,14 @@ Reaching this remote archipelago requires weighing travel speed against budget p
 
 ### 1. Flying via Con Dao Airport (VCS)
 Air travel provides the fastest and most dependable connection to the island.
-- **From Ho Chi Minh City (SGN):** Daily flights operated by **VASCO** (a Vietnam Airlines subsidiary flying ATR-72 turboprops) and **Bamboo Airways** (flying Embraer 190 regional jets). Flight time is just **45 to 50 minutes**. Return airfares range from **3,600,000 to 5,200,000 VND (~$144 to $208 USD)**.
+- **From Ho Chi Minh City (SGN):** Daily flights operated primarily by **VASCO / Vietnam Airlines** (flying ATR-72 turboprops), supplemented by periodic regional jet services from **Vietjet Air** (note: Bamboo Airways discontinued Embraer E190 Con Dao routes in 2024). Flight time is just **45 to 50 minutes**. Return airfares range from **3,600,000 to 5,200,000 VND (~$140 to $200 USD)**.
 - **From Can Tho (VCA):** Convenient 50-minute turboprop flights connect the Mekong Delta with Con Dao, charging **2,800,000 to 4,200,000 VND** return.
 - **Airport Transfer:** Con Dao Airport sits 14 kilometers north of Con Son town. Shared airport minivans charge **50,000 VND** per passenger, while private metered taxis cost **180,000 to 240,000 VND**.
 
 ### 2. High-Speed Sea Ferries from the Mainland
 For budget travelers or those exploring the Mekong Delta, modern catamarans provide scenic ocean crossings during calm months.
-- **From Trần Đề Port (Sóc Trăng Province):** The shortest and most reliable sea crossing. **Superdong** and **Phú Quốc Express** operate daily high-speed catamarans across 85 kilometers of open sea into Ben Dam Port. Crossing duration is **2.0 to 2.5 hours**. Standard adult one-way tickets cost **390,000 to 450,000 VND (~$15.60 to $18.00 USD)**.
-- **From Vũng Tàu (Cầu Đá Port):** High-speed express boats navigate 185 kilometers south to Con Dao in **3.5 to 4.0 hours**. One-way tickets cost **660,000 to 880,000 VND**.
+- **From Trần Đề Port (Can Tho City, formerly Soc Trang):** The shortest and most reliable sea crossing. **Superdong** and **Phú Quốc Express** operate daily high-speed vessels across 90 kilometers of open sea into Ben Dam Port. Crossing duration is **1.75 to 2.5 hours**. Standard adult one-way tickets cost **310,000 to 363,000 VND (~$11.90 to $13.95 USD)** on Superdong and **390,000 VND (Mon–Thu) to 450,000 VND (Fri–Sun/holidays)** on Phu Quoc Express (VIP cabin **590,000 VND**).
+- **From Vũng Tàu (Cầu Đá Port) & Ho Chi Minh City (Nhà Rồng – Khánh Hội Port):** Phu Quoc Express operates the `185 km` Vung Tau–Con Dao crossing (`3.5 to 4.0 hours`; standard one-way Economy **790,000 VND** Mon–Thu to **950,000 VND** Fri–Sun/holidays; VIP **1,100,000–1,200,000 VND** plus 18,000 VND Ben Dam port fee), though sailings are non-daily and the **Thăng Long super-ferry was temporarily suspended starting August 2026** following an August 1 technical fault pending overhaul. Meanwhile, Ho Chi Minh City's direct sea route permanently exited Hiep Phuoc Port and relocated from **June 2026** to downtown **Nhà Rồng – Khánh Hội Port (District 4)** on Phu Quy Express (`06:30` Mon/Wed/Sat outbound, `12:00` Tue/Thu/Sun return, `5.0 to 5.5 hours`). Always confirm live sailing status 48 hours prior.
 - **Important Ferry Advisory:** Avoid sea crossings between December and February unless you possess strong sea legs, as open-ocean swells can induce severe motion sickness.
 
 ### 3. 2026 Con Dao National Park Bay Canh Turtle Release, Diving & Ferry Logistics Matrix
@@ -108,8 +108,8 @@ Use the operational schedule and tariff ledger below to compare sea ferry tiers,
 
 | Transit Leg / National Park Activity | Distance & Route | Duration | Verified 2026 Fare / Permit (VND / USD) | Operational Schedule & Booking Rules |
 | :--- | :--- | :--- | :--- | :--- |
-| **Soc Trang (Tran De) → Ben Dam Ferry** | `90 km` sea channel | `1.75–2.5 hours` | `310,000–390,000 VND` (`$12–$15.50 USD`) | Superdong (`08:00`, `13:15`) & Phu Quoc Express (`08:30`); VIP seats `500,000 VND` |
-| **Vung Tau (Cau Da) → Ben Dam Ferry** | `185 km` open ocean | `3.75–4 hours` | `790,000–1,200,000 VND` (`$31–$48 USD`) | Phu Quoc Express catamaran (`07:30` departure); returns `13:00` |
+| **Can Tho (Tran De, formerly Soc Trang) → Ben Dam Ferry** | `90 km` sea channel | `1.75–2.5 hours` | `310,000–450,000 VND` (`$11.90–$17.30 USD`) | Superdong (`310k–363k`, `08:00`/`13:15`) & Phu Quoc Express (`390k` Mon–Thu / `450k` Fri–Sun, `08:30`; VIP `590,000 VND`) |
+| **Vung Tau (Cau Da) → Ben Dam Ferry** | `185 km` open ocean | `3.5–4.0 hours` | `790,000–950,000 VND` Eco (`$30.40–$36.50 USD`) | Seasonal/non-daily Phu Quoc Express (`07:30`/`08:00` dep., `13:00` ret.; Thang Long suspended Aug 2026 for overhaul; VIP `1,100k–1,200k` + `18k` fee) |
 | **Co Ong Airport (`VCS`) → Con Son Town** | `14 km` coastal road | `20–25 mins` | `50,000–250,000 VND` (`$2.00–$10 USD`) | Shared shuttle van `50,000 VND`/pax; private 4-seat taxi `200,000–250,000 VND` |
 | **Ben Dam Port → Con Son Town Transfer** | `12 km` southwest | `18–20 mins` | `40,000–180,000 VND` (`$1.60–$7.20 USD`) | Shared minibus `40,000 VND`/pax; metered taxi `150,000–180,000 VND` |
 | **Marine Park Entry & Snorkeling Permit** | Offshore coral zones | `4–6 hours` boat | `60,000–150,000 VND` (`$2.40–$6.00 USD`) | Collected at town pier before boarding shared speedboat (`650,000 VND`/pax) |
@@ -128,7 +128,7 @@ Established by the French in 1862 and expanded during the American War, the pena
 - **Trại Phú Tường (The French Tiger Cages):** Constructed secretly in 1940, this notorious compound contained 120 windowless subterranean confinement cells covered by iron grates, allowing guards to poke prisoners with sharpened bamboo poles and throw lime powder down onto them. The complex was only revealed to the international public in 1970 by a US congressional delegation.
 - **Trại Phú Bình (The American Cow Cages):** Built in 1971 with prefabricated concrete corrugated roofs, designed to induce psychological and physical exhaustion through extreme heat and sensory deprivation.
 
-**Practical Information:** A unified multi-site heritage ticket costs **50,000 VND (~$2.00 USD)**, granting access to Phu Hai, Phu Tuong, Phu Binh, the Governor's House, and the Con Dao Museum. Operating hours are 07:30 to 11:30 and 13:30 to 17:00 daily.
+**Practical Information:** A unified multi-site heritage ticket costs **60,000 VND (~$2.30 USD, effective Oct 1, 2026 under HCMC Resolution 29/2026/NQ-HDND)**, granting access to Phu Hai, Phu Tuong, Phu Binh, the Governor's House, and the Con Dao Museum. Operating hours are 07:30 to 11:30 and 13:30 to 17:00 daily.
 
 ### Hang Dương Cemetery & The Midnight Memorial
 Spanning 19 hectares on the edge of town, **Hang Dương Cemetery** is the final resting place for over 20,000 revolutionary fighters, writers, and political prisoners who died on the island. Only about 700 graves bear identified names; the remainder are marked with simple stone pillars topped with small red stars.

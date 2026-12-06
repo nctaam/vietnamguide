@@ -7,9 +7,9 @@ travel_cluster: "central_heritage"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1446
+word_count: 1449
 ---
-Separated by 295 km (183 miles) of coastline, salt lagoons, and Cham temple hills, the journey south from Hoi An to Quy Nhon in Binh Dinh Province presents a classic central Vietnam logistics puzzle. Hoi An has no railway station of its own. Nor does the UNESCO-protected Ancient Town have an express highway bus terminal inside its historic center. Every southbound trip therefore requires either a short road transfer to catch a train, a highway pickup along National Route QL1A, or a door-to-door private vehicle.
+Separated by 295 km (183 miles) of coastline, salt lagoons, and Cham temple hills, the journey south from Hoi An to Quy Nhon in Gia Lai Province (formerly Binh Dinh) presents a classic central Vietnam logistics puzzle. Hoi An has no railway station of its own. Nor does the UNESCO-protected Ancient Town have an express highway bus terminal inside its historic center. Every southbound trip therefore requires either a short road transfer to catch a train, a highway pickup along National Route QL1A, or a door-to-door private vehicle.
 
 Most independent travelers complete the trip in 5 to 6.5 hours door-to-door. How you connect those segments depends on your budget and appetite for transfers. You can ride a shared 9-seat limousine van or sleeper bus down the Da Nang–Quang Ngai Expressway (CT01) for 250,000 to 380,000 VND ($10.00 to $15.20 USD), catch a southbound Reunification Express train from nearby Tra Kieu or Da Nang down to Dieu Tri Railway Station, or charter a private car (3,100,000–3,800,000 VND / $124.00–$152.00 USD) to visit the My Son Sanctuary, My Lai Memorial, and Banh It Cham Towers along the way.
 

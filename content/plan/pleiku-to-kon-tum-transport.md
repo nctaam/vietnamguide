@@ -2,16 +2,16 @@
 title: "Pleiku to Kon Tum Transport (2026): Bus, Taxi & Ride"
 slug: "pleiku-to-kon-tum-transport"
 route_path: "plan/pleiku-to-kon-tum-transport"
-description: "Highway 14 public bus line (50 mins, 35,000 VND) vs airport taxis and private cars covering 50 km between highland capitals. 2026 schedules & tips."
+description: "Highway 14 public bus line (50 mins, 35,000 VND) vs airport taxis and private cars covering 50 km between Central Highland hubs. 2026 schedules & tips."
 travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1595
+word_count: 1607
 ---
 # Pleiku to Kon Tum Transport (2026): Bus, Taxi & Ride
 
-Connecting the provincial capitals of Gia Lai and Kon Tum provinces is the easiest overland transit in the Central Highlands. Only 48 km to 50 km of smooth, four-lane asphalt separates central Pleiku from the northern banks of the Dak Bla River in Kon Tum City. The entire route follows upgraded National Highway QL14, designated regionally as Asian Highway AH17, across rolling red-basalt plateaus at elevations between 520m and 780m. Because Kon Tum Province lacks a commercial civilian airport, Pleiku Airport (PXU) functions as the primary aviation gateway for both Kon Tum City and the pine-forested hill station of Mang Den at 1,200m elevation.
+Connecting the Central Highland hubs of Pleiku (western Gia Lai) and Kon Tum (western Quang Ngai, formerly Kon Tum Province) is the easiest overland transit in the Central Highlands. Only 48 km to 50 km of smooth, four-lane asphalt separates central Pleiku from the northern banks of the Dak Bla River in Kon Tum City. The entire route follows upgraded National Highway QL14, designated regionally as Asian Highway AH17, across rolling red-basalt plateaus at elevations between 520m and 780m. Because Quang Ngai Province (formerly Kon Tum) lacks a commercial civilian airport, Pleiku Airport (PXU) functions as the primary aviation gateway for both Kon Tum City and the pine-forested hill station of Mang Den at 1,200m elevation.
 
 Geography works in the flyer's favor here. Pleiku Airport (PXU) sits at Thong Nhat Ward on the northern fringe of Pleiku, 6 km north of the city center along Pham Van Dong Boulevard. When you walk out of the PXU arrivals hall, you are already positioned on the northern approach to Highway QL14, leaving just 42 km of direct driving to reach Kon Tum's Wooden Church and riverside quarter. Transit takes 45 minutes by taxi or 50 to 60 minutes by local public bus.
 

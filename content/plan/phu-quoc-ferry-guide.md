@@ -7,16 +7,16 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1915
+word_count: 1939
 ---
 # Phu Quoc Ferry Guide (2026): Fast Boats, Mainland Ports & Schedules
 
-Every overland journey to Phu Quoc Island funnels into a fundamental maritime choice: depart from **Rach Gia Port** (`Cảng Rạch Giá`) in central Kien Giang province or continue 90 km further northwest up the coast to **Ha Tien Port** (`Cảng Hà Tiên`) near the Cambodian border. Both mainland terminals dispatch high-speed passenger catamarans and roll-on/roll-off (Ro-Ro) vehicle ferries into **Bai Vong Port** (`Cảng Bãi Vòng`) on Phu Quoc's eastern shoreline, yet the two routes differ sharply in highway approach time, open-ocean exposure, ticket pricing, and cargo capacity.
+Every overland journey to Phu Quoc Island funnels into a fundamental maritime choice: depart from **Rach Gia Port** (`Cảng Rạch Giá`) in central An Giang Province (formerly Kien Giang) or continue 90 km further northwest up the coast to **Ha Tien Port** (`Cảng Hà Tiên`) near the Cambodian border. Both mainland terminals dispatch high-speed passenger catamarans and roll-on/roll-off (Ro-Ro) vehicle ferries into **Bai Vong Port** (`Cảng Bãi Vòng`) on Phu Quoc's eastern shoreline, yet the two routes differ sharply in highway approach time, open-ocean exposure, ticket pricing, and cargo capacity.
 
 Understanding the trade-off between road kilometers and nautical miles prevents missed connections and seasickness. Buses leaving Ho Chi Minh City or Can Tho reach Rach Gia 2 hours sooner than Ha Tien thanks to the CT02 Lo Te–Rach Soi Expressway, making Rach Gia the faster highway hub. Conversely, Ha Tien cuts the Gulf of Thailand sea crossing from 120 km down to 45 km, halving your time on open water from 150 minutes to just 60 to 75 minutes. For full end-to-end overland bus and flight comparisons from Saigon, read our [Ho Chi Minh City to Phu Quoc Transport](/plan/ho-chi-minh-city-to-phu-quoc-transport/) guide.
 
 > [!IMPORTANT]
-> **The Golden Rule of Phu Quoc Ferries:** Take the **Rach Gia ferry** (330,000–340,000 VND, 135–150 minutes) if you are riding an express sleeper bus from Ho Chi Minh City or Can Tho. Take the **Ha Tien ferry** (216,000–250,000 VND, 60–75 minutes) if you suffer from motion sickness, are crossing the Xa Xia border from Kampot/Kep in Cambodia, or are bringing a motorbike or car on the Thanh Thoi Ro-Ro barge.
+> **The Golden Rule of Phu Quoc Ferries:** Take the **Rach Gia ferry** (315,000–354,000 VND, 135–150 minutes) if you are riding an express sleeper bus from Ho Chi Minh City or Can Tho. Take the **Ha Tien ferry** (216,000–250,000 VND, 60–75 minutes) if you suffer from motion sickness, are crossing the Xa Xia border from Kampot/Kep in Cambodia, or are bringing a motorbike or car on the Thanh Thoi Ro-Ro barge.
 
 ---
 
@@ -30,9 +30,9 @@ Use this operational matrix to pick the right mainland departure terminal based 
 | **Sea Crossing Distance** | 120 km (65 nautical miles) | 45 km (24–28 nautical miles) |
 | **Fast Ferry Crossing Time** | 135–150 mins (2 hrs 15 mins to 2 hrs 30 mins) | 60–75 mins (1 hr to 1 hr 15 mins) |
 | **Ro-Ro Car Ferry Time** | 180–210 mins (3 hrs to 3 hrs 30 mins) | 150–165 mins (2 hrs 30 mins to 2 hrs 45 mins) |
-| **Adult Economy Fare (2026)** | 330,000–340,000 VND ($13.20–$13.60 USD) | 216,000–250,000 VND ($8.60–$10.00 USD) |
-| **VIP Cabin Fare (2026)** | 540,000 VND ($21.60 USD on Phu Quoc Express) | 350,000 VND ($14.00 USD on Phu Quoc Express) |
-| **Child (6–11) / Senior (60+)** | 240,000 VND child / 270,000–280,000 VND senior | 148,000–160,000 VND child / 182,000–195,000 VND senior |
+| **Adult Economy Fare (2026)** | 315,000–354,000 VND ($12.10–$13.60 USD) | 216,000–250,000 VND ($8.30–$9.60 USD) |
+| **VIP Cabin Fare (2026)** | 500,000–540,000 VND ($19.25–$20.75 USD on Phu Quoc Express) | 350,000 VND ($13.45 USD on Phu Quoc Express) |
+| **Child (6–11) / Senior (60+)** | 225,000–240,000 VND child / 265,000–280,000 VND VN senior | 148,000–160,000 VND child / 182,000–195,000 VND VN senior |
 | **Bus Time from HCMC (Mien Tay)** | 5.5–6 hours (270 km via CT01 & CT02) | 7.5–8 hours (350 km via QL80) |
 | **Bus Time from Can Tho** | 2.5–3 hours (115 km via CT02) | 4.5 hours (195 km via Rach Gia & QL80) |
 | **Primary Traveler Fit** | Express bus riders from HCMC/Can Tho; island-hoppers to Hon Son & Nam Du | Seasick-prone passengers; Cambodia border crossers; motorbike & car drivers |
@@ -41,13 +41,13 @@ Use this operational matrix to pick the right mainland departure terminal based 
 
 ## When to Choose Rach Gia Port (`Cảng Rạch Giá`)
 
-Rach Gia is the provincial capital and high-volume maritime hub of Kien Giang. Located at the mouth of the Cai Lon River at **Nguyen Cong Tru Street**, the port handles 8 to 10 daily high-speed departures to Phu Quoc alongside inter-island catamarans bound for Hon Tre, Lai Son (`Hòn Sơn`), and Nam Du Archipelago.
+Rach Gia is the administrative center and high-volume maritime hub of expanded An Giang Province (formerly Kien Giang). Located at the mouth of the Cai Lon River at **Nguyen Cong Tru Street**, the port handles 8 to 10 daily high-speed departures to Phu Quoc alongside inter-island catamarans bound for Hon Tre, Lai Son (`Hòn Sơn`), and Nam Du Archipelago.
 
 1. **Direct Expressway Feeder from HCMC & Can Tho:** Sleeper coaches operated by **Futa Bus Lines (`Phương Trang`)** and **Kumho Samco** run down the CT01 Trung Luong–My Thuan Expressway and connect straight onto the CT02 Lo Te–Rach Soi highway, arriving at Rach Gia Bus Station (`Bến xe Rạch Sỏi`, 8 km south of the pier) in 5.5 hours from Saigon or 2.5 hours from Can Tho (see [Can Tho to Phu Quoc Transport](/plan/can-tho-to-phu-quoc-transport/)). Both bus lines provide complimentary 16-seat shuttle vans (`xe trung chuyển`) directly to Nguyen Cong Tru Wharf.
 2. **Connecting from Rach Gia Airport (`VKG`):** Travelers flying domestic regional turboprops into Rach Gia Airport (10 km southeast of the pier, 150,000 VND taxi, 20 minutes) can step straight onto a mid-morning catamaran.
 3. **2026 Rach Gia to Phu Quoc Timetable:**
-   - **Phu Quoc Express:** Departs Rach Gia at 07:00, 08:45, 10:30, 12:45, and 13:45 (135 minutes crossing; 340,000 VND Eco, 540,000 VND VIP). Return boats leave Bai Vong Port at 07:15, 09:00, 11:15, 13:30, and 14:30.
-   - **Superdong Fast Ferry (`Superdong III, IV, V, XI, XII`):** Departs Rach Gia at 07:00, 08:10, 10:30, and 13:10 (150 minutes crossing; 330,000 VND adult, 240,000 VND child). Return sailings leave Phu Quoc at 07:30, 10:10, 13:00, and 13:45.
+   - **Phu Quoc Express:** Departs Rach Gia at 07:00, 08:45, 10:30, 12:45, and 13:45 (135 minutes crossing; 315,000–340,000 VND Eco, 500,000–540,000 VND VIP). Return boats leave Bai Vong Port at 07:15, 09:00, 11:15, 13:30, and 14:30.
+   - **Superdong Fast Ferry (`Superdong III, IV, V, XI, XII`):** Departs Rach Gia at 07:00, 08:10, 10:30, and 13:10 (150 minutes crossing; 324,000–354,000 VND adult, 225,000–240,000 VND child). Return sailings leave Phu Quoc at 07:30, 10:10, 13:00, and 13:45.
    - **Lightning 68 (`Tàu Cao Tốc Hòa Bình` / `Lightning 68-68`):** Offers supplementary peak-season departures at 07:40 and 13:00 (330,000 VND Eco).
 
 If your sleeper bus arrives in Rach Gia after the final 13:45 ferry departs, book an overnight room near the Vinh Thanh Van harbor district using our [Where to Stay in Rach Gia](/destinations/where-to-stay-in-rach-gia/) guide and board the 07:00 boat the next morning.
@@ -79,7 +79,7 @@ If you are prone to seasickness, request a seat in the **lower deck, mid-ship to
 
 ## Southwest Monsoon (`May–October`) Weather Suspension Protocols
 
-Maritime safety across Kien Giang is governed by the Port Authority (`Cảng vụ Hàng hải Kiên Giang`). Every morning at 05:30, port inspectors evaluate live marine wind bulletins from the Southern Regional Hydrometeorological Center:
+Maritime safety across An Giang's Gulf coast (formerly Kien Giang) is governed by the Port Authority (`Cảng vụ Hàng hải Kiên Giang`). Every morning at 05:30, port inspectors evaluate live marine wind bulletins from the Southern Regional Hydrometeorological Center:
 - **Dry Season (November to April):** Prevailing northeast winds blow 10 to 20 km/h (**Beaufort Force 2 to 4**). Sea state remains flat (0.5 to 1.0-meter waves), and schedule reliability exceeds 98%.
 - **Southwest Monsoon (May to October):** Afternoon squalls are routine, and tropical depressions in July, August, and September can push sustained westerly winds to **Beaufort Force 6 or Force 7** (39 to 61 km/h, wave heights 2.0 to 3.0 meters).
 - **Force 6 Cut-Off Rule:** By Vietnamese maritime law, passenger speedboats are prohibited from leaving port whenever winds reach **Beaufort Force 6** or higher. If sailings are suspended for 24 to 48 hours, Superdong and Phu Quoc Express provide a 100% cash/card refund or free rebooking onto the next cleared departure. Never schedule an international flight out of Ho Chi Minh City (`SGN`) on the exact same day as a monsoon-season ferry return from Phu Quoc.
@@ -104,7 +104,7 @@ Rach Gia wins on total door-to-door time from Saigon, whereas Ha Tien wins on bo
 
 ### Does the 30-day Phu Quoc visa exemption work if I arrive by ferry from the mainland?
 
-No. Vietnam's 30-day Phu Quoc visa-free policy covers foreign travelers flying directly into Phu Quoc International Airport (`PQC`) from abroad or disembarking from an international cruise ship. Walking onto Rach Gia Pier (`Nguyen Cong Tru Street`) or Ha Tien Pier (`Kim Du Street`) means you have already crossed mainland Vietnamese immigration. Hold an approved 90-day Vietnam e-Visa ($25 USD single-entry via `evisa.gov.vn`) or qualify for a 45-day bilateral passport waiver before crossing overland from Cambodia or landing in Ho Chi Minh City; check port rules in our [Vietnam e-Visa Guide](/plan/vietnam-evisa/).
+No. Vietnam's 30-day Phu Quoc visa-free policy covers foreign travelers flying directly into Phu Quoc International Airport (`PQC`) from abroad or disembarking from an international cruise ship. Walking onto Rach Gia Pier (`Nguyen Cong Tru Street`) or Ha Tien Pier (`Kim Du Street`) means you have already crossed mainland Vietnamese immigration. Hold an approved 90-day Vietnam e-Visa ($25 USD single-entry via `evisa.gov.vn`) or qualify for a 45-day unilateral or eligible bilateral passport waiver before crossing overland from Cambodia or landing in Ho Chi Minh City; check port rules in our [Vietnam e-Visa Guide](/plan/vietnam-evisa/).
 
 ### What luggage limits and motorbike freight fees apply on Phu Quoc ferries?
 

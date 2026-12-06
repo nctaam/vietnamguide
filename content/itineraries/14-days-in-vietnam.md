@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 13
-word_count: 2566
+word_count: 2573
 ---
 # 14 Days in Vietnam: The Definitive Two-Week Route Guide
 
@@ -76,7 +76,7 @@ Traversing Vietnam efficiently over two weeks requires matching each regional se
 
 Land at Noi Bai International Airport (HAN). Pass through immigration and customs, then take an authorized airport car (300,000–350,000 VND) across the Nhat Tan Bridge into Hanoi's Hoan Kiem district.
 
-Settle into your hotel. In the late afternoon, take an orientation walk around Hoan Kiem Lake. Visit Ngoc Son Temple (30,000 VND) on its jade island. 
+Settle into your hotel. In the late afternoon, take an orientation walk around Hoan Kiem Lake. Visit Ngoc Son Temple (50,000 VND) on its jade island.
 
 By 18:00, explore the maze of the Old Quarter's 36 Guild Streets. Dine on *pho bo tai lan* (seared flank beef noodle soup, 60,000 VND) at Pho Gia Truyen on Bat Dan Street. Conclude your evening sipping a hot egg coffee (*ca phe trung*, 35,000 VND) at Cafe Giang on Nguyen Huu Huan.
 
@@ -94,14 +94,14 @@ Devote your first full day to the intellectual and political heart of Vietnam:
 
 Check out of Hanoi at 07:30 AM in a 9-seat limousine van (150,000–220,000 VND per person). Travel 95 kilometers south down the CT01 Expressway into Ninh Binh's karst country.
 
-- **09:30 – Trang An Scenic Landscape Complex**: Board a traditional 4-person wooden boat rowed by local boatwomen. Choose **Route 2** (250,000 VND per person), traversing four submerged caves and the historic King Le palace site.
+- **09:30 – Trang An Scenic Landscape Complex**: Board a traditional 4-person wooden boat rowed by local boatwomen. Choose **Route 2** (300,000 VND per person), traversing four submerged caves and the historic King Le palace site.
 - **13:00 – Regional Lunch**: Dine on roasted mountain goat meat with lemongrass and crispy scorched rice cakes (*com chay*, 150,000 VND).
-- **15:30 – Hang Mua Dragon Summit**: Climb 486 carved limestone stairs to the top ridge of Ngoa Long Mountain (100,000 VND entrance). Enjoy sunset panoramas over the winding Ngo Dong River and jagged limestone cliffs.
+- **15:30 – Hang Mua Dragon Summit**: Climb 486 carved limestone stairs to the top ridge of Ngoa Long Mountain (150,000 VND entrance). Enjoy sunset panoramas over the winding Ngo Dong River and jagged limestone cliffs.
 - **Evening Overnight**: Stay overnight in a tranquil riverside bungalow in Tam Coc or Trang An (600,000–1,200,000 VND/night), cycling through quiet evening rural lanes.
 
 ### Day 4: Boarding a Marine Karst Cruise in Lan Ha Bay
 
-Take an early 07:30 AM direct transfer van from Ninh Binh eastward to Got Pier in Hai Phong (2.5 hours, 250,000–300,000 VND).
+Take an early 07:30 AM direct transfer van from Ninh Binh eastward to Tuan Chau Marina or Dong Bai Ferry Terminal in Hai Phong (2.5 hours, 250,000–300,000 VND).
 
 - **12:00 – Embarkation**: Step aboard your luxury overnight cruise ship (3,500,000–7,500,000 VND per cabin for 2 days/1 night all-inclusive). We recommend Lan Ha Bay cruises for their pristine water quality and low boat density compared to Ha Long’s congested core.
 - **14:30 – Sea Kayaking & Hidden Lagoons**: Paddle through the Dark and Bright Cave tidal arches into a quiet lagoon surrounded by sheer vertical jungle walls.
@@ -141,7 +141,7 @@ Dedicate your morning to the elaborate royal mausoleums south of the city:
 
 Travel south from Hue to Hoi An along one of Asia's most spectacular coastal routes:
 
-- **09:00 – Coastal Rail Journey**: Board the daily **"Central Heritage Connection"** tourist train (HD1/HD3) from Hue to Da Nang (180,000–231,000 VND). The train snakes along the cliffs of the Hai Van Pass, providing dramatic vistas of turquoise waters and Lang Co Bay.
+- **09:00 – Coastal Rail Journey**: Board the daily **"Central Heritage Connection"** tourist train (HD1/HD3) from Hue to Da Nang (207,000–234,000 VND). The train snakes along the cliffs of the Hai Van Pass, providing dramatic vistas of turquoise waters and Lang Co Bay.
 - **12:30 – Arrival in Da Nang & Lunch**: Grab lunch in Da Nang, sampling *mi Quang* noodles with turmeric-stained broth and fresh herbs (40,000 VND).
 - **14:00 – Marble Mountains (*Ngu Hanh Son*)**: Stop at Thuy Son mountain to explore natural cave shrines and Buddhist grottoes carved into marble hills (40,000 VND entrance).
 - **16:00 – Check-in in Hoi An**: Settle into a boutique heritage resort in Cam Chau or along the Thu Bon River. Walk through lantern-lit lanes in the evening, enjoying the car-free pedestrian atmosphere.
@@ -179,7 +179,7 @@ Transfer to Da Nang Airport (45 minutes, 300,000 VND) for your flight to Ho Chi 
 
 Explore wartime underground networks and Vietnam’s largest Chinatown:
 
-- **07:30 – Ben Duoc Tunnels (Cu Chi)**: Take a small-group morning tour to the Ben Duoc tunnel complex (70 km northwest, 125,000 VND entrance). Unlike the heavily modified Ben Dinh tunnels, Ben Duoc preserves authentic underground networks across three subterranean levels.
+- **07:30 – Ben Duoc Tunnels (Cu Chi)**: Take a small-group morning tour to the Ben Duoc tunnel complex (70 km northwest, 135,000 VND foreign admission). Unlike the heavily modified Ben Dinh tunnels, Ben Duoc preserves authentic underground networks across three subterranean levels.
 - **13:00 – Return to Saigon & Lunch**: Enjoy *banh xeo* (crispy southern yellow pancakes filled with shrimp, pork, and bean sprouts, 80,000 VND) at Banh Xeo 46A on Dinh Cong Trang.
 - **15:00 – Cholon Heritage Walk (District 5)**: Visit Ba Thien Hau Pagoda (1760), dedicated to the sea goddess Mazu. Admire intricate porcelain friezes and aromatic coils of hanging incense. Browse the massive covered corridors of Binh Tay Market.
 - **18:30 – Saigon River Sunset**: Board the public Saigon Waterbus from Bach Dang Wharf to Binh An (15,000 VND) for skyline views at twilight.

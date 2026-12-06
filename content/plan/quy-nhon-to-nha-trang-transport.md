@@ -7,11 +7,11 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1919
+word_count: 1931
 ---
 # Quy Nhon to Nha Trang Transport (2026): Train vs Bus
 
-Moving south along the South-Central Coast from Quy Nhon in Binh Dinh Province to Nha Trang in Khanh Hoa Province covers 215 km by highway or 219 km by rail. Both corridors trace some of the sharpest granite headlands and turquoise bays in central Vietnam, crossing Phu Yen Province before entering northern Khanh Hoa around Van Phong Bay.
+Moving south along the South-Central Coast from Quy Nhon in Gia Lai Province (formerly Binh Dinh) to Nha Trang in Khanh Hoa Province covers 215 km by highway or 219 km by rail. Both corridors trace some of the sharpest granite headlands and turquoise bays in central Vietnam, crossing Dak Lak Province (formerly Phu Yen) before entering northern Khanh Hoa around Van Phong Bay.
 
 Most independent travelers complete the transit in 4 to 4.5 hours. Your core decision comes down to two competing logistics models: taking a 20-minute taxi inland to **Dieu Tri Railway Station** for a southbound Reunification Express train that hugs the open ocean cliffs around Vung Ro Bay, or boarding a direct 9-seat VIP limousine van from downtown Quy Nhon (`71 Tay Son`) that cuts through the 4.1 km **Deo Ca Road Tunnel**. Families and small groups with extra time often skip public transit altogether and charter a private coastal car, turning the transfer into an 8-hour sightseeing run via Ganh Da Dia and Mui Dien Lighthouse.
 
@@ -92,7 +92,7 @@ For groups of 3 to 5 passengers or travelers who want to see Phu Yen's volcanic 
 
 ## Step-by-Step Booking & Station Transfer Checklist
 
-1. **Book Morning Daylight Slots 3 to 5 Days Ahead:** If you want left-side window seats on **Train SE5 (09:18)** or middle-row captain chairs on a morning **Sao Limousine** van, reserve online via `dsvn.vn` or `vexere.com` at least 72 hours in advance. Weekend runs fill quickly with domestic beach travelers from Binh Dinh and Khanh Hoa.
+1. **Book Morning Daylight Slots 3 to 5 Days Ahead:** If you want left-side window seats on **Train SE5 (09:18)** or middle-row captain chairs on a morning **Sao Limousine** van, reserve online via `dsvn.vn` or `vexere.com` at least 72 hours in advance. Weekend runs fill quickly with domestic beach travelers from Gia Lai (formerly Binh Dinh) and Khanh Hoa.
 2. **Coordinate Bai Xep Pickups carefully:** If you are staying 13 km south of Quy Nhon in **Bai Xep Fishing Village**, do not backtrack 24 km north to Dieu Tri Railway Station unless you are taking *The Vietage*. Instead, arrange for a southbound limousine van (`220,000 to 280,000 VND`) to flag you down directly at the **Bai Xep welcome arch on Highway QL1D** 20 minutes after its `71 Tay Son` departure.
 3. **Verify Nha Trang Arrival Points:** Train passengers arrive right downtown at `17 Thai Nguyen`, whereas standard highway coaches terminate 7 km inland at the Southern Bus Station on `23/10 Street` (`90,000 to 120,000 VND` / `$3.60 to $4.80 USD` Grab ride to Tran Phu Beach if you do not use Futa's complimentary transfer shuttle).
 
@@ -114,4 +114,4 @@ Neither Reunification Express trains nor standard Quy Nhon buses enter Cam Ranh 
 
 ### Do coastal trains or Highway QL1A buses get disrupted during October–December storms?
 
-Late-autumn tropical storms between October 15 and December 15 occasionally flood low-lying track sections in Phu Yen Province or drop loose boulders along the Deo Ca coastal cliffs, delaying southbound trains by 45 to 120 minutes. Highway coaches weather heavy rain better because every bus bypasses exposed mountain hairpins via the concrete 4.1 km Deo Ca Road Tunnel. When riding southbound during November monsoon periods, avoid tight same-day transfers to island boats or evening flights out of Cam Ranh. Plan overnight beach bases in [Where to Stay in Nha Trang](/destinations/where-to-stay-in-nha-trang/) and review reverse timetables in [Nha Trang to Quy Nhon Transport](/plan/nha-trang-to-quy-nhon-transport/) if storm dates shift your itinerary.
+Late-autumn tropical storms between October 15 and December 15 occasionally flood low-lying track sections in Dak Lak Province (formerly Phu Yen) or drop loose boulders along the Deo Ca coastal cliffs, delaying southbound trains by 45 to 120 minutes. Highway coaches weather heavy rain better because every bus bypasses exposed mountain hairpins via the concrete 4.1 km Deo Ca Road Tunnel. When riding southbound during November monsoon periods, avoid tight same-day transfers to island boats or evening flights out of Cam Ranh. Plan overnight beach bases in [Where to Stay in Nha Trang](/destinations/where-to-stay-in-nha-trang/) and review reverse timetables in [Nha Trang to Quy Nhon Transport](/plan/nha-trang-to-quy-nhon-transport/) if storm dates shift your itinerary.

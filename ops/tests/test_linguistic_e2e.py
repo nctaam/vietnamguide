@@ -266,8 +266,8 @@ class TestTier2BoundaryAndCornerCases(unittest.TestCase):
         cost_calc_js_path = THEME_DIR / 'assets' / 'js' / 'toolkit-cost-calculator.js'
         self.assertTrue(toolkit_core_js_path.is_file())
         self.assertTrue(cost_calc_js_path.is_file())
-        self.assertIn("USD_TO_VND: 25500", toolkit_core_js_path.read_text(encoding='utf-8'), "Shared toolkit-core.js FX rate must be calibrated to 25,500 VND")
-        self.assertIn("USD_TO_VND: 25500", cost_calc_js_path.read_text(encoding='utf-8'), "Cost calculator fallback FX rate must be calibrated to 25,500 VND")
+        self.assertIn("USD_TO_VND: 26000", toolkit_core_js_path.read_text(encoding='utf-8'), "Shared toolkit-core.js FX rate must be calibrated to 26,000 VND")
+        self.assertIn("USD_TO_VND: 26000", cost_calc_js_path.read_text(encoding='utf-8'), "Cost calculator fallback FX rate must be calibrated to 26,000 VND")
 
 
 # ==============================================================================
@@ -340,28 +340,30 @@ class TestTier3CrossFeatureTerminologyAndUrlConsistency(unittest.TestCase):
             )
 
     def test_tier3_official_evisa_portal_url_consistency(self):
-        """Verify official E-Visa URL is evisa.xuatnhapcanh.gov.vn and no commercial agencies linked."""
-        # 1. Check Visa Checker toolkit
+        """Verify primary official E-Visa URL is evisa.gov.vn (with thithucdientu.gov.vn) and no commercial agencies linked."""
+        # 1. Check Visa Checker toolkit points primary portal_url to https://evisa.gov.vn/
         visa_checker_path = THEME_DIR / 'inc' / 'guide-visa-checker.php'
         self.assertTrue(visa_checker_path.is_file())
         visa_content = visa_checker_path.read_text(encoding='utf-8')
         self.assertIn(
-            'https://evisa.xuatnhapcanh.gov.vn/',
+            "'portal_url' => 'https://evisa.gov.vn/'",
             visa_content,
-            "Visa Checker component must point to official portal https://evisa.xuatnhapcanh.gov.vn/"
+            "Visa Checker component must point primary portal_url to official portal https://evisa.gov.vn/"
         )
 
-        # 2. Check AIO integration
+        # 2. Check AIO integration lists official .gov.vn portals
         aio_path = THEME_DIR / 'inc' / 'guide-aio.php'
         if aio_path.is_file():
             aio_content = aio_path.read_text(encoding='utf-8')
-            self.assertIn('evisa.xuatnhapcanh.gov.vn', aio_content)
+            self.assertIn('https://evisa.gov.vn/', aio_content)
+            self.assertIn('https://thithucdientu.gov.vn/', aio_content)
 
-        # 3. Check Linter regulatory hotline pattern recognizes xuatnhapcanh
-        self.assertTrue(
-            bool(linter.OPERATOR_HOTLINE_REGEX.search("evisa.xuatnhapcanh.gov.vn")),
-            "Linter hotline regex must recognize official immigration domain evisa.xuatnhapcanh.gov.vn"
-        )
+        # 3. Check Linter regulatory hotline pattern recognizes official immigration domains
+        for gov_domain in ("evisa.gov.vn", "thithucdientu.gov.vn", "evisa.xuatnhapcanh.gov.vn"):
+            self.assertTrue(
+                bool(linter.OPERATOR_HOTLINE_REGEX.search(gov_domain)),
+                f"Linter hotline regex must recognize official immigration domain {gov_domain}"
+            )
 
         # 4. Check Gutenberg source block links to official government portal (.gov.vn)
         source_block_path = THEME_DIR / 'patterns' / 'source-block.php'

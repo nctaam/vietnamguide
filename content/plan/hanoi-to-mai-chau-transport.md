@@ -7,11 +7,11 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1625
+word_count: 1628
 ---
 # Hanoi to Mai Chau Transport (2026): Limousine Shuttles, Local Buses, and Thung Khe Pass Routing
 
-Covering the 140 km southwest corridor from central Hanoi to the Mai Chau valley in Hoa Binh Province takes between 3 hours and 4 hours by road. No rail line serves Hoa Binh. No commercial airport operates in the province. Every traveler leaving Hanoi must choose between four road formats: 9-seat to 11-seat VIP DCar limousine vans, 29-seat tourist shuttle buses, local interprovincial coaches from western bus terminals, or self-guided motorbike and private car transit along National Highway 6 (QL6).
+Covering the 140 km southwest corridor from central Hanoi to the Mai Chau valley in Phu Tho Province (formerly Hoa Binh) takes between 3 hours and 4 hours by road. No rail line serves Hoa Binh. No commercial airport operates in the province. Every traveler leaving Hanoi must choose between four road formats: 9-seat to 11-seat VIP DCar limousine vans, 29-seat tourist shuttle buses, local interprovincial coaches from western bus terminals, or self-guided motorbike and private car transit along National Highway 6 (QL6).
 
 Two road upgrades define the 2026 journey. First, the 30 km CT08 Thang Long Boulevard and the connecting 26 km Hoa Lac - Hoa Binh Expressway bypass the urban congestion of Ha Dong and Xuan Mai, trimming 45 minutes off the outbound leg from Hanoi. Second, resurfaced asphalt along QL6 through Cao Phong and Tan Lac districts allows steady 60 km/h cruising before the road climbs to the 1,000 m crest of Thung Khe Pass (Deo Da Trang). Once across the pass, vehicles descend 12 km of hairpin switchbacks to the Tong Dau T-junction (Nga Ba Tong Dau) before dropping another 5 km into Ban Lac and Pom Coong villages.
 
@@ -73,7 +73,7 @@ Skip the station buses unless you are on a strict budget or departing outside li
 Coaches depart from **My Dinh Bus Station** (20 Pham Hung, 9 km west of Hoan Kiem Lake) and **Yen Nghia Bus Station** (QL6 in Ha Dong, 15 km southwest). Operators **Ha Loan**, **Hoang Thao**, and **Tuan Dung** run 29-seat Hyundai County buses from 06:15 to 16:30 for 110,000 VND to 150,000 VND ($4.40 to $6.00). Son La sleeper buses also pass every 30 minutes for 150,000 VND to 180,000 VND ($6.00 to $7.20).
 
 Count the door-to-door math first:
-- **Hanoi Transfer**: A Grab car to My Dinh costs 120,000 VND ($4.80) and takes 35 minutes. Cat Linh - Ha Dong Metro Line 2A to Yen Nghia costs 15,000 VND ($0.60) in 23 minutes, plus a 40,000 VND ($1.60) Grab bike to Cat Linh.
+- **Hanoi Transfer**: A Grab car to My Dinh costs 120,000 VND ($4.60) and takes 35 minutes. Cat Linh - Ha Dong Metro Line 2A to Yen Nghia costs 19,000 VND ($0.75) in 23 minutes, plus a 40,000 VND ($1.55) Grab bike to Cat Linh.
 - **Tong Dau Drop-Off Trap**: Most station buses drop you on the QL6 shoulder at **Tong Dau T-Junction**, 5 km north of Ban Lac.
 - **Last-Mile Taxi**: Taxis at Tong Dau charge 80,000 VND to 120,000 VND ($3.20 to $4.80) for the 10-minute ride to Ban Lac, or 250,000 VND ($10.00) to Tan Mai resorts.
 

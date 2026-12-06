@@ -25,30 +25,6 @@ $data = vg_homepage_data();
         </picture>
         <div class="vg-hero__shade" aria-hidden="true"></div>
         <div class="vg-shell vg-hero__content" data-vg-reveal>
-            <div class="vg-hero__telemetry" aria-label="<?php esc_attr_e('Vietnam Field Intelligence', 'vietnamguide-premium'); ?>">
-                <div class="vg-hero__telemetry-item">
-                    <span class="vg-hero__telemetry-pulse" aria-hidden="true"></span>
-                    <span class="vg-hero__telemetry-label"><?php esc_html_e('FIELD BRIEFING:', 'vietnamguide-premium'); ?></span>
-                    <span class="vg-hero__telemetry-val"><?php esc_html_e('HANOI 12:00 ICT', 'vietnamguide-premium'); ?></span>
-                </div>
-                <span class="vg-hero__telemetry-sep" aria-hidden="true">•</span>
-                <div class="vg-hero__telemetry-item">
-                    <span class="vg-hero__telemetry-label"><?php esc_html_e('CLIMATE:', 'vietnamguide-premium'); ?></span>
-                    <span class="vg-hero__telemetry-val vg-hero__telemetry-val--gold"><?php esc_html_e('Central coast transition', 'vietnamguide-premium'); ?></span>
-                </div>
-                <span class="vg-hero__telemetry-sep" aria-hidden="true">•</span>
-                <div class="vg-hero__telemetry-item">
-                    <span class="vg-hero__telemetry-label"><?php esc_html_e('CURRENCY:', 'vietnamguide-premium'); ?></span>
-                    <span class="vg-hero__telemetry-val"><?php esc_html_e('1 USD ≈ 25,500 VND', 'vietnamguide-premium'); ?></span>
-                </div>
-                <span class="vg-hero__telemetry-sep" aria-hidden="true">•</span>
-                <div class="vg-hero__telemetry-item">
-                    <span class="vg-hero__telemetry-label"><?php esc_html_e('IMMIGRATION:', 'vietnamguide-premium'); ?></span>
-                    <span class="vg-hero__telemetry-val vg-hero__telemetry-val--gold"><?php esc_html_e('90-Day E-Visa active', 'vietnamguide-premium'); ?></span>
-                </div>
-            </div>
-
-            <p class="vg-hero__brand">VietnamGuide.net</p>
             <h1>Vietnam for travelers who choose well.</h1>
             <p class="vg-hero__copy">Paced itineraries, street-verified logistics, and decisive regional choices for independent travelers.</p>
 
@@ -61,9 +37,9 @@ $data = vg_homepage_data();
                         type="search"
                         name="s"
                         class="vg-hero__search-field"
-                        placeholder="<?php esc_attr_e('Search destinations, routes, or corridors (e.g. Ha Long Bay, Hoi An, 10 Days)...', 'vietnamguide-premium'); ?>"
+                        placeholder="<?php esc_attr_e('Search Hanoi, Hoi An, visa, routes...', 'vietnamguide-premium'); ?>"
                         value="<?php echo esc_attr(get_search_query(false)); ?>"
-                        aria-label="<?php esc_attr_e('Search field dossiers and guides', 'vietnamguide-premium'); ?>"
+                        aria-label="<?php esc_attr_e('Search travel guides and routes', 'vietnamguide-premium'); ?>"
                         autocomplete="off"
                     />
                     <button type="submit" class="vg-hero__search-button" data-vg-event="hero_search_submit">
@@ -91,7 +67,7 @@ $data = vg_homepage_data();
     <section class="vg-section vg-toolkits-showcase" id="decision-engines" aria-labelledby="vg-decision-engines-title">
         <div class="vg-shell">
             <div class="vg-section-heading" data-vg-reveal>
-                <p class="vg-kicker"><?php esc_html_e('Practical Intelligence', 'vietnamguide-premium'); ?></p>
+                <p class="vg-kicker"><?php esc_html_e('Before You Go', 'vietnamguide-premium'); ?></p>
                 <h2 id="vg-decision-engines-title"><?php esc_html_e('Interactive Planning Tools', 'vietnamguide-premium'); ?></h2>
                 <p class="vg-toolkits-showcase__lead"><?php esc_html_e('Ground-tested calculators, visa verification, and seasonal matrices calibrated to official decrees and verified street tariffs.', 'vietnamguide-premium'); ?></p>
             </div>
@@ -103,7 +79,7 @@ $data = vg_homepage_data();
                         <span class="vg-toolkit-card__tag vg-toolkit-card__tag--gold">Official 90-Day</span>
                     </div>
                     <h3 class="vg-toolkit-card__heading"><?php esc_html_e('Visa Eligibility Checker', 'vietnamguide-premium'); ?></h3>
-                    <p class="vg-toolkit-card__text"><?php esc_html_e('Verify bilateral visa exemptions (up to 45 days), e-visa protocols, and official tariffs ($25–$50 USD) without commercial broker markups.', 'vietnamguide-premium'); ?></p>
+                    <p class="vg-toolkit-card__text"><?php esc_html_e('Verify unilateral (45-day) and bilateral (14–90 day) visa exemptions, e-visa protocols across 83 border gates, and official tariffs ($25–$50 USD) without commercial broker markups.', 'vietnamguide-premium'); ?></p>
                     <div class="vg-toolkit-card__stats">
                         <div class="vg-toolkit-card__stat">
                             <span class="vg-toolkit-card__stat-label"><?php esc_html_e('Official Fee', 'vietnamguide-premium'); ?></span>
@@ -126,18 +102,18 @@ $data = vg_homepage_data();
                 <article class="vg-toolkit-card" data-vg-reveal>
                     <div class="vg-toolkit-card__top">
                         <span class="vg-toolkit-card__index"><?php esc_html_e('BUDGET CALCULATOR', 'vietnamguide-premium'); ?></span>
-                        <span class="vg-toolkit-card__tag vg-toolkit-card__tag--emerald">Street-Verified</span>
+                        <span class="vg-toolkit-card__tag vg-toolkit-card__tag--emerald">2026 Tariffs</span>
                     </div>
                     <h3 class="vg-toolkit-card__heading"><?php esc_html_e('Daily Travel Cost Calculator', 'vietnamguide-premium'); ?></h3>
-                    <p class="vg-toolkit-card__text"><?php esc_html_e('Model accurate daily budgets across Backpack, Smart Comfort, and Boutique Heritage tiers based on actual street-tested tariffs and transit metrics.', 'vietnamguide-premium'); ?></p>
+                    <p class="vg-toolkit-card__text"><?php esc_html_e('Model accurate daily budgets across Backpack, Smart Comfort, and Boutique Heritage tiers using field-checked prices and transit metrics.', 'vietnamguide-premium'); ?></p>
                     <div class="vg-toolkit-card__stats">
                         <div class="vg-toolkit-card__stat">
                             <span class="vg-toolkit-card__stat-label"><?php esc_html_e('Comfort Benchmark', 'vietnamguide-premium'); ?></span>
                             <span class="vg-toolkit-card__stat-value">~$65 – $95 / day</span>
                         </div>
                         <div class="vg-toolkit-card__stat">
-                            <span class="vg-toolkit-card__stat-label"><?php esc_html_e('Data Benchmark', 'vietnamguide-premium'); ?></span>
-                            <span class="vg-toolkit-card__stat-value"><?php esc_html_e('Street-Verified Rates', 'vietnamguide-premium'); ?></span>
+                            <span class="vg-toolkit-card__stat-label"><?php esc_html_e('FX Benchmark', 'vietnamguide-premium'); ?></span>
+                            <span class="vg-toolkit-card__stat-value"><?php esc_html_e('5 Currencies (VND–USD)', 'vietnamguide-premium'); ?></span>
                         </div>
                     </div>
                     <div class="vg-toolkit-card__cta-wrap">
@@ -180,12 +156,12 @@ $data = vg_homepage_data();
     <section class="vg-section vg-field-desk-showcase" id="field-desk" aria-labelledby="vg-field-desk-heading">
         <div class="vg-shell">
             <div class="vg-section-heading" data-vg-reveal>
-                <p class="vg-kicker"><?php esc_html_e('Spatial & Visual Intelligence', 'vietnamguide-premium'); ?></p>
-                <h3 id="vg-field-desk-heading" class="heading"><?php esc_html_e('Vietnam Field Desk: Corridors & Visual Dispatches', 'vietnamguide-premium'); ?></h3>
-                <p class="vg-toolkits-showcase__lead"><?php esc_html_e('Explore distance telemetry, transit modalities, and field-verified optical documentation across Vietnam\'s primary travel corridors.', 'vietnamguide-premium'); ?></p>
+                <p class="vg-kicker"><?php esc_html_e('Regional Reference', 'vietnamguide-premium'); ?></p>
+                <h3 id="vg-field-desk-heading" class="heading"><?php esc_html_e('Vietnam Field Desk: Corridors & Photography', 'vietnamguide-premium'); ?></h3>
+                <p class="vg-toolkits-showcase__lead"><?php esc_html_e('Compare corridor distances, transit options, and verified field photography across Vietnam\'s main travel routes.', 'vietnamguide-premium'); ?></p>
 
                 <!-- Field Desk View Switcher -->
-                <div class="vg-field-desk-switcher" role="tablist" aria-label="<?php echo esc_attr('Field desk perspective switcher'); ?>">
+                <div class="vg-field-desk-switcher" role="tablist" aria-label="<?php esc_attr_e('Field desk perspective switcher', 'vietnamguide-premium'); ?>">
                     <button
                         type="button"
                         class="vg-field-desk-switch-btn is-active"
@@ -208,7 +184,7 @@ $data = vg_homepage_data();
                         data-vg-field-switch="dispatches"
                     >
                         <span class="vg-pill-bullet" aria-hidden="true"></span>
-                        <span><?php esc_html_e('Visual Dispatches (EXIF & Altitude)', 'vietnamguide-premium'); ?></span>
+                        <span><?php esc_html_e('Field Photography', 'vietnamguide-premium'); ?></span>
                     </button>
                 </div>
             </div>

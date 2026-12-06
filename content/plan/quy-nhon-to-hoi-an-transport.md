@@ -6,12 +6,12 @@ description: "Quy Nhon to Hoi An transport: trains from Dieu Tri to Tra Kieu, li
 travel_cluster: "central_heritage"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1476
+reading_time_minutes: 8
+word_count: 1510
 ---
 # Quy Nhon to Hoi An Transport (2026): Train, Bus & Car
 
-The northbound journey from Quy Nhon in Binh Dinh Province to Hoi An Ancient Town in Quang Nam covers 295 km along Vietnam's South Central Coast. Neither city has a commercial airport inside its municipal boundary, and neither sits directly on the main North-South Reunification Express railway line. Every overland option requires either a station transfer, a highway drop-off, or a private door-to-door charter.
+The northbound journey from Quy Nhon in Gia Lai Province (formerly Binh Dinh) to Hoi An Ancient Town in Da Nang City (formerly Quang Nam) covers 295 km along Vietnam's South Central Coast. Neither city has a commercial airport inside its municipal boundary, and neither sits directly on the main North-South Reunification Express railway line. Every overland option requires either a station transfer, a highway drop-off, or a private door-to-door charter.
 
 Most independent travelers complete the trip in 4.5 to 6.5 hours door to door. Daytime trains from Dieu Tri Railway Station to Tra Kieu Station cut out the northern detour through Da Nang, while high-roof limousine sleeper buses run up National Highway QL1A and the Da Nang–Quang Ngai Expressway (CT01). Below is the 2026 operational breakdown of train schedules, bus terminals, transfer fees, and private car rates for moving north from Quy Nhon to Hoi An.
 
@@ -30,7 +30,7 @@ Most independent travelers complete the trip in 4.5 to 6.5 hours door to door. D
 
 ## Option 1: Train from Dieu Tri Station to Tra Kieu or Da Nang
 
-Rail travel is the safest overland method between Binh Dinh and Quang Nam. Because Quy Nhon's city-center branch station rarely handles main-line intercity traffic, all northbound Reunification Express trains board at **Dieu Tri Railway Station** (*Ga Dieu Tri*), located 11 km west of downtown Quy Nhon in Tuy Phuoc District.
+Rail travel is the safest overland method between coastal Gia Lai (formerly Binh Dinh) and southern Da Nang (formerly Quang Nam). Because Quy Nhon's city-center branch station rarely handles main-line intercity traffic, all northbound Reunification Express trains board at **Dieu Tri Railway Station** (*Ga Dieu Tri*), located 11 km west of downtown Quy Nhon in Tuy Phuoc District.
 
 ### Getting from Quy Nhon to Dieu Tri Station
 
@@ -38,7 +38,7 @@ Budget 20 minutes for the 11 km transfer from central Quy Nhon (Xuan Dieu Boulev
 
 ### Route A: Alighting at Tra Kieu Station (Shortest Route to Hoi An)
 
-**Tra Kieu Railway Station** (*Ga Tra Kieu*) in Duy Xuyen District, Quang Nam, is the closest railhead to Hoi An. Stopping here saves 90 minutes of backtracking compared to riding all the way into Da Nang.
+**Tra Kieu Railway Station** (*Ga Tra Kieu*) in Duy Xuyen (Da Nang City, formerly Quang Nam) is the closest railhead to Hoi An. Stopping here saves 90 minutes of backtracking compared to riding all the way into Da Nang.
 
 * **Active Northbound Trains:** Three northbound services stop at Tra Kieu: **SE8**, **SE10**, and **SE22**.
 * **Rail Transit Time:** 4.5 hours (262 km track distance).
@@ -67,17 +67,17 @@ Express trains **SE2**, **SE4**, and **SE6** bypass Tra Kieu completely and run 
 
 Intercity coaches depart from **Quy Nhon Central Bus Station** (*Ben Xe Trung Tam Quy Nhon*, 71 Tay Son Street, Ghenh Rang Ward) and travel north along National Highway QL1A before joining the CT01 Da Nang–Quang Ngai Expressway. Total highway transit time is 5 to 5.5 hours.
 
-1. **Son Tung Bus (*Nha Xe Son Tung*):** The highest-rated local operator on the Binh Dinh–Da Nang corridor. Son Tung runs 22-cabin VIP single-berth limousine sleepers and 34-berth standard sleepers departing every 60 to 90 minutes between 06:30 and 23:30. Tickets cost 260,000 to 380,000 VND ($10.40 to $15.20 USD) and include free shuttle pickup from central Quy Nhon hotels.
+1. **Son Tung Bus (*Nha Xe Son Tung*):** The highest-rated local operator on the Quy Nhon (Gia Lai, formerly Binh Dinh)–Da Nang corridor. Son Tung runs 22-cabin VIP single-berth limousine sleepers and 34-berth standard sleepers departing every 60 to 90 minutes between 06:30 and 23:30. Tickets cost 260,000 to 380,000 VND ($10.40 to $15.20 USD) and include free shuttle pickup from central Quy Nhon hotels.
 2. **Phuong Trang (Futa Bus Lines):** Operates standard 34-berth orange sleeper coaches from 71 Tay Son (4 to 6 daily departures). Fares run 250,000 to 290,000 VND ($10.00 to $11.60 USD).
 3. **Queen Cafe & Hanh Cafe Open Tour Buses:** Northbound open-tour sleeper buses pass the QL1A Go Gang / Phu Tai intersection on the outskirts of Quy Nhon around 00:30 to 02:00 or 12:30 and drop passengers directly at company offices inside Hoi An (430 Cua Dai or Ly Thuong Kiet Street). Tickets cost 300,000 to 360,000 VND ($12.00 to $14.40 USD).
 
-**The Vinh Dien Highway Drop-Off Rule:** Main-line coaches operated by Son Tung and Phuong Trang bound for Da Nang Central Bus Station do not detour inside Hoi An Ancient Town. Instruct the driver when boarding at 71 Tay Son to let you off at **Vinh Dien Town (Dien Ban, Quang Nam)** along the QL1A bypass. From the Vinh Dien intersection, Hoi An's Old Quarter is 9 km east (15 minutes, 120,000 to 150,000 VND or $4.80 to $6.00 USD by Grab).
+**The Vinh Dien Highway Drop-Off Rule:** Main-line coaches operated by Son Tung and Phuong Trang bound for Da Nang Central Bus Station do not detour inside Hoi An Ancient Town. Instruct the driver when boarding at 71 Tay Son to let you off at **Vinh Dien (Dien Ban, Da Nang City, formerly Quang Nam)** along the QL1A bypass. From the Vinh Dien intersection, Hoi An's Old Quarter is 9 km east (15 minutes, 120,000 to 150,000 VND or $4.60 to $5.75 USD by Grab).
 
 ---
 
 ## Option 3: Private Car Charter with Coastal Sightseeing Stops
 
-A private car with an experienced driver is the only true door-to-door link from Quy Nhon beachfront hotels to Hoi An resorts. A direct highway run up QL1A and the CT01 Expressway takes 4.5 to 5 hours (295 km). If you add coastal sightseeing stops across Binh Dinh, Quang Ngai, and Quang Nam, plan on 7.5 hours total.
+A private car with an experienced driver is the only true door-to-door link from Quy Nhon beachfront hotels to Hoi An resorts. A direct highway run up QL1A and the CT01 Expressway takes 4.5 to 5 hours (295 km). If you add coastal sightseeing stops across coastal Gia Lai (formerly Binh Dinh), Quang Ngai, and southern Da Nang (formerly Quang Nam), plan on 7.5 hours total.
 
 * **4-Seater Sedan (Toyota Vios / Honda City):** 3,100,000 to 3,300,000 VND ($124.00 to $132.00 USD).
 * **7-Seater SUV/MPV (Toyota Innova Cross / Mitsubishi Xpander):** 3,400,000 to 3,800,000 VND ($136.00 to $152.00 USD).

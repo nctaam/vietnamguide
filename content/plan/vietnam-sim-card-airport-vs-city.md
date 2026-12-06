@@ -7,19 +7,19 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1872
+word_count: 1886
 ---
 # Vietnam SIM Card: Airport vs City Stores Guide (2026)
 
 Landing at Noi Bai (`HAN`) or Tan Son Nhat (`SGN`) without mobile data creates an immediate logistical bottleneck. Free airport Wi-Fi frequently drops connection outside the glass arrival doors, exactly where you need to summon a Grab car or verify a hotel pin `28 km` away. Yet walking up to the first illuminated telecom booth in the terminal often results in paying `350,000 VND` (`$14.00 USD`) for a card that stops working after five days.
 
-Since the Ministry of Information and Communications (MIC) tightened subscriber enforcement under Decree 49/ND-CP, Vietnam's mobile market has changed. Anonymous, pre-activated street SIM cards are aggressively purged from carrier networks. Whether you buy a physical nano-SIM at an airport counter, visit an official carrier store in town, or install a travel eSIM before departure, knowing how registration and pricing work will save you money and prevent mid-trip blackouts.
+Since Vietnamese telecom regulators (now under the Ministry of Science and Technology, formerly MIC) tightened subscriber enforcement under Decree 49/ND-CP, Vietnam's mobile market has changed. Anonymous, pre-activated street SIM cards are aggressively purged from carrier networks. Whether you buy a physical nano-SIM at an airport counter, visit an official carrier store in town, or install a travel eSIM before departure, knowing how registration and pricing work will save you money and prevent mid-trip blackouts.
 
 ---
 
 ## 1. The 2026 Legal Reality: Decree 49/ND-CP and Subscriber Purges
 
-Every active mobile number in Vietnam must link to a verified identity record. Under MIC regulations and Decree 49/ND-CP, telecom operators must collect a high-resolution scan of your original passport bio-page alongside a live biometric portrait photograph before activating a SIM or eSIM.
+Every active mobile number in Vietnam must link to a verified identity record. Under national telecom regulations (Ministry of Science and Technology, formerly MIC) and Decree 49/ND-CP, telecom operators must collect a high-resolution scan of your original passport bio-page alongside a live biometric portrait photograph before activating a SIM or eSIM.
 
 Do not buy pre-registered SIM cards from convenience stores, backpacker hostels, or street hawkers around Bui Vien and Ta Hien. Those cards are registered under bulk proxy identities. Carrier algorithms audit new activations continuously, and unverified street SIMs get disconnected within `3–7 days`. When the line is cut, you lose your data balance and cannot receive SMS one-time passwords (OTPs) for banking or transport apps.
 
@@ -31,7 +31,7 @@ Legitimate registration takes `10–15 minutes` at an official counter. The cler
 
 | Buying Channel | Typical Cost (VND / USD) | Setup Time | Passport Registration | Local `+84` Phone Number | Best For |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Official City Carrier Store** (`Cửa hàng giao dịch`) | `150,000–250,000 VND` (`$6.00–$10.00 USD`) | `10–15 minutes` | 100% official MIC biometric registration | Yes (`+84` voice, SMS, and OTP enabled) | Stays over `7 days`, rural coverage (Ha Giang, Phong Nha), maximum reliability |
+| **Official City Carrier Store** (`Cửa hàng giao dịch`) | `150,000–250,000 VND` (`$6.00–$10.00 USD`) | `10–15 minutes` | 100% official biometric registration | Yes (`+84` voice, SMS, and OTP enabled) | Stays over `7 days`, rural coverage (Ha Giang, Phong Nha), maximum reliability |
 | **Airport Arrival Hall Kiosk** (`HAN`, `SGN`, `DAD`) | `250,000–450,000 VND` (`$10.00–$18.00 USD`) | `3–5 minutes` | Varies; official booths register, third-party booths often skip | Usually data-only or restricted voice SIM | Late-night arrivals (`01:00 AM`), short `3–5 day` business trips |
 | **Local Carrier eSIM Online** (Gigago / VinaPhone / Viettel) | `200,000–450,000 VND` (`$8.00–$18.00 USD`) | `2 minutes` (QR scan) | Online passport upload or airport pickup | Available on select Viettel/Vinaphone plans | Dual-SIM phones wanting instant landing connectivity |
 | **International Roaming eSIM** (Airalo, Nomad, Holafly) | `200,000–700,000 VND` (`$8.00–$28.00 USD`) | `2 minutes` (App install) | None required (operates via roaming agreements) | No (Data-only; no local `+84` SMS) | Immediate arrival ride-hailing before visiting a city shop |

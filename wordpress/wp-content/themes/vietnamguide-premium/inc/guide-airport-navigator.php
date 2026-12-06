@@ -94,7 +94,7 @@ function vg_get_airport_navigator_dataset(): array
                 'name' => 'Tan Son Nhat International Airport',
                 'city' => 'Ho Chi Minh City',
                 'badge' => 'South Gateway',
-                'terminals' => 'T1 & T3 (Domestic) + T2 (International) — 5-minute walkway connects T1/T2; free airport shuttle links the new Terminal T3 (opened May 2025).',
+                'terminals' => 'T1 (Vietjet Air domestic) + T3 (Vietnam Airlines Group, Pacific Airlines, VASCO, Vietravel Airlines & Sun PhuQuoc Airways 9G domestic, opened April 19, 2025) + T2 (International) — 5-minute walkway connects T1/T2; free airport shuttle links Terminal T3. Note: Long Thanh International Airport commercial launch has been delayed beyond December 2026 into 2027, so SGN remains Ho Chi Minh City\'s active hub.',
                 'distance_city' => '7–9 km to District 1 (Ben Thanh / Opera House / Bui Vien)',
                 'travel_time' => '30–55 mins (Congestion-heavy corridor on Truong Son / Nam Ky Khoi Nghia)',
                 'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
@@ -110,10 +110,10 @@ function vg_get_airport_navigator_dataset(): array
                     'warning' => 'Aggressive touts near T2 arrivals will offer "cheap Grab". They show counterfeit apps and overcharge $30–$50 USD. Only book on your own active Grab app.',
                 ],
                 'public_bus' => [
-                    'name' => 'Yellow Shuttle Bus 109 & Standard Bus 152 (links to HCMC Metro Line 1)',
-                    'fare' => 'Bus 109: 20,000 VND ($0.80 USD) | Bus 152: 5,000 VND ($0.20 USD) | Metro Line 1: 6,000–20,000 VND',
-                    'route' => 'Bus 109: T2/T1 → Ham Nghi → Ben Thanh Market (Metro Line 1 interchange) → September 23rd Park. Bus 152: T2/T1 → Ben Thanh → Trung Son.',
-                    'frequency' => 'Bus 109 runs every 20–30 mins from 05:45 to 23:45. Bus 152 runs every 15 mins until 19:00.',
+                    'name' => 'Electric Shuttle Bus 109 (T3) & Standard Bus 152 (T1/T2 — links to HCMC Metro Line 1)',
+                    'fare' => 'Bus 109: 15,000 VND ($0.60 USD) full route (8,000 VND short leg) | Bus 152: 0 VND free through Dec 31, 2026 via tap/QR auth (standard 5,000–6,000 VND) | Metro Line 1: 6,000–20,000 VND',
+                    'route' => 'Bus 109: Domestic T3 direct (no T1/T2 curb stop — take free T2/T1-to-T3 shuttle at T2 Lane B Pillars B12–B16 / T1 B17–B20) → Ham Nghi → Ben Thanh Market (Metro Line 1 interchange) → September 23rd Park. Bus 152: T2/T1 → Ben Thanh → Trung Son (does not stop at T3).',
+                    'frequency' => 'Bus 109 runs every 20–30 mins from 05:30 to 22:30 (last departure ~22:00–22:40). Bus 152 runs every 15–20 mins from 05:15 to 19:00.',
                 ],
                 'zones' => [
                     [
@@ -122,7 +122,7 @@ function vg_get_airport_navigator_dataset(): array
                         'time' => '30–50 min',
                         'grab_fare' => '120,000 – 180,000 VND ($5 – $7 USD)',
                         'taxi_fare' => '130,000 – 170,000 VND ($5 – $7 USD)',
-                        'bus_fare' => 'Bus 109: 20,000 VND ($0.80 USD)',
+                        'bus_fare' => 'Bus 109: 15,000 VND ($0.60 USD)',
                         'best_choice' => 'GrabCar or Vinasun Taxi',
                     ],
                     [
@@ -140,7 +140,7 @@ function vg_get_airport_navigator_dataset(): array
                         'time' => '35–55 min',
                         'grab_fare' => '180,000 – 260,000 VND ($7 – $10 USD)',
                         'taxi_fare' => '220,000 – 280,000 VND ($9 – $11 USD)',
-                        'bus_fare' => 'Bus 109 to Ben Thanh + Metro Line 1 to Thao Dien Station (12,000–20,000 VND)',
+                        'bus_fare' => 'Bus 109 (15,000 VND) to Ben Thanh + Metro Line 1 (6,000–7,000 VND) to Thao Dien Station (~21,000–22,000 VND total)',
                         'best_choice' => 'GrabCar or Bus 109 + Metro Line 1',
                     ],
                     [
@@ -290,10 +290,10 @@ function vg_get_airport_navigator_dataset(): array
                     'warning' => 'Many Phu Quoc resorts provide FREE airport shuttle pickup if requested 24h before arrival. Check your booking before paying for a taxi!',
                 ],
                 'public_bus' => [
-                    'name' => 'VinBus Electric Shuttle (Free routes)',
-                    'fare' => 'Free on select VinBus routes connecting to Grand World / VinWonders.',
-                    'route' => 'PQC Airport → Duong Dong Center → Grand World North Island (Lines 17 & 19).',
-                    'frequency' => 'Every 20–30 mins, 24/7 operating schedule.',
+                    'name' => 'VinBus Electric Shuttle (Routes 17 & 19)',
+                    'fare' => '20,000–50,000 VND (~$0.80–$2.00 USD) per trip on Routes 17 & 19 (paid since Jan 1, 2026; internal North Island V-shuttles remain free).',
+                    'route' => 'PQC Airport → Long Beach / Duong Dong Center → Grand World North Island (Routes 17 & 19).',
+                    'frequency' => 'Every 15–30 mins from 06:00 to 23:40 (with night runs; internal V-series resort shuttles inside Grand World / VinWonders / Safari remain free).',
                 ],
                 'zones' => [
                     [
@@ -302,8 +302,8 @@ function vg_get_airport_navigator_dataset(): array
                         'time' => '15–20 min',
                         'grab_fare' => '140,000 – 190,000 VND ($5.50 – $7.50 USD)',
                         'taxi_fare' => '150,000 – 200,000 VND ($6 – $8 USD)',
-                        'bus_fare' => 'VinBus Line 17 (Free) or Taxi',
-                        'best_choice' => 'Resort Transfer or GrabCar',
+                        'bus_fare' => 'VinBus Route 17: 20,000–50,000 VND ($0.80–$2.00 USD)',
+                        'best_choice' => 'Resort Transfer, GrabCar, or VinBus Route 17',
                     ],
                     [
                         'name' => 'Sunset Town / An Thoi (South Island Cable Car)',
@@ -320,8 +320,8 @@ function vg_get_airport_navigator_dataset(): array
                         'time' => '40–50 min',
                         'grab_fare' => '350,000 – 430,000 VND ($14 – $17 USD)',
                         'taxi_fare' => '380,000 – 460,000 VND ($15 – $18 USD)',
-                        'bus_fare' => 'VinBus Line 17 & 19 (100% Free)',
-                        'best_choice' => 'VinBus Electric Shuttle (Complimentary)',
+                        'bus_fare' => 'VinBus Routes 17 & 19: 50,000 VND ($2.00 USD)',
+                        'best_choice' => 'VinBus Electric Shuttle (50k VND; internal V-shuttles free)',
                     ],
                 ],
             ],
@@ -388,7 +388,7 @@ function vg_get_airport_navigator_dataset(): array
                 'name' => 'Lien Khuong International Airport',
                 'city' => 'Da Lat Highlands',
                 'badge' => 'Central Highlands Hub',
-                'terminals' => 'Unified two-story terminal serving domestic and regional international flights in Duc Trong District.',
+                'terminals' => 'Unified two-story terminal serving domestic and regional international flights in Duc Trong (closed March 4 – August 18, 2026 for ACV runway rehabilitation; reopened ahead of the original August 25 target at 00:00 August 19, 2026 with upgraded 4E runway).',
                 'distance_city' => '28–30 km south of Da Lat Market & Xuan Huong Lake (1,500m elevation)',
                 'travel_time' => '35–45 mins via Lien Khuong – Prenn Expressway and newly widened Prenn Pass',
                 'toll_fee' => '10,000 VND (~$0.40 USD) airport gate toll + 14,000 VND Lien Khuong Expressway toll',
@@ -434,7 +434,7 @@ function vg_get_airport_navigator_dataset(): array
             'VDH' => [
                 'code' => 'VDH',
                 'name' => 'Dong Hoi Airport',
-                'city' => 'Quang Binh & Phong Nha',
+                'city' => 'Quang Tri (formerly Quang Binh) & Phong Nha',
                 'badge' => 'Cave Kingdom Gateway',
                 'terminals' => 'Compact single-terminal domestic facility in Loc Ninh commune, 6 km north of Dong Hoi center.',
                 'distance_city' => '6 km to Dong Hoi city & Nhat Le Beach; 43–45 km to Phong Nha-Ke Bang National Park town (Son Trach)',
@@ -452,7 +452,7 @@ function vg_get_airport_navigator_dataset(): array
                     'warning' => 'For Phong Nha transfers (45 km), pre-booking a private car through your Phong Nha homestay/lodge (450,000–500,000 VND) is cheaper than running a raw street taxi meter.',
                 ],
                 'public_bus' => [
-                    'name' => 'Quang Binh Public Bus B4 (Dong Hoi – Phong Nha)',
+                    'name' => 'Public Bus B4 (Dong Hoi – Phong Nha, Quang Tri / former Quang Binh)',
                     'fare' => '35,000 – 50,000 VND (~$1.40 – $2.00 USD) per passenger',
                     'route' => 'Dong Hoi City Center (Tran Hung Dao / Nam Ly) → Hoan Lao → Phong Nha Central Boat Station.',
                     'frequency' => 'Take a 90,000 VND taxi (6 km) from VDH Airport to Dong Hoi center/Highway 1A to catch Bus B4 (runs every 45–60 mins from 05:30 to 17:30).',
@@ -501,7 +501,7 @@ function vg_get_airport_navigator_dataset(): array
                 ],
                 'public_bus' => [
                     'name' => 'Cat Ba Express / Good Morning Cat Ba Combined Bus + Speedboat',
-                    'fare' => 'Ferry Foot Passenger: 12,000 VND | Speedboat: 150,000–200,000 VND | Cable Car: 100,000–150,000 VND',
+                    'fare' => 'Ferry Foot Passenger: 12,000 VND | Dong Bai Speedboat: 50,000–80,000 VND | Hai Phong–Cat Ba Combo: 140,000–200,000 VND | Cable Car: 70,000 VND one-way (140,000 VND round-trip)',
                     'route' => 'Cat Bi Airport (HPH) → Tan Vu Sea Bridge → Dong Bai Ferry Terminal → Cai Vieng Pier → Cat Ba Town.',
                     'frequency' => 'Dong Bai ferries run every 30 mins from 05:30 to 18:30 (25–30 min crossing to Cai Vieng, then 35 min island bus to Cat Ba Town).',
                 ],
@@ -585,7 +585,7 @@ function vg_get_airport_navigator_dataset(): array
                 'title' => 'Airport Currency Exchange Reality',
                 'rule' => 'Change only $20 – $50 USD at airport booths for immediate bus or cash needs.',
                 'detail' => 'Airport bank kiosks (Vietcombank, BIDV, Eximbank) offer fair but slightly wider spreads (2–3% lower). Wait until city center jewelry shops (Phố Hà Trung in Hanoi Old Quarter, Chợ Bến Thành gold shops in HCMC) or official bank branches for the highest market rates.',
-                'atm_tip' => 'Airport arrival ATMs (VPBank, TPBank, Vietcombank) dispense a maximum of 2,000,000–5,000,000 VND per withdrawal with foreign card fees of 50,000–60,000 VND. Always choose "WITHOUT CONVERSION" on the ATM screen to avoid dynamic currency conversion (DCC) markups.',
+                'atm_tip' => 'Airport arrival ATMs (VPBank, ACB, Vietcombank, BIDV) dispense 2,000,000–10,000,000 VND per withdrawal. VPBank charges 0 VND operator fee for foreign cards; Vietcombank, BIDV, and TPBank charge 50,000–66,000 VND (~3%–3.3%). Always choose "WITHOUT CONVERSION" on the ATM screen to avoid dynamic currency conversion (DCC) markups.',
             ],
             'sim' => [
                 'title' => 'Airport SIM vs eSIM Strategy',
@@ -613,17 +613,17 @@ function vg_render_airport_navigator_html(): string
     <section class="vg-airport-navigator" id="airport-navigator" data-vg-qr-title="<?php echo esc_attr__('Vietnam Airport Arrival Guide', 'vietnamguide-premium'); ?>" aria-label="<?php esc_attr_e('Vietnam Airport Arrival & Transit Navigator', 'vietnamguide-premium'); ?>" data-airports="<?php echo $airportsJson; ?>">
         <div class="vg-an-header">
             <div class="vg-an-heading-group">
-                <span class="vg-an-kicker"><?php esc_html_e('Interactive Arrival Intelligence', 'vietnamguide-premium'); ?></span>
+                <span class="vg-an-kicker"><?php esc_html_e('Airport Arrival Guide', 'vietnamguide-premium'); ?></span>
                 <div class="vg-an-title" role="heading" aria-level="2"><?php esc_html_e('Vietnam Airport Arrival & Transit Navigator', 'vietnamguide-premium'); ?></div>
                 <p class="vg-an-subtitle"><?php esc_html_e('Real-world gateway logistics, verified taxi fares, Grab pickup zones, and scam-prevention protocols for Vietnam’s major international airports.', 'vietnamguide-premium'); ?></p>
             </div>
             <div class="vg-an-header-actions">
                 <button type="button" class="vg-an-btn vg-an-btn-secondary vg-an-copy-btn" id="vg-an-copy-cheat-sheet" aria-label="<?php esc_attr_e('Copy arrival cheat sheet to clipboard', 'vietnamguide-premium'); ?>">
-                    <span class="vg-an-btn-icon" aria-hidden="true">§</span>
+                    <span class="vg-an-btn-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></span>
                     <span class="vg-an-btn-text"><?php esc_html_e('Copy Arrival Sheet', 'vietnamguide-premium'); ?></span>
                 </button>
-                <button type="button" class="vg-an-btn vg-an-btn-secondary vg-an-print-btn" data-vg-print onclick="window.print()" aria-label="<?php esc_attr_e('Print arrival guide', 'vietnamguide-premium'); ?>">
-                    <span class="vg-an-btn-icon" aria-hidden="true">↗</span>
+                <button type="button" class="vg-an-btn vg-an-btn-secondary vg-an-print-btn" data-vg-print aria-label="<?php esc_attr_e('Print arrival guide', 'vietnamguide-premium'); ?>">
+                    <span class="vg-an-btn-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span>
                     <span class="vg-an-btn-text"><?php esc_html_e('Print Sheet', 'vietnamguide-premium'); ?></span>
                 </button>
             </div>
@@ -635,10 +635,10 @@ function vg_render_airport_navigator_html(): string
                 <p>Interactive airport navigator requires JavaScript. Flat arrival transfer benchmarks:</p>
                 <ul>
                     <li><strong>Hanoi Noi Bai (HAN):</strong> Express Bus 86 costs 45,000 VND (Pillar 2, T2); GrabCar to Hoan Kiem costs 280,000–320,000 VND (40 mins).</li>
-                    <li><strong>HCMC Tan Son Nhat (SGN):</strong> Yellow Bus 109 costs 20,000 VND to Ben Thanh; GrabCar pickup from Lane B / Lane C, columns 8–12 (T2 International) costs 120,000–180,000 VND (30–50 mins).</li>
+                    <li><strong>HCMC Tan Son Nhat (SGN):</strong> Electric Bus 109 costs 15,000 VND from Domestic T3 only (05:30–22:30; take free inter-terminal shuttle from T2 Lane B Pillars B12–B16 / T1 B17–B20) to Ben Thanh; Bus 152 serves T2/T1 (0 VND free through Dec 31, 2026 via tap/QR auth; standard 5,000–6,000 VND); GrabCar pickup from Lane B / Lane C, columns 8–12 (T2 International) costs 120,000–180,000 VND (30–50 mins).</li>
                     <li><strong>Da Nang International (DAD):</strong> 3.5 km to downtown; GrabCar to city center costs 70,000–100,000 VND (My Khe Beach: 110,000–150,000 VND); to Hoi An costs 320,000–400,000 VND (45 mins).</li>
                     <li><strong>Cam Ranh / Nha Trang (CXR):</strong> Dat Moi Bus 18 costs 60,000 VND; GrabCar to Nha Trang costs 320,000–380,000 VND (45 mins).</li>
-                    <li><strong>Phu Quoc International (PQC):</strong> 10 km to Duong Dong town; VinBus Route 17 &amp; 19 operate free 24/7 electric shuttles to Grand World &amp; Duong Dong; GrabCar/Xanh SM to Duong Dong costs 150,000–220,000 VND (20 mins).</li>
+                    <li><strong>Phu Quoc International (PQC):</strong> 10 km to Duong Dong town; VinBus Routes 17 &amp; 19 run electric shuttles to Duong Dong &amp; Grand World (20,000–50,000 VND since Jan 1, 2026; internal North Island V-shuttles remain free); GrabCar/Xanh SM to Duong Dong costs 140,000–190,000 VND (15–20 mins).</li>
                     <li><strong>Hue Phu Bai T2 (HUI):</strong> 14.5 km to Hue center; Airport Shuttle costs 50,000–60,000 VND; GrabCar/Xanh SM costs 200,000–250,000 VND (25 mins).</li>
                     <li><strong>Da Lat Lien Khuong (DLI):</strong> 30 km to Da Lat Market via Prenn Pass; Airport Shuttle costs 40,000–50,000 VND; Lado Fixed Taxi costs 250,000–300,000 VND (40 mins).</li>
                     <li><strong>Dong Hoi (VDH):</strong> 44 km to Phong Nha town; private car costs 450,000–550,000 VND (50 mins); Public Bus B4 from Dong Hoi center costs 35,000–50,000 VND.</li>
@@ -688,19 +688,19 @@ function vg_render_airport_navigator_html(): string
         <!-- Module Navigation Tabs -->
         <div class="vg-an-tabs" role="tablist" aria-label="<?php esc_attr_e('Navigator Sections', 'vietnamguide-premium'); ?>">
             <button type="button" class="vg-an-tab active" role="tab" aria-selected="true" aria-controls="vg-panel-fare-calc" data-tab="fare-calc" id="vg-tab-fare-calc">
-                <span class="vg-tab-icon" aria-hidden="true">•</span>
+                <span class="vg-tab-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
                 <span class="vg-tab-text"><?php esc_html_e('Fair Fares & Options', 'vietnamguide-premium'); ?></span>
             </button>
             <button type="button" class="vg-an-tab" role="tab" aria-selected="false" aria-controls="vg-panel-gate-nav" data-tab="gate-nav" id="vg-tab-gate-nav">
-                <span class="vg-tab-icon" aria-hidden="true">•</span>
+                <span class="vg-tab-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg></span>
                 <span class="vg-tab-text"><?php esc_html_e('Gate-to-Curb Navigator', 'vietnamguide-premium'); ?></span>
             </button>
             <button type="button" class="vg-an-tab" role="tab" aria-selected="false" aria-controls="vg-panel-scam-shield" data-tab="scam-shield" id="vg-tab-scam-shield">
-                <span class="vg-tab-icon" aria-hidden="true">!</span>
+                <span class="vg-tab-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
                 <span class="vg-tab-text"><?php esc_html_e('Scam Shield & Red Flags', 'vietnamguide-premium'); ?></span>
             </button>
             <button type="button" class="vg-an-tab" role="tab" aria-selected="false" aria-controls="vg-panel-money-sim" data-tab="money-sim" id="vg-tab-money-sim">
-                <span class="vg-tab-icon" aria-hidden="true">§</span>
+                <span class="vg-tab-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
                 <span class="vg-tab-text"><?php esc_html_e('Cash & SIM Reality', 'vietnamguide-premium'); ?></span>
             </button>
         </div>
@@ -757,7 +757,7 @@ function vg_render_airport_navigator_html(): string
                     <div class="vg-an-card-usd" id="vg-an-usd-bus">~$1.80 USD / passenger</div>
                     <ul class="vg-an-card-features">
                         <li id="vg-an-route-bus">Stops at Old Quarter & Central Railway Station</li>
-                        <li>Departs every 30–45 mins outside T1/T2</li>
+                        <li id="vg-an-freq-bus">Every 30–45 mins from 06:15 to 22:00. Dedicated luggage racks &amp; English-speaking attendant.</li>
                         <li>Spacious luggage racks, air conditioned</li>
                     </ul>
                     <div class="vg-an-card-verdict">Best for: Budget travelers with rolling luggage</div>
@@ -766,7 +766,7 @@ function vg_render_airport_navigator_html(): string
 
             <!-- Grab Pickup Location Callout -->
             <div class="vg-an-pickup-callout" id="vg-an-pickup-callout">
-                <div class="vg-an-callout-icon" aria-hidden="true">§</div>
+                <div class="vg-an-callout-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
                 <div class="vg-an-callout-content">
                     <strong class="vg-an-callout-title"><?php esc_html_e('Exact Grab Pickup Point:', 'vietnamguide-premium'); ?></strong>
                     <p id="vg-an-pickup-text"><?php esc_html_e('Exit T2 ground floor arrivals, cross pedestrian crosswalk to Outer Island Lane 2 / Lane 3 (between Columns 10 and 14).', 'vietnamguide-premium'); ?></p>
@@ -791,7 +791,7 @@ function vg_render_airport_navigator_html(): string
                 <div class="vg-an-step-item">
                     <div class="vg-an-step-marker">2</div>
                     <div class="vg-an-step-content">
-                        <div class="vg-an-step-title"><?php esc_html_e('Customs & Exit Door Protocol', 'vietnamguide-premium'); ?></div>
+                        <div class="vg-an-step-title"><?php esc_html_e('Customs & Arrivals Hall Exit', 'vietnamguide-premium'); ?></div>
                         <p><?php esc_html_e('Walk through Green Customs channel (nothing to declare). As sliding doors open into the public arrivals hall, you will see money changers, SIM kiosks, and crowds of greeters.', 'vietnamguide-premium'); ?></p>
                     </div>
                 </div>
@@ -824,17 +824,17 @@ function vg_render_airport_navigator_html(): string
                 <?php foreach ($data['scams'] as $index => $scam) : ?>
                     <details class="vg-an-scam-item" id="vg-an-scam-<?php echo esc_attr($scam['id']); ?>" <?php echo $index === 0 ? 'open' : ''; ?>>
                         <summary class="vg-an-scam-summary">
-                            <span class="vg-an-scam-icon"><?php echo esc_html($scam['icon']); ?></span>
+                            <span class="vg-an-scam-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
                             <span class="vg-an-scam-title-text"><?php echo esc_html($scam['title']); ?></span>
                             <span class="vg-an-scam-badge-sev"><?php echo esc_html($scam['severity']); ?></span>
                         </summary>
                         <div class="vg-an-scam-body">
                             <div class="vg-an-scam-pattern">
-                                <strong>! <?php esc_html_e('The Trap:', 'vietnamguide-premium'); ?></strong>
+                                <strong><?php esc_html_e('The Trap:', 'vietnamguide-premium'); ?></strong>
                                 <p><?php echo esc_html($scam['pattern']); ?></p>
                             </div>
                             <div class="vg-an-scam-antidote">
-                                <strong>§ <?php esc_html_e('The Antidote:', 'vietnamguide-premium'); ?></strong>
+                                <strong><?php esc_html_e('The Antidote:', 'vietnamguide-premium'); ?></strong>
                                 <p><?php echo esc_html($scam['antidote']); ?></p>
                             </div>
                         </div>
@@ -848,7 +848,7 @@ function vg_render_airport_navigator_html(): string
             <div class="vg-an-essentials-grid">
                 <div class="vg-an-essential-box">
                     <div class="vg-an-essential-head">
-                        <span class="vg-an-essential-icon" aria-hidden="true">§</span>
+                        <span class="vg-an-essential-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
                         <div class="vg-an-essential-title" role="heading" aria-level="3"><?php echo esc_html($data['essentials']['currency']['title']); ?></div>
                     </div>
                     <div class="vg-an-essential-rule">
@@ -862,7 +862,7 @@ function vg_render_airport_navigator_html(): string
 
                 <div class="vg-an-essential-box">
                     <div class="vg-an-essential-head">
-                        <span class="vg-an-essential-icon" aria-hidden="true">§</span>
+                        <span class="vg-an-essential-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span>
                         <div class="vg-an-essential-title" role="heading" aria-level="3"><?php echo esc_html($data['essentials']['sim']['title']); ?></div>
                     </div>
                     <div class="vg-an-essential-rule">
@@ -898,27 +898,27 @@ function vg_render_airport_navigator_html(): string
             <span class="vg-an-steps-kicker"><?php esc_html_e('Continue Planning Your Journey', 'vietnamguide-premium'); ?></span>
             <div class="vg-an-steps-grid">
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-evisa/')); ?>" class="vg-an-step-link vg-synergy-bridge">
-                    <span class="vg-an-step-icon" aria-hidden="true">§</span>
+                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
                     <span class="vg-an-step-title"><?php esc_html_e('Visa Exemption & E-Visa Checker', 'vietnamguide-premium'); ?></span>
                     <span class="vg-an-step-desc"><?php esc_html_e('Verify entry rules & avoid middleman fees', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-travel-cost/')); ?>" class="vg-an-step-link vg-synergy-bridge">
-                    <span class="vg-an-step-icon" aria-hidden="true">§</span>
+                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="16" x2="10" y2="16"/><line x1="14" y1="16" x2="16" y2="16"/></svg></span>
                     <span class="vg-an-step-title"><?php esc_html_e('Travel Cost Calculator', 'vietnamguide-premium'); ?></span>
                     <span class="vg-an-step-desc"><?php esc_html_e('Calculate realistic daily travel budgets', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/best-time-to-visit-vietnam/')); ?>" class="vg-an-step-link vg-synergy-bridge">
-                    <span class="vg-an-step-icon" aria-hidden="true">§</span>
+                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/></svg></span>
                     <span class="vg-an-step-title"><?php esc_html_e('Regional Weather & Packing Matrix', 'vietnamguide-premium'); ?></span>
                     <span class="vg-an-step-desc"><?php esc_html_e('Check 3-climate monsoon patterns', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/itineraries/')); ?>" class="vg-an-step-link vg-synergy-bridge">
-                    <span class="vg-an-step-icon" aria-hidden="true">§</span>
+                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg></span>
                     <span class="vg-an-step-title"><?php esc_html_e('Interactive Itinerary Finder', 'vietnamguide-premium'); ?></span>
                     <span class="vg-an-step-desc"><?php esc_html_e('Filter tested routes from 7 to 21 days', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-first-trip-planning-checklist/')); ?>" class="vg-an-step-link vg-synergy-bridge">
-                    <span class="vg-an-step-icon" aria-hidden="true">§</span>
+                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
                     <span class="vg-an-step-title"><?php esc_html_e('Route Packing Checklist', 'vietnamguide-premium'); ?></span>
                     <span class="vg-an-step-desc"><?php esc_html_e('24-item gear & document checklist with state persistence', 'vietnamguide-premium'); ?></span>
                 </a>

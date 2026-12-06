@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1495
+word_count: 1498
 ---
 # Hanoi to Cao Bang Transport (2026): Limousine & Bus
 
@@ -42,10 +42,10 @@ The 280-kilometer transit northward from Hanoi to Cao Bang City divides into two
 [Thai Nguyen City Hub]
          |
          v (Thai Nguyen - Cho Moi Expressway / 40 km, 80 km/h)
-[Cho Moi Foothills] (Southern Bac Kan boundary)
+[Cho Moi Foothills] (Former southern Bac Kan boundary, now northern Thai Nguyen)
          |
          v (National Route QL3 / 38 km winding river corridor)
-[Bac Kan Provincial City]
+[Bac Kan Urban Center (Northern Thai Nguyen, formerly Bac Kan)]
          |
          v (National Route QL3 / 68 km via Deo Giang & Deo Gio Passes)
 [Ngan Son Junction Town]
@@ -59,7 +59,7 @@ Vehicles depart central Hanoi across the Nhat Tan Bridge or Thanh Tri Bridge to 
 North of Cho Moi, vehicles join **National Route 3 (QL3)**. As the road enters the northern limestone massif, the topography shifts dramatically. The highway ascends through legendary mountain passes:
 1. **Deo Giang Pass (*Đèo Giàng*)**: Historic mountain pass with tight switchbacks between Bach Thong and Ngan Son districts.
 2. **Deo Gio Pass (*Đèo Gió*)**: Situated at an altitude above 800 meters, this high pass regularly gathers heavy afternoon fog and damp tarmac.
-3. **Deo Cao Bac Pass (*Đèo Cao Bắc*)**: Spanning 10 kilometers of sustained winding grade over the provincial border between Bac Kan and Cao Bang.
+3. **Deo Cao Bac Pass (*Đèo Cao Bắc*)**: Spanning 10 kilometers of sustained winding grade over the provincial border between Thai Nguyen (formerly Bac Kan) and Cao Bang.
 
 Modern bypass tunnels and road resurfacing completed between 2023 and 2025 have widened key hairpin curves. Nonetheless, the mountain segment between Bac Kan and Cao Bang demands experienced driving.
 

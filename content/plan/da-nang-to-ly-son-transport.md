@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1526
+word_count: 1541
 ---
 ## The 3-Leg Multimodal Journey from Da Nang to Ly Son Island
 
@@ -42,7 +42,7 @@ To complete the journey in 3.5 to 4.5 hours door-to-door, connect these three le
 [Sa Ky Port Border Guard Check & Speedboat Boarding (15 Nautical Miles / 28 km)]
    └── Leg 3: Super Bien Dong / Chin Nghia / An Vinh Express -> Ben Dinh Port (Ly Son)
        ├── Crossing Time: 35 - 40 minutes
-       └── One-Way Ticket: 178,000 - 210,000 VND ($7.10 - $8.40 USD)
+       └── One-Way Ticket: 180,000 - 204,000 VND all-in (incl. 22,000 VND port fee; ~$6.90 - $7.85 USD)
 ```
 
 ## 2026 Da Nang to Ly Son Multimodal Transport Comparison
@@ -70,7 +70,7 @@ Vietnam Railways (`VNR`) operates six daily southbound express trains (`SE1`, `S
 
 ### Option B: Highway `CT01` Limousine Van or Direct Private Car (130–150 km)
 
-The 4-lane **Da Nang–Quang Ngai Expressway (`CT01`)** cuts straight across Quang Nam into Quang Ngai at 100 to 120 km/h:
+The 4-lane **Da Nang–Quang Ngai Expressway (`CT01`)** cuts straight across southern Da Nang (formerly Quang Nam) into Quang Ngai at 100 to 120 km/h:
 
 * **Shared 9-Seat or 16-Seat Limousine Van**: Operators such as **Chin Nghia**, **Son Tung**, and **Quang Ngai Limousine** pick up passengers in central Da Nang every 60 minutes from 05:30 to 18:00. Fares to Quang Ngai City (`130 km`, 2 to 2.25 hours) run **150,000 to 220,000 VND ($6.00 to $8.80 USD)**, while direct morning vans continuing straight to Sa Ky Port (`150 km`, 2.5 hours) charge **250,000 to 300,000 VND ($10.00 to $12.00 USD)**.
 * **Direct Private Car (Da Nang to Sa Ky Port)**: Hiring a private 4-seater sedan costs **1,400,000 to 1,550,000 VND ($56.00 to $62.00 USD)**, while a 7-seater SUV costs **1,600,000 to 1,750,000 VND ($64.00 to $70.00 USD)**. Leaving My Khe Beach at 06:30 puts you at the Sa Ky terminal gate by 09:00 for the 09:30 or 10:00 ferry.
@@ -91,7 +91,7 @@ All passenger ferries depart from **Sa Ky Port** and dock at **Ben Dinh Port** (
 * **Luggage Allowances & Seasickness Advice**: Each adult ticket includes **15 kg** of free cabin baggage; bulky suitcases or dive bags over 15 kg incur a small freight fee of **20,000 to 50,000 VND ($0.80 to $2.00 USD)** collected at the gangway. Because the 28 km channel crosses open ocean currents without barrier islands, passengers prone to motion sickness should book a **rear lower-deck seat** near the center aisle where hull pitch is lowest, and take dimenhydrinate (`Thuốc chống say sóng`, 5,000 VND at the Sa Ky terminal pharmacy) 30 minutes before boarding.
 
 > [!WARNING]
-> **Original Passport Check & Monsoon Cancellations (Oct–Feb):** Because Ly Son is a strategic island district in the East Sea, every passenger must present an **original passport** (foreign nationals) or Vietnamese citizen ID (`CCCD`) to purchase tickets at `cangsa-ky.com` and pass the **Sa Ky Port Border Guard (`Biên Phòng`)** checkpoint 30 minutes before departure. Furthermore, during the **Northeast Monsoon (`Gió mùa Đông Bắc`) from October to February**, the Maritime Port Authority strictly suspends all Sa Ky–Ly Son ferries whenever offshore winds reach **Beaufort Force 6 (`Cấp 6`, 39–49 km/h)** or waves exceed 2.5 meters, sometimes stranding visitors on the island for 2 to 4 days.
+> **Original Passport Check & Monsoon Cancellations (Oct–Feb):** Because Ly Son is a strategic island district in the East Sea, every passenger must present an **original passport** (foreign nationals) or Vietnamese citizen ID (`CCCD`) to purchase tickets at `cangsaky.com.vn` and pass the **Sa Ky Port Border Guard (`Biên Phòng`)** checkpoint 30 minutes before departure. Furthermore, during the **Northeast Monsoon (`Gió mùa Đông Bắc`) from October to February**, the Maritime Port Authority strictly suspends all Sa Ky–Ly Son ferries whenever offshore winds reach **Beaufort Force 6 (`Cấp 6`, 39–49 km/h)** or waves exceed 2.5 meters, sometimes stranding visitors on the island for 2 to 4 days.
 
 ## Getting Around After Docking at Ben Dinh Port & An Binh (Be Island)
 
@@ -106,7 +106,7 @@ Once your speedboat docks at **Ben Dinh Port** (`Thôn Đông, An Vĩnh`) on Big
 ### Step-by-Step: How do I book Sa Ky to Ly Son ferry tickets online?
 1. Visit the official Sa Ky Port portal (`cangsa-ky.com`) 3 to 7 days before departure (or 14 days ahead for April–August weekends).
 2. Select your departure time (07:30 to 15:00), vessel (**Super Bien Dong**, **Chin Nghia Express**, or **An Vinh Express**), and enter each passenger's full name, date of birth, and passport number exactly as printed.
-3. Arrive at Sa Ky Port at least **40 minutes early** to verify your original passport at the terminal window and pay the 178,000 to 210,000 VND ($7.10 to $8.40 USD) ticket fare.
+3. Arrive at Sa Ky Port at least **40 minutes early** to verify your original passport at the terminal window and pay the 180,000 to 204,000 VND all-in fare (including the 22,000 VND Sa Ky port fee, ~$6.90 to $7.85 USD) ticket fare.
 
 ### Should I visit Ly Son Island or the Cham Islands from Da Nang?
 If you only have one day or are traveling between October and February when rough seas disrupt offshore crossings, take a 20-minute speedboat from Cua Dai Pier to the Cham Islands; compare both archipelagos in our [Ly Son vs Cham Islands](/compare/ly-son-vs-cham-islands/) guide. Travelers linking Ly Son with other central coast stops can also consult our [Da Nang to Hoi An Transport](/plan/da-nang-airport-to-hoi-an/) and [Da Nang to Hue Transport](/itineraries/da-nang-to-hue-train-vs-car/) guides.

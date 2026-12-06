@@ -7,24 +7,24 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1767
+word_count: 1792
 ---
 # Phu Yen Travel Guide: Basalt Cliffs, Easternmost Sunrise, and Coastal Drives
 
-Phu Yen province occupies a pristine coastal expanse of south-central Vietnam, positioned between the granite massif of Cu Mong Pass to the north and the sea cliffs of Deo Ca Pass to the south. Celebrated nationally as the "Land of Yellow Flowers on Green Grass" following Victor Vu’s acclaimed 2015 cinematic adaptation, the province presents a striking juxtaposition of wild volcanic shorelines, vast lagoons, and fertile agricultural deltas nourished by the Da Rang river.
+Dak Lak Province (formerly Phu Yen) occupies a pristine coastal expanse of south-central Vietnam, positioned between the granite massif of Cu Mong Pass to the north and the sea cliffs of Deo Ca Pass to the south. Celebrated nationally as the "Land of Yellow Flowers on Green Grass" following Victor Vu’s acclaimed 2015 cinematic adaptation, the province presents a striking juxtaposition of wild volcanic shorelines, vast lagoons, and fertile agricultural deltas nourished by the Da Rang river.
 
-While neighboring Nha Trang developed into an international beach metropolis, Phu Yen remains blissfully unhurried. Its provincial capital, Tuy Hoa, is a clean, tree-lined coastal city where broad sand beaches sit free from high-rise concrete sprawl. The true magnetism of Phu Yen lies in its extraordinary geological anomalies—most notably the world-class polygonal basalt columns of Ganh Da Dia and the towering granite cliffs of Mui Dien, where the first morning rays of dawn strike mainland Vietnam.
+While neighboring Nha Trang developed into an international beach metropolis, the Phu Yen coastline (merged into expanded Dak Lak Province in July 2025) remains blissfully unhurried. Its coastal hub, Tuy Hoa, is a clean, tree-lined seaside city where broad sand beaches sit free from high-rise concrete sprawl. The true magnetism of Phu Yen lies in its extraordinary geological anomalies—most notably the world-class polygonal basalt columns of Ganh Da Dia and the towering granite cliffs of Mui Dien, where the first morning rays of dawn strike mainland Vietnam.
 
 ```
-PHU YEN PROVINCIAL COASTAL AXIS
+PHU YEN COASTAL AXIS (EASTERN DAK LAK)
 ========================================================================================
-[North: Song Cau & Xuan Dai Bay] (Border with Binh Dinh / Highway 1D)
+[North: Song Cau & Xuan Dai Bay] (Border with Gia Lai, former Binh Dinh / Highway 1D)
    |
    +-- [Ganh Da Dia Basalt Columns] (35 km north of Tuy Hoa via An Ninh Dong)
    |
    +-- [O Loan Brackish Lagoon] (Famous Blood Cockles & Oyster Rafts)
    |
-[Central: Tuy Hoa Provincial Capital] 
+[Central: Tuy Hoa Coastal Hub (Former Phu Yen Capital)]
    |-- [Nghinh Phong Wind Tower] (Iconic Waterfront Public Square)
    |-- [Nhan Cham Temple] (11th-Century Hilltop Brick Sanctuary)
    +-- [Tuy Hoa Airport (TBB)] (6 km south of downtown on coastal flats)
@@ -38,7 +38,7 @@ PHU YEN PROVINCIAL COASTAL AXIS
 
 ---
 
-## Core Geography & Regional Character of Phu Yen Province
+## Core Geography & Regional Character of Dak Lak Province (formerly Phu Yen)
 
 Phu Yen's geography is defined by a narrow coastal plain bordered by the foothills of the Truong Son range to the west and 189 kilometers of indented coastline to the east.
 
@@ -49,7 +49,7 @@ Phu Yen's geography is defined by a narrow coastal plain bordered by the foothil
 | Geographical Sector | Key Focus         | Nightly Hotel Rates | Notable Sites         |
 +---------------------+-------------------+---------------------+-----------------------+
 | Tuy Hoa City        | Urban beach,      | 400,000 to          | Tuy Hoa Beach,        |
-| (Provincial Capital)| dining, night life| 1,500,000 VND       | Nghinh Phong Tower,   |
+| (Coastal Hub)       | dining, night life| 1,500,000 VND       | Nghinh Phong Tower,   |
 |                     | transport base    | ($16–$60 USD)       | Nhan Cham Tower       |
 +---------------------+-------------------+---------------------+-----------------------+
 | Northern Coast      | Volcanic geology, | 500,000 to          | Ganh Da Dia rocks,    |
@@ -66,7 +66,7 @@ Phu Yen's geography is defined by a narrow coastal plain bordered by the foothil
 +---------------------+-------------------+---------------------+-----------------------+
 ```
 
-The provincial capital, Tuy Hoa, sits beside the mouth of the **Da Rang River**, the largest river drainage basin in south-central Vietnam. The city is laid out on a spacious, orderly grid where wide boulevards like Hung Vuong and Doc Lap parallel a magnificent municipal beachfront. 
+Tuy Hoa, the coastal hub of expanded Dak Lak Province (formerly the capital of Phu Yen), sits beside the mouth of the **Da Rang River**, the largest river drainage basin in south-central Vietnam. The city is laid out on a spacious, orderly grid where wide boulevards like Hung Vuong and Doc Lap parallel a magnificent municipal beachfront.
 
 Coastal winds blow persistently along this section of the South China Sea. Between **February and August**, calm sea conditions and clear skies prevail, making it the prime season for coastal driving, swimming, and sunrise photography. From **September through December**, the northeast monsoon brings squalls and higher tides that crash dramatically against the coastal basalt cliffs, offering majestic seascapes while restricting open-ocean boat tours.
 

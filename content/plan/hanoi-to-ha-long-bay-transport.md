@@ -4,10 +4,10 @@ slug: "hanoi-to-ha-long-bay-transport"
 route_path: "plan/hanoi-to-ha-long-bay-transport"
 description: "Complete Hanoi to Ha Long Bay transport guide: compare 9-seat luxury limousines via Expressway 5B, private transfers, local buses, and cruise pickups."
 travel_cluster: "northern_triangle"
-last_verified: "2026-10-31"
+last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1630
+word_count: 1635
 ---
 ## CT04 and CT06 Expressway Corridor
 
@@ -43,7 +43,7 @@ Total driving distance dropped to 152 km. Pure highway transit takes 120 minutes
 | **Cruise Line Shuttle Limousine** (Booked via Cruise Operator) | 625,000 – 750,000 VND ($25.00 – $30.00) | 2.5 hours | 08:00 AM – 08:45 AM outbound; 11:30 AM return | Old Quarter hotels or Hanoi Opera House to exact check-in lounge | Overnight cruise passengers wanting guaranteed connection |
 | **Private 4-Seat Sedan / 7-Seat SUV** (Chartered via CT04/CT06) | 1,350,000 – 1,750,000 VND ($54.00 – $70.00) per car | 2 hours 15 mins | Any hour (24/7 on-demand) | Door-to-door from any Hanoi address or Noi Bai Airport (HAN) | Families of 3–5, travelers with heavy suitcases, tight schedules |
 | **Standard Local Coach** (My Dinh / Gia Lam via QL18 or 5B) | 150,000 – 200,000 VND ($6.00 – $8.00) | 3 – 4 hours | 06:00 AM – 06:00 PM | Station-to-station (My Dinh / Nuoc Ngam to Bai Chay Bus Station) | Budget backpackers staying near western Hanoi bus terminals |
-| **Scheduled Seaplane** (Hai Au Aviation from Noi Bai T1) | 2,750,000 – 10,500,000 VND ($110.00 – $420.00) | 45 mins (60 mins w/ scenic flyover) | 09:00 AM & 12:15 PM | Noi Bai Counter E09 (T1) to Lot 7 Tuan Chau Marina | Luxury travelers seeking aerial karst photography |
+| **Hanoi–Hai Phong Train + Taxi** (Hoa Phượng Đỏ Rail + Bach Dang Bridge) | 545,000 – 750,000 VND ($21.00 – $28.85) | 3.25 – 3.5 hours | 06:00 AM, 09:20 AM, 03:15 PM, 06:10 PM | Hanoi Station to Hai Phong Station + 45-min taxi to Tuan Chau | Rail travelers wanting scenic comfort and zero highway fatigue |
 
 ## 9-Seat & 11-Seat Luxury Limousine Vans (Top Value Choice)
 
@@ -76,17 +76,17 @@ Standard 2026 all-inclusive private charter rates (covering fuel, driver, and 24
 > [!TIP]
 > **Toll Fee Transparency Check:** Before entering a pre-booked private car or GrabCar intercity ride, confirm in writing via WhatsApp or Zalo whether the quoted price is **trọn gói (all-inclusive)** or excludes expressway tolls. The CT04 Hanoi–Hai Phong toll for an under-12-seat vehicle is 210,000 VND ($8.40), and the Bach Dang Bridge toll is 35,000 VND ($1.40). Telling a driver to skip the 245,000 VND ($9.80) tolls forces the car onto QL18, adding 105 minutes of heavy truck traffic.
 
-## Budget Local Coaches & Seaplane Alternatives
+## Budget Local Coaches & 2026 Seaplane Cessation Update
 
 Budget travelers can ride 45-seat coaches operated by **Phuc Xuyen**, **Kumho Viet Thanh**, or **Hai Au** from **My Dinh Bus Station** (20 Pham Hung, 9 km west of Hoan Kiem) and **Gia Lam Bus Station** (9 Ngo Gia Kham, 3.5 km east) every 30 minutes from 05:30 AM to 06:00 PM.
 
 Bus tickets cost 150,000 VND to 200,000 VND ($6.00 to $8.00). Watch out for hidden taxi costs. A GrabCar to My Dinh Station costs 120,000 VND ($4.80), while a taxi from **Bai Chay Bus Station** (4.5 km inland) to Tuan Chau Marina costs 100,000 VND ($4.00). That 160,000 VND bus ticket actually totals 380,000 VND ($15.20) door-to-door—more expensive than a 260,000 VND limousine.
 
-At the top end, **Hai Au Aviation** operates 12-seat Cessna Grand Caravan 208B-EX seaplanes between Noi Bai Airport (Counter E09, T1) and Lot 7 at Tuan Chau Marina. Flights take 45 minutes, or 60 minutes with a 15-minute low-altitude (150 meters to 300 meters) scenic spiral over Dau Go and Bo Hon. One-way fares run 2,750,000 VND to 10,500,000 VND ($110.00 to $420.00), with a 7 kg free baggage limit (excess costs 100,000 VND or $4.00 per kg).
+**2026 Aviation Update (Seaplane Discontinued):** Note that **Hai Au Aviation permanently ceased its Hanoi Noi Bai–Tuan Chau amphibious seaplane transfers and scenic Ha Long Bay flights on April 1, 2026**, and local Bell 505 sightseeing helicopters remain suspended. Ignore outdated booking listings; travelers flying into northern Vietnam from Ho Chi Minh City or Da Nang should instead land directly at **Cat Bi Airport (`HPH`, Hai Phong, `45 km` / `45 minutes` via `CT06`, taxi `550,000–650,000 VND`)** or **Van Don International Airport (`VDO`, `55 km`)**, or take a private sedan straight from Noi Bai Terminal 2 along `CT04/CT06`.
 
 ## Step-by-Step Booking & Embarkation Protocol
 
-1. **Confirm Your Pier (T-48 Hours):** Check whether your vessel departs from **Tuan Chau International Cruise Port** (Lot 26), **Ha Long International Cruise Port** (Bai Chay), or **Got Pier** (Cat Ba Island).
+1. **Confirm Your Pier (T-48 Hours):** Check whether your vessel departs from **Tuan Chau International Cruise Port** (Lot 26), **Ha Long International Cruise Port** (Bai Chay), or **Dong Bai Ferry Terminal** (Cat Ba Island, replacing closed Got Pier).
 2. **Reserve Middle Seats (T-24 Hours):** Book via Vexere or 12Go and request **Ghế giữa (Middle VIP seats 3–6)** at 260,000 VND to 280,000 VND ($10.40 to $11.20).
 3. **Navigate Weekend Closures:** From Friday 07:00 PM through Sunday 12:00 AM, police barricade the Hoan Kiem walking zone. Drivers assign a pickup corner 150 meters to 300 meters outside the barrier (such as 162 Tran Quang Khai); keep WhatsApp active 30 minutes prior.
 4. **Coordinate Return Timing:** Overnight cruises dock between 10:45 AM and 11:30 AM. Catch the 11:45 AM return limousine to reach Hanoi by 02:30 PM.

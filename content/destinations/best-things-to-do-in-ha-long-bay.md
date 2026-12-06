@@ -4,10 +4,10 @@ slug: "best-things-to-do-in-ha-long-bay"
 route_path: "destinations/best-things-to-do-in-ha-long-bay"
 description: "The best things to do in Ha Long Bay: Sung Sot cave, Ti Top island viewpoints, Luon cave kayaking, floating pearl farms, and night fishing with 2026 costs."
 travel_cluster: "ha_long_bay"
-last_verified: "2026-11-01"
+last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 12
-word_count: 2350
+word_count: 2354
 ---
 # Best Things to Do in Ha Long Bay: Caves & Cruises
 
@@ -17,7 +17,7 @@ Timing dictates everything on the water. Over 500 registered day boats and overn
 
 ## Quick Verdict
 
-Prioritize **Route 2 (Bo Hon Island Corridor)** if you want the classic combination of **Sung Sot Cave**, **Ti Top Island**, and **Luon Cave kayaking** within a 6 hours day cruise or a 24 hours overnight sailing. Travelers who dislike heavy boat traffic should book a 2-night vessel routing northeast toward **Bai Tu Long Bay** (Thien Canh Son Cave and Vung Vieng Floating Village, 22 km from port) or southwest into **Lan Ha Bay** via Got Pier (35 km west). Skip onshore artificial theme parks if you only have 1 day; spend your budget on a 25 minutes amphibious seaplane flight ($110.00 to $140.00) or an upgraded balcony cabin ($150.00 to $260.00) that reaches quiet anchorages before 16:30.
+Prioritize **Route 2 (Bo Hon Island Corridor)** if you want the classic combination of **Sung Sot Cave**, **Ti Top Island**, and **Luon Cave kayaking** within a 6 hours day cruise or a 24 hours overnight sailing. Travelers who dislike heavy boat traffic should book a 2-night vessel routing northeast toward **Bai Tu Long Bay** (Thien Canh Son Cave and Vung Vieng Floating Village, 22 km from port) or southwest into **Lan Ha Bay** via Dong Bai / Tuan Chau (35 km west). Skip onshore artificial theme parks if you only have 1 day; spend your budget on an upgraded balcony cabin ($150.00 to $260.00) or a 3D2N outer-bay sailing that reaches quiet anchorages before 16:30 (note: Hai Au Aviation permanently ceased Ha Long Bay seaplane tours on April 1, 2026).
 
 ## Comparison Table
 
@@ -28,7 +28,7 @@ The matrix below compares the top seven verified activities across official Ha L
 | **Luon Cave Kayaking (Route 2)** | 14 km southeast | 45 minutes to 60 minutes | 50,000 VND ($2.00) kayak / 30,000 VND ($1.20) sampan | 14:00 to 15:30 or 07:30 before day boats dock |
 | **Ti Top Island Summit & Beach (Route 2)** | 14.5 km southeast | 60 minutes to 75 minutes | Included in 250,000 VND ($10.00) Route 2 ticket | 07:00 to 08:15 or 16:15 to 17:15 for cooler stairs |
 | **Sung Sot Cave Walk (Route 2)** | 15 km southeast | 50 minutes to 65 minutes | Included in 250,000 VND ($10.00) Route 2 ticket | 08:30 to 10:00 ahead of 11:30 day-cruise surge |
-| **Hai Au Seaplane Scenic Flight** | 0 km (Villa T7, Bến Tuần Châu) | 25 minutes flight | 2,750,000 VND to 3,500,000 VND ($110.00 to $140.00) | 10:30 or 13:30 when maritime haze burns off |
+| **Sun World Queen Cable Car & Sun Wheel** | 0 km (Bai Chay Waterfront) | 45 minutes to 60 minutes | 380,000 VND ($14.60) adult round-trip | 16:00 to 17:30 for elevated aerial bay sunset views |
 | **Tung Sau Pearl Farm (Route 2)** | 16 km southeast | 30 minutes to 45 minutes | Free entry; kayak rental 50,000 VND ($2.00) | 15:30 to 16:45 on overnight cruise itineraries |
 | **Cua Van Floating Village (Route 4)** | 20 km southeast | 60 minutes | Included in 200,000 VND ($8.00) Route 4 ticket | 09:00 to 11:00 via bamboo sampan (50,000 VND) |
 | **Night Squid Fishing (Overnight Anchorages)** | 15 km to 22 km offshore | 90 minutes to 120 minutes | Free onboard activity (0 VND) | 19:45 to 21:45 from October through April |
@@ -68,12 +68,12 @@ The interior divides into two main karst halls linked by a narrow 3 m stone chok
 1. **The Outer Waiting Chamber:** The initial cavern rises to a 20 m ceiling where natural condensation drips down calcite columns, illuminated by warm low-wattage LED floodlights.
 2. **The Inner Cathedral Chamber:** Stepping through the narrow rock portal reveals a massive second vault with a 30 m roof span capable of holding 1,500 visitors at once. Subterranean river currents carved smooth, wave-rippled pockets (*scallops*) across the overhead dome millions of years ago. Local guides point out mineralized formations resembling a banyan tree, a war horse, and a giant tortoise where visitors rub the stone shell for good fortune.
 
-## 4. Fly Over the Karsts with Hai Au Aviation Seaplanes
+## 4. Aerial Bay Vistas: Sun World Queen Cable Car & 2026 Seaplane Cessation
 
-Travelers wanting to grasp the full 1,553 km² scale of the archipelago can board a 12-passenger Cessna Grand Caravan 208B-EX amphibious seaplane operated by **Hai Au Aviation** out of Villa T7 at Bến Tuần Châu (12 km west of Bai Chay via QL18).
+Travelers researching aerial karst photography in 2026 should note a major operational change: **Hai Au Aviation permanently ceased its Ha Long Bay seaplane sightseeing and Hanoi-to-Tuan Chau flight operations on April 1, 2026**, and local Bell 505 sightseeing helicopter tours out of Tuan Chau remain suspended. Do not book third-party vouchers still advertising seaplane or local helicopter loops over the bay.
 
-- **25-Minute Scenic Loop (2,750,000 VND to 3,500,000 VND / $110.00 to $140.00 per seat):** Taxiing down the concrete ramp directly into the water channel, the turboprop aircraft lifts off within 600 m and climbs to a cruising altitude of 150 m to 300 m. During the 25 minutes flight, pilots bank over Dau Be Island, Cong Do, Bo Hon, and Ti Top Island before splashing back down at Tuan Chau Marina.
-- **Hanoi Noi Bai (HAN) to Ha Long Bay Charter Transfer (5,500,000 VND to 9,200,000 VND / $220.00 to $368.00):** Combines a 45 minutes cross-country flight from Terminal 1 at Noi Bai Airport (105 km west) with a 15 minutes low-altitude scenic pass over the limestone towers, saving 2 hours of highway driving along CT04.
+- **Sun World Queen Cable Car & Sun Wheel (380,000 VND / $14.60 adult round-trip; 280,000 VND child 1.0–1.4m):** The active high-altitude panorama over Ha Long Bay operates out of Bai Chay (`9 Ha Long Road`), crossing `2.2 km` above Cua Luc Strait on `188.88 m` Tower T1 to Ba Deo Hill's `215 m` Sun Wheel observation deck.
+- **Ti Top Island Summit & Bai Tho Ridge Alternatives:** On the water, climbing Ti Top Island's `400` stone steps (`91 m` elevation, included in your `310,000 VND` Route 2 ticket) delivers the premier `360-degree` elevated view across Bo Hon Island and core cruise anchorages.
 
 ## 5. Inspect Oyster Grafting at Tung Sau Pearl Farm & Night Squid Fishing
 
@@ -86,7 +86,7 @@ After dinner around 19:45, overnight vessels anchored near Luon Cave or Lom Bo I
 Executing a smooth trip from Hanoi to the bay requires coordinating expressway departures with mandatory port check-in windows:
 
 1. **Step 1 — Book Hanoi Old Quarter Pickup (06:00 to 08:00):** For a 6 hours day cruise, board a 9-seat DCar limousine along Phố Cổ (Old Quarter) at 06:15 to cover the 160 km CT04 Hanoi–Hai Phong–Ha Long Expressway in 2.5 hours, arriving at port by 08:45. For overnight cruises, depart Hanoi between 08:00 and 08:30 to arrive at Bến Tuần Châu (Lot 25) or Sun World Port by 11:30.
-2. **Step 2 — Complete Port Manifest & Boarding (11:30 to 12:15):** Present your original passport at the terminal counter so cruise staff can clear the Quang Ninh Port Authority passenger manifest and validate your 290,000 VND ($11.60) to 310,000 VND ($12.40) sightseeing and port coupon.
+2. **Step 2 — Complete Port Manifest & Boarding (11:30 to 12:15):** Present your original passport at the terminal counter so cruise staff can clear the Quang Ninh Port Authority passenger manifest and validate your 310,000 VND ($11.90) sightseeing and port coupon (`250,000 VND` bay fee + `60,000 VND` port fee).
 3. **Step 3: Afternoon Core Excursions (14:00 to 17:15):** Disembark via tender boat (10 minutes transfer) for Luon Cave kayaking (45 minutes) and Ti Top Island beach/summit (60 minutes) before enjoying 17:30 sunset happy hour on the sundeck.
 4. **Step 4: Dawn Cave Walk & Disembarkation (06:30 to 11:00 Next Day):** Practice 30 minutes of sundeck Tai Chi at 06:15, tour Sung Sot Cave from 07:45 to 08:45 before day boats arrive, clear cabin bills at 09:30, eat brunch at 09:45, and step ashore at 11:00 for the 2.5 hours return drive reaching Hanoi by 14:30.
 
@@ -94,9 +94,9 @@ Executing a smooth trip from Hanoi to the bay requires coordinating expressway d
 
 Even when booking an all-inclusive cruise, understanding the underlying government fee structure prevents double-charging by third-party agencies:
 
-- **Route 1 Sightseeing Ticket (Thien Cung & Dau Go Caves, 4 hours):** 250,000 VND ($10.00) per adult; 40,000 VND ($1.60) port fee; total 290,000 VND ($11.60).
-- **Route 2 Sightseeing Ticket (Sung Sot Cave, Ti Top, Luon Cave, 6 hours):** 250,000 VND ($10.00) per adult; 40,000 VND ($1.60) Tuan Chau Port fee or 60,000 VND ($2.40) Sun World Port fee; total 290,000 VND to 310,000 VND ($11.60 to $12.40).
-- **Overnight Anchorage Statutory Ticket (Route 2 + 1 Night on Bay):** 550,000 VND ($22.00) to 590,000 VND ($23.60) per adult, included inside standard 2-day/1-night cruise packages (3,500,000 VND to 8,500,000 VND / $140.00 to $340.00 per person).
+- **Route 1 Sightseeing Ticket (Thien Cung & Dau Go Caves, 4 hours):** 250,000 VND ($9.60) per adult Quang Ninh bay fee + 60,000 VND ($2.30) passenger port fee (standardized at both Tuan Chau Marina and Ha Long International Cruise Port); official total 310,000 VND ($11.90).
+- **Route 2 Sightseeing Ticket (Sung Sot Cave, Ti Top, Luon Cave, 6 hours):** 250,000 VND ($9.60) per adult Quang Ninh bay fee + 60,000 VND ($2.30) passenger port fee at Tuan Chau Marina or Ha Long International Cruise Port (Sun Port); official total 310,000 VND ($11.90).
+- **Overnight Anchorage Statutory Ticket (Route 2 + 1 Night on Bay):** 550,000 VND ($21.15) bay permit + 60,000 VND ($2.30) port fee = 610,000 VND ($23.45) per adult, included inside standard 2-day/1-night cruise packages (3,500,000 VND to 8,500,000 VND / $135.00 to $327.00 per person).
 - **Hanoi–Ha Long CT04 Limousine Transfer:** 250,000 VND to 350,000 VND ($10.00 to $14.00) one-way per seat (500,000 VND to 700,000 VND / $20.00 to $28.00 round-trip); private 4-seat sedan charter costs 1,600,000 VND to 1,900,000 VND ($64.00 to $76.00) each way.
 - **Onboard Beverage & Tipping Benchmarks:** Canned local beer costs 45,000 VND to 65,000 VND ($1.80 to $2.60); cocktails run 140,000 VND to 220,000 VND ($5.60 to $8.80); recommended crew gratuity is 150,000 VND to 250,000 VND ($6.00 to $10.00) per guest per day.
 
@@ -118,7 +118,7 @@ Swimming is restricted to roped, lifeguard-monitored zones, specifically the 250
 When wind speeds in the Gulf of Tonkin exceed Beaufort Force 6 (39 km/h to 49 km/h) during the June–September storm season, the Quang Ninh Port Authority suspends all departure permits. Legitimate operators refund 100% of unused cruise fares or rebook your trip onto a land tour in Ninh Binh (190 km southwest).
 
 ### Are drone flights permitted over Ha Long Bay?
-No. Operating a drone (UAV) over Ha Long Bay without an advance written permit from the Operations Department of the Ministry of National Defense in Hanoi is illegal. Cruise captains and border police actively confiscate unauthorized drones due to nearby naval radar installations and low-flying seaplanes operating at 150 m altitude.
+No. Operating a drone (UAV) over Ha Long Bay without an advance written permit from the Operations Department of the Ministry of National Defense in Hanoi is illegal. Cruise captains and border police actively confiscate unauthorized drones due to nearby naval radar installations and strict coastal airspace restrictions.
 
 ## Internal Next Steps
 

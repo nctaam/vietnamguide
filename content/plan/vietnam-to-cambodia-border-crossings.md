@@ -7,11 +7,11 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1890
+word_count: 1896
 ---
 # Vietnam to Cambodia Border Crossings: Routes & Visas (2026)
 
-Vietnam and Cambodia share a `1,158 km` land and river frontier stretching from the Gulf of Thailand in Kien Giang Province north to the tri-border highlands of Kon Tum and Ratanakiri. Seven primary international checkpoints handle foreign tourist traffic across this boundary in 2026. Choosing the right gate depends on your origin city in southern or central Vietnam, your Cambodian destination, and whether you hold a pre-approved e-Visa or plan to purchase a Cambodian Visa on Arrival at the window.
+Vietnam and Cambodia share a `1,158 km` land and river frontier stretching from the Gulf of Thailand in An Giang Province (formerly Kien Giang) north to the tri-border highlands of Kon Tum and Ratanakiri. Seven primary international checkpoints handle foreign tourist traffic across this boundary in 2026. Choosing the right gate depends on your origin city in southern or central Vietnam, your Cambodian destination, and whether you hold a pre-approved e-Visa or plan to purchase a Cambodian Visa on Arrival at the window.
 
 Overland buses between Ho Chi Minh City and Phnom Penh funnel through Moc Bai – Bavet (`230 km`, `6 to 6.5 hours`, `$24 to $32 USD`). Travelers already exploring the Mekong Delta save hours of backtracking by boarding a morning speedboat from Chau Doc via Song Tien – Kaam Samnor (`135 km`, `5 hours`, `$35 to $65 USD`) or crossing the coastal Ha Tien – Prek Chak gate (`9 km` from Ha Tien town) straight into Kep and Kampot.
 
@@ -25,10 +25,10 @@ All seven international checkpoints below process foreign passports between `07:
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Moc Bai** (Tay Ninh) | **Bavet** (Svay Rieng) | Ho Chi Minh City <-> Phnom Penh (`230 km`, QL22 / NR1) | `07:00–22:00` | Accepted | Accepted | Accepted |
 | **Song Tien / Vinh Xuong** (An Giang) | **Kaam Samnor** (Kandal) | Chau Doc <-> Phnom Penh Mekong Speedboat (`135 km`) | `07:00–17:30` | Accepted | Accepted | Accepted |
-| **Ha Tien / Xa Xia** (Kien Giang) | **Prek Chak** (Kampot) | Phu Quoc / Ha Tien <-> Kep (`25 km`) & Kampot (`45 km`) | `06:00–18:00` | Accepted | Accepted | Accepted |
+| **Ha Tien / Xa Xia** (An Giang, formerly Kien Giang) | **Prek Chak** (Kampot) | Phu Quoc / Ha Tien <-> Kep (`25 km`) & Kampot (`45 km`) | `06:00–18:00` | Accepted | Accepted | Accepted |
 | **Tinh Bien** (An Giang) | **Phnom Den** (Takeo) | Chau Doc (`25 km`) <-> Takeo (`55 km`) & Phnom Penh (`125 km`) | `07:00–18:00` | Accepted | Accepted | Accepted |
 | **Xa Mat** (Tay Ninh) | **Trapeang Phlong** (Tbong Khmum) | Tay Ninh <-> Kampong Cham (`110 km`) | `07:00–18:00` | Accepted | Accepted | Accepted |
-| **Hoa Lu** (Binh Phuoc) | **Trapeang Sre** (Kratie) | Binh Phuoc (`QL13`) <-> Snoul & Kratie (`105 km`) | `07:00–17:30` | Accepted | Accepted | Accepted |
+| **Hoa Lu** (Dong Nai, formerly Binh Phuoc) | **Trapeang Sre** (Kratie) | Dong Nai / former Binh Phuoc (`QL13`) <-> Snoul & Kratie (`105 km`) | `07:00–17:30` | Accepted | Accepted | Accepted |
 | **Le Thanh** (Gia Lai) | **Oyadav** (Ratanakiri) | Pleiku (`75 km`, QL19) <-> Banlung (`70 km`) | `07:00–17:30` | Accepted | **Not Accepted** (VoA Only) | Accepted |
 
 ## Detailed Breakdown of Major Cross-Border Corridors
@@ -45,7 +45,7 @@ For travelers linking the Mekong Delta with Phnom Penh, the international river 
 - **2026 Operators & Fares**: **Hang Chau Tourist Express** (`$35 to $40 USD` / `880,000 to 1,000,000 VND`), **Mandarin / Blue Cruiser** (`$38 to $45 USD`), and **Victoria Speedboat** (`$48 to $65 USD` / `1,200,000 to 1,625,000 VND`).
 - **Logistics**: Boats clear Vietnamese exit formalities on the bank of the Tien River at Song Tien (`Cửa khẩu Vĩnh Xương`) and motor `1.5 km` upstream to the floating pontoon at Kaam Samnor for Cambodian Visa on Arrival or e-Visa verification. Read our complete [Vietnam to Cambodia Boat Guide](/plan/vietnam-to-cambodia-boat-guide/) for pier locations, boat classes, and river checkpoint steps. To reach Chau Doc the afternoon before departure, review our [Ho Chi Minh City to Chau Doc Transport](/plan/ho-chi-minh-city-to-chau-doc-transport/) guide.
 
-### 3. Ha Tien / Xa Xia (Kien Giang) – Prek Chak (Kampot): The Gulf of Thailand Coastal Gate
+### 3. Ha Tien / Xa Xia (An Giang, formerly Kien Giang) – Prek Chak (Kampot): The Gulf of Thailand Coastal Gate
 Located `9 km` northwest of Ha Tien town center and `11 km` from the Ha Tien Ferry Terminal (where Superdong and Phu Quoc Express catamarans arrive from Phu Quoc Island in `75 to 90 minutes` for `230,000 to 250,000 VND` / `$9.20 to $10.00 USD`), the Ha Tien (Xa Xia) – Prek Chak checkpoint is the gateway to Cambodia's southern coast.
 - **Onward Distances & Fares from Prek Chak**: Once stamped into Cambodia at Prek Chak, shared minivans and private taxis wait outside the barrier. **Kep** (Crab Market and Kep Beach) is only `25 km` west (`30 to 40 minutes`, `$15 to $20 USD` for a private 4-seat taxi or `$7 to $9 USD` by minivan). **Kampot** lies `45 km` northwest (`55 to 70 minutes`, `$25 to $30 USD` private taxi or `$10 to $12 USD` minivan). **Sihanoukville** (for Koh Rong ferries) is `145 km` west along National Road `NR33` and `NR3` (`3 to 3.5 hours`, `$55 to $65 USD` private car or `$16 to $20 USD` shuttle).
 - **Connecting from the Delta**: If you are traveling overland from Can Tho to Ha Tien before crossing into Kampot, see our [Can Tho to Ha Tien Transport](/plan/can-tho-to-ha-tien-transport/) guide for bus schedules (`200 km`, `4.5 to 5 hours`, `170,000 to 210,000 VND`).
@@ -56,7 +56,7 @@ If you miss the `07:30` morning boats in Chau Doc or travel during low-water can
 ### 5. Xa Mat, Hoa Lu & Le Thanh: Central Highlands & Northeastern Cambodia Gates
 Three northern checkpoints serve overland motorcyclists, cyclists, and independent travelers heading toward Kampong Cham, Kratie (Irrawaddy dolphin river pools), Mondulkiri, and Ratanakiri:
 - **Xa Mat (Tay Ninh) – Trapeang Phlong (Tbong Khmum)**: Located `150 km` northwest of Ho Chi Minh City on Highway `QL22B`. Useful for reaching Kampong Cham (`110 km` west on Cambodia `NR7`).
-- **Hoa Lu (Binh Phuoc) – Trapeang Sre (Kratie)**: Located `145 km` north of Ho Chi Minh City at the end of Highway `QL13` (`3.5 hours` from Mien Dong Bus Station via Lộc Ninh). From Trapeang Sre, it is `20 km` to Snoul junction and `105 km` north on `NR7` to Kratie (`2 hours`, `$30 to $40 USD` taxi) or `135 km` east on `NR76` to Sen Monorom in Mondulkiri Province.
+- **Hoa Lu (Dong Nai, formerly Binh Phuoc) – Trapeang Sre (Kratie)**: Located `145 km` north of Ho Chi Minh City at the end of Highway `QL13` (`3.5 hours` from Mien Dong Bus Station via Lộc Ninh). From Trapeang Sre, it is `20 km` to Snoul junction and `105 km` north on `NR7` to Kratie (`2 hours`, `$30 to $40 USD` taxi) or `135 km` east on `NR76` to Sen Monorom in Mondulkiri Province.
 - **Le Thanh (Gia Lai) – Oyadav (Ratanakiri)**: Located in Vietnam's Central Highlands, `75 km` west of Pleiku along Highway `QL19` (`90 minutes` by local bus or taxi, `800,000 VND` / `$32 USD`). Across the gate at Oyadav, Cambodia's `NR78` leads `70 km` west (`75 minutes`) to Banlung, the provincial capital of Ratanakiri (`$20 to $25 USD` taxi). **Crucial 2026 Visa Alert**: While Le Thanh accepts the Vietnam 90-day e-Visa (`evisa.gov.vn`), Oyadav **does not accept the Cambodian e-Visa** (`evisa.gov.kh`). Travelers entering Cambodia at Oyadav must purchase a Cambodian **Visa on Arrival** (`$30 USD` cash + `1 passport photo`) at the border booth.
 
 ## Step-by-Step Overland Border Clearance Protocol

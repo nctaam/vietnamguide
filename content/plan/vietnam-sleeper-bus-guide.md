@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1517
+word_count: 1518
 ---
 # Vietnam Sleeper Bus Guide: Cabin vs Sleeper & Safety (2026)
 
@@ -67,7 +67,7 @@ From Hanoi or Tam Coc (Ninh Binh) south to Phong Nha (400 km, 7.5 hours), Hue (5
 
 Southern Vietnam's CT01 and CT02 expressways have slashed southern drive times:
 
-- **Ho Chi Minh City to Da Lat (305 km, 6.5 hours to 7.5 hours, 350,000 VND to 480,000 VND):** Top operators climbing the 1,500 m plateau include **FUTA Bus Lines (`Phương Trang`)**, **Thành Bưởi**, **Kumho Samco**, and **Phong Phú Limousine**.
+- **Ho Chi Minh City to Da Lat (305 km, 6.5 hours to 7.5 hours, 350,000 VND to 480,000 VND):** Top operators climbing the 1,500 m plateau include **FUTA Bus Lines (`Phương Trang`)**, **Tiến Oanh**, **Long Vân Limousine**, and **Phong Phú Limousine**.
 - **Ho Chi Minh City to Mui Ne (215 km via CT01, 2.5 hours to 3 hours, 200,000 VND to 350,000 VND):** Operated via the new expressway by **FUTA Bus Lines**, **Hạnh Cafe**, and **Kumho Samco**.
 - **Ho Chi Minh City to Nha Trang (430 km, 8 hours, 380,000 VND to 550,000 VND) & Can Tho (170 km via CT01/CT02, 3 hours, 165,000 VND to 220,000 VND):** Dominated by **FUTA Bus Lines (`Phương Trang`)** (`futabus.vn`), whose famous orange fleet enforces strict GPS speed limits, bans roadside passenger-stuffing, and provides free 16-seat station shuttle vans (*Xe Trung Chuyển*) to your hotel door.
 

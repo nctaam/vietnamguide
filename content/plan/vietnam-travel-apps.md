@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1490
+word_count: 1499
 ---
 # Best Travel Apps for Vietnam (2026): Rides, Maps & Pay
 
@@ -26,7 +26,7 @@ This field-tested guide covers the 12 essential mobile apps that work reliably f
 | **#3 Be** | Domestic ride-hailing backup | Foreign Visa, Mastercard, cash | `11,000–15,000 VND/km` | Optional |
 | **#4 Vexere** | VIP cabin buses & limousines | International Visa, Mastercard | `165,000–750,000 VND` | No |
 | **#5 12Go Asia / Baolau** | Vietnam Railways trains & ferries | Visa, Mastercard, Amex, PayPal | `$2–$4 USD` booking fee | No |
-| **#6 BusMap / VinBus** | City buses & Metro Line 1 tracker | Free app (pay cash/card on board) | `0–45,000 VND` per ride | No |
+| **#6 BusMap / VinBus** | City buses & Metro Line 1 tracker | Free app (pay cash/card on board) | `7,000–50,000 VND` per ride | No |
 | **#7 WhatsApp** | Tour, cruise & hotel dispatch | Free (linked to home number) | Free (`0 VND`) | **Yes** |
 | **#8 Zalo** | Local Vietnamese messaging & tailors | Registers with foreign `+1/+44/+61` | Free (`0 VND`) | Recommended |
 | **#9 Google Translate** | Offline menu & pharmacy lens | Free (download `45 MB` Viet pack) | Free (`0 VND`) | **Yes** (on Wi-Fi) |
@@ -75,7 +75,7 @@ Because the official **Vietnam Railways (`dsvn.vn`)** payment gateway routinely 
 
 - **Hanoi Public Transit:** Track the orange **#86 Airport Express Bus** (45,000 VND / $1.80 USD, 50 minutes from Noi Bai Airport Terminal 1 and Terminal 2 directly to Long Bien, Hoan Kiem Lake, and Hanoi Railway Station), budget **#17** (15,000 VND), and **#47A** from Long Bien to Bat Trang Ceramic Village (7,000 VND / $0.28 USD).
 - **Ho Chi Minh City Transit:** Track airport buses **#109** and **#152** from Tan Son Nhat Airport to District 1 (5,000 VND to 15,000 VND, 30 minutes) and connect to **Metro Line 1 (`Bến Thành – Suối Tiên`)**, which runs 19.7 km across 14 underground and elevated stations for 7,000 VND to 20,000 VND ($0.28 to $0.80 USD) with contactless Visa or Mastercard tap-in at the gates.
-- **Phu Quoc Free VinBus:** Use **VinBus** or BusMap to track the **free `0 VND` electric VinBus Routes `17 & 19`** linking Phu Quoc Airport (PQC), Duong Dong Night Market, and Grand World every 15 minutes to 30 minutes day and night.
+- **Phu Quoc Electric VinBus:** Use **VinBus** or BusMap to track electric **VinBus Routes `17 & 19` (`20,000–50,000 VND` since Jan 1, 2026; internal North Island V-series shuttles remain free)** linking Phu Quoc Airport (PQC), Duong Dong Night Market, and Grand World every 15 minutes to 30 minutes day and night.
 
 ---
 

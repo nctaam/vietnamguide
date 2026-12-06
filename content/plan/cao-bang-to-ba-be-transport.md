@@ -7,11 +7,11 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1593
+word_count: 1595
 ---
 # Cao Bang to Ba Be Transport (2026): Bus vs Car
 
-Linking **Cao Bang City (*Thành phố Cao Bằng*, gateway to Ban Gioc Waterfall)** with **Ba Be Lake National Park (*Hồ Ba Bể* in Bac Kan Province)** spans **120 to 135 kilometers** of winding northeast mountain highway across **National Route 3 (QL3)**, **National Route 34 (QL34)**, and **Provincial Road DT254 / QL279**. Combining these two destinations into a 4-to-5-day Northeast Vietnam loop (Hanoi → Ba Be Lake → Cao Bang → Ban Gioc → Hanoi) is one of the smartest routing decisions in northern Vietnam: it breaks up the grueling 7-hour Hanoi–Cao Bang highway haul and pairs Southeast Asia's largest cross-border waterfall with Vietnam's largest natural alpine freshwater lake.
+Linking **Cao Bang City (*Thành phố Cao Bằng*, gateway to Ban Gioc Waterfall)** with **Ba Be Lake National Park (*Hồ Ba Bể* in Thai Nguyen Province, formerly Bac Kan)** spans **120 to 135 kilometers** of winding northeast mountain highway across **National Route 3 (QL3)**, **National Route 34 (QL34)**, and **Provincial Road DT254 / QL279**. Combining these two destinations into a 4-to-5-day Northeast Vietnam loop (Hanoi → Ba Be Lake → Cao Bang → Ban Gioc → Hanoi) is one of the smartest routing decisions in northern Vietnam: it breaks up the grueling 7-hour Hanoi–Cao Bang highway haul and pairs Southeast Asia's largest cross-border waterfall with Vietnam's largest natural alpine freshwater lake.
 
 However, because **Ba Be Lake is a rural national park basin (Pac Ngoi and Bo Lu Tay stilt villages) rather than a provincial highway city**, inter-provincial buses do not always drive all the way to the lakeshore unless you board the right local minivan or arrange a direct transfer. This 2026 operational guide details every transport option between Cao Bang and Ba Be Lake, including exact VND fares, morning departure schedules, the **Tinh Tuc & Pia Oac mountain pass route**, and where to change vehicles if taking a Bac Kan bus.
 
@@ -66,7 +66,7 @@ Every established guesthouse in Cao Bang City (*Primrose Homestay*, *Cao Bang Ec
 - **One-Way Motorbike Rental & Easy Rider Tours**: Local operators in Cao Bang City (*Cao Bang Motorbike Rental*, *QT Motorbikes*) and Ha Giang offer one-way bike drop-offs or **2-to-3-day Easy Rider loops** connecting **Cao Bang → Ban Gioc → Ba Be Lake** (950,000–1,250,000 VND/day including fuel, guide, and luggage strapping).
 
 > [!WARNING]
-> **Park Entry Ticket Booth & Summer Monsoon Landslide Check**: All vehicles entering Ba Be National Park via the Cho Ra / TL254 entrance gate pause briefly at the **Park Ranger Ticket Kiosk (46,000–60,000 VND per person entrance fee)**. During peak summer rains (**July and August**), check with your homestay before taking **DT212 over Pia Oac Pass**, as heavy afternoon downpours can trigger minor mudslides; when wet, stick to the wider **QL3 – Na Phac – Cho Ra** road.
+> **Park Entry Ticket Booth & Summer Monsoon Landslide Check**: All vehicles entering Ba Be National Park via the Cho Ra / TL254 entrance gate pause briefly at the **Park Ranger Ticket Kiosk (70,000 VND per adult entrance fee; 40,000 VND child)**. During peak summer rains (**July and August**), check with your homestay before taking **DT212 over Pia Oac Pass**, as heavy afternoon downpours can trigger minor mudslides; when wet, stick to the wider **QL3 – Na Phac – Cho Ra** road.
 
 ---
 
@@ -83,7 +83,7 @@ Mapping exact town-to-town distances clarifies why private cars and motorbikes t
 | **QL34/DT212: Nguyen Binh → Tinh Tuc → Phia Oac Saddle** | 35 km (79 km cum.) | 60 minutes | Climbs to 1,300 m Kolia Tea Estate | Optional 4 km (15 mins) spur toward 1,931 m summit |
 | **DT212: Phia Oac Saddle → Cho Ra → Pac Ngoi** | 49 km (128 km cum.) | 80 minutes | Steep southern switchbacks into park | Private 7-seat SUV full run: 1,800,000 VND to 2,200,000 VND ($72–$88) |
 
-Once you pass the ranger gate 16 km west of Cho Ra, budget for Ba Be National Park's regulated on-the-ground tariffs in cash. Standard park conservation admission costs 46,000 VND ($1.85 USD) to 60,000 VND ($2.40 USD) per adult, while students and children pay 23,000 VND ($0.90 USD). Official cooperative motorized wooden longboats at Pac Ngoi and Bo Lu docks hold up to 12 passengers per charter. A short 3-hour central lake tour (Widow Island, An Ma Temple, and Fairy Pond) runs 450,000 VND to 550,000 VND ($18.00 to $22.00 USD) per boat. Extending into the full 5-to-6-hour circuit covering 22 km of water through Puong Cave and Dau Dang Waterfall costs 700,000 VND to 850,000 VND ($28.00 to $34.00 USD).
+Once you pass the ranger gate 16 km west of Cho Ra, budget for Ba Be National Park's regulated on-the-ground tariffs in cash. Standard park conservation admission costs 70,000 VND ($2.70 USD) per adult (revised under Resolution 05/2022/NQ-HDND), while students and children pay 40,000 VND ($1.55 USD). Official cooperative motorized wooden longboats at Pac Ngoi and Bo Lu docks hold up to 12 passengers per charter. A short 3-hour central lake tour (Widow Island, An Ma Temple, and Fairy Pond) runs 450,000 VND to 550,000 VND ($18.00 to $22.00 USD) per boat. Extending into the full 5-to-6-hour circuit covering 22 km of water through Puong Cave and Dau Dang Waterfall costs 700,000 VND to 850,000 VND ($28.00 to $34.00 USD).
 
 Independent travelers also pay 35,000 VND ($1.40 USD) to explore Hua Ma Cave 6 km south of Pac Ngoi (15 minutes by scooter), 150,000 VND to 200,000 VND ($6.00 to $8.00 USD) for a half-day double kayak, and 350,000 VND to 750,000 VND ($14.00 to $30.00 USD) per night for a private Tay stilt-house room. Family dinners featuring grilled lake fish cost 150,000 VND to 200,000 VND ($6.00 to $8.00 USD) per guest. Coordinate both ends of your Northeast loop with our [Ba Be Lake travel guide](/destinations/ba-be-lake-travel-guide/), [Cao Bang travel guide](/destinations/cao-bang-travel-guide/), and [Hanoi to Ba Be transport guide](/plan/hanoi-to-ba-be-transport/).
 

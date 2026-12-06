@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1599
+word_count: 1606
 ---
 # Hoi An vs Hue: Architecture, Cuisine, Atmosphere, and Itinerary Allocation
 
@@ -27,7 +27,7 @@ Huế, by contrast, served from 1802 to 1945 as the imperial capital of the thir
 
 ## Comparison Table: Hoi An vs Hue Specifications
 
-| Analytical Dimension | Hội An (Quảng Nam Province) | Huế (Thừa Thiên Huế Province) |
+| Analytical Dimension | Hội An (Da Nang City, formerly Quang Nam) | Huế (Hue City, formerly Thua Thien Hue) |
 | :--- | :--- | :--- |
 | **UNESCO Heritage Core** | 15th–19th century trading port; 1,107 timber buildings | 1802–1945 Nguyễn Dynasty Citadel & Perfume River tombs |
 | **Urban Navigation Scale** | Compact 1.5 km pedestrian zone; explored on foot or bike | Expansive 15 km radius; requires GrabCar, private car, or scooter |
@@ -91,7 +91,7 @@ Connecting [Hue to Hoi An](/plan/hue-to-hoi-an-transport/) requires crossing the
 1. **Step 1: Transfer 30 km Between Hội An and Ga Đà Nẵng**:
    - Hội An has no railway station. Book a GrabCar or private taxi covering the 30 km route from your Hội An hotel to Ga Đà Nẵng (791 Đường Hải Phòng) in 45 minutes for 320,000 VND to 380,000 VND ($12.80 to $15.20 USD).
 2. **Step 2: Ride the Central Heritage Train (`HD1`, `HD2`, `HD3`, `HD4`) or Express Rail (`SE1`, `SE3`, `SE19`)**:
-   - Operated by Vietnam Railways across 103 km of cliffside track between Ga Đà Nẵng and Ga Huế (02 Đường Bùi Thị Xuân), the **Connecting Central Heritage** trains take 3 hours 00 minutes to 3 hours 15 minutes and pause for 10 minutes at Ga Lăng Cô for bay photos. Northbound `HD2` departs Đà Nẵng at 07:50 (arrives Huế 11:05) and `HD4` departs at 15:00 (arrives 17:45); southbound `HD1` departs Huế at 07:45 (arrives Đà Nẵng 10:35) and `HD3` departs at 14:25 (arrives 17:40). Soft-seat tickets cost 180,000 VND to 231,000 VND ($7.10 to $9.10 USD). Mainline trains `SE1`, `SE3`, and `SE19` run the same track in 2 hours 30 minutes for 110,000 VND to 165,000 VND ($4.40 to $6.60 USD).
+   - Operated by Vietnam Railways across 103 km of cliffside track between Ga Đà Nẵng and Ga Huế (02 Đường Bùi Thị Xuân), the **Connecting Central Heritage** trains take 3 hours 00 minutes to 3 hours 15 minutes and pause for 10 minutes at Ga Lăng Cô for bay photos. Northbound `HD2` departs Đà Nẵng at 07:50 (arrives Huế 11:05) and `HD4` departs at 15:00 (arrives 17:45); southbound `HD1` departs Huế at 07:45 (arrives Đà Nẵng 10:35) and `HD3` departs at 14:25 (arrives 17:40). Soft-seat tickets cost 207,000 VND to 234,000 VND ($7.95 to $9.00 USD; VIP seats 395,000–407,000 VND). Mainline trains `SE1`, `SE3`, and `SE19` run the same track in 2 hours 30 minutes for 110,000 VND to 165,000 VND ($4.25 to $6.35 USD).
 3. **Step 3: Compare Direct Road Options (VIP Limousine vs Private Car Over the Pass)**:
    - **Shared 9-Seat Limousine Van**: Runs door-to-door between Huế and Hội An via the 6.28-kilometer Hải Vân Tunnel on `QL1A` in 2 hours 45 minutes for 220,000 VND to 280,000 VND ($8.80 to $11.20 USD) per seat.
    - **Private Sightseeing Car via Hải Vân Summit**: Hiring a 4-seat sedan for 1,350,000 VND to 1,600,000 VND ($54.00 to $64.00 USD) across 3.5 hours to 4.5 hours lets you drive up the 21 km coastal switchbacks to Hải Vân Quan bunker (496 meters altitude), stop for 30 minutes at Lập An oyster lagoon, and visit the Marble Mountains (`Ngũ Hành Sơn`, 40,000 VND / $1.60 USD entry + 15,000 VND / $0.60 USD elevator) en route.

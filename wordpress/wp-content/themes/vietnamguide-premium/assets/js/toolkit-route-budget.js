@@ -16,7 +16,7 @@
         var costUrl = payload.costUrl || '/plan/vietnam-travel-cost/';
         if (!routeData || !routeData.modes) return;
 
-        var FX = (window.VGToolkit && window.VGToolkit.FX) || { USD_TO_VND: 25500, USD_TO_EUR: 0.92, USD_TO_GBP: 0.78, USD_TO_AUD: 1.52 };
+        var FX = (window.VGToolkit && window.VGToolkit.FX) || { USD_TO_VND: 26000, USD_TO_EUR: 0.92, USD_TO_GBP: 0.77, USD_TO_AUD: 1.53 };
         var USD_TO_VND = FX.USD_TO_VND;
         var USD_TO_EUR = FX.USD_TO_EUR;
         var USD_TO_GBP = FX.USD_TO_GBP;

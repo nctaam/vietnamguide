@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2084
+word_count: 2088
 ---
 # Hanoi to Sapa: Sleeper Train vs Sleeper Bus (2026)
 
@@ -75,7 +75,7 @@ Because meter-gauge tracks cannot climb a 10% alpine grade, all trains terminate
 
 - **Shared 16-Seat Tourist Minivans:** Pre-booked through your train operator or purchased at the regulated ticket booth in the station forecourt for **60,000 VND to 80,000 VND ($2.40 to $3.20 USD)** per passenger (or **120,000 VND / $4.80 USD** for a 9-seat Chapa luxury limousine van). Vans depart within 15 minutes of train arrival and drop passengers at central Sa Pa hotels by 07:00 AM.
 
-- **Public Bus Route 01 (Lao Cai to Sa Pa):** Blue-and-yellow municipal buses parked on the left side of the station square depart every 20 minutes to 30 minutes from 05:45 to 19:00, charging **40,000 VND ($1.60 USD)** per person to the Sa Pa Stone Church.
+- **Public Bus Route 01 (Lao Cai to Sa Pa):** Blue-and-yellow municipal buses parked on the left side of the station square depart every 20 minutes to 30 minutes from 05:45 to 19:00, charging **26,000–28,000 VND ($1.00–$1.10 USD)** per person to the Sa Pa Stone Church.
 
 - **Private 4-Seat or 7-Seat Taxi (Mai Linh or Xanh SM Electric Taxi):** Costs **380,000 VND to 500,000 VND ($15.20 to $20.00 USD)** to central Sa Pa town (45 minutes), or **600,000 VND to 700,000 VND ($24.00 to $28.00 USD)** directly down to eco-lodges in Lao Chai and Ta Van valleys (45 km total, 70 minutes).
 

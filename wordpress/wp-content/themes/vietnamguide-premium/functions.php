@@ -372,7 +372,7 @@ function vg_primary_menu_fallback(): void
             echo '<span class="vg-megamenu-heading">Central & Coast</span>';
             echo '<ul class="vg-megamenu-links">';
             echo '<li><a href="' . esc_url(vg_home_url('destinations/best-things-to-do-in-hoi-an')) . '"><strong>Hoi An</strong> <span>Ancient Town & Coastal Base</span></a></li>';
-            echo '<li><a href="' . esc_url(vg_home_url('compare/da-nang-vs-hoi-an')) . '"><strong>Da Nang</strong> <span>Coastal Hub & Flight Transit</span></a></li>';
+            echo '<li><a href="' . esc_url(vg_home_url('destinations/da-nang-travel-guide')) . '"><strong>Da Nang</strong> <span>Coastal Hub & Flight Transit</span></a></li>';
             echo '<li><a href="' . esc_url(vg_home_url('destinations/phong-nha-travel-guide')) . '"><strong>Phong Nha</strong> <span>Cave Systems & Karsts</span></a></li>';
             echo '<li><a href="' . esc_url(vg_home_url('destinations/hue-imperial-city-guide')) . '"><strong>Hue</strong> <span>Imperial Citadels & Cuisine</span></a></li>';
             echo '</ul>';
@@ -388,8 +388,8 @@ function vg_primary_menu_fallback(): void
             echo '</div>';
             echo '</div>';
             echo '<div class="vg-megamenu-footer">';
-            echo '<span class="vg-megamenu-meta">GAZETTEER NO. 45 // 282 VETTED FIELD ROUTES</span>';
-            echo '<a href="' . esc_url(vg_home_url('destinations')) . '" class="vg-megamenu-action">View Complete Gazetteer &rarr;</a>';
+            echo '<span class="vg-megamenu-meta">282 Verified Field Guides</span>';
+            echo '<a href="' . esc_url(vg_home_url('destinations')) . '" class="vg-megamenu-action">View All Destinations &rarr;</a>';
             echo '</div>';
             echo '</div>';
             echo '</li>';
@@ -408,7 +408,7 @@ function vg_primary_menu_fallback(): void
             echo '</ul>';
             echo '</div>';
             echo '<div class="vg-megamenu-col">';
-            echo '<span class="vg-megamenu-heading">Route Intelligence</span>';
+            echo '<span class="vg-megamenu-heading">Route Planner</span>';
             echo '<div class="vg-megamenu-card">';
             echo '<strong>Route Matcher in 3 Clicks</strong>';
             echo '<p>Calculate real transit hours and realistic VND budgets between regional corridors.</p>';

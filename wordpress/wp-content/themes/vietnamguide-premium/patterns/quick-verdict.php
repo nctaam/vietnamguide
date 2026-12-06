@@ -16,7 +16,7 @@
 <div class="wp-block-column"><!-- wp:paragraph -->
 <p><strong>Best for</strong></p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
-<p>Travelers seeking culinary depth, historic architecture, dramatic landscapes, and seamless transit connections within a single coherent plan.</p>
+<p>Travelers seeking culinary depth, historic architecture, dramatic landscapes, and reliable transit connections within a single coherent plan.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:paragraph -->

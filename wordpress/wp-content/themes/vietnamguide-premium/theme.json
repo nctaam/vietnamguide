@@ -17,6 +17,8 @@
         { "slug": "deep-river-blue", "color": "#173B56", "name": "Deep River Blue" },
         { "slug": "quiet-gold", "color": "#B98739", "name": "Quiet Gold" },
         { "slug": "clay-coral", "color": "#C95F4A", "name": "Clay Coral" },
+        { "slug": "clay-coral-text", "color": "#A43B27", "name": "Clay Coral Text" },
+        { "slug": "muted-slate", "color": "#555E65", "name": "Muted Slate" },
         { "slug": "white", "color": "#FFFFFF", "name": "White" }
       ]
     },

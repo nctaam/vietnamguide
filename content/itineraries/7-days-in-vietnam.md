@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2225
+word_count: 2228
 ---
 # 7 Days in Vietnam: The Strategic One-Week Route Guide
 
@@ -68,7 +68,7 @@ Arrive at Noi Bai International Airport (HAN). Clear immigration, withdraw Vietn
 
 Take an airport transfer (300,000–350,000 VND) across the Red River into Hanoi's historic Old Quarter. Check into a heritage boutique hotel along Hang Gai or Hang Be. 
 
-Begin your exploration on foot around Hoan Kiem Lake. Visit the red-lacquered Huc Bridge leading to Ngoc Son Temple (30,000 VND entrance). By 18:00, walk through the 36 Guild Streets. Stop at a streetside eatery on Hang Bo or Bat Dan for a steaming bowl of *pho bo tai lan* (seared flank beef noodle soup, 55,000–65,000 VND), followed by an original hot egg coffee (*ca phe trung*, 35,000 VND) at Cafe Giang (39 Nguyen Huu Huan).
+Begin your exploration on foot around Hoan Kiem Lake. Visit the red-lacquered Huc Bridge leading to Ngoc Son Temple (50,000 VND entrance). By 18:00, walk through the 36 Guild Streets. Stop at a streetside eatery on Hang Bo or Bat Dan for a steaming bowl of *pho bo tai lan* (seared flank beef noodle soup, 55,000–65,000 VND), followed by an original hot egg coffee (*ca phe trung*, 35,000 VND) at Cafe Giang (39 Nguyen Huu Huan).
 
 ### Day 2: Hanoi's Dynastic Foundations and French Colonial Boulevards
 
@@ -84,9 +84,9 @@ Dedicate your second morning to Vietnam's intellectual and political history:
 
 Depart your Hanoi hotel at 07:30 AM in a luxury 9-seat limousine van (150,000–220,000 VND per seat) heading south along the CT01 Expressway. Within 90 minutes, the flat urban delta gives way to towering limestone pinnacles rising out of emerald rice paddies.
 
-- **09:30 – Trang An Scenic Landscape Complex**: Board a traditional 4-passenger wooden sampan rowed by local boatwomen. Choose **Route 2**, which navigates through four limestone caves, including the 320-meter Lam Cave, and stops at the historic Vu Lam Royal Guard Post (250,000 VND per passenger).
+- **09:30 – Trang An Scenic Landscape Complex**: Board a traditional 4-passenger wooden sampan rowed by local boatwomen. Choose **Route 2**, which navigates through four limestone caves, including the 320-meter Lam Cave, and stops at the historic Vu Lam Royal Guard Post (300,000 VND per passenger).
 - **13:00 – Goat Meat and Crispy Rice Lunch**: Dine on Ninh Binh’s regional specialties: stir-fried mountain goat with lemongrass (*thit de xao xa ot*) and golden crispy burnt rice cakes (*com chay cha bong*, 120,000–180,000 VND per person).
-- **15:00 – Hang Mua Cave & Dragon Peak**: Climb the 486 carved limestone stairs to the summit ridge of Ngoa Long Mountain (100,000 VND). The summit offers an uninterrupted 360-degree panorama of the Ngo Dong river canyon and Tam Coc's alluvial plains.
+- **15:00 – Hang Mua Cave & Dragon Peak**: Climb the 486 carved limestone stairs to the summit ridge of Ngoa Long Mountain (150,000 VND). The summit offers an uninterrupted 360-degree panorama of the Ngo Dong river canyon and Tam Coc's alluvial plains.
 - **17:30 – Bich Dong Pagoda**: Visit this 15th-century cave temple built into limestone crags, framed by a scenic stone bridge spanning a lotus pond (free admission, 10,000 VND parking). 
 - **Evening Options**: Return to Hanoi via late limousine van, or stay overnight in an eco-lodge among Tam Coc's limestone needles.
 
@@ -94,7 +94,7 @@ Depart your Hanoi hotel at 07:30 AM in a luxury 9-seat limousine van (150,000–
 
 Travel east from Hanoi (or direct from Ninh Binh) along the modern CT04 Expressway to the Gulf of Tonkin (2 to 2.5 hours). 
 
-We recommend selecting cruises departing from Got Pier or Tuan Chau that navigate **Lan Ha Bay** (adjoining the southern rim of Ha Long Bay around Cat Ba Island). Lan Ha Bay features identical limestone karst geology but encounters significantly lower cruise vessel density than Ha Long’s congested central core.
+We recommend selecting cruises departing from Tuan Chau or Dong Bai / Cat Ba that navigate **Lan Ha Bay** (adjoining the southern rim of Ha Long Bay around Cat Ba Island). Lan Ha Bay features identical limestone karst geology but encounters significantly lower cruise vessel density than Ha Long’s congested central core.
 
 - **12:00 – Embarkation**: Board your 4-star or 5-star cruise vessel (ranging from 3,200,000 to 7,500,000 VND per cabin for a 2-day/1-night all-inclusive voyage). Enjoy a welcome drink and buffet lunch as the ship sails into open waters past sea-sculpted limestone islets.
 - **14:30 – Kayaking & Swimming**: Paddle a two-person sea kayak through the tidal arch of Dark & Bright Cave (*Hang Sang Toi*) into a completely enclosed saltwater lagoon surrounded by sheer vertical jungle walls.
@@ -147,8 +147,8 @@ If your travel dates fall between October and January, when Northern Vietnam exp
 ```
 
 1. **Days 1–3: Hoi An Ancient Town**: Land at Da Nang Airport (DAD) and transfer 45 minutes south to Hoi An. Explore lantern-lit pedestrian streets, bike through Cam Chau rice fields to An Bang Beach, and take a basket boat excursion in the Cam Thanh nipa palm forest.
-2. **Days 4–5: Imperial Hue**: Travel over the scenic Hai Van Pass to Hue on the daily "Central Heritage Connection" tourist train HD2 (180,000–231,000 VND). Tour the Imperial Citadel (200,000 VND) and the majestic garden tombs of Tu Duc and Khai Dinh.
-3. **Days 6–7: Da Nang Coastal Hub**: Return south to Da Nang. Visit the Marble Mountains (40,000 VND), see the Dragon Bridge fire-and-water show (Saturday and Sunday at 21:00), and depart from Da Nang International Airport (DAD).
+2. **Days 4–5: Imperial Hue**: Travel over the scenic Hai Van Pass to Hue on the daily "Central Heritage Connection" tourist train HD2 (207,000–234,000 VND). Tour the Imperial Citadel (200,000 VND) and the majestic garden tombs of Tu Duc and Khai Dinh.
+3. **Days 6–7: Da Nang Coastal Hub**: Return south to Da Nang. Visit the Marble Mountains (40,000 VND), see the Dragon Bridge fire-and-water show (Friday, Saturday, and Sunday at 21:00), and depart from Da Nang International Airport (DAD).
 
 > [!TIP]
 > Fly open-jaw if choosing the Central Route: arrive into Da Nang Airport (DAD) and depart from Hue’s Phu Bai Airport (HUI), or vice versa. This eliminates backtracking across the Hai Van Pass.

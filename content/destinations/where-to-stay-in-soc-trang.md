@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1421
+word_count: 1456
 ---
 # Where to Stay in Soc Trang (2026): Best Hotels & Stays
 
@@ -96,7 +96,7 @@ Connecting to Soc Trang and the coastal ferry terminal involves reliable highway
 * **Soc Trang Interprovincial Bus Station (`Bến xe Sóc Trăng`)**: Located at **38 Le Duan Street**, **2 km** southwest of downtown. **Phuong Trang (FUTA Bus Lines)** operates sleeper coaches from Saigon every **30 to 45 minutes** for **180,000–220,000 VND ($7.20–$8.80 USD)** with free local shuttle minibuses.
 * **Can Tho to Soc Trang Connections**: Express minibuses depart Can Tho Central Bus Station every **20 minutes**. The **60 km** journey down QL1A takes **1 hour 15 minutes** and costs **60,000–80,000 VND ($2.40–$3.20 USD)**.
 * **Soc Trang to Tran De Port Shuttle**: Dedicated shuttle minibuses run between Soc Trang city hotels and Tran De docks from **06:00 to 07:00 AM**. Shuttle fares run **40,000–50,000 VND ($1.60–$2.00 USD)**.
-* **Con Dao High-Speed Ferries**: **Superdong** and **Phu Quoc Express** operate vessels from Tran De to Ben Dam Port on Con Dao. Crossing tickets run **390,000–420,000 VND ($15.60–$16.80 USD)** for economy seats. Travel time is **2 hours 15 minutes**.
+* **Con Dao High-Speed Ferries**: **Superdong** and **Phu Quoc Express** operate vessels from Tran De to Ben Dam Port on Con Dao. One-way adult economy tickets run **310,000–363,000 VND ($11.90–$13.95 USD)** on Superdong and **390,000 VND (Mon–Thu) to 450,000 VND (Fri–Sun/holidays)** on Phu Quoc Express (VIP **590,000 VND**, plus **18,000 VND** Ben Dam port fee). Travel time is **1 hour 45 minutes to 2 hours 30 minutes**.
 * **Local Metered Taxis**: **Mai Linh Taxi (`0299 368 6868`)** and **Soc Trang Taxi (`0299 383 8383`)** provide metered transportation. Flag drops cost **11,000 VND**, then **15,000 VND** per km. A private taxi to Tran De runs **420,000–500,000 VND ($17–$20 USD)**.
 
 ---

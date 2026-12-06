@@ -7,11 +7,11 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1503
+word_count: 1515
 ---
 # Ho Chi Minh City to Ben Tre Transport (2026): Van & Bus
 
-Situated **85 kilometers (53 miles) southwest of Ho Chi Minh City** across the cable-stayed **Rach Mieu Bridge (*Cầu Rạch Miễu*)**, **Ben Tre Province (*Bến Tre*)** is the closest rural Mekong Delta destination to Saigon that remains genuinely agrarian and unhurried. Unlike neighboring **My Tho** (which sits directly at the end of the highway and catches the bulk of commercial 40-seat day-trip tour buses), Ben Tre is an island province formed by three alluvial silt islets (**An Hoa, Bao, and Minh**) braided by four branches of the Tien River and shaded by more than 78,000 hectares of water-coconut and fruit groves.
+Situated **85 kilometers (53 miles) southwest of Ho Chi Minh City** across the cable-stayed **Rach Mieu Bridge (*Cầu Rạch Miễu*)**, **Vinh Long Province (formerly Ben Tre) (*Bến Tre*)** is the closest rural Mekong Delta destination to Saigon that remains genuinely agrarian and unhurried. Unlike neighboring **My Tho** (which sits directly at the end of the highway and catches the bulk of commercial 40-seat day-trip tour buses), Ben Tre is an island province formed by three alluvial silt islets (**An Hoa, Bao, and Minh**) braided by four branches of the Tien River and shaded by more than 78,000 hectares of water-coconut and fruit groves.
 
 Thanks to the four-lane **Ho Chi Minh City – Trung Luong Expressway (CT01)**, traveling from District 1 or District 5 in Saigon to Ben Tre takes just **1.5 to 2.0 hours** by road. For an independent day trip or an overnight stay at a riverside eco-lodge in **Chau Thanh, Giong Trom, or Mo Cay**, this 2026 guide compares shared 9-seat VIP limousine vans, sleeper coaches from Mien Tay Bus Station, door-to-door private cars, and backroad motorbike routes with verified VND fares.
 
@@ -40,7 +40,7 @@ Because the distance between Ho Chi Minh City and Ben Tre is under 90 kilometers
 2. **Thao Chau (*Thảo Châu*) & Kim Hoang (*Kim Hoàng*)**:
    - **Saigon Departure Office**: Lê Hồng Phong / Nguyễn Chí Thanh corridor (District 5 / District 10).
    - **2026 Fare**: **130,000 to 170,000 VND ($5.20–$6.80 USD)**.
-- **Crucial Ben Tre Homestay Drop-Off Benefit**: When your limousine crosses the Rach Mieu Bridge into Ben Tre Province, operators transfer passengers onto a complimentary connecting 7-seat or 16-seat shuttle van (*xe trung chuyển*) that drops you directly at hotels inside **Ben Tre City (Phú Khương, Phường 5, Mỹ Thạnh An)** and riverside homestays along the **Chau Thanh – Phu Tuc** canal belt!
+- **Crucial Ben Tre Homestay Drop-Off Benefit**: When your limousine crosses the Rach Mieu Bridge into Vinh Long Province (formerly Ben Tre), operators transfer passengers onto a complimentary connecting 7-seat or 16-seat shuttle van (*xe trung chuyển*) that drops you directly at hotels inside **Ben Tre City (Phú Khương, Phường 5, Mỹ Thạnh An)** and riverside homestays along the **Chau Thanh – Phu Tuc** canal belt!
 
 ---
 
@@ -102,8 +102,8 @@ Yes. Take a **07:00 AM Thinh Phat or Thao Chau limousine van** (160,000 VND) fro
 ### How do I travel onward from Ben Tre to Can Tho instead of returning to Saigon?
 From **Ben Tre Bus Station (QL60)** or your homestay, book a direct **Ben Tre – Can Tho minivan or bus** (Thảo Châu, Phương Trang, or Thành Công, costing **110,000 to 150,000 VND** / $4.40–$6.00 USD) or a **private car (1,100,000–1,350,000 VND)**. The **105-kilometer cross-delta route** crosses the Ham Luong and Co Chien bridges through Vinh Long into Can Tho in **2.0 to 2.5 hours**, putting you at Ninh Kieu Wharf in time for the next morning's **Cai Rang Floating Market**.
 
-### Is it better to take a boat from My Tho into Ben Tre or drive straight across the Rach Mieu Bridge into Ben Tre Province?
-If your goal is to experience **authentic, unhurried coconut-canal life**, **drive straight across the Rach Mieu Bridge into Ben Tre City, Hung Phong Islet, or Chau Thanh District** rather than stopping at the My Tho 30/4 Tourist Pier in Tien Giang Province. The My Tho marina on the northern bank of the Tien River is the main turnaround point for hundreds of big Saigon tour buses running the standard four-island "Unicorn Islet (*Cồn Thới Sơn*)" circuit. By staying on your limousine van or private car for an extra **15 minutes across the Rach Mieu Bridge into Ben Tre Province proper** (and boarding a private sampan at **Chet Say Bridge Pier (*Bến tàu Cầu Chẹt Sậy*), Cai Cam Pier, or Phu Tuc**) you enter quiet interior rivers lined with brick kilns (*lò gạch*), coconut-husking yards, and family-run sedge-mat weavers with almost zero tour-bus crowds.
+### Is it better to take a boat from My Tho into Ben Tre or drive straight across the Rach Mieu Bridge into Vinh Long Province (formerly Ben Tre)?
+If your goal is to experience **authentic, unhurried coconut-canal life**, **drive straight across the Rach Mieu Bridge into Ben Tre City, Hung Phong Islet, or Chau Thanh District** rather than stopping at the My Tho 30/4 Tourist Pier in Dong Thap Province (formerly Tien Giang). The My Tho marina on the northern bank of the Tien River is the main turnaround point for hundreds of big Saigon tour buses running the standard four-island "Unicorn Islet (*Cồn Thới Sơn*)" circuit. By staying on your limousine van or private car for an extra **15 minutes across the Rach Mieu Bridge into Vinh Long Province (formerly Ben Tre) proper** (and boarding a private sampan at **Chet Say Bridge Pier (*Bến tàu Cầu Chẹt Sậy*), Cai Cam Pier, or Phu Tuc**) you enter quiet interior rivers lined with brick kilns (*lò gạch*), coconut-husking yards, and family-run sedge-mat weavers with almost zero tour-bus crowds.
 
 ### Can I bring a full-sized 24-inch or 28-inch suitcase on a 9-seat VIP limousine van from Saigon to Ben Tre?
 Yes, with one important booking note: a 9-seat Ford Transit DCar Limousine has a **compact rear luggage bay** behind the last row of reclining seats that comfortably holds **4 to 5 medium suitcases plus soft backpacks**. If you are traveling with **two or more oversized 28-inch hard-shell suitcases**, inform the operator (Thịnh Phát, Thảo Châu, or Kim Hoàng) on WhatsApp or Vexere when reserving your seats so the dispatcher places your bags wisely or assigns a 16-seat high-roof Solati van, OR book **FUTA Bus Lines (Phương Trang, 105,000–120,000 VND)**, which uses full-sized 40-berth coaches with massive underbelly cargo holds and free hotel transit shuttles in Ben Tre.

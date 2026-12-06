@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 14
-word_count: 2749
+word_count: 2750
 ---
 # Vietnam in July: Coastal Sunshine, Mountain Trails, and Summer Travel
 
@@ -48,7 +48,7 @@ When coastal temperatures climb to 35°C at midday, travelers can drive 135 kilo
 ### 3. Southern Lowlands, Mekong Delta & Con Dao Archipelago
 Southern Vietnam operates on a clockwork southwest monsoon schedule in July. Ho Chi Minh City records daytime highs of 31°C to 33°C, night lows of 25°C, and 290 mm of monthly rainfall across 18 wet days.
 
-Crucially, southern monsoon rain rarely falls all day. Bright sunshine dominates from 06:00 until 13:30, creating a reliable 7.5-hour morning window for touring Independence Palace (entry 40,000 VND / $1.60 USD) or taking a 70 km morning speedboat up the Saigon River to the Cu Chi Tunnels (1.5 hours transit, entry ticket 125,000 VND / $5.00 USD). Between 14:00 and 16:30, dark cumulus clouds release a 45-minute to 60-minute downpour before skies clear by 17:30 for rooftop drinks and street food tours.
+Crucially, southern monsoon rain rarely falls all day. Bright sunshine dominates from 06:00 until 13:30, creating a reliable 7.5-hour morning window for touring Independence Palace (entry 40,000 VND / $1.60 USD) or taking a 70 km morning speedboat up the Saigon River to the Cu Chi Tunnels (1.5 hours transit, foreign entry ticket 135,000 VND / $5.20 USD). Between 14:00 and 16:30, dark cumulus clouds release a 45-minute to 60-minute downpour before skies clear by 17:30 for rooftop drinks and street food tours.
 
 Across the Mekong Delta in [Can Tho](/destinations/where-to-stay-in-can-tho/) (170 km southwest of Saigon via the CT01 Trung Luong–My Thuan–Can Tho Expressway, taking 2 hours 45 minutes by 180,000 VND / $7.20 USD FUTA sleeper bus), 310 mm of July rain nourishes tropical fruit orchards heavy with rambutan, mangosteen, and Ri6 durian (85,000 VND to 120,000 VND / $3.40 to $4.80 USD per kilogram). Offshore, while western Phu Quoc beaches (Long Beach) face 1.5-meter monsoon surf, the sheltered southeastern bay of **Con Dao Island** (45 minutes by flight from Ho Chi Minh City for 1,650,000 VND to 2,100,000 VND / $66.00 to $84.00 USD one-way, or 4 hours by high-speed ferry from Soc Trang for 390,000 VND to 500,000 VND / $15.60 to $20.00 USD) enjoys calm summer seas and peak green sea turtle nesting.
 
@@ -84,7 +84,7 @@ This 9-day itinerary pairs UNESCO towns with calm summer beaches and coral reefs
 This 7-day northern loop beats lowland heat by ascending into limestone valleys and highland nature reserves:
 * **Days 1 to 2: Hanoi Dawn & Air-Conditioned Museums.** Walk around Hoan Kiem Lake and the Ho Chi Minh Mausoleum complex at Ba Dinh Square (free admission, open 07:30 to 10:30) during the 28°C morning window. Between 11:30 and 15:30, retreat into air-conditioned galleries at the **Vietnam Museum of Ethnology** (7 km west of Hoan Kiem Lake, 20 minutes by 95,000 VND / $3.80 USD GrabCar; ticket 40,000 VND / $1.60 USD) or the **Vietnam National Fine Arts Museum** (66 Nguyen Thai Hoc; ticket 40,000 VND / $1.60 USD).
 * **Days 3 to 5: Pu Luong Nature Reserve (Thanh Hoa).** Ride a 9-seat limousine van 170 kilometers southwest from Hanoi along the Mai Chau valley road (4 hours 15 minutes, 320,000 VND to 380,000 VND / $12.80 to $15.20 USD one-way). Positioned at 600 meters to 1,700 meters elevation, Pu Luong stays 5°C to 6°C cooler than Hanoi (daytime highs 28°C to 29°C, nights 22°C). Spend two mornings trekking 12 kilometers past giant bamboo waterwheels at **Cham Stream** (entry 20,000 VND / $0.80 USD, bamboo raft ride 50,000 VND / $2.00 USD), **Hieu Waterfall** (entry 20,000 VND / $0.80 USD), and the emerald rice terraces of **Ban Don** and **Kho Muong Cave**.
-* **Days 6 to 7: Ninh Binh Karst Rivers.** Transfer 115 kilometers east from Pu Luong to [Ninh Binh](/destinations/ninh-binh-travel-guide/) by shuttle van (3 hours, 300,000 VND / $12.00 USD). Arrive at **Trang An Wharf** by 06:30 AM to board the first wooden sampan (250,000 VND / $10.00 USD per adult for a 3-hour, 12-kilometer paddle through 9 river caves) before tour groups arrive at 09:30. At 16:30, climb the 486 stone steps of **Hang Mua Peak** (entry 100,000 VND / $4.00 USD) to photograph the Ngo Dong River winding through green lotus ponds and rice paddies.
+* **Days 6 to 7: Ninh Binh Karst Rivers.** Transfer 115 kilometers east from Pu Luong to [Ninh Binh](/destinations/ninh-binh-travel-guide/) by shuttle van (3 hours, 300,000 VND / $12.00 USD). Arrive at **Trang An Wharf** by 06:30 AM to board the first wooden sampan (300,000 VND / $11.55 USD per adult for a 3-hour, 12-kilometer paddle through 9 river caves) before tour groups arrive at 09:30. At 16:30, climb the 486 stone steps of **Hang Mua Peak** (entry 150,000 VND / $5.75 USD) to photograph the Ngo Dong River winding through green lotus ponds and rice paddies.
 
 ---
 
@@ -114,7 +114,7 @@ Follow this 4-step daily field rhythm to stay comfortable across Vietnam in July
 
 * **Green Sea Turtle Nesting on Con Dao National Park:** Between June and August, female green sea turtles (*Chelonia mydas*) swim ashore at high tide on **Hon Bay Canh Islet** (5 km east of Con Son town, a 25-minute speedboat ride) to dig nests and lay clutches of 80 to 120 eggs. Overnight ranger-guided conservation permits cost 350,000 VND ($14.00 USD) per person plus boat charter fees of 1,500,000 VND to 2,200,000 VND ($60.00 to $88.00 USD) split among up to 8 passengers, strictly capped at 30 visitors per night.
 * **Peak Coral Visibility at Cu Lao Cham & Hon Mun:** With zero northeast monsoon sediment and 10.5 hours of overhead July sun, underwater visibility reaches 20 meters to 25 meters across central Vietnam's marine parks. Two-tank certified dives cost 1,850,000 VND ($74.00 USD) off Hoi An and 1,500,000 VND to 1,750,000 VND ($60.00 to $70.00 USD) at Hon Mun in Nha Trang.
-* **Lotus Season in Hanoi & Ninh Binh:** Pink West Lake lotuses (*Sen Hồ Tây*) reach full bloom in early July. Visit the lotus ponds at **Hang Mua (Ninh Binh)** (entry 100,000 VND / $4.00 USD) or **West Lake (Hanoi)** at 06:00 AM to taste artisan lotus-scented green tea (*Trà sen Tây Hồ*) for 40,000 VND to 70,000 VND ($1.60 to $2.80 USD) per pot.
+* **Lotus Season in Hanoi & Ninh Binh:** Pink West Lake lotuses (*Sen Hồ Tây*) reach full bloom in early July. Visit the lotus ponds at **Hang Mua (Ninh Binh)** (entry 150,000 VND / $5.75 USD) or **West Lake (Hanoi)** at 06:00 AM to taste artisan lotus-scented green tea (*Trà sen Tây Hồ*) for 40,000 VND to 70,000 VND ($1.60 to $2.80 USD) per pot.
 
 ---
 

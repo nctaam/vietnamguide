@@ -63,7 +63,7 @@ Overnight buses haul passengers across the Northwest highlands while they sleep.
 
 Two departure hubs serve this route in Hanoi:
 1. **My Dinh Bus Station (20 Pham Hung, Nam Tu Liem District):** Located 9 km west of Hoan Kiem Lake (25 minutes via GrabCar for 110,000 VND to 140,000 VND / $4.40 to $5.60 USD, or 8,000 VND on city bus #34). My Dinh hosts the highest concentration of 22-cabin VIP coaches.
-2. **Yen Nghia Bus Station (Quang Trung, Ha Dong District):** Situated 15 km southwest of the Old Quarter at the start of `QL6`. Ride the Cat Linh–Ha Dong elevated Metro Line 2A from Cat Linh Station to Yen Nghia Terminal in 23 minutes for 15,000 VND ($0.60 USD) to bypass rush-hour gridlock.
+2. **Yen Nghia Bus Station (Quang Trung, Ha Dong District):** Situated 15 km southwest of the Old Quarter at the start of `QL6`. Ride the Cat Linh–Ha Dong elevated Metro Line 2A from Cat Linh Station to Yen Nghia Terminal in 23 minutes for 19,000 VND ($0.75 USD) to bypass rush-hour gridlock.
 
 Coach hardware falls into two classes. Standard 34-berth or 40-berth sleeper buses operated by Chien Dung, Hung Thanh, and Xuan Long feature three rows of reclining bunks priced at 350,000 VND to 420,000 VND ($14.00 to $16.80 USD). Berths measure 170 cm by 58 cm. Travelers taller than 175 cm cannot stretch out flat.
 
@@ -84,7 +84,7 @@ Travelers unwilling to endure 11 hours of nocturnal cornering can split the driv
 
 1. **Select Mode 14 Days Ahead:** Check Vietnam Airlines (`vietnamairlines.com`) and Vietjet Air (`vietjetair.com`) first. Book the flight if fares sit below 1,500,000 VND ($60.00 USD).
 2. **Reserve Lower-Deck VIP Cabins (48 Hours Ahead):** Book a 22-cabin VIP sleeper via `vexere.com` or the Hai Van app. Select a lower-tier middle berth (`Tầng 1`) and save your coach license plate (`27B-xxxxx`).
-3. **Ride Metro Line 2A to Yen Nghia:** Board the elevated Metro Line 2A at Cat Linh Station (15,000 VND, 23 minutes) to reach Yen Nghia Terminal without rush-hour delays.
+3. **Ride Metro Line 2A to Yen Nghia:** Board the elevated Metro Line 2A at Cat Linh Station (19,000 VND, 23 minutes) to reach Yen Nghia Terminal without rush-hour delays.
 4. **Prepare Cabin Essentials:** Pack a fleece layer (20°C cabin AC), earplugs, and 100,000 VND in small bills for the Moc Chau dinner stop.
 
 Consult [Where to Stay in Dien Bien Phu (2026): Valley Hotels](/destinations/where-to-stay-in-dien-bien-phu/), [Hanoi to Tam Dao Transport (2026): Bus, Van & Bike](/plan/hanoi-to-tam-dao-transport/), and [Hanoi to Ba Be Lake Transport (2026): Bus & Transfers](/plan/hanoi-to-ba-be-transport/) for neighboring fares, timetables, and neighborhood comparisons.
@@ -98,7 +98,7 @@ Yes. Following the 2,400-meter runway upgrade at Dien Bien Phu Airport (`DIN`), 
 Most 22-cabin VIP buses operated by Hai Van Express and Le Dung on `QL6` lock onboard toilets to prevent odor spillover on steep hairpin turns. Coaches stop every 3.5 to 4 hours at Hoa Binh, Moc Chau, and Tuan Giao rest stations where washrooms cost 3,000 VND to 5,000 VND ($0.12 to $0.20 USD).
 
 ### Which Hanoi bus station is better for Dien Bien Phu: My Dinh or Yen Nghia?
-My Dinh Bus Station (9 km west of Hoan Kiem) offers the most 22-cabin VIP operators and the Hai Van VIP Lounge. Yen Nghia Bus Station (15 km southwest) is faster during evening rush hour via the Cat Linh–Ha Dong Metro Line 2A (15,000 VND, 23 minutes).
+My Dinh Bus Station (9 km west of Hoan Kiem) offers the most 22-cabin VIP operators and the Hai Van VIP Lounge. Yen Nghia Bus Station (15 km southwest) is faster during evening rush hour via the Cat Linh–Ha Dong Metro Line 2A (19,000 VND, 23 minutes).
 
 ### How do I travel onward from Dien Bien Phu to Sapa or Muong Khoa (Laos)?
 Daily sleeper buses climb `QL12` and `QL4D` via Muong Lay and O Quy Ho Pass (2,035 meters) to Sapa in 8.5 hours (275 km) for 300,000 VND to 380,000 VND ($12.00 to $15.20 USD). For Laos, the 05:30 bus crosses Tay Trang border gate (35 km via `QL279`) to Muong Khoa in 4.5 hours for 250,000 VND ($10.00 USD).

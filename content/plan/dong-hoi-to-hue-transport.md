@@ -7,16 +7,16 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1485
+word_count: 1497
 ---
-Heading south from Dong Hoi, capital of Quang Binh Province and the rail and airport gateway to Phong Nha-Ke Bang National Park, into the former imperial capital of Hue covers 166 km (103 miles) on the North-South Railway or 165 km (102.5 miles) by road along National Highway QL1A and the Cam Lo–La Son Expressway (CT01). Travelers completing cave treks in Phong Nha or beach stays on the Nhat Le and Bao Ninh coastline rely on this southbound corridor to link Quang Binh with Central Vietnam's heritage belt.
+Heading south from Dong Hoi, the coastal administrative center of Quang Tri Province (formerly Quang Binh) and the rail and airport gateway to Phong Nha-Ke Bang National Park, into the former imperial capital of Hue covers 166 km (103 miles) on the North-South Railway or 165 km (102.5 miles) by road along National Highway QL1A and the Cam Lo–La Son Expressway (CT01). Travelers completing cave treks in Phong Nha or beach stays on the Nhat Le and Bao Ninh coastline rely on this southbound corridor to link northern Quang Tri (formerly Quang Binh) with Central Vietnam's heritage belt.
 
 Three primary transport modes operate between Dong Hoi and Hue in 2026. Southbound Vietnam Railways Reunification Express trains (SE19, SE3, SE1, SE7, SE5) run directly from Dong Hoi Railway Station to Hue Railway Station in 2 hours 50 minutes to 3 hours 15 minutes for 110,000–160,000 VND ($4.40–$6.40 USD) in an air-conditioned soft seat. Direct 9-seat limousine vans and sleeper coaches cover Highway QL1A in 3 to 3.5 hours for 180,000–250,000 VND ($7.20–$10.00 USD). Southbound private cars cost 1,700,000–2,100,000 VND ($68.00–$84.00 USD) non-stop in 2 hours 45 minutes, or 2,200,000–2,700,000 VND ($88.00–$108.00 USD) for a 6-hour sightseeing transfer through the Vinh Moc Tunnels, Hien Luong Bridge (17th Parallel), and La Vang Basilica.
 
 Trains offer unbeatable value. Private DMZ cars turn transit into a full historical tour.
 
 > [!TIP]
-> **Best Daytime Connection from Phong Nha:** If you are checking out of a Phong Nha homestay after breakfast, skip the pre-dawn trains and target southbound express SE7 (departing Dong Hoi at 14:05, arriving Hue at 17:15). You can ride the 10:30 or 11:15 Quang Binh Public Bus B4 down to Dong Hoi for 35,000–50,000 VND ($1.40–$2.00 USD) and board an air-conditioned soft seat (NML) for 110,000–150,000 VND ($4.40–$6.00 USD).
+> **Best Daytime Connection from Phong Nha:** If you are checking out of a Phong Nha homestay after breakfast, skip the pre-dawn trains and target southbound express SE7 (departing Dong Hoi at 14:05, arriving Hue at 17:15). You can ride the 10:30 or 11:15 Public Bus B4 (Quang Tri / formerly Quang Binh) down to Dong Hoi for 35,000–50,000 VND ($1.40–$2.00 USD) and board an air-conditioned soft seat (NML) for 110,000–150,000 VND ($4.40–$6.00 USD).
 
 ## 2026 Dong Hoi to Hue Transport Comparison
 
@@ -33,7 +33,7 @@ Trains offer unbeatable value. Private DMZ cars turn transit into a full histori
 If you are sleeping in Phong Nha town (Son Trach, 45 km northwest of Dong Hoi) rather than along Nhat Le Beach, you have two ways to reach Dong Hoi for a southbound train—unless you book a direct bus covered in [Hue to Phong Nha Transport](/plan/hue-to-phong-nha-transport/):
 
 * **Pre-Booked Private Taxi (45 to 55 minutes):** A 4-seat car from Phong Nha down Highway DT20 to Dong Hoi Railway Station costs 500,000–600,000 VND ($20.00–$24.00 USD). To catch early morning trains SE19 (06:05) or SE1 (06:11), depart Phong Nha no later than 04:50.
-* **Quang Binh Public Bus B4 (75 minutes):** The white-and-green **B4 public bus** departs Phong Nha (near the Xuan Son ferry pier on DT20) every 45 to 60 minutes starting at 05:30 for 35,000–50,000 VND ($1.40–$2.00 USD). Because Bus B4 routes down Tran Hung Dao Street to **Nam Ly Bus Station** rather than the railway forecourt, disembark at the Tran Hung Dao / Hoang Dieu intersection and take a 35,000 VND ($1.40 USD) taxi the final 1.8 km (5 minutes) to Dong Hoi Railway Station. Only use Bus B4 when connecting to afternoon trains SE7 or SE5.
+* **Public Bus B4 (Dong Hoi – Phong Nha, 75 minutes):** The white-and-green **B4 public bus** departs Phong Nha (near the Xuan Son ferry pier on DT20) every 45 to 60 minutes starting at 05:30 for 35,000–50,000 VND ($1.40–$2.00 USD). Because Bus B4 routes down Tran Hung Dao Street to **Nam Ly Bus Station** rather than the railway forecourt, disembark at the Tran Hung Dao / Hoang Dieu intersection and take a 35,000 VND ($1.40 USD) taxi the final 1.8 km (5 minutes) to Dong Hoi Railway Station. Only use Bus B4 when connecting to afternoon trains SE7 or SE5.
 
 ## Option 1: Southbound Reunification Express Trains (Best Value)
 

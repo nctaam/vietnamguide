@@ -7,11 +7,11 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1391
+word_count: 1396
 ---
 # Phong Nha to Hue Transport: Bus, Train & DMZ Car (2026)
 
-Traveling **210 to 220 kilometers (135 miles) south** from the karst cave town of **Phong Nha (*Sơn Trạch*, Quang Binh Province)** to the imperial capital of **Hue (*Huế*, Thua Thien Hue Province)** connects North-Central Vietnam's premier adventure wilderness with the UNESCO monuments of Central Vietnam. Along the way, every road and rail route crosses **Quang Tri Province** and the **Ben Hai River at the 17th Parallel**—the historic **Demilitarized Zone (DMZ)** that divided North and South Vietnam between the 1954 Geneva Accords and 1975.
+Traveling **210 to 220 kilometers (135 miles) south** from the karst cave town of **Phong Nha (*Sơn Trạch*, Quang Tri Province, formerly Quang Binh)** to the imperial capital of **Hue (*Huế*, Hue City, formerly Thua Thien Hue)** connects North-Central Vietnam's premier adventure wilderness with the UNESCO monuments of Central Vietnam. Along the way, every road and rail route crosses **Quang Tri Province** and the **Ben Hai River at the 17th Parallel**—the historic **Demilitarized Zone (DMZ)** that divided North and South Vietnam between the 1954 Geneva Accords and 1975.
 
 Because **Phong Nha town sits 45 kilometers inland from the coastal mainline railway and highway at Dong Hoi City (*Thành phố Đồng Hới*)**, travelers choosing the **Reunification Express train** must first transfer 50 minutes east to **Dong Hoi Railway Station (*Ga Đồng Hới*)** before riding 3.0 hours south into central Hue. Conversely, booking a **direct morning tourist bus (220,000–300,000 VND)** or a **private sightseeing car via the Vinh Moc Tunnels and DMZ (2,100,000–2,500,000 VND)** picks you up directly at your Son Trach hotel door. Here is the complete 2026 breakdown of all four transport options.
 

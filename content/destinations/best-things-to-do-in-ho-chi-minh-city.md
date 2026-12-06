@@ -2,12 +2,12 @@
 title: "Best Things to Do in Ho Chi Minh City (2026 Guide)"
 slug: "best-things-to-do-in-ho-chi-minh-city"
 route_path: "destinations/best-things-to-do-in-ho-chi-minh-city"
-description: "Discover the best things to do in Ho Chi Minh City: war history museums, rooftop cafes, street food alleys, and day trips with 2026 prices rates in VND."
+description: "Discover the best things to do in Ho Chi Minh City: war history museums, rooftop cafes, street food alleys, and day trips with 2026 ticket rates in VND."
 travel_cluster: "southern_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 12
-word_count: 2344
+word_count: 2349
 ---
 # Best Things to Do in Ho Chi Minh City (2026 Guide)
 
@@ -38,7 +38,7 @@ If you have 48 hours to 72 hours in the city, anchor your schedule around three 
 | **Saigon Waterbus** | District 1 (Bến Bạch Đằng, 10B Tôn Đức Thắng) | 15,000 VND ($0.60) each way (30,000 VND return) | 16:45–18:15 sunset | 1.5 hours round-trip |
 | **Metro Line 1 Scenic Ride** | District 1 (Ga Bến Thành to Ga Suối Tiên) | 7,000 VND to 20,000 VND single; 40,000 VND day pass | 09:00–16:00 off-peak | 30 minutes (19.7 km run) |
 | **Saigon Skydeck (Bitexco)** | District 1 (36 Đường Hồ Tùng Mậu, Floor 49) | 240,000 VND ($9.60) adult; 160,000 VND child | 17:15–18:45 | 1 hour |
-| **Landmark 81 SkyView** | Bình Thạnh (720A Đường Điện Biên Phủ, Floors 79–81) | 420,000 VND weekday; 500,000 VND weekend | 17:30–19:30 | 1.5 hours |
+| **Landmark 81 SkyView** | Bình Thạnh (720A Đường Điện Biên Phủ, Floors 79–81) | 300,000 VND weekday; 500,000 VND weekend | 17:30–19:30 | 1.5 hours |
 | **A O Show (Opera House)** | District 1 (7 Công Trường Lam Sơn) | 800,000 VND to 1,750,000 VND ($32.00 to $70.00) | 18:00 performance | 1 hour |
 | **Củ Chi Tunnels (Bến Dược)** | Củ Chi District (70 km via QL22) | 135,000 VND ($5.40) foreign ticket with guide | 07:00–13:00 morning | 5 hours to 6 hours |
 
@@ -78,7 +78,7 @@ Located 5.5 km (15 minutes to 20 minutes by GrabCar for **65,000 VND** to **85,0
 
 ### Elevated Observation Decks vs. Craft Beer Taprooms
 - **Saigon Skydeck at Bitexco Financial Tower (36 Đường Hồ Tùng Mậu, District 1):** Positioned on Floor 49 at 178 meters above street level inside the 262-meter lotus-inspired tower (09:30 to 21:30). Tickets cost **240,000 VND** ($9.60) per adult and **160,000 VND** for children (4–12) or seniors (65+). One floor above on Floor 50 (182 meters), EON51 Café serves drinks from **130,000 VND** to **250,000 VND** with the same 360-degree view and zero elevator fee.
-- **Landmark 81 SkyView (720A Đường Điện Biên Phủ, Bình Thạnh District, reachable via Metro Line 1 Ga Tân Cảng plus a 600-meter walk):** Spanning Floors 79 to 81 (382 meters to 461.2 meters total spire height), tickets cost **420,000 VND** ($16.80) Monday–Friday and **500,000 VND** ($20.00) Saturday–Sunday (09:30 to 22:00).
+- **Landmark 81 SkyView (720A Đường Điện Biên Phủ, Bình Thạnh District, reachable via Metro Line 1 Ga Tân Cảng plus a 600-meter walk):** Spanning Floors 79 to 81 (382 meters to 461.2 meters total spire height), standard adult tickets cost **300,000 VND** ($11.55) Monday–Friday and **500,000 VND** ($19.25) Saturday–Sunday and public holidays (09:30 to 22:00).
 - **Artisanal Craft Breweries:** Unwind in the evening at **Pasteur Street Brewing Company** (144/7 Đường Pasteur, District 1) or **Heart of Darkness** (31D Đường Lý Tự Trọng, District 1), where 330 ml to 400 ml pours of passionfruit wheat ale or Phu Quoc black pepper IPA run **95,000 VND** to **165,000 VND** ($3.80 to $6.60).
 
 ## Step-by-Step Logistics: Executing a Zero-Gridlock 48-Hour Plan

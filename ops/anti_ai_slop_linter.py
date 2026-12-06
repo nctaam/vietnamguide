@@ -289,7 +289,7 @@ CLIMATE_REGEX = re.compile(
 )
 
 OPERATOR_HOTLINE_REGEX = re.compile(
-    r"(?:\b0\d{2,3}[-.]?\d{2,4}[-.]?\d{3,4}\b|\b(?:113|114|115)\b|\b(?:dsvn\.vn|vexere\.com|xuatnhapcanh\.gov\.vn|evisa\.xuatnhapcanh\.gov\.vn)\b|\b(?:sleeper\s+bus|cable\s+car|hydrofoil|speedboat|xe\s+om|cyclo|sos\s+international|tourist\s+police)\b)",
+    r"(?:\b0\d{2,3}[-.]?\d{2,4}[-.]?\d{3,4}\b|\b(?:113|114|115)\b|\b(?:dsvn\.vn|vexere\.com|evisa\.gov\.vn|thithucdientu\.gov\.vn|xuatnhapcanh\.gov\.vn|evisa\.xuatnhapcanh\.gov\.vn)\b|\b(?:sleeper\s+bus|cable\s+car|hydrofoil|speedboat|xe\s+om|cyclo|sos\s+international|tourist\s+police)\b)",
     re.IGNORECASE
 )
 

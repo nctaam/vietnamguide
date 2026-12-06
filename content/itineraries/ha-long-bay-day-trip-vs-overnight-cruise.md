@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1612
+word_count: 1614
 ---
 # Ha Long Bay Day Trip vs Overnight Cruise (2026): Real Water Time & Cost Breakdown
 
@@ -48,7 +48,7 @@ ACTUAL WATER-TIME AUDIT: 6-HOUR DAY CRUISE vs 2D1N vs 3D2N
 | Feature / Metric | 4-Hour Budget Day Boat (`Route 1`) | 6 to 7.5-Hour Luxury Day Cruise (`Route 2`) | 2-Day, 1-Night (`2D1N`) Overnight Cruise | 3-Day, 2-Night (`3D2N`) Overnight Cruise |
 | :--- | :--- | :--- | :--- | :--- |
 | **Total Package Price (from Hanoi)** | `900,000–1,150,000 VND` (`$36–$46 USD`) | **`1,450,000–2,450,000 VND`** (`$58–$98 USD`) | **`3,600,000–6,800,000 VND`** (`$144–$272 USD`) | **`6,900,000–12,800,000 VND`** (`$276–$512 USD`) |
-| **Government Bay Permit Included** | Route 1 Day (`310,000 VND`) | Route 2 Day (`310,000 VND`) | Route 2 Overnight (`590,000 VND`) or Lan Ha | 2-Night Permit (`750,000 VND`) or Lan Ha |
+| **Government Bay Permit Included** | Route 1 Day (`310,000 VND`) | Route 2 Day (`310,000 VND`) | Route 2 Overnight (`610,000 VND`) or Lan Ha | 2-Night Permit (`750,000 VND`) or Lan Ha |
 | **Time Spent on the Water** | `3.5 to 4.0 hours` | **`6.0 to 7.5 hours`** | **`22.5 hours`** (`12:15` D1 to `10:45` D2) | **`46.5 hours`** (`12:15` D1 to `10:45` D3) |
 | **Core Cave & Island Stops** | Thien Cung Cave & Dau Go Cave (near shore) | **Sung Sot Cave, Luon Cave & Ti Top Island** | **Sung Sot Cave, Luon/Dark & Bright Cave, Ti Top** | Adds **Viet Hai Village, Ba Trai Dao or Vung Vieng** |
 | **Kayaking / Bamboo Boat** | Optional extra (`50,000 VND`), brief `20 mins` | **Included** (`45–60 mins` at Luon Cave) | **Included** (`60–90 mins` in quieter lagoons) | **Included** (2 separate kayaking sessions) |
@@ -81,7 +81,7 @@ While a 6-hour day cruise covers the daytime sightseeing checklist, it misses th
 
 ### 3 Tangible Advantages of Sleeping on the Bay
 1. **Private Balcony Dawn & Dusk**: By `17:00`, all day-trip boats must exit the core bay and return to Tuan Chau Marina. Overnight vessels drop anchor inside sheltered limestone amphitheaters surrounded by 200-meter karst walls. Stepping onto your private cabin balcony at `06:00` as silent morning mist drifts off emerald water is an experience no day trip can replicate.
-2. **Access to Less-Crowded Lan Ha Bay (`Cat Ba`) & Bai Tu Long Bay**: If you want to escape the dense cluster of white ships on Ha Long Bay's Route 2, overnight cruises allow you to sail into **Lan Ha Bay** (departing from Tuan Chau/Got Ferry across the southern boundary into Cat Ba National Park's **Dark & Bright Cave** and **Ao Ech Lagoon**) or **Bai Tu Long Bay** (departing from Ao Tien / Hon Gai Port northeast into **Cap La** and **Vung Vieng Fishing Village**), where boat density is less than one-third of central Ha Long Bay.
+2. **Access to Less-Crowded Lan Ha Bay (`Cat Ba`) & Bai Tu Long Bay**: If you want to escape the dense cluster of white ships on Ha Long Bay's Route 2, overnight cruises allow you to sail into **Lan Ha Bay** (departing from Tuan Chau or Dong Bai Ferry across the southern boundary into Cat Ba National Park's **Dark & Bright Cave** and **Ao Ech Lagoon**) or **Bai Tu Long Bay** (departing from Ao Tien / Hon Gai Port northeast into **Cap La** and **Vung Vieng Fishing Village**), where boat density is less than one-third of central Ha Long Bay.
 3. **Zero Same-Day Highway Fatigue**: Instead of riding the `CT04` expressway twice in a single day (`5 hours` total road time), an overnight cruise splits the drive across two days and pairs smoothly with an afternoon onward limousine transfer directly from **Ha Long / Tuan Chau to Ninh Binh (`3.5 hours`, `350,000–400,000 VND`)**, saving a full backtracking trip into Hanoi.
 
 ### Port Logistics: Tuan Chau Marina vs Halong International Cruise Port (`Bai Chay`) vs Ao Tien
@@ -100,12 +100,12 @@ Every published cruise tariff breaks down into three fixed layers: Quang Ninh or
 | :--- | :--- | :--- | :--- | :--- |
 | **Route 1 Day Permit (Thien Cung / Dau Go)** | 4 hours on water | 250,000 VND + 60,000 VND port | $12.40 USD | Bundled in 4-hour day boat tickets |
 | **Route 2 Day Permit (Sung Sot / Ti Top)** | 6–7.5 hours on water | 250,000 VND + 60,000 VND port | $12.40 USD | Bundled in luxury day catamarans |
-| **Route 2 Overnight Permit (2D1N)** | 22.5 hours onboard | 550,000 VND + 40,000 VND port | $23.60 USD | Bundled in reputable 4–5 star cruises |
+| **Route 2 Overnight Permit (2D1N)** | 22.5 hours onboard | 550,000 VND + 60,000 VND port | $23.45 USD | Bundled in reputable 4–5 star cruises |
 | **Route 2 Extended Permit (3D2N)** | 46.5 hours onboard | 750,000 VND total permit | $30.00 USD | Bundled in 3D2N overnight bookings |
 | **Lan Ha Bay Overnight Permit (2D1N)** | 22 hours onboard | 400,000 VND to 500,000 VND | $16.00–$20.00 USD | Bundled; lower fee than core Ha Long |
 | **Hanoi → Tuan Chau (CT04/CT06 Limousine)** | 150 km / 2 hours 15 mins | 350,000 VND to 450,000 VND OW | $14.00–$18.00 USD | Often excluded on OTA base cabin rates |
 | **Hanoi → Sun Port Bai Chay (Private Car)** | 162 km / 2 hours 30 mins | 1,800,000 VND to 2,200,000 VND | $72.00–$88.00 USD | Includes 240,000 VND expressway tolls |
-| **Hanoi → Got Pier Lan Ha (CT04 Limousine)** | 125 km / 2 hours | 350,000 VND to 400,000 VND OW | $14.00–$16.00 USD | Fastest highway run from Old Quarter |
+| **Hanoi → Dong Bai Pier / Lan Ha (CT04 Limousine)** | 125 km / 2 hours | 350,000 VND to 400,000 VND OW | $14.00–$16.00 USD | Fastest highway run from Old Quarter |
 
 Cabin pricing splits into three clear brackets in 2026. Solid 4-star steel vessels with private balconies charge 3,600,000 VND to 4,800,000 VND ($144 to $192 USD) per person for a 2D1N double cabin. Modern 5-star steel suites with bow pools and 32 m² staterooms sit between 5,000,000 VND and 6,800,000 VND ($200 to $272 USD) per guest. Flagship vessels with butler service and oversized terraces reach 7,500,000 VND to 11,000,000 VND ($300 to $440 USD). Solo travelers should factor in a 55% to 75% single supplement, adding 1,900,000 VND to 3,500,000 VND ($76 to $140 USD) per night. Before signing off on any reservation, audit hull age and bar markups using our [Ha Long Bay cruise booking checklist](/plan/ha-long-bay-cruise-questions-before-booking/), weigh quieter southern anchorages in our [Ha Long Bay vs Lan Ha Bay comparison](/compare/ha-long-bay-vs-lan-ha-bay/), and check direct post-cruise vans in our [Ha Long to Ninh Binh transport guide](/plan/ha-long-to-ninh-binh-transport/).
 

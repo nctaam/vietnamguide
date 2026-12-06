@@ -4,10 +4,10 @@ slug: "ha-long-bay-travel-guide"
 route_path: "destinations/ha-long-bay-travel-guide"
 description: "Ha Long Bay travel guide: decide between a 4-hour day cruise or a 2-day luxury overnight boat, pick Tuan Chau vs Halong International port, and avoid scams."
 travel_cluster: "ha_long_bay"
-last_verified: "2026-11-02"
+last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1816
+word_count: 1849
 ---
 # Ha Long Bay Travel Guide: Cruise, Timing, and Route Fit (2026)
 
@@ -34,10 +34,10 @@ HA LONG BAY MARITIME AXIS & CRUISE TERMINALS (2026)
        |
        v (Quang Ninh People's Council Statutory Sightseeing Corridors)
 [Core UNESCO Karst Zone]
-├── Route 1 (4.0 hrs | 290,000 VND / $11.40 USD): Thien Cung Cave, Dau Go Cave, Trong Mai
-├── Route 2 (6.0 hrs | 290,000 VND day / 550,000 VND overnight): Sung Sot, Ti Top, Luon Cave
-├── Route 3 & 4 (6.0–24+ hrs | 200,000 VND day / 400k–500k VND night): Cua Van, Vung Vieng
-└── Route 5 (Gia Luan Connector | 290,000 VND / $11.40 USD): Tuan Chau to Cat Ba Island
+├── Route 1 (4.0 hrs | 310,000 VND / $11.90 USD): Thien Cung Cave, Dau Go Cave, Trong Mai
+├── Route 2 (6.0 hrs | 310,000 VND day / 610,000 VND overnight): Sung Sot, Ti Top, Luon Cave
+├── Route 3 & 4 (6.0–24+ hrs | 260,000 VND day / 460k–560k VND night): Cua Van, Vung Vieng
+└── Route 5 (Gia Luan Connector | 310,000 VND / $11.90 USD): Tuan Chau to Cat Ba Island
 ========================================================================================
 ```
 
@@ -54,9 +54,9 @@ Use this verified benchmark table to audit cruise quotes, statutory Quang Ninh g
 | :--- | :--- | :--- | :--- |
 | **CT04/CT06 Expressway Limousine** | `155 km` (`2.5 hours` from Hanoi) | `350,000–450,000 VND` (`$13.70–$17.65 USD`) | 9-seat or 11-seat DCar van with hotel pickup in Hanoi Old Quarter |
 | **Private Car Charter (Hanoi–Ha Long)** | `155 km` (`2.0–2.5 hours` one-way) | `1,600,000–1,900,000 VND` (`$62.75–$74.50 USD`) | 4-seater sedan (`2,000,000–2,400,000 VND` / `$78.40–$94.10 USD` for 7-seat SUV) |
-| **Route 1 & Route 2 Day Permit** | `18–35 km` marine loop (`4–6 hours`) | `290,000 VND` (`$11.40 USD`) total | `250,000 VND` (`$9.80 USD`) bay ticket + `40,000 VND` (`$1.60 USD`) port fee |
-| **Overnight Route 2 Sightseeing Permit** | `35–50 km` loop (`2D1N` / `24 hours`) | `550,000 VND` (`$21.60 USD`) + `40,000 VND` port | Bundled into legitimate overnight cabin rates; `590,000 VND` (`$23.15 USD`) total |
-| **Route 3 & Route 4 Day / Night Permit** | `40–65 km` outer bay (`6–48 hours`) | `200,000 VND` (`$7.85 USD`) day / `400k–500k VND` night | Route 3 overnight `500,000 VND` (`$19.60 USD`); Route 4 overnight `400,000 VND` (`$15.70 USD`) |
+| **Route 1 & Route 2 Day Permit** | `18–35 km` marine loop (`4–6 hours`) | `310,000 VND` (`$11.90 USD`) total | `250,000 VND` (`$9.60 USD`) Quang Ninh bay ticket + `60,000 VND` (`$2.30 USD`) Tuan Chau / Ha Long port fee |
+| **Overnight Route 2 Sightseeing Permit** | `35–50 km` loop (`2D1N` / `24 hours`) | `550,000 VND` (`$21.15 USD`) + `60,000 VND` port | Bundled into legitimate overnight cabin rates; `610,000 VND` (`$23.45 USD`) total |
+| **Route 3 & Route 4 Day / Night Permit** | `40–65 km` outer bay (`6–48 hours`) | `260,000 VND` (`$10.00 USD`) day (`200k` + `60k` port) / `460k–560k VND` night | Route 3 overnight `500,000 VND` + `60,000 VND` port; Route 4 overnight `400,000 VND` + `60,000 VND` port |
 | **Luon Cave / Dark & Bright Cave Kayak** | `100–800 meters` lagoon (`45 minutes`) | `50,000–100,000 VND` (`$2.00–$3.95 USD`) | Two-person sea kayak or rowed bamboo sampan (`4–6` passengers per boat) |
 | **Tuan Chau to Bai Chay Port Transfer** | `12 km` coastal road (`20 minutes`) | `150,000–200,000 VND` (`$5.90–$7.85 USD`) | Metered taxi (Mai Linh or Sao Quang Ninh) or GrabCar between terminals |
 | **Sun World Queen Cable Car** | `2.2 km` (`2,222m` over Cua Luc Strait) | `380,000 VND` (`$14.90 USD`) adult round-trip | Includes Sun Wheel (`215 meters` above sea level) and Zen Garden on Ba Deo Hill |
@@ -70,11 +70,11 @@ Every passenger boarding a vessel in Ha Long Bay must be registered on an offici
 
 | Official Route | Core Landmarks & Caves Visited | Day Trip Fee (VND / USD) | Overnight Fee (VND / USD) | Target Traveler & Vessel Profile |
 | :--- | :--- | :--- | :--- | :--- |
-| **Route 1 (Inner Core)** | Thien Cung Cave, Dau Go Cave, Cho Da Islet, Ba Hang Cave, Dinh Huong Islet, Trong Mai (Fighting Cocks) | `250,000 VND` (`$9.80 USD`) + `40,000 VND` (`$1.60 USD`) port = `290,000 VND` (`$11.40 USD`) | Not applicable (Day route only; `3.5–4.0 hours`) | Short half-day travelers, seniors avoiding steep climbs, late afternoon arrivals |
-| **Route 2 (Premier Loop)** | Soi Sim, Ti Top Island (`400` steps), Sung Sot Cave (`10,000 m²`), Me Cung Cave, Luon Cave, Trinh Nu Cave | `250,000 VND` (`$9.80 USD`) + `40,000 VND` (`$1.60 USD`) port = `290,000 VND` (`$11.40 USD`) | `550,000 VND` (`$21.60 USD`) + `40,000 VND` (`$1.60 USD`) port = `590,000 VND` (`$23.15 USD`) | `6-hour` luxury day cruises and `90%` of standard `2D1N` overnight cruise ships |
-| **Route 3 (Cultural Marine)** | Cua Van Floating Cultural Center, Tien Ong Cave, Ba Ham Lake, Ba Men Temple, Ang Du | `200,000 VND` (`$7.85 USD`) + `40,000 VND` (`$1.60 USD`) port = `240,000 VND` (`$9.40 USD`) | `500,000 VND` (`$19.60 USD`) + `40,000 VND` (`$1.60 USD`) port = `540,000 VND` (`$21.20 USD`) | `3D2N` second-day extensions and low-density heritage cruises |
-| **Route 4 (Bai Tu Long Edge)** | Co Cave (Thien Canh Son), Thay Cave, Cap La, Vung Vieng Fishing Village, Cong Do Ecological Zone | `200,000 VND` (`$7.85 USD`) + `40,000 VND` (`$1.60 USD`) port = `240,000 VND` (`$9.40 USD`) | `400,000 VND` (`$15.70 USD`) + `60,000 VND` (`$2.35 USD`) port = `460,000 VND` (`$18.05 USD`) | Travelers seeking quiet anchorages toward Bai Tu Long Bay away from Route 2 crowds |
-| **Route 5 (Cat Ba Transit)** | Thien Cung, Dau Go, Dinh Huong, Ba Hang, Trong Mai, terminating at Gia Luan Pier (Cat Ba Island) | `250,000 VND` (`$9.80 USD`) + `40,000 VND` (`$1.60 USD`) port = `290,000 VND` (`$11.40 USD`) | Not applicable (`45–60 minutes` direct ferry or `4-hour` sightseeing transit) | Point-to-point travelers connecting between Tuan Chau Marina and Cat Ba Island |
+| **Route 1 (Inner Core)** | Thien Cung Cave, Dau Go Cave, Cho Da Islet, Ba Hang Cave, Dinh Huong Islet, Trong Mai (Fighting Cocks) | `250,000 VND` (`$9.60 USD`) + `60,000 VND` (`$2.30 USD`) port = `310,000 VND` (`$11.90 USD`) | Not applicable (Day route only; `3.5–4.0 hours`) | Short half-day travelers, seniors avoiding steep climbs, late afternoon arrivals |
+| **Route 2 (Premier Loop)** | Soi Sim, Ti Top Island (`400` steps), Sung Sot Cave (`10,000 m²`), Me Cung Cave, Luon Cave, Trinh Nu Cave | `250,000 VND` (`$9.60 USD`) + `60,000 VND` (`$2.30 USD`) port = `310,000 VND` (`$11.90 USD`) | `550,000 VND` (`$21.15 USD`) + `60,000 VND` (`$2.30 USD`) port = `610,000 VND` (`$23.45 USD`) | `6-hour` luxury day cruises and `90%` of standard `2D1N` overnight cruise ships |
+| **Route 3 (Cultural Marine)** | Cua Van Floating Cultural Center, Tien Ong Cave, Ba Ham Lake, Ba Men Temple, Ang Du | `200,000 VND` (`$7.70 USD`) + `60,000 VND` (`$2.30 USD`) port = `260,000 VND` (`$10.00 USD`) | `500,000 VND` (`$19.25 USD`) + `60,000 VND` (`$2.30 USD`) port = `560,000 VND` (`$21.55 USD`) | `3D2N` second-day extensions and low-density heritage cruises |
+| **Route 4 (Bai Tu Long Edge)** | Co Cave (Thien Canh Son), Thay Cave, Cap La, Vung Vieng Fishing Village, Cong Do Ecological Zone | `200,000 VND` (`$7.70 USD`) + `60,000 VND` (`$2.30 USD`) port = `260,000 VND` (`$10.00 USD`) | `400,000 VND` (`$15.40 USD`) + `60,000 VND` (`$2.30 USD`) port = `460,000 VND` (`$17.70 USD`) | Travelers seeking quiet anchorages toward Bai Tu Long Bay away from Route 2 crowds |
+| **Route 5 (Cat Ba Transit)** | Thien Cung, Dau Go, Dinh Huong, Ba Hang, Trong Mai, terminating at Gia Luan Pier (Cat Ba Island) | `250,000 VND` (`$9.60 USD`) + `60,000 VND` (`$2.30 USD`) port = `310,000 VND` (`$11.90 USD`) | Not applicable (`45–60 minutes` direct ferry or `4-hour` sightseeing transit) | Point-to-point travelers connecting between Tuan Chau Marina and Cat Ba Island |
 
 ### Deep-Dive: Route 1 vs. Route 2 On-the-Water Mechanics
 
@@ -96,15 +96,15 @@ Showing up at the wrong cruise port is the single most common logistical mistake
 
 ### 1. Tuan Chau International Marina (`Cảng Tàu Khách Quốc Tế Tuần Châu`)
 
-Located on Tuan Chau Island `12 km` southwest of central Bai Chay (connected to National Highway `QL18` by a `2 km` causeway), Tuan Chau operates two artificial harbors (Terminal 1 and Terminal 2) spanning `8 km` of concrete quays with berths for `2,000` vessels. Over `65%` of standard Route 1 and Route 2 day boats, traditional wooden junks, and major overnight fleets depart here, including **Paradise Vietnam** (`Lot 16`), **Bhaya Cruises** (`Lot 15`), **Au Co**, and **Stellar of the Seas** (which boards speedboats at Lot `17` or Got Pier to enter Lan Ha Bay). Arrive by `08:15–08:45` for `6-hour` day cruises (`09:00` departure) or `11:30–12:00` for overnight cruises (`12:30` departure).
+Located on Tuan Chau Island `12 km` southwest of central Bai Chay (connected to National Highway `QL18` by a `2 km` causeway), Tuan Chau operates two artificial harbors (Terminal 1 and Terminal 2) spanning `8 km` of concrete quays with berths for `2,000` vessels. Over `65%` of standard Route 1 and Route 2 day boats, traditional wooden junks, and major overnight fleets depart here, including **Paradise Vietnam** (`Lot 16`), **Bhaya Cruises** (`Lot 15`), **Au Co**, and **Stellar of the Seas** (which boards speedboats at Lot `17` or Tuan Chau / Dong Bai to enter Lan Ha Bay). Arrive by `08:15–08:45` for `6-hour` day cruises (`09:00` departure) or `11:30–12:00` for overnight cruises (`12:30` departure).
 
 ### 2. Sun World Ha Long International Cruise Port (`Cảng Tàu Khách Quốc Tế Hạ Long`)
 
-Located at `9 Ha Long Road, Bai Chay Ward`, directly beside the Sun World theme park and `12 km` east of Tuan Chau, this terminal features a `3-story`, `13,500-square-meter` passenger hall designed by architect Bill Bensley. It serves modern `99-passenger` to `300-passenger` steel day catamarans (such as **Ambassador Day Cruise**, **Jade Sails**, **Sea Octopus**, and **Amethyst**), luxury overnight ships (such as **Ambassador Overnight**, **Catherine Cruise**, and **Grand Pioneers**), and **Route 4 Bai Tu Long Bay** vessels (such as **Indochina Junk**). Passengers departing from this private port pay a `60,000 VND` (`$2.35 USD`) terminal facility fee rather than the `40,000 VND` (`$1.60 USD`) Tuan Chau municipal port fee.
+Located at `9 Ha Long Road, Bai Chay Ward`, directly beside the Sun World theme park and `12 km` east of Tuan Chau, this terminal features a `3-story`, `13,500-square-meter` passenger hall designed by architect Bill Bensley. It serves modern `99-passenger` to `300-passenger` steel day catamarans (such as **Ambassador Day Cruise**, **Jade Sails**, **Sea Octopus**, and **Amethyst**), luxury overnight ships (such as **Ambassador Overnight**, **Catherine Cruise**, and **Grand Pioneers**), and **Route 4 Bai Tu Long Bay** vessels (such as **Indochina Junk**). Passengers departing from this private port pay a `60,000 VND` (`$2.30 USD`) terminal passenger fee, matching the revised `60,000 VND` (`$2.30 USD`) passenger port fee charged at Tuan Chau Marina in 2026.
 
-### 3. Alternative Terminals: Got Pier (Lan Ha Bay) & Ao Tien Port (Bai Tu Long Bay)
+### 3. Alternative Terminals: Dong Bai / Gia Luan (Lan Ha Bay) & Ao Tien Port (Bai Tu Long Bay)
 
-Travelers booked on Lan Ha Bay vessels depart from **Got Ferry Terminal / Gia Luan** (`25 km` southwest in Cat Hai, Hai Phong), located `120 km` (`1 hour 45 minutes`) from Hanoi via the `5.44 km` Tan Vu–Lach Huyen sea bridge. Vessels operating here (**Mon Cheri**, **Orchid**, **Peony**, **Heritage Binh Chuan**) take guests kayaking through **Dark & Bright Cave** (*Hang Sáng Tối*, `70,000 VND` / `$2.75 USD` fee bundled) and cycling `5 km` into **Viet Hai Village** on Cat Ba Island.
+Travelers booked on Lan Ha Bay vessels depart from **Dong Bai Ferry Terminal / Gia Luan** (replacing legacy Got Pier since March 2024) (`25 km` southwest in Cat Hai, Hai Phong), located `120 km` (`1 hour 45 minutes`) from Hanoi via the `5.44 km` Tan Vu–Lach Huyen sea bridge. Vessels operating here (**Mon Cheri**, **Orchid**, **Peony**, **Heritage Binh Chuan**) take guests kayaking through **Dark & Bright Cave** (*Hang Sáng Tối*, `70,000 VND` / `$2.75 USD` fee bundled) and cycling `5 km` into **Viet Hai Village** on Cat Ba Island.
 
 Meanwhile, **Ao Tien International Port** sits `55 km` northeast of Bai Chay in Van Don District (`50 minutes` drive along the `CT06` Ha Long–Van Don Expressway). Opened in `2023` with `5` modern finger piers, Ao Tien dispatches high-speed catamarans to Quan Lan and Co To islands (`200,000–300,000 VND` / `$7.85–$11.80 USD` one-way, `45–60 minutes`) alongside multi-day Bai Tu Long National Park expeditions.
 
@@ -138,7 +138,7 @@ Converted `9-seat` or `11-seat` Ford Transit and Hyundai Solati **DCar Luxury Li
 
 For families or groups carrying hard-shell suitcases, a **Private Sedan or SUV Charter** (`1,600,000–2,400,000 VND` / `$62.75–$94.10 USD` one-way) eliminates shared pickup delays. A private 4-seater sedan costs `1,600,000–1,900,000 VND` (`$62.75–$74.50 USD`) one-way including `215,000 VND` (`$8.45 USD`) in `CT04/CT06` highway tolls, while a 7-seater SUV (Toyota Fortuner or Kia Carnival) costs `2,000,000–2,400,000 VND` (`$78.40–$94.10 USD`). Travelers landing at **Noi Bai International Airport (`HAN`)** (`175 km`, `2 hours 45 minutes` via the `QL18`–`CT04` bypass) can book a direct airport limousine seat (`450,000–500,000 VND` / `$17.65–$19.60 USD`) or private sedan (`1,850,000–2,100,000 VND` / `$72.55–$82.35 USD`). Alternatively, regional flights into **Cat Bi Airport (`HPH`, Hai Phong)** sit just `45 km` (`45 minutes` via `CT06`, taxi `550,000–650,000 VND` / `$21.60–$25.50 USD`) from Tuan Chau Marina.
 
-For aerial photography, **Hai Au Aviation** operates `12-passenger` Cessna Grand Caravan 208B-EX amphibious seaplanes from Noi Bai Terminal 1 to Tuan Chau Marina Lot `7`. The `45-minute` flight combines a `30-minute` transit with a `15-minute` low-altitude orbit (`150 to 300 meters` above Bo Hon and Dau Be islands) for `4,500,000–9,800,000 VND` (`$176.00–$385.00 USD`) one-way. Travelers already in Ha Long can book a standalone `25-minute` scenic bay flight departing and landing at Tuan Chau for `2,400,000 VND` (`$94.10 USD`).
+Note for aerial transit planning: **Hai Au Aviation permanently ceased its Noi Bai–Tuan Chau amphibious seaplane transfers and scenic Ha Long Bay flights on April 1, 2026**, and local Bell 505 sightseeing helicopters remain suspended. Travelers seeking faster regional air links fly commercially into **Cat Bi Airport (`HPH`, Hai Phong, `45 km`)** or **Van Don International Airport (`VDO`, Quang Ninh, `55 km`)**, while elevated bay vistas are available from the **Sun World Queen Cable Car (`380,000 VND`)** and Ti Top Island (`91 m` summit).
 
 ---
 
@@ -183,4 +183,4 @@ Mid-range and luxury day cruises (`1,350,000+ VND` / `$52.95+ USD`) and `90%` of
 In accordance with Quang Ninh Province's **Single-Use Plastic Ban** (effective since September 2019), passengers are prohibited from carrying disposable plastic water bottles (`<1.5 liters`), plastic bags, or styrofoam onto any sightseeing vessel (fines reach `5,000,000 VND` / `$196 USD` for operators). Furthermore, overnight cruise lines charge corkage fees of `300,000–800,000 VND` (`$11.80–$31.40 USD`) per bottle of wine or spirits and `30,000–50,000 VND` (`$1.20–$2.00 USD`) per can of outside beer. Use the refillable glass water carafes provided in your cabin.
 
 ### Should I choose Ha Long Bay, Lan Ha Bay, or Bai Tu Long Bay?
-Book **Ha Long Bay (Route 2)** if you are taking a `6-hour` day trip or want to enter the monumental `10,000-square-meter` Sung Sot Cave and climb the `400` stone stairs to Ti Top Island's viewpoint. Select **Lan Ha Bay** (departing via Got Pier / Cat Ba) for `2D1N` or `3D2N` overnight ships with newer `2020–2026` steel hulls, longer kayaking sessions (`90 minutes` at Dark & Bright Cave), and cycling `5 km` into Viet Hai Village. Prioritize **Bai Tu Long Bay (Route 4)** if you value quiet anchorages and visiting Vung Vieng Fishing Village (`24 km` northeast) with minimal boat traffic. Compare options in our [Cat Ba Island Guide](/destinations/cat-ba-travel-guide/) and [Ninh Binh vs. Ha Long Bay Comparison](/compare/ha-long-bay-vs-lan-ha-bay/).
+Book **Ha Long Bay (Route 2)** if you are taking a `6-hour` day trip or want to enter the monumental `10,000-square-meter` Sung Sot Cave and climb the `400` stone stairs to Ti Top Island's viewpoint. Select **Lan Ha Bay** (departing via Tuan Chau or Dong Bai / Cat Ba) for `2D1N` or `3D2N` overnight ships with newer `2020–2026` steel hulls, longer kayaking sessions (`90 minutes` at Dark & Bright Cave), and cycling `5 km` into Viet Hai Village. Prioritize **Bai Tu Long Bay (Route 4)** if you value quiet anchorages and visiting Vung Vieng Fishing Village (`24 km` northeast) with minimal boat traffic. Compare options in our [Cat Ba Island Guide](/destinations/cat-ba-travel-guide/) and [Ninh Binh vs. Ha Long Bay Comparison](/compare/ha-long-bay-vs-lan-ha-bay/).

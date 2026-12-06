@@ -4,21 +4,21 @@ slug: "vung-tau-to-con-dao-ferry"
 route_path: "plan/vung-tau-to-con-dao-ferry"
 description: "Vung Tau to Con Dao ferry: Con Dao Express 36 fast catamaran timetables, 2026 ticket prices, Cau Da pier transfers, and open-ocean crossing advice."
 travel_cluster: "southern_delta"
-last_verified: "2026-11-01"
+last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1788
+word_count: 1863
 ---
 ## Crossing the Open South China Sea from Vung Tau to Con Dao
 
-Covering `185 km` (`100 nautical miles`) of open ocean between mainland Ba Ria–Vung Tau Province and the Con Dao Archipelago requires a vessel engineered for deep-water swells. Flights into Con Dao Airport (`VCS`) remain restricted by short runway limits and ATR-72 turboprop seat shortages. When airfares spike above `3,800,000 VND` (`$152.00 USD`) round-trip or sell out weeks ahead, the high-speed catamaran from **Cau Da Pier** (`Cảng Cầu Đá`) in Vung Tau to **Ben Dam Port** (`Cảng Bến Đầm`) on Con Son Island is the primary maritime link from southern Vietnam's industrial coast.
+Covering `185 km` (`100 nautical miles`) of open ocean between mainland Ho Chi Minh City (formerly Ba Ria–Vung Tau) and the Con Dao Archipelago requires a vessel engineered for deep-water swells. Flights into Con Dao Airport (`VCS`) remain restricted by short runway limits and ATR-72 turboprop seat shortages. When airfares spike above `3,800,000 VND` (`$152.00 USD`) round-trip or sell out weeks ahead, the high-speed catamaran from **Cau Da Pier** (`Cảng Cầu Đá`) in Vung Tau to **Ben Dam Port** (`Cảng Bến Đầm`) on Con Son Island is the primary maritime link from southern Vietnam's industrial coast.
 
-Operated by **Phu Quoc Express** (`Tàu cao tốc hai thân Phú Quốc Express`), this route deploys the **Con Dao Express 36** alongside sister twin-hull catamarans (*Trung Trac* and *Trung Nhi*) depending on seasonal demand. The crossing takes `3 hours 30 minutes` to `3 hours 50 minutes` in calm conditions. Unlike protected bay ferries in Ha Long or the short `45-minute` hops inside Kien Giang, the Vung Tau to Con Dao sea lane pushes straight across exposed continental shelf waters. Sea state dictates everything here. Knowing the vessel layout, seasonal wind thresholds, and early-morning transfer timing from Ho Chi Minh City separates a smooth voyage from a miserable four-hour battle with motion sickness.
+Operated by **Phu Quoc Express** (`Tàu cao tốc hai thân Phú Quốc Express`), this route deploys the **Con Dao Express 36** alongside sister twin-hull catamarans (*Trung Trac* and *Trung Nhi*) depending on seasonal demand. The crossing takes `3 hours 30 minutes` to `3 hours 50 minutes` in calm conditions. Unlike protected bay ferries in Ha Long or the short `45-minute` hops off An Giang's Gulf coast (formerly Kien Giang), the Vung Tau to Con Dao sea lane pushes straight across exposed continental shelf waters. Sea state dictates everything here. Knowing the vessel layout, seasonal wind thresholds, and early-morning transfer timing from Ho Chi Minh City separates a smooth voyage from a miserable four-hour battle with motion sickness.
 
 | Metric / Ticket Tier | Eco Class (Mon–Thu) | Eco Class (Fri–Sun & Holidays) | VIP Class (All Days) | Senior / Child Eco (Mon–Thu) |
 | :--- | :--- | :--- | :--- | :--- |
-| **One-Way Fare (VND)** | `790,000–880,000 VND` | `950,000 VND` | `1,200,000 VND` | `550,000–700,000 VND` |
-| **One-Way Fare (USD)** | `$31.60–$35.20 USD` | `$38.00 USD` | `$48.00 USD` | `$22.00–$28.00 USD` |
+| **One-Way Fare (VND)** | `790,000 VND` | `950,000 VND` | `1,100,000–1,200,000 VND` | `550,000–700,000 VND` |
+| **One-Way Fare (USD)** | `$30.40 USD` | `$36.55 USD` | `$42.30–$46.15 USD` | `$21.15–$26.90 USD` |
 | **Deck Position** | Main & Upper Deck | Main & Upper Deck | Forward Upper Cabin | Main & Upper Deck |
 | **Seat Pitch & Recline** | Standard `75 cm` pitch | Standard `75 cm` pitch | Leather `130-degree` recline | Standard `75 cm` pitch |
 | **Outbound Schedule** | `08:00` → `11:45` | `08:00` → `11:45` | `08:00` → `11:45` | `08:00` → `11:45` |
@@ -34,15 +34,15 @@ Why does hull architecture matter to passengers? A twin-hull catamaran slices th
 
 ### Choosing Your Seat: Lower Main Deck vs Upper Deck vs VIP
 
-Where you sit directly determines how much vertical acceleration your stomach absorbs. Physics rules the boat. The center of gravity sits lowest and furthest aft on the **Main Deck (Lower Deck)**, specifically between rows `10 and 22` near the middle of the hull. Passengers prone to seasickness should book standard **Eco Class** (`790,000–880,000 VND` / `$31.60–$35.20 USD` Monday through Thursday; `950,000 VND` / `$38.00 USD` Friday through Sunday) and request a central lower-deck aisle seat.
+Where you sit directly determines how much vertical acceleration your stomach absorbs. Physics rules the boat. The center of gravity sits lowest and furthest aft on the **Main Deck (Lower Deck)**, specifically between rows `10 and 22` near the middle of the hull. Passengers prone to seasickness should book standard **Eco Class** (`790,000 VND` / `$30.40 USD` Monday through Thursday; `950,000 VND` / `$36.55 USD` Friday through Sunday) and request a central lower-deck aisle seat.
 
-The **VIP Cabin** (`1,200,000 VND` / `$48.00 USD`) occupies the forward section of the upper deck. It features `30 wide leather seats` with `130-degree` reclining backs, built-in footrests, individual entertainment screens, and complimentary bottled water plus a cold towel. On flat summer mornings between April and August, VIP is quiet and comfortable. When swells exceed `2.0 meters`, however, the forward upper bow pitches upward and drops several feet with every wave trough. If the forecast calls for `15-knot` winds, skip VIP and stay low near the stern.
+The **VIP Cabin** (`1,100,000–1,200,000 VND` / `$42.30–$46.15 USD`) occupies the forward section of the upper deck. It features `30 wide leather seats` with `130-degree` reclining backs, built-in footrests, individual entertainment screens, and complimentary bottled water plus a cold towel. On flat summer mornings between April and August, VIP is quiet and comfortable. When swells exceed `2.0 meters`, however, the forward upper bow pitches upward and drops several feet with every wave trough. If the forecast calls for `15-knot` winds, skip VIP and stay low near the stern.
 
 ---
 
 ## 2026 Ferry Timetable and Seasonal Monsoon Disruptions
 
-Unlike river ferries that run `365 days` a year, the Vung Tau to Con Dao route operates on a strict weather-dependent calendar. Normally, one daily rotation runs in each direction:
+Unlike river ferries that run `365 days` a year, the Vung Tau to Con Dao route operates on a strict weather- and vessel-dependent calendar (`non-daily` outside peak summer, and Phu Quoc Express temporarily suspended *Thăng Long* super-ferry sailings starting **August 2026** following an August 1 technical fault pending inspection). When active, one scheduled rotation runs in each direction:
 
 * **Vung Tau (Cau Da Pier) to Con Dao (Ben Dam Port):** Departs at `08:00` sharp (occasional peak-summer adjustments shift boarding to `07:30`). Arrival at Ben Dam Port falls between `11:30` and `11:50` (`3 hours 30 minutes` to `3 hours 50 minutes`).
 * **Con Dao (Ben Dam Port) to Vung Tau (Cau Da Pier):** Departs at `13:00` (boarding closes at `12:45`). Arrival back in Vung Tau occurs between `16:30` and `16:50`.
@@ -55,7 +55,7 @@ From **March through August** (and into early September), the sea corridor betwe
 
 Everything changes in mid-October. When the **Northeast Monsoon** (*Gió mùa Đông Bắc*) sweeps down the South China Sea, sustained winds funnel straight across the `185 km` channel at **Beaufort Force 6, 7, or 8** (`22 to 40 knots`), whipping up steep `3.0 to 4.5-meter` swells. The Maritime Administration of Ba Ria–Vung Tau enforces a strict port lockout whenever winds surpass **Beaufort Force 6–7**.
 
-Between **November and February**, the Vung Tau to Con Dao ferry frequently suspends operations for weeks at a time, or pauses completely for scheduled winter dry-dock maintenance. Even when the port authority grants clearance on a marginal **Force 5–6** winter morning, the 3.5-hour ride involves heavy pitching, sealed exterior doors, and widespread seasickness across the cabin. If the Maritime Administration cancels a sailing due to weather, Phu Quoc Express issues a 100% full ticket refund or free date transfer without penalty fees, though hotel deposits on Con Son Island remain your own responsibility unless your resort offers a weather-waiver clause. Travelers visiting between October and February who cannot secure direct flights from Ho Chi Minh City should consider the shorter 90 km (2.5-hour) sea crossing from Soc Trang Province instead, or compare island weather windows in our [Con Dao vs Phu Quoc](/compare/con-dao-vs-phu-quoc/) guide.
+Between **November and February**, the Vung Tau to Con Dao ferry frequently suspends operations for weeks at a time, or pauses completely for scheduled winter dry-dock maintenance. Even when the port authority grants clearance on a marginal **Force 5–6** winter morning, the 3.5-hour ride involves heavy pitching, sealed exterior doors, and widespread seasickness across the cabin. If the Maritime Administration cancels a sailing due to weather, Phu Quoc Express issues a 100% full ticket refund or free date transfer without penalty fees, though hotel deposits on Con Son Island remain your own responsibility unless your resort offers a weather-waiver clause. Travelers visiting between October and February who cannot secure direct flights from Ho Chi Minh City should consider the shorter 90 km (2.5-hour) sea crossing from Tran De Port (Can Tho City, formerly Soc Trang) or check the downtown Ho Chi Minh City sailing from **Nha Rong – Khanh Hoi Port (District 4)** operated by Phu Quy Express (`06:30` Mon/Wed/Sat, `5–5.5 hours`, replacing the permanently closed Hiep Phuoc route since June 2026), or compare island weather windows in our [Con Dao vs Phu Quoc](/compare/con-dao-vs-phu-quoc/) guide.
 
 ---
 
@@ -106,7 +106,7 @@ As you walk down the concrete jetty (`250 meters` long) to the port gate, four t
 
 ### How far in advance should I book the Vung Tau to Con Dao catamaran?
 
-Reserve seats `7 to 14 days` ahead for Friday–Sunday departures (`950,000 VND` / `$38.00 USD` Eco; `1,200,000 VND` / `$48.00 USD` VIP) and `3 to 4 weeks` prior to Reunification Day (`April 30 – May 1`) or June–August summer school holidays. Weekday Monday–Thursday sailings (`790,000 to 880,000 VND` / `$31.60 to $35.20 USD`) often retain lower-deck Eco inventory `48 hours` before the `08:00` departure. Verify every digit of your passport number and birth year at checkout so border inspectors at Cau Da Pier (`09 Ha Long Street`) scan your QR boarding pass smoothly without manifest corrections.
+Reserve seats `7 to 14 days` ahead for Friday–Sunday departures (`950,000 VND` / `$36.55 USD` Eco; `1,100,000–1,200,000 VND` / `$42.30–$46.15 USD` VIP) and `3 to 4 weeks` prior to Reunification Day (`April 30 – May 1`) or June–August summer school holidays. Weekday Monday–Thursday sailings (`790,000 to 880,000 VND` / `$31.60 to $35.20 USD`) often retain lower-deck Eco inventory `48 hours` before the `08:00` departure. Verify every digit of your passport number and birth year at checkout so border inspectors at Cau Da Pier (`09 Ha Long Street`) scan your QR boarding pass smoothly without manifest corrections.
 
 ### What is the best backup plan if Northeast Monsoon winds cancel the Vung Tau ferry?
 

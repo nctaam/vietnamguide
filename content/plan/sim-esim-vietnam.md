@@ -7,11 +7,11 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2253
+word_count: 2255
 ---
 # SIM & eSIM in Vietnam (2026): Viettel vs Airalo, Passport Rules & Airport Traps
 
-**Quick Verdict**: Reliable 4G and 5G mobile data is mandatory in Vietnam for hailing **Grab** and **Xanh SM** rides, translating street-food menus, and navigating narrow alleyway (*hẻm*) addresses. Buying the wrong SIM card inside an airport arrival hall remains one of the most frequent travel traps of 2026. Under strict Ministry of Information and Communications (MIC) anti-fraud decrees, every domestic Vietnamese SIM or eSIM (**Viettel**, **Vinaphone**, **MobiFone**) must be registered against your **original physical passport** and a **live facial biometric photograph** at an official carrier counter.
+**Quick Verdict**: Reliable 4G and 5G mobile data is mandatory in Vietnam for hailing **Grab** and **Xanh SM** rides, translating street-food menus, and navigating narrow alleyway (*hẻm*) addresses. Buying the wrong SIM card inside an airport arrival hall remains one of the most frequent travel traps of 2026. Under strict Ministry of Science and Technology (formerly MIC) anti-fraud decrees, every domestic Vietnamese SIM or eSIM (**Viettel**, **Vinaphone**, **MobiFone**) must be registered against your **original physical passport** and a **live facial biometric photograph** at an official carrier counter.
 
 Unaffiliated third-party kiosks inside the arrival terminals at Hanoi (HAN), Ho Chi Minh City (SGN), and Da Nang (DAD) routinely sell pre-activated "Tourist Unlimited SIMs" for 250,000 VND ($10.00 USD) to 450,000 VND ($18.00 USD) registered in bulk under fake local identities. Automated carrier compliance sweeps permanently deactivate those unverified cards within 24 hours to 72 hours. For short urban trips lasting 5 days to 10 days, install an international roaming eSIM (**Airalo**, **Nomad**, or **Saily** partnered with the **Viettel** network, priced from $4.50 USD to $16.00 USD) before departure. For journeys spanning 10 days to 30 days or mountain expeditions across the **Ha Giang Loop**, **Cao Bang**, **Pu Luong**, or **Phong Nha**, spend 10 minutes at an official city **Viettel Store** (*Cửa hàng giao dịch Viettel*) with your passport to register a biometric-verified **160,000 VND to 260,000 VND ($6.40 to $10.40 USD)** local SIM or eSIM delivering 5 GB to 8 GB of high-speed 4G and 5G data per day.
 
@@ -37,7 +37,7 @@ Vietnam operates three major state-backed telecommunications networks, and their
 | :--- | :--- | :--- | :--- | :--- |
 | **Viettel** (Military Telecoms Group) | Ministry of National Defence (*Quân đội*) | **98.5%+** (Up to 3,143m altitude and 45 km offshore) | **160,000–260,000 VND** ($6.40–$10.40 USD total for 5–8 GB/day + SIM fee) | **Mandatory for Highlands & Islands.** Consistent 4G/LTE along Ha Giang Loop (QL4C), Bao Lac (QL34), Ban Gioc, Phong Nha, and Phu Quoc. |
 | **Vinaphone** (VNPT Group) | State Posts & Telecoms Group | **94.0%** (Coastal Highway QL1A & Mekong Delta) | **150,000–250,000 VND** ($6.00–$10.00 USD for 4–6 GB/day 30-day plans) | Fast 5G and 4G speeds across Hanoi, HCMC, Da Nang, Hoi An, Hue, Nha Trang, and Can Tho; occasional dead zones in 1,200m karst canyons. |
-| **MobiFone** | State Commission for Capital Management | **88.0%** (Urban Commuter Corridors) | **140,000–220,000 VND** ($5.60–$8.80 USD for 4–6 GB/day) | Strong inside District 1 (HCMC) and Hoan Kiem (Hanoi), but drops to 3G or zero bars along QL4C, QL34, and DT725 highland passes. |
+| **MobiFone** | Ministry of Public Security (*Bộ Công an*, transferred Feb 2025) | **88.0%** (Urban Commuter Corridors) | **140,000–220,000 VND** ($5.60–$8.80 USD for 4–6 GB/day) | Strong inside District 1 (HCMC) and Hoan Kiem (Hanoi), but drops to 3G or zero bars along QL4C, QL34, and DT725 highland passes. |
 | **Vietnamobile / Wintel** | Private / MVNO on Vinaphone | **65%–85%** (Lowland Budget Tier) | **100,000–150,000 VND** ($4.00–$6.00 USD) | **Avoid for Overland Travel.** Airport stalls push cheap Vietnamobile SIMs that lose signal 10 km outside municipal ring roads. |
 
 ### Why Viettel Dominates Highland Passes and Offshore Waters
@@ -145,7 +145,7 @@ Use [Using Grab in Vietnam (`plan/grab-in-vietnam-guide`)](/plan/grab-in-vietnam
 ## 6. Frequently Asked Questions (SIM Cards, eSIMs & Wi-Fi in Vietnam)
 
 ### Do I need a local `+84` Vietnamese phone number for Grab, Xanh SM, or train tickets?
-**No.** Both **Grab** and **Xanh SM** register in under 2 minutes using your home country mobile number (`+1`, `+44`, `+61`, `+49`, `+65`), and all driver pickup coordination happens inside the app's built-in text and photo chat with automatic translation. Official Vietnam Railways e-tickets on `dsvn.vn`, sleeper bus vouchers on *Vexere*, and Ba Na Hills or Phu Quoc cable car passes (650,000 VND to 900,000 VND, or $26.00 to $36.00 USD) arrive via **email and PDF QR code**. For messaging rural homestays in Bao Lac (150,000 VND / $6.00 USD) or boat captains in Phu Quoc, **WhatsApp** and **Zalo** work purely over 4G data.
+**No.** Both **Grab** and **Xanh SM** register in under 2 minutes using your home country mobile number (`+1`, `+44`, `+61`, `+49`, `+65`), and all driver pickup coordination happens inside the app's built-in text and photo chat with automatic translation. Official Vietnam Railways e-tickets on `dsvn.vn`, sleeper bus vouchers on *Vexere*, and Ba Na Hills or Phu Quoc cable car passes (850,000 VND to 1,000,000 VND, or $32.70 to $38.50 USD) arrive via **email and PDF QR code**. For messaging rural homestays in Bao Lac (150,000 VND / $6.00 USD) or boat captains in Phu Quoc, **WhatsApp** and **Zalo** work purely over 4G data.
 
 ### Are WhatsApp, Instagram, Google Maps, Gmail, or TikTok blocked in Vietnam?
 **No.** Vietnam does not operate a Great Firewall blocking Western social media, search engines, or AI work tools. **Google Maps, Gmail, YouTube, WhatsApp, Instagram, Facebook, TikTok, Slack, Zoom, ChatGPT, and Netflix** run at full speed (40 Mbps to 350 Mbps) across **Viettel**, **Vinaphone**, and **MobiFone** cellular connections as well as hotel Wi-Fi without requiring a VPN.

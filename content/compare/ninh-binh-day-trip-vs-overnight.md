@@ -98,10 +98,10 @@ Executing an independent overnight trip or early-bird private day trip requires 
 
 | Expense Category | Official 2026 Tariff (VND) | USD Equivalent | Operational Notes & Rules |
 | :--- | :--- | :--- | :--- |
-| **Tràng An Boat & Sightseeing Ticket** | 250,000 VND | $10.00 USD | Adults over 1.3 m; children 1.0 m to 1.3 m pay 120,000 VND ($4.80 USD). Shared 4-passenger sampan over 2.5 hours to 3.0 hours. |
+| **Tràng An Boat & Sightseeing Ticket** | 300,000 VND | $11.55 USD | Adults over 1.3 m (revised Jan 1, 2026); children 1.0 m to 1.3 m pay 150,000 VND ($5.75 USD). Shared 4-passenger sampan over 2.5 hours to 3.0 hours. |
 | **Tràng An Private Charter Boat** | 1,250,000 VND | $50.00 USD | Flat rate per wooden sampan (1 to 4 passengers) to depart immediately without sharing. |
-| **Tam Cốc Boat & Sightseeing Ticket** | 250,000 VND to 300,000 VND | $10.00 to $12.00 USD | Includes Ngo Dong River sampan ride (90 minutes to 110 minutes); max 2 foreign adults per boat. |
-| **Hang Múa (Mua Cave) Entrance** | 100,000 VND | $4.00 USD | Includes 486-step Ngoa Long peak climb and lotus boardwalk. Official gate parking: 10,000 VND ($0.40 USD) motorbike. |
+| **Tam Cốc Boat & Sightseeing Ticket** | 250,000 VND standard (350,000 VND w/ electric buggy) | $9.60 USD standard ($13.45 USD w/ buggy) | Includes Ngo Dong River sampan ride (90 minutes to 110 minutes); max 2 foreign adults per boat. |
+| **Hang Múa (Mua Cave) Entrance** | 150,000 VND | $5.75 USD | Includes 486-step Ngoa Long peak climb and lotus boardwalk. Official gate parking: 10,000 VND ($0.40 USD) motorbike. |
 | **Hoa Lư Ancient Capital Admission** | 20,000 VND | $0.80 USD | Covers 10th-century Đinh Tiên Hoàng and Lê Đại Hành temples (45 minutes to 60 minutes visit). |
 | **Bái Đính Pagoda Electric Buggy & Stupa** | 100,000 VND + 50,000 VND | $4.00 + $2.00 USD | Round-trip electric tram across the 539-hectare complex (100,000 VND) plus 13-story Bảo Tháp elevator (50,000 VND). |
 | **Bích Động Pagoda & Thung Nham Bird Park** | 0 VND / 150,000 VND | $0.00 / $6.00 USD | Bích Động entry is free (10,000 VND / $0.40 USD bike parking); Thung Nham Bird Valley costs 150,000 VND ($6.00 USD). |
@@ -115,7 +115,7 @@ Executing an independent overnight trip or early-bird private day trip requires 
 > [!TIP]
 > **Bypass the Fake Parking Touts on the Approach Road to Hang Múa**: Along the final 400 meters of the concrete lane leading to Hang Múa, whistling touts in reflective vests wave motorbikes and bicycles into private yards charging 30,000 VND to 50,000 VND ($1.20 to $2.00 USD). Do not stop. Drive all the way to the official stone arch of Hang Múa Eco-Tourism Site, where the municipal parking lot on the left charges the fixed 5,000 VND ($0.20 USD) fee for bicycles and 10,000 VND ($0.40 USD) for motorbikes.
 
-- **Pick Tràng An Route 3 for the Longest Cave Tunnel**: At Bến thuyền Tràng An, all three routes cost 250,000 VND ($10.00 USD). Route 1 traverses 9 caves in 3.0 hours; Route 2 covers 4 caves and the film set in 2.5 hours; **Route 3** covers 3 caves over 3.0 hours, including the 1,000-meter-long Hang Đột and Trình Temple, drawing 60% fewer tour groups than Route 2.
+- **Pick Tràng An Route 3 for the Longest Cave Tunnel**: At Bến thuyền Tràng An, all three routes cost 300,000 VND ($11.55 USD). Route 1 traverses 9 caves in 3.0 hours; Route 2 covers 4 caves and the film set in 2.5 hours; **Route 3** covers 3 caves over 3.0 hours, including the 1,000-meter-long Hang Đột and Trình Temple, drawing 60% fewer tour groups than Route 2.
 - **How to Make a 1-Day Trip Work If You Cannot Stay Overnight**: If your schedule forces one of the [best day trips from Hanoi](/destinations/best-day-trips-from-hanoi/), skip 29-seat bus tours. Hire a private 4-seat sedan (1,500,000 VND to 1,800,000 VND / $60.00 to $72.00 USD round-trip) departing Hanoi at 06:15 via the `CT01` Expressway to reach Hang Múa at 07:45, board a Tràng An sampan at 09:30, eat grilled goat (*dê tái chanh*, 180,000 VND / $7.20 USD) at 12:45, and return to Hanoi by 16:00.
 
 ---

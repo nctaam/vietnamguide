@@ -16,6 +16,10 @@ ops/thin_content/
 ops/reports/
 ops/verification-log.md
 
+# Generated theme asset minification outputs (not enqueued or deployed)
+wordpress/wp-content/themes/vietnamguide-premium/assets/**/*.min.css
+wordpress/wp-content/themes/vietnamguide-premium/assets/**/*.min.js
+
 # Production data, exports, snapshots, and backups
 *.sql
 *.wxr

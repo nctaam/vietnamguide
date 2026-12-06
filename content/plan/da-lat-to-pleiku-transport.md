@@ -2,7 +2,7 @@
 title: "Da Lat to Pleiku Transport (2026): Sleeper Bus Guide"
 slug: "da-lat-to-pleiku-transport"
 route_path: "plan/da-lat-to-pleiku-transport"
-description: "Overnight sleeper buses and limousine vans covering 380 km (8-9 hours, 320,000-380,000 VND) via QL27 and QL14. 2026 timetables and booking local advice."
+description: "Overnight sleeper buses and limousine vans covering 380 km (8-9 hours, 320,000-380,000 VND) via QL27 and QL14. 2026 timetables and local booking advice."
 travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"

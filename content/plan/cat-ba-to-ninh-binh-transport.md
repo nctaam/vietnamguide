@@ -7,11 +7,11 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1595
+word_count: 1606
 ---
 # Cat Ba to Ninh Binh Transport (2026): Tourist Bus Combo, Ferry & Private Transfer Guide
 
-Moving directly from Cat Ba Island to Ninh Binh skips a redundant backtrack into central Hanoi. The overland and marine corridor spans 175 km to 195 km across Hai Phong, Thai Binh, and Nam Dinh before entering the limestone valleys of Tam Coc and Trang An. Most independent travelers complete this crossing in 4.5 to 5.0 hours using a bundled bus-and-speedboat combo ticket priced between 320,000 VND and 450,000 VND ($12.80 to $18.00).
+Moving directly from Cat Ba Island to Ninh Binh skips a redundant backtrack into central Hanoi. The overland and marine corridor spans 175 km to 195 km across Hai Phong, Hung Yen (formerly Thai Binh), and northern Ninh Binh (formerly Nam Dinh) before entering the limestone valleys of Tam Coc and Trang An. Most independent travelers complete this crossing in 4.5 to 5.0 hours using a bundled bus-and-speedboat combo ticket priced between 320,000 VND and 450,000 VND ($12.80 to $18.00).
 
  DIY public transit on this axis fails financially and logistically. Stitching together separate island taxis, walk-on ferry tickets, interprovincial Hai Phong coaches, and last-mile Ninh Binh cabs inflates your spend while adding two unscheduled transfer waits along National Route QL10. Book a single-operator through-ticket instead.
 
@@ -30,7 +30,7 @@ Moving directly from Cat Ba Island to Ninh Binh skips a redundant backtrack into
          |
          +---> Option B: Public Roll-On Ferry (30–40 mins | 12,000 VND walk-on)
          |
-         +---> Option C: Cat Hai – Phu Long Cable Car (3,955 m | 10 mins | 100k–150k VND)
+         +---> Option C: Cat Hai – Phu Long Cable Car (3,955 m | 10 mins | 70k VND one-way)
          v
   [Dong Bai Terminal (Cat Hai Island - Replaced Got Port)]
          |
@@ -39,7 +39,7 @@ Moving directly from Cat Ba Island to Ninh Binh skips a redundant backtrack into
          v
   [Ninh Binh Drop-Off Hubs]
          +---> Tam Coc Wharf (0 km to boat pier, 250,000 VND sampan ticket)
-         +---> Trang An Complex (7 km north, 250,000–300,000 VND Routes 1/2/3)
+         +---> Trang An Complex (7 km north, 300,000 VND Routes 1/2/3)
          +---> Ninh Binh Highway 1A (Requires 100,000–150,000 VND GrabCar to lodges)
 ====================================================================================
 ```
@@ -55,7 +55,7 @@ Second is the Lach Huyen channel water crossing. Passenger groups disembark with
 > [!WARNING]
 > **Luggage Handling at Cai Vieng & Dong Bai Piers:** With speedboat combos from **Cat Ba Express**, **Daiichi Travel**, and **Good Morning Cat Ba**, your bus does not drive onto the boat. You must carry your own suitcases down the concrete ramp at Cai Vieng and up the floating pontoon at Dong Bai. Keep weight under 20 kg per bag or pack a daypack so your hands stay free on wet gangways.
 
-Third is the mainland highway run. A second dedicated coach or 16-seat limousine waits at the Dong Bai parking apron. Immediately after boarding, the bus crosses the 5.44 km Tan Vu – Lach Huyen sea bridge onto the Hai Phong mainland, enters a short stretch of the CT04 Expressway, and turns southwest onto National Route QL10. This 150 km rural highway passes through Thai Binh and Nam Dinh provinces in 3.0 to 3.5 hours, including one 15-minute restroom stop, before reaching Ninh Binh City and Tam Coc Boat Station.
+Third is the mainland highway run. A second dedicated coach or 16-seat limousine waits at the Dong Bai parking apron. Immediately after boarding, the bus crosses the 5.44 km Tan Vu – Lach Huyen sea bridge onto the Hai Phong mainland, enters a short stretch of the CT04 Expressway, and turns southwest onto National Route QL10. This 150 km rural highway passes through Hung Yen (formerly Thai Binh) and expanded Ninh Binh (formerly Nam Dinh) in 3.0 to 3.5 hours, including one 15-minute restroom stop, before reaching Ninh Binh City and Tam Coc Boat Station.
 
 ## 2026 Operator Comparison: Schedules, Fares & Drop-Off Points
 
@@ -82,7 +82,7 @@ Between May and August, domestic beach traffic floods Cat Ba Island on Friday af
 
 That rule explains why tourist bus combos split their fleet across the water. By moving passengers onto an 8-minute speedboat tender or walking them onto the public ferry deck while keeping separate buses on each shore, **Cat Ba Express** and **Daiichi Travel** hold total transit time steady at 4.5 hours even on peak summer weekends.
 
-A third crossing option exists for DIY travelers: the Sun World Cat Hai – Phu Long 3-wire cable car. Spanning 3,955 m across the channel at a height of 214.8 m, the cabin crosses in 10 minutes for 100,000 VND to 150,000 VND ($4.00 to $6.00) per person. However, Phu Long Station sits 18 km north of Cat Ba Town, requires a separate 250,000 VND ($10.00) taxi ride, and closes periodically during low-season weekdays or Typhoon warnings. Stick to the Cai Vieng speedboat combos for Ninh Binh connections.
+A third crossing option exists for DIY travelers: the Sun World Cat Hai – Phu Long 3-wire cable car. Spanning 3,955 m across the channel at a height of 214.8 m, the cabin crosses in 10 minutes for 70,000 VND ($2.70) one-way (140,000 VND round-trip) per person. However, Phu Long Station sits 18 km north of Cat Ba Town, requires a separate 250,000 VND ($10.00) taxi ride, and closes periodically during low-season weekdays or Typhoon warnings. Stick to the Cai Vieng speedboat combos for Ninh Binh connections.
 
 ## Private Car Transfers: Split Relay vs Through-Vehicle Charter
 
@@ -93,7 +93,7 @@ Families, photographers carrying heavy tripods, or groups of 3 to 4 travelers of
 **Structure 2: Single Through-Car Charter (2,800,000 VND to 3,500,000 VND / $112.00 to $140.00 total).** One vehicle and driver stay with you from your Cat Ba hotel Lobby all the way to your Ninh Binh lodge. Your bags never leave the trunk. The price includes the 190,000 VND ($7.60) 9-seat car ferry ticket and 110,000 VND ($4.40) in highway tolls. Only book a through-car charter on Tuesday, Wednesday, or Thursday mornings before 08:00; on weekends, your private car will sit in the same 2-hour ferry vehicle queue as cargo trucks.
 
 > [!TIP]
-> **Time Your Departure for Afternoon Ninh Binh Boats:** Take the **08:00 or 08:30 morning bus** from Cat Ba Town. You will check into your Tam Coc or Trang An homestay by 13:00, leaving ample daylight to board a 2.5-hour sampan on **Trang An Route 1, Route 2, or Route 3** (250,000 VND to 300,000 VND / $10.00 to $12.00 per adult) or **Tam Coc Wharf** (250,000 VND / $10.00) before the ticket booths close at 16:00, or climb the 486 stone steps at **Hang Mua** (100,000 VND / $4.00) and visit **Hoa Lu Ancient Capital** (20,000 VND / $0.80) before sunset.
+> **Time Your Departure for Afternoon Ninh Binh Boats:** Take the **08:00 or 08:30 morning bus** from Cat Ba Town. You will check into your Tam Coc or Trang An homestay by 13:00, leaving ample daylight to board a 2.5-hour sampan on **Trang An Route 1, Route 2, or Route 3** (300,000 VND / $11.55 per adult) or **Tam Coc Wharf** (250,000 VND / $9.60) before the ticket booths close at 16:00, or climb the 486 stone steps at **Hang Mua** (150,000 VND / $5.75) and visit **Hoa Lu Ancient Capital** (20,000 VND / $0.80) before sunset.
 
 ## Step-by-Step Booking and Boarding Protocol
 

@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1512
+word_count: 1521
 ---
 # Ho Chi Minh City to Chau Doc Transport (2026): Bus & Van
 
@@ -30,9 +30,9 @@ Recent infrastructure upgrades have cut an hour off the journey. With the comple
 
 ## The Upgraded Highway Corridor (245–250 km)
 
-Understanding the highway route helps explain why daytime and overnight buses move much faster in 2026 than older guidebooks claim. Coaches pull out of **Western Bus Station** (*Bến Xe Miền Tây*) in Binh Tan District and join the **CT01 Expressway** at the Binh Thuan interchange. For the next 105 km across Long An and Tien Giang provinces, buses cruise at 80–90 km/h on divided four-lane highway, crossing the Tien River over the cable-stayed **My Thuan 2 Bridge**.
+Understanding the highway route helps explain why daytime and overnight buses move much faster in 2026 than older guidebooks claim. Coaches pull out of **Western Bus Station** (*Bến Xe Miền Tây*) in Binh Tan District and join the **CT01 Expressway** at the Binh Thuan interchange. For the next 105 km across Tay Ninh (formerly Long An) and Dong Thap (formerly Tien Giang) provinces, buses cruise at 80–90 km/h on divided four-lane highway, crossing the Tien River over the cable-stayed **My Thuan 2 Bridge**.
 
-Instead of detouring south through Can Tho, Chau Doc-bound buses angle northwest across Dong Thap Province via QL80 and the **Cao Lanh Bridge** or **Vam Cong Bridge** over the Hau River into An Giang Province. After skirting Long Xuyen City on the 15.3 km **Long Xuyen Bypass** (opened in mid-2024), coaches follow **National Highway QL91** through Chau Phu directly into Chau Doc. Every sleeper bus makes a single 20-minute rest stop halfway along the route at the **Futa StopStation** in Cai Be (Tien Giang) or Lap Vo (Dong Thap), where clean restrooms and hot noodle soup (45,000–65,000 VND) are available.
+Instead of detouring south through Can Tho, Chau Doc-bound buses angle northwest across Dong Thap Province via QL80 and the **Cao Lanh Bridge** or **Vam Cong Bridge** over the Hau River into An Giang Province. After skirting Long Xuyen City on the 15.3 km **Long Xuyen Bypass** (opened in mid-2024), coaches follow **National Highway QL91** through Chau Phu directly into Chau Doc. Every sleeper bus makes a single 20-minute rest stop halfway along the route at the **Futa StopStation** in Cai Be (Dong Thap, formerly Tien Giang) or Lap Vo (Dong Thap), where clean restrooms and hot noodle soup (45,000–65,000 VND) are available.
 
 ---
 

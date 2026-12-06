@@ -72,7 +72,9 @@ const vcRootEl = document.getElementById('vg-visa-checker');
                 verdictCard.classList.add('status-exempt');
                 statusText.textContent = `${exemptionDays}-Day Visa Exemption Eligible`;
                 verdictTitle.textContent = `No Visa Required for your ${currentDuration}-day trip!`;
-                verdictDesc.textContent = `As a citizen of ${countryInfo.name}, you are eligible for unilateral or bilateral visa-free entry for up to ${exemptionDays} days. You do not need to apply for an E-visa or pay statutory fees, provided you have a confirmed outbound ticket.`;
+                verdictDesc.textContent = currentCountry === 'BY'
+                    ? `As a citizen of Belarus, you are eligible for bilateral visa-free entry for up to 30 days per entry (maximum 90 cumulative days per calendar year under the agreement effective January 30, 2025). You do not need an E-visa for stays within this limit, provided you hold a confirmed outbound ticket.`
+                    : `As a citizen of ${countryInfo.name}, you are eligible for unilateral or bilateral visa-free entry for up to ${exemptionDays} days. You do not need to apply for an E-visa or pay statutory fees, provided you have a confirmed outbound ticket.`;
                 costAmount.textContent = '$0 USD';
                 costSub.textContent = `Save $25–$50 USD. Enter with your passport and onward ticket.`;
                 if (maxDaysRule) maxDaysRule.textContent = exemptionDays;
@@ -101,14 +103,23 @@ const vcRootEl = document.getElementById('vg-visa-checker');
                 verdictTitle.textContent = '90-Day E-Visa Eligible';
                 verdictDesc.textContent = `Chinese citizens holding ordinary electronic passports (with 'E' prefix) can apply for 90-day single/multiple entry E-visas online. Note that immigration officers at border control will issue a separate loose-leaf visa sticker upon arrival.`;
                 costAmount.textContent = currentEntry === 'multiple' ? '$50 USD' : '$25 USD';
-                costSub.textContent = 'Official statutory fee on evisa.xuatnhapcanh.gov.vn';
+                costSub.textContent = 'Official statutory fee on evisa.gov.vn';
+                if (maxDaysRule) maxDaysRule.textContent = '90';
+            } else if (cat === 'evisa_90_timor') {
+                // TIMOR-LESTE ASEAN 11TH MEMBER — BILATERAL AGREEMENT SIGNED JUNE 9, 2026 PENDING ENTRY INTO FORCE
+                verdictCard.classList.add('status-evisa');
+                statusText.textContent = '90-Day E-Visa Required (Exemption Pending Activation)';
+                verdictTitle.textContent = 'Apply for a 90-Day Vietnam E-Visa Until Bilateral Activation';
+                verdictDesc.textContent = `Timor-Leste became ASEAN's 11th member in October 2025 and signed a bilateral ordinary-passport visa exemption agreement with Vietnam on June 9, 2026. Because formal domestic ratification and an official entry-into-force notice are still pending, Timor-Leste ordinary passport holders currently require a 90-day E-visa via evisa.gov.vn (diplomatic/official passports are separately exempt).`;
+                costAmount.textContent = currentEntry === 'multiple' ? '$50 USD' : '$25 USD';
+                costSub.textContent = 'Official statutory fee on evisa.gov.vn until bilateral implementation notice takes effect.';
                 if (maxDaysRule) maxDaysRule.textContent = '90';
             } else {
                 // UNIVERSAL E-VISA
                 verdictCard.classList.add('status-evisa');
                 statusText.textContent = '90-Day E-Visa Required';
                 verdictTitle.textContent = `Apply for a 90-Day Vietnam E-Visa`;
-                verdictDesc.textContent = `Citizens of ${countryInfo.name} are eligible for Vietnam's universal 90-day E-visa under Resolution 127/NQ-CP. Processing takes 3–5 working days directly through the official Vietnam Immigration Department portal.`;
+                verdictDesc.textContent = `Citizens of ${countryInfo.name} are eligible for Vietnam's universal 90-day E-visa across 83 approved border gates under Resolutions 127/NQ-CP & 389/NQ-CP. Processing takes 3–5 working days directly through the official Vietnam Immigration Department portal.`;
                 costAmount.textContent = currentEntry === 'multiple' ? '$50 USD' : '$25 USD';
                 costSub.textContent = `Official fee for ${currentEntry === 'multiple' ? 'Multiple Entry ($50)' : 'Single Entry ($25)'}. No intermediary agency surcharges.`;
                 if (maxDaysRule) maxDaysRule.textContent = '90';
@@ -258,7 +269,7 @@ const vcRootEl = document.getElementById('vg-visa-checker');
                     `• Passport Validity: Minimum 6 months beyond arrival date`,
                     `• Blank Pages: At least 2 blank endorsement pages`,
                     `• Outbound Ticket: Confirmed departure flight ticket required`,
-                    `• Official Portal: https://evisa.xuatnhapcanh.gov.vn/`,
+                    `• Official Portal: https://evisa.gov.vn/ (or https://thithucdientu.gov.vn/)`,
                     '• Verified by VietnamGuide.net'
                 ].join('\n');
 

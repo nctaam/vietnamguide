@@ -7,9 +7,9 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1759
+word_count: 1771
 ---
-Moving north from the former imperial capital of Hue to Dong Hoi, the coastal capital of Quang Binh Province, covers 166 km (103 miles) on the North-South Railway or 165 km (102.5 miles) by road via National Highway QL1A and the Cam Lo–La Son Expressway (CT01). While many travelers treat Dong Hoi strictly as a rail and airport hub for [Hue to Phong Nha Transport](/plan/hue-to-phong-nha-transport/), the city itself anchors Nhat Le Beach, the Bao Ninh sand peninsula, and Dong Hoi Airport (VDH).
+Moving north from the former imperial capital of Hue to Dong Hoi, the coastal administrative center of Quang Tri Province (formerly Quang Binh), covers 166 km (103 miles) on the North-South Railway or 165 km (102.5 miles) by road via National Highway QL1A and the Cam Lo–La Son Expressway (CT01). While many travelers treat Dong Hoi strictly as a rail and airport hub for [Hue to Phong Nha Transport](/plan/hue-to-phong-nha-transport/), the city itself anchors Nhat Le Beach, the Bao Ninh sand peninsula, and Dong Hoi Airport (VDH).
 
 Three primary transport modes serve this three-hour northbound corridor in 2026. Reunification Express trains operated by Vietnam Railways (dsvn.vn) run directly from central Hue to Dong Hoi Railway Station in 2 hours 45 minutes to 3 hours 15 minutes for 125,000–175,000 VND ($5.00–$7.00 USD) in an air-conditioned soft seat. Shared 9-seat limousine vans and interprovincial coaches cover Highway QL1A in 3 to 3.5 hours for 180,000–250,000 VND ($7.20–$10.00 USD). Direct private cars cost 1,700,000–2,100,000 VND ($68.00–$84.00 USD) point-to-point in 2 hours 45 minutes, or 2,200,000–2,600,000 VND ($88.00–$104.00 USD) via the Demilitarized Zone (DMZ) at Hien Luong Bridge and the Vinh Moc Tunnels.
 
@@ -30,7 +30,7 @@ Trains win on price and legroom. Limousine vans win on door-to-door hotel conven
 
 ## Option 1: Reunification Express Trains (Best Overall Value)
 
-The North-South Railway provides the most predictable transit between Hue and Dong Hoi. Unlike Highway QL1A, where container trucks and October–November autumn rainstorms slow road traffic, the 166 km rail line cuts straight across northern Thua Thien Hue, Quang Tri, and southern Quang Binh.
+The North-South Railway provides the most predictable transit between Hue and Dong Hoi. Unlike Highway QL1A, where container trucks and October–November autumn rainstorms slow road traffic, the 166 km rail line cuts straight across northern Hue City (formerly Thua Thien Hue) and expanded Quang Tri Province (including former Quang Binh).
 
 ### Departure and Arrival Stations
 
@@ -96,7 +96,7 @@ Because the 17th Parallel sits at the Ben Hai River (95 km north of Hue and 70 k
 From **Dong Hoi Railway Station (Sub-zone 4, Nam Ly Ward)**, onward transfers split into two directions:
 
 * **To Dong Hoi Center & Nhat Le Beach (4.5 to 6 km):** Metered **Mai Linh (0232 385 8585)**, **Sun Taxi (0232 368 6868)**, and **Xanh SM electric taxis** wait outside the exit. A ride to central Dong Hoi (Tran Hung Dao Street) takes 8 minutes and costs 55,000–75,000 VND ($2.20–$3.00 USD). Crossing the bridge to **Nhat Le Beach (Truong Phap Street)** or **Bao Ninh Peninsula (Vo Nguyen Giap Street)** covers 5 to 7.5 km (12 to 15 minutes) for 70,000–100,000 VND ($2.80–$4.00 USD).
-* **To Phong Nha-Ke Bang National Park (45 km northwest):** A private 4-seat taxi from Dong Hoi Station along Highway DT20 to Son Trach takes 45 to 55 minutes and costs 500,000–600,000 VND ($20.00–$24.00 USD). Budget travelers can take a 35,000 VND ($1.40 USD) taxi 2.2 km east to **Nam Ly Bus Station (Tran Hung Dao Street)** to board **Quang Binh Public Bus B4**, departing every 45 to 60 minutes between 05:30 and 17:30 (75 minutes, 35,000–50,000 VND / $1.40–$2.00 USD cash onboard). For southbound return schedules, see [Dong Hoi to Hue Transport](/plan/dong-hoi-to-hue-transport/).
+* **To Phong Nha-Ke Bang National Park (45 km northwest):** A private 4-seat taxi from Dong Hoi Station along Highway DT20 to Son Trach takes 45 to 55 minutes and costs 500,000–600,000 VND ($20.00–$24.00 USD). Budget travelers can take a 35,000 VND ($1.40 USD) taxi 2.2 km east to **Nam Ly Bus Station (Tran Hung Dao Street)** to board **Public Bus B4 (Dong Hoi – Phong Nha)**, departing every 45 to 60 minutes between 05:30 and 17:30 (75 minutes, 35,000–50,000 VND / $1.40–$2.00 USD cash onboard). For southbound return schedules, see [Dong Hoi to Hue Transport](/plan/dong-hoi-to-hue-transport/).
 
 ## Frequently Asked Questions
 

@@ -168,7 +168,7 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
             self.assertFalse(page.locator('#vg-dossier-central-heritage').is_visible())
             self.assertEqual(
                 page.locator('[data-corridor-pin="northern-highlands"] .vg-map-pin').get_attribute('fill'),
-                '#C99446',
+                '#B98739',
             )
 
             # Keyboard navigation on SVG pin for southern-metropolis
@@ -561,6 +561,186 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
             self.assertEqual(page_errors, [])
         finally:
             page.close()
+
+    def test_e2e_airport_navigator_zone_bus_fare_switching_desktop_mobile_and_fallback(self):
+        """Playwright E2E: [vg_airport_navigator] updates #vg-an-price-bus, #vg-an-usd-bus, #vg-an-freq-bus, Copy Arrival Sheet, and ?zone= URL state dynamically on zone change (desktop, mobile minified JS, fallback, and malformed/partial JSON safety)."""
+        an_html = _render_php_component(
+            "require 'wordpress/wp-content/themes/vietnamguide-premium/inc/guide-airport-navigator.php';\n"
+            "echo vg_render_airport_navigator_html();\n"
+        )
+        import importlib.util as _importlib_util
+        _build_spec = _importlib_util.spec_from_file_location(
+            'vg_build_theme_assets',
+            str(REPO_ROOT / 'ops' / 'build-theme-assets.py'),
+        )
+        _build_mod = _importlib_util.module_from_spec(_build_spec)
+        _build_spec.loader.exec_module(_build_mod)
+        an_min_js = _build_mod.minify_js(self.toolkit_js_map['airport'])
+        core_min_js = _build_mod.minify_js(self.toolkit_core_js)
+
+        def _make_doc(html_markup: str, use_min: bool = False) -> str:
+            core_js = core_min_js if use_min else self.toolkit_core_js
+            an_js = an_min_js if use_min else self.toolkit_js_map['airport']
+            return f"""<!doctype html>
+            <html lang="en">
+            <head>
+                <meta charset="utf-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1">
+                <style>{self.homepage_css}</style>
+                <style>{self.toolkit_core_css}</style>
+                <style>{self.toolkit_css_map['airport']}</style>
+                <style>{self.interactive_css}</style>
+            </head>
+            <body>
+                {html_markup}
+                <script>{core_js}</script>
+                <script>{an_js}</script>
+            </body>
+            </html>"""
+
+        # 1. Desktop (1280x800): verify dynamic z.bus_fare, #vg-an-freq-bus, Copy Arrival Sheet, and URL ?zone= reload across HAN, SGN, PQC, DAD
+        desktop = self._browser.new_page(viewport={'width': 1280, 'height': 800})
+        console_errors = []
+        page_errors = []
+        desktop.on("console", lambda msg: console_errors.append(msg.text) if msg.type == "error" else None)
+        desktop.on("pageerror", lambda err: page_errors.append(str(err)))
+        try:
+            doc_desktop = _make_doc(an_html, use_min=False)
+            desktop.route(
+                "https://vietnamguide.test/**",
+                lambda route: route.fulfill(status=200, content_type="text/html; charset=utf-8", body=doc_desktop),
+            )
+            desktop.goto("https://vietnamguide.test/plan/vietnam-airport-arrival-checklist/", wait_until="domcontentloaded")
+            price_bus = desktop.locator('#vg-an-price-bus')
+            usd_bus = desktop.locator('#vg-an-usd-bus')
+            freq_bus = desktop.locator('#vg-an-freq-bus')
+            zone_select = desktop.locator('#vg-an-zone-select')
+
+            # Default HAN Zone 0 (Old Quarter) + HAN bus frequency
+            self.assertEqual(price_bus.text_content().strip(), 'Bus 86: 45,000 VND ($1.80 USD)')
+            self.assertEqual(usd_bus.text_content().strip(), '$1.80 USD')
+            self.assertIn('06:15 to 22:00', freq_bus.text_content())
+
+            # Switch HAN to Zone 1 (West Lake) — non-USD parenthetical must not leak into #vg-an-usd-bus
+            zone_select.select_option('1')
+            self.assertEqual(price_bus.text_content().strip(), 'GrabCar recommended (Bus 86 stops further south)')
+            self.assertEqual(usd_bus.text_content().strip(), '')
+
+            # Switch to SGN: Zone 0 -> Zone 2 (Thao Dien Bus 109 + Metro Line 1) -> verify freq_bus, Copy Arrival Sheet, and URL reload
+            desktop.locator('.vg-an-chip[data-airport="SGN"]').click()
+            self.assertEqual(price_bus.text_content().strip(), 'Bus 109: 15,000 VND ($0.60 USD)')
+            self.assertEqual(usd_bus.text_content().strip(), '$0.60 USD')
+            self.assertIn('Bus 109 runs every 20–30 mins', freq_bus.text_content())
+            zone_select.select_option('2')
+            self.assertIn('Metro Line 1', price_bus.text_content())
+            self.assertEqual(usd_bus.text_content().strip(), '')
+
+            # Verify Copy Arrival Sheet captures selected zone & zone-specific bus fare
+            desktop.evaluate(
+                "() => { window.__copiedSheet = ''; Object.defineProperty(navigator, 'clipboard', { value: { writeText: (t) => { window.__copiedSheet = t; return Promise.resolve(); } }, configurable: true }); }"
+            )
+            desktop.locator('#vg-an-copy-cheat-sheet').click()
+            copied_text = desktop.evaluate("() => window.__copiedSheet")
+            self.assertIn('District 2 / Thao Dien', copied_text)
+            self.assertIn('Metro Line 1', copied_text)
+
+            # Verify ?airport=SGN&zone=2 persists cleanly across reload
+            synced_search = desktop.evaluate("() => window.location.search")
+            self.assertIn('airport=SGN', synced_search)
+            self.assertIn('zone=2', synced_search)
+            desktop.reload(wait_until="domcontentloaded")
+            self.assertEqual(desktop.locator('#vg-an-b-code').text_content().strip(), 'SGN')
+            self.assertEqual(zone_select.input_value(), '2')
+            self.assertIn('Metro Line 1', price_bus.text_content())
+
+            zone_select.select_option('3')
+            self.assertEqual(price_bus.text_content().strip(), 'Bus 152 to Trung Son then short Grab')
+
+            # Switch to PQC: Zone 0 (paid VinBus 20k-50k since Jan 1, 2026) -> Zone 1 (Sunset Town clears USD) -> Zone 2 (50k full route)
+            desktop.locator('.vg-an-chip[data-airport="PQC"]').click()
+            self.assertEqual(price_bus.text_content().strip(), 'VinBus Route 17: 20,000–50,000 VND ($0.80–$2.00 USD)')
+            self.assertEqual(usd_bus.text_content().strip(), '$0.80–$2.00 USD')
+            self.assertIn('internal V-series resort shuttles', freq_bus.text_content())
+            zone_select.select_option('1')
+            self.assertEqual(price_bus.text_content().strip(), 'Taxi or Resort Transfer')
+            self.assertEqual(usd_bus.text_content().strip(), '')
+            zone_select.select_option('2')
+            self.assertEqual(price_bus.text_content().strip(), 'VinBus Routes 17 & 19: 50,000 VND ($2.00 USD)')
+            self.assertEqual(usd_bus.text_content().strip(), '$2.00 USD')
+
+            # Switch to DAD: Zone 0 -> Zone 2 (Hoi An shared shuttle) + DAD 60-min frequency
+            desktop.locator('.vg-an-chip[data-airport="DAD"]').click()
+            self.assertEqual(price_bus.text_content().strip(), 'Taxi/Grab faster & cheaper than any bus')
+            self.assertIn('every 60 mins', freq_bus.text_content())
+            zone_select.select_option('2')
+            self.assertEqual(price_bus.text_content().strip(), 'Shared Shuttle: 130,000 VND/pax')
+
+            self.assertEqual(console_errors, [])
+            self.assertEqual(page_errors, [])
+        finally:
+            desktop.close()
+
+        # 2. Mobile (390x844) with minified .min.js + fallback + partial/malformed JSON + negated/genuine free shuttle checks
+        mobile = self._browser.new_page(viewport={'width': 390, 'height': 844})
+        m_console_errors = []
+        m_page_errors = []
+        mobile.on("console", lambda msg: m_console_errors.append(msg.text) if msg.type == "error" else None)
+        mobile.on("pageerror", lambda err: m_page_errors.append(str(err)))
+        try:
+            import html as _html, json as _json, re as _re
+            m_attr = _re.search(r'data-airports="([^"]+)"', an_html)
+            self.assertIsNotNone(m_attr)
+            airports_obj = _json.loads(_html.unescape(m_attr.group(1)))
+            # Strip bus_fare from HAN zone 1 to test airport-level public_bus.fare fallback
+            airports_obj['HAN']['zones'][1]['bus_fare'] = ''
+            # Negated "No free shuttle" with USD price must show $6.00 USD, NOT "Free Shuttle"
+            airports_obj['HAN']['zones'][2]['bus_fare'] = 'No free shuttle — Taxi 150,000 VND ($6.00 USD)'
+            # Genuine complimentary shuttle must show "Free Shuttle"
+            airports_obj['HAN']['zones'][3]['bus_fare'] = 'Complimentary Resort Shuttle (Free)'
+            # Partial payload with missing public_bus & missing grab_fare on CXR must NOT throw TypeError
+            del airports_obj['CXR']['public_bus']
+            airports_obj['CXR']['zones'][0]['grab_fare'] = None
+            airports_obj['CXR']['zones'][0]['bus_fare'] = ''
+            patched_attr = _html.escape(_json.dumps(airports_obj), quote=True)
+            patched_html = an_html[:m_attr.start(1)] + patched_attr + an_html[m_attr.end(1):]
+
+            mobile.set_content(_make_doc(patched_html, use_min=True), wait_until="domcontentloaded")
+            m_price_bus = mobile.locator('#vg-an-price-bus')
+            m_usd_bus = mobile.locator('#vg-an-usd-bus')
+            m_zone_select = mobile.locator('#vg-an-zone-select')
+
+            # Zone 0 shows zone-specific fare; Zone 1 (empty bus_fare) falls back to data.public_bus.fare
+            self.assertEqual(m_price_bus.text_content().strip(), 'Bus 86: 45,000 VND ($1.80 USD)')
+            m_zone_select.select_option('1')
+            self.assertEqual(m_price_bus.text_content().strip(), '45,000 VND (~$1.80 USD) per passenger')
+            self.assertEqual(m_usd_bus.text_content().strip(), '~$1.80 USD')
+
+            # Zone 2 negated "No free shuttle" extracts $6.00 USD; Zone 3 genuine free shuttle shows Free Shuttle
+            m_zone_select.select_option('2')
+            self.assertEqual(m_usd_bus.text_content().strip(), '$6.00 USD')
+            m_zone_select.select_option('3')
+            self.assertEqual(m_usd_bus.text_content().strip(), 'Free Shuttle')
+
+            # Switch to partial-JSON CXR (missing public_bus & null grab_fare) — must degrade gracefully with 0 errors
+            mobile.locator('.vg-an-chip[data-airport="CXR"]').click()
+            self.assertEqual(mobile.locator('#vg-an-b-code').text_content().strip(), 'CXR')
+            self.assertEqual(m_price_bus.text_content().strip(), '')
+            self.assertEqual(m_usd_bus.text_content().strip(), '')
+
+            # Switch to SGN Zone 2 on mobile and verify zero horizontal overflow & >=44px select tap target
+            mobile.locator('.vg-an-chip[data-airport="SGN"]').click()
+            m_zone_select.select_option('2')
+            self.assertIn('Metro Line 1', m_price_bus.text_content())
+            box = m_zone_select.bounding_box()
+            self.assertIsNotNone(box)
+            self.assertGreaterEqual(box['height'], 44.0)
+            overflow = mobile.evaluate("() => document.documentElement.scrollWidth - window.innerWidth")
+            self.assertLessEqual(overflow, 1, f"Mobile horizontal overflow detected: {overflow}px")
+
+            self.assertEqual(m_console_errors, [])
+            self.assertEqual(m_page_errors, [])
+        finally:
+            mobile.close()
 
     def test_e2e_packing_checklist_interactive_toggles(self):
         """Playwright E2E: [vg_packing_checklist] tracks checked items and updates progress percentage."""
@@ -961,6 +1141,79 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
             self.assertEqual(page.locator('.vg-curated-faq').count(), 0)
             self.assertEqual(console_errors, [])
             self.assertEqual(page_errors, [])
+        finally:
+            page.close()
+
+    def test_e2e_wcag_aa_contrast_on_hover_and_pattern_kicker(self):
+        """Playwright E2E: Hover states (.vg-dispatch-expand-btn:hover, .vg-dispatch-link:hover) and dark pattern kickers meet WCAG 2.2 AA (>= 4.5:1)."""
+        patterns_css = (ASSETS_DIR / 'css' / 'guide-patterns.css').read_text(encoding='utf-8')
+        full_doc = f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <style>{self.homepage_css}\n{self.interactive_css}\n{patterns_css}</style>
+</head>
+<body>
+  <div class="vg-dispatch-stage" style="padding:20px;background:#101417;">
+    <button type="button" class="vg-dispatch-expand-btn">Inspect High-Res</button>
+  </div>
+  <div class="vg-dispatch-meta-strip">
+    <a class="vg-dispatch-link" href="#">Read Full Field Guide</a>
+  </div>
+  <section class="vg-pattern-recommendation-row">
+    <div class="vg-pattern-recommendation-row__copy">
+      <p class="vg-pattern-kicker">Editorial Recommendation</p>
+      <h2>Choose Two Regions</h2>
+    </div>
+  </section>
+</body>
+</html>"""
+        page = self._browser.new_page(viewport={'width': 1280, 'height': 900})
+        contrast_fn = """(sel) => {
+            const el = document.querySelector(sel);
+            function parseRgb(str) {
+                const m = str.match(/rgba?\\((\\d+),\\s*(\\d+),\\s*(\\d+)(?:,\\s*([\\d.]+))?\\)/);
+                return m ? [+m[1], +m[2], +m[3], m[4] !== undefined ? +m[4] : 1] : [0, 0, 0, 1];
+            }
+            function blend(fg, bg) {
+                const a = fg[3];
+                return [
+                    Math.round(fg[0] * a + bg[0] * (1 - a)),
+                    Math.round(fg[1] * a + bg[1] * (1 - a)),
+                    Math.round(fg[2] * a + bg[2] * (1 - a)),
+                ];
+            }
+            function lum(rgb) {
+                const f = v => { const s = v / 255; return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4); };
+                return 0.2126 * f(rgb[0]) + 0.7152 * f(rgb[1]) + 0.0722 * f(rgb[2]);
+            }
+            let cur = el, stack = [];
+            while (cur && cur.nodeType === 1) {
+                const bg = parseRgb(getComputedStyle(cur).backgroundColor);
+                if (bg[3] > 0) stack.push(bg);
+                if (bg[3] === 1) break;
+                cur = cur.parentElement;
+            }
+            let bg = [247, 244, 237];
+            for (let i = stack.length - 1; i >= 0; i--) bg = blend(stack[i], bg);
+            const fg = blend(parseRgb(getComputedStyle(el).color), bg);
+            const l1 = Math.max(lum(fg), lum(bg)), l2 = Math.min(lum(fg), lum(bg));
+            return Number(((l1 + 0.05) / (l2 + 0.05)).toFixed(2));
+        }"""
+        try:
+            page.set_content(full_doc, wait_until="domcontentloaded")
+            page.locator('.vg-dispatch-expand-btn').hover()
+            page.wait_for_timeout(250)
+            expand_ratio = page.evaluate(contrast_fn, '.vg-dispatch-expand-btn')
+            self.assertGreaterEqual(expand_ratio, 4.5, f".vg-dispatch-expand-btn:hover contrast {expand_ratio}:1 < 4.5:1")
+
+            page.locator('.vg-dispatch-link').hover()
+            page.wait_for_timeout(250)
+            link_ratio = page.evaluate(contrast_fn, '.vg-dispatch-link')
+            self.assertGreaterEqual(link_ratio, 4.5, f".vg-dispatch-link:hover contrast {link_ratio}:1 < 4.5:1")
+
+            kicker_ratio = page.evaluate(contrast_fn, '.vg-pattern-recommendation-row .vg-pattern-kicker')
+            self.assertGreaterEqual(kicker_ratio, 4.5, f".vg-pattern-recommendation-row .vg-pattern-kicker contrast {kicker_ratio}:1 < 4.5:1")
         finally:
             page.close()
 

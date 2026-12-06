@@ -6,12 +6,12 @@ description: "Central Gia Lai hotels along Le Duan (300,000-700,000 VND) vs Bien
 travel_cluster: "central_highlands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1499
+reading_time_minutes: 8
+word_count: 1520
 ---
 # Where to Stay in Pleiku (2026): Best City & Lake Hotels
 
-Spread across a red-basalt volcanic plateau at 750 to 800 meters elevation, [Pleiku](/destinations/where-to-stay-in-pleiku/) is the aviation gateway and commercial capital of Gia Lai Province. While many travelers rush straight out of Pleiku Airport (`PXU`) toward [Kon Tum](/destinations/where-to-stay-in-kon-tum/) (48 km north on `QL14`, 55 minutes) or [Mang Den](/destinations/mang-den-travel-guide/) (100 km northeast, 2 hours 15 minutes), spending two nights in Pleiku rewards you with flooded volcanic calderas, century-old pine avenues, and Vietnam's most distinctive two-bowl dry noodle breakfast (`Phở khô Gia Lai`).
+Spread across a red-basalt volcanic plateau at 750 to 800 meters elevation, [Pleiku](/destinations/where-to-stay-in-pleiku/) is the highland aviation gateway and western commercial hub of expanded Gia Lai Province (formerly the provincial capital before the July 2025 merger placed Gia Lai's administrative center in coastal Quy Nhon). While many travelers rush straight out of Pleiku Airport (`PXU`) toward [Kon Tum](/destinations/where-to-stay-in-kon-tum/) (48 km north on `QL14`, 55 minutes) or [Mang Den](/destinations/mang-den-travel-guide/) (100 km northeast, 2 hours 15 minutes), spending two nights in Pleiku rewards you with flooded volcanic calderas, century-old pine avenues, and Vietnam's most distinctive two-bowl dry noodle breakfast (`Phở khô Gia Lai`).
 
 Pleiku's topography shapes its hotel map. Unlike flat delta cities, downtown Pleiku undulates across steep basalt ridges where daytime temperatures sit between 24°C and 29°C and nighttime air drops to a crisp 15°C to 19°C (falling to 12°C in January). Meanwhile, just 7 km north of the city center, the twin water-filled craters of **Bien Ho (`Biển Hồ` / T'Nung Lake)** and the century-old **Bien Ho Tea Plantation (`Biển Hồ Chè`)** create a quiet microclimate of red-soil pine lanes and specialty Robusta coffee farms.
 
@@ -77,7 +77,7 @@ Pleiku's volcanic soil (`Đất đỏ bazan`) behaves differently depending on t
 1. **Dry Coffee Harvest & Wild Sunflower Season (`November–March`):** Skies are deep blue, humidity drops to 60%, and afternoon breezes kick up fine red basalt dust along rural tracks around `Chu Dang Ya` and `QL14` construction zones. Pack a windbreaker, sunglasses, and lip balm, and book a room with a two-way heater/AC unit if visiting in December or January when pre-dawn temperatures dip to 12°C–14°C.
 2. **Southwest Monsoon Season (`May–October`):** Morning sunshine typically gives way to heavy 90-minute afternoon downpours between 14:30 and 17:00. Red clay footpaths up the steep cone of `Chu Dang Ya` become slick as grease; stick to paved walks around `Bien Ho` Lake (`T'Nung`) and central hotels along `Le Duan` during peak August rains.
 
-> **Booking Warning:** Planning to continue north into Kon Tum Province after exploring Pleiku's volcanic lakes? Compare riverfront hotels and Bahnar stilt villages in our [Where to Stay in Kon Tum](/destinations/where-to-stay-in-kon-tum/) guide (48 km north), or head straight up to 1,200 meters elevation with our [Where to Stay in Mang Den](/destinations/where-to-stay-in-mang-den/) guide.
+> **Booking Warning:** Planning to continue north into Quang Ngai Province (formerly Kon Tum) after exploring Pleiku's volcanic lakes? Compare riverfront hotels and Bahnar stilt villages in our [Where to Stay in Kon Tum](/destinations/where-to-stay-in-kon-tum/) guide (48 km north), or head straight up to 1,200 meters elevation with our [Where to Stay in Mang Den](/destinations/where-to-stay-in-mang-den/) guide.
 
 ---
 

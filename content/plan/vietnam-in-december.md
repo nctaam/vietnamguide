@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1633
+word_count: 1649
 ---
 December brings winter weather to Northern Vietnam, a drying rebound along the central coast, and peak sunshine across the Mekong Delta and southern islands. Across the 1,650 km length of the country, travelers can experience 2°C frost on Fansipan and 30°C beach weather in Phu Quoc within a 3-hour flight window.
 
@@ -34,7 +34,7 @@ Dry winter air rewards cultural travelers and trekkers who pack proper insulatio
 
 Hanoi thrives during crisp December weather. Locals gather along Hang Vai Street for steaming bowls of beef noodle soup (*pho bo*, 65,000 VND) and hot egg coffee (45,000 VND). St. Joseph's Cathedral (*Nha Tho Lon*) on Nha Chung Street displays Christmas lights throughout the month. Transit from Noi Bai Airport (HAN) into Hoan Kiem District covers 30 km and takes 55 minutes via Express Bus 86 for 45,000 VND, or 40 minutes via GrabCar for 280,000 VND ($11.20).
 
-In Sapa and Ha Giang, dry trails offer clear valley views. Morning frost is common above 1,800 meters. Overnight Chapa Express sleeper trains (SP3) depart Ga Ha Noi at 22:00 and cover 296 km to Lao Cai in 8 hours for 820,000 VND, followed by a 35 km, 50-minute minibus ride to Sapa for 55,000 VND. Guided 14 km day treks through Lao Chai and Ta Van cost 650,000 VND plus a 30,000 VND park ticket. Riding the 6.2 km Fansipan cable car (850,000 VND round-trip, 20 minutes) reaches the 3,143-meter peak where dawn temperatures touch 0°C. Because homestays drop to 7°C indoors, book Sapa hotels with inverter heating and electric blankets (1,600,000 VND to 2,800,000 VND / $64.00 to $112.00 per night).
+In Sapa and Ha Giang, dry trails offer clear valley views. Morning frost is common above 1,800 meters. Overnight Chapa Express sleeper trains (SP3) depart Ga Ha Noi at 22:00 and cover 296 km to Lao Cai in 8 hours for 820,000 VND, followed by a 35 km, 55-minute ascent to Sapa via Public Bus #01 (26,000–28,000 VND) or a shared minivan (90,000–200,000 VND). Guided 14 km day treks through Lao Chai and Ta Van cost 650,000 VND plus a 30,000 VND park ticket. Riding the 6.2 km Fansipan cable car (850,000 VND round-trip, 20 minutes) reaches the 3,143-meter peak where dawn temperatures touch 0°C. Because homestays drop to 7°C indoors, book Sapa hotels with inverter heating and electric blankets (1,600,000 VND to 2,800,000 VND / $64.00 to $112.00 per night).
 
 Halong Bay and Lan Ha Bay present an important trade-off in December. Skies stay dry with zero typhoon risk, but water drops to 19°C and air sits at 16°C to 21°C under winter mist. Open-water swimming is too cold. Prioritize kayaking around Dark and Bright Cave and booking vessels with heated cabins. Limousine vans cover the 155 km CT04 highway from Hanoi to Tuan Chau Port in 2.5 hours for 450,000 VND. Standard 2-day cruises cost 3,900,000 VND ($156.00) per person, including the 550,000 VND port permit.
 
@@ -44,7 +44,7 @@ By mid-December, central provinces shift from flood defense back to cultural tou
 
 In Hoi An, 30 km south of Da Nang Airport (35 minutes by car for 350,000 VND), river levels on the Thu Bon stabilize after December 10. Mild highs of 22°C to 25°C allow cyclists to ride the 6 km lane from the Ancient Town (entry 120,000 VND) through Tra Que Vegetable Village to An Bang Beach. Central beaches from My Khe to Cua Dai remain unsuitable for swimming due to 1.8-meter surf and 22°C water.
 
-Hue's Imperial Citadel (200,000 VND entry) and royal tombs of Tu Duc and Khai Dinh (150,000 VND each, 12 km upriver) experience cool 19°C to 23°C days with light morning mist (*mua phun*). Skip motorbike rides over the windy 496-meter Hai Van Pass. Ride the Heritage Train (*Tau Di San*) linking Hue and Da Nang across 100 km of cliffs in 3 hours for 180,000–231,000 VND.
+Hue's Imperial Citadel (200,000 VND entry) and royal tombs of Tu Duc and Khai Dinh (150,000 VND each, 12 km upriver) experience cool 19°C to 23°C days with light morning mist (*mua phun*). Skip motorbike rides over the windy 496-meter Hai Van Pass. Ride the Heritage Train (*Tau Di San*) linking Hue and Da Nang across 100 km of cliffs in 3 hours for 207,000–234,000 VND.
 
 Up at 1,500 meters in the Central Highlands, Da Lat hosts its biennial Flower Festival in December around the 5 km perimeter of Xuan Huong Lake. Monthly rainfall drops to 40 mm while temperatures range from 11°C to 21°C. Direct flights from Hanoi to Lien Khuong Airport (DLI) take 1 hour 50 minutes for 1,650,000 VND ($66.00), with a 30 km shuttle into town costing 50,000 VND (40 minutes).
 
@@ -52,11 +52,11 @@ Up at 1,500 meters in the Central Highlands, Da Lat hosts its biennial Flower Fe
 
 Warm sunshine dominates the southern belt throughout December.
 
-Ho Chi Minh City enjoys breezy 23°C mornings and 31°C afternoons. Festive lights fill Nguyen Hue Walking Street and parishes along Pham The Hien Street. Speedboat trips from Bach Dang Wharf to Cu Chi Tunnels cover 70 km in 75 minutes for 1,150,000 VND ($46.00), plus 125,000 VND entry.
+Ho Chi Minh City enjoys breezy 23°C mornings and 31°C afternoons. Festive lights fill Nguyen Hue Walking Street and parishes along Pham The Hien Street. Speedboat trips from Bach Dang Wharf to Cu Chi Tunnels cover 70 km in 75 minutes for 1,150,000 VND ($44.20), plus 135,000 VND ($5.20 USD) foreign entry.
 
 In the Mekong Delta, dry skies and 28°C mornings create optimal boating conditions. Futa coaches run 170 km to Can Tho in 3.5 hours for 220,000 VND. Hiring a sampan at Ninh Kieu Wharf at 05:30 costs 350,000 VND for a 3-hour, 16 km circuit through Cai Rang Floating Market. En route back, stop at Sa Dec Flower Village (140 km from HCMC, 3 hours by car, entry 30,000 VND), where farmers tend flowers on bamboo trellises ahead of Tet.
 
-For December beaches, weigh Phu Quoc against Mui Ne carefully. Phu Quoc is Vietnam's top calm-water hub in December. Western beaches along Long Beach record 28°C water, 0.3-meter ripples, and 15-meter visibility around An Thoi. Flights from Ho Chi Minh City (SGN) to Phu Quoc (PQC) take 60 minutes and cost 1,500,000 VND ($60.00) in early December and 2,400,000 VND during Christmas week. Ferries from Ha Tien (45 km, 1.5 hours, 250,000 VND) and Rach Gia (120 km, 2.5 hours, 340,000 VND) run daily. Conversely, Mui Ne (215 km east and 2.5 hours via expressway on a 320,000 VND bus) gets 30°C sunshine paired with 20-knot winds. Those winds make Mui Ne ideal for kitesurfing (lessons 1,400,000 VND / $56.00 per hour), though shorebreak waves make Phu Quoc better for swimming.
+For December beaches, weigh Phu Quoc against Mui Ne carefully. Phu Quoc is Vietnam's top calm-water hub in December. Western beaches along Long Beach record 28°C water, 0.3-meter ripples, and 15-meter visibility around An Thoi. Flights from Ho Chi Minh City (SGN) to Phu Quoc (PQC) take 60 minutes and cost 1,500,000 VND ($60.00) in early December and 2,400,000 VND during Christmas week. Ferries from Ha Tien (45 km, 75 minutes, 230,000 VND) and Rach Gia (120 km, 2.5 hours, 340,000 VND) run daily. Conversely, Mui Ne (215 km east and 2.5 hours via expressway on a 320,000 VND bus) gets 30°C sunshine paired with 20-knot winds. Those winds make Mui Ne ideal for kitesurfing (lessons 1,400,000 VND / $56.00 per hour), though shorebreak waves make Phu Quoc better for swimming.
 
 ## December Climate, Sea State, and Holiday Surcharge Matrix
 

@@ -152,7 +152,7 @@ Capturing the scale of Mount Ngoa Long and the Tam Coc river basin requires spec
 
 2. **08:00 AM (Local Breakfast in Khe Ha or Tam Coc)**: Ride 3.5 km (8 minutes) south to Tam Coc town for a steaming bowl of crispy eel vermicelli (*miến lươn*, 45,000 VND, or $1.80 USD) or mountain goat noodle soup (*phở dê*, 55,000 VND, or $2.20 USD) paired with iced Vietnamese coffee (25,000 VND, or $1.00 USD).
 
-3. **08:45 AM (Beat the Crowds at Trang An Wharf Route 3)**: Ride 4.0 km north to the UNESCO Trang An Boat Terminal before Hanoi tour buses arrive at 10:00 AM. Purchase a 250,000 VND ($10.00 USD) ticket per adult (4 passengers per sampan, or pay 1,000,000 VND / $40.00 USD for a private boat) and select **Route 3** (3.0 hours, passing through the 1,000 meters long Dot Cave, 320 meters May Cave, and Trinh Temple).
+3. **08:45 AM (Beat the Crowds at Trang An Wharf Route 3)**: Ride 4.0 km north to the UNESCO Trang An Boat Terminal before Hanoi tour buses arrive at 10:00 AM. Purchase a 300,000 VND ($11.55 USD) ticket per adult (4 passengers per sampan, or pay 1,250,000 VND / $48.10 USD for a private boat) and select **Route 3** (3.0 hours, passing through the 1,000 meters long Dot Cave, 320 meters May Cave, and Trinh Temple).
 
 4. **12:30 PM (Mountain Goat Lunch & Midday Siesta)**: Enjoy grilled Ninh Binh mountain goat with elderberry leaves (*dê tái chanh*) and crispy scorched rice (*cơm cháy sốt dê*) at Chinh Thư or Ba Cửa Restaurant near Hoa Lu (180,000 VND to 280,000 VND, or $7.20 to $11.20 USD per person), then rest in air-conditioning during the 13:30 PM to 15:00 PM heat peak.
 
@@ -165,7 +165,7 @@ Consult [Ninh Binh Without Rushing: Boat, Base, Transfer](/plan/ninh-binh-withou
 ## Frequently Asked Questions
 
 ### Is the 150,000 VND Hang Mua ticket worth the climb?
-Yes. While 150,000 VND ($6.00 USD) is triple the 50,000 VND ($2.00 USD) fee charged before recent infrastructure upgrades, it covers the 486-step Dragon Peak, the 420-step Pagoda Tower, the 450 meters wooden lotus boardwalk, Mua Cave, and landscaped rest gardens. Neither Tam Coc (270,000 VND, or $10.80 USD combined boat and sightseeing fee) nor Trang An (250,000 VND, or $10.00 USD) includes an elevated mountain viewpoint.
+Yes. While 150,000 VND ($6.00 USD) is triple the 50,000 VND ($2.00 USD) fee charged before recent infrastructure upgrades, it covers the 486-step Dragon Peak, the 420-step Pagoda Tower, the 450 meters wooden lotus boardwalk, Mua Cave, and landscaped rest gardens. Neither Tam Coc (250,000 VND, or $9.60 USD combined boat and sightseeing fee) nor Trang An (300,000 VND, or $11.55 USD) includes an elevated mountain viewpoint.
 
 ### How physically demanding are the 486 steps for children or seniors?
 Ascending 142 vertical meters over 486 uneven risers (15 cm to 38 cm high) requires 20 minutes to 35 minutes of moderate cardio effort, comparable to climbing 30 flights of stairs. Active children aged 6 and older manage the steps safely up to step 460 with adult supervision, though toddlers should avoid the unrailed final 25 boulders at the dragon spine. Seniors or travelers with knee concerns can stop at the step 200 pavilion (65 meters elevation, 10 minutes up) or the right-hand step 420 Pagoda Tower (115 meters elevation), both of which feature solid stone parapets and sweeping valley views.

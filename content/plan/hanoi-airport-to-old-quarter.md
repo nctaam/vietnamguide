@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1508
+word_count: 1513
 ---
 # Hanoi Airport (HAN) to Old Quarter Transfer Guide (2026): Express Bus 86, Grab, Taxi & Late-Night Cars
 
@@ -35,7 +35,7 @@ Because Hanoi does not yet have a direct metro line connecting Noi Bai Airport t
 Operated by Transerco specifically for air travelers, **Express Bus 86** is painted bright orange and is fundamentally different from Hanoi's standard commuter buses. Each vehicle features a low-floor step-free entry, bilingual English/Vietnamese electronic stop announcements, air conditioning, free Wi-Fi, and oversized multi-tier interior luggage racks designed to hold `24-inch` and `28-inch` hard-shell suitcases without extra baggage fees.
 
 ### Where to Board Express Bus 86 at Noi Bai (`T1` & `T2`)
-- **Terminal 1 (`Domestic`, Vietnam Airlines, VietJet Air, Bamboo Airways)**: Bus 86 originates at **T1**. Walk out of Ground Floor (`Level 1`) Arrivals Hall `A`, `B`, or `E`, cross the inner taxi lane to the **second curb island**, and look for the bright orange **Bus 86 signpost**. Boarding at T1 guarantees you a seated spot before the bus drives `1.2 km` over to T2.
+- **Terminal 1 (`Domestic`, Vietnam Airlines, VietJet Air, Pacific Airlines, Vietravel Airlines, Sun PhuQuoc Airways)**: Bus 86 originates at **T1**. Walk out of Ground Floor (`Level 1`) Arrivals Hall `A`, `B`, or `E`, cross the inner taxi lane to the **second curb island**, and look for the bright orange **Bus 86 signpost**. Boarding at T1 guarantees you a seated spot before the bus drives `1.2 km` over to T2.
 - **Terminal 2 (`International`)**: Exit Customs on Level 1 through Door `A1` or `A2`, turn **right**, walk past the currency exchange kiosks, and cross the first pedestrian zebra crossing to the outer island at **Pillar `1` and Pillar `2`**. Look for the orange uniform of the Transerco dispatcher.
 
 ### How to Pay and Exact Route Stops in the Old Quarter

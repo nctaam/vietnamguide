@@ -213,7 +213,7 @@
   padding: 20px 24px;
   border: 1px solid var(--vg-line);
   background: var(--vg-limestone);
-  font-family: 'SFMono-Regular', Consolas, Menlo, Monaco, monospace;
+  font-family: var(--vg-mono);
   font-size: 14px;
   line-height: 1.55;
   overflow-x: auto;
@@ -224,7 +224,7 @@
   padding: 2px 6px;
   border-radius: 2px;
   background: rgba(16, 20, 23, 0.06);
-  font-family: 'SFMono-Regular', Consolas, Menlo, Monaco, monospace;
+  font-family: var(--vg-mono);
   font-size: 0.88em;
 }
 
@@ -374,8 +374,12 @@
   font-size: 20px;
   font-weight: 600;
   list-style: none;
-  outline: none;
   transition: transform 160ms ease;
+}
+
+.vg-entry-content summary:focus:not(:focus-visible),
+.wp-block-details summary:focus:not(:focus-visible) {
+  outline: none;
 }
 
 .vg-entry-content summary:focus-visible,
@@ -707,7 +711,7 @@ article:has(.vg-tool-share-bar) .vg-guide-article > .vg-share-bar {
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--vg-guide-muted, #52635b);
+  color: var(--vg-guide-muted, #4c504c);
   margin-right: 4px;
 }
 
@@ -718,9 +722,9 @@ article:has(.vg-tool-share-bar) .vg-guide-article > .vg-share-bar {
   gap: 8px;
   min-height: 42px;
   padding: 8px 16px;
-  border: 1px solid color-mix(in srgb, var(--vg-line, #e2e8f0) 90%, transparent);
+  border: 1px solid color-mix(in srgb, var(--vg-limestone, #e5ded1) 90%, transparent);
   border-radius: 8px;
-  background: var(--vg-paper, #fcfbf7);
+  background: var(--vg-paper, #f7f4ed);
   color: var(--vg-ink, #101417);
   font-size: 13px;
   font-weight: 600;
@@ -770,6 +774,10 @@ nav[aria-label="Breadcrumbs"] {
 .vg-breadcrumbs a,
 nav[aria-label="Breadcrumb"] a,
 nav[aria-label="Breadcrumbs"] a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding-block: 4px;
   color: var(--vg-ink);
   transition: color 180ms ease;
 }

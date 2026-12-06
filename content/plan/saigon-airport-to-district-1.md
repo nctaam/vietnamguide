@@ -4,16 +4,16 @@ slug: "saigon-airport-to-district-1"
 route_path: "plan/saigon-airport-to-district-1"
 description: "Complete Saigon airport to District 1 guide: compare Bus 109, Grab car pickup at TCP garage, metered taxi fares, travel times, and airport scam traps."
 travel_cluster: "southern_delta"
-last_verified: "2026-10-22"
+last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1535
+reading_time_minutes: 9
+word_count: 1770
 ---
 # Saigon Airport (SGN) to District 1 Transfer Guide (2026): Grab TCP Garage, Bus 109 & T1/T2/T3 Terminals
 
 Unlike Hanoi or Bangkok, where the international airport sits 30 kilometers out in the countryside, Ho Chi Minh City's **Tan Son Nhat International Airport (`SGN`)** is embedded directly inside the urban fabric of Tan Binh District—just **`7.5 to 8.5 kilometers` north** of Ben Thanh Market, Nguyen Hue Walking Street, and the Pham Ngu Lao / Bui Vien backpacker quarter in District 1. Outside of rush hour, the drive down the tree-lined **`Trường Sơn -> Nguyễn Văn Trỗi -> Nam Kỳ Khởi Nghĩa -> Pasteur`** diplomatic corridor takes only **`20 to 30 minutes`** (`40 to 60 minutes` during the `07:30–09:00` and `16:30–19:00` commuter peaks).
 
-Because the distance is so short, transport from `SGN` to District 1 is remarkably inexpensive—ranging from **`5,000–20,000 VND` (`$0.20–$0.80 USD`)** on Airport Bus `109` or `152` to **`115,000–165,000 VND` (`$4.60–$6.60 USD`)** in a **GrabCar or Xanh SM electric taxi**. However, Tan Son Nhat's complex three-terminal layout (**`T2 International`**, **`T1 Domestic`**, and the **new `T3 Domestic Terminal`** opened in 2025) and its strict multi-story parking garage rules for ride-hailing cars catch thousands of unprepared travelers off guard every week. Here is the exact 2026 terminal-by-terminal navigation guide.
+Because the distance is so short, transport from `SGN` to District 1 is remarkably inexpensive—ranging from **`0–15,000 VND` (`$0–$0.60 USD`)** on Public Bus `152` (100% free through December 31, 2026 under HCMC's subsidized bus policy; standard baseline `5,000–6,000 VND`) or Airport Bus `109` (`15,000 VND`) to **`115,000–165,000 VND` (`$4.60–$6.60 USD`)** in a **GrabCar or Xanh SM electric taxi**. However, Tan Son Nhat's complex three-terminal layout (**`T2 International`**, **`T1 Domestic`**, and the **new `T3 Domestic Terminal`** opened April 19, 2025) and its strict multi-story parking garage rules for ride-hailing cars catch thousands of unprepared travelers off guard every week. Here is the exact 2026 terminal-by-terminal navigation guide.
 
 ---
 
@@ -25,8 +25,8 @@ Because the distance is so short, transport from `SGN` to District 1 is remarkab
 | **GrabCar 7-Seater / Xanh SM Luxury** | `150,000–210,000 VND` (`~$6.00–$8.40 USD`) incl. `10,000 VND` gate toll | `20–35 min` | 24/7 | **T2 Int'l**: Outer Lane **Pillar 12**<br>**T1 Dom**: **TCP Garage Lane `D1` / `D2`**<br>**T3 Dom**: Ground Tech-Car Bay | 3–5 passengers or travelers with 3+ large (`24–28 inch`) suitcases |
 | **Official Metered Taxi (`Vinasun` / `Mai Linh`)** | `140,000–200,000 VND` (`~$5.60–$8.00 USD`) + `10,000 VND` airport toll | `20–35 min` | 24/7 | **T2 Int'l**: Turn **Left** exiting glass doors<br>**T1 / T3 Dom**: Official Curb Taxi Queue | Travelers wanting zero app setup and shortest walk from baggage claim |
 | **Pre-Booked Private Car (Hotel / Klook)** | `240,000–320,000 VND` (`~$9.60–$12.80 USD`) all-inclusive | `20–35 min` | 24/7 (flight-tracked) | **T2 Int'l**: Arrivals Curb **Pillar 10–12** (Name Sign) | Late-night arrivals (`after 23:30`), families with children, first-time visitors |
-| **Airport Bus 109 (`SGN <-> 23/9 Park`)** | `15,000–20,000 VND` (`~$0.60–$0.80 USD`) | `35–50 min` | `05:45 – 23:40` (every `20–30 min`) | **T2 Int'l**: Lane B **Pillar 12–15**<br>**T1 / T3**: Domestic Bus Bay | Budget travelers staying near Ben Thanh Market or Pham Ngu Lao / Bui Vien |
-| **Public City Bus 152 (`SGN <-> Ben Thanh`)** | `5,000 VND` + `5,000 VND` per large suitcase (`~$0.40 USD` total) | `40–55 min` | `05:15 – 19:00` (every `15–20 min`) | **T2 Int'l**: Lane B **Pillar 12–15**<br>**T1**: Domestic Outer Lane | Daytime light-packers wanting the cheapest ride into District 1 |
+| **Electric Airport Bus 109 (`SGN T3 <-> 23/9 Park`)** | `15,000 VND` (`~$0.60 USD`, `8,000 VND` short leg) | `35–50 min` | `05:30 – 22:30` (last bus ~22:00–22:40, every `20–30 min`) | **T3 Dom ONLY**: Ground Bus Bay (**no longer stops at T1/T2**; T2/T1 riders take the free inter-terminal shuttle to T3 first) | Domestic T3 arrivals staying near Ben Thanh Market or Pham Ngu Lao / Bui Vien |
+| **Public City Bus 152 (`SGN T2/T1 <-> Ben Thanh`)** | `0 VND` free through Dec 31, 2026 via tap/QR auth (standard baseline `5,000–6,000 VND` + luggage fee) | `40–55 min` | `05:15 – 19:00` (every `15–20 min`) | **T2 Int'l**: Lane B **Pillar 12–15**<br>**T1**: Domestic Outer Lane (**does not stop at T3**) | Daytime light-packers landing at T2/T1 wanting the cheapest ride into District 1 |
 
 ---
 
@@ -34,9 +34,9 @@ Because the distance is so short, transport from `SGN` to District 1 is remarkab
 
 Before ordering a ride or arranging a pickup, verify which terminal you are actually standing in:
 1. **Terminal 2 (`T2 International`)**: Handles **100% of international arrivals and departures** (`Singapore Airlines`, `Qatar Airways`, `Emirates`, `Cathay Pacific`, `EVA Air`, `Korean Air`, and international flights operated by `Vietnam Airlines` and `VietJet Air`).
-2. **Terminal 3 (`T3 Domestic`, Opened 2025)**: The brand-new 20-million-passenger domestic terminal located roughly `1.2 km` west of T1/T2 (accessed via `Phan Thúc Duyện` and the `Trần Quốc Hoàn – Cộng Hòa` elevated corridor). **Terminal 3 handles the majority of domestic flights operated by `Vietnam Airlines` and `VietJet Air`**.
-3. **Terminal 1 (`T1 Domestic`)**: Located directly adjacent (`300 meters` walk) to T2 International; continues to serve remaining domestic carriers (`Bamboo Airways`, `Vietravel Airlines`, `Pacific Airlines`, and select regional routes).
-4. **Inter-Terminal Transfers**: If you land on an international flight at **`T2`** and need to connect to a domestic flight at **`T3`**, allow at least **3 to 3.5 hours minimum** and take the official **free airport shuttle bus** or **Bus `109`** connecting `T1/T2 <-> T3` every `15–20 minutes` (never walk along the highway with suitcases).
+2. **Terminal 3 (`T3 Domestic`, Opened April 19, 2025)**: The brand-new 20-million-passenger domestic terminal located roughly `1.2 km` west of T1/T2 (accessed via `Phan Thúc Duyện` and the `Trần Quốc Hoàn – Cộng Hòa` elevated corridor). **Terminal 3 handles all domestic flights operated by `Vietnam Airlines Group` (`Vietnam Airlines`, `Pacific Airlines`, `VASCO`), `Vietravel Airlines`, and `Sun PhuQuoc Airways` (`9G`)**.
+3. **Terminal 1 (`T1 Domestic`)**: Located directly adjacent (`300 meters` walk) to T2 International; continues to serve **all `Vietjet Air` (`VJ`) domestic flights**.
+4. **Inter-Terminal Transfers**: If you land on an international flight at **`T2`** and need to connect to a domestic flight at **`T3`**, allow at least **3 to 3.5 hours minimum** and take the official **free airport inter-terminal shuttle bus** (picks up at **T2 Lane B Pillars `B12–B16`**, **T1 Lane B Pillars `B17–B20`**, and **T3 Ground Floor Pillars `A17–A20`** every `15–20 minutes`; never walk along the highway with suitcases).
 
 ---
 
@@ -77,20 +77,20 @@ Because District 1 is only `7.5 to 8.5 km` away, taking an official metered taxi
 
 ## Option 3: Airport Buses `109` & `152`: To Ben Thanh Market & Bui Vien for Under `$1 USD`
 
-If you arrive with a backpack or a single rolling carry-on and want to reach District 1 for pennies, Ho Chi Minh City operates two direct air-conditioned bus routes right through the terminal lanes (**T2 International `Lane B, Pillar 12–15`**):
+If you arrive with a backpack or a single rolling carry-on and want to reach District 1 for pennies, Ho Chi Minh City operates two split-terminal air-conditioned bus routes (**Bus `152`** directly outside **T2 International `Lane B, Pillar 12–15` and T1**, and **Bus `109`** directly outside **T3 Domestic**):
 
-### 1. Airport Bus `109` (`Tan Son Nhat T1/T2/T3 <-> Saigon Bus Station / 23/9 Park`)
-- **Why It Is the Best Bus**: Unlike Bus 152 (which stops running at `19:00`), **Bus `109` operates from `05:45` until `23:40` daily** every `20 to 30 minutes`, connects all three terminals (**`T3`, `T1`, and `T2`**), and terminates directly at **Saigon Bus Station (`Công Viên 23/9` / `Phạm Ngũ Lão`)**, putting you a `2-minute` walk from **Bui Vien Walking Street** and `400 meters` from **Ben Thanh Market**.
-- **Fare**: **`15,000 to 20,000 VND` (`~$0.60–$0.80 USD`)** paid in cash to the onboard attendant or via contactless card.
+### 1. Airport Bus `109` (`Tan Son Nhat T3 <-> Saigon Bus Station / 23/9 Park`)
+- **Terminal Rule & Hours (Updated for T3)**: Since Terminal 3 opened, FUTA-operated electric **Bus `109` connects directly to Domestic Terminal `T3` only and no longer stops at `T1` or `T2`**. It operates from **`05:30` until `~22:30`** (last departures around `22:00–22:40`) every `20 to 30 minutes`, terminating directly at **Saigon Bus Station (`Công Viên 23/9` / `Phạm Ngũ Lão`)**, putting you a `2-minute` walk from **Bui Vien Walking Street** and `400 meters` from **Ben Thanh Market**. Travelers landing at **`T2` International** or **`T1` Domestic** should either board **Bus `152`** curbside (until `19:00`) or ride the **free inter-terminal shuttle** (`T2 Lane B Pillars B12–B16` -> `T3`) to catch Bus `109`.
+- **Fare**: **`15,000 VND` (`~$0.60 USD`)** full route (`8,000 VND` for short legs under half the route), paid in cash to the onboard attendant or via contactless card.
 - **Key Stops in District 3 & District 1**: `Võ Thị Sáu` -> `War Remnants Museum area (Nam Kỳ Khởi Nghĩa / Nguyễn Đình Chiểu)` -> `Independence Palace (Reunification Palace / Pasteur)` -> `Hàm Nghi / Bến Thành` -> **`23/9 Park (Phạm Ngũ Lão)`**.
 
-### 2. Public City Bus `152` (`Tan Son Nhat <-> Ben Thanh Market <-> Trung Son`)
-- **Schedule & Fare**: Runs **`05:15 to 19:00`** every `15–20 minutes`. The base fare is **`5,000 VND` (`~$0.20 USD`)** per passenger, plus an additional **`5,000 VND` ticket if you bring a full-size suitcase** that occupies floor/seat space (`10,000 VND` / `$0.40 USD` total).
+### 2. Public City Bus `152` (`Tan Son Nhat T2/T1 <-> Ben Thanh Market <-> Trung Son`)
+- **Schedule, Terminals & Fare**: Serves **T2 International (`Lane B, Pillar 12–15`) and T1 Domestic** (does **not** stop at `T3`). Runs **`05:15 to 19:00`** every `15–20 minutes`. Under Ho Chi Minh City's 134-route subsidized public bus policy, **Bus 152 is 100% free (`0 VND`) from July 1 through December 31, 2026** (Phase 2 starting October 1, 2026 requires tapping a bank card, e-wallet, MultiGo app, VNeID, or onboard QR code for ride validation; outside the promotional window, the standard baseline fare is **`5,000–6,000 VND` (`~$0.20 USD`)** per passenger plus an extra ticket for a large suitcase). Note that non-subsidized Airport Bus `109` remains paid at `15,000 VND`.
 - **Verdict**: Great during midday hours (`10:00–15:30`), but avoid Bus 152 with heavy bags during commuter rush hour (`16:30–18:30`) when local students and office workers pack the aisle.
 
 ---
 
-## Option 4: Pre-Booked Private Transfers & Late-Night Arrivals (`After 23:40`)
+## Option 4: Pre-Booked Private Transfers & Late-Night Arrivals (`After 22:30`)
 
 While Grab and metered Vinasun/Mai Linh taxis operate 24 hours a day at Tan Son Nhat, pre-booking a private airport car (`240,000 to 320,000 VND` / `$9.60–$12.80 USD` for a 4-seater sedan; `300,000 to 390,000 VND` / `$12.00–$15.60 USD` for a 7-seater SUV) via Klook or your District 1 hotel makes strong practical sense in two specific situations:
 1. **Red-Eye International Arrivals (`23:30–02:30`)**: A wave of flights from Seoul (`ICN`), Tokyo (`NRT`/`HND`), Taipei (`TPE`), Hong Kong (`HKG`), and Doha (`DOH`) touches down around midnight. After clearing e-Visa immigration queues (`30–50 minutes`), Airport Bus `109` has already finished for the night, and the Pillar 12 Grab island becomes crowded and humid. Having a pre-assigned driver waiting outside **T2 Pillar `10–12`** with a printed name placard lets you bypass the curb queues entirely.
@@ -101,7 +101,7 @@ While Grab and metered Vinasun/Mai Linh taxis operate 24 hours a day at Tan Son 
 ## Returning from District 1 to Saigon Airport (`SGN`): `T1` vs `T3` Drop-Off Rules & Metro Reality Check
 
 When heading back from District 1 to Tan Son Nhat Airport for your departure flight, keep two critical 2026 operational rules in mind:
-- **Double-Check `T1 Domestic` vs `T3 Domestic` Before Setting Your Grab Pin**: Because `T1` and the new `T3` sit `1.2 km` apart on different access roads (`Trường Sơn` for T1/T2 vs `Phan Thúc Duyện / Trần Quốc Hoàn` for T3), entering the wrong domestic terminal in the Grab app can cost you `25 to 35 minutes` of extra traffic loops if you realize your mistake at the check-in counter. Check your boarding pass or airline SMS: **International flights always depart from `T2`**, whereas **domestic flights on `Vietnam Airlines` and `VietJet Air` primarily operate out of the new `T3 Domestic Terminal`** (while `Bamboo Airways`, `Vietravel Airlines`, and `Pacific Airlines` remain at `T1`).
+- **Double-Check `T1 Domestic` vs `T3 Domestic` Before Setting Your Grab Pin**: Because `T1` and the new `T3` sit `1.2 km` apart on different access roads (`Trường Sơn` for T1/T2 vs `Phan Thúc Duyện / Trần Quốc Hoàn` for T3), entering the wrong domestic terminal in the Grab app can cost you `25 to 35 minutes` of extra traffic loops if you realize your mistake at the check-in counter. Check your boarding pass or airline SMS: **International flights always depart from `T2`**, whereas **domestic flights on `Vietnam Airlines`, `Pacific Airlines`, `VASCO`, `Vietravel Airlines`, and `Sun PhuQuoc Airways` (`9G`) operate out of the new `T3 Domestic Terminal`** (while all **`Vietjet Air` (`VJ`)** domestic flights remain at **`T1`**).
 - **Does HCMC Metro Line 1 (`Bến Thành – Suối Tiên`) Go to the Airport?**: **No.** Ho Chi Minh City's newly opened **Metro Line 1** runs east from **Ben Thanh Underground Station** through District 1 (`Opera House`, `Ba Son`) out to **Thao Dien (District 2)** and **Suoi Tien (Thu Duc City)**, it does **not** connect north to Tan Son Nhat Airport (`SGN`), which is planned for a future Metro Line 4B/2 extension. Always take a road transfer (`Grab`, `Xanh SM`, `Vinasun/Mai Linh`, or `Bus 109`) between District 1 and `SGN`.
 
 ---
@@ -115,7 +115,8 @@ Withdraw `2,900,000 VND` at an airport ATM (`VPBank` or `Vietcombank`) or exchan
 - **For GrabCar / Xanh SM at `T2 International`**: Walk outside to the outer island at **Pillar `12` (`Cột 12`)**.
 - **For GrabCar / Xanh SM at `T1 Domestic`**: Walk straight across into the **TCP Multi-Story Parking Garage (`Nhà Xe TCP`)**, **Lane `D1` or `D2`**.
 - **For Official Metered Taxi (`Vinasun` / `Mai Linh`)**: Turn **left** outside the T2 International doors to the supervised taxi queue (`140k–200k VND` on the meter + `10k VND` toll).
-- **For Airport Bus `109`**: Wait at **T2 Lane B (`Pillar 12–15`)** (`15k–20k VND`, runs until `23:40`).
+- **For Public Bus `152` (from `T2`/`T1`)**: Wait at **T2 Lane B (`Pillar 12–15`)** (`0 VND` free through Dec 31, 2026 via tap/QR auth; standard `5k–6k VND`, runs `05:15–19:00`).
+- **For Airport Bus `109` (from `T3` only)**: Board at the **T3 Ground Bus Bay** (`15k VND` full route / `8k VND` short leg, runs `05:30–22:30`; from T2, take the free shuttle at **Lane B Pillars `B12–B16`** to T3 first).
 
 ### Step 3: Monitor the `8 km` Route Down Nam Ky Khoi Nghia
 Whether in a taxi or Grab, keep Google Maps open. Every legitimate trip into District 1 follows **`Trường Sơn -> Nguyễn Văn Trỗi -> Nam Kỳ Khởi Nghĩa`** straight into the city center in `20–35 minutes`.
@@ -133,7 +134,7 @@ A **GrabCar 4-seater** or **Xanh SM electric taxi** from Tan Son Nhat Airport (`
 International arrivals at **Terminal 2 (`T2`)** board Grab and Xanh SM outdoors on the outer island at **Pillar `12` (`Cột 12`)**. Domestic flyers arriving at **Terminal 1 (`T1`)** must walk straight across the pedestrian zebra crossing into the **TCP Multi-Story Parking Garage (`Nhà Xe TCP`)** and wait at **Lane `D1` or `D2`** (or take the elevator to Floors 3–5 as instructed in the app), because ride-hailing cars are barred from the T1 arrival curb.
 
 ### How do I get from Terminal 2 (International) to the new Terminal 3 (Domestic) at Saigon Airport?
-While **Terminal 1 (`T1`)** is a `5-minute` (`300-meter`) covered walk from **Terminal 2 (`T2`)**, the **new Terminal 3 (`T3 Domestic` for Vietnam Airlines and VietJet Air)** is located `1.2 km` away and cannot be reached on foot with luggage. Board the **free airport inter-terminal shuttle bus** or **Airport Bus `109`** outside T2 Pillar `12–15`, and allow at least **3 hours** between international arrival and domestic departure.
+While **Terminal 1 (`T1 Domestic` for Vietjet Air)** is a `5-minute` (`300-meter`) covered walk from **Terminal 2 (`T2`)**, the **new Terminal 3 (`T3 Domestic` for Vietnam Airlines Group, Vietravel Airlines, and Sun PhuQuoc Airways)** is located `1.2 km` away and cannot be reached on foot with luggage. Board the **free airport inter-terminal shuttle bus** at **T2 Lane B Pillars `B12–B16`** (or **T1 Lane B Pillars `B17–B20`**, arriving at **T3 Ground Floor Pillars `A17–A20`**), and allow at least **3 hours** between international arrival and domestic departure.
 
-### Does Airport Bus 109 run late at night from Saigon Airport to Bui Vien?
-Yes. **Airport Bus `109`** operates daily from **`05:45` until `23:40`**, departing every `20–30 minutes` from T2 International (`Lane B, Pillar 12–15`) and T1/T3 Domestic straight to **Saigon Bus Station at `23/9 Park` (`Phạm Ngũ Lão`)**, just a `2-minute` walk from Bui Vien Walking Street, for **`15,000–20,000 VND` (`~$0.60–$0.80 USD`)**.
+### Does Airport Bus 109 serve Terminal 2 or run late at night from Saigon Airport to Bui Vien?
+No. Since Terminal 3 opened, **Airport Bus `109`** serves **Domestic Terminal `T3` only** (it no longer stops at `T1` or `T2`) and runs daily from **`05:30` until `~22:30`** (last departures around `22:00–22:40`, every `20–30 minutes`) straight to **Saigon Bus Station at `23/9 Park` (`Phạm Ngũ Lão`)**, just a `2-minute` walk from Bui Vien Walking Street, for **`15,000 VND` (`~$0.60 USD`, or `8,000 VND` for short legs under half the route)**. International arrivals at **T2** before `19:00` can board **Bus `152`** outside T2 Lane B (`Pillar 12–15`); late-night T2 arrivals after `22:30` should book **GrabCar, Xanh SM, or an official Vinasun/Mai Linh metered taxi** (`24/7`).

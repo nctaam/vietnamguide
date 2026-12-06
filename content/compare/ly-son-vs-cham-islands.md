@@ -7,11 +7,11 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
-word_count: 3082
+word_count: 3085
 ---
 # Ly Son vs Cham Islands: Which Central Island to Pick? (2026)
 
-Off the central coast of Vietnam lie two distinct archipelagos that reward coastal explorers with contrasting marine ecosystems: **[Ly Son Island](/destinations/ly-son-travel-guide/)** (*Cù Lao Ré*) in Quang Ngai province, and the **[Cham Islands](/destinations/cham-islands-travel-guide/)** (*Cù Lao Chàm*) off the historic port of [Hoi An](/destinations/hoi-an-ancient-town-guide/) in Quang Nam province. Both archipelagos offer clean ocean water away from the urban corridors of [Da Nang](/destinations/da-nang-travel-guide/) and [Nha Trang](/destinations/nha-trang-travel-guide/). Yet their geological origins, environmental regulations, ferry logistics, and daily travel costs differ sharply.
+Off the central coast of Vietnam lie two distinct archipelagos that reward coastal explorers with contrasting marine ecosystems: **[Ly Son Island](/destinations/ly-son-travel-guide/)** (*Cù Lao Ré*) in Quang Ngai province, and the **[Cham Islands](/destinations/cham-islands-travel-guide/)** (*Cù Lao Chàm*) off the historic port of [Hoi An](/destinations/hoi-an-ancient-town-guide/) in Da Nang City (formerly Quang Nam). Both archipelagos offer clean ocean water away from the urban corridors of [Da Nang](/destinations/da-nang-travel-guide/) and [Nha Trang](/destinations/nha-trang-travel-guide/). Yet their geological origins, environmental regulations, ferry logistics, and daily travel costs differ sharply.
 
 Ly Son is an exposed volcanic outpost shaped by Cenozoic eruptions, known across Vietnam for its five basalt craters, wave-cut sea cliffs, and terraced fields of single-clove garlic nourished by mineral ash and coral sand. In contrast, the Cham Islands form a steep granite archipelago covered in primary tropical forest, designated as a UNESCO World Biosphere Reserve with strict bans on single-use plastics and shallow coral reefs sheltered inside a 5,000-hectare marine park.
 
@@ -39,7 +39,7 @@ The operational comparison matrix below details the logistical, environmental, a
 
 | Comparison Dimension | Ly Son Island (Quang Ngai) | Cham Islands (Cu Lao Cham, Hoi An) |
 | :--- | :--- | :--- |
-| **Provincial Jurisdiction** | Quang Ngai Province | Quang Nam Province (Hoi An City) |
+| **Provincial Jurisdiction** | Quang Ngai Province | Da Nang City (Hoi An, formerly Quang Nam) |
 | **Geological Classification** | Extinct volcanic complex (5 major craters, 149 m peak) | Granitic coastal archipelago (8 islets, 517 m peak) |
 | **Protected Status** | National Marine Protected Area & Geologic Heritage | UNESCO World Biosphere Reserve (designated 2009) |
 | **Mainland Launch Point** | Sa Ky Port (*Cảng Sa Kỳ*), Binh Son (20 km from Quang Ngai) | Cua Dai Pier (*Cảng Cửa Đại*), Hoi An (5 km from Old Town) |
@@ -49,7 +49,7 @@ The operational comparison matrix below details the logistical, environmental, a
 | **Public Wooden Boat Option** | Dao Lon to Dao Be tender: 120,000 VND ($4.80 USD) round-trip | Tàu Chợ cargo boat: 150,000 VND ($6.00 USD) one-way (75 mins) |
 | **Vessel Fleet Type** | 300-seat twin-hull catamarans & enclosed monohulls | 25-to-40-seat open composite speed canoes (*ca nô*) |
 | **Crossing Duration** | 35 minutes to 45 minutes | 18 minutes to 22 minutes (speed canoe) |
-| **Mandatory Entry & Eco Fees** | 15,000 VND ($0.60 USD) port fee; 70,000 VND ($2.80 USD) island fee | 70,000 VND ($2.80 USD) marine ticket + 20,000 VND ($0.80 USD) eco fee |
+| **Mandatory Entry & Eco Fees** | 22,000 VND ($0.85 USD) port fee; 70,000 VND ($2.70 USD) island fee | 70,000 VND ($2.70 USD) marine ticket + 20,000–30,000 VND ($0.75–$1.15 USD) eco fee |
 | **Single-Use Plastic Ban** | Partial reduction campaign on Dao Be | Strictly enforced at Cua Dai security gate |
 | **Primary Aquatic Activity** | Intertidal basalt reef walking, free-diving at Dao Be | PADI scuba diving (12 m to 28 m), sea-trekking, snorkeling |
 | **Recommended Stay Length** | 2 days to 3 days (48 hours to 72 hours total) | 6-hour day trip or 1 overnight (24 hours) |

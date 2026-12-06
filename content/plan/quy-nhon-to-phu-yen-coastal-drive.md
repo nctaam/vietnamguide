@@ -6,12 +6,12 @@ description: "Complete Quy Nhon to Phu Yen coastal drive guide: 100 km scenic ro
 travel_cluster: "coastal_islands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1486
+reading_time_minutes: 8
+word_count: 1506
 ---
 # Quy Nhon to Phu Yen Coastal Drive: Route & Stops (2026)
 
-Driving south from Quy Nhon in Binh Dinh Province to Tuy Hoa, the coastal capital of Phu Yen Province, covers 100 km on a direct highway run or 135 km when tracing the full oceanfront loop. While heavy freight trucks turn inland onto National Highway QL1A through the Cu Mong Pass tunnel, leisure drivers and motorcyclists follow **National Highway QL1D**—a 33 km cliffside corniche linking southern Quy Nhon directly to Song Cau and Xuan Dai Bay before dropping into Phu Yen's volcanic headlands and tidal lagoons.
+Driving south from Quy Nhon (the coastal administrative center of expanded Gia Lai Province, formerly Binh Dinh) to Tuy Hoa, the coastal hub of expanded Dak Lak Province (formerly Phu Yen), covers 100 km on a direct highway run or 135 km when tracing the full oceanfront loop. While heavy freight trucks turn inland onto National Highway QL1A through the Cu Mong Pass tunnel, leisure drivers and motorcyclists follow **National Highway QL1D**—a 33 km cliffside corniche linking southern Quy Nhon directly to Song Cau and Xuan Dai Bay before dropping into Phu Yen's volcanic headlands and tidal lagoons.
 
 You can complete the direct drive from central Quy Nhon to Tuy Hoa in 2 hours without stops. Most travelers dedicate 7 to 9 hours to the corridor, stringing together eight coastal landmarks between Ghenh Rang and Nghinh Phong Tower—either as a full-day round-trip excursion from Quy Nhon or a one-way sightseeing transfer into Tuy Hoa. Below is the verified 2026 route log, kilometer-by-kilometer stop order, entrance ticket tariffs, seafood prices at O Loan Lagoon, and vehicle rental comparison.
 
@@ -36,7 +36,7 @@ For 33 km, four-lane paved asphalt hugs granite cliffs 40 to 80 meters above the
 * **Km 3: Ghenh Rang Tien Sa & Queen's Beach (*Bai Tam Hoang Hau*):** Smooth egg-shaped granite boulders line the cove below Han Mac Tu hill. Free parking costs 5,000 VND ($0.20 USD) per motorbike.
 * **Km 13: Bai Xep Fishing Village (Quy Nhon):** A granite-framed bay home to boutique cliffside resorts and beach bars detailed in our [Where to Stay in Quy Nhon](/destinations/where-to-stay-in-quy-nhon/) guide.
 * **Km 17 to Km 24: Bai Bau, Bai Rang & Bai Bang:** Three sheltered coves tucked below the QL1D highway guardrails. Entry costs 15,000 to 20,000 VND ($0.60 to $0.80 USD) if you take the access ramps down to the sand.
-* **Km 33: Song Cau & Xuan Dai Bay:** QL1D crosses the provincial boundary into Phu Yen Province at Song Cau Town, wrapping around the calm turquoise waters and lobster-farming rafts of **Xuan Dai Bay** (*Vinh Xuan Dai*) before merging briefly with QL1A at Km 48.
+* **Km 33: Song Cau & Xuan Dai Bay:** QL1D crosses the provincial boundary into Dak Lak Province (formerly Phu Yen) at Song Cau Town, wrapping around the calm turquoise waters and lobster-farming rafts of **Xuan Dai Bay** (*Vinh Xuan Dai*) before merging briefly with QL1A at Km 48.
 
 ---
 
@@ -93,7 +93,7 @@ If you are continuing south toward Khanh Hoa or have 2.5 extra hours, drive 30 k
 
 ## Step-by-Step Rental & Charter Protocol
 
-1. **Choose Round-Trip vs One-Way Transfer:** If you are staying multiple nights in Binh Dinh, book a round-trip day car from Quy Nhon (1,300,000 to 1,600,000 VND / $52.00 to $64.00 USD) returning up QL1A in 1 hour 45 minutes after dinner. If you are moving south, book a one-way sightseeing car that drops you at a Tuy Hoa resort, see our [Where to Stay in Phu Yen](/destinations/where-to-stay-in-phu-yen/) guide for beachfront hotel picks.
+1. **Choose Round-Trip vs One-Way Transfer:** If you are staying multiple nights in Quy Nhon (Gia Lai, formerly Binh Dinh), book a round-trip day car from Quy Nhon (1,300,000 to 1,600,000 VND / $52.00 to $64.00 USD) returning up QL1A in 1 hour 45 minutes after dinner. If you are moving south, book a one-way sightseeing car that drops you at a Tuy Hoa resort, see our [Where to Stay in Phu Yen](/destinations/where-to-stay-in-phu-yen/) guide for beachfront hotel picks.
 2. **Inspect Motorbike Brakes and Tires:** Shops in Quy Nhon (such as Cuong Thinh on Nguyen Tat Thanh or Hoai Bao on An Duong Vuong) rent Honda AirBlade 125cc scooters and Honda Winner X manual bikes for 150,000 to 200,000 VND/day ($6.00 to $8.00 USD) with a 1,000,000 VND cash deposit or ID copy. One-way rentals to Tuy Hoa cost 350,000 to 450,000 VND ($14.00 to $18.00 USD) including bike return shipping.
 3. **Plan Onward Southbound Transit:** From Tuy Hoa, you can continue 120 km south to Nha Trang by train or bus; consult our [Quy Nhon to Nha Trang Transport](/plan/quy-nhon-to-nha-trang-transport/) guide for connecting schedules.
 

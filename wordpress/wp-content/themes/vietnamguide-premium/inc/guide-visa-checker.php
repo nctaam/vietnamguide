@@ -4,7 +4,7 @@
  *
  * Provides a real-time, zero-dependency client-side nationality visa lookup,
  * 45-day unilateral vs 30-day bilateral exemption status engine, 90-day e-visa cost/timeline,
- * 6-month passport validity calculator, 42-port gate inspector, and anti-scam official portal links.
+ * 6-month passport validity calculator, 83-port gate inspector (Resolutions 127/NQ-CP & 389/NQ-CP), and anti-scam official portal links.
  *
  * @package VietnamGuide
  * @since 1.0.0
@@ -23,7 +23,7 @@ function vg_get_visa_checker_dataset(): array
 {
     return [
         'countries' => [
-            // 45-day Unilateral Exemption (Resolution 44/NQ-CP: 15/03/2025 – 14/03/2028 & Resolution 128/NQ-CP)
+            // 45-day Unilateral Exemption: 12 Core Countries (Resolution 44/NQ-CP: 15/03/2025 – 14/03/2028)
             'GB' => ['name' => 'United Kingdom', 'flag' => '🇬🇧', 'cat' => 'exemption_45', 'days' => 45],
             'DE' => ['name' => 'Germany', 'flag' => '🇩🇪', 'cat' => 'exemption_45', 'days' => 45],
             'FR' => ['name' => 'France', 'flag' => '🇫🇷', 'cat' => 'exemption_45', 'days' => 45],
@@ -32,13 +32,12 @@ function vg_get_visa_checker_dataset(): array
             'JP' => ['name' => 'Japan', 'flag' => '🇯🇵', 'cat' => 'exemption_45', 'days' => 45],
             'KR' => ['name' => 'South Korea', 'flag' => '🇰🇷', 'cat' => 'exemption_45', 'days' => 45],
             'RU' => ['name' => 'Russia', 'flag' => '🇷🇺', 'cat' => 'exemption_45', 'days' => 45],
-            'BY' => ['name' => 'Belarus', 'flag' => '🇧🇾', 'cat' => 'exemption_45', 'days' => 45],
             'DK' => ['name' => 'Denmark', 'flag' => '🇩🇰', 'cat' => 'exemption_45', 'days' => 45],
             'SE' => ['name' => 'Sweden', 'flag' => '🇸🇪', 'cat' => 'exemption_45', 'days' => 45],
             'NO' => ['name' => 'Norway', 'flag' => '🇳🇴', 'cat' => 'exemption_45', 'days' => 45],
             'FI' => ['name' => 'Finland', 'flag' => '🇫🇮', 'cat' => 'exemption_45', 'days' => 45],
 
-            // 45-day Tourism Exemption for 12 European States (Resolution 229/NQ-CP: 15/08/2025 – 14/08/2028 & Resolution 11/NQ-CP)
+            // 45-day Tourism Exemption for 12 European States (Resolution 229/NQ-CP: 15/08/2025 – 14/08/2028)
             'CH' => ['name' => 'Switzerland', 'flag' => '🇨🇭', 'cat' => 'exemption_45', 'days' => 45],
             'NL' => ['name' => 'Netherlands', 'flag' => '🇳🇱', 'cat' => 'exemption_45', 'days' => 45],
             'BE' => ['name' => 'Belgium', 'flag' => '🇧🇪', 'cat' => 'exemption_45', 'days' => 45],
@@ -61,7 +60,9 @@ function vg_get_visa_checker_dataset(): array
             'LA' => ['name' => 'Laos', 'flag' => '🇱🇦', 'cat' => 'exemption_30', 'days' => 30],
             'PH' => ['name' => 'Philippines', 'flag' => '🇵🇭', 'cat' => 'exemption_21', 'days' => 21],
             'BN' => ['name' => 'Brunei', 'flag' => '🇧🇳', 'cat' => 'exemption_14', 'days' => 14],
-            'MM' => ['name' => 'Myanmar', 'flag' => '🇲🇲', 'cat' => 'exemption_14', 'days' => 14],
+            'MM' => ['name' => 'Myanmar', 'flag' => '🇲🇲', 'cat' => 'exemption_30', 'days' => 30],
+            'BY' => ['name' => 'Belarus', 'flag' => '🇧🇾', 'cat' => 'exemption_30', 'days' => 30],
+            'KG' => ['name' => 'Kyrgyzstan', 'flag' => '🇰🇬', 'cat' => 'exemption_30', 'days' => 30],
 
             // 90-day Universal E-Visa Nationalities (Selection of Major Markets)
             'US' => ['name' => 'United States', 'flag' => '🇺🇸', 'cat' => 'evisa_90', 'days' => 90],
@@ -79,7 +80,7 @@ function vg_get_visa_checker_dataset(): array
             'MX' => ['name' => 'Mexico', 'flag' => '🇲🇽', 'cat' => 'evisa_90', 'days' => 90],
             'AR' => ['name' => 'Argentina', 'flag' => '🇦🇷', 'cat' => 'evisa_90', 'days' => 90],
             'CL' => ['name' => 'Chile', 'flag' => '🇨🇱', 'cat' => 'exemption_90_chile', 'days' => 90],
-            'PA' => ['name' => 'Panama', 'flag' => '🇵🇦', 'cat' => 'exemption_30', 'days' => 30],
+            'PA' => ['name' => 'Panama', 'flag' => '🇵🇦', 'cat' => 'exemption_90_panama', 'days' => 90],
             'CN' => ['name' => 'China', 'flag' => '🇨🇳', 'cat' => 'evisa_90_china', 'days' => 90],
             'HK' => ['name' => 'Hong Kong (SAR)', 'flag' => '🇭🇰', 'cat' => 'evisa_90', 'days' => 90],
             'TW' => ['name' => 'Taiwan', 'flag' => '🇹🇼', 'cat' => 'evisa_90', 'days' => 90],
@@ -93,6 +94,7 @@ function vg_get_visa_checker_dataset(): array
             'UA' => ['name' => 'Ukraine', 'flag' => '🇺🇦', 'cat' => 'evisa_90', 'days' => 90],
             'KZ' => ['name' => 'Kazakhstan', 'flag' => '🇰🇿', 'cat' => 'exemption_30', 'days' => 30],
             'MN' => ['name' => 'Mongolia', 'flag' => '🇲🇳', 'cat' => 'exemption_30', 'days' => 30],
+            'TL' => ['name' => 'Timor-Leste', 'flag' => '🇹🇱', 'cat' => 'evisa_90_timor', 'days' => 90],
         ],
 
         'checkpoints' => [
@@ -100,34 +102,49 @@ function vg_get_visa_checker_dataset(): array
                 'Noi Bai International Airport (HAN - Hanoi)',
                 'Tan Son Nhat International Airport (SGN - Ho Chi Minh City)',
                 'Da Nang International Airport (DAD - Da Nang)',
-                'Cam Ranh International Airport (CXR - Nha Trang)',
-                'Phu Quoc International Airport (PQC - Phu Quoc Island)',
+                'Cam Ranh International Airport (CXR - Khanh Hoa)',
+                'Phu Quoc International Airport (PQC - An Giang / Phu Quoc)',
                 'Cat Bi International Airport (HPH - Hai Phong)',
                 'Can Tho International Airport (VCA - Can Tho)',
                 'Van Don International Airport (VDO - Quang Ninh)',
-                'Phu Bai International Airport (HUI - Hue)',
-                'Vinh International Airport (VII - Nghe An)',
-                'Chu Lai Airport (VCL - Quang Nam)',
-                'Dong Hoi Airport (VDH - Quang Binh)',
-                'Tuy Hoa Airport (TBB - Phu Yen)',
+                'Phu Bai International Airport (HUI - Hue City)',
+                'Tho Xuan Airport (THD - Thanh Hoa)',
+                'Dong Hoi Airport (VDH - Quang Tri / former Quang Binh)',
+                'Phu Cat Airport (UIH - Gia Lai / former Binh Dinh)',
+                'Lien Khuong International Airport (DLI - Lam Dong / Da Lat; reopened Aug 19, 2026)',
+                'Vinh International Airport (VII - Nghe An, added Res 389/NQ-CP)',
+                'Chu Lai Airport (VCL - Da Nang / former Quang Nam, added Res 389/NQ-CP)',
+                'Long Thanh International Airport (Dong Nai, Res 389/NQ-CP — commercial launch delayed into 2027)',
+                'Gia Binh International Airport (Bac Ninh, Res 389/NQ-CP when operational)',
             ],
             'land' => [
                 'Huu Nghi (Lang Son - China border)',
-                'Lao Cai (Lao Cai - China border)',
+                'Lao Cai Road Gate (Lao Cai - China border)',
                 'Mong Cai (Quang Ninh - China border)',
                 'Moc Bai (Tay Ninh - Cambodia border)',
                 'Xa Mat (Tay Ninh - Cambodia border)',
                 'Tinh Bien (An Giang - Cambodia border)',
-                'Ha Tien (Kien Giang - Cambodia border)',
+                'Ha Tien (An Giang / former Kien Giang - Cambodia border)',
                 'Lao Bao (Quang Tri - Laos border)',
                 'Cau Treo (Ha Tinh - Laos border)',
-                'Cha Lo (Quang Binh - Laos border)',
-                'Bo Y (Kon Tum - Laos/Cambodia border)',
+                'Cha Lo (Quang Tri / former Quang Binh - Laos border)',
+                'Bo Y (Quang Ngai / former Kon Tum - Laos/Cambodia border)',
                 'Tay Trang (Dien Bien - Laos border)',
                 'Na Meo (Thanh Hoa - Laos border)',
                 'Nam Can (Nghe An - Laos border)',
                 'La Lay (Quang Tri - Laos border)',
                 'Vinh Xuong (An Giang - Cambodia water/land border)',
+                'Dong Dang Railway Gate (Lang Son - China rail border, Res 389/NQ-CP)',
+                'Lao Cai Railway Gate (Lao Cai - China rail border, Res 389/NQ-CP)',
+                'Tra Linh (Cao Bang - China border, Res 389/NQ-CP)',
+                'Long Sap (Son La - Laos border, Res 389/NQ-CP)',
+                'Nam Giang (Da Nang / former Quang Nam - Laos border, Res 389/NQ-CP)',
+                'Le Thanh (Gia Lai - Cambodia border, Res 389/NQ-CP)',
+                'Binh Hiep (Tay Ninh / former Long An - Cambodia border, Res 389/NQ-CP)',
+                'Thuong Phuoc Land & Waterway Gate (Dong Thap - Cambodia border, Res 389/NQ-CP)',
+                'Dinh Ba (Dong Thap - Cambodia border, Res 389/NQ-CP)',
+                'Tan Nam (Tay Ninh - Cambodia border, Res 389/NQ-CP)',
+                'Thanh Thuy (Tuyen Quang / former Ha Giang - China border, Res 389/NQ-CP)',
             ],
             'seaports' => [
                 'Hon Gai Seaport (Quang Ninh)',
@@ -135,14 +152,40 @@ function vg_get_visa_checker_dataset(): array
                 'Hai Phong Seaport (Hai Phong)',
                 'Nghi Son Seaport (Thanh Hoa)',
                 'Vung Ang Seaport (Ha Tinh)',
-                'Chan May Seaport (Thua Thien Hue)',
+                'Chan May Seaport (Hue City)',
                 'Da Nang Seaport (Da Nang)',
                 'Nha Trang Seaport (Khanh Hoa)',
-                'Cam Ranh Seaport (Khanh Hoa)',
-                'Quy Nhon Seaport (Binh Dinh)',
+                'Duong Dong Seaport (An Giang / former Kien Giang - Phu Quoc)',
+                'Quy Nhon Seaport (Gia Lai / former Binh Dinh)',
                 'Dung Quat Seaport (Quang Ngai)',
-                'Vung Tau Seaport (Ba Ria - Vung Tau)',
+                'Vung Tau Seaport (Ho Chi Minh City / former Ba Ria - Vung Tau)',
                 'Ho Chi Minh City Seaport (Saigon)',
+                'Van Gia Seaport (Quang Ninh, Res 389/NQ-CP)',
+                'Diem Dien Seaport (Hung Yen, Res 389/NQ-CP)',
+                'Hai Thinh Seaport (Ninh Binh, Res 389/NQ-CP)',
+                'Ninh Binh Seaport (Ninh Binh, Res 389/NQ-CP)',
+                'Cua Lo - Ben Thuy Seaport (Nghe An, Res 389/NQ-CP)',
+                'Son Duong Seaport (Ha Tinh, Res 389/NQ-CP)',
+                'Gianh Seaport (Quang Tri, Res 389/NQ-CP)',
+                'Hon La Seaport (Quang Tri, Res 389/NQ-CP)',
+                'Cua Viet Seaport (Quang Tri, Res 389/NQ-CP)',
+                'Thuan An Seaport (Hue City, Res 389/NQ-CP)',
+                'Ky Ha Seaport (Da Nang, Res 389/NQ-CP)',
+                'Sa Ky Seaport (Quang Ngai, Res 389/NQ-CP)',
+                'Vung Ro Seaport (Dak Lak, Res 389/NQ-CP)',
+                'Ca Na Seaport (Khanh Hoa, Res 389/NQ-CP)',
+                'Ninh Chu Seaport (Khanh Hoa, Res 389/NQ-CP)',
+                'Phu Quy Seaport (Lam Dong, Res 389/NQ-CP)',
+                'Lien Huong Seaport (Lam Dong, Res 389/NQ-CP)',
+                'Ben Luc Seaport (Tay Ninh, Res 389/NQ-CP)',
+                'Dong Thap Seaport (Dong Thap, Res 389/NQ-CP)',
+                'Soai Rap - Hiep Phuoc Seaport (Ho Chi Minh City, Res 389/NQ-CP)',
+                'My Thoi Seaport (An Giang, Res 389/NQ-CP)',
+                'Hon Chong Seaport (An Giang, Res 389/NQ-CP)',
+                'An Thoi Seaport (An Giang / Phu Quoc, Res 389/NQ-CP)',
+                'Truong Long Hoa Seaport (Vinh Long, Res 389/NQ-CP)',
+                'Giao Long Seaport (Vinh Long, Res 389/NQ-CP)',
+                'Nam Can Seaport (Ca Mau, Res 389/NQ-CP)',
             ],
         ],
 
@@ -150,19 +193,19 @@ function vg_get_visa_checker_dataset(): array
             'passport_validity' => 'Passport must be valid for at least 6 months beyond your scheduled date of entry into Vietnam.',
             'blank_pages' => 'At least 2 blank visa endorsement pages are required for entry and exit immigration stamps.',
             'onward_ticket' => 'A confirmed outbound flight or train ticket leaving Vietnam within your allowed duration is legally required for visa-free entry and strictly checked by airlines before boarding.',
-            'port_declaration' => 'When entering on an E-visa, your arrival port must match one of the 42 international checkpoints (expanded from 33 ports under Resolution 127/NQ-CP) approved by the Vietnam Immigration Department.',
-            'no_gap_rule' => 'Under Resolution 44/NQ-CP (15/03/2025 – 14/03/2028) and Resolution 229/NQ-CP (15/08/2025 – 14/08/2028), the former 30-day waiting period between consecutive visa-free entries is abolished. Citizens of all 25 eligible countries may enter for 45 days visa-free.',
-            'phu_quoc_rule' => 'Phu Quoc Island offers a special 30-day visa exemption for ALL nationalities arriving directly by international flight or transit via Hanoi/HCMC domestic transfer without leaving the transit lounge.',
+            'port_declaration' => 'When entering on an E-visa, your arrival port must match one of the 83 approved international checkpoints (42 original ports under Resolution 127/NQ-CP plus 41 added under Resolution 389/NQ-CP on December 2, 2025).',
+            'no_gap_rule' => 'Under Resolution 44/NQ-CP (15/03/2025 – 14/03/2028) and Resolution 229/NQ-CP (15/08/2025 – 14/08/2028), the former 30-day waiting period between consecutive visa-free entries is abolished. Citizens of all 24 unilateral visa-exempt countries may enter for 45 days visa-free; Belarus receives 30 days per entry (max 90 days/year) under the bilateral agreement effective January 30, 2025.',
+            'phu_quoc_rule' => 'Phu Quoc Island offers a special 30-day visa exemption for ALL nationalities arriving directly by international flight/ship or transiting via Hanoi (HAN) / Ho Chi Minh City (SGN) while remaining strictly inside the international transit area without clearing mainland immigration.',
         ],
 
         'official_links' => [
-            'portal_url' => 'https://evisa.xuatnhapcanh.gov.vn/',
-            'alt_portal_url' => 'https://evisa.gov.vn/',
+            'portal_url' => 'https://evisa.gov.vn/',
             'mps_portal_url' => 'https://thithucdientu.gov.vn/',
+            'legacy_portal_url' => 'https://evisa.xuatnhapcanh.gov.vn/',
             'single_fee_usd' => 25,
             'multi_fee_usd' => 50,
             'processing_days' => '3–5 working days (excluding weekends & Vietnamese public holidays)',
-            'recommended_buffer' => 'Apply at least 10–14 days before flight departure via evisa.gov.vn, thithucdientu.gov.vn, or evisa.xuatnhapcanh.gov.vn',
+            'recommended_buffer' => 'Apply at least 10–14 days before flight departure via evisa.gov.vn or thithucdientu.gov.vn (legacy portal: evisa.xuatnhapcanh.gov.vn)',
         ],
     ];
 }
@@ -195,7 +238,7 @@ function vg_render_visa_checker_html(): string
         <div class="vg-vc-header">
             <div class="vg-vc-eyebrow">
                 <span class="vg-vc-badge-live"><?php esc_html_e('Official Visa & Entry Guide', 'vietnamguide-premium'); ?></span>
-                <span class="vg-vc-meta">Updated: 2025–2028 Resolutions 44/NQ-CP, 229/NQ-CP &amp; 127/NQ-CP</span>
+                <span class="vg-vc-meta">Updated: 2025–2028 Resolutions 44/NQ-CP, 229/NQ-CP, 127/NQ-CP &amp; 389/NQ-CP</span>
             </div>
             <div id="vg-visa-checker-title" class="vg-vc-title" role="heading" aria-level="3">Interactive Vietnam Visa &amp; E-Visa Requirements Checker</div>
             <p class="vg-vc-subtitle"><?php esc_html_e('Select your nationality and planned stay duration to verify entry rules, statutory visa fees, passport expiration requirements, and official immigration checkpoints.', 'vietnamguide-premium'); ?></p>
@@ -204,13 +247,13 @@ function vg_render_visa_checker_html(): string
         <noscript>
             <div class="vg-visa-noscript-card">
                 <p>2025–2028 Vietnam Visa Policy Summary (No-JavaScript Reference):</p>
-                <p>Interactive checker requires JavaScript. Authoritative statutory visa rules under Resolutions 44/NQ-CP, 229/NQ-CP &amp; 127/NQ-CP:</p>
+                <p>Interactive checker requires JavaScript. Authoritative statutory visa rules under Resolutions 44/NQ-CP, 229/NQ-CP, 127/NQ-CP &amp; 389/NQ-CP:</p>
                 <ul>
-                    <li><strong>45-Day Visa Exemption (Res 44/NQ-CP, 2025–2028):</strong> UK, Germany, France, Italy, Spain, Japan, South Korea, Russia, Sweden, Norway, Denmark, Finland (+ Belarus).</li>
-                    <li><strong>45-Day Tourism Visa Exemption (Res 229/NQ-CP, Aug 2025–Aug 2028):</strong> Switzerland, Netherlands, Belgium, Poland, Czech Republic, Hungary, Luxembourg, Romania, Slovakia, Slovenia, Bulgaria, Croatia.</li>
-                    <li><strong>30-Day Visa Exemption (ASEAN &amp; Bilateral):</strong> Singapore, Thailand, Malaysia, Indonesia, Cambodia, Laos, Kazakhstan, Mongolia, Panama, Philippines (21 days), Chile (90 days).</li>
-                    <li><strong>90-Day E-Visa:</strong> Available to all countries and territories via the official Ministry of Public Security portals <code>evisa.gov.vn</code> / <code>thithucdientu.gov.vn</code> / <code>evisa.xuatnhapcanh.gov.vn</code> ($25 USD single entry / $50 USD multiple entry).</li>
-                    <li><strong>Phu Quoc 30-Day Island Exemption:</strong> Applicable for direct international air arrivals at PQC airport.</li>
+                    <li><strong>45-Day Unilateral Visa Exemption — 12 Core Countries (Res 44/NQ-CP, Mar 2025–Mar 2028):</strong> UK, Germany, France, Italy, Spain, Japan, South Korea, Russia, Sweden, Norway, Denmark, Finland.</li>
+                    <li><strong>45-Day Tourism Visa Exemption — 12 European Countries (Res 229/NQ-CP, Aug 2025–Aug 2028):</strong> Switzerland, Netherlands, Belgium, Poland, Czech Republic, Hungary, Luxembourg, Romania, Slovakia, Slovenia, Bulgaria, Croatia (24 unilateral countries total).</li>
+                    <li><strong>Bilateral Visa Exemptions (ASEAN &amp; Partners):</strong> Singapore, Thailand, Malaysia, Indonesia, Cambodia, Laos, Myanmar, Belarus (30 days/entry, max 90 days/year), Kazakhstan, Kyrgyzstan, Mongolia (30 days); Philippines (21 days); Brunei (14 days); Chile &amp; Panama (90 days). <em>Note on Timor-Leste (11th ASEAN member, Oct 2025):</em> ordinary-passport bilateral exemption signed June 9, 2026 awaits official entry-into-force notice; ordinary passport holders currently require a 90-day e-Visa.</li>
+                    <li><strong>90-Day E-Visa (83 Approved Border Gates under Res 127/NQ-CP &amp; 389/NQ-CP):</strong> Available to all countries and territories via the official Ministry of Public Security portals <code>evisa.gov.vn</code> / <code>thithucdientu.gov.vn</code> (legacy domain: <code>evisa.xuatnhapcanh.gov.vn</code>; $25 USD single entry / $50 USD multiple entry).</li>
+                    <li><strong>Phu Quoc 30-Day Island Exemption:</strong> Applicable for direct international arrivals at PQC airport/seaport or international transit via HAN/SGN strictly inside the international transit area without clearing mainland immigration.</li>
                 </ul>
             </div>
         </noscript>
@@ -220,7 +263,7 @@ function vg_render_visa_checker_html(): string
             <!-- Nationality Input & Quick Chips -->
             <div class="vg-vc-control-group">
                 <label for="vg-vc-country-select" class="vg-vc-label">
-                    <span class="vg-vc-label-icon">&sect;</span>
+                    <span class="vg-vc-label-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
                     <span>Your Passport Nationality:</span>
                 </label>
                 <div class="vg-vc-search-wrapper">
@@ -236,16 +279,16 @@ function vg_render_visa_checker_html(): string
                 <!-- Fast Select Chips -->
                 <div class="vg-vc-quick-chips" aria-label="Popular nationalities">
                     <span class="vg-vc-chip-label">Quick select:</span>
-                    <button type="button" class="vg-vc-chip active" data-country="GB" aria-pressed="true">🇬🇧 UK</button>
-                    <button type="button" class="vg-vc-chip" data-country="US" aria-pressed="false">🇺🇸 US</button>
-                    <button type="button" class="vg-vc-chip" data-country="AU" aria-pressed="false">🇦🇺 Australia</button>
-                    <button type="button" class="vg-vc-chip" data-country="DE" aria-pressed="false">🇩🇪 Germany</button>
-                    <button type="button" class="vg-vc-chip" data-country="FR" aria-pressed="false">🇫🇷 France</button>
-                    <button type="button" class="vg-vc-chip" data-country="KR" aria-pressed="false">🇰🇷 South Korea</button>
-                    <button type="button" class="vg-vc-chip" data-country="JP" aria-pressed="false">🇯🇵 Japan</button>
-                    <button type="button" class="vg-vc-chip" data-country="CA" aria-pressed="false">🇨🇦 Canada</button>
-                    <button type="button" class="vg-vc-chip" data-country="IN" aria-pressed="false">🇮🇳 India</button>
-                    <button type="button" class="vg-vc-chip" data-country="SG" aria-pressed="false">🇸🇬 Singapore</button>
+                    <button type="button" class="vg-vc-chip active" data-country="GB" aria-pressed="true">United Kingdom</button>
+                    <button type="button" class="vg-vc-chip" data-country="US" aria-pressed="false">United States</button>
+                    <button type="button" class="vg-vc-chip" data-country="AU" aria-pressed="false">Australia</button>
+                    <button type="button" class="vg-vc-chip" data-country="DE" aria-pressed="false">Germany</button>
+                    <button type="button" class="vg-vc-chip" data-country="FR" aria-pressed="false">France</button>
+                    <button type="button" class="vg-vc-chip" data-country="KR" aria-pressed="false">South Korea</button>
+                    <button type="button" class="vg-vc-chip" data-country="JP" aria-pressed="false">Japan</button>
+                    <button type="button" class="vg-vc-chip" data-country="CA" aria-pressed="false">Canada</button>
+                    <button type="button" class="vg-vc-chip" data-country="IN" aria-pressed="false">India</button>
+                    <button type="button" class="vg-vc-chip" data-country="SG" aria-pressed="false">Singapore</button>
                 </div>
             </div>
 
@@ -253,7 +296,7 @@ function vg_render_visa_checker_html(): string
             <div class="vg-vc-grid-two">
                 <div class="vg-vc-control-group">
                     <label for="vg-vc-duration-slider" class="vg-vc-label">
-                        <span class="vg-vc-label-icon">&sect;</span>
+                        <span class="vg-vc-label-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
                         <span>Planned Trip Duration: <strong id="vg-vc-duration-val" class="vg-vc-highlight">14 days</strong></span>
                     </label>
                     <div class="vg-vc-slider-wrap">
@@ -270,7 +313,7 @@ function vg_render_visa_checker_html(): string
 
                 <div class="vg-vc-control-group">
                     <label class="vg-vc-label">
-                        <span class="vg-vc-label-icon">&sect;</span>
+                        <span class="vg-vc-label-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
                         <span>Border Entry Type:</span>
                     </label>
                     <div class="vg-vc-toggle-group" role="radiogroup" aria-label="Border Entry Type">
@@ -413,7 +456,7 @@ function vg_render_visa_checker_html(): string
                                 <li>Full page visible with all 4 corners</li>
                                 <li>Both MRZ code lines completely sharp</li>
                                 <li>No fingers, glare, or flash reflection</li>
-                                <li>High resolution JPG/PNG under 2 MB</li>
+                                <li>High resolution JPG/JPEG under 2 MB</li>
                             </ul>
                         </div>
                     </div>
@@ -449,12 +492,12 @@ function vg_render_visa_checker_html(): string
                 <details class="vg-vc-details">
                     <summary class="vg-vc-details-summary">
                         <span class="vg-vc-summary-icon">&sect;</span>
-                        <span class="vg-vc-summary-text">View All 42 Approved E-Visa Entry &amp; Exit Border Gates</span>
-                        <span class="vg-vc-summary-pill">42 Ports Total</span>
+                        <span class="vg-vc-summary-text">View All 83 Approved E-Visa Entry &amp; Exit Border Gates</span>
+                        <span class="vg-vc-summary-pill">83 Ports Total</span>
                     </summary>
                     <div class="vg-vc-ports-grid">
                         <div class="vg-vc-port-col">
-                            <div class="vg-vc-port-subhead">13 International Airports</div>
+                            <div class="vg-vc-port-subhead">17 International Airports</div>
                             <ul>
                                 <?php foreach ($checkpoints['airports'] as $port): ?>
                                     <li><?php echo esc_html($port); ?></li>
@@ -462,7 +505,7 @@ function vg_render_visa_checker_html(): string
                             </ul>
                         </div>
                         <div class="vg-vc-port-col">
-                            <div class="vg-vc-port-subhead">16 Land Border Gates</div>
+                            <div class="vg-vc-port-subhead">27 Land &amp; Rail Border Gates</div>
                             <ul>
                                 <?php foreach ($checkpoints['land'] as $port): ?>
                                     <li><?php echo esc_html($port); ?></li>
@@ -470,7 +513,7 @@ function vg_render_visa_checker_html(): string
                             </ul>
                         </div>
                         <div class="vg-vc-port-col">
-                            <div class="vg-vc-port-subhead">13 International Seaports</div>
+                            <div class="vg-vc-port-subhead">39 International Seaports</div>
                             <ul>
                                 <?php foreach ($checkpoints['seaports'] as $port): ?>
                                     <li><?php echo esc_html($port); ?></li>
@@ -486,7 +529,7 @@ function vg_render_visa_checker_html(): string
                 <div class="vg-vc-sz-badge">Special Economic Zone Exemption</div>
                 <div class="vg-vc-sz-content">
                     <strong>Visiting Phu Quoc Island Only?</strong>
-                    <span>All foreign nationals (including US, Australia, India, etc.) can enter Phu Quoc completely <strong>visa-free for up to 30 days</strong>, provided they fly directly from abroad or transit via Hanoi/Ho Chi Minh City without leaving the domestic transit terminal, with outbound flight leaving within 30 days.</span>
+                    <span>All foreign nationals (including US, Australia, India, etc.) can enter Phu Quoc completely <strong>visa-free for up to 30 days</strong>, provided they fly directly from abroad or transit via Hanoi (HAN) / Ho Chi Minh City (SGN) while staying strictly inside the international transit area (without clearing mainland immigration), with an outbound flight leaving within 30 days.</span>
                 </div>
             </div>
 

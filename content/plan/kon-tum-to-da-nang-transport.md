@@ -7,11 +7,11 @@ travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1490
+word_count: 1498
 ---
 # Kon Tum to Da Nang Transport (2026): Bus vs Car
 
-Descending from the northern Central Highlands of Kon Tum Province to the central coast at Da Nang is one of Vietnam's classic mountain-to-sea road journeys. The direct corridor spans 290 km to 300 km along the historic Ho Chi Minh Highway (QL14 / Asian Highway AH17 and QL14B), carving north through Dak To, Ngoc Hoi, and Dak Glei before dropping down the winding 27 km **Lo Xo Pass** (*Đèo Lò Xo*) into western Quang Nam and Da Nang. Because Kon Tum has no railway station and its nearest airport sits 42 km south via [Pleiku to Kon Tum Transport](/plan/pleiku-to-kon-tum-transport/) at Pleiku (PXU), road transit handles nearly 100% of passenger traffic between the northern plateau and Da Nang.
+Descending from the northern Central Highlands of Quang Ngai Province (formerly Kon Tum) to the central coast at Da Nang is one of Vietnam's classic mountain-to-sea road journeys. The direct corridor spans 290 km to 300 km along the historic Ho Chi Minh Highway (QL14 / Asian Highway AH17 and QL14B), carving north through Dak To, Ngoc Hoi, and Dak Glei before dropping down the winding 27 km **Lo Xo Pass** (*Đèo Lò Xo*) into western Da Nang (formerly Quang Nam). Because Kon Tum has no railway station and its nearest airport sits 42 km south via [Pleiku to Kon Tum Transport](/plan/pleiku-to-kon-tum-transport/) at Pleiku (PXU), road transit handles nearly 100% of passenger traffic between the northern plateau and Da Nang.
 
 Travelers in 2026 choose between two primary public vehicle configurations (daytime or evening 9-seat/11-seat VIP limousine vans (5.5 to 6.5 hours, 280,000 to 350,000 VND) and 34-berth overnight sleeper coaches (6.5 to 7.5 hours, 230,000 to 280,000 VND)) or charter a private 4-seat/7-seat car (2,900,000 to 3,600,000 VND). More importantly, choosing the right highway alignment depends heavily on the calendar: while the direct QL14 Lo Xo Pass route is faster during the dry months from December to August, the 315 km eastern detour via QL24 (Mang Den and Violak Pass) and the CT01 Da Nang–Quang Ngai Expressway is far safer during heavy October and November monsoon rains.
 
@@ -40,7 +40,7 @@ Before booking a ticket or hiring a driver, understand the two distinct road geo
 
 All scheduled commercial coaches and limousine vans between Kon Tum City and Da Nang use this corridor unless severe weather forces a detour. Leaving Kon Tum north along QL14, the highway passes **Dak Ha** (20 km), **Dak To** (42 km), and **Ngoc Hoi** (62 km, the junction town 18 km east of the Bo Y Laos/Cambodia *Ngã Ba Đông Dương* border tri-point). From Ngoc Hoi, the road climbs along the Po Ko River gorge through **Dak Glei** (95 km) to the summit of **Lo Xo Pass** (*Đèo Lò Xo*, 1,050m elevation).
 
-For 27 km, Lo Xo Pass winds through the dense primary rainforest of **Song Thanh Nature Reserve**, straddling the Kon Tum–Quang Nam provincial border. The road surface consists of concrete panels (*bê tông xi măng*) rather than asphalt to withstand heavy timber and agricultural trucks braking on 8% to 10% downgrades. After clearing the bottom of the pass at **Kham Duc** (Phuoc Son District, 165 km from Kon Tum), the route follows the Cai and Vu Gia river valleys past **Thanh My** (215 km), turns east onto QL14B at **Dai Loc**, and enters southwestern Da Nang via Hoa Khuong (290 km total).
+For 27 km, Lo Xo Pass winds through the dense primary rainforest of **Song Thanh Nature Reserve**, straddling the Quang Ngai–Da Nang provincial border (formerly Kon Tum–Quang Nam). The road surface consists of concrete panels (*bê tông xi măng*) rather than asphalt to withstand heavy timber and agricultural trucks braking on 8% to 10% downgrades. After clearing the bottom of the pass at **Kham Duc** (Phuoc Son District, 165 km from Kon Tum), the route follows the Cai and Vu Gia river valleys past **Thanh My** (215 km), turns east onto QL14B at **Dai Loc**, and enters southwestern Da Nang via Hoa Khuong (290 km total).
 
 ### Route B: The Eastern Monsoon Bypass via Mang Den & Violak Pass (QL24 + CT01, 315 km)
 

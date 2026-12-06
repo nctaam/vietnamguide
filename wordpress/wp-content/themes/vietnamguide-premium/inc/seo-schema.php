@@ -937,13 +937,13 @@ function vg_get_page_webapplication_schema(string $uri_path, string $current_url
         ],
         'vietnam-evisa' => [
             'name'                => 'Vietnam Visa Requirement & Exemption Checker',
-            'description'         => 'Interactive nationality-based visa requirements, 45-day unilateral exemption rules (25 countries under Resolutions 44/NQ-CP & 229/NQ-CP), and official 90-day e-visa validation engine across 42 international checkpoints.',
+            'description'         => 'Interactive nationality-based visa requirements, 45-day unilateral exemption rules (24 countries under Resolutions 44/NQ-CP & 229/NQ-CP), and official 90-day e-visa validation engine across 83 international checkpoints (Resolutions 127/NQ-CP & 389/NQ-CP).',
             'applicationCategory' => 'TravelApplication',
             'featureList'         => [
-                'Instant nationality lookup covering 53+ countries and 42 border checkpoints',
-                '45-day unilateral exemption (25 countries under Resolutions 44/NQ-CP & 229/NQ-CP) vs 30-day bilateral exemption status indicator',
+                'Instant nationality lookup covering 54+ countries and 83 border checkpoints',
+                '45-day unilateral exemption (24 countries under Resolutions 44/NQ-CP & 229/NQ-CP) vs 30-day & 90-day bilateral exemption status indicator',
                 '6-month passport validity expiration calculator',
-                '42 official international checkpoint gate inspector under Resolution 127/NQ-CP',
+                '83 official international checkpoint gate inspector under Resolutions 127/NQ-CP & 389/NQ-CP',
                 'Official government immigration portal link shield (evisa.gov.vn & thithucdientu.gov.vn)',
             ],
         ],

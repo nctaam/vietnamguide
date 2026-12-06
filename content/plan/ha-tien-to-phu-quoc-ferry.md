@@ -7,11 +7,11 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1538
+word_count: 1544
 ---
 # Ha Tien to Phu Quoc Ferry (2026): Speedboat & Vehicle Ro-Ro Guide
 
-Departing from Kien Giang's northwest border town gives travelers the shortest sea crossing between the Vietnamese mainland and Phu Quoc Island. Measured pier-to-pier, the maritime channel spans just `45 km` (`24 to 28 nautical miles`) across the sheltered northeastern pocket of the Gulf of Thailand. While the competing mainland hub at Rach Gia requires a `120 km` open-water voyage lasting `135 to 150 minutes`, high-speed catamarans and mono-hull ferries leaving Ha Tien reach Phu Quoc's eastern coastline in `60 to 75 minutes`.
+Departing from An Giang's northwest border town (formerly Kien Giang) gives travelers the shortest sea crossing between the Vietnamese mainland and Phu Quoc Island. Measured pier-to-pier, the maritime channel spans just `45 km` (`24 to 28 nautical miles`) across the sheltered northeastern pocket of the Gulf of Thailand. While the competing mainland hub at Rach Gia requires a `120 km` open-water voyage lasting `135 to 150 minutes`, high-speed catamarans and mono-hull ferries leaving Ha Tien reach Phu Quoc's eastern coastline in `60 to 75 minutes`.
 
 That `75 km` reduction in open-sea exposure changes the entire physical feel of the crossing. Because Phu Quoc's northern landmass and the Cambodian coast of Kampot block long-period swells from the wider gulf, the Ha Tien corridor remains noticeably calmer during shoulder-season winds. Short crossings save stomachs. The route serves three distinct traveler profiles: passengers prone to motion sickness who want the briefest possible time on the water, overland travelers crossing into Vietnam from Kampot or Kep via the Xa Xia border gate, and motorists transporting their own motorbikes or four-wheeled vehicles aboard roll-on/roll-off (`Ro-Ro`) barges. For travelers comparing overland feeder buses from Saigon against direct flights, consult our [Ho Chi Minh City to Phu Quoc Transport](/plan/ho-chi-minh-city-to-phu-quoc-transport/) breakdown.
 
@@ -27,7 +27,7 @@ Four commercial operators work the Ha Tien to Phu Quoc sea lane: two high-speed 
 | Operator | Vessel Type | Crossing Time | Adult Eco Fare | VIP / Vehicle Add-On | Daily Sailings | Arrival Port (Phu Quoc) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Phu Quoc Express** | Twin-hull aluminum catamaran (`Tàu Đỏ`) | `60–70 mins` | `216,000–250,000 VND` (`$8.60–$10.00 USD`) | `350,000 VND` (`$14.00 USD` VIP seat) | `3–5` trips (`06:00–13:15`) | Bai Vong Port (`Cảng Bãi Vòng`) |
-| **Superdong Fast Ferry** | Mono-hull steel/alloy speedboat (`Superdong VI–X`) | `75 mins` | `230,000 VND` (`$9.20 USD`) | `160,000 VND` (`$6.40 USD` child/senior) | `4–6` trips (`06:10–13:45`) | Bai Vong Port (`Cảng Bãi Vòng`) |
+| **Superdong Fast Ferry** | Mono-hull steel/alloy speedboat (`Superdong VI–X`) | `75 mins` | `230,000 VND` (`$8.85 USD`) | `160,000 VND` child / `195,000 VND` VN senior | `4–6` trips (`06:10–13:45`) | Bai Vong Port (`Cảng Bãi Vòng`) |
 | **Thanh Thoi Ferry** | Steel Ro-Ro car & motorbike barge (`Phà Thạnh Thới`) | `150–165 mins` | `185,000 VND` (`$7.40 USD`) | `+80,000 VND` scooter / `700,000–1,400,000 VND` car | `6–8` trips (`04:30–16:30`) | Bai Vong Port or Da Chong Port |
 | **Binh An Ferry** | Steel Ro-Ro cargo & vehicle ferry (`Phà Bình An`) | `160–170 mins` | `185,000 VND` (`$7.40 USD`) | `+80,000 VND` motorbike / `700,000+ VND` car | `3–4` trips (`05:00–14:30`) | Bai Vong Port (`Cảng Bãi Vòng`) |
 
@@ -45,7 +45,7 @@ Phu Quoc Express operates crimson twin-hull aluminum catamarans engineered to Eu
 - **Standard Timetable (Ha Tien to Phu Quoc):** Morning departures run at `06:00`, `07:25`, `09:40`, and `12:30` (with an additional `13:15` or `14:00` sailing added during Friday–Sunday peaks and Tet holidays). Return sailings from Bai Vong Port to Ha Tien depart at `07:50`, `09:10`, `11:30`, and `14:30`.
 
 ### Superdong Fast Ferry (`Tàu Cao Tốc Superdong`)
-Superdong is the longest-running high-speed maritime operator in Kien Giang province, deploying mono-hull vessels (`Superdong VI`, `Superdong VII`, `Superdong VIII`, `Superdong IX`, and `Superdong X`) along the Ha Tien route. While mono-hull boats pitch slightly more in choppy `1.5-meter` head seas than twin-hull catamarans, Superdong maintains a deeper fleet reserve and more consistent daily departure slots during low-demand months.
+Superdong is the longest-running high-speed maritime operator in An Giang Province (formerly Kien Giang), deploying mono-hull vessels (`Superdong VI`, `Superdong VII`, `Superdong VIII`, `Superdong IX`, and `Superdong X`) along the Ha Tien route. While mono-hull boats pitch slightly more in choppy `1.5-meter` head seas than twin-hull catamarans, Superdong maintains a deeper fleet reserve and more consistent daily departure slots during low-demand months.
 
 - **Crossing Duration:** `75 minutes` (`1 hour 15 minutes`).
 - **2026 Ticket Fares:** Single-class Economy seating only. Adult tickets cost `230,000 VND` (`$9.20 USD`). Seniors (`60+`) and people with disabilities pay `195,000 VND` (`$7.80 USD`), while children aged `6 to 11` pay `160,000 VND` (`$6.40 USD`). Toddlers under `6 years old` sitting on an adult's lap travel free.

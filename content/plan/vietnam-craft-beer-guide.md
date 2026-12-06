@@ -2,7 +2,7 @@
 title: "Vietnam Craft Beer Guide (2026): Breweries, Taps & Prices"
 slug: "vietnam-craft-beer-guide"
 route_path: "plan/vietnam-craft-beer-guide"
-description: "Vietnam craft beer guide: top artisanal breweries in Saigon, Hanoi, and Da Nang, signature tropical IPAs, taproom locations, and 2026 VND room prices."
+description: "Vietnam craft beer guide: top artisanal breweries in Saigon, Hanoi, and Da Nang, signature tropical IPAs, taproom locations, and 2026 VND pint prices."
 travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
@@ -15,7 +15,7 @@ Vietnam drinks more beer per capita than almost any nation in Southeast Asia, ye
 
 Since pioneering taprooms fired up their stainless-steel mash tuns between 2014 and 2026, local brewers have paired imported American Mosaic and Citra hops with indigenous Vietnamese botanicals: single-origin Marou cacao nibs, Phu Quoc black pepper, Dalat passionfruit, calamansi (**Tắc**), red dragon fruit, jasmine blossoms, and northern **Mắc mật** mountain leaves. Expect to pay **85,000 VND to 145,000 VND** ($3.40 to $5.80 USD) for a **330 ml to 400 ml** draft pour and **220,000 VND to 320,000 VND** ($8.80 to $12.80 USD) for a four-glass or six-glass tasting flight.
 
-> **Enforcement warning:** Vietnam enforces a strict **0.00% Blood Alcohol Concentration (BAC)** limit under **Decree 100/2019** and **Decree 168/2024/2026**. Traffic police (**CSGT**) set up evening breathalyzer checkpoints **500 m** outside major taproom districts between **20:00 and 23:30**. Riding a motorbike after even half a **4.5% ABV** sour ale triggers an immediate **6,000,000 VND to 8,000,000 VND** ($240 to $320 USD) fine and **7-day** vehicle impoundment. Leave your scooter at the hotel and book a **25,000 VND to 80,000 VND** ($1.00 to $3.20 USD) GrabBike or GrabCar.
+> **Enforcement warning:** Vietnam enforces a strict **0.00% Blood Alcohol Concentration (BAC)** limit under **Decree 168/2024/ND-CP** (effective January 1, 2025, replacing Decree 100/2019/ND-CP). Traffic police (**CSGT**) set up evening breathalyzer checkpoints **500 m** outside major taproom districts between **20:00 and 23:30**. Riding a motorbike after even half a **4.5% ABV** sour ale triggers an immediate **2,000,000 VND to 10,000,000 VND** ($80 to $385 USD) fine depending on breath reading and **7-day** vehicle impoundment. Leave your scooter at the hotel and book a **25,000 VND to 80,000 VND** ($1.00 to $3.10 USD) GrabBike or GrabCar.
 
 ---
 

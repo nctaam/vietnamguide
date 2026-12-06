@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1591
+word_count: 1594
 ---
 # Where to Stay in Bac Ha (2026): Town vs Village Stays
 
@@ -80,7 +80,7 @@ Staying in Ban Pho gives you porch views over thousands of **Tam Hoa plum** and 
 For travelers spending two full nights (Friday to Sunday), looking beyond the immediate town basin pays huge dividends:
 * **Na Lo & Thai Giang Pho (*Thôn Na Lo* & *Thái Giàng Phố*, 1.2 to 3.0 km east):** Located right beside historic **Bac Ha Temple** (*Đền Bắc Hà*), Na Lo village blends Tày stilt architecture with flat valley maize and rice fields (300,000 to 750,000 VND / $12 to $30 USD). It forms the primary trailhead for half-day walks through **Thái Giàng Phố** toward the **Ngai Thau** (*Ngải Thầu*) high grasslands.
 * **Ta Van Chu & Lung Phinh (*Tả Van Chư* & *Lùng Phình*, 12 to 15 km north):** Perched at 1,250m to 1,400m elevation along the northern ridge, **Tả Van Chư** offers cool summer air, ancient wild Shan Tuyet tea trees, and multi-day trekking trails linking H'Mong villages with zero tour bus traffic (250,000 to 600,000 VND / $10 to $24 USD).
-* **The Ultimate Weekend Loop (Can Cau Saturday Market + Bac Ha Sunday Market + Chay River):** Arrive in Bac Ha on Friday night or early Saturday morning and drive 20 km north (45 minutes via DT153 toward **Si Ma Cai**) to **Can Cau Saturday Market** (*Chợ phiên Cán Cấu*). Can Cau sits on open grassy terraces below giant karst peaks and hosts an authentic Saturday morning water-buffalo market (06:30 to 10:30 AM). Sleep Saturday night in Bac Ha or Ban Pho, explore **Bac Ha Sunday Market** from 06:00 to 10:00 AM, and spend Sunday afternoon (13:00 to 16:00) driving 35 km south to **Bao Nhai Bridge** (*Cầu Bảo Nhai*) for a 1.5-hour motorboat trip down the emerald **Chay River** (*Sông Chảy*) through **Tien Cave** (*Động Tiên*, 150,000 to 250,000 VND per person on shared boats) before continuing east along QL279 toward **Hoang Su Phi** (*Hoàng Su Phì*) in Ha Giang Province.
+* **The Ultimate Weekend Loop (Can Cau Saturday Market + Bac Ha Sunday Market + Chay River):** Arrive in Bac Ha on Friday night or early Saturday morning and drive 20 km north (45 minutes via DT153 toward **Si Ma Cai**) to **Can Cau Saturday Market** (*Chợ phiên Cán Cấu*). Can Cau sits on open grassy terraces below giant karst peaks and hosts an authentic Saturday morning water-buffalo market (06:30 to 10:30 AM). Sleep Saturday night in Bac Ha or Ban Pho, explore **Bac Ha Sunday Market** from 06:00 to 10:00 AM, and spend Sunday afternoon (13:00 to 16:00) driving 35 km south to **Bao Nhai Bridge** (*Cầu Bảo Nhai*) for a 1.5-hour motorboat trip down the emerald **Chay River** (*Sông Chảy*) through **Tien Cave** (*Động Tiên*, 150,000 to 250,000 VND per person on shared boats) before continuing east along QL279 toward **Hoang Su Phi** (*Hoàng Su Phì*) in Tuyen Quang Province (formerly Ha Giang).
 
 ---
 

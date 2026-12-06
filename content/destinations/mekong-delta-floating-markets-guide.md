@@ -7,11 +7,11 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2262
+word_count: 2268
 ---
 # Mekong Delta Floating Markets: Cai Rang & Cai Be
 
-Spanning the southern bank of the Hau River (*Sông Hậu*, the southern distributary of the Mekong River), [Can Tho](/destinations/where-to-stay-in-can-tho/) (*Cần Thơ*) is the commercial, culinary, and transport capital of Vietnam's [Mekong Delta](/destinations/mekong-delta-travel-guide/). Situated 170 kilometers southwest of [Ho Chi Minh City](/destinations/ho-chi-minh-city-travel-guide/) (now a 2-hour and 45-minute drive via the CT01 Trung Luong–My Thuan–Can Tho Expressway), this river metropolis preserves the delta's flagship wholesale water exchange: **Cai Rang Floating Market** (*Chợ nổi Cái Răng*). Closer to Saigon at the 110-kilometer mark in Tien Giang province lies **Cai Be** (*Cái Bè*), where traditional river trade has shifted toward small-canal sampan excursions and orchard cycling on Tan Phong Islet.
+Spanning the southern bank of the Hau River (*Sông Hậu*, the southern distributary of the Mekong River), [Can Tho](/destinations/where-to-stay-in-can-tho/) (*Cần Thơ*) is the commercial, culinary, and transport capital of Vietnam's [Mekong Delta](/destinations/mekong-delta-travel-guide/). Situated 170 kilometers southwest of [Ho Chi Minh City](/destinations/ho-chi-minh-city-travel-guide/) (now a 2-hour and 45-minute drive via the CT01 Trung Luong–My Thuan–Can Tho Expressway), this river metropolis preserves the delta's flagship wholesale water exchange: **Cai Rang Floating Market** (*Chợ nổi Cái Răng*). Closer to Saigon at the 110-kilometer mark in Dong Thap Province (formerly Tien Giang) lies **Cai Be** (*Cái Bè*), where traditional river trade has shifted toward small-canal sampan excursions and orchard cycling on Tan Phong Islet.
 
 Unlike stationary wholesale markets on dry land, Cai Rang functions as a floating agricultural exchange where skippers from across An Giang, Dong Thap, Vinh Long, and Soc Trang moor 15-ton to 30-ton wooden barges (*ghe bầu*) stacked with pineapples, watermelons, sweet potatoes, pumpkins, and Ri6 durians. Beyond the morning market, a 48-hour delta itinerary links artisanal rice-noodle workshops, community eco-tourism on **Con Son Islet** (*Cồn Sơn*), 19th-century Franco-Vietnamese merchant estates, and the evening promenade along **Ninh Kieu Wharf** (*Bến Ninh Kiều*).
 
@@ -26,10 +26,10 @@ Because new concrete bridges and the CT01 Expressway have shifted some bulk agri
 | Floating Market & Province | Distance from HCMC | Active Trading Window | Daily Barges (2026) | Private Boat Charter (VND / USD) | 2026 Ground-Truth Status & Profile |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Cai Rang** (Can Tho City) | 170 km (2.7 hrs via CT01) | 05:00 to 07:30 (tapers by 08:30) | 150 to 250 barges | 350,000 VND to 500,000 VND ($14.00 to $20.00 USD) from An Binh; 600,000 VND to 800,000 VND ($24.00 to $32.00 USD) from Ninh Kieu | **Largest active wholesale market**; accessible, great floating breakfast boats (*hủ tiếu* & coffee) |
-| **Cai Be** (Tien Giang) | 110 km (1.8 hrs via CT01) | 05:30 to 07:30 | 15 to 30 boats | 400,000 VND to 650,000 VND ($16.00 to $26.00 USD) for 3-hour orchard & canal loop | Wholesale barges largely relocated to land; best for **day-trip canal rowing & Tan Phong Islet cycling** |
+| **Cai Be** (Dong Thap, formerly Tien Giang) | 110 km (1.8 hrs via CT01) | 05:30 to 07:30 | 15 to 30 boats | 400,000 VND to 650,000 VND ($15.40 to $25.00 USD) for 3-hour orchard & canal loop | Wholesale barges largely relocated to land; best for **day-trip canal rowing & Tan Phong Islet cycling** |
 | **Phong Dien** (Can Tho) | 185 km (17 km SW of Can Tho) | 05:00 to 06:30 | 20 to 35 sampans | 750,000 VND to 950,000 VND ($30.00 to $38.00 USD) combined 5-hour loop with Cai Rang | Small intimate retail sampan market; requires 04:30 departure to catch dawn activity |
 | **Long Xuyen** (An Giang) | 190 km (60 km NW of Can Tho) | 05:30 to 08:00 | 120 to 180 barges | 250,000 VND to 400,000 VND ($10.00 to $16.00 USD) from Oh Môi ferry pier (2 hrs) | **Most authentic non-touristy market**; zero souvenir boats, 100% local river life on Hau River |
-| **Nga Nam** (Soc Trang) | 215 km (65 km south of Can Tho) | 04:30 to 07:00 | 80 to 130 barges | 200,000 VND to 350,000 VND ($8.00 to $14.00 USD) for 1.5-hour five-canal junction cruise | Historic intersection of 5 canals; peak activity happens before sunrise at 04:45 |
+| **Nga Nam** (Can Tho City, formerly Soc Trang) | 215 km (65 km south of Can Tho) | 04:30 to 07:00 | 80 to 130 barges | 200,000 VND to 350,000 VND ($7.70 to $13.45 USD) for 1.5-hour five-canal junction cruise | Historic intersection of 5 canals; peak activity happens before sunrise at 04:45 |
 
 ---
 
@@ -70,9 +70,9 @@ Independent travelers in 2026 can choose between two departure piers depending o
 
 ---
 
-## Cai Be Floating Market & Tan Phong Islet: When to Pick Tien Giang Instead
+## Cai Be Floating Market & Tan Phong Islet: When to Pick Dong Thap (Former Tien Giang) Instead
 
-If you only have a single day in Ho Chi Minh City and cannot stay overnight in Can Tho, **Cai Be** in Tien Giang province (110 km southwest of District 1, taking 1 hour 50 minutes via the CT01 Expressway) is the most rewarding day-trip alternative to crowded My Tho (70 km from Saigon).
+If you only have a single day in Ho Chi Minh City and cannot stay overnight in Can Tho, **Cai Be** in Dong Thap Province (formerly Tien Giang; 110 km southwest of District 1, taking 1 hour 50 minutes via the CT01 Expressway) is the most rewarding day-trip alternative to crowded My Tho (70 km from Saigon).
 
 While Cai Be's open-water wholesale barge count has shrunk to 15 to 30 vessels concentrated between 05:30 and 07:30 AM near the confluence of the Tien River, the surrounding water network around **Tan Phong Islet** (*Cù lao Tân Phong*) remains serene. Chartering a private wooden motorboat from **Cai Be Tourist Pier** (*Bến tàu du lịch Cái Bè*) costs 400,000 VND to 650,000 VND ($16.00 to $26.00 USD) for a 3-hour circuit. You will visit family cottages producing popped rice candy (*kẹo cốm*), coconut caramel, and rice paper, paddle for 30 minutes in a hand-rowed sampan (*xuồng ba lá*) beneath water-coconut palms (*dừa nước*, tip the rower 30,000 VND to 50,000 VND / $1.20 to $2.00 USD), and rent a bicycle for 40,000 VND ($1.60 USD) to ride 8 kilometers along shaded concrete footpaths through rambutan and jackfruit orchards on Tan Phong Islet.
 

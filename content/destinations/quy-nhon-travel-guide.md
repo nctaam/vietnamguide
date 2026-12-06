@@ -7,11 +7,11 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1775
+word_count: 1788
 ---
 # Quy Nhon Travel Guide: Quiet Beaches, Ky Co & Transfers
 
-Quy Nhon occupies a sheltered coastal amphitheater in Binh Dinh province, framed by the emerald headlands of Phuong Mai peninsula to the east and the rounded granite hills of the South-Central coast to the west. While Da Nang and Nha Trang transformed rapidly into high-density international resort strips, Quy Nhon preserved the unhurried cadence of a working maritime city of roughly 480,000 residents, where timber fishing smacks anchor along broad municipal beaches and open-air seafood halls outnumber high-rise chain hotels.
+Quy Nhon occupies a sheltered coastal amphitheater in Gia Lai Province (formerly Binh Dinh), framed by the emerald headlands of Phuong Mai peninsula to the east and the rounded granite hills of the South-Central coast to the west. While Da Nang and Nha Trang transformed rapidly into high-density international resort strips, Quy Nhon preserved the unhurried cadence of a working maritime city of roughly 480,000 residents, where timber fishing smacks anchor along broad municipal beaches and open-air seafood halls outnumber high-rise chain hotels.
 
 Beyond its relaxed urban crescent, the surrounding coastline harbors some of Vietnam's most dramatic seaside geography. Windswept cliffside trails at Eo Gio drop sheer into turquoise coves, hidden sandy bays like Ky Co rival offshore island waters in clarity, and solitary brick towers erected by the Champa civilization eight centuries ago command panoramic vistas over rolling agricultural plains.
 
@@ -34,7 +34,7 @@ QUY NHON REGIONAL GEOGRAPHY & PENINSULAR AXIS
 
 ---
 
-## Core Geography & Urban Character of Binh Dinh's Coast
+## Core Geography & Urban Character of Quy Nhon's Coast (Gia Lai, formerly Binh Dinh)
 
 Downtown Quy Nhon curves gracefully along two wide beachfront arteries: **Xuan Dieu Street** in the north, renowned for its open-air seafood restaurants, and **An Duong Vuong Boulevard** in the south, where low-rise garden resorts face a five-kilometer sweep of clean golden sand. 
 
@@ -114,7 +114,7 @@ Visitors have two primary routes to access Ky Co:
 
 ## Millennium Monuments: The Hilltop & Urban Cham Towers
 
-Binh Dinh province served as the political and ceremonial capital of the ancient Kingdom of Champa (known as Vijaya) from the 10th to the 15th centuries. Fourteen surviving brick towers remain scattered across the province, displaying a muscular, monumental architectural style distinct from the more ornate sanctuaries of My Son.
+The Quy Nhon coastal heartland of Gia Lai Province (historic Binh Dinh) served as the political and ceremonial capital of the ancient Kingdom of Champa (known as Vijaya) from the 10th to the 15th centuries. Fourteen surviving brick towers remain scattered across the region, displaying a muscular, monumental architectural style distinct from the more ornate sanctuaries of My Son.
 
 ```
 +---------------------------------------------------------------------------------------+
@@ -247,7 +247,7 @@ Planning travel into Quy Nhon requires understanding regional transport connecti
 
 ### Aviation Gateways and Airport Connections
 
-Located 35 kilometers northwest of Quy Nhon on the flat plains of Phu Cat district, the commercial airport handles domestic jet services arriving daily from Hanoi and Ho Chi Minh City on Vietnam Airlines, Vietjet, and Bamboo Airways.
+Located 35 kilometers northwest of Quy Nhon on the flat plains of Phu Cat district, the commercial airport handles domestic jet services arriving daily from Hanoi and Ho Chi Minh City on Vietnam Airlines, Vietjet Air, and Vietravel Airlines.
 
 The most economical transit link is the **Official Airport Shuttle Bus**, which waits outside the arrivals terminal for all commercial flight arrivals. Tickets cost 50,000 VND ($2.00 USD), purchased directly from the conductor aboard the bus. The shuttle follows Highway 19B and drops passengers off at **01 Nguyen Tat Thanh** in downtown Quy Nhon, from where travelers can walk or take a 25,000 VND taxi to beachfront hotels. Metered taxis and electric Xanh SM vehicles charge between 250,000 and 350,000 VND for direct hotel delivery.
 

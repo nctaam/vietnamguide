@@ -7,11 +7,11 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1511
+word_count: 1523
 ---
 # Best Things to Do in Quy Nhon (2026): Ky Co Beach, Eo Gio Cliffs, Cham Towers & Bai Xep Cove
 
-Tucked into a horseshoe bay of golden sand and granite headlands halfway between Hoi An (`300 km` north) and Nha Trang (`215 km` south), **Quy Nhon (`Quy Nhơn`, Binh Dinh Province)** is Vietnam's most rewarding unspoiled coastal city. While Da Nang and Nha Trang are lined with international tower blocks, Quy Nhon retains an unhurried, fiercely authentic Vietnamese seaside rhythm: a `5-kilometer` crescent boulevard (**`Đường Xuân Diệu`**) with zero beach touts, **11th-to-13th-century Hindu Champa brick temple towers** rising right inside the city and on surrounding hilltops (`for 20,000 VND entry`), dramatic volcanic sea cliffs at **Eo Gio (`Eo Gió`)** and **Ky Co (`Kỳ Co`)**, and sleepy fishing coves like **Bai Xep (`Bãi Xép`)** and **Nhon Ly (`Nhơn Lý`)**.
+Tucked into a horseshoe bay of golden sand and granite headlands halfway between Hoi An (`300 km` north) and Nha Trang (`215 km` south), **Quy Nhon (`Quy Nhơn`, Gia Lai Province, formerly Binh Dinh)** is Vietnam's most rewarding unspoiled coastal city. While Da Nang and Nha Trang are lined with international tower blocks, Quy Nhon retains an unhurried, fiercely authentic Vietnamese seaside rhythm: a `5-kilometer` crescent boulevard (**`Đường Xuân Diệu`**) with zero beach touts, **11th-to-13th-century Hindu Champa brick temple towers** rising right inside the city and on surrounding hilltops (`for 20,000 VND entry`), dramatic volcanic sea cliffs at **Eo Gio (`Eo Gió`)** and **Ky Co (`Kỳ Co`)**, and sleepy fishing coves like **Bai Xep (`Bãi Xép`)** and **Nhon Ly (`Nhơn Lý`)**.
 
 Even better, because 90% of Quy Nhon's visitors are domestic Vietnamese food lovers, beachfront live seafood along **Xuan Dieu Street** and **Jumping Shrimp Pancakes (`Bánh Xèo Tôm Nhảy`)** cost roughly **30% to 45% less** than equivalent meals in Nha Trang or Phu Quoc. Here is the complete 2026 empirical guide to sights, speedboat tariffs, Cham ruins, and dining in Quy Nhon.
 
@@ -40,7 +40,7 @@ Drive `22 kilometers` (`30 minutes` by motorbike or GrabCar) northeast out of do
   - **How to Visit (`Speedboat vs Road`)**: During the calm dry season (**March through August**), book a **Nhon Ly Speedboat Package (`650,000–850,000 VND` / `$26–$34 USD` per person)**, which includes a thrilling `12-minute` boat ride along the sea cliffs to Ky Co pier, Ky Co entrance ticket, `45 minutes` of coral snorkeling at **Hon Seo Islet (`Bãi Dứa / Hòn Sẹo`)**, freshwater showers, and a **7-to-8-dish fresh seafood lunch** back in Nhon Ly village! If visiting between **September and February** (or if you get seasick), drive up the paved mountain road and pay **`170,000 VND` (`120,000 VND` ticket + `50,000 VND` mandatory steep-slope electric buggy)** straight down to the sand.
 
 ### 2. Explore the Ancient Kingdom of Vijaya: `Tháp Bánh Ít` & `Tháp Đôi` Cham Towers
-From the **`11th to 15th centuries` (`1000–1471 AD`)**, Binh Dinh Province was the royal capital of the **Champa Kingdom (Vijaya Era)**, leaving behind eight distinct complexes of red-brick Hindu temples:
+From the **`11th to 15th centuries` (`1000–1471 AD`)**, the Quy Nhon coastal region of Gia Lai Province (historic Binh Dinh) was the royal capital of the **Champa Kingdom (Vijaya Era)**, leaving behind eight distinct complexes of red-brick Hindu temples:
 - **Banh It Towers (`Tháp Bánh Ít` / "Silver Towers", `18 km` north of town, ticket `20,000 VND`)**: Perched atop a `100-meter` green hill overlooking the Kon River delta, four surviving `11th-century` sanctuary towers, led by the `22-meter` main *Kalan* with curved boat-prow roof arches and sandstone Garuda carvings, offer `360-degree` country views and almost zero crowds.
 - **Twin Towers (`Tháp Đôi`, right on `Trần Hưng Đạo Street` in downtown Quy Nhon, ticket `20,000 VND`)**: Two richly carved late-`12th-century` towers (`20m` and `18m` tall) blending classic Champa brickwork with **Angkor-era Khmer stone friezes** of dancing figures, mythical *Makara* sea monsters, and lotus-petal cornices.
 

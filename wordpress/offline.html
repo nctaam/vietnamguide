@@ -9,29 +9,33 @@
     <link rel="icon" href="/wp-content/themes/vietnamguide-premium/assets/images/vg-icon.svg" type="image/svg+xml">
     <style>
         :root {
-            --vg-navy: #0F2537;
-            --vg-navy-dark: #0A1A27;
-            --vg-gold-saffron: #C99446;
-            --vg-forest: #1E6B52;
-            --vg-forest-dark: #144938;
-            --vg-paper-tactile: #FAF8F5;
-            --vg-surface: #FFFFFF;
-            --vg-ink: #1A202C;
-            --vg-muted: #53655F;
-            --vg-border-hairline: #E5DFD6;
-            --vg-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            color-scheme: light;
+            --vg-ink: #101417;
+            --vg-paper: #f7f4ed;
+            --vg-surface: #ffffff;
+            --vg-surface-tint: #f1ece0;
+            --vg-limestone: #e5ded1;
+            --vg-jade: #0e6f5c;
+            --vg-blue: #173b56;
+            --vg-gold: #b98739;
+            --vg-gold-text: #7e5802;
+            --vg-danger: #a43b27;
+            --vg-muted: #555e65;
+            --vg-display: 'Playfair Display', 'Source Serif 4', Georgia, serif;
+            --vg-body: 'Be Vietnam Pro', 'Hanken Grotesk', 'Segoe UI', system-ui, sans-serif;
+            --vg-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            background: var(--vg-paper-tactile);
+            font-family: var(--vg-body);
+            background: var(--vg-paper);
             color: var(--vg-ink);
             line-height: 1.6;
             padding: 0 16px 48px;
             -webkit-font-smoothing: antialiased;
         }
         a:focus-visible, button:focus-visible {
-            outline: 2px solid var(--vg-forest);
+            outline: 2px solid var(--vg-gold);
             outline-offset: 2px;
         }
         .vg-offline-header {
@@ -40,13 +44,15 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            border-bottom: 1px solid var(--vg-border-hairline);
+            gap: 12px;
+            border-bottom: 1px solid var(--vg-limestone);
             padding-bottom: 16px;
         }
         .vg-brand {
+            font-family: var(--vg-display);
             font-size: 22px;
-            font-weight: 800;
-            color: var(--vg-navy);
+            font-weight: 700;
+            color: var(--vg-ink);
             text-decoration: none;
             letter-spacing: -0.02em;
         }
@@ -54,31 +60,33 @@
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            font-size: 12px;
+            font-family: var(--vg-mono);
+            font-size: 11px;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 0.05em;
-            background: rgba(201, 148, 70, 0.15);
-            color: #7A5218;
+            letter-spacing: 0.06em;
+            background: var(--vg-surface-tint);
+            color: var(--vg-gold-text);
             padding: 5px 12px;
-            border-radius: 9999px;
-            border: 1px solid rgba(201, 148, 70, 0.35);
+            border-radius: 4px;
+            border: 1px solid var(--vg-limestone);
         }
         .vg-offline-card {
             max-width: 800px;
             margin: 0 auto 24px;
             background: var(--vg-surface);
-            border: 1px solid var(--vg-border-hairline);
-            border-radius: 14px;
+            border: 1px solid var(--vg-limestone);
+            border-radius: 8px;
             padding: 36px 32px;
-            box-shadow: 0 4px 20px rgba(15, 37, 55, 0.05);
+            box-shadow: 0 4px 20px rgba(16, 20, 23, 0.05);
         }
         h1 {
-            font-size: 28px;
-            font-weight: 800;
-            color: var(--vg-navy);
-            line-height: 1.25;
-            margin-bottom: 12px;
+            font-family: var(--vg-display);
+            font-size: clamp(24px, 4vw, 32px);
+            font-weight: 600;
+            color: var(--vg-ink);
+            line-height: 1.2;
+            margin-bottom: 14px;
             letter-spacing: -0.02em;
         }
         p { margin-bottom: 16px; color: var(--vg-ink); font-size: 16px; line-height: 1.6; }
@@ -94,41 +102,40 @@
             justify-content: center;
             min-height: 44px;
             padding: 12px 22px;
+            font-family: inherit;
             font-size: 14px;
             font-weight: 700;
-            border-radius: 9999px;
+            border-radius: 4px;
             cursor: pointer;
             text-decoration: none;
-            transition: all 180ms cubic-bezier(0.16, 1, 0.3, 1);
+            transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease;
             border: 1px solid transparent;
         }
         .vg-btn--primary {
-            background: var(--vg-navy);
-            color: #FFFFFF;
-            box-shadow: 0 2px 8px rgba(15, 37, 55, 0.15);
+            background: var(--vg-jade);
+            color: var(--vg-surface);
         }
         .vg-btn--primary:hover {
-            background: #193B56;
+            background: var(--vg-blue);
             transform: translateY(-1px);
-            box-shadow: 0 4px 14px rgba(15, 37, 55, 0.22);
         }
         .vg-btn--secondary {
             background: var(--vg-surface);
-            color: var(--vg-navy);
-            border-color: var(--vg-border-hairline);
+            color: var(--vg-ink);
+            border-color: var(--vg-limestone);
         }
         .vg-btn--secondary:hover {
-            border-color: var(--vg-gold-saffron);
-            color: var(--vg-navy);
+            border-color: var(--vg-ink);
             transform: translateY(-1px);
         }
         .vg-section-title {
-            font-size: 19px;
-            font-weight: 700;
-            color: var(--vg-navy);
+            font-family: var(--vg-display);
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--vg-blue);
             margin: 32px 0 16px;
             padding-bottom: 8px;
-            border-bottom: 1px solid var(--vg-border-hairline);
+            border-bottom: 1px solid var(--vg-limestone);
             letter-spacing: -0.01em;
         }
         .vg-cached-grid {
@@ -142,22 +149,29 @@
             align-items: center;
             gap: 12px;
             min-height: 56px;
-            background: var(--vg-paper-tactile);
-            border: 1px solid var(--vg-border-hairline);
-            border-radius: 10px;
+            background: var(--vg-paper);
+            border: 1px solid var(--vg-limestone);
+            border-radius: 6px;
             padding: 12px 16px;
             text-decoration: none;
             color: var(--vg-ink);
-            transition: all 180ms ease;
+            transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
         }
         .vg-cached-item:hover {
-            background: #FFFFFF;
-            border-color: var(--vg-navy);
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(15, 37, 55, 0.06);
+            background: var(--vg-surface);
+            border-color: var(--vg-jade);
+            transform: translateY(-1px);
         }
         .vg-cached-item__icon {
-            font-size: 20px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            border-radius: 4px;
+            background: var(--vg-surface);
+            border: 1px solid var(--vg-limestone);
+            color: var(--vg-jade);
             flex-shrink: 0;
         }
         .vg-cached-item__text {
@@ -167,7 +181,7 @@
         .vg-cached-item__title {
             font-size: 14px;
             font-weight: 700;
-            color: var(--vg-navy);
+            color: var(--vg-blue);
         }
         .vg-cached-item__sub {
             font-size: 12px;
@@ -182,25 +196,26 @@
         .vg-emergency-item {
             display: block;
             text-decoration: none;
-            background: var(--vg-paper-tactile);
-            border: 1px solid var(--vg-border-hairline);
-            border-radius: 10px;
+            background: var(--vg-paper);
+            border: 1px solid var(--vg-limestone);
+            border-radius: 6px;
             padding: 14px 16px;
             color: inherit;
+            transition: background-color 180ms ease, border-color 180ms ease;
         }
         .vg-emergency-item:hover {
-            background: #FFFFFF;
-            border-color: var(--vg-navy);
+            background: var(--vg-surface);
+            border-color: var(--vg-blue);
         }
-        .vg-emergency-item--police { border-left: 4px solid #DC2626; }
-        .vg-emergency-item--medical { border-left: 4px solid #059669; }
-        .vg-emergency-item--tourist { border-left: 4px solid var(--vg-navy); }
+        .vg-emergency-item--police { border-left: 4px solid var(--vg-danger); }
+        .vg-emergency-item--medical { border-left: 4px solid var(--vg-jade); }
+        .vg-emergency-item--tourist { border-left: 4px solid var(--vg-blue); }
         .vg-emergency-item strong {
             display: block;
-            font-size: 19px;
+            font-size: 18px;
             font-family: var(--vg-mono);
             font-variant-numeric: tabular-nums;
-            color: var(--vg-navy);
+            color: var(--vg-ink);
             margin-bottom: 4px;
             letter-spacing: -0.01em;
         }
@@ -215,6 +230,10 @@
             font-size: 13px;
             color: var(--vg-muted);
         }
+        @media (max-width: 600px) {
+            .vg-offline-card { padding: 24px 20px; }
+            .vg-offline-header { flex-wrap: wrap; }
+        }
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after {
                 transition: none !important;
@@ -228,24 +247,25 @@
     <header class="vg-offline-header">
         <a href="/" class="vg-brand">VietnamGuide.net</a>
         <span class="vg-badge-offline">
-            <span aria-hidden="true">&#9888;</span> Offline Travel Mode
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="1" y1="1" x2="23" y2="23"/><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"/><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"/><path d="M10.71 5.05A16 16 0 0 1 22.58 9"/><path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+            Offline Travel Mode
         </span>
     </header>
 
     <main id="main" class="vg-offline-card">
         <h1>You are currently exploring offline</h1>
         <p>
-            No internet connection detected. You may be navigating a remote northern pass in Ha Giang, trekking near the border, or cruising Lan Ha Bay outside cellular coverage.
+            No internet connection detected. You may be riding a northern pass in Ha Giang, trekking near the border, or cruising Lan Ha Bay outside cellular coverage.
         </p>
         <p>
-            Your device has cached your recent itineraries, route guides, arrival checklists, and transit fare tables. Use the shortcuts below to continue navigating without data.
+            Your device has cached key itineraries, route guides, arrival checklists, and transit fare tables. Use the shortcuts below to keep moving without data.
         </p>
 
         <div class="vg-offline-actions">
-            <button type="button" class="vg-btn vg-btn--primary" onclick="window.location.reload()">
+            <button type="button" class="vg-btn vg-btn--primary" data-vg-offline-action="reload">
                 Try Reconnecting
             </button>
-            <button type="button" class="vg-btn vg-btn--secondary" onclick="window.history.back()">
+            <button type="button" class="vg-btn vg-btn--secondary" data-vg-offline-action="back">
                 &larr; Back to Previous Page
             </button>
         </div>
@@ -255,59 +275,75 @@
         </h2>
         <div class="vg-cached-grid">
             <a href="/plan/vietnam-travel-guide/" class="vg-cached-item">
-                <span class="vg-cached-item__icon" aria-hidden="true">&#x1F5FA;&#xFE0F;</span>
+                <span class="vg-cached-item__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+                </span>
                 <span class="vg-cached-item__text">
                     <span class="vg-cached-item__title">Master Travel Guide</span>
                     <span class="vg-cached-item__sub">Core planning overview</span>
                 </span>
             </a>
             <a href="/plan/vietnam-evisa/" class="vg-cached-item">
-                <span class="vg-cached-item__icon" aria-hidden="true">&#x1F6C2;</span>
+                <span class="vg-cached-item__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                </span>
                 <span class="vg-cached-item__text">
                     <span class="vg-cached-item__title">Official E-Visa Guide</span>
-                    <span class="vg-cached-item__sub">42 gates &amp; 45-day exemption rules</span>
+                    <span class="vg-cached-item__sub">83 gates &amp; 45-day exemption rules</span>
                 </span>
             </a>
             <a href="/plan/vietnam-travel-cost/" class="vg-cached-item">
-                <span class="vg-cached-item__icon" aria-hidden="true">&#x1F4B0;</span>
+                <span class="vg-cached-item__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="16" x2="10" y2="16"/><line x1="14" y1="16" x2="16" y2="16"/></svg>
+                </span>
                 <span class="vg-cached-item__text">
                     <span class="vg-cached-item__title">Travel Cost Calculator</span>
                     <span class="vg-cached-item__sub">Daily budget benchmarks</span>
                 </span>
             </a>
             <a href="/plan/best-time-to-visit-vietnam/" class="vg-cached-item">
-                <span class="vg-cached-item__icon" aria-hidden="true">&#x2600;&#xFE0F;</span>
+                <span class="vg-cached-item__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M2 12h2"/><path d="M20 12h2"/></svg>
+                </span>
                 <span class="vg-cached-item__text">
                     <span class="vg-cached-item__title">Season &amp; Weather Matrix</span>
                     <span class="vg-cached-item__sub">Regional climate breakdown</span>
                 </span>
             </a>
             <a href="/plan/vietnam-airport-arrival-checklist/" class="vg-cached-item">
-                <span class="vg-cached-item__icon" aria-hidden="true">&#x2708;&#xFE0F;</span>
+                <span class="vg-cached-item__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+                </span>
                 <span class="vg-cached-item__text">
                     <span class="vg-cached-item__title">Airport Transit &amp; Scams</span>
                     <span class="vg-cached-item__sub">9 gateways (HAN, SGN, DAD, CXR...)</span>
                 </span>
             </a>
             <a href="/plan/vietnam-first-trip-planning-checklist/" class="vg-cached-item">
-                <span class="vg-cached-item__icon" aria-hidden="true">&#x1F392;</span>
+                <span class="vg-cached-item__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                </span>
                 <span class="vg-cached-item__text">
                     <span class="vg-cached-item__title">Packing &amp; Gear Checklist</span>
                     <span class="vg-cached-item__sub">Interactive route packing</span>
                 </span>
             </a>
             <a href="/itineraries/10-days-in-vietnam/" class="vg-cached-item">
-                <span class="vg-cached-item__icon" aria-hidden="true">&#x1F682;</span>
+                <span class="vg-cached-item__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg>
+                </span>
                 <span class="vg-cached-item__text">
                     <span class="vg-cached-item__title">10 Days in Vietnam</span>
                     <span class="vg-cached-item__sub">Classic North-to-South route</span>
                 </span>
             </a>
             <a href="/itineraries/" class="vg-cached-item">
-                <span class="vg-cached-item__icon" aria-hidden="true">&#x1F9ED;</span>
+                <span class="vg-cached-item__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                </span>
                 <span class="vg-cached-item__text">
                     <span class="vg-cached-item__title">All Itineraries Hub</span>
-                    <span class="vg-cached-item__sub">Browse route blueprints</span>
+                    <span class="vg-cached-item__sub">Browse route plans</span>
                 </span>
             </a>
         </div>
@@ -323,6 +359,10 @@
             <a href="tel:115" class="vg-emergency-item vg-emergency-item--medical">
                 <strong>115</strong>
                 <span>Ambulance &amp; Medical Emergency</span>
+            </a>
+            <a href="tel:+84941336677" class="vg-emergency-item vg-emergency-item--tourist">
+                <strong>+84 941 336 677</strong>
+                <span>Hanoi Dept. of Tourism (24/7)</span>
             </a>
             <a href="tel:+842439261565" class="vg-emergency-item vg-emergency-item--tourist">
                 <strong>+84 24 3926 1565</strong>
@@ -359,7 +399,19 @@
     </main>
 
     <footer class="vg-footer-note">
-        VietnamGuide.net &mdash; Verified, ground-truth travel intelligence for Vietnam.
+        VietnamGuide.net &mdash; Independent, field-verified travel guides for Vietnam.
     </footer>
+
+    <script>
+        (function () {
+            document.addEventListener('click', function (e) {
+                var btn = e.target.closest('[data-vg-offline-action]');
+                if (!btn) return;
+                var action = btn.getAttribute('data-vg-offline-action');
+                if (action === 'reload') window.location.reload();
+                if (action === 'back') window.history.back();
+            });
+        })();
+    </script>
 </body>
 </html>

@@ -2,12 +2,12 @@
 title: "Where to Stay in Hai Phong (2026): Hotels & Districts"
 slug: "where-to-stay-in-hai-phong"
 route_path: "destinations/where-to-stay-in-hai-phong"
-description: "French Quarter boutique hotels near the Opera House vs Le Hong Phong business towers 5 km from Cat Bi Airport. 2026 room rates and food tour local tips."
+description: "French Quarter boutique hotels near the Opera House vs Le Hong Phong business towers 5 km from Cat Bi Airport. 2026 room rates and local food tour tips."
 travel_cluster: "ha_long_bay"
-last_verified: "2026-10-24"
+last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1407
+word_count: 1435
 ---
 ## Strategic District Selection in Hai Phong
 
@@ -15,7 +15,7 @@ Hai Phong operates on distinct logistical gears. As Vietnam's northern industria
 
 Travelers arriving via the Ha Noi – Hai Phong Expressway (`QL5B`) cover 120 km in 2 hours with expressway tolls running 135,000–155,000 VND ($5.40–$6.20). Entering central districts requires passing through suburban rings where shipping container freight converges. Arriving by air into Cat Bi International Airport (`HPH`) places visitors 5 km southeast of the center, reachable by metered taxi in 15 minutes for 90,000–120,000 VND ($3.60–$4.80). 
 
-For independent travelers, destination intent governs location choice. Culinary explorers seeking colonial architecture belong in the French Quarter near the Opera House. Corporate visitors focused on industrial parks prefer the modern corridors along Le Hong Phong and Lach Tray. Ferry passengers heading out to Lan Ha Bay require early morning proximity to the transit docks at Ben Binh or Ben Got. 
+For independent travelers, destination intent governs location choice. Culinary explorers seeking colonial architecture belong in the French Quarter near the Opera House. Corporate visitors focused on industrial parks prefer the modern corridors along Le Hong Phong and Lach Tray. Ferry passengers heading out to Lan Ha Bay require early morning proximity to the transit docks at Ben Binh or Dong Bai Ferry Terminal (which replaced the decommissioned Ben Got pier in March 2024).
 
 | Base District | Best For | Typical Rate (USD) | Typical Rate (VND) | Proximity to Transit / Airport |
 | :--- | :--- | :--- | :--- | :--- |
@@ -78,7 +78,7 @@ Consider the trade-offs before committing your full base here. Due to sediment d
 
 ## Zone 4: Ben Binh & Port Transit Gateway to Cat Ba
 
-Travelers utilizing Hai Phong purely as a spring-board for offshore islands cluster near the northern waterfront docks. Historically, Ben Binh pier hosted passenger speedboats departing directly for Cat Ba Town. Today, modern vehicular transit departs from Ben Got ferry terminal on Cat Hai Island, connected by the 5.44 km Dinh Vu – Cat Hai sea bridge.
+Travelers utilizing Hai Phong purely as a spring-board for offshore islands cluster near the northern waterfront docks. Historically, Ben Binh pier hosted passenger speedboats departing directly for Cat Ba Town. Today, modern vehicular transit departs from Dong Bai Ferry Terminal (*Bến phà Đồng Bài*, which permanently replaced Ben Got in March 2024) on Cat Hai Island, connected by the 5.44 km Dinh Vu – Cat Hai sea bridge.
 
 ### Transit Guesthouses & Pier Environs
 
@@ -86,9 +86,9 @@ Modest family guesthouses (*nha nghi*) around Ben Binh and Nguyen Tri Phuong pro
 
 ### Cat Ba Transit Coordination
 
-From central Hai Phong docks, combination bus-and-speedferry tickets to Cat Ba Island cost 140,000–180,000 VND ($5.60–$7.20) per person. Travelers driving private motorbikes can proceed 28 km out along Dinh Vu port highway to Ben Got ferry pier. The public car and passenger ferry operates every 30 minutes, taking 45 minutes to 55 minutes to cross the channel to Ben Cai Vieng for 100,000–120,000 VND ($4.00–$4.80) per motorbike and rider. 
+From central Hai Phong docks, combination bus-and-speedferry tickets to Cat Ba Island cost 140,000–180,000 VND ($5.60–$7.20) per person. Travelers driving private motorbikes can proceed 28 km out along Dinh Vu port highway to Dong Bai Ferry Terminal. The public car and passenger ferry operates every 30 minutes, taking 45 minutes to 55 minutes to cross the channel to Ben Cai Vieng for 100,000–120,000 VND ($4.00–$4.80) per motorbike and rider.
 
-The industrial port rim remains loud. Container trucks rumble day and night along port approach lanes. Keep lodging near Ben Got strictly for transit stopovers before heading out to [Cat Ba Travel Guide](/destinations/cat-ba-travel-guide/) or organizing your offshore island stay via [Where to Stay in Cat Ba](/destinations/where-to-stay-in-cat-ba/).
+The industrial port rim remains loud. Container trucks rumble day and night along port approach lanes. Keep lodging near Ben Binh or the Cat Hai / Dong Bai ferry approach strictly for transit stopovers before heading out to [Cat Ba Travel Guide](/destinations/cat-ba-travel-guide/) or organizing your offshore island stay via [Where to Stay in Cat Ba](/destinations/where-to-stay-in-cat-ba/).
 
 ---
 

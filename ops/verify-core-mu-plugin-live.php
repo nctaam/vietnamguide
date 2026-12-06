@@ -17,7 +17,7 @@ $fail = static function (string $message) use (&$failures): void {
 };
 
 $plugin_path = WPMU_PLUGIN_DIR . '/vietnamguide-core.php';
-$expected_plugin_sha256 = '76313bc2537a25decf743f5db7b2b93be1c1431e546efb96e48e50d99afd20cc';
+$expected_plugin_sha256 = '7686c04e8d421187f575b00523c8ef1e7423dd7951c7982099b87553f927d75a';
 
 if (! is_file($plugin_path)) {
     $fail('Core must-use plugin does not exist at the expected WordPress path.');

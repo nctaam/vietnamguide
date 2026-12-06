@@ -2,16 +2,16 @@
 title: "Mang Den Travel Guide: Pine Plateau at 1,200m (2026)"
 slug: "mang-den-travel-guide"
 route_path: "destinations/mang-den-travel-guide"
-description: "Kon Tum highland plateau guide: Pa Sy waterfall, pine forest trails, Kon Pring village, 16-22 deg C weather, QL24 road access, and 3-day itineraries."
+description: "Quang Ngai (ex-Kon Tum) highland plateau guide: Pa Sy waterfall, pine trails, Kon Pring village, 16-22 deg C weather, QL24 access, and 3-day routes."
 travel_cluster: "central_highlands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 12
-word_count: 2388
+word_count: 2391
 ---
 # Mang Den Travel Guide: Pine Plateau at 1,200m (2026)
 
-Positioned inside Kon Plong district in northeastern Kon Tum province, the mountain plateau of **Mang Den** is one of Vietnam's wildest high-altitude forest reserves. Perched at an elevation of 1,200 meters (1,200 m) above sea level along the Truong Son mountain range, this temperate tableland sits 50 km (70 minutes by road at 45 km/h) northeast of Kon Tum City and 100 km (2.2 hours by shuttle) northeast of Pleiku Airport (PXU).
+Positioned inside Kon Plong district in northeastern Quang Ngai Province (formerly Kon Tum), the mountain plateau of **Mang Den** is one of Vietnam's wildest high-altitude forest reserves. Perched at an elevation of 1,200 meters (1,200 m) above sea level along the Truong Son mountain range, this temperate tableland sits 50 km (70 minutes by road at 45 km/h) northeast of Kon Tum City and 100 km (2.2 hours by shuttle) northeast of Pleiku Airport (PXU).
 
 Unlike urbanized highland cities to the south, Mang Den maintains an 82% forest cover across 148,000 hectares of protected watershed. Sixty-year-old three-needle pine stands (*Pinus kesiya*) line National Highway QL24, giving way to primary subtropical cloud forest, 45 meters granite waterfalls, 14°C cold-water sturgeon raceways, and stilt-house villages inhabited by the indigenous Mo Nam (a branch of the Xo Dang) ethnic group.
 

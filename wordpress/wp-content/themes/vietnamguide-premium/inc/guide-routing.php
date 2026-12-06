@@ -1098,7 +1098,7 @@ function vg_render_newsletter_subscription_form(string $source_path = 'newslette
     ?>
     <section class="vg-conversion-desk vg-newsletter-desk" aria-label="VietnamGuide Field Notes Subscription">
         <div class="vg-conversion-desk__inner">
-            <span class="vg-conversion-desk__kicker">QUARTERLY DISPATCH // ZERO SPONSORED PLACEMENTS</span>
+            <span class="vg-conversion-desk__kicker">QUARTERLY DISPATCH · ZERO SPONSORED PLACEMENTS</span>
             <h3 class="vg-conversion-desk__title">Subscribe to VietnamGuide Field Notes</h3>
             <p class="vg-conversion-desk__lede">Receive verified updates when Vietnam e-visa checkpoints change, Reunification Express rail timetables shift, or seasonal typhoon warnings affect central and northern transit corridors.</p>
 
@@ -1154,7 +1154,7 @@ function vg_render_contact_dispatch_form(): string
     ?>
     <section class="vg-conversion-desk vg-contact-desk" aria-label="Editorial Desk and Route Correction Form">
         <div class="vg-conversion-desk__inner">
-            <span class="vg-conversion-desk__kicker">EDITORIAL DESK // FIELD CORRECTIONS &amp; INQUIRIES</span>
+            <span class="vg-conversion-desk__kicker">EDITORIAL DESK · FIELD CORRECTIONS &amp; INQUIRIES</span>
             <h3 class="vg-conversion-desk__title">Send a Field Update or Editorial Inquiry</h3>
             <p class="vg-conversion-desk__lede">Report an updated station fare, border checkpoint change, or factual correction directly to our research desk. Every verified submission is logged against the route registry.</p>
 

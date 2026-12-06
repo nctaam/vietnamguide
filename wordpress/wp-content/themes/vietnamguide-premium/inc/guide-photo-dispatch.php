@@ -36,7 +36,7 @@ function vg_get_visual_dispatches_data(): array
                 'elevation' => '142m ASL',
                 'time_of_day' => '05:48 ICT',
             ],
-            'field_notes' => 'Day-trip Route 1/2 entry costs 310,000 VND (250,000 VND bay fee + 60,000 VND port fee); overnight cruises include 550,000–750,000 VND permits. Adjacent Cát Bà Island connects via the Đồng Bài – Cái Viềng ferry (12,000 VND foot passenger) and Cát Bà National Park (80,000 VND entry).',
+            'field_notes' => 'Day-trip Route 1/2 entry costs 310,000 VND (250,000 VND bay fee + 60,000 VND port fee); overnight cruises include 550,000–750,000 VND permits. Adjacent Cát Bà Island connects via the Đồng Bài – Cái Viềng ferry (12,000 VND foot passenger) and Cát Bà National Park (120,000 VND central route; 160,000 VND full-park route).',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/ha-long-bay-travel-guide/',
@@ -46,7 +46,7 @@ function vg_get_visual_dispatches_data(): array
             'id' => 'hoi-an-dusk',
             'title' => 'Nocturnal Currents on the Hoài River',
             'location' => 'Old Quarter Waterfront, Hội An',
-            'province' => 'Quảng Nam',
+            'province' => 'Đà Nẵng (formerly Quảng Nam)',
             'coordinates' => '15°52\'N 108°19\'E',
             'lead' => 'Silk lanterns illuminate timber shophouses preserved since the 16th-century international trading port era.',
             'base_image_slug' => 'home-editorial',
@@ -62,7 +62,7 @@ function vg_get_visual_dispatches_data(): array
                 'elevation' => '4m ASL',
                 'time_of_day' => '19:15 ICT',
             ],
-            'field_notes' => 'Old Town heritage tickets cost 120,000 VND (5 sight coupons) and Hoài River wooden sampans charge 150,000–200,000 VND per 20-minute loop. Nearby Mỹ Sơn UNESCO Sanctuary costs 150,000 VND (including electric buggy), and Cù Lao Chàm Biosphere Reserve costs 70,000 VND + 100,000 VND marine fee.',
+            'field_notes' => 'Old Town heritage tickets cost 120,000 VND (5 sight coupons) and Hoài River wooden sampans charge 150,000–200,000 VND per 20-minute loop. Nearby Mỹ Sơn UNESCO Sanctuary costs 150,000 VND (including electric buggy), and Cù Lao Chàm Biosphere Reserve costs 70,000 VND sightseeing entry + 20,000–30,000 VND eco fee (90,000–100,000 VND total).',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/best-things-to-do-in-hoi-an/',
@@ -88,7 +88,7 @@ function vg_get_visual_dispatches_data(): array
                 'elevation' => '1,480m ASL',
                 'time_of_day' => '06:30 ICT',
             ],
-            'field_notes' => 'Sun World Fansipan Legend cable car costs 850,000 VND round-trip (950,000 VND Saturdays/holidays) plus 150,000 VND Mường Hoa monorail and 150,000–170,000 VND peak funicular. Cát Cát Village entry is 150,000 VND and Tả Van – Lao Chải valley tickets cost 75,000 VND.',
+            'field_notes' => 'Sun World Fansipan Legend cable car costs 850,000 VND adult round-trip flat daily (550,000 VND child 1.0–1.4m) plus 200,000 VND round-trip Mường Hoa funicular and 170,000 VND upward / 150,000 VND downward peak funicular. Cát Cát Village entry is 150,000 VND and Tả Van – Lao Chải valley tickets cost 75,000 VND.',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/sapa-travel-guide/',
@@ -114,7 +114,7 @@ function vg_get_visual_dispatches_data(): array
                 'elevation' => '145m ASL',
                 'time_of_day' => '09:26 ICT',
             ],
-            'field_notes' => 'Climbing the 486 stone steps to Hang Múa Lying Dragon ridge (100,000 VND entry) before 08:30 avoids midday tour coaches. Official Tràng An sampan boat tickets cost 250,000–300,000 VND per adult, and Tam Cốc combined sightseeing plus boat tickets cost 250,000 VND.',
+            'field_notes' => 'Climbing the 486 stone steps to Hang Múa Lying Dragon ridge (150,000 VND entry, revised 2026) before 08:30 avoids midday tour coaches. Official Tràng An sampan boat tickets cost 300,000 VND per adult (effective Jan 1, 2026), and Tam Cốc tickets cost 250,000 VND standard (sightseeing + boat) or 350,000 VND with electric buggy shuttle.',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/ninh-binh-travel-guide/',
@@ -140,7 +140,7 @@ function vg_get_visual_dispatches_data(): array
                 'elevation' => '1,500m ASL',
                 'time_of_day' => '07:10 ICT',
             ],
-            'field_notes' => 'At 1,500m elevation, night temperatures drop to 14°C–16°C. Datanla Waterfall costs 50,000 VND entry (250,000 VND round-trip New Alpine Coaster), Langbiang Mountain costs 50,000 VND + 120,000 VND Jeep to Radar Peak, and northern Măng Đen Pa Sỹ Waterfall costs 20,000 VND.',
+            'field_notes' => 'At 1,500m elevation, night temperatures drop to 14°C–16°C. Datanla Waterfall costs 80,000 VND adult entry (50,000 VND child; 250,000 VND round-trip New Alpine Coaster Line 3), Langbiang Mountain costs 50,000 VND + 120,000 VND Jeep to Radar Peak, and northern Măng Đen Pa Sỹ Waterfall costs 20,000 VND.',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/da-lat-travel-guide/',
@@ -176,14 +176,14 @@ function vg_get_visual_dispatches_data(): array
             'id' => 'phong-nha-caves',
             'title' => 'Subterranean Portals of the Son River',
             'location' => 'Phong Nha-Kẻ Bàng Karst Basin',
-            'province' => 'Quảng Bình',
+            'province' => 'Quảng Trị (formerly Quảng Bình)',
             'coordinates' => '17°35\'N 106°17\'E',
             'lead' => 'Emerald waters of the Son River flow directly into Paleozoic limestone cave mouths carved over 400 million years.',
             'base_image_slug' => 'phong-nha-son-river-hero',
             'image_fallback' => 'assets/images/phong-nha-son-river-hero.jpg',
             'wikimedia_commons_url' => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/phong-nha-son-river.jpg',
             'aspect_ratio' => '16/9',
-            'alt_text' => 'Boats on the emerald Son River framed by limestone karst mountains in Phong Nha, Quang Binh, Vietnam',
+            'alt_text' => 'Boats on the emerald Son River framed by limestone karst mountains in Phong Nha, Quang Tri (formerly Quang Binh), Vietnam',
             'exif' => [
                 'focal_length' => '28mm',
                 'aperture' => 'f/8.0',
@@ -192,7 +192,7 @@ function vg_get_visual_dispatches_data(): array
                 'elevation' => '25m ASL',
                 'time_of_day' => '08:15 ICT',
             ],
-            'field_notes' => 'Phong Nha Cave entrance tickets cost 150,000 VND per adult plus 550,000–700,000 VND per round-trip dragon boat shared across up to 12 passengers. Paradise Cave admission is 270,000 VND per adult, and Dark Cave zip-line/kayak/mud-bath packages cost 450,000 VND.',
+            'field_notes' => 'Phong Nha Cave entrance tickets cost 150,000 VND per adult plus 700,000 VND per round-trip dragon boat shared across up to 12 passengers (revised Oct 1, 2025). Paradise Cave admission is 270,000 VND per adult, and Dark Cave zip-line/kayak/mud-bath packages cost 450,000 VND.',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/phong-nha-travel-guide/',
@@ -202,7 +202,7 @@ function vg_get_visual_dispatches_data(): array
             'id' => 'cao-bang-frontier',
             'title' => 'Emerald Gorge Below Mã Pí Lèng',
             'location' => 'Tu Sản Canyon & Nho Quế River',
-            'province' => 'Hà Giang & Cao Bằng',
+            'province' => 'Tuyên Quang (formerly Hà Giang) & Cao Bằng',
             'coordinates' => '23°14\'N 105°25\'E',
             'lead' => 'Vertical limestone walls rise 700 to 800 meters above the jade Nho Quế River channel along the northern frontier.',
             'base_image_slug' => 'cao-bang-tu-san-canyon-hero',
@@ -228,7 +228,7 @@ function vg_get_visual_dispatches_data(): array
             'id' => 'phu-quoc-archipelago',
             'title' => 'Crescent Bays of the Southern Gulf',
             'location' => 'Bãi Khem & South-Central Coast',
-            'province' => 'Kiên Giang & Khánh Hòa',
+            'province' => 'An Giang (formerly Kiên Giang) & Khánh Hòa',
             'coordinates' => '10°02\'N 104°01\'E',
             'lead' => 'Sheltered white-sand arcs and granite headlands face calm turquoise waters during the dry coastal window.',
             'base_image_slug' => 'phu-quoc-kem-beach-hero',
@@ -244,7 +244,7 @@ function vg_get_visual_dispatches_data(): array
                 'elevation' => '120m ASL',
                 'time_of_day' => '10:20 ICT',
             ],
-            'field_notes' => 'Rạch Giá – Phú Quốc high-speed ferries cost 315,000–340,000 VND and the 7.9km Hòn Thơm sea cable car costs 650,000–700,000 VND. Along the South-Central coast, Nha Trang Po Nagar Cham Towers cost 30,000 VND, Quy Nhơn Eo Gió costs 25,000 VND, and Kỳ Co Beach costs 100,000 VND.',
+            'field_notes' => 'Rạch Giá – Phú Quốc high-speed ferries cost 315,000–340,000 VND and the 7.9km Hòn Thơm sea cable car costs 850,000 VND adult round-trip (includes Aquatopia Water Park). Along the South-Central coast, Nha Trang Po Nagar Cham Towers cost 30,000 VND, Quy Nhơn Eo Gió costs 25,000 VND, and Kỳ Co Beach costs 100,000 VND.',
             'photographer' => 'Tuoi Tre (tuoitre.vn)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/phu-quoc-travel-guide/',
@@ -280,7 +280,7 @@ function vg_get_visual_dispatches_data(): array
             'id' => 'hue-imperial-citadel',
             'title' => 'Meridian Gate of the Nguyễn Dynasty',
             'location' => 'Imperial Citadel & Perfume River',
-            'province' => 'Thừa Thiên Huế',
+            'province' => 'Huế City',
             'coordinates' => '16°28\'N 107°34\'E',
             'lead' => 'Five-phoenix watchtowers crown the stone ramparts of Ngọ Môn Gate inside the 1804 UNESCO Imperial Enclosure.',
             'base_image_slug' => 'hue-imperial-citadel-hero',
@@ -296,7 +296,7 @@ function vg_get_visual_dispatches_data(): array
                 'elevation' => '8m ASL',
                 'time_of_day' => '08:30 ICT',
             ],
-            'field_notes' => 'Hue Monuments Conservation Centre tickets cost 200,000 VND for the Imperial City and 150,000 VND per Royal Tomb (Minh Mạng, Tự Đức, Khải Định), or 420,000 VND for the 2-day 3-site combo pass. Scenic Heritage Trains HĐ1/HĐ2 link Huế to Đà Nẵng over Hải Vân Pass for 180,000–231,000 VND.',
+            'field_notes' => 'Hue Monuments Conservation Centre tickets cost 200,000 VND for the Imperial City and 150,000 VND per Royal Tomb (Minh Mạng, Tự Đức, Khải Định), or 420,000 VND for the 2-day 3-site combo pass. Scenic Heritage Trains HĐ1/HĐ2 link Huế to Đà Nẵng over Hải Vân Pass for 207,000–234,000 VND standard seat (395,000–407,000 VND VIP).',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/hue-imperial-city-guide/',
@@ -322,7 +322,7 @@ function vg_get_visual_dispatches_data(): array
                 'elevation' => '9m ASL',
                 'time_of_day' => '09:05 ICT',
             ],
-            'field_notes' => 'HCMC Metro Line 1 connects Bến Thành Market to Suối Tiên for 6,000–20,000 VND per single ride. Domestic flights at Tan Son Nhat (SGN) operate across Terminal T3 and Terminal T1, and District 1 civic monuments (War Remnants Museum, Independence Palace) charge 40,000–65,000 VND.',
+            'field_notes' => 'HCMC Metro Line 1 connects Bến Thành Market to Suối Tiên for 6,000–20,000 VND per single ride. Domestic flights at Tan Son Nhat (SGN) operate across Terminal T3 (Vietnam Airlines Group, Vietravel Airlines, Sun PhuQuoc Airways) and Terminal T1 (Vietjet Air); civic monuments charge 60,000 VND (War Remnants Museum, effective Oct 1, 2026) and 40,000–80,000 VND (Independence Palace; 80,000 VND includes Exhibit Building).',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/ho-chi-minh-city-travel-guide/',
@@ -394,7 +394,7 @@ function vg_render_photo_dispatch(array $atts): string
 
     ob_start();
     ?>
-    <section class="vg-photo-dispatch vg-photo-dispatch--<?php echo esc_attr($atts['layout']); ?>" data-vg-photo-dispatch-suite aria-label="Visual Dispatches and Optical Telemetry">
+    <section class="vg-photo-dispatch vg-photo-dispatch--<?php echo esc_attr($atts['layout']); ?>" data-vg-photo-dispatch-suite aria-label="Regional Field Photography">
         <div id="vg-dispatch-aria-status" class="screen-reader-text" role="status" aria-live="polite"></div>
         <!-- Visual Dispatch Switcher Tabs -->
         <div class="vg-dispatch-pill-selector" role="tablist" aria-label="<?php echo esc_attr('Visual dispatch locations'); ?>">
@@ -479,8 +479,8 @@ function vg_render_photo_dispatch(array $atts): string
 
                         <details class="vg-dispatch-telemetry-toggle">
                             <summary class="vg-dispatch-telemetry-summary">
-                                <span class="vg-telemetry-toggle-icon" aria-hidden="true">§</span>
-                                <span><?php echo esc_html__('Technical Optical Telemetry (EXIF & Altitude)', 'vietnamguide-premium'); ?></span>
+                                <span class="vg-telemetry-toggle-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></span>
+                                <span><?php echo esc_html__('Camera & Elevation Details (EXIF)', 'vietnamguide-premium'); ?></span>
                                 <span class="vg-telemetry-toggle-hint" aria-hidden="true">&dtrif;</span>
                             </summary>
                             <div class="vg-dispatch-exif-grid">
@@ -536,27 +536,27 @@ function vg_render_photo_dispatch(array $atts): string
                         <tbody>
                             <tr>
                                 <th scope="row">Mỹ Sơn UNESCO Sanctuary &amp; Cù Lao Chàm Biosphere</th>
-                                <td>Quảng Nam (Hội An Hub)</td>
-                                <td>150,000 VND (Mỹ Sơn) / 170,000 VND (Cù Lao Chàm)</td>
-                                <td>Mỹ Sơn ticket includes electric buggy shuttle and Cham dance performance; Cù Lao Chàm combines 70,000 VND island entry + 100,000 VND marine fee (20-min Cửa Đại speedboat 400,000–650,000 VND round-trip).</td>
+                                <td>Đà Nẵng (Hội An Hub, formerly Quảng Nam)</td>
+                                <td>150,000 VND (Mỹ Sơn) / 90,000–100,000 VND (Cù Lao Chàm)</td>
+                                <td>Mỹ Sơn ticket includes electric buggy shuttle and Cham dance performance; Cù Lao Chàm combines 70,000 VND island sightseeing fee + 20,000–30,000 VND eco conservation fee (20-min Cửa Đại speedboat 400,000–650,000 VND round-trip).</td>
                             </tr>
                             <tr>
                                 <th scope="row">Cát Bà National Park &amp; Đồng Bài – Cái Viềng Ferry</th>
                                 <td>Hải Phòng (Lan Hạ Bay)</td>
-                                <td>80,000 VND (Park) / 12,000 VND (Ferry)</td>
-                                <td>80,000 VND adult park ticket covers Ngự Lâm Peak trail and Trung Trang Cave (160,000 VND Việt Hải trek); Đồng Bài – Cái Viềng public ferry is 12,000 VND walk-on (45,000 VND motorbike), or Sun World Phù Long cable car 50,000–100,000 VND.</td>
+                                <td>120,000–160,000 VND (Park) / 12,000 VND (Ferry)</td>
+                                <td>120,000 VND central park route covers Kim Giao Forest, Ngự Lâm Peak trail, and Trung Trang Cave (160,000 VND full-park pass incl. Việt Hải trek; 80,000 VND side trails/children); Đồng Bài – Cái Viềng public ferry is 12,000 VND walk-on (45,000 VND motorbike), or Sun World Cát Hải – Phù Long cable car 70,000 VND one-way (140,000 VND round-trip).</td>
                             </tr>
                             <tr>
                                 <th scope="row">Po Nagar Cham Towers, Kỳ Co Beach &amp; Eo Gió</th>
-                                <td>Khánh Hòa &amp; Bình Định</td>
+                                <td>Khánh Hòa &amp; Gia Lai (formerly Bình Định)</td>
                                 <td>30,000 VND (Po Nagar) / 25,000–140,000 VND (Quy Nhơn)</td>
                                 <td>Nha Trang Po Nagar Cham Towers and Hòn Chồng each cost 30,000 VND; Quy Nhơn Eo Gió cliff walk costs 25,000 VND, Tháp Đôi costs 20,000 VND, and Kỳ Co Beach costs 100,000 VND + 40,000 VND headland shuttle.</td>
                             </tr>
                             <tr>
                                 <th scope="row">Măng Đen Pa Sỹ Waterfall &amp; Đà Lạt Highland Sites</th>
-                                <td>Kon Tum &amp; Lâm Đồng</td>
-                                <td>20,000 VND (Pa Sỹ) / 50,000–250,000 VND (Đà Lạt)</td>
-                                <td>Pa Sỹ Waterfall Eco-Park (1,200m ASL Kon Plông plateau, 100 km from Pleiku Airport PXU via QL24) costs 20,000 VND; Đà Lạt Datanla Waterfall costs 50,000 VND entry (250,000 VND New Alpine Coaster) and Langbiang costs 50,000 VND + 120,000 VND Jeep.</td>
+                                <td>Quảng Ngãi (formerly Kon Tum) &amp; Lâm Đồng</td>
+                                <td>20,000 VND (Pa Sỹ) / 80,000–250,000 VND (Đà Lạt)</td>
+                                <td>Pa Sỹ Waterfall Eco-Park (1,200m ASL Kon Plông plateau, 100 km from Pleiku Airport PXU via QL24) costs 20,000 VND; Đà Lạt Datanla Waterfall costs 80,000 VND adult entry (50,000 VND child; 250,000 VND New Alpine Coaster Line 3) and Langbiang costs 50,000 VND + 120,000 VND Jeep.</td>
                             </tr>
                         </tbody>
                     </table>

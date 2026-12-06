@@ -7,7 +7,7 @@
 var rootEl = document.getElementById('vg-cost-calculator');
         if (!rootEl) return;
         var tkCfg = (window.VGToolkit ? window.VGToolkit.parseConfig(rootEl) : {});
-        var FX = (window.VGToolkit && window.VGToolkit.FX) || { USD_TO_VND: 25500, USD_TO_EUR: 0.92, USD_TO_GBP: 0.78, USD_TO_AUD: 1.52 };
+        var FX = (window.VGToolkit && window.VGToolkit.FX) || { USD_TO_VND: 26000, USD_TO_EUR: 0.92, USD_TO_GBP: 0.77, USD_TO_AUD: 1.53 };
         var USD_TO_VND = FX.USD_TO_VND;
         var USD_TO_EUR = FX.USD_TO_EUR;
         var USD_TO_GBP = FX.USD_TO_GBP;
@@ -71,7 +71,7 @@ var rootEl = document.getElementById('vg-cost-calculator');
                 guideUrl: (tkCfg.northeast || '/itineraries/northeast-vietnam-itinerary/'),
                 items: [
                     { name: 'Limousine Vans (Hanoi - Ninh Binh - Bay)', usd: 38 },
-                    { name: 'Trang An Boat & Hang Mua Passes', usd: 15 },
+                    { name: 'Trang An Boat & Hang Mua Passes', usd: 18 },
                     { name: 'Ninh Binh Karst Eco-Bungalow (1 night)', usd: 35 },
                     { name: 'Overnight Cruise in Ha Long / Lan Ha (2D1N)', usd: 165 }
                 ]

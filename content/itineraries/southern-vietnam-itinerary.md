@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1711
+word_count: 1710
 ---
 # Southern Vietnam Itinerary (2026): 5 to 7-Day Route Guide
 
@@ -83,7 +83,7 @@ Travelers extending or customizing the southern loop overland across the Mekong 
 | **Can Tho → Chau Doc (An Giang)** | `115 km` via QL91 highway | `3 hours` | `180,000–250,000 VND` (`$7.20–$10.00 USD`) | FUTA sleeper or shared minivan; Tra Su Forest excursion `200,000 VND` (`22 km`, `35 mins`) |
 | **Chau Doc → Ha Tien Pier** | `95 km` along N1 border road | `2.25–2.5 hours` | `170,000–230,000 VND` (`$6.80–$9.20 USD`) | Ha Tien Express minibus; connects directly to morning and midday island catamarans |
 | **Ha Tien / Rach Gia → Phu Quoc** | `45 km` (`Ha Tien`) / `120 km` (`Rach Gia`) | `1.25–1.5 hours` / `2.5 hours` | `230,000–340,000 VND` (`$9.20–$13.60 USD`) | Superdong & Phu Quoc Express high-speed ferries into Bai Vong Port (`15 km` from Duong Dong) |
-| **Can Tho / Soc Trang → Con Dao** | `90 km` sea route from Tran De | `1.75–2.5 hours` | `310,000–390,000 VND` (`$12.40–$15.60 USD`) | Bus Can Tho to Tran De (`65 km`, `1.5 hours`, `120,000 VND`) + catamaran to Ben Dam Port |
+| **Can Tho / Soc Trang → Con Dao** | `90 km` sea route from Tran De | `1.75–2.5 hours` | `310,000–450,000 VND` (`$11.90–$17.30 USD`) | Bus Can Tho to Tran De (`65 km`, `1.5 hours`, `120,000 VND`) + Superdong (`310k–363k`) or Phu Quoc Express (`390k` Mon–Thu / `450k` Fri–Sun; VIP `590k`) catamaran to Ben Dam Port |
 | **HCMC → Mui Ne (Coastal Add-On)** | `185 km` via CT01 Phan Thiet | `2.5–3 hours` | `180,000–260,000 VND` (`$7.20–$10.40 USD`) | Hanh Cafe or Kumho Samco limousine via Dau Giay – Phan Thiet Expressway |
 
 ---
@@ -103,7 +103,7 @@ Touch down at Tan Son Nhat International Airport (SGN). Clear customs, withdraw 
 
 Dedicate your second day to modern history and Vietnam’s largest Chinatown:
 
-- **07:30 – The Historic Ben Duoc Tunnels**: Avoid commercial tour bus crowds by booking a private vehicle or specialized small-group tour to **Ben Duoc Tunnels** in Cu Chi district (70 km northwest, 125,000 VND entrance). Unlike the widened, crowded Ben Dinh site, Ben Duoc preserves authentic multi-tier tunnel networks where National Liberation Front soldiers lived and operated underground during the American War. Crawl through claustrophobic original subterranean passages, inspect camouflaged trapdoors, and taste boiled tapioca dipped in salted peanut sugar.
+- **07:30 – The Historic Ben Duoc Tunnels**: Avoid commercial tour bus crowds by booking a private vehicle or specialized small-group tour to **Ben Duoc Tunnels** in Cu Chi district (70 km northwest, 135,000 VND foreign admission). Unlike the widened, crowded Ben Dinh site, Ben Duoc preserves authentic multi-tier tunnel networks where National Liberation Front soldiers lived and operated underground during the American War. Crawl through claustrophobic original subterranean passages, inspect camouflaged trapdoors, and taste boiled tapioca dipped in salted peanut sugar.
 - **13:00 – Return to Saigon & Southern Pancake Lunch**: Head to Banh Xeo 46A on Dinh Cong Trang Street for crispy golden *banh xeo* stuffed with prawns, pork slices, and bean sprouts, wrapped in fresh mustard leaves and herbs (80,000–120,000 VND).
 - **14:30 – War Remnants Museum**: Tour this sobering institution on Vo Van Tan Street (60,000 VND entrance). The graphic photojournalism galleries, especially the "Requiem" collection commemorating war photographers killed in action, provide essential context on modern Vietnam’s post-war resilience.
 - **16:30 – Cholon (Chinatown) Heritage**: Take a 15-minute Grab car to District 5. Visit the 1760 **Ba Thien Hau Pagoda**, dedicated to Mazu, goddess of the sea. Admire the porcelain roof figurines and aromatic giant incense coils suspended overhead (free entry). Walk through the wholesale corridors of Binh Tay Market.
@@ -152,7 +152,7 @@ Extend your southern journey by adding three nights of marine tranquility on Vie
 
 ### Day 7: Hon Thom Cable Car, Pepper Farms, and Departure
 
-- **09:00 – Hon Thom Over-Sea Cable Car**: Ride the world’s longest three-wire sea cable car (7,899 meters) from Sunset Town to Hon Thom Nature Park (650,000–700,000 VND). Gliding 160 meters above the sea, the 15-minute journey provides jaw-dropping aerial views of fishing fleets and coral reefs.
+- **09:00 – Hon Thom Over-Sea Cable Car**: Ride the world’s longest three-wire sea cable car (7,899 meters) from Sunset Town to Hon Thom Nature Park (850,000 VND). Gliding 160 meters above the sea, the 15-minute journey provides jaw-dropping aerial views of fishing fleets and coral reefs.
 - **13:00 – Traditional Artisanal Visits**: Stop by a traditional fish sauce barrel house (*nha thung*) to learn how anchovies and sea salt are fermented in giant wooden vats for 12 months to create Vietnam's finest 40-degree fish sauce. Visit an organic black pepper plantation in Khu Tuong to sample sun-dried black and white peppercorns.
 - **16:00 – Airport Transfer & Departure**: Transfer 15 minutes to Phu Quoc Airport (PQC) for your international departure or connecting flight.
 

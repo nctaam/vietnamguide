@@ -79,7 +79,7 @@ Drive 6 to 8 kilometers south of central Da Lat via the newly widened four-lane 
 Lakeside pine resorts (including Terracotta Hotel & Resort Dalat, Cereja Hotel & Resort, Dalat Edensee Lake Resort, Sam Tuyen Lam Resort, and Binh An Village Resort) price rooms and forest chalets between 1,500,000 and 4,800,000 VND ($60 to $192 USD) per night. Early risers paddle stand-up paddleboards (SUP) across the morning mist between 06:00 and 08:00 (250,000 to 350,000 VND / $10 to $14 USD).
 
 Two major southern sights sit along the approach road:
-1. **Truc Lam Zen Monastery:** Free entry (0 VND) above the lake, linked to Robin Hill by a scenic pine-canopy cable car (100,000 VND / $4 USD return; 80,000 VND one way).
+1. **Truc Lam Zen Monastery:** Free entry (0 VND) above the lake, linked to Robin Hill by a scenic pine-canopy cable car (150,000 VND / $5.75 USD round-trip; 120,000 VND one-way).
 2. **Datanla New Alpine Coaster:** A 2,400-meter forest toboggan track winding through the waterfalls mid-way down Prenn Pass (250,000 VND / $10 USD return coaster ticket).
 
 Wait times for GrabCars at Tuyen Lam Lake average 5 to 10 minutes during daytime hours. A metered four-seat taxi into Da Lat Night Market costs 110,000 to 150,000 VND ($4.40 to $6 USD) each way, and most four-star lakeside properties also operate free scheduled shuttle buses to Hoa Binh Square twice daily.

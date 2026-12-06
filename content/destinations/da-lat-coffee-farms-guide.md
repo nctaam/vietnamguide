@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
-word_count: 3084
+word_count: 3089
 ---
 # Da Lat Coffee Farms: Arabica Tour & Cupping Guide (2026)
 
@@ -115,7 +115,7 @@ Son also tends high-altitude plots of **Panamanian Geisha** and **Yellow Bourbon
 ### Practical Logistics for Ta Nung Pass:
 - **Location and Route:** Provincial Road DT725, Ta Nung Commune, 18 km southwest of Da Lat Market (30 minutes to 35 minutes by motorbike or private car via Hoang Van Thu Street and Cam Ly Pass).
 - **Tasting and Workshop Tariffs:** Guided 2-hour (120-minute) orchard walks followed by a 4-cup comparative cupping flight (Washed, Red Honey, Natural, and 96-hour Anaerobic Pacamara) cost 250,000 VND ($10.00 USD) to 450,000 VND ($18.00 USD) per participant. Whole-bean 200g retail pouches of Pacamara or Geisha sell for 220,000 VND ($8.80 USD) to 480,000 VND ($19.20 USD).
-- **Corridor Combination:** Pair a 08:30 morning session at Son Pacamara with a 12 km drive further down DT725 (20 minutes) to inspect Elephant Waterfall (*Thác Voi*, entrance 30,000 VND / $1.20 USD) and Linh An Pagoda's 71-meter Guanyin statue before returning 30 km (50 minutes) to Da Lat by 14:30.
+- **Corridor Combination:** Pair a 08:30 morning session at Son Pacamara with a 12 km drive further down DT725 (20 minutes) to view Elephant Waterfall (*Thác Voi*, lower gorge closed; free 0 VND cliffside overlook from Linh An Pagoda) and Linh An Pagoda's 71-meter Guanyin statue before returning 30 km (50 minutes) to Da Lat by 14:30.
 
 ---
 

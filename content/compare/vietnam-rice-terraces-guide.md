@@ -7,13 +7,13 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1576
+word_count: 1585
 ---
 # Vietnam Rice Terraces Guide (2026): Sapa vs Mu Cang Chai vs Hoang Su Phi vs Pu Luong
 
 Carved across 45-degree mountain slopes by H'Mong, Red Dao, La Chi, and White Thai farming communities over three centuries, the stepped rice terraces of northern Vietnam are living hydraulic engineering systems rather than year-round static monuments. Every year, thousands of international travelers book a trip to Sapa or Mu Cang Chai in November, January, or March expecting neon-green or golden-amber hillsides, only to find dry brown stubble or cold winter fog. Because elevations above `800 meters` permit **only one rice crop per year**, and because harvest dates shift by up to three weeks across different valleys, picking the right terrace destination requires matching your exact travel dates to each mountain range's agricultural calendar.
 
-This 2026 comparative guide evaluates Vietnam's **four premier rice terrace regions** (**Mu Cang Chai** (Yen Bai), **Hoang Su Phi** (Western Ha Giang), **Sapa & Y Ty** (Lao Cai), and **Pu Luong Nature Reserve** (Thanh Hoa)) by harvest timing, highway travel time from Hanoi, crowd density, trekking difficulty, and photography angles.
+This 2026 comparative guide evaluates Vietnam's **four premier rice terrace regions** (**Mu Cang Chai** (Lao Cai, formerly Yen Bai), **Hoang Su Phi** (Tuyen Quang, formerly Western Ha Giang), **Sapa & Y Ty** (Lao Cai), and **Pu Luong Nature Reserve** (Thanh Hoa)) by harvest timing, highway travel time from Hanoi, crowd density, trekking difficulty, and photography angles.
 
 ```
 NORTHERN VIETNAM RICE TERRACE ELEVATION & CROP-CYCLE SPECTRUM
@@ -22,7 +22,7 @@ NORTHERN VIETNAM RICE TERRACE ELEVATION & CROP-CYCLE SPECTRUM
     1 Crop/Year -> Ripens EARLIEST: Golden Harvest Aug 25 - Sept 25
     Pros: Fastest highway access, luxury lodges | Cons: Heavy town urbanization
 
-[2. MU CANG CHAI (Yen Bai: 1,000m-1,500m | 6.5-7h via QL32 & Khau Pha Pass)]
+[2. MU CANG CHAI (Lao Cai / ex-Yen Bai: 1,000m-1,500m | 6.5-7h via QL32 & Khau Pha Pass)]
     1 Crop/Year -> Peak Water-Pouring: May 15-Jun 15 | Golden: Sept 15 - Oct 10
     Pros: Iconic conical hills (Mam Xoi, Mong Ngua) | Cons: Weekend September jams
 
@@ -46,7 +46,7 @@ NORTHERN VIETNAM RICE TERRACE ELEVATION & CROP-CYCLE SPECTRUM
 
 ## Head-to-Head Comparison Matrix: The 4 Great Terrace Regions (2026)
 
-| Evaluation Metric | Mu Cang Chai (`Yen Bai`) | Hoang Su Phi (`Ha Giang`) | Sapa & Y Ty (`Lao Cai`) | Pu Luong (`Thanh Hoa`) |
+| Evaluation Metric | Mu Cang Chai (`Lao Cai` / ex-`Yen Bai`) | Hoang Su Phi (`Tuyen Quang` / ex-`Ha Giang`) | Sapa & Y Ty (`Lao Cai`) | Pu Luong (`Thanh Hoa`) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Distance & Time from Hanoi** | `300 km` / `6.5–7.0 hrs` (`QL32`) | `310 km` / `7.0–7.5 hrs` (`QL2` + `DT177`) | `315 km` / `5.5 hrs` (`CT05` Expressway) | **`160 km` / `4.0 hrs`** (`QL6` + `QL15C`) |
 | **Elevation Range** | `1,000m – 1,500m` | `700m – 1,500m` (Tay Con Linh) | `1,300m – 2,000m` (Hoang Lien Son) | `300m – 700m` (Karst Valley) |
@@ -59,7 +59,7 @@ NORTHERN VIETNAM RICE TERRACE ELEVATION & CROP-CYCLE SPECTRUM
 
 ---
 
-## 1. Mu Cang Chai (`Yen Bai`): The Photographer's Benchmark
+## 1. Mu Cang Chai (`Lao Cai`, formerly `Yen Bai`): The Photographer's Benchmark
 
 Recognized as a Special National Landscape covering over `2,200 hectares` of sculpted mountainsides along National Highway `QL32`, **Mu Cang Chai** is the undisputed postcard icon of Vietnamese rice terraces. Because the Nam Kim River cuts a narrow V-shaped gorge between `1,500-meter` ridges, H'Mong farmers had no flat valley floor and instead terraced entire conical hilltops from base to summit.
 
@@ -74,7 +74,7 @@ Recognized as a Special National Landscape covering over `2,200 hectares` of scu
 
 ## 2. Hoang Su Phi (`Western Ha Giang`): The Untamed Trekking Frontier
 
-Located in the western half of Ha Giang province on the flanks of **Tay Con Linh (`2,428m`)** and **Chieu Lau Thi (`2,402m`)**, completely separate from the limestone karst loop of Dong Van and Ma Pi Leng, **Hoang Su Phi** preserves over `3,000 hectares` of the steepest, highest-vertical-drop rice terraces in Vietnam. Because provincial road `DT177` from Tan Quang (`QL2`) is too narrow for 45-seat tour buses, mass tourism has never reached Hoang Su Phi.
+Located in the western half of Tuyen Quang Province (formerly Ha Giang) on the flanks of **Tay Con Linh (`2,428m`)** and **Chieu Lau Thi (`2,402m`)**, completely separate from the limestone karst loop of Dong Van and Ma Pi Leng, **Hoang Su Phi** preserves over `3,000 hectares` of the steepest, highest-vertical-drop rice terraces in Vietnam. Because provincial road `DT177` from Tan Quang (`QL2`) is too narrow for 45-seat tour buses, mass tourism has never reached Hoang Su Phi.
 
 ### Field Logistics & Best Villages
 * **How to Get There**: Ride a VIP cabin bus from Hanoi up `CT05`/`QL2` to **Tan Quang (Bac Quang junction, `5 hours`, `300,000 VND`)**, then transfer to a local 16-seat minibus (`100,000 VND`) or private 4x4 car (`1,200,000 VND`) for the `60 km` (`2-hour`) climb along the Chay River on `DT177` to Thong Nguyen or Vinh Quang town.
@@ -91,7 +91,7 @@ Located in the western half of Ha Giang province on the flanks of **Tay Con Linh
 ## 3. Sapa & Y Ty (`Lao Cai`): High-Altitude Comfort vs Cloud-Sea Wilderness
 
 **Sapa** is the most accessible high-altitude terrace hub thanks to the **`CT05` Noi Bai–Lao Cai Expressway** (`5.5 hours` door-to-door by VIP cabin bus `350,000–450,000 VND` or overnight `SP3`/`SP4` sleeper train `750,000–950,000 VND`). However, Sapa splits into two very different experiences:
-* **Muong Hoa Valley (`Lao Chai`, `Ta Van`, `Seo My Ty`)**: Just `7 to 12 km` below Sapa Town (`75,000–150,000 VND` valley ticket), offering broad, sweeping valley-floor terraces backed by the `3,143m` summit of **Fansipan** (`800,000–850,000 VND` cable car) and luxury mountainside resorts like **Topas Ecolodge** (`7,500,000+ VND/night`).
+* **Muong Hoa Valley (`Lao Chai`, `Ta Van`, `Seo My Ty`)**: Just `7 to 12 km` below Sapa Town (`75,000–150,000 VND` valley ticket), offering broad, sweeping valley-floor terraces backed by the `3,143m` summit of **Fansipan** (`850,000 VND` cable car) and luxury mountainside resorts like **Topas Ecolodge** (`7,500,000+ VND/night`).
 * **Y Ty (`Ý Tý`, Bat Xat District, `70 km` northwest of Sapa)**: Sitting at `1,800 to 2,000 meters` on the Chinese border (`3 hours` by SUV or motorbike via Muong Hum), **The Pa Valley (`Thung Lũng Thề Pả`)** in Y Ty is farmed by Black Ha Nhi communities living in thick rammed-earth mushroom houses (`nhà trình tường`). Y Ty's terraces ripen earliest in Vietnam (**late August to mid-September**) and frequently sit above a dense white ocean of morning clouds (`săn mây`).
 
 ---

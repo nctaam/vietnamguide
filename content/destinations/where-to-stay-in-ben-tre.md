@@ -6,14 +6,14 @@ description: "Where to stay in Ben Tre: peaceful Ham Luong river eco-lodges vs A
 travel_cluster: "mekong_delta"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1481
+reading_time_minutes: 8
+word_count: 1515
 ---
 # Where to Stay in Ben Tre (2026): Best River & Eco-Stays
 
 Skip the noon tour-bus crush in My Tho. Most day-trippers from Ho Chi Minh City crowd onto motorized barges at **11:00 AM**, queue at the same honey-tea stalls around Unicorn Islet (`Cồn Thới Sơn`), and leave before the heat breaks.
 
-Ben Tre (`Xứ Dừa`, Vietnam's Coconut Kingdom) rewards overnight travelers who cross the Tien River and sleep inside the quiet canal network. The province sits just **85 km** (**1 hour 45 minutes to 2 hours 15 minutes**) south of Ho Chi Minh City via the **CT01 Trung Luong Expressway** and **Rach Mieu Bridge (`Cầu Rạch Miễu`)**. Fares stay remarkably affordable. Direct limousine vans operated by **Thinh Phat**, **Thao Chau**, and **Phuong Trang (FUTA Bus Lines)** depart every **30 to 45 minutes** from District 1 and District 5 for **120,000–180,000 VND ($4.80–$7.20 USD)** per seat. Once the afternoon day-tour boats pull away by **15:30**, the narrow water-palm creeks (`Rạch dừa nước`) belong entirely to local coconut barges, kingfishers, and cyclists pedaling shaded concrete village lanes.
+Ben Tre (`Xứ Dừa`, Vietnam's Coconut Kingdom) rewards overnight travelers who cross the Tien River and sleep inside the quiet canal network. Now part of expanded Vinh Long Province following the July 2025 reorganization, the Ben Tre canal delta sits just **85 km** (**1 hour 45 minutes to 2 hours 15 minutes**) south of Ho Chi Minh City via the **CT01 Trung Luong Expressway** and **Rach Mieu Bridge (`Cầu Rạch Miễu`)**. Fares stay remarkably affordable. Direct limousine vans operated by **Thinh Phat**, **Thao Chau**, and **Phuong Trang (FUTA Bus Lines)** depart every **30 to 45 minutes** from District 1 and District 5 for **120,000–180,000 VND ($4.80–$7.20 USD)** per seat. Once the afternoon day-tour boats pull away by **15:30**, the narrow water-palm creeks (`Rạch dừa nước`) belong entirely to local coconut barges, kingfishers, and cyclists pedaling shaded concrete village lanes.
 
 > **Car-Free Canal Access Warning:** Many authentic garden homestays in **Nhon Thanh (`Xã Nhơn Thạnh`)** and **Phu Nhuan (`Xã Phú Nhuận`)** sit along **1.5-meter-wide concrete bicycle paths (`Đường đan`)** where 4-seat and 7-seat taxis cannot enter. Call ahead before crossing the river. Always message your lodge on WhatsApp or Zalo **30 minutes before arrival** so the host can meet your vehicle at the nearest bridge with a three-wheeled motorbike cart (`Xe lôi`) or a private river sampan to transfer your luggage.
 
@@ -33,7 +33,7 @@ Ben Tre (`Xứ Dừa`, Vietnam's Coconut Kingdom) rewards overnight travelers wh
 
 ## 1. Nhon Thanh & Phu Nhuan Coconut Canal Belt (`Xã Nhơn Thạnh & Phú Nhuận`)
 
-Cross the Ben Tre River bridge south of the provincial capital and the asphalt roads quickly shrink into **1.5-meter concrete ribbons (`Đường đan`)** shaded by towering Siamese coconut palms (`Dừa xiêm`) and green-skin pomelo trees (`Bưởi da xanh`). Cars cannot drive into these orchard hamlets. You hear only bicycle bells, rooster calls, and the steady chug of wooden cargo sampans hauling husked coconuts down mud-banked creeks.
+Cross the Ben Tre River bridge south of Ben Tre's urban core (former provincial capital, now in expanded Vinh Long Province) and the asphalt roads quickly shrink into **1.5-meter concrete ribbons (`Đường đan`)** shaded by towering Siamese coconut palms (`Dừa xiêm`) and green-skin pomelo trees (`Bưởi da xanh`). Cars cannot drive into these orchard hamlets. You hear only bicycle bells, rooster calls, and the steady chug of wooden cargo sampans hauling husked coconuts down mud-banked creeks.
 
 This **4–6 km** belt across **Nhon Thanh** and **Phu Nhuan** communes is the finest place to stay in Ben Tre if you want rural immersion without sacrificing hot-water showers, clean mosquito nets, and air-conditioned garden bungalows.
 
@@ -52,7 +52,7 @@ Wake up early. Book a **07:30 AM** paddle sampan and motorboat loop (**350,000�
 
 ## 2. Ham Luong Riverfront & Ben Tre City Center (`Hung Vuong Street & Ward 7`)
 
-Travelers who prefer direct taxi drop-off at the hotel lobby, elevator access, swimming pools, and walkable evening dining should base themselves along the northern bank of the **Ben Tre River (`Hung Vuong Street`, Ward 5)** or on the breezy **Ham Luong River (`Sông Hàm Luông`, Ward 7)**. The provincial capital is compact, safe, and refreshingly uncommercialized compared to Can Tho or My Tho.
+Travelers who prefer direct taxi drop-off at the hotel lobby, elevator access, swimming pools, and walkable evening dining should base themselves along the northern bank of the **Ben Tre River (`Hung Vuong Street`, Ward 5)** or on the breezy **Ham Luong River (`Sông Hàm Luông`, Ward 7)**. This former provincial capital (merged into Vinh Long Province in July 2025) is compact, safe, and refreshingly uncommercialized compared to Can Tho or My Tho.
 
 ### Best Resorts & City Hotels
 * **Ben Tre Riverside Resort (Ward 7, `708 Nguyễn Văn Tư`)**: Built directly on the site of the historic Ham Luong ferry landing (`Bến phà Hàm Luông cũ`), this **4-star** property looks out across a **1.5-kilometer-wide** stretch of the Ham Luong River. Riverfront rooms and garden bungalows run **1,400,000–2,500,000 VND ($56–$100 USD)**, complete with an outdoor pool facing passing sand barges and an on-site pier for private boat pickups.

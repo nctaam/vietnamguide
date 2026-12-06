@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1406
+word_count: 1416
 ---
 # Ly Son Island Travel Guide (2026): Volcanic Cliffs, Sa Ky Speedboat, Dao Be & Garlic Kingdom
 
@@ -113,7 +113,7 @@ Consult [Where to Stay in Quang Ngai (2026): City vs Sa Ky Port](/destinations/w
 The best time for calm turquoise water, guaranteed ferry schedules, and snorkeling at `Đảo Bé` is from **April through August** (`when temperatures are 28°C–33°C and seas are flat`). Landscape photographers also love **late February and March** for the bright **green coastal moss season (`mùa rêu xanh`)** on the volcanic rocks, while **September to February** is the garlic planting and harvesting season (`though avoid October to January when rough winter monsoon winds frequently force Sa Ky Port to cancel all boats!`).
 
 ### How much is the ferry ticket from Sa Ky Port (`Cảng Sa Kỳ`) to Ly Son Island in 2026?
-In 2026, a one-way high-speed ferry ticket from **Sa Ky Port to Ben Dinh Port (`Ly Son`)** costs **`178,000 to 205,000 VND` (`~$7.10–$8.20 USD`) for a standard economy (`Eco`) seat** and **`220,000 to 245,000 VND` (`~$8.80–$9.80 USD`) for a VIP front-cabin seat** (`including port infrastructure fees`). The crossing takes **`30 to 40 minutes`**.
+In 2026, a one-way high-speed ferry ticket from **Sa Ky Port to Ben Dinh Port (`Ly Son`)** costs **`160,000 to 182,000 VND` base fare plus the mandatory `22,000 VND` Sa Ky port fee (`182,000 to 204,000 VND` / `~$7.00–$7.85 USD` all-in) for a standard economy (`Eco`) seat** and **`220,000 to 245,000 VND` (`~$8.45–$9.40 USD`) for a VIP front-cabin seat** (`including port infrastructure fees`). The crossing takes **`30 to 40 minutes`**.
 
 ### Do foreign tourists need a special permit to visit Ly Son Island in 2026?
 No special military permit is required for foreign tourists visiting Ly Son Island in 2026. However, you **must present your original physical Passport (`with a valid Vietnam visa or visa-exemption entry stamp`)** when buying your ferry ticket at **Sa Ky Port** and when registering at your hotel or homestay on the island.

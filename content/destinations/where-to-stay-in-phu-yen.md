@@ -7,13 +7,13 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1484
+word_count: 1488
 ---
 # Where to Stay in Phu Yen (2026): Best Areas & Resorts
 
-Stretching **90 km** along South-Central Vietnam's basalt coastline between Quy Nhon (100 km north) and Nha Trang (120 km south via the 4.1 km **Deo Ca Road Tunnel**), Phu Yen Province pairs hexagonal volcanic cliffs with empty golden coves and floating seafood lagoons. Hotel rates and live-tank seafood dinners run 35% to 50% cheaper than in Khanh Hoa or Da Nang. Dry beach weather holds from **March through August**. Daytime highs sit at 28°C to 34°C while gentle turquoise swells lap against the black lava boulders of Bai Xep and Hon Yen.
+Stretching **90 km** along South-Central Vietnam's basalt coastline between Quy Nhon (100 km north) and Nha Trang (120 km south via the 4.1 km **Deo Ca Road Tunnel**), Dak Lak Province (formerly Phu Yen) pairs hexagonal volcanic cliffs with empty golden coves and floating seafood lagoons. Hotel rates and live-tank seafood dinners run 35% to 50% cheaper than in Khanh Hoa or Da Nang. Dry beach weather holds from **March through August**. Daytime highs sit at 28°C to 34°C while gentle turquoise swells lap against the black lava boulders of Bai Xep and Hon Yen.
 
-Picking a base in Phu Yen means solving a **32–65 km north-south split**. Provincial capital **Tuy Hoa** sits dead center on the coast. **Tuy Hoa Airport (TBB)** lies 6 km (12 minutes, 80,000–120,000 VND / $3.20–$4.80 USD by GrabCar) south of downtown, while **Tuy Hoa Railway Station** (*Ga Tuy Hòa*) stands inside the city grid on the **SE1/SE2/SE3/SE4/SE21/SE22** Reunification Express line. From **Doc Lap Boulevard** on Tuy Hoa's beachfront, Phu Yen's Northern Loop (**Bai Xep** at 13 km, **O Loan Lagoon** at 28 km, and **Ganh Da Dia** at 35 km) runs north, whereas the Southern Loop (**Bai Mon**, **Mui Dien Lighthouse**, and **Vung Ro Bay**) lies 30–35 km south. Travelers booking **Zannier Hotels Bãi San Hô** in **Xuan Dai Bay** (65 km north of Tuy Hoa) actually land closer to **Quy Nhon's Phu Cat Airport (UIH)**.
+Picking a base in Phu Yen means solving a **32–65 km north-south split**. Regional coastal hub **Tuy Hoa** sits dead center on the coast. **Tuy Hoa Airport (TBB)** lies 6 km (12 minutes, 80,000–120,000 VND / $3.10–$4.60 USD by GrabCar) south of downtown, while **Tuy Hoa Railway Station** (*Ga Tuy Hòa*) stands inside the city grid on the **SE1/SE2/SE3/SE4/SE21/SE22** Reunification Express line. From **Doc Lap Boulevard** on Tuy Hoa's beachfront, Phu Yen's Northern Loop (**Bai Xep** at 13 km, **O Loan Lagoon** at 28 km, and **Ganh Da Dia** at 35 km) runs north, whereas the Southern Loop (**Bai Mon**, **Mui Dien Lighthouse**, and **Vung Ro Bay**) lies 30–35 km south. Travelers booking **Zannier Hotels Bãi San Hô** in **Xuan Dai Bay** (65 km north of Tuy Hoa) actually land closer to **Quy Nhon's Phu Cat Airport (UIH)**.
 
 | Stay Zone | Distance from Tuy Hoa | 2026 Nightly Rate (VND / USD) | Best For | Airport & Rail Access |
 | :--- | :--- | :--- | :--- | :--- |

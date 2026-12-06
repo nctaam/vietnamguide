@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2110
+word_count: 2115
 ---
 # 21 Days in Vietnam: The Definitive Three-Week Route Guide
 
@@ -87,7 +87,7 @@ Days 20-21: Phu Quoc Island -> Tropical Beaches, Seafood & Departure
 
 Land at Noi Bai International Airport (HAN) and transfer 45 minutes into the historic Old Quarter.
 
-- **Day 1**: Settle into a boutique heritage hotel along Hang Gai or Hang Be. Walk around Hoan Kiem Lake, visit the red-painted Huc Bridge and Ngoc Son Temple (30,000 VND). At 18:00, wander through the historic 36 Guild Streets. Dine on *pho bo tai lan* (60,000 VND) at Pho Thin (13 Lo Duc) or Pho Gia Truyen on Bat Dan. Finish with hot egg coffee (*ca phe trung*, 35,000 VND) at Cafe Giang.
+- **Day 1**: Settle into a boutique heritage hotel along Hang Gai or Hang Be. Walk around Hoan Kiem Lake, visit the red-painted Huc Bridge and Ngoc Son Temple (50,000 VND). At 18:00, wander through the historic 36 Guild Streets. Dine on *pho bo tai lan* (60,000 VND) at Pho Thin (13 Lo Duc) or Pho Gia Truyen on Bat Dan. Finish with hot egg coffee (*ca phe trung*, 35,000 VND) at Cafe Giang.
 - **Day 2**: Explore the 1070 **Temple of Literature** (*Van Mieu*, 70,000 VND) and its 82 doctoral turtle stelae. Tour **Hoa Lo Prison Historical Relic** (50,000 VND; audio guide 50,000 VND). Enjoy lunch at Bun Cha Ta (70,000 VND). Spend the afternoon at the **Vietnam Museum of Ethnology** (40,000 VND) to understand the northern highland ethnic groups you will encounter in Ha Giang. Watch an evening performance at Thang Long Water Puppet Theatre (100,000–200,000 VND).
 
 ### Days 3–5: The Northern Alpine Frontier: Ha Giang Loop
@@ -113,14 +113,14 @@ Dedicate Day 6 to personal rest, laundry drop-off (25,000 VND/kg), and exploring
 
 Depart Hanoi at 07:30 AM in a 9-seat limousine van (150,000–220,000 VND) along the CT01 Expressway to Ninh Binh (95 km, 90 minutes).
 
-- **09:30 – Trang An Scenic Landscape Complex**: Board a 4-person wooden sampan rowed by local boatwomen along **Route 2** (250,000 VND per passenger). Drift through four limestone caves and visit the historic King Le royal guard temple.
+- **09:30 – Trang An Scenic Landscape Complex**: Board a 4-person wooden sampan rowed by local boatwomen along **Route 2** (300,000 VND per passenger). Drift through four limestone caves and visit the historic King Le royal guard temple.
 - **13:00 – Local Mountain Goat Lunch**: Taste roasted goat meat with lemongrass and golden crispy burnt rice cakes (*com chay*, 150,000 VND).
-- **15:30 – Hang Mua Summit Climb**: Climb the 486 carved limestone stairs of Ngoa Long Mountain (100,000 VND). Enjoy panoramic sunset views over the Ngo Dong River.
+- **15:30 – Hang Mua Summit Climb**: Climb the 486 carved limestone stairs of Ngoa Long Mountain (150,000 VND). Enjoy panoramic sunset views over the Ngo Dong River.
 - **Evening Overnight**: Stay in a rustic eco-resort in Tam Coc or Trang An (600,000–1,200,000 VND).
 
 ### Days 8–9: Marine Limestone Karst: Lan Ha Bay Luxury Cruise
 
-Transfer directly from Ninh Binh at 07:30 AM eastward to Got Pier or Tuan Chau Harbor (2.5 hours, 250,000 VND).
+Transfer directly from Ninh Binh at 07:30 AM eastward to Tuan Chau Harbor or Dong Bai Ferry Terminal (2.5 hours, 250,000 VND).
 
 - **Day 8**: Board your 5-star cruise ship into **Lan Ha Bay** (3,500,000–7,500,000 VND per cabin for 2 days/1 night all-inclusive). Paddle sea kayaks through the tidal arch of Dark and Bright Cave into calm saltwater lagoons. Watch twilight settle over the limestone pillars from the top deck. Savor an elegant multi-course seafood dinner.
 - **Day 9**: Practice morning Tai Chi at sunrise. Explore limestone grottos on Cat Ba Island or cycle through Viet Hai village. Enjoy brunch while cruising back to the harbor, disembarking at 11:30 AM. Transfer back to Hanoi.
@@ -131,7 +131,7 @@ Transfer directly from Ninh Binh at 07:30 AM eastward to Got Pier or Tuan Chau H
 Arrive at Dong Hoi Railway Station at 08:00 AM. Meet your driver for the 45-minute transfer inland to Phong Nha village (400,000 VND taxi or 35,000 VND on public bus B4).
 
 - **Day 10 (Paradise Cave & Dark Cave)**: Tour **Paradise Cave** (*Dong Thien Duong*, 270,000 VND entrance including electric golf buggy). Walk along 1 kilometer of illuminated wooden boardwalks beneath soaring 70-meter-high cathedral ceilings adorned with ancient calcite stalactites. In the afternoon, visit **Dark Cave** (*Hang Toi*, 450,000 VND all-inclusive package) for a 400-meter zipline, headlamp spelunking through therapeutic mineral mud pools, and river kayaking.
-- **Day 11 (Phong Nha Cave & Botanic Trails)**: Board a motorized dragon boat from Son Trach tourism pier along the Son River to **Phong Nha Cave** (150,000 VND entrance + 550,000 VND boat fee shared among passengers). The boat cuts its motor to glide silently 600 meters through subterranean river grottos. Dine on grilled wild pepper chicken (*ga doi*) at the legendary Duck Stop. 
+- **Day 11 (Phong Nha Cave & Botanic Trails)**: Board a motorized dragon boat from Son Trach tourism pier along the Son River to **Phong Nha Cave** (150,000 VND entrance + 700,000 VND boat fee shared among up to 12 passengers). The boat cuts its motor to glide silently 600 meters through subterranean river grottos. Dine on grilled wild pepper chicken (*ga doi*) at the legendary Duck Stop.
 
 ### Days 12–13: Imperial Dynasties: Hue
 
@@ -142,7 +142,7 @@ Take an early morning private car (4 hours, 1,800,000–2,200,000 VND) or region
 
 ### Days 14–16: Maritime Heritage & Coastal Relaxation: Hoi An
 
-Travel south from Hue to Da Nang aboard the dedicated **"Central Heritage Connection"** tourist train HD1 (180,000–231,000 VND). The train hugs the coastal cliffs of the Hai Van Pass, providing spectacular ocean vistas. Transfer 30 minutes south from Da Nang to Hoi An.
+Travel south from Hue to Da Nang aboard the dedicated **"Central Heritage Connection"** tourist train HD1 (207,000–234,000 VND). The train hugs the coastal cliffs of the Hai Van Pass, providing spectacular ocean vistas. Transfer 30 minutes south from Da Nang to Hoi An.
 
 - **Day 14 (Ancient Port Discovery)**: Purchase the official five-monument heritage pass (120,000 VND). Visit the restored Japanese Covered Bridge (*Chua Cau*), the centuries-old Tan Ky family house, and the Fujian Assembly Hall. Commission custom tailored shirts or suits at Bebe Tailor or Yaly Couture. In the evening, watch silk lanterns illuminate the Thu Bon River.
 - **Day 15 (My Son Hindu Sanctuary & Craft Villages)**: Take an early 07:30 AM excursion to the forest valley of **My Son Sanctuary** (150,000 VND), touring 4th-to-13th-century red-brick Cham towers honoring Shiva. In the afternoon, cycle through the organic herb gardens of Tra Que village. Dine on *cao lau* noodles and crispy white rose dumplings.
@@ -153,7 +153,7 @@ Travel south from Hue to Da Nang aboard the dedicated **"Central Heritage Connec
 Transfer to Da Nang Airport (DAD) for a swift 85-minute flight south to Ho Chi Minh City (SGN) (850,000–1,500,000 VND).
 
 - **Day 17 (Colonial Boulevards & War Memorials)**: Check into your hotel in District 1 or District 3. Walk along Dong Khoi Street past the Saigon Opera House to the 1891 Central Post Office designed with wrought-iron arches. Visit the sobering **War Remnants Museum** (60,000 VND) on Vo Van Tan Street. Dine on charcoal-grilled pork chops with broken rice (*com tam suon*, 65,000 VND) at Com Tam Ba Ghiền.
-- **Day 18 (Authentic Cu Chi Tunnels & Cholon)**: Take a morning trip to the **Ben Duoc Tunnels** (70 km northwest, 125,000 VND), avoiding the commercialized tourist buses of Ben Dinh to crawl through authentic subterranean command passages. In the afternoon, explore **Cholon (Chinatown)** in District 5, admiring the aromatic coils of incense inside the 1760 Ba Thien Hau Pagoda. Watch the sunset from the Saigon Waterbus (15,000 VND).
+- **Day 18 (Authentic Cu Chi Tunnels & Cholon)**: Take a morning trip to the **Ben Duoc Tunnels** (70 km northwest, 135,000 VND), avoiding the commercialized tourist buses of Ben Dinh to crawl through authentic subterranean command passages. In the afternoon, explore **Cholon (Chinatown)** in District 5, admiring the aromatic coils of incense inside the 1760 Ba Thien Hau Pagoda. Watch the sunset from the Saigon Waterbus (15,000 VND).
 
 ### Day 19: Deep Mekong Riverine Culture: Can Tho
 

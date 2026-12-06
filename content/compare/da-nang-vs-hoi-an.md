@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1775
+word_count: 1781
 ---
 # Da Nang vs Hoi An: Which Central Vietnam Base Is Better?
 
@@ -196,12 +196,12 @@ Daily travel budgets diverge sharply once you factor in airport transfers, beach
 | **Budget Homestay / Guesthouse (Night)** | 380,000 VND ($15.20) to 650,000 VND ($26.00) | 450,000 VND ($18.00) to 850,000 VND ($34.00) | Free bicycles included at 80% of Hoi An villas |
 | **5-Star Beachfront Resort (Night)** | 2,500,000 VND ($100.00) to 5,500,000 VND ($220.00) | 3,200,000 VND ($128.00) to 7,500,000 VND ($300.00) | High-rise infinity towers vs low-density An Bang resorts |
 | **Intercity GrabCar (My Khe ↔ Hoi An)** | 250,000 VND ($10.00) to 320,000 VND ($12.80) | 250,000 VND ($10.00) to 320,000 VND ($12.80) | 28 km flat coastal avenue (35–40 mins one-way) |
-| **Central Heritage Train (HD1–HD4 to Hue)** | 180,000 VND ($7.20) weekday / 231,000 VND ($9.25) weekend | Add 300,000 VND ($12.00) taxi to Da Nang Station | 102 km coastal rail in 3 hours (180 mins) via Hai Van Pass |
+| **Central Heritage Train (HD1–HD4 to Hue)** | 207,000–234,000 VND ($8.00–$9.00) standard seat (395k–407k VIP) | Add 300,000 VND ($12.00) taxi to Da Nang Station | 102 km coastal rail in 3 hours (180 mins) via Hai Van Pass |
 | **Hai Van Pass Private Car to Hue** | 1,400,000 VND ($56.00) one-way with stops | 1,650,000 VND ($66.00) one-way with stops | 100 km to 130 km; 3.5 to 4.5 hours via 21 km pass crest |
-| **Signature Heritage / Cable Car Ticket** | Ba Na Hills: 950,000 VND ($38.00) | Ancient Town: 120,000 VND ($4.80) / My Son: 150,000 VND ($6.00) | 35 km (50 mins) vs 0 km walk / 40 km (55 mins) |
+| **Signature Heritage / Cable Car Ticket** | Ba Na Hills: 1,000,000 VND ($38.50) | Ancient Town: 120,000 VND ($4.80) / My Son: 150,000 VND ($6.00) | 35 km (50 mins) vs 0 km walk / 40 km (55 mins) |
 
 ### Connecting Northward via the Central Heritage Train (HD1–HD4)
-Departing from Da Nang Railway Station (just 2.5 km or 8 minutes from the Han River), Vietnam Railways operates two daily scenic heritage pairs—**HD1 and HD3 northbound** (Da Nang to Hue) plus **HD2 and HD4 southbound** (Hue to Da Nang). Statutory 2026 soft-seat tickets cost **180,000 VND ($7.20)** on Monday through Friday and **231,000 VND ($9.25)** on weekends or public holidays. Over the 3-hour (180-minute) coastal run, the train hugs the sheer granite cliffs below Hai Van Pass and pauses for 10 minutes at Lang Co Station beside Lap An Lagoon. Staying in Da Nang lets you board the 07:50 AM HD1 departure after a quick 45,000 VND ($1.80) Grab ride, whereas travelers based in Hoi An must leave by 06:30 AM and pay 300,000 VND ($12.00) for a 45-minute car transfer to the railhead. For complete transfer schedules and terminal pickup tactics, check our [Da Nang Airport to Hoi An Guide](/plan/da-nang-airport-to-hoi-an/), [Da Nang Travel Guide](/destinations/da-nang-travel-guide/), [Hoi An Ancient Town Guide](/destinations/hoi-an-ancient-town-guide/), and [Hoi An vs Hue Comparison](/compare/hoi-an-vs-hue/).
+Departing from Da Nang Railway Station (just 2.5 km or 8 minutes from the Han River), Vietnam Railways operates two daily scenic heritage pairs—**HD2 and HD4 northbound** (Da Nang to Hue) plus **HD1 and HD3 southbound** (Hue to Da Nang). Statutory 2026 standard soft-seat tickets cost **207,000 to 234,000 VND ($7.95 to $9.00)** depending on weekday vs weekend/holiday tier (VIP seats 395,000–407,000 VND). Over the 3-hour (180-minute) coastal run, the train hugs the sheer granite cliffs below Hai Van Pass and pauses for 10 minutes at Lang Co Station beside Lap An Lagoon. Staying in Da Nang lets you board the 07:50 AM HD2 departure after a quick 45,000 VND ($1.75) Grab ride, whereas travelers based in Hoi An must leave by 06:30 AM and pay 300,000 VND ($11.55) for a 45-minute car transfer to the railhead. For complete transfer schedules and terminal pickup tactics, check our [Da Nang Airport to Hoi An Guide](/plan/da-nang-airport-to-hoi-an/), [Da Nang Travel Guide](/destinations/da-nang-travel-guide/), [Hoi An Ancient Town Guide](/destinations/hoi-an-ancient-town-guide/), and [Hoi An vs Hue Comparison](/compare/hoi-an-vs-hue/).
 
 ---
 

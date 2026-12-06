@@ -36,7 +36,7 @@ Yet on the water, provincial maritime regulations create two distinct travel exp
 | **Island Hike / Village Stop** | Ti Tốp Island (400 stone steps to 110 m viewpoint gazebo) | Việt Hải Village (5 km bicycle ride inside Cát Bà National Park) |
 | **Open-Water Swimming Rules** | Restricted to roped beach zones at Ti Tốp or Soi Sim | Permitted off ship swim platforms and at Ba Trái Đào coves |
 | **Overnight Anchorage Density** | 30 to 55 ships anchored within sight at Luồn Cave / Ti Tốp | 4 to 10 ships anchored in sheltered, low-noise karst basins |
-| **2026 Sightseeing & Port Fees** | 250,000–310,000 VND day / 550,000–650,000 VND overnight | 120,000 VND ($4.80 USD) day / 300,000–400,000 VND overnight |
+| **2026 Sightseeing & Port Fees** | 260,000–310,000 VND day (Routes 1–2: 310,000 VND incl. 60k port) / 560,000–610,000 VND overnight | 120,000 VND ($4.60 USD) day / 300,000–400,000 VND overnight |
 | **Hanoi Highway Transfer Time** | 2 hours 15 minutes (140 km via `CT04` & `CT06` expressways) | 2.5 hours (via Tuần Châu tender) or 3.5 hours (via Đồng Bài ferry) |
 
 ---
@@ -88,7 +88,7 @@ Coordinating your [Hanoi to Ha Long Bay transport](/plan/hanoi-to-ha-long-bay-tr
 
 | Expense / Cruise Tier | Official 2026 Tariff (VND) | USD Equivalent | Inclusions & Vessel Specifications |
 | :--- | :--- | :--- | :--- |
-| **Hạ Long Day Sightseeing (Route 1–4)** | 250,000 VND to 310,000 VND | $10.00 to $12.40 USD | Official Quảng Ninh bay ticket + 40,000–60,000 VND ($1.60–$2.40 USD) port terminal fee. |
+| **Hạ Long Day Sightseeing (Route 1–4)** | 260,000 VND to 310,000 VND | $10.00 to $11.90 USD | Official Quảng Ninh bay ticket (250k Routes 1–2; 200k Routes 3–4) + 60,000 VND ($2.30 USD) port passenger fee at Tuan Chau & Sun Port. |
 | **Hạ Long Overnight Permit (1 Night)** | 550,000 VND to 650,000 VND | $22.00 to $26.00 USD | Mandatory government overnight anchorage + cave fee (750,000 VND / $30.00 USD for 2 nights). |
 | **Lan Hạ Bay Sightseeing & Overnight** | 120,000 VND / 400,000 VND | $4.80 / $16.00 USD | Hải Phòng municipal fee: 120,000 VND day boat from Bến Bèo; 300,000–400,000 VND overnight. |
 | **4-to-7 Hour Day Cruise (Both Bays)** | 850,000 VND to 1,450,000 VND | $34.00 to $58.00 USD | Includes seafood lunch, 45-minute kayaking, and cave entry (cheaper ex-Cát Bà Bến Bèo). |

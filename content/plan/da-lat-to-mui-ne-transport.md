@@ -7,11 +7,11 @@ travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1457
+word_count: 1468
 ---
 # Da Lat to Mui Ne Transport (2026): Bus, Van & Car
 
-Dropping from the cool pine plateau of Da Lat (**1,500m** elevation in Lam Dong Province) down to the sun-baked red and white sand dunes of Mui Ne (**sea level** along Nguyen Dinh Chieu Street, Phan Thiet) is one of southern Vietnam's classic topography shifts. Although the straight-line distance is short, navigating the eastern escarpment of the Langbiang Plateau requires **155 to 165 km** of mountain pass driving across **4 to 4.5 hours**. No train or flight connects the two resorts directly; road vehicles carry 100% of travelers between the highlands and the Binh Thuan coast.
+Dropping from the cool pine plateau of Da Lat (**1,500m** elevation in Lam Dong Province) down to the sun-baked red and white sand dunes of Mui Ne (**sea level** along Nguyen Dinh Chieu Street, Phan Thiet) is one of southern Vietnam's classic topography shifts. Although the straight-line distance is short, navigating the eastern escarpment of the Langbiang Plateau requires **155 to 165 km** of mountain pass driving across **4 to 4.5 hours**. No train or flight connects the two resorts directly; road vehicles carry 100% of travelers between the highlands and the Phan Thiet–Mui Ne coast (now part of expanded Lam Dong, formerly Binh Thuan).
 
 For most travelers in 2026, a **9-seat VIP limousine van** (**250,000 to 320,000 VND** / **$10.00 to $12.80 USD**) or a **daytime 29-seat tourist coaster** (**180,000 to 240,000 VND** / **$7.20 to $9.60 USD**) is the best way to make the descent. Both options take **4 to 4.5 hours**, depart in the morning (**07:30 to 08:00**) or early afternoon (**12:30 to 13:30**), and drop passengers directly along the **18 km** Ham Tien–Mui Ne beach strip. Families and small groups often upgrade to a **private 4-seater or 7-seater car** (**1,450,000 to 1,850,000 VND** / **$58.00 to $74.00 USD**) to stop at **Pongour Waterfall** and the **Bau Trang White Sand Dunes** en route.
 

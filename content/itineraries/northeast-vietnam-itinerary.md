@@ -7,11 +7,11 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1943
+word_count: 1952
 ---
 # Northeast Vietnam Itinerary (2026): 5 to 7-Day Ba Be, Cao Bang & Ha Giang Loop
 
-Towering limestone pinnacles, subterranean river caves, and borderland waterfalls define the northeastern frontier of Vietnam (`Đông Bắc`) across Bac Kan, Cao Bang, and Ha Giang provinces. While the Northwest circuit around Sapa focuses on high-altitude rice terraces carved by H'Mong and Red Dao communities, the Northeast follows dramatic karst hydrology: the freshwater tectonic basin of Ba Be Lake, the transboundary cascades of Ban Gioc Waterfall on the Quay Son River, and the 800-meter-deep limestone walls of Tu San Canyon below Ma Pi Leng Pass. Because none of these frontier provinces have commercial airports or passenger railways, every kilometer must be covered overland along National Highways `QL3`, `QL4A`, `QL34`, and `QL4C`.
+Towering limestone pinnacles, subterranean river caves, and borderland waterfalls define the northeastern frontier of Vietnam (`Đông Bắc`) across Thai Nguyen (formerly Bac Kan), Cao Bang, and Tuyen Quang (formerly Ha Giang) provinces. While the Northwest circuit around Sapa focuses on high-altitude rice terraces carved by H'Mong and Red Dao communities, the Northeast follows dramatic karst hydrology: the freshwater tectonic basin of Ba Be Lake, the transboundary cascades of Ban Gioc Waterfall on the Quay Son River, and the 800-meter-deep limestone walls of Tu San Canyon below Ma Pi Leng Pass. Because none of these frontier provinces have commercial airports or passenger railways, every kilometer must be covered overland along National Highways `QL3`, `QL4A`, `QL34`, and `QL4C`.
 
 This 2026 route blueprint provides two field-tested options: a **5-Day Core Northeast Karst Loop** covering Ba Be Lake and Cao Bang's Non Nuoc UNESCO Global Geopark, and an **Extended 7-Day Full Frontier Arc** that links Cao Bang westward over `QL34` directly into the Ha Giang Loop (`QL4C`). Every leg includes verified driving times, boat charter rates, border permit procedures, and realistic vehicle choices.
 
@@ -42,7 +42,7 @@ NORTHEAST VIETNAM 5-TO-7-DAY OVERLAND CORRIDOR
 
 ## 5-Day vs 7-Day Route Options & Transit Times
 
-Travelers with five days should focus exclusively on Bac Kan and Cao Bang rather than squeezing Ha Giang into the same window. Trying to drive from Hanoi to Ba Be, Ban Gioc, Dong Van, and back to Hanoi in 120 hours forces nine hours of daily vehicle confinement and leaves less than 45 minutes at each geological site. With seven full days, the westward link across `QL34` creates an unbroken clockwise or counter-clockwise circuit without backtracking.
+Travelers with five days should focus exclusively on Ba Be (Thai Nguyen, formerly Bac Kan) and Cao Bang rather than squeezing Ha Giang into the same window. Trying to drive from Hanoi to Ba Be, Ban Gioc, Dong Van, and back to Hanoi in 120 hours forces nine hours of daily vehicle confinement and leaves less than 45 minutes at each geological site. With seven full days, the westward link across `QL34` creates an unbroken clockwise or counter-clockwise circuit without backtracking.
 
 | Day | Overnight Base | Primary Route Corridor | Distance & Drive Time | Core Field Highlights & Ticket Tariffs |
 | :--- | :--- | :--- | :--- | :--- |
@@ -61,7 +61,7 @@ Travelers with five days should focus exclusively on Bac Kan and Cao Bang rather
 ## Day 1: Hanoi to Ba Be National Park (Pac Ngoi Stilt Village)
 
 ### Morning Departure via the CT07 Thai Nguyen Expressway
-Depart Hanoi's Old Quarter between `07:00` and `07:30` by private SUV or a 9-seat VIP limousine van (`300,000–350,000 VND` per seat via An Phu Quynh or Thuong Mai). Heading north across Nhat Tan Bridge, vehicles join the `CT07` Hanoi–Thai Nguyen Expressway for the first `70 km` of smooth dual-carriageway asphalt before merging onto National Highway `QL3` through Bac Kan City. At Phu Thong town, turn west onto provincial road `DT254`, which climbs through terraced cornfields and dense secondary broadleaf forest into the core zone of Ba Be National Park (`46,000–70,000 VND` park conservation fee depending on bundled stops).
+Depart Hanoi's Old Quarter between `07:00` and `07:30` by private SUV or a 9-seat VIP limousine van (`300,000–350,000 VND` per seat via An Phu Quynh or Thuong Mai). Heading north across Nhat Tan Bridge, vehicles join the `CT07` Hanoi–Thai Nguyen Expressway for the first `70 km` of smooth dual-carriageway asphalt before merging onto National Highway `QL3` through Bac Kan City. At Phu Thong town, turn west onto provincial road `DT254`, which climbs through terraced cornfields and dense secondary broadleaf forest into the core zone of Ba Be National Park (`70,000 VND` adult park conservation fee; `40,000 VND` child).
 
 ### Afternoon in Pac Ngoi and Bo Lu Villages
 Check into a wooden Tay ethnic homestay or lakeside lodge in **Pac Ngoi** or **Bo Lu** village on the southern shore of the lake by `12:30`. Unlike artificial resort zones, Pac Ngoi preserves over 80 traditional timber stilt houses roofed with yin-yang clay tiles overlooking the Leng River floodplain. Spend the late afternoon walking or cycling (`50,000 VND` bicycle rental) the `4 km` paved village lane between Pac Ngoi and Bo Lu, or rent a single-hull fiberglass kayak (`100,000–150,000 VND` per hour) to paddle around **An Ma Temple** on its forested limestone islet during the calm golden hour between `16:30` and `17:45`.

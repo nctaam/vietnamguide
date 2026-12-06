@@ -27,11 +27,11 @@ The matrix below benchmarks Hanoi's eight premier attractions by district addres
 | :--- | :--- | :--- | :--- | :--- |
 | **Old Quarter Guild Walk & 87 Phố Mã Mây** | 0.5 km north | Free street walk; House 10,000 VND ($0.40) | 06:15 to 08:30 before truck deliveries | 120 minutes |
 | **Temple of Literature (58 Phố Quốc Tử Giám)** | 2.2 km west | 70,000 VND ($2.80); Student 35,000 VND ($1.40) | 08:00 to 09:45 daily (Night tour 19:00) | 90 minutes |
-| **Hoa Lo Prison Relic (1 Phố Hỏa Lò)** | 0.8 km southwest | 50,000 VND ($2.00) + Audio 100,000 VND ($4.00) | 13:00 to 14:45 during hot midday sun | 90 minutes |
+| **Hoa Lo Prison Relic (1 Phố Hỏa Lò)** | 0.8 km southwest | 50,000 VND ($2.00) + Audio 50,000 VND ($2.00) | 13:00 to 14:45 during hot midday sun | 90 minutes |
 | **Ho Chi Minh Mausoleum & Stilt House (Ba Đình)** | 2.8 km northwest | Mausoleum 0 VND; Gardens 40,000 VND ($1.60) | 07:30 to 09:30 (Tue, Wed, Thu, Sat, Sun) | 120 minutes |
-| **Imperial Citadel of Thang Long (19C Hoàng Diệu)** | 2.0 km west | 70,000 VND ($2.80) | 09:30 to 11:00 (Closed Mondays) | 90 minutes |
+| **Imperial Citadel of Thang Long (19C Hoàng Diệu)** | 2.0 km west | 100,000 VND ($3.85) | 09:30 to 11:00 (Closed Mondays) | 90 minutes |
 | **Thang Long Water Puppet (57B Đinh Tiên Hoàng)** | 0.1 km northeast | 100,000 VND to 200,000 VND ($4.00 to $8.00) | 16:10 or 17:20 show (50 minutes runtime) | 50 minutes |
-| **Ngoc Son Temple & Weekend Walking Street** | 0.1 km east | 30,000 VND ($1.20) temple; Street 0 VND | Fri 19:00 through Sun 24:00 car-free | 60 minutes |
+| **Ngoc Son Temple & Weekend Walking Street** | 0.1 km east | 50,000 VND ($1.95) temple; Street 0 VND | Fri 19:00 through Sun 24:00 car-free | 60 minutes |
 | **Museum of Ethnology (Đường Nguyễn Văn Huyên)** | 8.0 km west (Cầu Giấy) | 40,000 VND ($1.60) + Camera 50,000 VND ($2.00) | 08:30 to 11:30 (Closed Mondays) | 150 minutes |
 
 ## 1. Walk the 36 Guild Streets of the Old Quarter (Khu Phố Cổ)
@@ -57,11 +57,11 @@ Walking the 350 m south-to-north brick axis takes you through five walled courty
 Built by French colonial authorities between 1886 and 1901 at 1 Phố Hỏa Lò (800 m south of Hoan Kiem Lake, 10 minutes walk), **Hoa Lo Prison (*Maison Centrale*)** was designed to hold 450 inmates but packed over 2,000 Vietnamese revolutionaries into fetid stone blocks by the 1930s.
 
 - **Key Exhibits:** The 90 minutes walk covers collective iron leg-shackle platforms (*cachot*), subterranean dungeon cells, an original 4 m tall French guillotine from the 1930s, the sewer grate through which 100 political prisoners escaped in March 1945, and the flight suit of U.S. Navy pilot John McCain after his A-4 Skyhawk was downed over Truc Bach Lake in October 1967.
-- **Admission & Audio Headset:** Entry costs **50,000 VND ($2.00)** (open 08:00 to 17:00 daily). Renting the 35-stop multilingual audio guide for **100,000 VND ($4.00)** is essential for understanding the prisoner testimonies.
+- **Admission & Audio Headset:** Entry costs **50,000 VND ($2.00)** (open 08:00 to 17:00 daily). Renting the 35-stop multilingual audio guide for **50,000 VND ($2.00)** is essential for understanding the prisoner testimonies.
 
 ## 4. Visit the Ho Chi Minh Complex, Imperial Citadel & Museum of Ethnology
 
-In Ba Dinh District 2.8 km northwest of the Old Quarter, the **Ho Chi Minh Mausoleum** (0 VND admission, open 07:30 to 10:30 on Tue, Wed, Thu, Sat, Sun) leads directly into the **Presidential Palace Gardens & Ho Chi Minh Stilt House (40,000 VND / $1.60)** and the 1049 AD **One Pillar Pagoda (0 VND)**. Walk 600 m east along Đường Hoàng Diệu to explore the UNESCO-listed **Imperial Citadel of Thang Long (70,000 VND / $2.80)**, including the subterranean 1967 Politburo command bunker D67 (9 m underground).
+In Ba Dinh District 2.8 km northwest of the Old Quarter, the **Ho Chi Minh Mausoleum** (0 VND admission, open 07:30 to 10:30 on Tue, Wed, Thu, Sat, Sun) leads directly into the **Presidential Palace Gardens & Ho Chi Minh Stilt House (40,000 VND / $1.60)** and the 1049 AD **One Pillar Pagoda (0 VND)**. Walk 600 m east along Đường Hoàng Diệu to explore the UNESCO-listed **Imperial Citadel of Thang Long (100,000 VND / $3.85)**, including the subterranean 1967 Politburo command bunker D67 (9 m underground).
 
 In the afternoon or on Day 2 morning, take a 20 minutes Grab car (110,000 VND to 140,000 VND / $4.40 to $5.60) 8 km west to the **Vietnam Museum of Ethnology** on Đường Nguyễn Văn Huyên (**40,000 VND / $1.60**, closed Mondays). Its 3-hectare outdoor park preserves authentic life-size timber dwellings built by indigenous artisans, including a 19 m tall Bahnar communal *Rông* house and a 42 m long Ede matrilineal longhouse.
 
@@ -69,17 +69,17 @@ In the afternoon or on Day 2 morning, take a 20 minutes Grab car (110,000 VND to
 
 At 57B Phố Đinh Tiên Hoàng, **Thang Long Water Puppet Theatre** stages 50 minutes shows accompanied by a live 7-piece traditional orchestra (*đàn bầu* monocord and bamboo flutes). Tickets cost **100,000 VND ($4.00)** (standard), **150,000 VND ($6.00)** (middle), and **200,000 VND ($8.00)** (VIP front rows) across daily 15:00, 16:10, 17:20, 18:30, and 20:00 performances.
 
-From **19:00 Friday through 24:00 Sunday**, police close the 1.7 km road loop around Hoan Kiem Lake and **Ngoc Son Temple (30,000 VND / $1.20)** to motor traffic. If visiting **Hanoi Train Street** (1 km west along Phố Trần Phú or Phố Phùng Hưng, 800 m north of Ga Hà Nội at 120 Đường Lê Duẩn), note that police barricades block unescorted pedestrians; stand outside the barrier and let a licensed trackside cafe owner escort you inside to buy a 45,000 VND ($1.80) egg coffee 20 minutes before the 15:20 or 19:30 train passes within 1.2 m of your stool.
+From **19:00 Friday through 24:00 Sunday**, police close the 1.7 km road loop around Hoan Kiem Lake and **Ngoc Son Temple (50,000 VND / $1.95)** to motor traffic. If visiting **Hanoi Train Street** (1 km west along Phố Trần Phú or Phố Phùng Hưng, 800 m north of Ga Hà Nội at 120 Đường Lê Duẩn), note that police barricades block unescorted pedestrians; stand outside the barrier and let a licensed trackside cafe owner escort you inside to buy a 45,000 VND ($1.80) egg coffee 20 minutes before the 15:20 or 19:30 train passes within 1.2 m of your stool.
 
 ## Step-by-Step Logistics: 48-Hour Hanoi Sightseeing & Transit Sequence
 
 1. **Day 1 Morning (06:30 to 11:30):** Walk Hoan Kiem Lake and the Old Quarter guild streets (2 hours), eat *phở bò* (60,000 VND / $2.40), visit Heritage House at 87 Phố Mã Mây (10,000 VND / $0.40), and tour the Temple of Literature (70,000 VND / $2.80) from 09:30 to 11:00.
-2. **Day 1 Afternoon & Evening (13:00 to 20:00):** Tour Hoa Lo Prison (150,000 VND / $6.00 with audio guide) for 90 minutes, drink *cà phê trứng* (egg coffee, 35,000 VND / $1.40) at Cafe Giảng (39 Phố Nguyễn Hữu Huân), watch the 17:20 Thang Long Water Puppet show (150,000 VND / $6.00), and eat charcoal-grilled *bún chả* (60,000 VND / $2.40).
-3. **Day 2 Morning & Afternoon (07:30 to 16:30):** Queue at the Ho Chi Minh Mausoleum & Stilt House (40,000 VND / $1.60) at 07:30, walk 600 m to the Imperial Citadel of Thang Long (70,000 VND / $2.80) at 09:30, and take a 20 minutes Grab ride (120,000 VND / $4.80) to the Vietnam Museum of Ethnology (40,000 VND / $1.60) for 2.5 hours.
+2. **Day 1 Afternoon & Evening (13:00 to 20:00):** Tour Hoa Lo Prison (100,000 VND / $4.00 with audio guide) for 90 minutes, drink *cà phê trứng* (egg coffee, 35,000 VND / $1.40) at Cafe Giảng (39 Phố Nguyễn Hữu Huân), watch the 17:20 Thang Long Water Puppet show (150,000 VND / $6.00), and eat charcoal-grilled *bún chả* (60,000 VND / $2.40).
+3. **Day 2 Morning & Afternoon (07:30 to 16:30):** Queue at the Ho Chi Minh Mausoleum & Stilt House (40,000 VND / $1.60) at 07:30, walk 600 m to the Imperial Citadel of Thang Long (100,000 VND / $3.85) at 09:30, and take a 20 minutes Grab ride (120,000 VND / $4.80) to the Vietnam Museum of Ethnology (40,000 VND / $1.60) for 2.5 hours.
 
 ## Cost Breakdown: 2026 Hanoi Monument Admissions, Food & Transit Tariffs
 
-- **All-In 2-Day Monument Ticket Total:** 410,000 VND ($16.40) per adult covering Temple of Literature (70,000 VND), Hoa Lo Prison + Audio (150,000 VND), Ho Chi Minh Gardens (40,000 VND), Imperial Citadel (70,000 VND), Ngoc Son Temple (30,000 VND), Ma May House (10,000 VND), and Museum of Ethnology (40,000 VND).
+- **All-In 2-Day Monument Ticket Total:** 410,000 VND ($15.80) per adult covering Temple of Literature (70,000 VND), Hoa Lo Prison + Audio (100,000 VND), Ho Chi Minh Gardens (40,000 VND), Imperial Citadel (100,000 VND), Ngoc Son Temple (50,000 VND), Ma May House (10,000 VND), and Museum of Ethnology (40,000 VND).
 - **Noi Bai Airport (HAN) to Old Quarter (30 km):** Route 86 Express Bus costs **45,000 VND ($1.80)** one-way (50 minutes); Grab 4-seat car costs **260,000 VND to 320,000 VND ($10.40 to $12.80)** including the 15,000 VND ($0.60) toll.
 - **Street Food & Cafe Benchmarks:** Beef *phở* or *bún chả* costs 50,000 VND to 75,000 VND ($2.00 to $3.00); *bánh mì* runs 25,000 VND to 40,000 VND ($1.00 to $1.60); turmeric *chả cá* fish skillet costs 150,000 VND to 180,000 VND ($6.00 to $7.20); egg coffee costs 35,000 VND to 45,000 VND ($1.40 to $1.80).
 

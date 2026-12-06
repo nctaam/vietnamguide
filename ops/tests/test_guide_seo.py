@@ -1715,8 +1715,8 @@ echo json_encode([
         res = _run_php(php_code)
         self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
         out = json.loads(res.stdout)
-        self.assertIn('42 international checkpoints', out['evisa_app']['description'])
-        self.assertIn('25 countries under Resolutions 44/NQ-CP & 229/NQ-CP', out['evisa_app']['description'])
+        self.assertIn('83 international checkpoints', out['evisa_app']['description'])
+        self.assertIn('24 countries under Resolutions 44/NQ-CP & 229/NQ-CP', out['evisa_app']['description'])
         self.assertIn('9 gateway airports (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH)', out['airport_app']['description'])
 
         if_src = (THEME_DIR / 'inc' / 'guide-itinerary-finder.php').read_text(encoding='utf-8')

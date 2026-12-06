@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1518
+word_count: 1562
 ---
 ## Strategic District Geography in Ha Tien
 
@@ -23,7 +23,7 @@ Travelers arriving here usually pursue one of three logistical goals: boarding a
 
 ### Accommodation Standards & Core Logistics
 
-The commercial strip between the high-speed ferry pier (Ben Tau Cao Toc Ha Tien) and the night market along Tran Hau hosts the highest density of town lodging. This compact 400 meter corridor serves ferry passengers: Superdong and Ngoc Thanh express boats depart for Phu Quoc Island daily at 06:00, 08:30, and 13:00. Tickets cost 330,000–390,000 VND ($13.20–$15.60) for the 1 hour 15 minute maritime crossing.
+The commercial strip between the high-speed ferry pier (Ben Tau Cao Toc Ha Tien) and the night market along Tran Hau hosts the highest density of town lodging. This compact 400 meter corridor serves ferry passengers: Superdong and Phu Quoc Express (alongside Ngoc Thanh) fast boats depart for Phu Quoc Island daily starting around 06:00–08:30 and midday. Standard economy tickets cost 216,000–250,000 VND ($8.30–$9.60 USD; Superdong adult economy is 230,000 VND) for the 1 hour 15 minute maritime crossing.
 
 River Hotel Ha Tien sits along the waterfront esplanade, providing clean double rooms from 450,000–650,000 VND ($18–$26) per night. Its front desk operates around the clock, accommodating 05:00 wake-up calls for the 3-minute walk to the morning terminal. Superior river-view rooms on the third and fourth floors look directly out across the To Chau River estuary. Hai Yen Hotel on Phuong Thanh offers simpler rooms from 300,000–400,000 VND ($12–$16) per night, equipped with silent air-conditioning units and tiled walk-in showers. Anh Van Guesthouse provides budget backpacker beds and basic private doubles for 250,000–320,000 VND ($10–$13) per night, catering to overland riders crossing from Cambodia.
 
@@ -102,7 +102,7 @@ The Xa Xia / Prek Chak border gate lies 8 km north of central Ha Tien on QL80. F
 Yes. Morning travelers heading to Phu Quoc on the 06:00 express boat must stay in Ha Tien overnight because buses from Rach Gia or Can Tho cannot arrive early enough. Booking a hotel within 400 meters of the terminal allows a relaxed 5-minute walk to the boarding gates.
 
 ### How much does a Ha Tien to Phu Quoc speedboat ticket cost in 2026?
-Standard economy tickets on Superdong and Ngoc Thanh ferries cost 330,000–390,000 VND ($13.20–$15.60) for the 1 hour 15 minute ride. VIP seats with priority boarding cost 450,000 VND ($18.00).
+Standard economy tickets on Superdong (230,000 VND / $8.85 USD) and Phu Quoc Express (216,000–250,000 VND / $8.30–$9.60 USD) cover the 45 km, 1 hour 15 minute crossing to Bai Vong Port. Phu Quoc Express VIP seats with priority boarding cost 330,000–350,000 VND ($12.70–$13.45 USD); children aged 6–11 pay 148,000–170,000 VND.
 
 ### Is Mui Nai Beach safe for swimming?
 Calm swimming conditions hold from September through May. During June to August jellyfish activity, swimmers should watch shallow water areas. Carrying a small bottle of vinegar and asking guesthouse staff about daily conditions is good practice.

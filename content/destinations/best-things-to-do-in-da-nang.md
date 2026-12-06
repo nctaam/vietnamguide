@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1586
+word_count: 1601
 ---
 # Best Things to Do in Da Nang (2026): Marble Mountains, Son Tra Peninsula, Dragon Bridge & My Khe Beach
 
@@ -26,7 +26,7 @@ Even better, Da Nang International Airport (`DAD`) sits just **`3.5 kilometers` 
 | **Dragon Bridge (`Cầu Rồng`) Fire & Water Show** | Every **Friday, Saturday & Sunday night at `21:00 PM` (`9:00 PM`) sharp** (plus major public holidays) | **Free (`0 VND`)** from bridge deck or `Trần Hưng Đạo` riverfront (`Han River cruise boat: 150,000 VND`) | Bridge closes to vehicle traffic from `20:45 to 21:15 PM`; stand `40 meters` back from the dragon's mouth if you don't want to get soaked by the water blast! |
 | **Da Nang Museum of Cham Sculpture (`Bảo Tàng Điêu Khắc Chăm`)** | `07:00–17:00` daily (`02 Đường 2 Tháng 9`, right at the western tail of Dragon Bridge) | **`60,000 VND`** (`~$2.40 USD`; students `10,000 VND` with ID; free audio-guide QR code) | World's finest collection of 7th–15th century Hindu/Buddhist sandstone reliefs from My Son, Tra Kieu, and Dong Duong |
 | **My Khe Beach (`Bãi Biển Mỹ Khê`) & Dawn SUP / Surfing** | Lifeguard-patrolled swim zones open `05:00–19:00` (`Võ Nguyên Giáp Boulevard`) | **Public Beach**: **Free (`0 VND`)**<br>**Sunbed + Umbrella**: `40,000–50,000 VND`<br>**Sunrise SUP Session (`Mân Thái`)**: `150,000–250,000 VND` | Best calm turquoise water runs **March through August**; surfing waves roll in from **September to February** (`board rental 150,000 VND/2 hrs`) |
-| **Sun World Ba Na Hills & Golden Bridge (`Cầu Vàng`)** | `07:00–22:00` daily (`28 km` west of city center at `1,487m` altitude) | **Cable Car Pass**: **`950,000–1,000,000 VND`** (`~$38–$40 USD` adult) / **`750,000–800,000 VND`** child (`1.0m–1.4m`); **+Lunch Buffet**: `1,250,000 VND` | Board the **`07:30 AM` first cable car** at Suoi Mo Station to photograph the giant stone hands of the Golden Bridge before tour buses arrive at `09:30 AM` |
+| **Sun World Ba Na Hills & Golden Bridge (`Cầu Vàng`)** | `07:00–22:00` daily (`28 km` west of city center at `1,487m` altitude) | **Cable Car Pass (3-Day Pass)**: **`1,000,000 VND`** (`~$38.50 USD` adult / **`800,000 VND`** child `1.0m–1.4m` & senior 70+); **+Lunch Buffet**: `1,300,000 VND` | Board the **`07:30 AM` first cable car** at Suoi Mo Station to photograph the giant stone hands of the Golden Bridge before tour buses arrive at `09:30 AM` |
 
 ---
 
@@ -64,7 +64,7 @@ Right at the western tail of Dragon Bridge (`02 Đường 2 Tháng 9`, open `07:
 Carving for **`21 kilometers`** along the jungle-clad ridge where the Truong Son mountains plunge into the East Sea (`496 meters` above the surf) on the border of Da Nang and Hue, **Hai Van Pass (`Đèo Hải Vân`, *"Ocean Cloud Pass"*)** is largely free of trucks because heavy cargo traffic uses the `6.28 km` tunnel below. Ride a geared motorbike (or book a one-way Easy Rider or Jeep tour between Da Nang and Hue for `850,000–1,350,000 VND`), stop for salted coffee at **`Hải Vân Quan` (the 1826 Nguyen Dynasty brick fortress gate at the summit, free)** and the famous **U-Turn Hairpin (`Khúc Cua Tử Thần`)**, and descend to **`Đầm Lập An` (Lap An Oyster Lagoon)** in Lang Co Bay!
 
 ### 7. Walk Across the Golden Bridge (`Cầu Vàng`) at `Bà Nà Hills` Before `09:00 AM`
-Perched at **`1,487 meters` elevation** in the Truong Son Mountains (`28 km` west of downtown Da Nang, `45 minutes` by GrabCar for `320,000–380,000 VND`), **Sun World Ba Na Hills (`950,000–1,000,000 VND` cable-car pass)** is famous for the **`150-meter-long` Golden Bridge (`Cầu Vàng`)** held aloft by two colossal, moss-weathered fiberglass hands above the clouds. To experience the bridge without shoulder-to-shoulder tour groups, arrive at the **Suoi Mo Cable Car Base Station by `07:30 AM`** and ride the first cabin directly up to Marseille Station.
+Perched at **`1,487 meters` elevation** in the Truong Son Mountains (`28 km` west of downtown Da Nang, `45 minutes` by GrabCar for `320,000–380,000 VND`), **Sun World Ba Na Hills (`1,000,000 VND` cable-car pass, automatically valid for 3 consecutive days in 2026)** is famous for the **`150-meter-long` Golden Bridge (`Cầu Vàng`)** held aloft by two colossal, moss-weathered fiberglass hands above the clouds. To experience the bridge without shoulder-to-shoulder tour groups, arrive at the **Suoi Mo Cable Car Base Station by `07:30 AM`** and ride the first cabin directly up to Marseille Station.
 
 ---
 
@@ -89,7 +89,7 @@ Arrive at **Marble Mountains (`Thủy Sơn`, `40,000 VND` + `15,000 VND` elevato
 Catch the **`05:30 AM` sunrise** and fishing coracles at **Man Thai Beach**, then ride up **Son Tra Peninsula** to **Lady Buddha (`Chùa Linh Ứng`, `0 VND`)** and look for wild **Red-Shanked Douc Langurs** along the forest ridge. After a midday break (`and Bánh Xèo Bà Dưỡng at K280/23 Hoàng Diệu`), spend Friday, Saturday, or Sunday evening strolling **An Thuong Tourist Quarter (`Phố Tây An Thượng`)** and watching the **`21:00 PM` Dragon Bridge Fire & Water Show**.
 
 ### 3. Final Step: Day 3: Choose Either `Đèo Hải Vân` Coastal Loop OR Early `07:30 AM` `Bà Nà Hills` Golden Bridge
-On your third day, either ride/take the scenic **Heritage Train over Hai Van Pass (`180,000–231,000 VND`)** to Lang Co Bay and Hue, or take a `50-minute` morning GrabCar (`350,000 VND`) to **Sun World Ba Na Hills (`950,000 VND`)** to walk the **`150-meter` Golden Bridge (`Cầu Vàng`)** in cool `18°C` mountain air before transferring `40 minutes` south to **Hoi An Ancient Town**.
+On your third day, either ride/take the scenic **Heritage Train over Hai Van Pass (`207,000–234,000 VND`)** to Lang Co Bay and Hue, or take a `50-minute` morning GrabCar (`350,000 VND`) to **Sun World Ba Na Hills (`1,000,000 VND`)** to walk the **`150-meter` Golden Bridge (`Cầu Vàng`)** in cool `18°C` mountain air before transferring `40 minutes` south to **Hoi An Ancient Town**.
 
 ---
 
@@ -104,4 +104,4 @@ First-time travelers who love morning swims, walkable beach bars, specialty caf�
 The **Da Nang Dragon Bridge (`Cầu Rồng`) breathes fire and water every Friday, Saturday, and Sunday night at `21:00 PM` (`9:00 PM`) sharp** (as well as on major Vietnamese national holidays). The show lasts roughly `12 to 15 minutes` (`18 bursts of fire followed by 3 sprays of water`) and is completely **free**.
 
 ### Is Ba Na Hills and the Golden Bridge (`Cầu Vàng`) worth visiting from Da Nang?
-If you go on a clear, sunny morning and arrive at the **Suoi Mo Cable Car Station by `07:30 AM`** (`950,000–1,000,000 VND` / `~$38–$40 USD` round-trip), riding the world-record `5.8-kilometer` mountain cable car above rainforest waterfalls and walking across the **Golden Bridge (`Cầu Vàng`)** before the `10:00 AM` tour crowds is genuinely spectacular. However, check the weather forecast first: on heavy rain or thick winter fog days (`November–January`), visibility at `1,487 meters` can drop to `10 meters`, so save Ba Na Hills for your clearest morning in Da Nang!
+If you go on a clear, sunny morning and arrive at the **Suoi Mo Cable Car Station by `07:30 AM`** (`1,000,000 VND` / `~$38.50 USD` round-trip, valid across 3 consecutive days in 2026), riding the world-record `5.8-kilometer` mountain cable car above rainforest waterfalls and walking across the **Golden Bridge (`Cầu Vàng`)** before the `10:00 AM` tour crowds is genuinely spectacular. However, check the weather forecast first: on heavy rain or thick winter fog days (`November–January`), visibility at `1,487 meters` can drop to `10 meters`, so save Ba Na Hills for your clearest morning in Da Nang!

@@ -7,11 +7,11 @@ travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1525
+word_count: 1546
 ---
 # Pleiku to Quy Nhon Transport (2026): Bus vs Private Car
 
-The overland corridor from the volcanic red-basalt plateau of Pleiku in Gia Lai Province (`750 to 800 meters` above sea level) eastward to the coast of Quy Nhon in Binh Dinh Province covers **165 km** along **National Highway QL19**. As the primary East-West economic artery linking the Central Highlands (*Tay Nguyen*) and the Cambodia/Laos border gates to Quy Nhon Seaport, this highway drops through two major mountain saddles, **Mang Yang Pass** (*Deo Mang Yang*) and the **8 km An Khe Pass** (*Deo An Khe*), before flattening out across the Kon River plain of Tay Son District.
+The overland corridor from the volcanic red-basalt plateau of Pleiku (`750 to 800 meters` above sea level) eastward to the coast of Quy Nhon across expanded Gia Lai Province (which merged with former Binh Dinh in July 2025) covers **165 km** along **National Highway QL19**. As the primary East-West economic artery linking the Central Highlands (*Tay Nguyen*) and the Cambodia/Laos border gates to Quy Nhon Seaport, this highway drops through two major mountain saddles, **Mang Yang Pass** (*Deo Mang Yang*) and the **8 km An Khe Pass** (*Deo An Khe*), before flattening out across the Kon River plain of Tay Son District.
 
 Thanks to the World Bank-funded widening and resurfacing of Highway QL19 completed in late 2024 and 2025, point-to-point transit times between Pleiku and Quy Nhon now average **3.5 to 4 hours** by road. Travelers can book a shared **9-seat or 16-seat limousine van** (`160,000 to 220,000 VND` / `$6.40 to $8.80 USD`) with hotel-to-hotel pickup, charter a **private 4-seater or 7-seater car** (`1,600,000 to 2,100,000 VND` / `$64.00 to $84.00 USD`) that turns the descent into a cultural sightseeing tour of Quang Trung Museum and the Banh It Cham Towers, or ride a motorbike across the passes with careful timing around container-truck convoys.
 
@@ -31,7 +31,7 @@ Below is the verified 2026 operator timetable, fare table, pass-by-pass route br
 
 ## Option 1: Limousine Vans & Express Buses (Pleiku to Quy Nhon)
 
-Because no railway line connects the Central Highlands to the South-Central Coast, road vans and buses handle 90% of passenger traffic between Gia Lai and Binh Dinh. Most intercity coaches depart from **Duc Long Gia Lai Bus Station** (*Ben Xe Duc Long Gia Lai*, `43 Ly Nam De Street`, Yen The Ward, about 4.5 km east of central Pleiku along the QL19 exit corridor) and terminate at **Quy Nhon Central Bus Station** (*Ben Xe Trung Tam Quy Nhon*, `71 Tay Son Street`).
+Because no railway line connects the Central Highlands to the South-Central Coast, road vans and buses handle 90% of passenger traffic between highland Pleiku and coastal Quy Nhon within merged Gia Lai Province (formerly Gia Lai and Binh Dinh). Most intercity coaches depart from **Duc Long Gia Lai Bus Station** (*Ben Xe Duc Long Gia Lai*, `43 Ly Nam De Street`, Yen The Ward, about 4.5 km east of central Pleiku along the QL19 exit corridor) and terminate at **Quy Nhon Central Bus Station** (*Ben Xe Trung Tam Quy Nhon*, `71 Tay Son Street`).
 
 However, the top VIP limousine operators send shuttle vans directly to hotels listed in our [Where to Stay in Pleiku](/destinations/where-to-stay-in-pleiku/) guide and drop passengers off at beachfront hotels in our [Where to Stay in Quy Nhon](/destinations/where-to-stay-in-quy-nhon/) directory.
 
@@ -65,7 +65,7 @@ Hiring a private car with a local driver turns the 165 km transfer across QL19 i
 
 * **Km 0 (Optional Morning Pre-Departure Loop) — Bien Ho T'Nung Crater Lake:** Located 7 km north of downtown Pleiku off Highway QL14, this 230-hectare flooded volcanic caldera sits framed by century-old pine avenues. Admission is free (`10,000 VND` / `$0.40 USD` car parking, `15,000 VND` electric buggy option).
 * **Km 52: Mang Yang Pass (*Deo Mang Yang*) & Kon Ka Kinh Southern Edge:** East of the coffee and black-pepper estates of Dak Doa District, QL19 drops through Mang Yang Pass (`500 meters` elevation), marking the climate boundary between the western plateau and the Ba River valley.
-* **Km 88 to Km 96: An Khe Pass (*Deo An Khe*):** Just east of historic An Khe Town, the highway plunges down an **8 km mountain pass** from 480 meters elevation to the coastal lowlands of Binh Dinh Province. The upgraded four-lane asphalt features wide concrete drainage channels and runaway truck ramps overlooking dense tropical forest canopy.
+* **Km 88 to Km 96: An Khe Pass (*Deo An Khe*):** Just east of historic An Khe Town, the highway plunges down an **8 km mountain pass** from 480 meters elevation to the coastal lowlands of Gia Lai Province (formerly Binh Dinh). The upgraded four-lane asphalt features wide concrete drainage channels and runaway truck ramps overlooking dense tropical forest canopy.
 * **Km 120: Quang Trung Museum (*Bao Tang Quang Trung*, Tay Son District):** Located 4 km north of QL19 in Phu Phong Town, this museum honors the three Tay Son brothers (led by Emperor Quang Trung / Nguyen Hue) who unified Vietnam and defeated the Qing army in 1789.
   * **2026 Ticket Tariff:** **30,000 VND ($1.20 USD)** per adult general entry. Booking a private 20-minute performance of **Tay Son Battle Drums (*Nhac Vo Tay Son*, utilizing a set of 12 war drums)** and traditional Binh Dinh martial arts costs **400,000 VND ($16.00 USD)** per group of up to 20 visitors (or join a shared domestic tour group on site for `20,000 to 30,000 VND` per person). Allow 60 minutes.
 * **Km 148: Banh It Cham Towers (*Thap Banh It*, Tuy Phuoc District):** Perched on a hilltop 18 km northwest of downtown Quy Nhon right beside the QL19–QL1A junction, this cluster of four 11th-century red-brick Champa sanctuary towers overlooks the Kon River delta.

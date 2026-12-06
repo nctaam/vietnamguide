@@ -7,13 +7,13 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1531
+word_count: 1534
 ---
 # Mui Ne vs Nha Trang: Sand Dunes & Surf vs Urban Island Beachfront
 
 Choosing between Mui Ne and Nha Trang along Vietnam's South-Central coast represents a decision between two fundamentally contrasting coastal environments. While both destinations border the South China Sea, their physical topography, oceanic conditions, urban scale, and leisure activities appeal to distinct styles of travel.
 
-Mui Ne is an elongated, low-slung coastal strip stretching ten kilometers along Binh Thuan province's coastal road. Here, windswept Sahara-style sand dunes meet a windswept coastline globally recognized as Southeast Asia's premier kitesurfing arena. In sharp contrast, Nha Trang is a high-rise resort city of over half a million residents set around an expansive, sheltered bay studded with nineteen mountainous islands, offering calm swimming conditions, historical Cham sanctuaries, and mineral mud bath complexes.
+Mui Ne is an elongated, low-slung coastal strip stretching ten kilometers along Lam Dong Province's (formerly Binh Thuan) coastal road. Here, windswept Sahara-style sand dunes meet a windswept coastline globally recognized as Southeast Asia's premier kitesurfing arena. In sharp contrast, Nha Trang is a high-rise resort city of over half a million residents set around an expansive, sheltered bay studded with nineteen mountainous islands, offering calm swimming conditions, historical Cham sanctuaries, and mineral mud bath complexes.
 
 ```
 COASTAL GEOGRAPHIC ORIENTATION & ACCESS

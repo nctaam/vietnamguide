@@ -7,11 +7,11 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1542
+word_count: 1552
 ---
 # Where to Stay in Kon Tum (2026): Best River & Town Stays
 
-Kon Tum sits at 525 meters elevation inside a wide alluvial basin carved by the westward-flowing Dak Bla River. Unlike the chilly pine ridges of [Mang Den](/destinations/mang-den-travel-guide/) 55 km northeast on National Highway 24 (`QL24`), Kon Tum City warms to 28°C to 33°C during the day and cools to 18°C to 22°C after sunset. Most travelers treat the provincial capital of [Kon Tum](/destinations/where-to-stay-in-kon-tum/) as a two-night cultural anchor between [Pleiku](/destinations/where-to-stay-in-pleiku/) (48 km south on `QL14`, 55 minutes by car) and the high-altitude passes leading toward Quang Ngai or Kham Duc.
+Kon Tum sits at 525 meters elevation inside a wide alluvial basin carved by the westward-flowing Dak Bla River. Unlike the chilly pine ridges of [Mang Den](/destinations/mang-den-travel-guide/) 55 km northeast on National Highway 24 (`QL24`), Kon Tum City warms to 28°C to 33°C during the day and cools to 18°C to 22°C after sunset. Most travelers treat [Kon Tum](/destinations/where-to-stay-in-kon-tum/) (the former provincial capital, merged into expanded Quang Ngai Province in July 2025) as a two-night cultural anchor between [Pleiku](/destinations/where-to-stay-in-pleiku/) (48 km south on `QL14`, 55 minutes by car) and the high-altitude passes leading toward coastal Quang Ngai or Kham Duc.
 
 Picking the right street matters here. Freight trucks hauling rubber, cassava, and coffee beans rumble down the outer `Phan Dinh Phung` (`QL14`) bypass at 03:00 AM, whereas the riverfront avenues of `Bach Dang` and `Nguyen Hue` turn remarkably quiet by 21:30. Because Pleiku Airport (`PXU`) is the nearest commercial airfield at 45 km south (45 to 50 minutes via `QL14`; taxi fare 450,000 to 550,000 VND / $18.00 to $22.00 USD), your choice of accommodation determines whether you can walk to the 1913 Wooden Cathedral and Bahnar communal houses (`Nhà Rông`) or need to rent a 110cc scooter (120,000 to 150,000 VND / $4.80 to $6.00 USD per day) immediately upon arrival.
 

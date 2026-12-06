@@ -7,11 +7,11 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1806
+word_count: 1815
 ---
 # Phong Nha Travel Guide: Caves, Seasons and Route Fit
 
-Set along the limestone spine of the Annamite Range in Quảng Bình province, **Phong Nha - Ke Bang National Park** protects 85,754 hectares of core karst plateau and 195,400 hectares of buffer rainforest dating back 400 million years—making it the oldest major karst massif in Asia. Inscribed as a UNESCO World Heritage Site in 2003 for its geological evolution and expanded in 2015 for terrestrial biodiversity, the park contains more than 400 surveyed caverns spanning 220 km of underground passages, including **Hang Son Doong** (the planet's largest cave chamber by volume) and **Hang En** (the third largest).
+Set along the limestone spine of the Annamite Range in Quang Tri Province (formerly Quang Binh), **Phong Nha - Ke Bang National Park** protects 85,754 hectares of core karst plateau and 195,400 hectares of buffer rainforest dating back 400 million years—making it the oldest major karst massif in Asia. Inscribed as a UNESCO World Heritage Site in 2003 for its geological evolution and expanded in 2015 for terrestrial biodiversity, the park contains more than 400 surveyed caverns spanning 220 km of underground passages, including **Hang Son Doong** (the planet's largest cave chamber by volume) and **Hang En** (the third largest).
 
 Because Phong Nha town (Sơn Trạch) sits 45 km inland west of the coastal QL1A highway and railway junction at **Dong Hoi**, adding it to a Vietnam itinerary requires a deliberate 2-day to 3-day detour. This guide evaluates whether Phong Nha fits your route, compares accessible boardwalk caves against multi-day jungle expeditions, and details the October–November flood window that regularly submerges river cave entrances.
 
@@ -19,7 +19,7 @@ Because Phong Nha town (Sơn Trạch) sits 45 km inland west of the coastal QL1A
 
 - **Strong Yes — If You Have 12+ Days in Vietnam and Visit Between February and August:** Allocate **2 nights to 3 nights** in Sơn Trạch or Bồng Lai Valley. Spend Day 1 combining **Paradise Cave** (**270,000 VND**) and **Phong Nha Cave** (**150,000 VND** ticket plus shared **700,000 VND** boat) or the **Dark Cave** zip-line and mud bath (**450,000 VND**). Spend Day 2 on a 1-day or 2-day jungle cave trek such as **Tu Lan** (**2,000,000 VND**) or **Hang En** (**8,500,000 VND** to **9,200,000 VND**).
 - **Conditional, If You Only Want Easy Boardwalk Sightseeing:** You do not need technical rope skills to appreciate Phong Nha. The 1.0 km lit wooden boardwalk inside Paradise Cave and the 20-minute Son River dragon boat glide into Phong Nha Cave require only moderate stair climbing.
-- **Clean Skip, If Your Trip Is Under 10 Days or Falls in Peak Flood Season (October 1 to November 15):** Diverting 45 km inland from Ga Đồng Hới consumes two 10-hour overnight train legs or domestic flight buffers. Furthermore, autumn tropical depressions dump 400 mm to 700 mm of rain across Quảng Bình, raising the Son River by 4 meters to 6 meters and shutting wet caves completely.
+- **Clean Skip, If Your Trip Is Under 10 Days or Falls in Peak Flood Season (October 1 to November 15):** Diverting 45 km inland from Ga Đồng Hới consumes two 10-hour overnight train legs or domestic flight buffers. Furthermore, autumn tropical depressions dump 400 mm to 700 mm of rain across northern Quang Tri (formerly Quảng Bình), raising the Son River by 4 meters to 6 meters and shutting wet caves completely.
 
 > [!WARNING]
 > **Critical Monsoon Flood Window (Late September to Mid-November):** During peak Central Vietnam storms, water levels inside Phong Nha Cave and Dark Cave rise rapidly, submerging cave mouths up to the limestone roof. Even dry higher-elevation caverns like Paradise Cave can become unreachable when floodwaters submerge low-lying bridges along Provincial Road ĐT20. Always verify live park operation status 48 hours before boarding a train to Dong Hoi in autumn.

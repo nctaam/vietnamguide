@@ -7,11 +7,11 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1909
+word_count: 1974
 ---
 # Phu Quoc vs Nha Trang: Which Beach Is Better?
 
-When choosing a dedicated beach holiday in Vietnam, travelers compare two primary coastal hubs: **Phú Quốc**, a 574-square-kilometer island in the Gulf of Thailand off southwestern Kiên Giang Province, and **Nha Trang**, a high-rise mainland coastal city of 430,000 residents on the South Central Coast in Khánh Hòa Province.
+When choosing a dedicated beach holiday in Vietnam, travelers compare two primary coastal hubs: **Phú Quốc**, a 574-square-kilometer island in the Gulf of Thailand off southwestern An Giang Province (formerly Kien Giang), and **Nha Trang**, a high-rise mainland coastal city of 430,000 residents on the South Central Coast in Khánh Hòa Province.
 
 Although both destinations offer international airports, multi-island snorkel boat trips, record-setting sea cable cars, and fresh live seafood, they operate under opposite climatic cycles, entry visa rules, and urban spatial layouts.
 
@@ -22,17 +22,17 @@ PHU QUOC VS NHA TRANG SPATIAL & LOGISTICAL ARCHITECTURE (2026)
 ========================================================================================
 [PHÚ QUỐC ISLAND (Gulf of Thailand - 50 km North-to-South Axis)]
 ├── PQC International Airport -> Dương Đông Center: 10 km north (15–20 mins)
-│   ├── Free VinBus EV1 / EV2 (0 VND) OR Grab Car (150,000–200,000 VND / $5.90–$7.85 USD)
+│   ├── VinBus Route 17 / 19 (20,000–50,000 VND) OR Grab Car (150,000–200,000 VND / $5.90–$7.85 USD)
 ├── West Coast (Sunset): Bãi Trường (20 km) & Ông Lang (Direct hotel-to-sand access)
 ├── East Coast (Powder White Sand): Bãi Sao & Bãi Khem (25 km south of Dương Đông)
-└── An Thới South Hub: Hòn Thơm Cable Car (7,899.9 meters, 650,000 VND / $25.50 USD)
+└── An Thới South Hub: Hòn Thơm Cable Car (7,899.9 meters, 850,000 VND / $32.70 USD)
 
 [NHA TRANG MAINLAND CITY (South Central Coast - 6 km Urban Crescent)]
 ├── Cam Ranh Airport (CXR) -> Trần Phú Strip: 35 km north (40–45 mins)
 │   ├── Đất Mới Bus #18 (65,000 VND / $2.55 USD) OR Grab/Taxi (300,000–380,000 VND / $11.80–$14.90)
 ├── Urban Core: High-rise hotels cross 4-lane Trần Phú Boulevard to 6 km public sand beach
 ├── Heritage & Mud Baths: Po Nagar Towers (30,000 VND) & I-Resort (350,000–450,000 VND)
-└── Cầu Đá / Vĩnh Trường Pier: Hòn Tre VinWonders Cable Car (950,000 VND / $37.25 USD) & Hòn Mun
+└── Cầu Đá / Vĩnh Trường Pier: Hòn Tre VinWonders Cable Car (1,050,000 VND / $40.40 USD) & Hòn Mun
 ========================================================================================
 ```
 
@@ -42,17 +42,17 @@ PHU QUOC VS NHA TRANG SPATIAL & LOGISTICAL ARCHITECTURE (2026)
 
 The verified specification table below compares microclimates, airport transfers, visa regulations, island tours, and 2026 statutory tariffs in VND and USD.
 
-| Comparison Dimension | Phú Quốc Island (PQC, Kiên Giang) | Nha Trang City (CXR, Khánh Hòa) |
+| Comparison Dimension | Phú Quốc Island (PQC, An Giang, formerly Kiên Giang) | Nha Trang City (CXR, Khánh Hòa) |
 | :--- | :--- | :--- |
 | **Geographic Footprint** | 574 km² island in Gulf of Thailand (50 km long) | Mainland coastal city along 6 km Nha Trang Bay |
 | **Peak Dry Season Window** | **November to April** (27°C–31°C, calm flat west sea) | **January to August** (26°C–34°C, 8-month sunny window) |
 | **Peak Rainy / Monsoon Window** | **July to September** (Southwest monsoon swells & rain) | **October to December** (Northeast monsoon & typhoon rain) |
 | **International Visa Policy** | **30-day universal visa exemption** (direct PQC arrivals) | Standard bilateral exemption or **$25 / $50 USD 90-day e-Visa** |
 | **Airport to Hotel Distance** | PQC to Dương Đông / Long Beach: **10 km (15–20 minutes)** | CXR to Trần Phú Strip: **35 km (40–45 minutes)** |
-| **Airport Public Bus Tariff** | **0 VND ($0.00 USD)** on electric VinBus Routes EV1 & EV2 | **65,000 VND ($2.55 USD)** on Đất Mới Airport Bus #18 |
+| **Airport Public Bus Tariff** | **20,000–50,000 VND ($0.80–$2.00 USD)** on electric VinBus Routes 17 & 19 (paid since Jan 1, 2026) | **60,000–65,000 VND ($2.30–$2.55 USD)** on Đất Mới Airport Bus #18 |
 | **Airport Grab / Taxi Tariff** | **150,000 – 200,000 VND ($5.90 – $7.85 USD)** to Dương Đông | **300,000 – 380,000 VND ($11.80 – $14.90 USD)** to Trần Phú |
 | **Beachfront Access Model** | Direct garden-to-sand resorts; zero road between bed & sea | Cross 4-to-6-lane Trần Phú Boulevard to public beach |
-| **Over-Sea Cable Car Tariff** | Hòn Thơm (**7,899.9 meters**, 15 mins): **650,000 VND ($25.50 USD)** | VinWonders Hòn Tre (3,320 meters): **950,000 VND ($37.25 USD)** |
+| **Over-Sea Cable Car Tariff** | Hòn Thơm (**7,899.9 meters**, 15 mins): **850,000 VND ($32.70 USD)** | VinWonders Hòn Tre (3,320 meters): **1,050,000 VND ($40.40 USD)** |
 | **3-Island Boat Tour Cost** | An Thới Canoe (Gầm Ghì/Mây Rút): **650,000–950,000 VND ($25.50–$37.25)** | Nha Trang Bay (Hòn Mun/Hòn Tằm): **550,000–850,000 VND ($21.60–$33.30)** |
 | **Signature Cultural / Spa Stop** | Hàm Ninh Fishing Pier & Pepper Farms (**0 VND** entry) | Po Nagar Towers (**30,000 VND / $1.20**) & I-Resort (**350k–450k VND**) |
 | **Average Daily Budget (Mid)** | 1,600,000 – 2,800,000 VND ($62.75 – $110.00 USD) per day | 1,100,000 – 1,950,000 VND ($43.15 – $76.50 USD) per day |
@@ -77,14 +77,14 @@ Because Phú Quốc sits sheltered inside the Gulf of Thailand at 10°N latitude
 
 ### 1. Entry Visa Rules: 30-Day Universal Exemption vs Standard E-Visa
 - **Phú Quốc Special Economic Zone (30-Day Universal Exemption):** Under Vietnam's coastal economic zone regulations, foreign nationals of **every passport nationality** flying directly into **Phú Quốc International Airport (PQC)** from an international origin (such as Bangkok, Kuala Lumpur, Seoul, Taipei, or Singapore), or transiting directly through the international airside zone at Hanoi (HAN) or Ho Chi Minh City (SGN) onto a connecting PQC flight, receive an automatic **30-day visa exemption at 0 USD cost**. Travelers using this exemption must remain on Phú Quốc Island for their entire stay.
-- **Nha Trang / Cam Ranh (Standard National Visa Rules):** Arriving at **Cam Ranh International Airport (CXR)** or visiting mainland cities alongside Phú Quốc requires either qualifying for a bilateral visa waiver (15 to 45 days for UK, France, Germany, Spain, Italy, Japan, South Korea, and ASEAN citizens) or obtaining a **90-day Vietnam e-Visa ($25 USD single-entry / 635,000 VND or $50 USD multiple-entry / 1,270,000 VND)** at least 5 business days prior to departure.
+- **Nha Trang / Cam Ranh (Standard National Visa Rules):** Arriving at **Cam Ranh International Airport (CXR)** or visiting mainland cities alongside Phú Quốc requires either qualifying for a 45-day unilateral visa exemption (24 countries under Resolutions 44/NQ-CP & 229/NQ-CP), a 14–90 day bilateral exemption (ASEAN & partners), or obtaining a **90-day Vietnam e-Visa ($25 USD single-entry / ~650,000 VND or $50 USD multiple-entry / ~1,300,000 VND)** via `evisa.gov.vn` at least 5 business days prior to departure.
 
 > [!IMPORTANT]
-> **Phú Quốc 30-Day Visa Exemption Transit Rule:** To qualify for the 30-day visa-free stay when flying via Hanoi (HAN) or Ho Chi Minh City (SGN), you must book a coordinated transfer where you stay airside or transfer directly to the domestic terminal under airline escort with a confirmed outward international ticket departing from Phú Quốc (PQC) within 30 days. If you plan to visit Ho Chi Minh City, Da Nang, or Nha Trang before or after Phú Quốc, apply for the standard $25 USD (635,000 VND) 90-day Vietnam e-Visa prior to travel.
+> **Phú Quốc 30-Day Visa Exemption Transit Rule:** To qualify for the 30-day visa-free stay when flying via Hanoi (HAN) or Ho Chi Minh City (SGN), you must remain strictly inside the international transit area without clearing mainland immigration and hold a confirmed outward international ticket departing from Phú Quốc (PQC) within 30 days. If you book separate tickets requiring mainland immigration clearance or plan to visit Ho Chi Minh City, Da Nang, or Nha Trang before or after Phú Quốc, apply for the standard $25 USD (~650,000 VND) 90-day Vietnam e-Visa prior to travel.
 
 ### 2. Airport Transfer Distances, Transit Times & 2026 Tariffs
 - **Phú Quốc Airport (PQC) to Dương Đông & Long Beach (10 km, 15–20 minutes):**
-  - **VinBus Electric Shuttle (Routes EV1 / EV2 / 17 / 19):** Operates 24/7 every 15 to 30 minutes linking PQC Airport with Long Beach (Trần Hưng Đạo Street), Dương Đông town, and Grand World in the north. Currently **0 VND ($0.00 USD)** complimentary fare.
+  - **VinBus Electric Shuttle (Routes 17 & 19):** Operates every 15 to 30 minutes linking PQC Airport with Long Beach (Trần Hưng Đạo Street), Dương Đông town, and Grand World in the north. External public routes switched from free to paid on January 1, 2026 (**20,000–50,000 VND / $0.80–$2.00 USD** per trip; internal North Island V-series shuttles inside Grand World/VinWonders/Safari remain free).
   - **Grab Car / Xanh SM Electric Taxi:** **150,000 to 200,000 VND ($5.90 to $7.85 USD)** for the 10 km, 15-to-20-minute ride to Dương Đông; **280,000 to 350,000 VND ($11.00 to $13.70 USD)** for the 18 km, 25-minute ride south to Sunset Town (An Thới).
 - **Cam Ranh Airport (CXR) to Nha Trang Trần Phú Strip (35 km, 40–45 minutes):**
   - **Đất Mới Public Airport Bus (Route #18):** White-and-yellow air-conditioned buses depart right outside the CXR domestic and international arrival curb every 30 minutes from 05:30 to 21:30, driving 35 km north along Nguyễn Tất Thành coastal boulevard and Trần Phú Street to Yersin Stadium. Official tariff: **65,000 VND ($2.55 USD)** per passenger.
@@ -109,17 +109,17 @@ Because Phú Quốc sits sheltered inside the Gulf of Thailand at 10°N latitude
 
 | Attraction / Excursion | Location & Distance | Official 2026 Tariff (VND / USD) | Duration & Key Inclusions |
 | :--- | :--- | :--- | :--- |
-| **Hòn Thơm 3-Rope Cable Car** | An Thới Station, 25 km south of Dương Đông (PQC) | **650,000 VND ($25.50 USD)** round-trip adult | **7,899.9 meters** (15 mins) + Aquatopia Water Park entry |
+| **Hòn Thơm 3-Rope Cable Car** | An Thới Station, 25 km south of Dương Đông (PQC) | **850,000 VND ($32.70 USD)** round-trip adult | **7,899.9 meters** (15 mins) + Aquatopia Water Park entry |
 | **Phú Quốc 3-Island Speedboat** | Departs An Thới Port (Hòn Móng Tay, Gầm Ghì, Mây Rút) | **650,000 – 950,000 VND ($25.50 – $37.25 USD)** | 08:30 – 16:30 (8 hours); hotel pickup, snorkel gear, 8-dish lunch |
-| **VinWonders Nha Trang Cable Car** | Vĩnh Trường Terminal -> Hòn Tre Island (3,320 meters) | **950,000 VND ($37.25 USD)** full park + cable car | 08:30 – 21:00; includes round-trip sea cable car, coasters, water park |
+| **VinWonders Nha Trang Cable Car** | Vĩnh Trường Terminal -> Hòn Tre Island (3,320 meters) | **1,050,000 VND ($40.40 USD)** full park + cable car | 08:30 – 21:00; includes round-trip sea cable car, coasters, water park |
 | **Nha Trang 3-Island Canoe Tour** | Departs Vĩnh Trường Pier (Hòn Mun, Làng Chài, Hòn Tằm) | **550,000 – 850,000 VND ($21.60 – $33.30 USD)** | 08:00 – 15:30 (7.5 hours); speedboat, snorkel mask, lunch, mud bath option |
 | **Po Nagar Chăm Towers** | 2 Tháng 4 Street, 2.5 km north of Trần Phú Bridge | **30,000 VND ($1.20 USD)** entrance ticket | 06:00 – 17:30 daily; 8th–12th century brick Hindu sanctuary |
 | **I-Resort Mineral Mud Bath** | Tổ 19 Xuân Ngọc, Vĩnh Ngọc (7 km north, 15 mins Grab) | **350,000 – 450,000 VND ($13.70 – $17.65 USD)** | 08:00 – 17:30 daily; 20-min warm mineral mud tub + hot waterfalls |
 | **PADI 2-Tank Scuba Dive** | Hòn Mun Marine Protected Area (10 km offshore Nha Trang) | **1,650,000 – 2,150,000 VND ($65.00 – $85.00 USD)** | 07:30 – 13:30; 2 boat dives (12m–18m depth), dive master, equipment |
 
 ### Comparing the Two Over-Sea Cable Cars
-- **Phú Quốc Hòn Thơm Cable Car (650,000 VND / $25.50 USD):** Spans **7,899.9 meters** across four islands from Sunset Town (An Thới) to Hòn Thơm Island in 15 minutes at 70 meters to 160 meters altitude. The 650,000 VND ($25.50 USD) adult ticket (500,000 VND / $19.60 USD for children 100–140 cm) includes entry to Aquatopia Water Park and Exotica Village roller coasters. A combo ticket adding the mango buffet lunch costs 900,000 VND ($35.30 USD).
-- **VinWonders Nha Trang Hòn Tre Cable Car (950,000 VND / $37.25 USD):** Reopened with high-capacity 8-seat cabins spanning **3,320 meters** across Nha Trang Bay in 12 minutes. The 950,000 VND ($37.25 USD) standard adult pass covers round-trip cable car or high-speed ferry transport plus unlimited rides across the 50-hectare Hòn Tre theme park, alpine coaster, botanical domes, and Tata evening multimedia show. Evening-only passes after 16:00 cost 660,000 VND ($25.90 USD).
+- **Phú Quốc Hòn Thơm Cable Car (850,000 VND / $32.70 USD):** Spans **7,899.9 meters** across four islands from Sunset Town (An Thới) to Hòn Thơm Island in 15 minutes at 70 meters to 160 meters altitude. The 850,000 VND ($32.70 USD) adult ticket (700,000 VND / $26.90 USD for children 100–140 cm) includes entry to Aquatopia Water Park and Exotica Village roller coasters. A combo ticket adding the mango buffet lunch costs 1,150,000 VND ($44.25 USD).
+- **VinWonders Nha Trang Hòn Tre Cable Car (1,050,000 VND / $40.40 USD):** Reopened with high-capacity 8-seat cabins spanning **3,320 meters** across Nha Trang Bay in 12 minutes. The 1,050,000 VND ($40.40 USD) standard adult pass (800,000 VND / $30.80 USD for children 1.0m–1.4m and seniors 60+) covers round-trip cable car or high-speed ferry transport plus unlimited rides across the 50-hectare Hòn Tre theme park, alpine coaster, botanical domes, and Tata evening multimedia show. Evening-only passes after 16:00 cost 660,000 VND ($25.40 USD).
 
 ### Scuba Diving, Snorkeling & Wellness Deep-Dive
 - **Hòn Mun Marine Protected Area (Nha Trang):** Divers prioritizing underwater topography and depth choose Nha Trang. Situated 10 km southeast of Cầu Đá / Vĩnh Trường Pier (45 minutes by wooden dive boat or 20 minutes by speedboat), Hòn Mun features drop-offs descending 18 meters to 28 meters around Madonna Rock and Moray Beach. PADI 2-tank morning excursions cost **1,650,000 to 2,150,000 VND ($65.00 to $85.00 USD)**, and 3-day PADI Open Water certification courses cost **8,500,000 to 9,800,000 VND ($333.00 to $384.00 USD)**.
@@ -148,7 +148,7 @@ Because Phú Quốc sits sheltered inside the Gulf of Thailand at 10°N latitude
 1. **Choose Phú Quốc Island If:**
    - You are traveling between **November and April** and want calm, warm west-coast waters with direct hotel-to-sand beach access.
    - You are flying directly from an international hub (Bangkok, Seoul, Kuala Lumpur, Taipei, Singapore) and want to use the **30-day universal visa exemption ($0 USD visa cost)**.
-   - You want a 15-minute airport transfer (0 VND on VinBus or 150,000 VND / $5.90 USD by Grab) and prefer riding the **7,899.9-meter Hòn Thơm Cable Car** (650,000 VND / $25.50 USD).
+   - You want a 15-minute airport transfer (20,000–50,000 VND on VinBus or 150,000 VND / $5.90 USD by Grab) and prefer riding the **7,899.9-meter Hòn Thơm Cable Car** (850,000 VND / $32.70 USD).
 2. **Choose Nha Trang If:**
    - You are traveling during **May, June, July, or August**, when Phú Quốc experiences Southwest Monsoon rains but Nha Trang enjoys dry, sunny skies.
    - You want a walkable coastal city with 3-to-4-star hotels priced at **650,000 to 1,150,000 VND ($25.50 to $45.00 USD)** per night, late-night beach clubs (Sailing Club, Louisiane Brewhouse), **Po Nagar Chăm Towers** (30,000 VND / $1.20 USD), and **I-Resort mineral mud baths** (350,000 to 450,000 VND / $13.70 to $17.65 USD).
@@ -160,10 +160,10 @@ Use [Phu Quoc Beaches Guide: 7 Best Beaches & Coast Map (2026)](/destinations/ph
 ## Frequently Asked Questions
 
 ### Can I visit both Phú Quốc and Nha Trang on the same trip without a visa?
-No. The 30-day universal visa exemption applies **only** if you enter and exit Vietnam exclusively via Phú Quốc (PQC). If you fly from Phú Quốc to Nha Trang (Cam Ranh CXR), Ho Chi Minh City, or Hanoi, you must hold either a valid bilateral passport visa exemption or a standard **$25 USD (635,000 VND) 90-day Vietnam e-Visa** before boarding your flight.
+No. The 30-day universal visa exemption applies **only** if you enter and exit Vietnam exclusively via Phú Quốc (PQC). If you fly from Phú Quốc to Nha Trang (Cam Ranh CXR), Ho Chi Minh City, or Hanoi, you must hold either a valid unilateral/bilateral passport visa exemption or a standard **$25 USD (~650,000 VND) 90-day Vietnam e-Visa** before boarding your flight.
 
 ### Which destination is better for families with young children?
-Both work well depending on the month. From November to April, **Phú Quốc** offers calmer, shallow beachfront resorts with zero road crossings, plus VinWonders, Vinpearl Safari (650,000 to 750,000 VND / $25.50 to $29.40 USD), and the free VinBus network. From May to August, **Nha Trang** (or its quiet Bãi Dài resort strip near Cam Ranh) provides sunny summer weather, VinWonders Hòn Tre (950,000 VND / $37.25 USD), and gentle warm mineral pools at I-Resort.
+Both work well depending on the month. From November to April, **Phú Quốc** offers calmer, shallow beachfront resorts with zero road crossings, plus VinWonders (1,050,000 VND / $40.40 USD), Vinpearl Safari (950,000 VND / $36.55 USD; or 1,500,000 VND / $57.70 USD combo), and the electric VinBus network. From May to August, **Nha Trang** (or its quiet Bãi Dài resort strip near Cam Ranh) provides sunny summer weather, VinWonders Hòn Tre (1,050,000 VND / $40.40 USD), and gentle warm mineral pools at I-Resort.
 
 ### How much more expensive is Phú Quốc compared to Nha Trang in 2026?
-On average, accommodations, dining, and private taxis on Phú Quốc cost **25% to 40% more** than equivalent services in mainland Nha Trang because consumer supplies are barged across from Rạch Giá and Hà Tiên. However, using Phú Quốc's free **VinBus EV1/EV2** electric buses (0 VND) and eating in Dương Đông town reduces daily island spending to within 15% of Nha Trang levels.
+On average, accommodations, dining, and private taxis on Phú Quốc cost **25% to 40% more** than equivalent services in mainland Nha Trang because consumer supplies are barged across from Rạch Giá and Hà Tiên. However, using Phú Quốc's electric **VinBus Routes 17 & 19** (20,000–50,000 VND) and eating in Dương Đông town reduces daily island spending to within 15% of Nha Trang levels.

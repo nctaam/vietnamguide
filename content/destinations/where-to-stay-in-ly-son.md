@@ -79,7 +79,7 @@ Budgeting your island stay requires pairing nightly room rates with mainland-to-
 | **Chu Lai Airport (VCL) → Sa Ky Port** | 45 km | 50 minutes | 550,000 VND to 650,000 VND ($22.00–$26.00) | Pre-book a 4-seat sedan; metered taxis cost more. |
 | **Quang Ngai Station → Sa Ky Port** | 20 km | 30 minutes (car) / 45 minutes (Bus #03) | 260,000 VND to 320,000 VND ($10.40–$12.80) | Public Bus #03 costs 30,000 VND ($1.20) hourly. |
 | **Da Nang (DAD) → Sa Ky Port** | 135 km | 2.5 hours | 1,400,000 VND to 1,700,000 VND ($56.00–$68.00) | See our [Da Nang to Ly Son transport guide](/plan/da-nang-to-ly-son-transport/). |
-| **Sa Ky Port → Ben Dinh Pier (Ferry)** | 30 km | 30–35 minutes | 200,000 VND to 240,000 VND ($8.00–$9.60) | Add 20,000 VND ($0.80) Sa Ky port departure fee. |
+| **Sa Ky Port → Ben Dinh Pier (Ferry)** | 28 km (15 nm) | 35–40 minutes | 160,000 VND to 182,000 VND Eco / 216,000 VND VIP ($6.15–$8.30) | Add mandatory 22,000 VND ($0.85) Sa Ky port departure fee (total ~182,000–205,000 VND Eco). |
 | **Big Island → Little Island (Canoe)** | 5.5 km | 8–10 minutes | 120,000 VND to 140,000 VND ($4.80–$5.60) RT | Private 10-seat canoe charter runs 1,300,000 VND ($52.00). |
 | **Ben Dinh Pier → To Vo Gate & Duc Pagoda** | 2.2 km to 2.6 km | 6–8 minutes | 0 VND entry / 10,000 VND scooter parking | Flat coastal road; easy twilight scooter hop. |
 | **Ben Dinh Pier → Thoi Loi Peak & Hang Cau** | 5.2 km to 5.5 km | 14–15 minutes | 0 VND entry / 150,000 VND scooter rental | Steep climb up 169 m summit road; shift to first gear. |

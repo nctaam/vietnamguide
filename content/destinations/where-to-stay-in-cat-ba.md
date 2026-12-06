@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1480
+word_count: 1476
 ---
 # Where to Stay on Cat Ba Island (2026): Best Areas
 
@@ -52,7 +52,7 @@ CAT BA ISLAND ACCOMMODATION ZONES & TRANSIT CORRIDOR (2026)
 
 ## 1. Cat Ba Town Southeast Waterfront: 1 Thang 4 & Nui Ngoc Streets
 
-Roughly three-quarters of independent visitors base themselves in **Cat Ba Town** at the southeastern corner of the island. Transit logistics run like clockwork here. Integrated bus-plus-speedboat or ferry operators from Hanoi's Old Quarter (led by **Cat Ba Express, Good Morning Cat Ba, and Daiichi Travel**) complete the journey in 3.5 hours via the CT04 Expressway and the Dong Bai–Cai Vieng crossing (or the 3,955m Phu Long cable car, 100,000 to 150,000 VND standalone ticket). Total combo tickets cost 320,000 to 380,000 VND ($12.80 to $15.20 USD) per person and drop you right at your hotel lobby on **1 Thang 4 Street** or **Nui Ngoc Street**.
+Roughly three-quarters of independent visitors base themselves in **Cat Ba Town** at the southeastern corner of the island. Transit logistics run like clockwork here. Integrated bus-plus-speedboat or ferry operators from Hanoi's Old Quarter (led by **Cat Ba Express, Good Morning Cat Ba, and Daiichi Travel**) complete the journey in 3.5 hours via the CT04 Expressway and the Dong Bai–Cai Vieng crossing (or the 3,955m Phu Long cable car, 70,000 VND one-way standalone ticket). Total combo tickets cost 320,000 to 380,000 VND ($12.80 to $15.20 USD) per person and drop you right at your hotel lobby on **1 Thang 4 Street** or **Nui Ngoc Street**.
 
 Nui Ngoc Street runs one block behind the promenade and acts as the island's dining and service hub. Everything is walkable. Within 300 meters, you can eat at popular traveler spots (**Yummy Restaurant**, **Quiri Pub & Cocktail Bar**, and **Casa Bonita**), withdraw cash at Agribank or VietinBank ATMs, and rent automatic scooters for 120,000 to 150,000 VND ($4.80 to $6 USD) per day. Mid-range hotels along Nui Ngoc and southern 1 Thang 4 charge 600,000 to 1,800,000 VND ($24 to $72 USD) per night.
 
@@ -90,7 +90,7 @@ Review [Cat Ba Travel Guide: Island Base, Lan Ha Bay, and Park Time](/destinatio
 ## Frequently Asked Questions
 
 ### What is the fastest way from Hanoi Old Quarter to Cat Ba Island hotels in 2026?
-Book an integrated **bus + speedboat (or cable car) combo ticket** (320,000 to 380,000 VND / $12.80 to $15.20 USD, 3.5 hours total) with **Cat Ba Express, Good Morning Cat Ba, or Daiichi Travel**. Their coach picks you up in Hanoi's Old Quarter, drives along the CT04 Expressway to Dong Bai Terminal (where you cross by 7-minute speedboat or the 3,955m Phu Long cable car, 100,000 to 150,000 VND), and transfers you to an island bus that drops you directly at your Cat Ba Town or Cat Co hotel.
+Book an integrated **bus + speedboat (or cable car) combo ticket** (320,000 to 380,000 VND / $12.80 to $15.20 USD, 3.5 hours total) with **Cat Ba Express, Good Morning Cat Ba, or Daiichi Travel**. Their coach picks you up in Hanoi's Old Quarter, drives along the CT04 Expressway to Dong Bai Terminal (where you cross by 7-minute speedboat or the 3,955m Phu Long cable car, 70,000 VND one-way), and transfers you to an island bus that drops you directly at your Cat Ba Town or Cat Co hotel.
 
 ### How do I avoid the waterfront construction in Cat Ba Town in 2026?
 Skip mid-strip hotels directly on central **1 Thang 4 Street**, which face the central bay land-reclamation project. Instead, book a cliffside resort on **Cat Co 1, 2, or 3 Beaches** (1.5 km south), a quiet lakeside room on **Tung Dinh Street**, or an elevated hotel on the southern **Nui Ngoc hillside** looking south toward Lan Ha Bay.

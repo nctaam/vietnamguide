@@ -7,11 +7,11 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1873
+word_count: 1888
 ---
 # Ho Chi Minh City to Can Tho Transport: Expressway Bus, Limousine & Car
 
-Connecting the commercial hub of southern Vietnam with the provincial capital of the Mekong Delta, the 170 km transit corridor from **Ho Chi Minh City** to **Can Tho** (*Cần Thơ*) is one of the most heavily traveled routes in the country. Historically, this journey required five to six hours of stop-and-go driving along narrow, congested stretches of National Route 1A (QL1A).
+Connecting the commercial hub of southern Vietnam with the centrally-governed municipality and economic heart of the Mekong Delta, the 170 km transit corridor from **Ho Chi Minh City** to **Can Tho** (*Cần Thơ*) is one of the most heavily traveled routes in the country. Historically, this journey required five to six hours of stop-and-go driving along narrow, congested stretches of National Route 1A (QL1A).
 
 The completion of the continuous southern expressway spine—linking the **Ho Chi Minh City–Trung Luong Expressway (40 km)**, the **Trung Luong–My Thuan Expressway (51 km)**, the **My Thuan 2 Bridge (6.6 km including approaches)**, and the **My Thuan–Can Tho Expressway (23 km)** along **CT01**—has cut overland transit times down to **3.0 to 3.5 hours**.
 
@@ -41,9 +41,9 @@ Vehicles exit Ho Chi Minh City through Binh Chanh district onto the CT01 corrido
 | CT01 Expressway Segment | Distance | Typical Drive Time | Highway Toll (4-Seat / Coach) | Key Landmark & River Crossing |
 | :--- | :--- | :--- | :--- | :--- |
 | **District 1 to Binh Chanh Entry** | 18 km | 35 minutes to 50 minutes | 0 VND ($0.00 USD) | Kinh Duong Vuong Avenue and Western Bus Station junction |
-| **HCMC – Trung Luong Section** | 40 km | 30 minutes to 35 minutes | 0 VND (state-managed toll-free) | Vam Co Dong and Vam Co Tay river crossings in Long An |
+| **HCMC – Trung Luong Section** | 40 km | 30 minutes to 35 minutes | 0 VND (state-managed toll-free) | Vam Co Dong and Vam Co Tay river crossings in Tay Ninh (formerly Long An) |
 | **Trung Luong – My Thuan Section** | 51 km | 40 minutes to 45 minutes | 101,000 VND ($4.00 USD) / 180,000 VND | Cai Lay orchards and Cai Be midway rest area at Km 80 |
-| **My Thuan 2 Bridge & My Thuan – Can Tho** | 29.6 km | 25 minutes to 30 minutes | 45,000 VND ($1.80 USD) / 90,000 VND | Cable-stayed Tien River span linking Tien Giang to Vinh Long |
+| **My Thuan 2 Bridge & My Thuan – Can Tho** | 29.6 km | 25 minutes to 30 minutes | 45,000 VND ($1.80 USD) / 90,000 VND | Cable-stayed Tien River span linking Dong Thap (formerly Tien Giang) to Vinh Long |
 | **Can Tho Bridge to Ninh Kieu Wharf** | 26 km | 25 minutes to 35 minutes | 0 VND ($0.00 USD) | Hau River approach via National Route 1A into Cai Rang |
 
 After descending from the My Thuan–Can Tho expressway interchange onto National Route 1A, vehicles cross the **Can Tho Bridge (*Cầu Cần Thơ*, 2.75 km main cable-stayed span)** over the Hau River and turn directly into Can Tho Central Bus Station.
@@ -101,7 +101,7 @@ For traveling parties of three or more, or visitors landing at Tan Son Nhat Airp
 
 ## The Midway Comfort Stop: Cai Be Rest Area
 
-Virtually all coaches and limousines pause midway along the highway in Tien Giang province:
+Virtually all coaches and limousines pause midway along the highway in Dong Thap Province (formerly Tien Giang):
 - **Location**: Major rest stations, such as the large FUTA Rest Stop (*Trạm dừng chân Phúc Lộc Cái Bè*), are situated near kilometer 80 along the expressway bypass.
 - **Duration**: Drivers pause for exactly 20 minutes to allow passengers to use restrooms, stretch, and purchase snacks.
 - **Regional Specialties**: Take advantage of the stop to sample regional culinary treats:
@@ -117,7 +117,7 @@ Virtually all coaches and limousines pause midway along the highway in Tien Gian
 ## Step-by-Step Departure Protocol: Ho Chi Minh City to Can Tho
 
 ### Phase 1: Advance Reservation and Ticketing
-1. Secure your ticket at least 24 hours prior to travel, particularly for departures on Friday afternoons or Sunday evenings when thousands of delta commuters travel between the capital and the provinces.
+1. Secure your ticket at least 24 hours prior to travel, particularly for departures on Friday afternoons or Sunday evenings when thousands of delta commuters travel between Ho Chi Minh City and the Mekong Delta.
 2. Digital bookings run directly through the official FUTA smartphone application, operator portals, or multi-carrier platforms such as Vexere, where travelers should always confirm whether their Saigon hotel qualifies for free shuttle pickup before finalizing.
 3. Select your specific berth during online checkout; lower-deck berths located toward the center of the coach minimize vehicular vibration.
 
@@ -128,7 +128,7 @@ Virtually all coaches and limousines pause midway along the highway in Tien Gian
 
 ### Phase 3: The Expressway Journey
 1. Leaving Western Bus Station, the coach clears Binh Chanh traffic along Kinh Duong Vuong before accelerating onto the four-lane CT01 highway.
-2. Concrete suburbs quickly yield to irrigated paddies, canal sluice gates, and sprawling dragon fruit plots across Long An and Tien Giang provinces.
+2. Concrete suburbs quickly yield to irrigated paddies, canal sluice gates, and sprawling dragon fruit plots across Tay Ninh (formerly Long An) and Dong Thap (formerly Tien Giang) provinces.
 3. Midway through the run, drivers pause for 20 minutes at Cai Be rest stop. Refreshed passengers then reboard for the smooth crossing over the My Thuan 2 cable-stayed bridge.
 
 ### Phase 4: Arrival in Can Tho and Local Hotel Transfer
