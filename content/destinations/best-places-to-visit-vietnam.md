@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1572
+word_count: 1580
 ---
 # Best Places to Visit in Vietnam: Where to Go First
 
@@ -79,7 +79,7 @@ Connected by `50-minute` flights (`DLI`) from Ho Chi Minh City, Da Nang, and Han
 Vietnam's commercial powerhouse rewards `3 nights` of urban exploration. Combine a morning at the War Remnants Museum (`60,000 VND`, effective Oct 1, 2026) and Independence Palace (`40,000 VND` main hall or `80,000 VND` with the Exhibit Building) with a ride on the underground-to-elevated Metro Line 1 (`Bến Thành–Suối Tiên`, `7,000–20,000 VND`), an afternoon walk past the Saigon Central Post Office and Jade Emperor Pagoda (`Chùa Ngọc Hoàng`), and a half-day trip to the [Cu Chi Tunnels](/compare/cu-chi-tunnels-ben-duoc-vs-ben-dinh/) (`135,000 VND` foreign visitor rate at both Ben Duoc and Ben Dinh). From [Ho Chi Minh City](/destinations/ho-chi-minh-city-travel-guide/), head south into the [Mekong Delta](/compare/mekong-delta-overnight-vs-day-trip/), either as a `90-minute` day trip to the shaded coconut-palm canals, brick kilns, and village cycling paths of Ben Tre (`85 km`) or an overnight stay in Can Tho (`170 km`, `2.5–3 hours` by expressway coach for `165,000–220,000 VND`) to board a `05:30` dawn sampan through Cai Rang Floating Market (`350,000–500,000 VND` per private boat).
 
 ### 12. Phu Quoc (`PQC`) or Con Dao (`VCS`)
-Finish a north-to-south journey with `3 to 4 nights` on a southern island. Choose [Phu Quoc](/destinations/phu-quoc-travel-guide/) between **November and April** (`55-minute` flight from `SGN`, or `1h 15m–2h 30m` catamaran from Ha Tien and Rach Gia for `230,000–340,000 VND`) for calm west-coast sunsets at Ong Lang and Long Beach, the `7,899.9-meter` Hon Thom cable car (`850,000 VND`), and An Thoi archipelago snorkeling. Alternatively, fly `50 minutes` from `SGN` (`1,650,000–2,400,000 VND` one-way) or take the `2.5-hour` Tran De high-speed ferry (`310,000–390,000 VND`) to [Con Dao](/destinations/con-dao-travel-guide/) between **March and September** for protected coral reefs (`60,000 VND` national park entry), green sea turtle nesting on Bay Canh Island, and the historic Con Dao Prison Complex (`60,000 VND`, effective Oct 1, 2026).
+Finish a north-to-south journey with `3 to 4 nights` on a southern island. Choose [Phu Quoc](/destinations/phu-quoc-travel-guide/) between **November and April** (`55-minute` flight from `SGN`, or `1h 15m–2h 30m` catamaran from Ha Tien and Rach Gia for `230,000–340,000 VND`) for calm west-coast sunsets at Ong Lang and Long Beach, the `7,899.9-meter` Hon Thom cable car (`850,000 VND`), and An Thoi archipelago snorkeling. Alternatively, fly `50 minutes` from `SGN` (`1,650,000–2,400,000 VND` one-way, or direct from `HAN` on Vietjet C909) or take the `2.5-hour` Tran De high-speed ferry (`360,000–450,000 VND` adult Eco) to [Con Dao](/destinations/con-dao-travel-guide/) between **March and September** for protected coral reefs (`60,000 VND` national park entry), green sea turtle nesting on Bay Canh Island, and the historic Con Dao Prison Complex (`60,000 VND`, effective Oct 1, 2026).
 
 ---
 

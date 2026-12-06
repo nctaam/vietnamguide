@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1515
+word_count: 1512
 ---
 # Ho Chi Minh City to Ben Tre Transport (2026): Van & Bus
 
@@ -36,7 +36,7 @@ Because the distance between Ho Chi Minh City and Ben Tre is under 90 kilometers
 1. **Thinh Phat Limousine (*Thịnh Phát*) & Ben Tre Limousine**:
    - **Saigon Departure Office**: 255 Lê Hồng Phong, Ward 4, District 5 (40,000 VND Grab ride from District 1), plus scheduled airport pickups at **Tan Son Nhat Airport (SGN)** for an extra 50,000 VND.
    - **2026 Fare**: **150,000 to 200,000 VND ($6.00–$8.00 USD)** for middle executive massage seats; **140,000 VND** for front/rear seats.
-   - **Frequency**: Every **30 to 45 minutes** from **05:00 AM to 20:30 PM**.
+   - **Frequency**: Every **30 to 45 minutes** from **05:00 AM to 20:30**.
 2. **Thao Chau (*Thảo Châu*) & Kim Hoang (*Kim Hoàng*)**:
    - **Saigon Departure Office**: Lê Hồng Phong / Nguyễn Chí Thanh corridor (District 5 / District 10).
    - **2026 Fare**: **130,000 to 170,000 VND ($5.20–$6.80 USD)**.
@@ -64,7 +64,7 @@ If you prefer Vietnam's largest national bus carrier or are connecting onward to
 - **Critical Rule for Motorbike Riders (Motorbikes Are Banned on Expressway CT01)**: Two-wheeled vehicles are strictly prohibited from entering the **HCMC – Trung Luong Expressway (CT01)**. If riding a rented scooter from Saigon to Ben Tre, set Google Maps to **"Avoid Tolls / Motorbike Mode"** and take **National Highway QL50** south through Binh Chanh, Can Giuoc, and Go Cong into My Tho (82 km), then ride across the outer motorbike lane of the **Rach Mieu Bridge (QL60)** into Ben Tre (92 km total, 2.5 hours).
 
 > [!WARNING]
-> **Sunday Afternoon Rach Mieu Bridge Bottleneck (15:00–19:30 PM)**: Until the parallel **Rach Mieu 2 Bridge** completes full traffic diversion, the single-deck **Rach Mieu 1 Bridge (QL60)** between Ben Tre and My Tho experiences heavy weekend congestion on **Sunday afternoons between 15:00 and 19:30 PM** as delta weekenders return to Saigon. When returning from Ben Tre to Ho Chi Minh City on a Sunday, especially if catching an evening flight at SGN, depart Ben Tre **before 13:00 PM** or allow an extra 45 to 60 minutes of bridge crossing time.
+> **Sunday Afternoon Rach Mieu Bridge Bottleneck (15:00–19:30)**: Until the parallel **Rach Mieu 2 Bridge** completes full traffic diversion, the single-deck **Rach Mieu 1 Bridge (QL60)** between Ben Tre and My Tho experiences heavy weekend congestion on **Sunday afternoons between 15:00 and 19:30** as delta weekenders return to Saigon. When returning from Ben Tre to Ho Chi Minh City on a Sunday, especially if catching an evening flight at SGN, depart Ben Tre **before 13:00** or allow an extra 45 to 60 minutes of bridge crossing time.
 
 ---
 
@@ -97,7 +97,7 @@ Consult [Where to Stay in Ben Tre (2026): Best River & Eco-Stays](/destinations/
 By **9-seat VIP limousine van** or **private car** via the Ho Chi Minh City – Trung Luong Expressway (CT01) and Rach Mieu Bridge, the **85-kilometer journey takes 1.5 to 2.0 hours** under normal traffic conditions.
 
 ### Can I visit Ben Tre as a day trip from Ho Chi Minh City without a tour group?
-Yes. Take a **07:00 AM Thinh Phat or Thao Chau limousine van** (160,000 VND) from District 5, arriving in Ben Tre by **08:45 AM**. Take a 10-minute taxi to **Cai Cam Pier, Chet Say Pier, or Hung Phong Coconut Islet**, hire a private sampan and village bicycle for a 4-hour coconut canal and brick-kiln circuit (300,000–450,000 VND), eat an elephant-ear fish lunch (*cá tai tượng chiên xù*), and board the **16:00 PM limousine van** back to Saigon by **18:00 PM**.
+Yes. Take a **07:00 AM Thinh Phat or Thao Chau limousine van** (160,000 VND) from District 5, arriving in Ben Tre by **08:45 AM**. Take a 10-minute taxi to **Cai Cam Pier, Chet Say Pier, or Hung Phong Coconut Islet**, hire a private sampan and village bicycle for a 4-hour coconut canal and brick-kiln circuit (300,000–450,000 VND), eat an elephant-ear fish lunch (*cá tai tượng chiên xù*), and board the **16:00 limousine van** back to Saigon by **18:00**.
 
 ### How do I travel onward from Ben Tre to Can Tho instead of returning to Saigon?
 From **Ben Tre Bus Station (QL60)** or your homestay, book a direct **Ben Tre – Can Tho minivan or bus** (Thảo Châu, Phương Trang, or Thành Công, costing **110,000 to 150,000 VND** / $4.40–$6.00 USD) or a **private car (1,100,000–1,350,000 VND)**. The **105-kilometer cross-delta route** crosses the Ham Luong and Co Chien bridges through Vinh Long into Can Tho in **2.0 to 2.5 hours**, putting you at Ninh Kieu Wharf in time for the next morning's **Cai Rang Floating Market**.

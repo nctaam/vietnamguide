@@ -39,7 +39,7 @@ HOI AN HERITAGE GEOGRAPHY & PRESERVATION GRID
 ```
 
 > [!NOTE]
-> Hoi An enforces strict **Pedestrian-Only Hours (*Phố đi bộ*)** across the core ancient quarter every day from **09:00 to 11:00 AM** and **15:00 to 21:30 PM** (extended to **22:00 PM** in summer). Gasoline motorbikes, scooters, and cars are barred from entering the heritage perimeter during these **8.5 hours** daily, leaving the streets quiet for walkers and non-motorized bicycles.
+> Hoi An enforces strict **Pedestrian-Only Hours (*Phố đi bộ*)** across the core ancient quarter every day from **09:00 to 11:00 AM** and **15:00 to 21:30** (extended to **22:00** in summer). Gasoline motorbikes, scooters, and cars are barred from entering the heritage perimeter during these **8.5 hours** daily, leaving the streets quiet for walkers and non-motorized bicycles.
 
 ---
 
@@ -137,10 +137,10 @@ DAILY RHYTHM IN THE ANCIENT QUARTER
 ========================================================================================
 [06:00 - 08:30 AM] Quiet Morning Hours : Soft golden light, zero tour buses, local market active
 [09:00 - 11:00 AM] Pedestrian Morning  : Motorbikes banned, museums open, pleasant cycling
-[11:30 - 14:30 PM] Midday Heat Pause   : 33°C–36°C sun, streets quiet, ideal pool/beach window
-[15:00 - 17:30 PM] Afternoon Glow      : Pedestrian zone resumes, second-story cafe photography
-[18:00 - 21:00 PM] Peak Night Rush     : Heavy Da Nang tour buses, lantern boats, night market
-[21:30 - 23:00 PM] Nightfall Calm      : Day-trippers depart, quiet lantern lanes return
+[11:30 - 14:30] Midday Heat Pause   : 33°C–36°C sun, streets quiet, ideal pool/beach window
+[15:00 - 17:30] Afternoon Glow      : Pedestrian zone resumes, second-story cafe photography
+[18:00 - 21:00] Peak Night Rush     : Heavy Da Nang tour buses, lantern boats, night market
+[21:30 - 23:00] Nightfall Calm      : Day-trippers depart, quiet lantern lanes return
 ========================================================================================
 ```
 

@@ -904,6 +904,45 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         self.assertRegex(ge_css, r'\.vg-breadcrumb-item a\s*\{[^}]*min-height:\s*28px;')
         self.assertRegex(gi_css, r'\.vg-dispatch-link\s*\{[^}]*min-height:\s*32px;')
 
+    def test_stage235_wcag22_targets_overlay_clearance_and_minimalist_polish(self):
+        """Stage 235: WCAG 2.2 SC 2.5.8 target sizes, desktop/mobile dock & back-to-top clearance above cookie banner, verdict double-heading suppression, front-page H2 hierarchy, and anti-AI-slop 404 copy."""
+        css_dir = THEME_ASSETS / 'css'
+        js_dir = THEME_ASSETS / 'js'
+        theme_root = THEME_ASSETS.parent
+
+        homepage_css = (css_dir / 'homepage.css').read_text(encoding='utf-8')
+        ge_css = (css_dir / 'guide-experience.css').read_text(encoding='utf-8')
+        subpages_css = (css_dir / 'subpages.css').read_text(encoding='utf-8')
+        rb_css = (css_dir / 'toolkit-route-budget.css').read_text(encoding='utf-8')
+        calc_css = (css_dir / 'toolkit-cost-calculator.css').read_text(encoding='utf-8')
+        vc_css = (css_dir / 'toolkit-visa-checker.css').read_text(encoding='utf-8')
+        core_css = (css_dir / 'toolkit-core.css').read_text(encoding='utf-8')
+
+        self.assertRegex(homepage_css, r'\.vg-footer-links a\s*\{[^}]*min-height:\s*32px;')
+        self.assertRegex(ge_css, r'\.vg-guide-trust__item--policy a\s*\{[^}]*min-height:\s*28px;')
+        self.assertIn('.vg-concierge-verdict:has(h3)::before', ge_css)
+        self.assertIn('.vg-guide-hero:not(.wp-block-cover):not(.vg-guide-hero-cover):not(:has(.wp-block-cover)):not(:has(.vg-guide-hero-cover)) h1', ge_css)
+        self.assertNotIn('.vg-guide-trust > div:active', ge_css)
+        self.assertRegex(subpages_css, r'\.vg-copy-link,\s*\.vg-print-guide\s*\{[^}]*min-height:\s*44px;')
+        self.assertRegex(rb_css, r'\.vg-rb-btn-guide\s*\{[^}]*min-height:\s*28px;')
+        self.assertRegex(calc_css, r'\.vg-calc-slider\s*\{[^}]*height:\s*28px;')
+        self.assertRegex(vc_css, r'\.vg-vc-slider\s*\{[^}]*height:\s*28px;')
+        self.assertNotIn('border-radius: 20px;', core_css)
+
+        php_404 = (theme_root / '404.php').read_text(encoding='utf-8')
+        self.assertNotIn('Route Uncharted', php_404)
+        self.assertNotIn('Browse All Destinations', php_404)
+
+        footer_php = (theme_root / 'footer.php').read_text(encoding='utf-8')
+        self.assertIn('vg:banner-closed', footer_php)
+
+        ge_js = (js_dir / 'guide-experience.js').read_text(encoding='utf-8')
+        self.assertIn('syncDockClearance', ge_js)
+        self.assertIn('vg:banner-closed', ge_js)
+        self.assertIn("behavior: reducedMotion ? 'auto' : 'smooth'", ge_js)
+
+        self.assertIn('body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top', homepage_css)
+
 
 if __name__ == '__main__':
     unittest.main()

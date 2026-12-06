@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2268
+word_count: 2265
 ---
 # Mekong Delta Floating Markets: Cai Rang & Cai Be
 
@@ -133,9 +133,9 @@ Follow this 2-day schedule to cover river markets, islet orchards, and overland 
 
 ### Day 1: Expressway Transit, Con Son Islet & Ninh Kieu Nightlife
 * **08:00 to 10:45 AM**: Board a **FUTA Bus Lines** 34-berth sleeper bus (180,000 VND / $7.20 USD) or a **Vũ Linh Limousine** 9-seat VIP van (220,000 VND to 260,000 VND / $8.80 to $10.40 USD) from Mien Tay Bus Station in Ho Chi Minh City across the 170 km CT01 Expressway to Can Tho Central Station (followed by a free 15-minute shuttle van to your Ninh Kieu hotel).
-* **11:30 AM to 13:00 PM**: Eat lunch at **Bánh Xèo 7 Tới** (45 Hoang Quoc Viet, 3.5 km from Ninh Kieu), ordering crispy turmeric pancakes stuffed with duck meat and fresh coconut heart (*Bánh xèo củ hủ dừa*, 65,000 VND / $2.60 USD) alongside grilled snail sausages (*Ốc nướng tiêu*, 75,000 VND / $3.00 USD).
-* **14:00 to 17:30 PM**: Take an 80,000 VND ($3.20 USD) GrabCar 6 km northwest to **Binh Thuy Ancient House** (ticket 30,000 VND / $1.20 USD), then continue 2 km to **Co Bac Wharf** (ferry 20,000 VND / $0.80 USD) for a 2.5-hour afternoon walk across **Con Son Islet** (visiting the flying snakehead fish ponds for 30,000 VND / $1.20 USD and sampling seasonal pomelo and rambutan in the orchards for 40,000 VND / $1.60 USD).
-* **18:30 to 21:00 PM**: Walk along **Ninh Kieu Wharf**, visit the 1894 Cantonese **Ong Temple** (*Chùa Ông*, 21 Hai Ba Trung, free admission) beneath giant hanging coils of sandalwood incense, cross the 200-meter **Ninh Kieu Pedestrian Bridge**, and dine on charcoal-grilled snakehead fish (*Cá lóc nướng trui*, 160,000 VND / $6.40 USD) or fermented fish hotpot (*Lẩu mắm Dạ Lý*, 280,000 VND to 350,000 VND / $11.20 to $14.00 USD for two).
+* **11:30 AM to 13:00**: Eat lunch at **Bánh Xèo 7 Tới** (45 Hoang Quoc Viet, 3.5 km from Ninh Kieu), ordering crispy turmeric pancakes stuffed with duck meat and fresh coconut heart (*Bánh xèo củ hủ dừa*, 65,000 VND / $2.60 USD) alongside grilled snail sausages (*Ốc nướng tiêu*, 75,000 VND / $3.00 USD).
+* **14:00 to 17:30**: Take an 80,000 VND ($3.20 USD) GrabCar 6 km northwest to **Binh Thuy Ancient House** (ticket 30,000 VND / $1.20 USD), then continue 2 km to **Co Bac Wharf** (ferry 20,000 VND / $0.80 USD) for a 2.5-hour afternoon walk across **Con Son Islet** (visiting the flying snakehead fish ponds for 30,000 VND / $1.20 USD and sampling seasonal pomelo and rambutan in the orchards for 40,000 VND / $1.60 USD).
+* **18:30 to 21:00**: Walk along **Ninh Kieu Wharf**, visit the 1894 Cantonese **Ong Temple** (*Chùa Ông*, 21 Hai Ba Trung, free admission) beneath giant hanging coils of sandalwood incense, cross the 200-meter **Ninh Kieu Pedestrian Bridge**, and dine on charcoal-grilled snakehead fish (*Cá lóc nướng trui*, 160,000 VND / $6.40 USD) or fermented fish hotpot (*Lẩu mắm Dạ Lý*, 280,000 VND to 350,000 VND / $11.20 to $14.00 USD for two).
 
 ### Day 2: 05:00 AM Cai Rang Floating Market, Small Canals & Noodle Factory
 * **05:00 to 05:15 AM**: Meet your private wooden sampan skipper at Ninh Kieu Wharf (pre-booked for 650,000 VND / $26.00 USD for the 4-hour boat loop) or at An Binh Pier (400,000 VND / $16.00 USD).

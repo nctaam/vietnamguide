@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1742
+word_count: 1739
 ---
 # Rach Gia to Phu Quoc Ferry: Speedboat Schedules, Fares, and Sea Port Logistics
 
@@ -40,13 +40,13 @@ Ferry departures run seven days a week, coordinated between morning and early af
 07:00 AM  --->  Phu Quoc Express (Catamaran)  --->  Arrives Bai Vong: 09:15 AM
 08:00 AM  --->  Superdong Fast Ferry (Monohull) --->  Arrives Bai Vong: 10:25 AM
 10:20 AM  --->  Phu Quoc Express (Catamaran)  --->  Arrives Bai Vong: 12:40 PM
-10:45 AM  --->  Superdong Fast Ferry (Monohull) --->  Arrives Bai Vong: 13:15 PM
-13:00 PM  --->  Phu Quoc Express (Catamaran)  --->  Arrives Bai Vong: 15:20 PM
-13:45 PM  --->  Superdong Fast Ferry (Monohull) --->  Arrives Bai Vong: 16:15 PM
+10:45 AM  --->  Superdong Fast Ferry (Monohull) --->  Arrives Bai Vong: 13:15
+13:00  --->  Phu Quoc Express (Catamaran)  --->  Arrives Bai Vong: 15:20
+13:45  --->  Superdong Fast Ferry (Monohull) --->  Arrives Bai Vong: 16:15
 ```
 
 > [!NOTE]
-> During peak holiday seasons (such as Vietnamese Lunar New Year / Tet and public holiday weekends in late April and early September), operators add supplementary sailings departing at 06:30 AM and 14:30 PM. Conversely, during periods of southwest monsoonal squalls, afternoon sailings may be consolidated. Always reconfirm departure times 24 hours prior to travel.
+> During peak holiday seasons (such as Vietnamese Lunar New Year / Tet and public holiday weekends in late April and early September), operators add supplementary sailings departing at 06:30 AM and 14:30. Conversely, during periods of southwest monsoonal squalls, afternoon sailings may be consolidated. Always reconfirm departure times 24 hours prior to travel.
 
 ---
 
@@ -169,6 +169,6 @@ If a July–October monsoon depression cancels high-speed catamarans out of Rach
 
 Planning the return crossing from Phu Quoc back to the mainland requires attention to connecting transport:
 
-1. **Bai Vong Port Departure Timings:** Return ferries depart Bai Vong Port daily at **08:00 AM, 10:20 AM, 13:00 PM, and 14:00 PM**.
+1. **Bai Vong Port Departure Timings:** Return ferries depart Bai Vong Port daily at **08:00 AM, 10:20 AM, 13:00, and 14:00**.
 2. **Transit Buffer from Hotels:** Duong Dong hotels sit 20 to 25 minutes from Bai Vong Port (taxi: **150,000 to 220,000 VND**). Southern resorts in An Thoi or Sunset Town require 30 to 35 minutes (taxi: **250,000 to 320,000 VND**). Schedule your checkout to reach Bai Vong Port 40 minutes before gangway closure.
-3. **Connecting Onward to Can Tho:** Upon arriving back at Rach Gia Port around 15:30 PM, take a short 10-minute taxi (**50,000 VND**) to Rach Gia Interprovincial Bus Station (*Ben Xe Rach Gia*). Hourly FUTA buses depart throughout the evening to Can Tho Central Bus Station (2.5 hours, **140,000 to 170,000 VND**), allowing travelers to settle into Mekong Delta homestays before dinner.
+3. **Connecting Onward to Can Tho:** Upon arriving back at Rach Gia Port around 15:30, take a short 10-minute taxi (**50,000 VND**) to Rach Gia Interprovincial Bus Station (*Ben Xe Rach Gia*). Hourly FUTA buses depart throughout the evening to Can Tho Central Bus Station (2.5 hours, **140,000 to 170,000 VND**), allowing travelers to settle into Mekong Delta homestays before dinner.

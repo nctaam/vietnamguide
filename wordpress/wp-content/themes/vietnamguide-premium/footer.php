@@ -78,9 +78,16 @@ $footer_data = vg_homepage_data();
             var acceptBtn = document.getElementById('vg-cookie-accept');
             var declineBtn = document.getElementById('vg-cookie-decline');
             function closeBanner() {
+                b.setAttribute('data-vg-closing', '1');
+                document.dispatchEvent(new CustomEvent('vg:banner-closed'));
                 b.style.opacity = '0';
                 b.style.transform = 'translateY(16px)';
-                setTimeout(function() { b.style.display = 'none'; b.setAttribute('hidden', ''); }, 300);
+                setTimeout(function() {
+                    b.style.display = 'none';
+                    b.setAttribute('hidden', '');
+                    b.removeAttribute('data-vg-closing');
+                    document.dispatchEvent(new CustomEvent('vg:banner-closed'));
+                }, 300);
             }
             if (acceptBtn) {
                 acceptBtn.addEventListener('click', function() {

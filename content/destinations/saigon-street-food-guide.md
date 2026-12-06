@@ -11,7 +11,7 @@ word_count: 1619
 ---
 # Saigon Street Food Guide (2026): 15 Must-Eat Dishes, Michelin Bib Gourmand Stalls, Districts & Prices
 
-Ho Chi Minh City (**`Sài Gòn`**) is a 24-hour open-air kitchen shaped by three centuries of culinary migration—blending Mekong Delta river herbs and coconut milk, Teochew and Cantonese wok mastery from **Cholon (`District 5`)**, Cambodian noodle traditions, and French charcuterie (`pâté`, baguettes, and slow-simmered beef broths). Unlike Hanoi, where street dining winds down by `21:30 PM`, Saigon's sidewalks shift gears every four hours: smoky charcoal grills firing **`Cơm Tấm` (`broken rice with caramelized pork chops`)** and **`Bánh Mì Chảo`** at `06:00 AM`, iced sugarcane and **`Bánh Tráng Trộn`** carts at `15:00 PM`, and noisy plastic-stool feasts along **District 4's Vinh Khanh Snail Street (`Phố Ốc Vĩnh Khánh`)** stretching past midnight.
+Ho Chi Minh City (**`Sài Gòn`**) is a 24-hour open-air kitchen shaped by three centuries of culinary migration—blending Mekong Delta river herbs and coconut milk, Teochew and Cantonese wok mastery from **Cholon (`District 5`)**, Cambodian noodle traditions, and French charcuterie (`pâté`, baguettes, and slow-simmered beef broths). Unlike Hanoi, where street dining winds down by `21:30`, Saigon's sidewalks shift gears every four hours: smoky charcoal grills firing **`Cơm Tấm` (`broken rice with caramelized pork chops`)** and **`Bánh Mì Chảo`** at `06:00 AM`, iced sugarcane and **`Bánh Tráng Trộn`** carts at `15:00`, and noisy plastic-stool feasts along **District 4's Vinh Khanh Snail Street (`Phố Ốc Vĩnh Khánh`)** stretching past midnight.
 
 However, first-time visitors who restrict their eating to the tourist-facing center aisles of **Ben Thanh Market (`Chợ Bến Thành`)** or the neon bars of **`Bùi Viện`** often pay double local prices for reheated spring rolls. To eat like a Saigonese food critic in 2026, you need to know **which district owns which dish**, **what time of day each family stall operates**, and **the exact VND price benchmarks (`25,000 to 145,000 VND` / `$1.00–$5.80 USD`)**. Here is the definitive 2026 empirical field manual.
 
@@ -41,7 +41,7 @@ However, first-time visitors who restrict their eating to the tourist-facing cen
 ### 1. `Cơm Tấm Sườn Bì Chả` (`Saigon Broken Rice`): The Soul of the City
 Originally a humble farmer's meal in the Mekong Delta made from fractured rice grains (`hạt tấm`) damaged during milling, **`Cơm Tấm`** became Saigon's universal breakfast, lunch, and midnight staple. The magic lies in three elements: the slightly nutty texture of steamed broken rice drizzled with emerald **scallion oil (`mỡ hành`)**, the **charcoal-grilled pork rib chop (`sườn nướng`)** marinated in lemongrass, garlic, condensed milk, and honey, and the thick, syrupy **sweet-garlic fish sauce (`nước mắm kẹo`)** poured right over the plate.
 - **How to Order the Full Works**: Say **"Một dĩa cơm tấm sườn bì chả trứng ốp la"** (`One plate of broken rice with grilled pork chop, shredded pork skin, steamed egg-pork meatloaf, and a sunny-side-up duck egg`).
-- **Top Verified Spot**: Ride a `12-minute` GrabCar (`45,000 VND`) from District 1 to **Cơm Tấm Ba Ghiền (`84 Đặng Văn Ngữ, Phú Nhuận District`)**, the only broken-rice restaurant in Ho Chi Minh City awarded a **Michelin Bib Gourmand**. Their signature pork chop (`85,000–145,000 VND`) is nearly the size of a steak and charred over open charcoal out front from `07:30 AM to 20:30 PM`.
+- **Top Verified Spot**: Ride a `12-minute` GrabCar (`45,000 VND`) from District 1 to **Cơm Tấm Ba Ghiền (`84 Đặng Văn Ngữ, Phú Nhuận District`)**, the only broken-rice restaurant in Ho Chi Minh City awarded a **Michelin Bib Gourmand**. Their signature pork chop (`85,000–145,000 VND`) is nearly the size of a steak and charred over open charcoal out front from `07:30 AM to 20:30`.
 
 ### 2. `Bánh Mì Sài Gòn`: Three Styles for Three Appetites
 Saigon's baguette crust is thinner and shatteringly crispier than a French baguette because local bakers use a high-hydration wheat dough fermented in tropical humidity and misted with steam during baking:
@@ -50,7 +50,7 @@ Saigon's baguette crust is thinner and shatteringly crispier than a French bague
 - **The Balanced Everyday Classic (`Bánh Mì Hồng Hoa`, `54 Nguyễn Văn Tráng, District 1`)**: Located just three doors down from Huynh Hoa, **Hồng Hoa** bakes its own baguettes on-site every 20 minutes and sells a lighter, impeccably balanced roast-pork or cold-cut sandwich for **`40,000–55,000 VND` (`~$1.60–$2.20 USD`)** with zero wait.
 
 ### 3. `Ốc Sài Gòn` (`Sea Snails & Shellfish`): How to Navigate Vinh Khanh Street (`District 4`)
-Eating snails (`đi ăn ốc`) with cold `Saigon Special` beer on low plastic stools is Ho Chi Minh City's quintessential evening ritual. Cross the Calmette or Ong Lanh Bridge into **District 4 (`Phố Ốc Vĩnh Khánh`)** after `18:00 PM` (or visit Michelin-recommended **Ốc Đào** in a quiet alley at `212B/D48 Nguyễn Trãi, District 1`) and use this 4-step decoding formula (`Dish = Shellfish Name + Cooking Sauce`):
+Eating snails (`đi ăn ốc`) with cold `Saigon Special` beer on low plastic stools is Ho Chi Minh City's quintessential evening ritual. Cross the Calmette or Ong Lanh Bridge into **District 4 (`Phố Ốc Vĩnh Khánh`)** after `18:00` (or visit Michelin-recommended **Ốc Đào** in a quiet alley at `212B/D48 Nguyễn Trãi, District 1`) and use this 4-step decoding formula (`Dish = Shellfish Name + Cooking Sauce`):
 1. **`Ốc Hương Xào Bơ Tỏi`** (`Fragrant spotted Babylon sea snails wok-tossed in sweet garlic butter and golden corn kernels`, order with a `5,000 VND` crispy baguette to mop up the butter sauce!).
 2. **`Sò Điệp Nướng Mỡ Hành`** (`Half-shell sea scallops flame-grilled over charcoal with scallion oil, crispy fried shallots, and crushed roasted peanuts`).
 3. **`Nghêu Hấp Sả Ớt`** (`Clams steamed in a fragrant lemongrass, ginger, and chili broth`).
@@ -75,7 +75,7 @@ Three wrap-and-roll dishes round out a complete Saigon culinary education:
 2. **Tan Dinh Market & Dinh Cong Trang Corridor (`Phường Tân Định, Northern District 1`)**:
    - Right across from the famous **Pink Church (`Nhà Thờ Tân Định`)**, this neighborhood offers **Bánh Xèo 46A Đinh Công Tráng** by day and evening sidewalk stalls inside **Tan Dinh Market (`Chợ Tân Định`, `18:00–23:30`)** serving `Cháo Sườn` (`velvety pork-rib rice porridge`, `40,000 VND`) and `Cơm Tấm`.
 3. **Co Giang & Nguyen Thuong Hien Streets (`District 1` & `District 3`)**:
-   - Walk **Cô Giang Street** (`10 minutes` south of Ben Thanh) between `16:30 and 20:30 PM` for **Bò Lá Lốt Hoàng Yến (`121 Cô Giang`)**, **Bún Thịt Nướng Chị Tuyền (`175 Cô Giang`)**, and coconut-milk sweet soups (`Chè`).
+   - Walk **Cô Giang Street** (`10 minutes` south of Ben Thanh) between `16:30 and 20:30` for **Bò Lá Lốt Hoàng Yến (`121 Cô Giang`)**, **Bún Thịt Nướng Chị Tuyền (`175 Cô Giang`)**, and coconut-milk sweet soups (`Chè`).
 4. **Ben Nghe Street Food Market (`134 Nam Kỳ Khởi Nghĩa, District 1`, Right Beside Independence Palace)**:
    - If you are traveling with young children or nervous first-timers who want an English-menu, covered food-court intro with live acoustic music and clean restrooms (`65,000–120,000 VND/dish`), start here on Night 1 before venturing out to District 3, District 4, and District 10 on Night 2.
 
@@ -114,10 +114,10 @@ Pay attention to two sidewalk billing habits so bills never surprise you. Wet-to
 ### 1. First Step: Morning (`07:30–10:30 AM`): Skillet Bánh Mì or Michelin Broken Rice in District 3 / Phú Nhuận
 Start your morning at `07:30 AM` at historic **Bánh Mì Hòa Mã (`53 Cao Thắng, District 3`, `65,000 VND`)** for sizzling skillet eggs and cold cuts followed by a cloth-sock coffee (`25,000 VND`) five minutes away at **Cheo Leo (`109/36 Nguyễn Thiện Thuật`)**, or head to **Cơm Tấm Ba Ghiền (`84 Đặng Văn Ngữ, Phú Nhuận`, `95,000 VND`)** for charcoal-grilled pork chop over broken rice.
 
-### 2. Second Step: Afternoon (`12:30–16:30 PM`): Crispy Bánh Xèo at Tan Dinh & Takeaway Huynh Hoa Baguette
-After visiting the War Remnants Museum and Pink Church (`Nhà Thờ Tân Định`), walk 150 meters to **Bánh Xèo 46A Đinh Công Tráng** (`120,000 VND`) to wrap crispy shrimp-and-pork turmeric crepes inside fresh mustard leaves (`cải bẹ xanh`) and herbs. Around `16:00 PM`, pick up a shared **Bánh Mì Huỳnh Hoa (`26 Lê Thị Riêng`, `68,000 VND`)** or **Bò Lá Lốt Cô Liêng (`321 Võ Văn Tần`, `85,000 VND`)**.
+### 2. Second Step: Afternoon (`12:30–16:30`): Crispy Bánh Xèo at Tan Dinh & Takeaway Huynh Hoa Baguette
+After visiting the War Remnants Museum and Pink Church (`Nhà Thờ Tân Định`), walk 150 meters to **Bánh Xèo 46A Đinh Công Tráng** (`120,000 VND`) to wrap crispy shrimp-and-pork turmeric crepes inside fresh mustard leaves (`cải bẹ xanh`) and herbs. Around `16:00`, pick up a shared **Bánh Mì Huỳnh Hoa (`26 Lê Thị Riêng`, `68,000 VND`)** or **Bò Lá Lốt Cô Liêng (`321 Võ Văn Tần`, `85,000 VND`)**.
 
-### 3. Final Step: Evening (`18:30–22:00 PM`): Ho Thi Ky Flower Market & Vinh Khanh Snail Street (`District 4`)
+### 3. Final Step: Evening (`18:30–22:00`): Ho Thi Ky Flower Market & Vinh Khanh Snail Street (`District 4`)
 At dusk, stroll through the neon flower lanes of **Chợ Hồ Thị Kỷ (`District 10`)** for street skewers and Cambodian sweet soup, then ride a 10-minute GrabCar to **Ốc Oanh (`534 Vĩnh Khánh, District 4`)** or **Ốc Đào (`212B/D48 Nguyễn Trãi, District 1`)** for garlic-butter sea snails (`Ốc Hương Xào Bơ Tỏi`) and grilled scallops.
 
 ---

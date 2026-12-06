@@ -175,9 +175,9 @@
 }
 
 .vg-btn-share--qr:hover {
-  background: var(--vg-blue, #173b56);
-  border-color: var(--vg-blue, #173b56);
-  color: #ffffff;
+  background: var(--vg-blue);
+  border-color: var(--vg-blue);
+  color: var(--vg-white);
 }
 
 /* Shared Minimalist Reference Ledger & Technical Specification Tables */
@@ -352,9 +352,10 @@ details[class$="-specs"] table tbody th {
   position: relative;
   width: 100%;
   max-width: 360px;
-  background: #ffffff;
-  border-radius: 20px;
-  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  background: var(--vg-white);
+  border: 1px solid var(--vg-limestone);
+  border-radius: var(--vg-radius-lg);
+  box-shadow: var(--vg-shadow-md);
   padding: 24px;
   text-align: center;
   animation: vgCardPop 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -409,11 +410,11 @@ details[class$="-specs"] table tbody th {
 .vg-qr-img-wrap {
   width: 200px;
   height: 200px;
-  background: #ffffff;
+  background: var(--vg-white);
   padding: 10px;
-  border-radius: var(--vg-radius-lg, 12px);
-  border: 1px solid var(--vg-limestone, #e5ded1);
-  box-shadow: 0 4px 12px rgba(16, 20, 23, 0.05);
+  border-radius: var(--vg-radius-lg);
+  border: 1px solid var(--vg-limestone);
+  box-shadow: var(--vg-shadow-sm);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -442,10 +443,10 @@ details[class$="-specs"] table tbody th {
 .vg-qr-copy-btn {
   flex: 1;
   padding: 10px 16px;
-  background: var(--vg-jade, #0e6f5c);
-  color: #ffffff;
+  background: var(--vg-jade);
+  color: var(--vg-white);
   border: none;
-  border-radius: 10px;
+  border-radius: var(--vg-radius-md);
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;

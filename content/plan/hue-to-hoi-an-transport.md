@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1552
+word_count: 1547
 ---
 # Hue to Hoi An: Train, Car, Bus & Hai Van Pass
 
@@ -50,7 +50,7 @@ The 103-kilometer rail section between **Hue Station (02 Bùi Thị Xuân)** and
 
 ### Choosing Between the HD1/HD3 Heritage Train vs Standard SE Trains (2026 Timetables):
 - **The "Connecting Central Heritage" Tourist Train (HD1 & HD3)**:
-  - **Schedule**: **HD1** departs Hue at **07:45 AM** (arrives Da Nang at **10:35 AM**); **HD3** departs Hue at **14:25 PM** (arrives Da Nang at **17:40 PM**).
+  - **Schedule**: **HD1** departs Hue at **07:45 AM** (arrives Da Nang at **10:35 AM**); **HD3** departs Hue at **14:25** (arrives Da Nang at **17:40**).
   - **2026 Fare**: **207,000 to 234,000 VND (~$7.95–$9.00 USD)** standard soft seat (VIP `395,000–407,000 VND`).
   - **Why Book It**: Includes a **10-minute photo pause at Lang Co Station**, a cultural community carriage featuring live **Ca Huế traditional chamber music** and central Vietnamese snacks (bánh ít, bánh lọc), and large panoramic windows.
 - **Standard Reunification Express Trains (SE1, SE3, SE5, SE7)**:
@@ -64,7 +64,7 @@ The 103-kilometer rail section between **Hue Station (02 Bùi Thị Xuân)** and
 ## Option 3: Easy Rider Motorbike Tour vs One-Way Scooter Rental (With Luggage Transfer)
 
 Riding over the Hai Van Pass in the open mountain breeze is a highlight of central Vietnam, and one-way rental companies (Motorvina, Style Motorbikes, Le Family Riders) make luggage logistics effortless:
-- **How One-Way Luggage Forwarding Works**: You drop your heavy 24-to-28-inch suitcases at the rental office in Hue at 08:00 AM. While you ride the coastal backroads, the company transports your suitcases by van and delivers them directly to your hotel reception in Hoi An by 16:00 PM (included free in the rental/tour price).
+- **How One-Way Luggage Forwarding Works**: You drop your heavy 24-to-28-inch suitcases at the rental office in Hue at 08:00 AM. While you ride the coastal backroads, the company transports your suitcases by van and delivers them directly to your hotel reception in Hoi An by 16:00 (included free in the rental/tour price).
 - **Option 3A — Ride Pillion Behind a Licensed Easy Rider (1,250,000–1,600,000 VND / $50–$64 USD per person)**: No motorcycle license required. You sit comfortably on the back of a touring motorcycle or maxi-scooter while an experienced local guide navigates the pass and stops at the **City of Ghosts (An Bằng Cemetery, ornate multi-story ancestral tombs)**, **Elephant Springs (Suối Voi natural rock pools, 20,000 VND entry)**, **Lap An Lagoon**, **Hai Van Pass**, and **Marble Mountains**.
 - **Option 3B: Self-Drive One-Way Scooter Rental (380,000–550,000 VND / $15–$22 USD per bike)**: Available with Honda Air Blade (125cc), Honda Vision, or manual Honda XR150 (650,000 VND). Requires a valid home-country motorcycle license paired with a **1968 Vienna Convention International Driving Permit (IDP)**.
 
@@ -98,8 +98,8 @@ No. Commercial tourist buses and shared 9-seat limousine vans drive **through th
 Adding the ornate multi-story ancestral tombs of **An Bang Cemetery (*Nghĩa trang An Bằng*, the "City of Ghosts," located 35 km southeast of Hue near Phu Vang coastal lagoon)** adds roughly 45 minutes of detour driving and costs **200,000 to 250,000 VND ($8.00 to $10.00 USD)** above the standard four-stop Hai Van Pass private car rate. Adding **My Son Sanctuary** on the same day as the Hue-to-Hoi An transfer is feasible only if you depart Hue by **07:30 AM**, costs an additional **450,000 to 550,000 VND ($18 to $22 USD)** in vehicle mileage, and stretches total journey duration to **8.0 to 8.5 hours**.
 
 ### Can I travel from Hoi An to Hue in the reverse direction using the same options?
-Yes. Every transport option operates identically northbound from **Hoi An to Hue**: private sightseeing cars pick you up at your Hoi An hotel at 08:00 or 08:30 AM and climb the Hai Van Pass from south to north (1,350,000–1,650,000 VND for a 4-seater), while the northbound **Heritage Train HD2 (07:50 AM from Da Nang Station) and HD4 (15:00 PM from Da Nang Station)** run along the exact same ocean cliffs (remember to book seats on the **RIGHT / East side** of the carriage when traveling northbound from Da Nang to Hue).
+Yes. Every transport option operates identically northbound from **Hoi An to Hue**: private sightseeing cars pick you up at your Hoi An hotel at 08:00 or 08:30 AM and climb the Hai Van Pass from south to north (1,350,000–1,650,000 VND for a 4-seater), while the northbound **Heritage Train HD2 (07:50 AM from Da Nang Station) and HD4 (15:00 from Da Nang Station)** run along the exact same ocean cliffs (remember to book seats on the **RIGHT / East side** of the carriage when traveling northbound from Da Nang to Hue).
 
 
 ### What is the best time of day to cross the Hai Van Pass by car or motorbike?
-Depart Hue between **08:00 and 09:00 AM** so your vehicle reaches Lap An Lagoon around 09:30 AM and crests the 496-meter Hai Van Pass summit between **10:30 and 11:30 AM**. Morning hours offer the clearest ocean visibility across Lang Co Bay and Da Nang Bay before afternoon convective clouds build against the coastal mountains after 14:30 PM.
+Depart Hue between **08:00 and 09:00 AM** so your vehicle reaches Lap An Lagoon around 09:30 AM and crests the 496-meter Hai Van Pass summit between **10:30 and 11:30 AM**. Morning hours offer the clearest ocean visibility across Lang Co Bay and Da Nang Bay before afternoon convective clouds build against the coastal mountains after 14:30.

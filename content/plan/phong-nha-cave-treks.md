@@ -86,7 +86,7 @@ Beyond the public show caves lies Phong Nha's backcountry karst wilderness, acce
 | Tu Lan Cave System   | Oxalis Adventure   | 6,500,000 VND      | 2 Days / 1 Night| Moderate-Hard   | Jungle camp & |
 |                      |                    | (~$260.00 USD)     |                 | (12 km trek)    | waterfall swim|
 +----------------------+--------------------+--------------------+-----------------+-----------------+---------------+
-| Hang Son Doong       | Oxalis Adventure   | 80,000,000 VND     | 4 Days / 3 Nights| Demanding       | World's large-|
+| Hang Son Doong       | Oxalis Adventure   | 80,000,000 VND     | 6D5N (4D3N cave) | Demanding       | World's large-|
 | Expedition           | (Exclusive license)| (~$3,000 USD)      |                 | (Medical clear) | st subterranean|
 +----------------------+--------------------+--------------------+-----------------+-----------------+---------------+
 ```

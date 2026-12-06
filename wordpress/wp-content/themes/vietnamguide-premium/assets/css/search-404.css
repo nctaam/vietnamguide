@@ -30,18 +30,18 @@
   display: flex;
   flex-direction: column;
   padding: 22px;
-  border-radius: 12px;
-  border: 1px solid var(--vg-limestone, #e5ded1);
-  background: #FFFFFF;
+  border-radius: var(--vg-radius-md);
+  border: 1px solid var(--vg-limestone);
+  background: var(--vg-white);
   text-decoration: none;
-  box-shadow: 0 2px 10px rgba(16, 20, 23, 0.04);
-  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms ease, box-shadow 200ms ease;
+  box-shadow: var(--vg-shadow-sm);
+  transition: transform 200ms var(--vg-ease-spring), border-color 200ms ease, box-shadow 200ms ease;
 }
 
 .vg-404-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--vg-gold, #b98739);
-  box-shadow: 0 10px 28px rgba(16, 20, 23, 0.08);
+  transform: translateY(-2px);
+  border-color: var(--vg-gold);
+  box-shadow: var(--vg-shadow-md);
 }
 
 .vg-404-card:active {
@@ -437,18 +437,18 @@
   display: flex;
   flex-direction: column;
   padding: 22px;
-  border-radius: 12px;
-  border: 1px solid var(--vg-limestone, #e5ded1);
-  background: #FFFFFF;
+  border-radius: var(--vg-radius-md);
+  border: 1px solid var(--vg-limestone);
+  background: var(--vg-white);
   text-decoration: none;
-  box-shadow: 0 2px 10px rgba(16, 20, 23, 0.04);
-  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms ease, box-shadow 200ms ease;
+  box-shadow: var(--vg-shadow-sm);
+  transition: transform 200ms var(--vg-ease-spring), border-color 200ms ease, box-shadow 200ms ease;
 }
 
 .vg-search-toolkit-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--vg-gold, #b98739);
-  box-shadow: 0 10px 28px rgba(16, 20, 23, 0.08);
+  transform: translateY(-2px);
+  border-color: var(--vg-gold);
+  box-shadow: var(--vg-shadow-md);
 }
 
 .vg-search-toolkit-card:active {
@@ -517,10 +517,10 @@
 }
 
 .vg-search-itinerary-pill:hover {
-  background: #FFFFFF;
-  border-color: var(--vg-blue, #173b56);
+  background: var(--vg-white);
+  border-color: var(--vg-blue);
   transform: translateX(4px);
-  box-shadow: 0 4px 16px rgba(16, 20, 23, 0.06);
+  box-shadow: var(--vg-shadow-sm);
 }
 
 .vg-search-itinerary-pill:active {
@@ -536,8 +536,8 @@
   display: inline-block;
   padding: 4px 10px;
   border-radius: 6px;
-  background: var(--vg-blue, #173b56);
-  color: #ffffff;
+  background: var(--vg-blue);
+  color: var(--vg-white);
   font-family: var(--vg-mono, "JetBrains Mono", monospace);
   font-size: 12px;
   font-weight: 700;

@@ -1,12 +1,12 @@
 /* Interactive Route Budget Widget (.vg-route-budget-widget) */
 .vg-route-budget-widget {
-  background: var(--vg-paper, #f7f4ed);
-  border: 1px solid var(--vg-limestone, #e5ded1);
-  border-left: 4px solid var(--vg-blue, #173b56);
-  border-radius: 12px;
+  background: var(--vg-paper);
+  border: 1px solid var(--vg-limestone);
+  border-left: 4px solid var(--vg-blue);
+  border-radius: var(--vg-radius-lg);
   padding: clamp(20px, 3vw, 28px);
   margin: 32px 0;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+  box-shadow: var(--vg-shadow-sm);
 }
 
 .vg-rb-header {
@@ -300,9 +300,11 @@
 .vg-rb-btn-guide {
   display: inline-flex;
   align-items: center;
+  min-height: 28px;
+  padding-block: 4px;
   font-size: 12px;
   font-weight: 600;
-  color: var(--vg-ink, #101417);
+  color: var(--vg-ink);
   text-decoration: underline;
   text-underline-offset: 3px;
   transition: color 150ms ease;

@@ -11,7 +11,7 @@ get_header();
             <div class="vg-empty-state vg-404-container">
                 <header class="vg-section-heading">
                     <p class="vg-kicker"><?php esc_html_e('Page Not Found • Error 404', 'vietnamguide-premium'); ?></p>
-                    <h1><?php esc_html_e('Route Uncharted: The guide you requested has moved.', 'vietnamguide-premium'); ?></h1>
+                    <h1><?php esc_html_e('This travel guide has moved or no longer exists.', 'vietnamguide-premium'); ?></h1>
                 </header>
                 <p class="vg-404-lead">
                     <?php esc_html_e('The travel guide, route overview, or planning toolkit you requested is no longer located at this address. Search directly or consult our verified planning resources and guides below.', 'vietnamguide-premium'); ?>
@@ -51,9 +51,6 @@ get_header();
                 <div class="vg-empty-state__actions">
                     <a href="<?php echo esc_url(home_url('/')); ?>" class="vg-button">
                         <?php esc_html_e('Back to Homepage', 'vietnamguide-premium'); ?>
-                    </a>
-                    <a href="<?php echo esc_url(home_url('/destinations/')); ?>" class="vg-button vg-button--secondary">
-                        <?php esc_html_e('Browse All Destinations', 'vietnamguide-premium'); ?>
                     </a>
                 </div>
             </div>

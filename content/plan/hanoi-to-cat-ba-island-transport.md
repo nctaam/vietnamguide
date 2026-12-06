@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1573
+word_count: 1570
 ---
 # Hanoi to Cat Ba Island Transport: Tourist Combo Bus, Dong Bai Ferry, and Cable Car
 
@@ -79,8 +79,8 @@ Carriers operate multiple coordinated departures throughout the day:
 | Departure from Hanoi | Water Crossing (Dong Bai) | Arrival in Cat Ba Town | Recommended For |
 | :--- | :--- | :--- | :--- |
 | **07:30 – 08:00 AM** | ~10:00 AM | ~11:30 AM | Optimal for afternoon Lan Ha Bay day cruises |
-| **10:30 – 11:00 AM** | ~13:00 PM | ~14:30 PM | Convenient check-in timing at Cat Ba hotels |
-| **14:00 – 14:30 PM** | ~16:30 PM | ~18:00 PM | Late departure; catches sunset along coastal DT356 |
+| **10:30 – 11:00 AM** | ~13:00 | ~14:30 | Convenient check-in timing at Cat Ba hotels |
+| **14:00 – 14:30** | ~16:30 | ~18:00 | Late departure; catches sunset along coastal DT356 |
 
 > [!NOTE]
 > **Advance Booking Protocol**: During weekends from May through August, thousands of domestic vacationers travel to Cat Ba Island. Reserve your combo ticket at least 48 hours in advance through your hotel or directly with the bus carrier. Weekend vehicle queues at Dong Bai Pier can stretch for kilometers, making dedicated passenger speedboats vital for avoiding hours of gridlock.
@@ -111,7 +111,7 @@ A visually striking alternative involves replacing the water crossing with the *
 
 ---
 
-## Segment-by-Segment Corridor Breakdown: Hanoi Old Quarter → CT04 → Dong Bai vs Cable Car → Cat Ba Town
+## Segment-by-Segment Corridor Breakdown: Hanoi Old Quarter to CT04, Dong Bai, and Cat Ba Town
 
 To compare exact transit legs, terminal handoffs, and all-in-one combo pricing across operators, inspect the kilometer-by-kilometer breakdown below:
 
@@ -145,8 +145,8 @@ Departing Cat Ba Island to return to Hanoi follows the identical multi-modal pro
 [Hanoi Old Quarter Drop-off / Tran Quang Khai]
 ```
 
-- **Daily Return Departures**: Mainline operators (Daiichi, Cat Ba Express) schedule departures from Cat Ba Town at approximately **09:00 AM**, **12:30 PM**, and **16:00 PM**. Buses collect passengers directly from hotel lobbies along 1/4 Road, Tung Dinh Street, and Nui Ngoc Street roughly 20 to 30 minutes before the scheduled terminal departure time.
-- **Hanoi Arrival Pacing & Rush Hour Traffic**: Return buses traveling west along Expressway CT04 encounter heavy traffic when approaching the Red River crossing into Hanoi via the Vinh Tuy Bridge (*Cầu Vĩnh Tuy*) or Thanh Tri Bridge (*Cầu Thanh Trì*), particularly between 17:30 PM and 19:30 PM on Sunday evenings. If you have an onward evening flight or sleeper train booked from Hanoi, schedule a departure from Cat Ba no later than 12:30 PM to guarantee sufficient transit buffer.
+- **Daily Return Departures**: Mainline operators (Daiichi, Cat Ba Express) schedule departures from Cat Ba Town at approximately **09:00 AM**, **12:30 PM**, and **16:00**. Buses collect passengers directly from hotel lobbies along 1/4 Road, Tung Dinh Street, and Nui Ngoc Street roughly 20 to 30 minutes before the scheduled terminal departure time.
+- **Hanoi Arrival Pacing & Rush Hour Traffic**: Return buses traveling west along Expressway CT04 encounter heavy traffic when approaching the Red River crossing into Hanoi via the Vinh Tuy Bridge (*Cầu Vĩnh Tuy*) or Thanh Tri Bridge (*Cầu Thanh Trì*), particularly between 17:30 and 19:30 on Sunday evenings. If you have an onward evening flight or sleeper train booked from Hanoi, schedule a departure from Cat Ba no later than 12:30 PM to guarantee sufficient transit buffer.
 
 ---
 

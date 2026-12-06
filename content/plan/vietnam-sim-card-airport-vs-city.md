@@ -72,7 +72,7 @@ Skip small phone repair stalls displaying faded carrier logos; those are unautho
 
 ## 4. Option 2: Airport Arrival Hall Kiosks (`HAN`, `SGN`, `DAD`)
 
-Sometimes convenience wins. If your flight touches down at `00:45 AM`, city branches are shut, and paying an extra `150,000 VND` (`$6.00 USD`) at the terminal is worth getting into a taxi within `10 minutes`.
+Sometimes convenience wins. If your flight touches down at `00:45`, city branches are shut, and paying an extra `150,000 VND` (`$6.00 USD`) at the terminal is worth getting into a taxi within `10 minutes`.
 
 ### How Airport Kiosks Work
 

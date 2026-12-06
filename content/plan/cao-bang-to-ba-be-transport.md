@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1595
+word_count: 1594
 ---
 # Cao Bang to Ba Be Transport (2026): Bus vs Car
 
@@ -22,7 +22,7 @@ However, because **Ba Be Lake is a rural national park basin (Pac Ngoi and Bo Lu
 | Transport Mode | Total Duration | 2026 One-Way Cost (VND / USD) | Routing & Vehicle Type | Drops Directly at **Pac Ngoi / Bo Lu Village**? | Best For |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **1. Direct Local Minivan (Cao Bằng – Chợ Rã / Ba Bể Route)** | **4.0 to 4.5 Hours** (Morning departures 06:30–08:00 AM) | **150,000–200,000 VND** ($6.00–$8.00 USD) per passenger | 16-to-29-seat local county bus via **QL3 → Nà Phặc → TL254 / Chợ Rã** | Drops at **Cho Ra Town (Chợ Rã)** or **Pac Ngoi gate** (+50k–150k VND taxi if halting at Cho Ra) | **#1 Budget Choice for Solo Travelers & Backpackers** |
-| **2. Homestay-Booked Shared Tourist Shuttle / Limousine Van** | **3.5 to 4.0 Hours** (Departs 07:30–08:30 AM or 13:00 PM) | **250,000–350,000 VND** ($10.00–$14.00 USD) per seat | 9-to-16-seat Ford Transit van via **QL34 (Tĩnh Túc) or Nà Phặc** | **Yes: 100% Door-to-Door** (Cao Bang hotel to Pac Ngoi / Bo Lu homestay) | **#1 Best Overall Convenience for Couples & Independent Travelers** |
+| **2. Homestay-Booked Shared Tourist Shuttle / Limousine Van** | **3.5 to 4.0 Hours** (Departs 07:30–08:30 AM or 13:00) | **250,000–350,000 VND** ($10.00–$14.00 USD) per seat | 9-to-16-seat Ford Transit van via **QL34 (Tĩnh Túc) or Nà Phặc** | **Yes: 100% Door-to-Door** (Cao Bang hotel to Pac Ngoi / Bo Lu homestay) | **#1 Best Overall Convenience for Couples & Independent Travelers** |
 | **3. Private Sightseeing Car (4-Seater / 7-Seater SUV)** | **3.5 Hours** direct (or **5.0 Hours** via Pia Oac Peak detour) | **4-Seat**: 1,500,000–1,800,000 VND ($60–$72)<br>**7-Seat**: 1,800,000–2,200,000 VND ($72–$88) | Private sedan or high-clearance SUV via **QL34 / Pia Oac** or **QL3** | **Yes: 100% Door-to-Door** (can also pick up directly at **Ban Gioc Waterfall**!) | Groups of 2–4, families, or travelers transferring straight from Ban Gioc to Ba Be |
 | **4. Self-Drive or Easy Rider Motorbike (125 km Mountain Pass Route)** | **4.0 to 5.0 Hours** riding time | **Self-Drive**: 150,000–200,000 VND/day<br>**Easy Rider**: 950,000–1,250,000 VND/day | Scenic **QL34 → Nguyên Bình → Tĩnh Túc → Kolia Organic Tea → DT212 → Ba Bể** | **Yes** (Ride directly onto the lakeside lanes of Pac Ngoi & Bo Lu) | Motorbike loop riders connecting Ha Giang, Bao Lac, Cao Bang & Ba Be |
 
@@ -47,7 +47,7 @@ Because standard Hanoi-bound sleeper buses on Highway QL3 bypass Ba Be Lake (pas
 
 ### Strategy A: Book the Door-to-Door Shared Shuttle via Your Homestay (250,000–350,000 VND: Recommended)
 Every established guesthouse in Cao Bang City (*Primrose Homestay*, *Cao Bang Eco Homestay*, *Jeanne Hotel*) and every Tay stilt homestay in Ba Be Lake (*Mr. Linh's Homestay*, *Ba Be Legend*, *Quỳnh Mai Homestay*, *Huyền Hảo Homestay*) coordinates daily 16-seat Ford Transit shuttles between the two hubs:
-- **Schedule**: Morning pickup at your Cao Bang hotel between **07:30 and 08:00 AM** (arriving at your Pac Ngoi or Bo Lu homestay by **11:30 AM–12:00 PM** in time for an afternoon kayak or longboat cruise), plus an early afternoon departure at **13:00–13:30 PM**.
+- **Schedule**: Morning pickup at your Cao Bang hotel between **07:30 and 08:00 AM** (arriving at your Pac Ngoi or Bo Lu homestay by **11:30 AM–12:00 PM** in time for an afternoon kayak or longboat cruise), plus an early afternoon departure at **13:00–13:30**.
 - **Why It Beats the Public Bus**: A public bus to **Cho Ra Town (150,000 VND)** stops 16 kilometers short of Pac Ngoi village, requiring you to pay **180,000 to 250,000 VND** for a local taxi for the final 16 km park road! Booking the **250,000–300,000 VND door-to-door shuttle** drops you right at the wooden steps of your lakeshore homestay for less money overall.
 
 ### Strategy B: The Public Bus from Cao Bang Interprovincial Bus Station (150,000–200,000 VND)

@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 18
-word_count: 3562
+word_count: 3561
 ---
 # Ho Chi Minh City Travel Guide: Districts, Food & Routes (2026)
 
@@ -98,7 +98,7 @@ Completed in **1966** on the 12-hectare park grounds of the former 1868 French N
 ### 2. War Remnants Museum (`Bảo Tàng Chứng Tích Chiến Tranh`, 28 Vo Van Tan, District 3)
 Located **500 meters northwest of Independence Palace (a 6-minute walk)**, Vietnam's most visited museum (drawing over 500,000 visitors annually) presents an unvarnished account of the American War and First Indochina War.
 - **Courtyard & 3-Floor Galleries:** The walled courtyard displays captured US military aircraft and armor, including a **CH-47 Chinook helicopter, UH-1 Huey, F-5A Freedom Fighter, A-1 Skyraider, M48A3 Patton tank, and a 6,800-kg BLU-82 "Daisy Cutter" bomb**. Inside, start on the **3rd Floor** with the acclaimed **"Requiem" (`Hồi Niệm`) Photojournalism Exhibition** (curated by Horst Faas and Tim Page, honoring 134 combat photographers from 11 nations killed in Indochina, including Larry Burrows and Robert Capa), then descend to the **2nd Floor Agent Orange / Dioxin galleries** and the outdoor **Con Dao "Tiger Cage" (`Chuồng Cọp`) prison reconstruction**.
-- **2026 Hours & Tariffs:** Open **every day (including Mondays and holidays) from 07:30 to 17:30 without a midday break** (last ticket sold at 17:00). Adult admission is **60,000 VND ($2.30 USD, effective Oct 1, 2026 under HCMC Resolution 29/2026/NQ-HDND)**; children under 6 enter for **0 VND**; audio headsets rent for **80,000 VND ($3.10 USD)**. Arrive at **07:30 AM** or **14:00 PM** to avoid the 09:00 tour-bus rush. Allocate **90 minutes to 120 minutes**.
+- **2026 Hours & Tariffs:** Open **every day (including Mondays and holidays) from 07:30 to 17:30 without a midday break** (last ticket sold at 17:00). Adult admission is **60,000 VND ($2.30 USD, effective Oct 1, 2026 under HCMC Resolution 29/2026/NQ-HDND)**; children under 6 enter for **0 VND**; audio headsets rent for **80,000 VND ($3.10 USD)**. Arrive at **07:30 AM** or **14:00** to avoid the 09:00 tour-bus rush. Allocate **90 minutes to 120 minutes**.
 
 ### 3. Saigon Central Post Office, Book Street & Notre-Dame Cathedral (`Công Xã Paris`, District 1)
 - **Saigon Central Post Office (`Bưu Điện Trung Tâm Sài Gòn`, 02 Cong Xa Paris; open 07:00–19:00 Monday–Saturday, 08:00–18:00 Sunday; 0 VND entry)**: Built between **1886 and 1891** by architect Alfred Foulhoux (with green vaulted steel roof arches engineered by Gustave Eiffel's workshops), this active post office features original 1892 hand-painted telegraph maps of *Saigon et ses environs* and mahogany telephone booths.

@@ -159,20 +159,31 @@
 }
 
 .vg-calc-slider-wrapper {
-  padding: 6px 0;
+  padding: 2px 0;
 }
 
 .vg-calc-slider {
   appearance: none;
+  -webkit-appearance: none;
   display: block;
   width: 100%;
   margin: 0;
   box-sizing: border-box;
-  height: 8px;
-  background: var(--vg-limestone, #e5ded1);
-  border-radius: 4px;
+  height: 28px;
+  background: transparent;
   cursor: pointer;
-  transition: background-color 150ms ease;
+}
+
+.vg-calc-slider::-webkit-slider-runnable-track {
+  height: 8px;
+  background: var(--vg-limestone);
+  border-radius: var(--vg-radius-sm);
+}
+
+.vg-calc-slider::-moz-range-track {
+  height: 8px;
+  background: var(--vg-limestone);
+  border-radius: var(--vg-radius-sm);
 }
 
 .vg-calc-slider:focus:not(:focus-visible) {
@@ -181,28 +192,30 @@
 
 .vg-calc-slider::-webkit-slider-thumb {
   appearance: none;
+  -webkit-appearance: none;
   width: 24px;
   height: 24px;
+  margin-top: -8px;
   border-radius: 50%;
-  background: var(--vg-blue, #173b56);
-  border: 3px solid var(--vg-white, #ffffff);
-  box-shadow: 0 2px 6px rgba(16, 20, 23, 0.3);
+  background: var(--vg-blue);
+  border: 3px solid var(--vg-white);
+  box-shadow: var(--vg-shadow-sm);
   cursor: pointer;
   transition: transform 150ms ease, background-color 150ms ease;
 }
 
 .vg-calc-slider::-webkit-slider-thumb:hover {
-  transform: scale(1.15);
-  background: var(--vg-ink, #101417);
+  transform: scale(1.12);
+  background: var(--vg-ink);
 }
 
 .vg-calc-slider::-moz-range-thumb {
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: var(--vg-blue, #173b56);
-  border: 3px solid var(--vg-white, #ffffff);
-  box-shadow: 0 2px 6px rgba(16, 20, 23, 0.3);
+  background: var(--vg-blue);
+  border: 3px solid var(--vg-white);
+  box-shadow: var(--vg-shadow-sm);
   cursor: pointer;
 }
 
@@ -585,12 +598,12 @@
 /* Route Profile Verified Cost Card */
 .vg-calc-route-profile {
   display: none;
-  background: #ffffff;
-  border: 1px solid var(--vg-gold, #b98739);
-  border-radius: 12px;
+  background: var(--vg-white);
+  border: 1px solid var(--vg-gold);
+  border-radius: var(--vg-radius-lg);
   padding: 16px;
   margin: 16px 0 20px;
-  box-shadow: 0 4px 14px rgba(185, 135, 57, 0.12);
+  box-shadow: var(--vg-shadow-sm);
   animation: vgFadeIn 250ms ease forwards;
 }
 

@@ -18,6 +18,25 @@ $sourceCount = (int) ($args['source_count'] ?? 0);
 $bestFor = (string) ($args['best_for'] ?? '');
 $skipIf = (string) ($args['skip_if'] ?? '');
 $relatedRoutes = is_array($args['related_routes'] ?? null) ? $args['related_routes'] : [];
+if ($relatedRoutes !== [] && ! empty($args['body_html']) && str_contains((string) $args['body_html'], 'vg-contextual-journey')) {
+    $journeyPaths = [];
+    if (preg_match('/<section[^>]*class="[^"]*vg-contextual-journey[^"]*"[^>]*>[\s\S]*?<\/section>/i', (string) $args['body_html'], $journeySectionMatch)) {
+        if (preg_match_all('/href=["\']([^"\']+)["\']/i', (string) $journeySectionMatch[0], $journeyHrefMatches)) {
+            foreach ($journeyHrefMatches[1] as $journeyHref) {
+                $journeyPath = strtolower(trim((string) wp_parse_url(html_entity_decode((string) $journeyHref, ENT_QUOTES, 'UTF-8'), PHP_URL_PATH), '/'));
+                if ($journeyPath !== '') {
+                    $journeyPaths[$journeyPath] = true;
+                }
+            }
+        }
+    }
+    if ($journeyPaths !== []) {
+        $relatedRoutes = array_values(array_filter($relatedRoutes, static function (array $route) use ($journeyPaths): bool {
+            $routePath = strtolower(trim((string) wp_parse_url((string) ($route['url'] ?? ''), PHP_URL_PATH), '/'));
+            return $routePath === '' || ! isset($journeyPaths[$routePath]);
+        }));
+    }
+}
 $hubUrls = [
     'destination' => home_url('/destinations/'),
     'itinerary'   => home_url('/itineraries/'),

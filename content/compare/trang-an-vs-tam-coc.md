@@ -7,7 +7,7 @@ travel_cluster: "ninh_binh"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1674
+word_count: 1672
 ---
 # Trang An vs Tam Coc Boat Tour Guide (2026): Routes 1–3, Ticket Prices & Rice Harvest Season
 
@@ -86,7 +86,7 @@ Deciding between the two piers often comes down to transfer logistics and how ti
 ### Seasonal Light, Crowd Waves, and Doing Both Boats Over Two Days
 Crowd density flips dramatically across a single morning at both piers. Between 07:00 AM and 08:30 AM, river water stays mirror-flat and mist still clings to the sheer cliff faces above the lagoons. By 10:15 AM, dozens of 45-seat coaches roll off Expressway CT01 from Hanoi, pushing queue times at Trang An ticket windows to 25 minutes and crowding the narrow Hang Ca entrance at Tam Coc.
 
-Photographers get two clean shooting windows. Dawn light from 07:00 AM to 08:30 AM strikes the limestone walls from the east without harsh overhead shadows. Late afternoon light between 15:15 PM and 16:45 PM softens water glare across the Ngo Dong paddies while tour buses are already pulling back onto the highway toward Hanoi.
+Photographers get two clean shooting windows. Dawn light from 07:00 AM to 08:30 AM strikes the limestone walls from the east without harsh overhead shadows. Late afternoon light between 15:15 and 16:45 softens water glare across the Ngo Dong paddies while tour buses are already pulling back onto the highway toward Hanoi.
 
 Travelers spending two nights in Ninh Binh do not have to treat this choice as strictly either-or. Base yourself overnight in Tam Coc village for walkable goat restaurants and lotus lanes, board Trang An Route 2 or Route 3 at 07:15 AM on Day 1 for deep caves and quiet shrines, then ride Tam Coc at 07:00 AM on Day 2 if visiting between April and early June. During dry winter months from November through February, stick with Trang An and spend your second morning cycling out to Thung Nham Bird Park (6.5 km west of Tam Coc, 150,000 VND / $6.00 entry) or Hoa Lu Ancient Capital (11 km north). For full village lodging and cycling routes, see our [Tam Coc Travel Guide](/destinations/tam-coc-travel-guide/), [Hang Mua Guide](/destinations/hang-mua-ninh-binh-guide/), [Hanoi to Ninh Binh Train vs Limousine](/plan/hanoi-to-ninh-binh-train-vs-limousine/), and [Ninh Binh Day Trip vs Overnight](/compare/ninh-binh-day-trip-vs-overnight/).
 
@@ -95,7 +95,7 @@ Travelers spending two nights in Ninh Binh do not have to treat this choice as s
 ## How to Pair Your Boat Tour with `Hang Múa`, `Bích Động` & `Hoa Lư`
 
 Regardless of whether you row at Trang An or Tam Coc, the smartest way to structure a full day in Ninh Binh is by pairing your boat excursion with the two neighboring limestone landmarks located along the same `8-kilometer` country road (`Đường Tràng An`):
-- **Mua Cave Viewpoint (`Hang Múa`, `150,000 VND` entry + `10,000 VND` official gate parking)**: Situated almost exactly halfway between Tam Coc Pier (`3.5 km`) and Trang An Pier (`4.5 km`), Mua Cave's **486 stone steps** lead up to a jagged limestone ridge crowned by a stone dragon. Looking southwest from the summit, you gaze directly down onto the **Tam Coc sampan fleet winding through the Ngo Dong River rice paddies**! Climb Mua Cave either at `06:30 AM` before your boat ride or at `16:30 PM` for sunset.
+- **Mua Cave Viewpoint (`Hang Múa`, `150,000 VND` entry + `10,000 VND` official gate parking)**: Situated almost exactly halfway between Tam Coc Pier (`3.5 km`) and Trang An Pier (`4.5 km`), Mua Cave's **486 stone steps** lead up to a jagged limestone ridge crowned by a stone dragon. Looking southwest from the summit, you gaze directly down onto the **Tam Coc sampan fleet winding through the Ngo Dong River rice paddies**! Climb Mua Cave either at `06:30 AM` before your boat ride or at `16:30` for sunset.
 - **Bich Dong Pagoda (`Chùa Bích Động`, Free admission, `3 km` past Tam Coc Pier)**: Built in `1428` into three vertical tiers of a limestone cliff (`Hạ`, `Trung`, and `Thượng` Pagodas) reached across a pink-lotus pond bridge, Bich Dong takes `45 minutes` to explore by bicycle or scooter (`100,000–130,000 VND/day` rental in Tam Coc village).
 - **Hoa Lu Ancient Capital (`Cố Đô Hoa Lư`, `20,000 VND` entry, `4 km` north of Trang An Pier)**: Vietnam's 10th- and 11th-century imperial capital under the Dinh and Early Le dynasties (`968–1010 AD`), surrounded by natural limestone fortress walls.
 
@@ -103,8 +103,8 @@ Regardless of whether you row at Trang An or Tam Coc, the smartest way to struct
 
 ## Step-by-Step HowTo: Timing Your Ninh Binh Boat Ride to Beat the Hanoi Tour Buses
 
-### Step 1: Arrive at the Pier Before `08:00 AM` or After `15:00 PM`
-Hundreds of day-trip buses depart Hanoi's Old Quarter between `07:15` and `08:00` and arrive at **Trang An and Tam Coc between `09:45 AM` and `13:30 PM`**. If you stay overnight in a Tam Coc or Trang An homestay and reach the pier at **`07:15 AM`** (or **`15:15 PM`** for golden-hour light), you will have the caves and karst reflections almost entirely to yourself.
+### Step 1: Arrive at the Pier Before `08:00 AM` or After `15:00`
+Hundreds of day-trip buses depart Hanoi's Old Quarter between `07:15` and `08:00` and arrive at **Trang An and Tam Coc between `09:45 AM` and `13:30`**. If you stay overnight in a Tam Coc or Trang An homestay and reach the pier at **`07:15 AM`** (or **`15:15`** for golden-hour light), you will have the caves and karst reflections almost entirely to yourself.
 
 ### Step 2: Select Your Pier Based on Season and Time Budget
 - **Visiting between May 15 and June 10**: Go to **Tam Coc (`07:00 AM`)** to see the golden rice harvest along the Ngo Dong River, then climb **Mua Cave (`Hang Múa`)** right afterward.

@@ -7,7 +7,7 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1815
+word_count: 1832
 ---
 # Phong Nha Travel Guide: Caves, Seasons and Route Fit
 
@@ -34,7 +34,7 @@ Because Phong Nha town (Sơn Trạch) sits 45 km inland west of the coastal QL1A
 | **Dark Cave (Hang Tối)** | 18 km northwest along ĐT20 | 450,000 VND ($18.00) full mud/zip-line; 270,000 VND ($10.80) kayak/zip only | 2.5 hours to 3 hours (Active: 400 m zip-line, swim, mud bath) | Best March–September; cold water Dec–Feb |
 | **Tu Lan 1-Day Experience** | 70 km northwest in Tân Hóa Village | 2,000,000 VND ($80.00) all-inclusive via Oxalis | 9 hours (High: 9 km jungle hike + 600 m river cave swim) | Year-round (reroutes during high water) |
 | **Hang En 2D1N Cave Camp** | 35 km along Đường 20 Quyết Thắng | 8,500,000 VND to 9,200,000 VND ($333–$358) via Oxalis | 2 days / 1 night (High: 22 km trek, 25 river crossings, cave beach camp) | December to mid-September (closed Oct–Nov) |
-| **Hang Son Doong 4D3N Expedition** | 40 km inside core National Park zone | 75,000,000 VND to 80,000,000 VND ($3,000.00) via Oxalis | 4 days / 3 nights (Very High: 25 km trek, 90 m rope wall, 1,000 pax/yr cap) | January to August (books 6–12 months ahead) |
+| **Hang Son Doong 6D5N Expedition** | 40 km inside core National Park zone | 78,000,000 VND to 80,000,000 VND ($3,000.00) via Oxalis | 6 days / 5 nights total (4D3N in cave + 2 Phong Nha nights; 25 km trek, 90 m wall) | January to August (books 6–12 months ahead) |
 
 ## 1. The Accessible Show Caves: Paradise Cave, Phong Nha & Dark Cave
 
@@ -57,7 +57,7 @@ Located 18 km northwest of Sơn Trạch along ĐT20 (7 km before Paradise Cave),
 Beyond the boardwalks, multi-day caving inside the national park requires licensed guides, porters, helmets, and conservation permits managed by **Oxalis Adventure** and **Jungle Boss**:
 - **Hang En (Swallow Cave, 2 Days / 1 Night):** Priced at **8,500,000 VND to 9,200,000 VND** ($333.00 to $358.00 USD), this 22 km round-trip trek descends through Ban Đoòng ethnic Bru-Vân Kiều village and crosses the Rao Thuong stream 25 times before pitching tents on a subterranean sandbar beside an emerald lake inside a 100-meter-high, 180-meter-wide cavern.
 - **Tu Lan Cave System & Hang Va (1 to 4 Days):** Centered 70 km northwest in Tân Hóa village, Tu Lan links wet river caves where trekkers wear helmets, 350-lumen headlamps, and buoyancy vests to swim 300 meters to 800 meters through dark underground waterways. Fares range from **2,000,000 VND** ($80.00) for the 1-day 9 km experience to **8,500,000 VND** ($340.00) for the 2-day Hang Va water-cone expedition and **16,000,000 VND** ($640.00) for the 4-day wilderness circuit.
-- **Hang Son Doong (4 Days / 3 Nights):** Priced at **$3,000.00 USD (75,000,000 VND to 80,000,000 VND)** per person and strictly capped at 1,000 permits per calendar year, this 5.0 km passage reaches 200 meters in height and 150 meters in width, containing two collapsed doline skylights with primeval underground rainforests and the 90-meter calcite "Great Wall of Vietnam." Compare all operator routes in our [Phong Nha Cave Treks guide](/plan/phong-nha-cave-treks/).
+- **Hang Son Doong (6 Days / 5 Nights Total; 4D3N Inside the Cave):** Priced at **$3,000.00 USD (78,000,000 VND to 80,000,000 VND)** per person (including 1 pre-trip briefing night and 1 post-trip night in Phong Nha) and strictly capped at 1,000 permits per calendar year, this 5.0 km passage reaches 200 meters in height and 150 meters in width, containing two collapsed doline skylights with primeval underground rainforests and the 90-meter calcite "Great Wall of Vietnam." Compare all operator routes in our [Phong Nha Cave Treks guide](/plan/phong-nha-cave-treks/).
 
 ## Step-by-Step Logistics: Dong Hoi Rail, Bus B4 & 48-Hour Cave Loop
 

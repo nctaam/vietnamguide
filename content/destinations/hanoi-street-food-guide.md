@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2290
+word_count: 2284
 ---
 # Hanoi Street Food Guide: Iconic Dishes, Provenance, and Sidewalk Etiquette
 
@@ -58,7 +58,7 @@ Unlike Saigon pho, which arrives with a basket of sweet Thai basil, bean sprouts
 - **Dry Mixed Chicken Pho**: For chicken pho (*Phở Gà*), visit **Phở Gà Nguyệt** at 5B Phủ Doãn (300 meters from the cathedral), where *Phở Gà Trộn* (dry-tossed rice noodles with poached chicken thigh, fried shallots, and a separate bowl of clear chicken-bone soup) costs 50,000 VND to 75,000 VND ($2.00 to $3.00 USD) and serves late crowds until 24:00.
 
 ### 2. Bún Chả: Charcoal-Grilled Pork and Papaya Dipping Broth
-Born in Hanoi's Old Quarter, Bún Chả is strictly a lunchtime and early evening institution (peak charcoal firing runs from 10:30 AM to 14:00 PM). Cooks clamp minced pork shoulder patties (*chả viên*) and marinated pork belly strips (*chả miếng*) inside split bamboo or steel wire grates, fanning glowing wood charcoal over sidewalk braziers until the edges caramelize.
+Born in Hanoi's Old Quarter, Bún Chả is strictly a lunchtime and early evening institution (peak charcoal firing runs from 10:30 AM to 14:00). Cooks clamp minced pork shoulder patties (*chả viên*) and marinated pork belly strips (*chả miếng*) inside split bamboo or steel wire grates, fanning glowing wood charcoal over sidewalk braziers until the edges caramelize.
 
 - **Hang Manh Benchmark**: At **Bún Chả Đắc Kim** (1 Hàng Mành, 500 meters northwest of Hoan Kiem Lake), a generous platter of grilled pork, cold rice vermicelli, perilla leaves, and warm fish-sauce broth laced with pickled green papaya costs 70,000 VND ($2.80 USD), or 100,000 VND to 110,000 VND ($4.00 to $4.40 USD) when paired with two crunchy sea-crab spring rolls (*nem cua bể*). Both the ground-floor stall and second-floor dining room charge identical rates.
 
@@ -74,7 +74,7 @@ So revered that an entire Old Quarter street was renamed *Phố Chả Cá* in th
 ### 4. Bánh Cuốn, Bún Riêu & Bánh Mì: Morning and Late-Afternoon Staples
 - **Bánh Cuốn (Steamed Fermented Rice Sheets)**: At **Bánh Cuốn Bà Hoành** (66 Tô Hiến Thành, 1.6 km south of Hoan Kiem Lake, 40,000 VND to 60,000 VND, or $1.60 to $2.40 USD) or **Bánh Cuốn Bà Xuân** (16 Dốc Hòe Nhai, 1.4 km north, 45,000 VND, or $1.80 USD, open 06:30 to 12:30 and 16:00 to 22:00), cooks ladle liquid rice batter across a 40 cm cotton cloth stretched over boiling water. Within 25 seconds, they lift the 1 mm thin sheet with a bamboo stick, fold in minced pork and wood-ear mushrooms (*mộc nhĩ*), and serve it with cinnamon pork sausage (*chả quế*).
 
-- **Bún Riêu Cua Ốc (Paddy Crab & Snail Noodle Soup)**: Along Hàng Bạc, Hàng Cân, and Nguyễn Siêu streets between 06:30 AM and 13:30 PM, women ladle out crimson tomato-and-crab broths soured with fermented rice vinegar (*giấm bỗng*) and topped with fried tofu, beef shank, and crunchy apple snails (*ốc nhồi*) for 45,000 VND to 65,000 VND ($1.80 to $2.60 USD).
+- **Bún Riêu Cua Ốc (Paddy Crab & Snail Noodle Soup)**: Along Hàng Bạc, Hàng Cân, and Nguyễn Siêu streets between 06:30 AM and 13:30, women ladle out crimson tomato-and-crab broths soured with fermented rice vinegar (*giấm bỗng*) and topped with fried tofu, beef shank, and crunchy apple snails (*ốc nhồi*) for 45,000 VND to 65,000 VND ($1.80 to $2.60 USD).
 
 - **Northern Bánh Mì & Xôi Xéo**: Hanoi's **Bánh Mì 25** (25 Hàng Cá, 20 minutes wait at lunch; 35,000 VND to 55,000 VND, or $1.40 to $2.20 USD) and **Bánh Mì Nguyên Sinh** (17 Lý Quốc Sư, est. 1942; cold-cut artisanal pâté platter 90,000 VND to 130,000 VND, or $3.60 to $5.20 USD) focus on crisp 20 cm crusts and rich liver pâté. For a 25,000 VND to 45,000 VND ($1.00 to $1.80 USD) breakfast that fuels you for 6 hours, order *Xôi Xéo* (turmeric sticky rice with shaved mung-bean paste and crispy shallots) at **Xôi Yến** (35B Nguyễn Hữu Huân, open 06:00 to 23:30).
 
@@ -117,7 +117,7 @@ This 3.2 kilometers walking loop links six verified kitchens in 3.5 hours for a 
 
 5. **12:30 PM (Stop 5 at 35 Tràng Tiền)**: Stroll 750 meters south (10 minutes) under the mahogany trees bordering Hoan Kiem Lake to **Kem Tràng Tiền** for a 15,000 VND ($0.60 USD) green rice (*cốm*) ice cream cone.
 
-6. **19:00 PM (Optional Nightlife Extension on Tạ Hiện & Tống Duy Tân)**: In the evening, head to **Tạ Hiện ("Beer Street")** at the Luong Ngoc Quyen intersection for 15,000 VND ($0.60 USD) glasses of fresh draft **Bia Hơi Hà Nội** (brewed daily, 3.5% ABV), or walk 900 meters west to **Tống Duy Tân ("Food Street")**, where **Gà Tần Cây Si** (29 Tống Duy Tân) serves black-bone chicken stewed in mugwort and Chinese herbs inside an aluminum soda can (85,000 VND to 110,000 VND, or $3.40 to $4.40 USD) until 02:00 AM.
+6. **19:00 (Optional Nightlife Extension on Tạ Hiện & Tống Duy Tân)**: In the evening, head to **Tạ Hiện ("Beer Street")** at the Luong Ngoc Quyen intersection for 15,000 VND ($0.60 USD) glasses of fresh draft **Bia Hơi Hà Nội** (brewed daily, 3.5% ABV), or walk 900 meters west to **Tống Duy Tân ("Food Street")**, where **Gà Tần Cây Si** (29 Tống Duy Tân) serves black-bone chicken stewed in mugwort and Chinese herbs inside an aluminum soda can (85,000 VND to 110,000 VND, or $3.40 to $4.40 USD) until 02:00 AM.
 
 ---
 
@@ -129,7 +129,7 @@ Claim 25 cm plastic  Keep knees tucked    Use garlic vinegar     Pay in 20k-100k
 stool; share table   inside curb line     in Pho; never hoisin   notes at departure
 ```
 
-1. **The 25 cm Plastic Stool Protocol**: Low blue and red plastic stools occupy a 1.5 meters wide strip of sidewalk. An overturned stool marks a reserved spot or a wet seat. During the 11:30 AM to 13:00 PM office lunch rush, sit down immediately, tuck your knees inward when police patrol trucks pass or when the owner shouts *"Công an!"* (which prompts a 30-second sidewalk pullback), and vacate your seat within 25 minutes once finished.
+1. **The 25 cm Plastic Stool Protocol**: Low blue and red plastic stools occupy a 1.5 meters wide strip of sidewalk. An overturned stool marks a reserved spot or a wet seat. During the 11:30 AM to 13:00 office lunch rush, sit down immediately, tuck your knees inward when police patrol trucks pass or when the owner shouts *"Công an!"* (which prompts a 30-second sidewalk pullback), and vacate your seat within 25 minutes once finished.
 
 2. **Condiment Discipline**: On every Hanoi noodle table sit four jars: garlic-and-chili pickled in white rice vinegar (*giấm tỏi*), red chili paste (*tương ớt Bắc*), fish sauce (*nước mắm*), and green kumquats (*quất*). Add two spoonfuls of garlic vinegar to beef pho and squeeze fresh kumquats into chicken pho or bun rieu; never ask for sweet southern hoisin sauce at a traditional Hanoi pho counter.
 
@@ -147,7 +147,7 @@ Review [Hanoi in 2 Days: A Calm First-Time Itinerary](/itineraries/hanoi-in-2-da
 ## Frequently Asked Questions
 
 ### Is street food in Hanoi safe for first-time international travelers?
-Yes. Hanoi's single-dish specialization means a stall selling *Phở Bò* or *Bún Chả* prepares only one recipe all day, achieving rapid ingredient turnover across 200 to 500 bowls per shift. Select busy neighborhood stalls filled with local families and office workers, verify that soup stockpots are boiling at 95°C to 100°C, eat morning soups between 06:30 AM and 09:30 AM when stock is freshly brewed, and avoid pre-fried snacks sitting unheated in glass cabinets at 15:00 PM.
+Yes. Hanoi's single-dish specialization means a stall selling *Phở Bò* or *Bún Chả* prepares only one recipe all day, achieving rapid ingredient turnover across 200 to 500 bowls per shift. Select busy neighborhood stalls filled with local families and office workers, verify that soup stockpots are boiling at 95°C to 100°C, eat morning soups between 06:30 AM and 09:30 AM when stock is freshly brewed, and avoid pre-fried snacks sitting unheated in glass cabinets at 15:00.
 
 ### What is the realistic daily street food budget in Hanoi for 2026?
 Eating three full street-food meals plus coffee and snacks in Hanoi costs 220,000 VND to 380,000 VND ($8.80 to $15.20 USD) per person per day:
@@ -156,7 +156,7 @@ Eating three full street-food meals plus coffee and snacks in Hanoi costs 220,00
 
 - **Lunch (12:00 PM)**: *Bún Chả* + crab spring roll (70,000 VND to 100,000 VND, or $2.80 to $4.00 USD) + iced tea (5,000 VND, or $0.20 USD).
 
-- **Dinner & Night Snack (19:00 PM)**: *Chả Cá Thăng Long* or *Phở Gà Trộn* (65,000 VND to 170,000 VND, or $2.60 to $6.80 USD) + two glasses of *Bia Hơi* on Ta Hien Street (30,000 VND, or $1.20 USD).
+- **Dinner & Night Snack (19:00)**: *Chả Cá Thăng Long* or *Phở Gà Trộn* (65,000 VND to 170,000 VND, or $2.60 to $6.80 USD) + two glasses of *Bia Hơi* on Ta Hien Street (30,000 VND, or $1.20 USD).
 
 ### Should I book a guided Hanoi street food tour or explore independently?
 A 3.5 hours guided walking food tour in the Old Quarter costs 550,000 VND to 750,000 VND ($22.00 to $30.00 USD) per person (or 1,100,000 VND to 1,500,000 VND, or $44.00 to $60.00 USD on a vintage Vespa pillion tour) and includes 6 to 8 tastings. Booking a guided walk on your first evening is worthwhile for learning sidewalk crossing confidence and condiment etiquette, after which you can easily visit every address in this guide independently for under 250,000 VND ($10.00 USD) per day.

@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2039
+word_count: 2038
 ---
 # Vietnam E-Visa Guide (2026): Official evisa.gov.vn Portal, Fees & Photo Rules
 
@@ -76,7 +76,7 @@ Over 90% of e-Visa rejections (*"Request for Amendment"*) and airport check-in d
 | **4. Swapped DD/MM/YYYY Dates** | US travelers entering `05/11/2026` for May 11, which the portal reads as November 5. | Every date box uses **DD/MM/YYYY (Day / Month / Year)**. | E-Visa validity starts 6 months late; airline refuses boarding for your May flight. |
 
 > [!WARNING]
-> **Pad Your Validity Window by 1 Day Before and 5 Days After**: You may enter Vietnam **on or after** 00:01 AM on the `"Valid From"` date printed on your e-Visa, never 30 minutes earlier, and must clear exit immigration before 23:59 PM on the `"Valid Until"` date. Because long-haul flights from Los Angeles, London, or Sydney sometimes land 45 minutes early before midnight, set your `"Grant E-Visa Valid From"` date **1 full day (24 hours) prior** to your scheduled arrival, and set the `"Valid Until"` date **5 to 10 days after** your return flight. You receive up to **90 days** for the exact same **$25.00 USD** single-entry or **$50.00 USD** multiple-entry fee.
+> **Pad Your Validity Window by 1 Day Before and 5 Days After**: You may enter Vietnam **on or after** 00:01 on the `"Valid From"` date printed on your e-Visa, never 30 minutes earlier, and must clear exit immigration before 23:59 on the `"Valid Until"` date. Because long-haul flights from Los Angeles, London, or Sydney sometimes land 45 minutes early before midnight, set your `"Grant E-Visa Valid From"` date **1 full day (24 hours) prior** to your scheduled arrival, and set the `"Valid Until"` date **5 to 10 days after** your return flight. You receive up to **90 days** for the exact same **$25.00 USD** single-entry or **$50.00 USD** multiple-entry fee.
 
 ---
 
@@ -121,7 +121,7 @@ When crossing overland by bus, international train, or Mekong River boat, select
 
 ## 6. Overstay Fines & Extension Rules (Decree 144/2021/ND-CP)
 
-Tourist e-Visas (90 days) and unilateral visa exemptions (45 days) **cannot be extended inside Vietnam**. Travelers wishing to stay longer must exit the country before 23:59 PM on their permitted expiration date, either via a 2-hour flight to Bangkok or Kuala Lumpur (**1,800,000 to 3,200,000 VND / $72.00 to $128.00 USD** round-trip) or a same-day border run to Moc Bai (70 km from Saigon) or Lao Bao (80 km from Dong Ha). Overstaying even by 24 hours triggers mandatory administrative fines under **Decree 144/2021/ND-CP**:
+Tourist e-Visas (90 days) and unilateral visa exemptions (45 days) **cannot be extended inside Vietnam**. Travelers wishing to stay longer must exit the country before 23:59 on their permitted expiration date, either via a 2-hour flight to Bangkok or Kuala Lumpur (**1,800,000 to 3,200,000 VND / $72.00 to $128.00 USD** round-trip) or a same-day border run to Moc Bai (70 km from Saigon) or Lao Bao (80 km from Dong Ha). Overstaying even by 24 hours triggers mandatory administrative fines under **Decree 144/2021/ND-CP**:
 
 | Overstay Duration | Statutory Fine Range (VND) | Equivalent Fine (USD) | Immigration Consequence at Exit Gate |
 | :--- | :--- | :--- | :--- |

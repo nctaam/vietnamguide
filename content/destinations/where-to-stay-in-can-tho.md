@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1516
+word_count: 1513
 ---
 # Where to Stay in Can Tho (2026): Best Areas & Hotels
 
@@ -93,7 +93,7 @@ Staying at **Vam Xang Rustic** (1,500,000 to 2,600,000 VND / $60.00 to $104.00 U
 
 Located 6 km north of Ninh Kieu Wharf along `Bui Huu Nghia` and `Le Hong Phong` streets toward **Can Tho International Airport (`VCA`)**, **Binh Thuy District** is the best base for travelers catching morning flights or exploring community river life. Here you can tour the 1870 French-baroque and southern timber **Binh Thuy Ancient House (`Nhà Cổ Bình Thủy`)** (30,000 VND / $1.20 USD entrance, famous as the filming location for *The Lover*) and walk 500 meters to **Co Bac Ferry Pier (`Bến đò Cô Bắc`)**.
 
-For just **20,000 VND ($0.80 USD) round-trip**, the 5-minute ferry crosses to **Son Islet (`Cồn Sơn`)**, an agricultural community island with zero cars or motorbikes where orchard families demonstrate "flying" snakehead fish (`Cá lóc bay`), pomelo gardens, and hand-pressed southern rice cakes (`Bánh dân gian Nam Bộ`). Binh Thuy also places you just 10 minutes (4 km, 60,000 to 90,000 VND Grab) from **Can Tho Airport (`VCA`)** for direct flights to Hanoi, Da Nang, Phu Quoc, and **Con Dao (`VCS`)**, or you can take a 60 km (1 hour 15 minutes) morning transfer south to **Tran De Port (`Sóc Trăng`)** to board the **Con Dao Express** high-speed catamaran (310,000 to 390,000 VND / $12.40 to $15.60 USD).
+For just **20,000 VND ($0.80 USD) round-trip**, the 5-minute ferry crosses to **Son Islet (`Cồn Sơn`)**, an agricultural community island with zero cars or motorbikes where orchard families demonstrate "flying" snakehead fish (`Cá lóc bay`), pomelo gardens, and hand-pressed southern rice cakes (`Bánh dân gian Nam Bộ`). Binh Thuy also places you just 10 minutes (4 km, 60,000 to 90,000 VND Grab) from **Can Tho Airport (`VCA`)** for direct flights to Hanoi, Da Nang, Phu Quoc, and **Con Dao (`VCS`)**, or you can take a 60 km (1 hour 15 minutes) morning transfer south to **Tran De Port (Can Tho City, formerly Sóc Trăng)** to board the **Superdong (`360,000–370,000 VND`)** or **Phu Quoc Express (`390,000–450,000 VND`, `$13.85–$17.30 USD`)** high-speed ferry to Con Dao.
 
 ---
 

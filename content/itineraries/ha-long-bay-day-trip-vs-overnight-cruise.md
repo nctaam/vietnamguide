@@ -7,13 +7,13 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1614
+word_count: 1617
 ---
 # Ha Long Bay Day Trip vs Overnight Cruise (2026): Real Water Time & Cost Breakdown
 
 Deciding between a **Ha Long Bay day trip from Hanoi** and an **overnight cruise (2-Day/1-Night or 3-Day/2-Night)** used to be an easy call: before 2019, the old National Highway `QL18` crawl took four hours each way, making a day trip an exhausting eight-hour bus ride for barely three hours on the water. The opening of the **`CT04` Hanoi–Hai Phong–Ha Long Expressway** (`155 km`) changed the math completely. Today, 9-seat VIP limousine vans cover the run from Hanoi's Old Quarter to **Tuan Chau International Marina** in **`2 hours 15 minutes`**, allowing modern steel day catamarans to spend **6 to 7.5 hours cruising the exact same Route 2 karst corridor** (`Sung Sot Cave`, `Luon Cave`, and `Ti Top Island`) visited by 2-Day/1-Night overnight ships.
 
-Conversely, many travelers booking a "2-Day, 1-Night" overnight cruise are surprised to learn that they do not get 48 hours on the water: ships embark at **`12:15`** on Day 1 and disembark at **`10:45`** on Day 2—yielding **`22.5 hours` onboard**, nine of which are spent sleeping at an overnight anchorage. This 2026 engineering comparison breaks down the exact hour-by-hour water time, Quang Ninh government bay fee structures (`310,000 VND` vs `590,000 VND`), crowd patterns, and total costs so you can choose the right format for your schedule.
+Conversely, many travelers booking a "2-Day, 1-Night" overnight cruise are surprised to learn that they do not get 48 hours on the water: ships embark at **`12:15`** on Day 1 and disembark at **`10:45`** on Day 2—yielding **`22.5 hours` onboard**, nine of which are spent sleeping at an overnight anchorage. This 2026 engineering comparison breaks down the exact hour-by-hour water time, Quang Ninh government bay fee structures (`310,000 VND` day vs `610,000 VND` 2D1N overnight), crowd patterns, and total costs so you can choose the right format for your schedule.
 
 ```
 ACTUAL WATER-TIME AUDIT: 6-HOUR DAY CRUISE vs 2D1N vs 3D2N
@@ -37,9 +37,9 @@ ACTUAL WATER-TIME AUDIT: 6-HOUR DAY CRUISE vs 2D1N vs 3D2N
 ```
 
 > [!IMPORTANT]
-> **Understanding the Official Quang Ninh Bay Tickets (`310,000 VND` vs `590,000 VND`):** Every vessel entering Ha Long Bay must purchase a strict, route-specific government sightseeing permit (`Vé Tham Quan Vịnh Hạ Long`), which is bundled into your tour package price:
-> * **Day Ticket (`Route 2`, `310,000 VND` / `~$12.40 USD`)**: Comprises the `250,000 VND` Route 2 conservation fee plus the `60,000 VND` Tuan Chau or Sun Port terminal fee. It grants full daytime entry to **Sung Sot Cave**, **Luon Cave**, and **Ti Top Island**.
-> * **Overnight Ticket (`Route 2`, `590,000 VND` / `~$23.60 USD`)**: Grants the exact same daytime stops **plus** permission to drop anchor overnight inside the protected Lom Bo or Trong Cave sleeping basin. In short, a 6-hour Route 2 day cruise and a 2D1N Route 2 overnight cruise visit the **identical geographical landmarks**; the overnight premium pays for your private en-suite cabin, four meals, and the quiet twilight/dawn hours on the water.
+> **Understanding the Official Quang Ninh Bay Tickets (`310,000 VND` vs `610,000 VND`):** Every vessel entering Ha Long Bay must purchase a strict, route-specific government sightseeing permit (`Vé Tham Quan Vịnh Hạ Long`), which is bundled into your tour package price:
+> * **Day Ticket (`Route 2`, `310,000 VND` / `~$11.90 USD`)**: Comprises the `250,000 VND` Route 2 conservation fee plus the `60,000 VND` Tuan Chau or Sun Port terminal fee. It grants full daytime entry to **Sung Sot Cave**, **Luon Cave**, and **Ti Top Island**.
+> * **Overnight Ticket (`Route 2`, `610,000 VND` / `~$23.45 USD`)**: Comprises the `550,000 VND` 24-hour overnight permit plus the `60,000 VND` passenger port fee, granting the exact same daytime stops **plus** permission to drop anchor overnight inside the protected Lom Bo or Trong Cave sleeping basin. In short, a 6-hour Route 2 day cruise and a 2D1N Route 2 overnight cruise visit the **identical geographical landmarks**; the overnight premium pays for your private en-suite cabin, four meals, and the quiet twilight/dawn hours on the water.
 
 ---
 
@@ -48,7 +48,7 @@ ACTUAL WATER-TIME AUDIT: 6-HOUR DAY CRUISE vs 2D1N vs 3D2N
 | Feature / Metric | 4-Hour Budget Day Boat (`Route 1`) | 6 to 7.5-Hour Luxury Day Cruise (`Route 2`) | 2-Day, 1-Night (`2D1N`) Overnight Cruise | 3-Day, 2-Night (`3D2N`) Overnight Cruise |
 | :--- | :--- | :--- | :--- | :--- |
 | **Total Package Price (from Hanoi)** | `900,000–1,150,000 VND` (`$36–$46 USD`) | **`1,450,000–2,450,000 VND`** (`$58–$98 USD`) | **`3,600,000–6,800,000 VND`** (`$144–$272 USD`) | **`6,900,000–12,800,000 VND`** (`$276–$512 USD`) |
-| **Government Bay Permit Included** | Route 1 Day (`310,000 VND`) | Route 2 Day (`310,000 VND`) | Route 2 Overnight (`610,000 VND`) or Lan Ha | 2-Night Permit (`750,000 VND`) or Lan Ha |
+| **Government Bay Permit Included** | Route 1 Day (`310,000 VND`) | Route 2 Day (`310,000 VND`) | Route 2 Overnight (`610,000 VND`) or Lan Ha (`400,000 VND`) | 2-Night Ha Long (`750k+60k`) or Lan Ha (`600,000 VND`) |
 | **Time Spent on the Water** | `3.5 to 4.0 hours` | **`6.0 to 7.5 hours`** | **`22.5 hours`** (`12:15` D1 to `10:45` D2) | **`46.5 hours`** (`12:15` D1 to `10:45` D3) |
 | **Core Cave & Island Stops** | Thien Cung Cave & Dau Go Cave (near shore) | **Sung Sot Cave, Luon Cave & Ti Top Island** | **Sung Sot Cave, Luon/Dark & Bright Cave, Ti Top** | Adds **Viet Hai Village, Ba Trai Dao or Vung Vieng** |
 | **Kayaking / Bamboo Boat** | Optional extra (`50,000 VND`), brief `20 mins` | **Included** (`45–60 mins` at Luon Cave) | **Included** (`60–90 mins` in quieter lagoons) | **Included** (2 separate kayaking sessions) |
@@ -101,8 +101,8 @@ Every published cruise tariff breaks down into three fixed layers: Quang Ninh or
 | **Route 1 Day Permit (Thien Cung / Dau Go)** | 4 hours on water | 250,000 VND + 60,000 VND port | $12.40 USD | Bundled in 4-hour day boat tickets |
 | **Route 2 Day Permit (Sung Sot / Ti Top)** | 6–7.5 hours on water | 250,000 VND + 60,000 VND port | $12.40 USD | Bundled in luxury day catamarans |
 | **Route 2 Overnight Permit (2D1N)** | 22.5 hours onboard | 550,000 VND + 60,000 VND port | $23.45 USD | Bundled in reputable 4–5 star cruises |
-| **Route 2 Extended Permit (3D2N)** | 46.5 hours onboard | 750,000 VND total permit | $30.00 USD | Bundled in 3D2N overnight bookings |
-| **Lan Ha Bay Overnight Permit (2D1N)** | 22 hours onboard | 400,000 VND to 500,000 VND | $16.00–$20.00 USD | Bundled; lower fee than core Ha Long |
+| **Route 2 Extended Permit (3D2N)** | 46.5 hours onboard | 750,000 VND + 60,000 VND port | $31.15 USD | Bundled in 3D2N overnight bookings |
+| **Lan Ha Bay Overnight Permit (2D1N / 3D2N)** | 22–46 hours onboard | 400,000 VND (2D1N) / 600,000 VND (3D2N) | $15.40–$23.10 USD | Hai Phong Res 47/2025/NQ-HĐND (eff. Jan 1, 2026) |
 | **Hanoi → Tuan Chau (CT04/CT06 Limousine)** | 150 km / 2 hours 15 mins | 350,000 VND to 450,000 VND OW | $14.00–$18.00 USD | Often excluded on OTA base cabin rates |
 | **Hanoi → Sun Port Bai Chay (Private Car)** | 162 km / 2 hours 30 mins | 1,800,000 VND to 2,200,000 VND | $72.00–$88.00 USD | Includes 240,000 VND expressway tolls |
 | **Hanoi → Dong Bai Pier / Lan Ha (CT04 Limousine)** | 125 km / 2 hours | 350,000 VND to 400,000 VND OW | $14.00–$16.00 USD | Fastest highway run from Old Quarter |

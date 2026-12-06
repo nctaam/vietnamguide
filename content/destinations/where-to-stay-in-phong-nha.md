@@ -7,7 +7,7 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1427
+word_count: 1426
 ---
 # Where to Stay in Phong Nha: Son Trach & Valleys
 
@@ -67,7 +67,7 @@ Cross the Son River suspension bridge east of Son Trach and the landscape shifts
 
 ## 4. Dong Hoi City & Nhat Le Beach (45 km Southeast): When to Stay Here
 
-**Dong Hoi (Đồng Hới)**, the coastal administrative center of expanded Quang Tri Province (formerly Quang Binh) 45 km (45–50 minutes by road) southeast of Son Trach, is where travelers arrive via **Dong Hoi Airport (VDH)** or the **Reunification Express Railway (Ga Đồng Hới)**. Because a private 4-seat taxi between Dong Hoi and Phong Nha costs **450,000–550,000 VND ($18–$22 USD) each way** (and the local **Public Bus #B4** at 35,000–45,000 VND runs only between 05:30 AM and 17:30 PM), commuting daily from Dong Hoi to the caves wastes two hours and over 1,000,000 VND per day.
+**Dong Hoi (Đồng Hới)**, the coastal administrative center of expanded Quang Tri Province (formerly Quang Binh) 45 km (45–50 minutes by road) southeast of Son Trach, is where travelers arrive via **Dong Hoi Airport (VDH)** or the **Reunification Express Railway (Ga Đồng Hới)**. Because a private 4-seat taxi between Dong Hoi and Phong Nha costs **450,000–550,000 VND ($18–$22 USD) each way** (and the local **Public Bus #B4** at 35,000–45,000 VND runs only between 05:30 AM and 17:30), commuting daily from Dong Hoi to the caves wastes two hours and over 1,000,000 VND per day.
 
 ### Airport/Train Transit Hotels & Autumn Flood Warnings
 - **When Dong Hoi Makes Sense (500,000–3,800,000 VND / $20–$152 USD):** Book a single transit night at **Melia Vinpearl Quang Binh**, **Sun Spa Resort on Bao Ninh Peninsula**, **Rex Quang Binh Hotel**, or **Gold Coast Hotel** only if you are boarding the 06:30 AM Vietnam Airlines flight to Hanoi or Ho Chi Minh City or catching a 03:30–05:30 AM overnight SE1, SE3, or SE19 sleeper train when pre-dawn road transfers from Son Trach are inconvenient.

@@ -66,7 +66,7 @@ Because Sa Pa focuses on **irrigated rice terraces** while Ha Giang focuses on *
 ## Transit, Physical Demands & 2026 Legal Realities
 
 ### 1. Time Budget (`2 Days` vs `4 Days`)
-- **If you only have 2 or 3 days total**: **Choose Sa Pa.** You can depart Hanoi at `07:00 AM` in a VIP limousine bus (`350,000–450,000 VND`) up the `CT05` Noi Bai–Lao Cai Expressway, check into your Sa Pa lodge by `12:45 PM`, trek through Lao Chai – Ta Van the next morning, ride the Fansipan Cable Car on Day 3, and be back in Hanoi's Old Quarter by `20:00 PM` (or take the `22:00` **Chapa Express / Victoria Express overnight sleeper train** from Hanoi to Lao Cai Station and wake up refreshed at the foot of the mountains).
+- **If you only have 2 or 3 days total**: **Choose Sa Pa.** You can depart Hanoi at `07:00 AM` in a VIP limousine bus (`350,000–450,000 VND`) up the `CT05` Noi Bai–Lao Cai Expressway, check into your Sa Pa lodge by `12:45 PM`, trek through Lao Chai – Ta Van the next morning, ride the Fansipan Cable Car on Day 3, and be back in Hanoi's Old Quarter by `20:00` (or take the `22:00` **Chapa Express / Victoria Express overnight sleeper train** from Hanoi to Lao Cai Station and wake up refreshed at the foot of the mountains).
 - **Why You Cannot Rush Ha Giang in 2 Days**: Just getting from Hanoi to Ha Giang City (`Km 0 Milestone`) takes **6 to 6.5 hours** each way, and the `350 km` loop around Dong Van and Meo Vac requires **at least 3 full days (`ideally 4 days / 3 nights`)** on the mountain passes. Attempting Ha Giang with fewer than 3 full days on the loop plus transit nights results in 14 hours of exhausting bus rides for only a few hours of scenery.
 
 ### 2. Legal & Safety Reality (`Decree 168/2024/ND-CP` on the Ha Giang Loop)

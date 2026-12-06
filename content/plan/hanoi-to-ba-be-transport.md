@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1566
+word_count: 1565
 ---
 # Hanoi to Ba Be Lake Transport (2026): Bus & Transfers
 
@@ -85,7 +85,7 @@ The most convenient public option is the direct daily coach operated by **Nhà x
 
 ### Staged Route via Bac Kan City
 If you miss the morning direct departure to Ba Be, take any of the frequent buses bound for **Bac Kan City** or **Cao Bang** from My Dinh, Gia Lam (*Bến xe Gia Lâm*), or Yen Nghia (*Bến xe Yên Nghĩa*):
-1. **Leg 1 (Hanoi to Bac Kan Bus Station)**: Buses depart every 45 minutes between 06:00 AM and 18:00 PM (120,000 – 150,000 VND, 3.5 hours).
+1. **Leg 1 (Hanoi to Bac Kan Bus Station)**: Buses depart every 45 minutes between 06:00 AM and 18:00 (120,000 – 150,000 VND, 3.5 hours).
 2. **Leg 2 (Bac Kan to Cho Ra)**: Transfer at Bac Kan Central Bus Station (*Bến xe Khách Bắc Kạn*) onto a local feeder minibus or county coach heading to Cho Ra (*xe buýt Bắc Kạn – Chợ Đồn – Chợ Rã*, 60,000 – 80,000 VND, 1.5 hours).
 3. **Leg 3 (Cho Ra to Pac Ngoi)**: Hire a local taxi or motorcycle taxi for the final 16 kilometers into the lakeside villages (120,000 – 180,000 VND, 25 minutes).
 

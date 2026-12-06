@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1932
+word_count: 1931
 ---
 # Hanoi in 2 Days: A Calm First-Time Itinerary
 
@@ -168,4 +168,4 @@ Yes. Forty-eight full hours in Hanoi is the ideal allocation to absorb the Old Q
 If you want immediate walking access to sights without late-night street noise, book a hotel in the **French Quarter** (south of Hoan Kiem Lake around Ngo Quyen, Ly Thuong Kiet, or Phan Chu Trinh) or along the quiet cathedral lanes west of St. Joseph’s (such as Nha Chung or Bao Khanh). Avoid booking rooms with street-facing balconies directly on Ta Hien, Luong Ngoc Quyen, or Hang Buom ("Beer Street"), where loud music continues until midnight.
 
 ### Is street food in Hanoi safe for first-time visitors?
-Hanoi's specialized street stalls, where a family cooks a single dish like *pho* or *bun cha* in boiling cauldrons or over live charcoal for decades, have extremely high ingredient turnover and are safer than empty tourist restaurants with 100-item menus. Choose busy stalls during peak meal hours (07:00–09:00 AM and 11:30–13:30 PM), ensure broth is served piping hot, and stick to bottled water or hot tea.
+Hanoi's specialized street stalls, where a family cooks a single dish like *pho* or *bun cha* in boiling cauldrons or over live charcoal for decades, have extremely high ingredient turnover and are safer than empty tourist restaurants with 100-item menus. Choose busy stalls during peak meal hours (07:00–09:00 AM and 11:30–13:30), ensure broth is served piping hot, and stick to bottled water or hot tea.

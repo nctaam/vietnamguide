@@ -6,8 +6,8 @@ description: "Best time to visit Vietnam by route in 2026: north, central, south
 travel_cluster: "national_circuit"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 9
-word_count: 1899
+reading_time_minutes: 10
+word_count: 1902
 ---
 # Best Time to Visit Vietnam (2026): Month-by-Month Weather, Regions & Route Pivots
 
@@ -140,4 +140,4 @@ Elevated dry caverns such as **Paradise Cave (`Động Thiên Đường`, `31 km
 In December and January, Hanoi averages `14–20°C` during the day and `11–14°C` at night with `40–60 mm` of monthly rain. High-altitude destinations including **Sa Pa (`1,500 meters`, `315 km` from Hanoi)** and **Ha Giang (`Dong Van Plateau`, `1,400–1,500 meters`, `300 km` from Hanoi)** drop to `3–10°C`, requiring a packable down jacket, thermal base layers, and hotel rooms equipped with 2-way inverter heating (`850,000–1,500,000 VND` / `$33.30–$58.80 USD` per night).
 
 ### Where can I check official live typhoon, flood, and port-closure alerts in Vietnam?
-Monitor the **National Center for Hydro-Meteorological Forecasting (`nchmf.gov.vn`)** for tropical depression tracks and reservoir discharge alerts, alongside **Windy.com (ECMWF wave model)** for swell height across the **45 km Ha Tien–Phu Quoc ferry route (`230,000 VND` / `$8.85 USD`)** and **Ha Long Bay (`590,000 VND` / `$23.15 USD` overnight sightseeing permit zone)**. When provincial Port Authorities suspend departures due to Force 6 winds (`> 39 km/h`), licensed cruise and ferry operators issue a 100% ticket refund or free date rebooking by 06:45 on the day of sailing.
+Monitor the **National Center for Hydro-Meteorological Forecasting (`nchmf.gov.vn`)** for tropical depression tracks and reservoir discharge alerts, alongside **Windy.com (ECMWF wave model)** for swell height across the **45 km Ha Tien–Phu Quoc ferry route (`230,000 VND` / `$8.85 USD`)** and **Ha Long Bay (`610,000 VND` / `$23.45 USD` overnight sightseeing permit and port fee zone)**. When provincial Port Authorities suspend departures due to Force 6 winds (`> 39 km/h`), licensed cruise and ferry operators issue a 100% ticket refund or free date rebooking by 06:45 on the day of sailing.

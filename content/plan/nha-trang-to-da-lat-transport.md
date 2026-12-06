@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1453
+word_count: 1449
 ---
 # Nha Trang to Da Lat Transport (2026): Bus vs Van
 
@@ -55,8 +55,8 @@ Solo travelers and couples almost always prefer a **9-seat or 11-seat Ford Trans
 
 - **Top Verified Operators & 2026 Schedules**:
   1. **Nguyen Kim Limousine (*Nguyễn Kim*)**: Runs plush 9-seat VIP Solati cabins departing Nha Trang at **08:00, 10:00, 12:30, 14:30, and 16:30** from its central city office, dropping near central Da Lat hotels in **3.5 hours**. Fare: **240,000 VND to 280,000 VND ($9.60–$11.20 USD)** per seat.
-  2. **Khanh Phong VIP Limousine (*Khánh Phong*)**: Operates from 02 Nguyễn Thị Minh Khai in the central tourist district with departures every 60 to 90 minutes between **07:30 AM and 17:00 PM**, terminating near Xuan Huong Lake (Nguyễn Văn Cừ). Fare: **220,000 VND to 260,000 VND ($8.80–$10.40 USD)**.
-  3. **Minh Tri Limousine (*Minh Trí*) & Cuc Tung (*Cúc Tùng*)**: Hourly vans from **07:00 AM to 17:00 PM** with free hotel collection along central Tran Phu Street and complimentary central Da Lat hotel drop-offs within 4 km of Da Lat Market. Fare: **190,000 VND to 240,000 VND ($7.60–$9.60 USD)**.
+  2. **Khanh Phong VIP Limousine (*Khánh Phong*)**: Operates from 02 Nguyễn Thị Minh Khai in the central tourist district with departures every 60 to 90 minutes between **07:30 AM and 17:00**, terminating near Xuan Huong Lake (Nguyễn Văn Cừ). Fare: **220,000 VND to 260,000 VND ($8.80–$10.40 USD)**.
+  3. **Minh Tri Limousine (*Minh Trí*) & Cuc Tung (*Cúc Tùng*)**: Hourly vans from **07:00 AM to 17:00** with free hotel collection along central Tran Phu Street and complimentary central Da Lat hotel drop-offs within 4 km of Da Lat Market. Fare: **190,000 VND to 240,000 VND ($7.60–$9.60 USD)**.
   4. **Cat Thien Hai Travel (*Cát Thiên Hải*)**: Mid-size 16-seat to 29-seat tourist buses departing 5 times daily with wider cargo holds for oversized backpacks (**170,000 VND to 200,000 VND** / $6.80–$8.00 USD).
 - **Best Seats to Prevent Motion Sickness**: Reserve **Middle Captain Seats 3, 4, or 5** directly behind the driver. Centered between the front and rear axles, those seats cut lateral sway in half compared with rear bench **Seats 7, 8, and 9**.
 - **Luggage Limit Warning**: Standard 9-seat limousine vans allow **one 20 kg medium suitcase plus one daypack** per passenger. Carrying two 28-inch hard-shell bags or surfboards? Choose FUTA Bus Lines or a 7-seat SUV charter instead.
@@ -66,13 +66,13 @@ Solo travelers and couples almost always prefer a **9-seat or 11-seat Ford Trans
 ## Option 2: FUTA Bus Lines (Phương Trang, 165,000–190,000 VND): Best for Heavy Luggage & Door-to-Door Shuttles
 
 If you are traveling with oversized **28-inch suitcases** (which can be tight inside the rear trunk of a 9-seat limousine van), Vietnam's orange national carrier **FUTA Bus Lines (*Phương Trang*)** is the gold standard:
-- **2026 Fare & Schedule**: **165,000 to 190,000 VND ($6.60–$7.60 USD)**, departing every **60 minutes between 06:30 AM and 18:00 PM**.
+- **2026 Fare & Schedule**: **165,000 to 190,000 VND ($6.60–$7.60 USD)**, departing every **60 minutes between 06:30 AM and 18:00**.
 - **How FUTA's Free Hotel Shuttle (*Xe Trung Chuyển*) Works at Both Ends**:
   - **In Nha Trang**: Although FUTA coaches now depart from the new **Nha Trang Southern Bus Station (*Bến xe Phía Nam Nha Trang*, Vo Nguyen Giap Boulevard, 8 km west of the beach)**, FUTA sends a free orange 16-seat shuttle van to pick you up at your central Nha Trang hotel 45 to 60 minutes before departure (or you can check in at their downtown office at 176 Trần Quý Cáp).
   - **In Da Lat**: Coaches pull into the scenic hillside **Da Lat Intercity Bus Station (*Bến xe Liên Tỉnh Đà Lạt*, 01 Tô Hiến Thành, 2.5 km south of the market)**. Walk 20 meters from your coach to the orange **FUTA Transit Van lane (Xe Trung Chuyển)**, show your bus ticket stub, and a free minivan will drive you directly to the front door of your Da Lat hotel or homestay!
 
 > [!TIP]
-> **Book a Morning (07:30–10:00 AM) Departure — Never the Late Afternoon (16:00+) Bus**: On the 1,700-meter Khanh Le Pass, warm humid air rising from the South China Sea condenses into **thick mountain fog (*sương mù*) and afternoon rain squalls** nearly every day after **15:00 PM**, cutting visibility to under 15 meters and obscuring the canyon views. Departing Nha Trang between **07:30 and 10:00 AM** guarantees bright morning sun on the waterfall cliffs and puts you in Da Lat between **11:30 AM and 14:00 PM** right at hotel check-in time.
+> **Book a Morning (07:30–10:00 AM) Departure — Never the Late Afternoon (16:00+) Bus**: On the 1,700-meter Khanh Le Pass, warm humid air rising from the South China Sea condenses into **thick mountain fog (*sương mù*) and afternoon rain squalls** nearly every day after **15:00**, cutting visibility to under 15 meters and obscuring the canyon views. Departing Nha Trang between **07:30 and 10:00 AM** guarantees bright morning sun on the waterfall cliffs and puts you in Da Lat between **11:30 AM and 14:00** right at hotel check-in time.
 
 ---
 
@@ -104,7 +104,7 @@ Covering **135 km** via National Route 27C (*Khánh Lê Pass*) takes **3.5 to 4.
 Yes. The central **29 km** climb across Khanh Le Pass rises from **50 meters** to **1,700 meters** through roughly 35 hairpin turns. Motion-sensitive travelers should book a private car or **Seats 3, 4, or 5** in a 9-seat limousine van, take a dimenhydrinate tablet (*Nautamine*, **10,000 VND** / $0.40 USD at any Vietnamese pharmacy) **40 minutes** before departure, and keep eyes on the horizon between Km 38 and Km 67.
 
 ### Can I travel from Da Lat to Nha Trang in the reverse direction?
-Yes. Every operator (Nguyen Kim, Khanh Phong, Minh Tri, Cúc Tùng, FUTA Phương Trang, and private car fleets) runs identical schedules and tariffs downhill on the [Da Lat to Nha Trang Transport](/plan/da-lat-to-nha-trang-transport/) corridor from 07:00 AM to 17:30 PM. Motorbike riders descending from Da Lat should stay in 2nd or 3rd gear and alternate front and rear brakes down the 29 km grade to prevent brake fade.
+Yes. Every operator (Nguyen Kim, Khanh Phong, Minh Tri, Cúc Tùng, FUTA Phương Trang, and private car fleets) runs identical schedules and tariffs downhill on the [Da Lat to Nha Trang Transport](/plan/da-lat-to-nha-trang-transport/) corridor from 07:00 AM to 17:30. Motorbike riders descending from Da Lat should stay in 2nd or 3rd gear and alternate front and rear brakes down the 29 km grade to prevent brake fade.
 
 ### Does FUTA Bus Lines pick up directly from Nha Trang hotels or only the Southern Bus Station?
 FUTA coaches depart physically from **Nha Trang Southern Bus Station** (**8 km** west of Tran Phu Beach), yet every ticket includes a **0 VND** complimentary 16-seat pickup minivan from central Nha Trang hotels **45 to 60 minutes** prior to departure. At the Da Lat end, a free orange FUTA transit van also drives you from Da Lat Intercity Station (**2.5 km** south of town) straight to your hotel lobby.

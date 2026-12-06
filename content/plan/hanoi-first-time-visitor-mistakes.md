@@ -99,8 +99,8 @@ Two physical realities in northern Vietnam catch travelers off guard on their ve
 ### 1. First Step: Arrive via Bus 86 (`45k VND`) or Verified Grab (`T2 Pillar 7–9`) & Separate Your `500k` Notes
 After landing at Noi Bai (`HAN`), withdraw `2,900,000 VND` from a `VPBank` or `Vietcombank` ATM, put all blue **`500,000 VND` bills** into a separate back compartment of your wallet, and ride **Express Bus 86** (`45,000 VND`) to **`162 Trần Nhật Duật`** or a yellow-plated **GrabCar/Xanh SM** (`300k–370k VND`).
 
-### 2. Second Step: Time Ba Dinh Square for Morning (`07:30 AM`) & Train Street for Evening (`19:00 PM`)
-Start Day 1 at **`07:30 AM`** (Tuesday, Wednesday, Thursday, Saturday, or Sunday, never Monday/Friday) at the **Ho Chi Minh Mausoleum** wearing long trousers and covered shoulders, walk south to the **Imperial Citadel of Thang Long (`100,000 VND`)** and **Temple of Literature (`70,000 VND`)**, and save **Train Street (`Phùng Hưng` or `224 Lê Duẩn`)** for **`18:45–20:30 PM`** when evening express trains roll through.
+### 2. Second Step: Time Ba Dinh Square for Morning (`07:30 AM`) & Train Street for Evening (`19:00`)
+Start Day 1 at **`07:30 AM`** (Tuesday, Wednesday, Thursday, Saturday, or Sunday, never Monday/Friday) at the **Ho Chi Minh Mausoleum** wearing long trousers and covered shoulders, walk south to the **Imperial Citadel of Thang Long (`100,000 VND`)** and **Temple of Literature (`70,000 VND`)**, and save **Train Street (`Phùng Hưng` or `224 Lê Duẩn`)** for **`18:45–20:30`** when evening express trains roll through.
 
 ### 3. Final Step: Pre-Book Water Puppets & Keep Small Bills for Street Food
 Reserve your **VIP `200,000 VND` Thang Long Water Puppet** tickets a day ahead at `57B Đinh Tiên Hoàng`, and carry `20,000 VND` and `50,000 VND` notes for `phở`, `bún chả`, and `cà phê trứng`.

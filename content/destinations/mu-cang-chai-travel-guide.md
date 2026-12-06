@@ -25,7 +25,7 @@ Located **`280 to 300 kilometers` (`6 to 7 hours` by road)** northwest of Hanoi 
 | **Mirror Water-Pouring Season (`Mùa Nước Đổ`)** | **`May 15 to June 20`** (`Early summer rains fill bare terraces into sky-reflecting mirrors`) | Same low entry fees (`20k–30k VND`) + 20% lower lodge prices | Stunning sunrise/sunset mirror photography and H'mong farmers transplanting seedlings (`cấy lúa`) with 70% fewer tourists |
 | **Hanoi (`Mỹ Đình`) ↔ Mu Cang Chai Bus** | `295 km` via `CT05` (`IC12 Yên Bái` or `Sơn Tây`) & `QL32` across `Nghĩa Lộ – Tú Lệ – Khau Phạ` (`6.0 to 7.0 hours`) | **Sleeper Bus**: `250,000–350,000 VND` (`$10–$14 USD`)<br>**VIP 9-Seat Limousine**: `400,000–550,000 VND` (`$16–$22 USD`) | Operators (**Thế Anh**, **Cường Lan**, **Ngân Hà**, **Khánh Thủy**) depart `Bến Xe Mỹ Đình` morning (`07:30–09:00`) & night (`19:30–22:00`) |
 | **Mam Xoi Hill (`Đồi Mâm Xôi La Pán Tẩn`)** | Iconic circular "Sticky-Rice Tray" terrace mound perched above `La Pán Tẩn` (`8 km` north of town) | **Entrance**: `30,000 VND`<br>**Mandatory Local `Xe Ôm` Motorbike Climb**: `60,000–100,000 VND` round-trip | Outside cars & tourist self-drive scooters are prohibited on the steep `2.5 km` track; ride on the back of a licensed village H'mong driver |
-| **Mong Ngua Horseshoe Hill (`Đồi Móng Ngựa Sáng Nhù`)** | Semicircular horseshoe amphitheater of 30+ concentric terrace steps (`2.5 km` from Mu Cang Chai town) | **Entrance**: `30,000 VND`<br>**Local `Xe Ôm` Climb**: `60,000–80,000 VND` round-trip | Faces west/southwest: **arrive at `15:30–17:30 PM` for golden sunset light** (`whereas Mam Xoi is best in morning light!`) |
+| **Mong Ngua Horseshoe Hill (`Đồi Móng Ngựa Sáng Nhù`)** | Semicircular horseshoe amphitheater of 30+ concentric terrace steps (`2.5 km` from Mu Cang Chai town) | **Entrance**: `30,000 VND`<br>**Local `Xe Ôm` Climb**: `60,000–80,000 VND` round-trip | Faces west/southwest: **arrive at `15:30–17:30` for golden sunset light** (`whereas Mam Xoi is best in morning light!`) |
 | **Khau Pha Pass Tandem Paragliding (`Bay Dù Lượn`)** | Take off from `Khau Phạ Pass` (`1,200m`) and land on the golden valley floor of `Lìm Mông` (`15–20 min` flight) | `2,200,000–2,800,000 VND` (`~$88–$112 USD`, incl. GoPro footage & insurance) | Operated by **Mebayluon Paragliding** (`peak festival flights run May–June and September–October`) |
 
 ---
@@ -60,7 +60,7 @@ Located `8 km` north of Mu Cang Chai town along `QL32`, **La Pan Tan (`Xã La P�
 - **Little Mam Xoi (`Đồi Mâm Xôi Nhỏ`)**: Situated `2.5 km` higher up into La Pan Tan (`xe ôm 80,000–100,000 VND`), offering a quieter, higher-elevation 360-degree panorama with a rustic wooden H'mong hut.
 
 ### 4. `Đồi Móng Ngựa` (`Horseshoe Hill` in `Sáng Nhù`: `2.5 km` from Town)
-Just 10 minutes outside Mu Cang Chai town center in **Sang Nhu (`Bản Sáng Nhù`)**, **Mong Ngua Hill (`Đồi Móng Ngựa`)** curves in a dramatic semicircular horseshoe of over 30 stacked terrace ledges (`entrance 30,000 VND`, `xe ôm 60,000–80,000 VND` round-trip up the steep concrete track). **Best Light**: Because Mong Ngua faces west, arrive between **`15:30 and 17:45 PM`** for fiery sunset reflections and twilight cloud rays!
+Just 10 minutes outside Mu Cang Chai town center in **Sang Nhu (`Bản Sáng Nhù`)**, **Mong Ngua Hill (`Đồi Móng Ngựa`)** curves in a dramatic semicircular horseshoe of over 30 stacked terrace ledges (`entrance 30,000 VND`, `xe ôm 60,000–80,000 VND` round-trip up the steep concrete track). **Best Light**: Because Mong Ngua faces west, arrive between **`15:30 and 17:45`** for fiery sunset reflections and twilight cloud rays!
 
 ### 5. `Rừng Trúc Mồ Dề` (`Mo De Bamboo Forest`) & `Chế Cu Nha`
 Ten minutes from town, the **60-year-old `Mồ Dề` Bamboo Forest (`Rừng Trúc Mồ Dề`, entrance `20,000 VND`, `xe ôm 80,000 VND`)** evokes scenes from a martial-arts cinema classic (`and serves delicious grilled bamboo-shoots and H'mong black chicken`), while neighboring **`Chế Cu Nha`** offers an uncrowded **`8-to-12 km` half-day walking trek** down into Kim Noi without heavy tourist crowds.
@@ -86,7 +86,7 @@ Mountain cuisine along the `QL32` corridor blends Thai valley delicacies in **Ng
 
 ---
 
-## How to Connect Hanoi → Mu Cang Chai → Sa Pa in One Continuous Loop
+## How to Connect Hanoi, Mu Cang Chai, and Sa Pa in One Continuous Loop
 
 Instead of driving `6.5 hours` back to Hanoi along the exact same road, connect **Mu Cang Chai directly to Sa Pa (`160 km` / `4 to 4.5 hours`)**:
 - **The Route (`QL32` → `Than Uyên` → `Tân Uyên` → `Đèo Ô Quy Hồ` → `Sa Pa`)**: Continuing north from Mu Cang Chai along smoothly paved `QL32` through the tea plantations of **Than Uyen and Tan Uyen (`Lai Châu Province`)**, you join `QL4D` and climb straight over **`2,035-meter` O Quy Ho Pass (`Đèo Ô Quy Hồ`, the highest mountain pass in Vietnam!)** into **Sa Pa town**.
@@ -97,13 +97,13 @@ Instead of driving `6.5 hours` back to Hanoi along the exact same road, connect 
 ## Step-by-Step HowTo: Planning a 3-Day Golden Harvest Trip to Mu Cang Chai
 
 ### 1. First Step: Day 1: Depart Hanoi via `QL32` (`Nghĩa Lộ`) & Overnight at `Tú Lệ` Hot Springs
-Leave Hanoi at **`07:00 AM`** by VIP limousine or private SUV (`driving via Sơn Tây, Thanh Sơn tea hills, and Nghĩa Lộ`), arriving in **`Tú Lệ` Valley** by `13:00 PM`. Enjoy a lunch of warm **`Xôi Nếp Tú Lệ` (`Tu Le sticky rice`)** and grilled stream fish (`Cá Suối Nướng Pa Pỉnh Tộp`), stroll through `Bản Lìm Thái` and `Bản Lìm Mông` at the foot of Khau Pha Pass, and soak in the natural geothermal mineral pools of **Tú Lệ (`Le Champ Tu Le Resort` or local hot springs)**.
+Leave Hanoi at **`07:00 AM`** by VIP limousine or private SUV (`driving via Sơn Tây, Thanh Sơn tea hills, and Nghĩa Lộ`), arriving in **`Tú Lệ` Valley** by `13:00`. Enjoy a lunch of warm **`Xôi Nếp Tú Lệ` (`Tu Le sticky rice`)** and grilled stream fish (`Cá Suối Nướng Pa Pỉnh Tộp`), stroll through `Bản Lìm Thái` and `Bản Lìm Mông` at the foot of Khau Pha Pass, and soak in the natural geothermal mineral pools of **Tú Lệ (`Le Champ Tu Le Resort` or local hot springs)**.
 
 ### 2. Second Step: Day 2: Cross `Khau Phạ Pass`, Morning at `Mâm Xôi` & Sunset at `Móng Ngựa`
-Cross **`Đèo Khau Phạ` (`1,200m`)** at `07:30 AM` as morning clouds drift through the valley (`or book a 09:00 AM tandem paragliding flight`). Reach **`La Pán Tẩn`** by `09:00 AM` and take the local H'mong `xe ôm` (`70,000 VND`) up to **`Đồi Mâm Xôi Lớn` and `Mâm Xôi Nhỏ`**. After lunch in Mu Cang Chai town (`or hiking the Chế Cu Nha – Kim Nọi trail`), ride up to **`Đồi Móng Ngựa` (`Sáng Nhù`) at `15:45 PM`** to photograph sunset over the horseshoe terraces. Stay overnight at **Mu Cang Chai Eco Lodge (`Hua Khắt`)**, **Garrya Mù Cang Chải (`5-star bamboo resort in La Pán Tẩn`)**, or a cozy wooden homestay in **`Kim Nọi` (`300,000–650,000 VND/night`)**.
+Cross **`Đèo Khau Phạ` (`1,200m`)** at `07:30 AM` as morning clouds drift through the valley (`or book a 09:00 AM tandem paragliding flight`). Reach **`La Pán Tẩn`** by `09:00 AM` and take the local H'mong `xe ôm` (`70,000 VND`) up to **`Đồi Mâm Xôi Lớn` and `Mâm Xôi Nhỏ`**. After lunch in Mu Cang Chai town (`or hiking the Chế Cu Nha – Kim Nọi trail`), ride up to **`Đồi Móng Ngựa` (`Sáng Nhù`) at `15:45`** to photograph sunset over the horseshoe terraces. Stay overnight at **Mu Cang Chai Eco Lodge (`Hua Khắt`)**, **Garrya Mù Cang Chải (`5-star bamboo resort in La Pán Tẩn`)**, or a cozy wooden homestay in **`Kim Nọi` (`300,000–650,000 VND/night`)**.
 
 ### 3. Final Step: Day 3: Morning Walk in `Rừng Trúc Mồ Dề` & Continue North to `Sa Pa` (or Return to Hanoi)
-Visit the **`Mồ Dề` Bamboo Forest** and the curved **Lao Chai (`Lao Chải`)** terraces at `07:30 AM`, then either board the `10:00 AM` bus/car `4 hours` north over **O Quy Ho Pass into Sa Pa**, or return along `QL32` to Hanoi (`arriving 18:30 PM`).
+Visit the **`Mồ Dề` Bamboo Forest** and the curved **Lao Chai (`Lao Chải`)** terraces at `07:30 AM`, then either board the `10:00 AM` bus/car `4 hours` north over **O Quy Ho Pass into Sa Pa**, or return along `QL32` to Hanoi (`arriving 18:30`).
 
 ---
 

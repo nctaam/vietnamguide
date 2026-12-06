@@ -425,6 +425,14 @@ def audit_markdown_file(
         errors.append(
             f"Raw LaTeX arrow detected in prose: '{m_latex.group(0)}' (use Unicode '→' or '↔')"
         )
+    for m_bad_time in re.finditer(r"\b(?:1[3-9]|2[0-3]):\d{2}\s*(?:PM|AM)\b|\b00:\d{2}\s*AM\b", body, flags=re.IGNORECASE):
+        errors.append(
+            f"Malformed 24-hour timestamp with AM/PM suffix: '{m_bad_time.group(0)}' (use clean 24-hour HH:MM notation)"
+        )
+    for m_h2_arrow in re.finditer(r"^##\s+.*[→↔].*$", body, flags=re.MULTILINE):
+        errors.append(
+            f"Unicode arrow in H2 heading breaks WordPress sanitize_title() TOC fragment anchors: '{m_h2_arrow.group(0)[:80]}'"
+        )
 
     # 5. Anti-AI Slop Quality Engine Verification
     slop_report: Dict[str, Any] = {}

@@ -75,13 +75,13 @@ The North-South railway line offers a dependable and scenic daytime connection b
 +------------+--------------------+--------------------+--------------------------------+
 | Train Code | Departs Da Nang    | Arrives Dieu Tri   | Recommended Travel Class       |
 +------------+--------------------+--------------------+--------------------------------+
-| SE21       | 08:00 AM           | 13:40 PM           | Air-conditioned soft seat or   |
+| SE21       | 08:00 AM           | 13:40           | Air-conditioned soft seat or   |
 |            |                    |                    | 4-berth sleeper compartment    |
 +------------+--------------------+--------------------+--------------------------------+
-| SE1        | 13:10 PM           | 18:25 PM           | Air-conditioned soft seat      |
+| SE1        | 13:10           | 18:25           | Air-conditioned soft seat      |
 |            |                    |                    | (Afternoon coastal crossing)   |
 +------------+--------------------+--------------------+--------------------------------+
-| SE3        | 10:20 AM           | 15:45 PM           | 4-berth sleeper compartment    |
+| SE3        | 10:20 AM           | 15:45           | 4-berth sleeper compartment    |
 |            |                    |                    | (Relaxed daytime cabin run)    |
 +------------+--------------------+--------------------+--------------------------------+
 | SE5        | 06:15 AM           | 11:35 AM           | Air-conditioned soft seat      |
@@ -124,7 +124,7 @@ Travelers seeking an exceptional heritage rail experience can book **The Vietage
 | Carriage Capacity   | Strictly 12 guests            | Six private semi-booths with    |
 |                     | per single journey            | panoramic bay windows           |
 +---------------------+-------------------------------+---------------------------------+
-| Standard Departure  | Departs Da Nang ~08:00 AM     | Arrives Dieu Tri ~14:00 PM      |
+| Standard Departure  | Departs Da Nang ~08:00 AM     | Arrives Dieu Tri ~14:00      |
 |                     | (Daily morning run)           | (Total duration: 6 hours)       |
 +---------------------+-------------------------------+---------------------------------+
 | Ticket Tariff       | 10,200,000 to 11,000,000 VND  | All-inclusive gourmet package   |

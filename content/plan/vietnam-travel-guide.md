@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1985
+word_count: 1987
 ---
 # Vietnam Travel Guide: First Trip Planning Order
 
@@ -117,8 +117,8 @@ Use this ground-truth ledger to verify airport transfers, intercity legs, urban 
 ### Verified 2026 Statutory Site & National Park Tariffs
 
 Major heritage complexes and national parks publish fixed state ticket prices in Vietnamese Dong. Never pay third-party touts above these gate rates:
-- **Northern Landmarks**: **Temple of Literature (Hanoi)** costs **70,000 VND ($2.70 USD)**; **Thang Long Imperial Citadel** costs **100,000 VND ($3.85 USD)**; **Hoa Lo Prison** runs **50,000 VND ($1.95 USD)**; **Trang An Boat Complex (Ninh Binh)** charges **300,000 VND ($11.55 USD, effective Jan 1, 2026)** for a **2.5 to 3.0 hours** rowed grotto loop and **Hang Mua** charges **150,000 VND ($5.75 USD)**; **Ha Long Bay overnight Route 2 permit** costs **590,000 VND ($22.70 USD)** (usually bundled into cruise bills).
-- **Central Landmarks**: **Paradise Cave (Phong Nha)** holds a 2026 statutory fee of **270,000 VND ($10.40 USD)** plus **25,000 VND ($0.95 USD)** electric buggy; **Hue Imperial Citadel** costs **200,000 VND ($7.70 USD)** (or **420,000 VND / $16.15 USD** for the Citadel + Minh Mang + Khai Dinh combo); **Hoi An Ancient Town** heritage pass costs **120,000 VND ($4.60 USD)**.
+- **Northern Landmarks**: **Temple of Literature (Hanoi)** costs **70,000 VND ($2.70 USD)**; **Thang Long Imperial Citadel** costs **100,000 VND ($3.85 USD)**; **Hoa Lo Prison** runs **50,000 VND ($1.95 USD)**; **Trang An Boat Complex (Ninh Binh)** charges **300,000 VND ($11.55 USD, effective Jan 1, 2026)** for a **2.5 to 3.0 hours** rowed grotto loop and **Hang Mua** charges **150,000 VND ($5.75 USD)**; **Ha Long Bay overnight Route 2 permit** costs **610,000 VND ($23.45 USD; 550k bay + 60k port fee)** (usually bundled into cruise bills).
+- **Central Landmarks**: **Paradise Cave (Phong Nha)** holds a 2026 statutory fee of **270,000 VND ($10.40 USD)** including the round-trip electric buggy transfer; **Hue Imperial Citadel** costs **200,000 VND ($7.70 USD)** (or **420,000 VND / $16.15 USD** for the Citadel + Minh Mang + Khai Dinh combo); **Hoi An Ancient Town** heritage pass costs **120,000 VND ($4.60 USD)**.
 - **Southern Landmarks**: **War Remnants Museum (HCMC)** costs **60,000 VND ($2.30 USD, effective Oct 1, 2026)**; **Independence Palace** charges **40,000 VND ($1.55 USD)** for main halls or **80,000 VND ($3.10 USD)** with the Exhibit Building; **Cu Chi Tunnels (Ben Dinh & Ben Duoc, 50–70 km northwest of District 1)** charges **135,000 VND ($5.20 USD, effective Feb 1, 2026)** for foreign visitors (35,000 VND admission plus 100,000 VND mandatory guide/service fee).
 
 ---

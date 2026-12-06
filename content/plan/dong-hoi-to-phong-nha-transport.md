@@ -7,7 +7,7 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1545
+word_count: 1544
 ---
 # Dong Hoi to Phong Nha Transport: Bus, Taxi, and Motorbike Route
 
@@ -142,7 +142,7 @@ Dong Hoi Airport is located in Loc Ninh commune, 6 km north of Dong Hoi city cen
 ## The Return Journey: Phong Nha to Dong Hoi
 
 Returning from Phong Nha back to Dong Hoi follows the reverse transit corridor:
-- **Catching Bus B4**: Stand anywhere along the main street of Son Trach (*Đường 20 Quyết Thắng*) or wait at the Phong Nha Tourism Center boat pier. Buses pass through roughly every hour between 06:00 AM and 16:30 PM. Signal the driver clearly to stop.
+- **Catching Bus B4**: Stand anywhere along the main street of Son Trach (*Đường 20 Quyết Thắng*) or wait at the Phong Nha Tourism Center boat pier. Buses pass through roughly every hour between 06:00 AM and 16:30. Signal the driver clearly to stop.
 - **Homestay Taxi Bookings**: Guesthouses throughout Son Trach can dispatch a licensed taxi within 15 minutes at standard regulated flat rates (400,000–450,000 VND).
 - **Evening Train Departures**: Northbound sleeper trains to Hanoi (SE2, SE4) and southbound trains to Da Nang/Hue (SE5, SE7) depart Dong Hoi between 19:00 and 22:30. Travelers can enjoy a full afternoon caving in Phong Nha, take an easy 17:30 taxi into Dong Hoi, dine on fresh coastal seafood along Nhat Le beach, and board their night train comfortably.
 

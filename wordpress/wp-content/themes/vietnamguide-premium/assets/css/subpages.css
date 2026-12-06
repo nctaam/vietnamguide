@@ -629,16 +629,10 @@
 .vg-editorial-card {
   margin: 48px 0 32px;
   padding: 24px 28px;
-  border: 1px solid var(--vg-line);
+  border: 1px solid var(--vg-limestone);
   border-left: 4px solid var(--vg-jade);
+  border-radius: var(--vg-radius-sm);
   background: color-mix(in srgb, var(--vg-paper) 60%, var(--vg-white));
-  box-shadow: 0 2px 8px rgba(16, 20, 23, 0.04);
-  transition: box-shadow 220ms ease, transform 220ms ease;
-}
-
-.vg-editorial-card:hover {
-  box-shadow: 0 6px 20px rgba(16, 20, 23, 0.08);
-  transform: translateY(-1px);
 }
 
 .vg-editorial-card__badge {
@@ -695,10 +689,9 @@
   gap: 12px;
   margin: 32px 0 44px;
   padding: 16px 20px;
-  border: 1px solid color-mix(in srgb, var(--vg-guide-forest, #012d1d) 12%, transparent);
-  border-radius: 12px;
-  background: color-mix(in srgb, var(--vg-white, #ffffff) 96%, transparent);
-  box-shadow: 0 4px 16px -2px rgba(1, 45, 29, 0.04);
+  border: 1px solid var(--vg-limestone);
+  border-radius: var(--vg-radius-md);
+  background: var(--vg-white);
 }
 
 article:has(.vg-tool-share-bar) > .vg-share-bar,
@@ -711,7 +704,7 @@ article:has(.vg-tool-share-bar) .vg-guide-article > .vg-share-bar {
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--vg-guide-muted, #4c504c);
+  color: var(--vg-guide-muted);
   margin-right: 4px;
 }
 
@@ -720,12 +713,12 @@ article:has(.vg-tool-share-bar) .vg-guide-article > .vg-share-bar {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  min-height: 42px;
+  min-height: 44px;
   padding: 8px 16px;
-  border: 1px solid color-mix(in srgb, var(--vg-limestone, #e5ded1) 90%, transparent);
-  border-radius: 8px;
-  background: var(--vg-paper, #f7f4ed);
-  color: var(--vg-ink, #101417);
+  border: 1px solid var(--vg-limestone);
+  border-radius: var(--vg-radius-sm);
+  background: var(--vg-paper);
+  color: var(--vg-ink);
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
@@ -733,15 +726,15 @@ article:has(.vg-tool-share-bar) .vg-guide-article > .vg-share-bar {
 }
 
 .vg-copy-link:hover {
-  border-color: var(--vg-jade, #0e6f5c);
-  background: var(--vg-white, #ffffff);
-  color: var(--vg-jade, #0e6f5c);
+  border-color: var(--vg-jade);
+  background: var(--vg-white);
+  color: var(--vg-jade);
 }
 
 .vg-print-guide:hover {
-  border-color: var(--vg-guide-forest, #012d1d);
-  background: var(--vg-white, #ffffff);
-  color: var(--vg-guide-forest, #012d1d);
+  border-color: var(--vg-guide-forest);
+  background: var(--vg-white);
+  color: var(--vg-guide-forest);
 }
 
 .vg-copy-link:active,
@@ -750,9 +743,9 @@ article:has(.vg-tool-share-bar) .vg-guide-article > .vg-share-bar {
 }
 
 .vg-copy-link.is-copied {
-  border-color: var(--vg-jade, #0e6f5c);
-  background: var(--vg-jade, #0e6f5c);
-  color: var(--vg-white, #ffffff);
+  border-color: var(--vg-jade);
+  background: var(--vg-jade);
+  color: var(--vg-white);
 }
 
 /* Breadcrumbs and Hierarchy Trail */

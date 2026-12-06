@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2055
+word_count: 2054
 ---
 # Can Tho to Rach Gia Transport: Bus Schedules, Limousines, Expressways, and Port Transfers
 
@@ -49,7 +49,7 @@ Every FUTA ticket includes a free city shuttle transfer (*xe trung chuyển*, wo
 
 Shared limousine operators including **Vũ Linh Limousine** (hotline 1900 7070), **Nam Quân Limousine**, and **Thiện Thành** run customized Ford Transit and Hyundai Solati vans fitted with 9 to 11 wide leather captain chairs, individual USB-A/USB-C charging ports, cold bottled water, and cabin Wi-Fi. One-way tickets cost 150,000 VND to 190,000 VND ($6.00 to $7.60 USD) per passenger.
 
-Limousines depart Can Tho every 60 minutes between 04:00 AM and 17:30 PM. Because 9-seat vans skip lengthy bus depot boarding queues and cruise at 80 km/h along the 51.5-kilometer **Lo Te–Rach Soi Expressway (CT02)**, they complete the 110-kilometer run in 2.0 hours to 2.2 hours and drop passengers directly outside the Superdong and Phu Quoc Express ticket counters at Rach Gia Port.
+Limousines depart Can Tho every 60 minutes between 04:00 AM and 17:30. Because 9-seat vans skip lengthy bus depot boarding queues and cruise at 80 km/h along the 51.5-kilometer **Lo Te–Rach Soi Expressway (CT02)**, they complete the 110-kilometer run in 2.0 hours to 2.2 hours and drop passengers directly outside the Superdong and Phu Quoc Express ticket counters at Rach Gia Port.
 
 ### 3. Private Transfer Cars (4-Seat Sedan & 7-Seat SUV)
 
@@ -91,7 +91,7 @@ SCHEDULE B: CAI RANG FLOATING MARKET + MIDDAY FERRY COMBO (Recommended)
 07:15 AM - Return to Ninh Kieu hotel (15 mins), collect bags, and check out
 08:00 AM - Board Vũ Linh 9-seat Limousine (165,000 VND / $6.60 USD) for 110 km expressway drive via CT02 (2.0 hours)
 10:00 AM - Arrive directly at Rach Gia Port (Bến tàu Rạch Giá, Nguyen Cong Tru Street)
-10:30 AM - Depart on 10:30 AM Phu Quoc Express or 10:40 AM Superdong (315,000–330,000 VND / $12.60–$13.20 USD) -> Arrive Phu Quoc 13:00 PM
+10:30 AM - Depart on 10:30 AM Phu Quoc Express or 10:40 AM Superdong (315,000–330,000 VND / $12.60–$13.20 USD) -> Arrive Phu Quoc 13:00
 ```
 
 ### Departing from Can Tho Central Bus Station

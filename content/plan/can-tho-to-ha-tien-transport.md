@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1752
+word_count: 1750
 ---
 # Can Tho to Ha Tien Transport: Bus Schedules, Limousines, Border Transit, and Ferry Logistics
 
@@ -39,7 +39,7 @@ Vehicle choice affects arrival punctuality, seating comfort over a four-hour run
 
 ### 1. Intercity Express Buses (FUTA Bus Lines)
 
-FUTA Bus Lines (Phương Trang) maintains the most consistent commercial service along the Can Tho to Ha Tien corridor. Fleet operations use 34-berth sleeper coaches and modern 29-seat reclining seating buses. Departures leave Bến xe Trung tâm Cần Thơ every 60 to 90 minutes between 04:30 AM and 18:30 PM. Standard tickets cost between 170,000 VND and 200,000 VND per passenger.
+FUTA Bus Lines (Phương Trang) maintains the most consistent commercial service along the Can Tho to Ha Tien corridor. Fleet operations use 34-berth sleeper coaches and modern 29-seat reclining seating buses. Departures leave Bến xe Trung tâm Cần Thơ every 60 to 90 minutes between 04:30 AM and 18:30. Standard tickets cost between 170,000 VND and 200,000 VND per passenger.
 
 Tickets include transport aboard company shuttle vans (*xe trung chuyển*). Upon arriving at Bến xe Hà Tiên, located in Hẻm 51 off National Route 80 in Tô Châu Ward, passengers can transfer directly into a company minibus bound for Bến tàu Hà Tiên or downtown hotels across the Tô Châu bridge. Inform the station dispatcher immediately after disembarking.
 
@@ -185,7 +185,7 @@ Geographically, Ha Tien is the premier land border crossing between southern Vie
 
 ### Reaching the Border Gate
 
-The **Ha Tien International Border Gate** (also known locally as Cửa khẩu Xà Xía) is situated 8 kilometers northwest of downtown Ha Tien along National Route 80. A metered taxi to the border costs 100,000 VND to 120,000 VND. Alternatively, a motorbike taxi (*xe ôm*) charges 50,000 VND to 70,000 VND. The border station operates daily from 06:00 AM to 18:00 PM.
+The **Ha Tien International Border Gate** (also known locally as Cửa khẩu Xà Xía) is situated 8 kilometers northwest of downtown Ha Tien along National Route 80. A metered taxi to the border costs 100,000 VND to 120,000 VND. Alternatively, a motorbike taxi (*xe ôm*) charges 50,000 VND to 70,000 VND. The border station operates daily from 06:00 AM to 18:00.
 
 ### Immigration Procedures and Visa Requirements
 

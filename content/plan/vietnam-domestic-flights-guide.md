@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1707
+word_count: 1725
 ---
 # Vietnam Domestic Flights Guide (2026): Airlines & Tips
 
@@ -65,7 +65,7 @@ Seven domestic flight corridors handle over 90% of visitor itineraries:
 1. **Hanoi (`HAN`) to Ho Chi Minh City (`SGN`)**: Over 50 daily flights cover 1,160 km in 2 hours 10 minutes (`1,100,000–2,800,000 VND`, `$44–$112 USD`).
 2. **Hanoi (`HAN`) or Ho Chi Minh City (`SGN`) to Da Nang (`DAD`)**: 1 hour 20 minutes (`850,000–2,100,000 VND`). Da Nang Airport sits 4 km from the city center (`60,000 VND` GrabCar) and 30 km north of Hoi An (45 minutes, `320,000–380,000 VND`).
 3. **Ho Chi Minh City (`SGN`) or Hanoi (`HAN`) to Phu Quoc (`PQC`)**: 60 minutes from `SGN` (`900,000–1,900,000 VND`) or 2 hours 10 minutes from `HAN` (`1,400,000–3,100,000 VND`).
-4. **Ho Chi Minh City (`SGN`) to Con Dao (`VCS`)**: Served by ATR-72 / VASCO (`0V`) flights in 55 minutes (`1,650,000–2,400,000 VND`). Book 4 to 6 weeks ahead, or fly via **Can Tho (`VCA`)** / take the **Tran De ferry** (`2.5 hours`, `310,000–390,000 VND`).
+4. **Ho Chi Minh City (`SGN`) or Hanoi (`HAN`) to Con Dao (`VCS`)**: Served by **Vietnam Airlines / VASCO (`0V`)** ATR-72 turboprops from `SGN` T3 and `VCA` (`55 minutes`, `1,650,000–2,400,000 VND`) alongside **Vietjet Air (`VJ`)** COMAC C909 regional jets from `SGN` T1 and direct from `HAN`. Book 4 to 6 weeks ahead, or take the **Tran De ferry** (`2.5 hours`, Superdong `360,000–370,000 VND` / Phu Quoc Express `390,000–450,000 VND` adult Eco).
 5. **Highland & Coastal Feeders (`DLI`, `CXR`, `VDH`, `HUI`)**: **Da Lat (`DLI`)** Lien Khuong Airport sits 30 km south of town (40 minutes, `250,000–300,000 VND` taxi; fully operational again after reopening on August 19, 2026 following its March 4 – August 18, 2026 runway rehabilitation closure). **Cam Ranh (`CXR`)** lies 35 km south of Nha Trang (45 minutes, `300,000–350,000 VND`). **Dong Hoi (`VDH`)** sits 45 km from Phong Nha caves (`500,000 VND` car), and **Hue (`HUI`)** sits 15 km south of the Citadel.
 
 ### Why Sa Pa, Ha Giang, Ninh Binh & Ha Long Have No Commercial Airports

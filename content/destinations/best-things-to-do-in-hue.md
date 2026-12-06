@@ -47,7 +47,7 @@ Scattered `7 to 14 kilometers` southwest of the city along the wooded hills of t
 ### 3. Visit `Chùa Thiên Mụ` (`Thien Mu Pagoda`) & Sunset over the Perfume River (`Sông Hương`)
 Perched on **Ha Khe Hill (`Đồi Hà Khê`)** `5 km` west of the Citadel overlooking a wide bend in the Perfume River, **Thien Mu Pagoda (`Chùa Thiên Mụ`, founded `1601`, free entry)** is the spiritual symbol of Hue. Beyond its `21-meter` seven-tiered octagonal **Phuoc Duyen Tower (`Tháp Phước Duyên`, `1844`)** and giant `2,052-kg` bronze bell (`1710`), the rear pine courtyard preserves the **pale-blue `1956 Austin Westminster` sedan** that carried venerable monk **Thich Quang Duc (`Hòa Thượng Thích Quảng Đức`)** to his self-immolation in Saigon on June 11, 1963.
 
-At `16:45 PM`, walk down the stone steps to the **Thien Mu Pagoda Boat Pier (`Bến Thuyền Thiên Mụ`)** and board a wooden dragon boat for a **`30-minute` sunset float (`50,000–80,000 VND/person` shared or `300,000–400,000 VND` private boat)** back downstream to **Toa Kham Pier (`Bến Tòa Khâm`)** in the city center.
+At `16:45`, walk down the stone steps to the **Thien Mu Pagoda Boat Pier (`Bến Thuyền Thiên Mụ`)** and board a wooden dragon boat for a **`30-minute` sunset float (`50,000–80,000 VND/person` shared or `300,000–400,000 VND` private boat)** back downstream to **Toa Kham Pier (`Bến Tòa Khâm`)** in the city center.
 
 ### 4. Ride the Scenic `Đà Nẵng` ↔ `Huế` Heritage Train (`HD1/HD2/HD3/HD4`) Over `Đèo Hải Vân`
 Even if you stay in Hue, the `3-hour` railway journey between **Hue Station (`Ga Huế`, `02 Bùi Thị Xuân`)** and **Da Nang Station** aboard the **Central Heritage Connection Train (`Đoàn Tàu Kết Nối Di Sản Miền Trung`, trains `HD1/HD2` morning and `HD3/HD4` afternoon, `207,000–234,000 VND` / `~$8.00–$9.00 USD`)** is one of Southeast Asia's top coastal experiences, featuring live traditional `Ca Huế` music Car, a 10-minute photo stop at **Lang Co Bay (`Ga Lăng Cô`)**, and dramatic cliffside tracks hugging the **`500-meter` Hai Van Pass**.
@@ -68,7 +68,7 @@ To maximize your sightseeing window across the Perfume River valley without over
 | :--- | :--- | :--- | :--- | :--- |
 | **Imperial Citadel (`Đại Nội Huế`)** | `1.2 km` north of Truong Tien Bridge | `5 mins` (`15 mins` walk) | `200,000 VND` (`$8.00 USD`) | Open `07:00–17:30` daily; reserve `2.5 to 3 hours` to cover Noon Gate, Thai Hoa Hall, and Kien Trung Palace. |
 | **Tomb of Emperor Tu Duc (`Lăng Tự Đức`)** | `7 km` southwest via Le Ngo Cat | `15 mins` drive | `150,000 VND` (`$6.00 USD`) | Stop at Thuy Xuan Incense Village (`500 m` south) immediately after exiting the main gate; allow `60 mins`. |
-| **Tomb of Emperor Khai Dinh (`Lăng Khải Định`)** | `10 km` south via Minh Mang Road | `20 mins` drive | `150,000 VND` (`$6.00 USD`) | Features `127` steep stone steps; arrive before `09:30 AM` or after `15:00 PM` to avoid tour group bottlenecks. |
+| **Tomb of Emperor Khai Dinh (`Lăng Khải Định`)** | `10 km` south via Minh Mang Road | `20 mins` drive | `150,000 VND` (`$6.00 USD`) | Features `127` steep stone steps; arrive before `09:30 AM` or after `15:00` to avoid tour group bottlenecks. |
 | **Tomb of Emperor Minh Mang (`Lăng Minh Mạng`)** | `12 km` southwest via QL49 | `25 mins` drive | `150,000 VND` (`$6.00 USD`) | Crosses Tuan Bridge (`Cầu Tuần`); plan `75 to 90 mins` to walk the full `700 m` symmetrical courtyard axis. |
 | **3-Site Heritage Combo (`Đại Nội` + `2 Tombs`)** | Covers `1.2 km` to `12 km` radius | `5 to 6 hours` total loop | `420,000 VND` (`$16.80 USD`) | Valid for `48 hours` (`2 days`); saves `80,000 VND` (`$3.20 USD`) over individual gate tickets (`500,000 VND`). |
 | **4-Site Heritage Combo (`Đại Nội` + `3 Tombs`)** | Covers `1.2 km` to `12 km` radius | `6 to 8 hours` total loop | `530,000 VND` (`$21.20 USD`) | Valid for `48 hours` (`2 days`); saves `120,000 VND` (`$4.80 USD`) over buying four separate tickets (`650,000 VND`). |
@@ -100,10 +100,10 @@ Over 1,700 of Vietnam's 3,000 documented traditional dishes originated in Hue's 
 ### 1. First Step: Morning (`07:00–11:30 AM`): Imperial Citadel (`Đại Nội`) + Original Salted Coffee
 Start at `06:30 AM` with a bowl of `Bún Bò Huế` at `Mệ Kéo` (`20 Bạch Đằng`), then enter **Noon Gate (`Ngọ Môn`)** at **`07:00 AM`** and buy the **`530,000 VND` 4-Site Combo Ticket**. Spend 3 hours walking `Điện Thái Hòa`, `Thế Miếu`, `Tử Cấm Thành`, and restored **`Điện Kiến Trung`**. Exit via the rear Hien Nhon Gate at `10:15 AM` and walk 2 minutes to **`142 Đặng Thái Thân`** for an iced **`Cà Phê Muối` (`15,000 VND`)**.
 
-### 2. Second Step: Afternoon (`13:00–17:30 PM`): The 3 Royal Tombs + Incense Village + Thien Mu Sunset
-After lunch on rice dumplings at `Quán Bà Đỏ` (`08 Nguyễn Bỉnh Khiêm`), take a pre-booked car (`450,000 VND`) or scooter south to visit **`Lăng Minh Mạng`** (`13:30 PM`), **`Lăng Khải Định`** (`14:45 PM`), and **`Lăng Tự Đức` + `Làng Hương Thủy Xuân`** (`15:45 PM`), finishing at **`Chùa Thiên Mụ` at `16:45 PM`** for a sunset dragon boat ride down the Perfume River.
+### 2. Second Step: Afternoon (`13:00–17:30`): The 3 Royal Tombs + Incense Village + Thien Mu Sunset
+After lunch on rice dumplings at `Quán Bà Đỏ` (`08 Nguyễn Bỉnh Khiêm`), take a pre-booked car (`450,000 VND`) or scooter south to visit **`Lăng Minh Mạng`** (`13:30`), **`Lăng Khải Định`** (`14:45`), and **`Lăng Tự Đức` + `Làng Hương Thủy Xuân`** (`15:45`), finishing at **`Chùa Thiên Mụ` at `16:45`** for a sunset dragon boat ride down the Perfume River.
 
-### 3. Final Step: Evening (`18:30–21:30 PM`): Dong Ba Market, Truong Tien Bridge & `Chè Hẻm`
+### 3. Final Step: Evening (`18:30–21:30`): Dong Ba Market, Truong Tien Bridge & `Chè Hẻm`
 Walk across the color-lit **Truong Tien Steel Bridge (`Cầu Trường Tiền`, designed by Gustave Eiffel's firm in `1899`)**, sample `Bánh Khoái` and `Nem Lụi`, and finish with a bowl of `Chè Bột Lọc Heo Quay` at **`Chè Hẻm 29 Hùng Vương`**.
 
 ---

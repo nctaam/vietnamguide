@@ -54,8 +54,8 @@
   justify-content: center;
   width: 26px;
   height: 26px;
-  background: var(--vg-jade, #0e6f5c);
-  color: #ffffff;
+  background: var(--vg-jade);
+  color: var(--vg-white);
   border-radius: 50%;
   font-size: 0.9rem;
   font-weight: bold;
@@ -122,7 +122,7 @@
 }
 
 .vg-checklist-btn-print {
-  background: #ffffff;
+  background: var(--vg-white);
   border: 1px solid var(--vg-limestone, #e5ded1);
   border-radius: 6px;
   padding: 6px 12px;
@@ -181,9 +181,9 @@
 }
 
 .vg-checklist-tab {
-  background: #ffffff;
-  border: 1px solid var(--vg-limestone, #e5ded1);
-  border-radius: 20px;
+  background: var(--vg-white);
+  border: 1px solid var(--vg-limestone);
+  border-radius: 9999px;
   padding: 6px 14px;
   font-size: 0.85rem;
   font-weight: 600;
@@ -202,10 +202,10 @@
 }
 
 .vg-checklist-tab.is-active {
-  background: var(--vg-blue, #173b56);
-  border-color: var(--vg-blue, #173b56);
-  color: #ffffff;
-  box-shadow: 0 2px 6px rgba(16, 20, 23, 0.25);
+  background: var(--vg-blue);
+  border-color: var(--vg-blue);
+  color: var(--vg-white);
+  box-shadow: var(--vg-shadow-sm);
 }
 
 .vg-checklist-items {
@@ -217,16 +217,16 @@
 }
 
 .vg-checklist-item {
-  background: #ffffff;
-  border: 1px solid var(--vg-limestone, #e5ded1);
-  border-radius: 10px;
+  background: var(--vg-white);
+  border: 1px solid var(--vg-limestone);
+  border-radius: var(--vg-radius-md);
   padding: 12px 16px;
-  transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: background-color 0.2s var(--vg-ease-spring), border-color 0.2s var(--vg-ease-spring), color 0.2s var(--vg-ease-spring), transform 0.2s var(--vg-ease-spring);
 }
 
 .vg-checklist-item:hover {
-  border-color: var(--vg-gold, #b98739);
-  background: #ffffff;
+  border-color: var(--vg-gold);
+  background: var(--vg-white);
 }
 
 .vg-checklist-item.is-packed {
@@ -267,7 +267,7 @@
   height: 22px;
   border: 2px solid var(--vg-limestone, #e5ded1);
   border-radius: 6px;
-  background: #ffffff;
+  background: var(--vg-white);
   margin-top: 2px;
   display: inline-flex;
   align-items: center;
@@ -287,7 +287,7 @@
 
 .vg-checklist-checkbox:checked + .vg-checklist-box-custom::after {
   content: "\2713";
-  color: #ffffff;
+  color: var(--vg-white);
   font-size: 0.85rem;
   font-weight: bold;
 }

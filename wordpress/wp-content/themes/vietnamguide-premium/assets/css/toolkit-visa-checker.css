@@ -31,8 +31,8 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: var(--vg-jade, #0e6f5c);
-  color: #ffffff;
+  background: var(--vg-jade);
+  color: var(--vg-white);
   font-size: 11px;
   font-weight: 700;
   text-transform: uppercase;
@@ -125,8 +125,8 @@
   padding: 12px 16px;
   font-size: 16px;
   font-weight: 600;
-  color: var(--vg-ink, #101417);
-  background: #ffffff;
+  color: var(--vg-ink);
+  background: var(--vg-white);
   border: 1.5px solid var(--vg-limestone, #e5ded1);
   border-radius: 8px;
   cursor: pointer;
@@ -180,9 +180,9 @@
 }
 
 .vg-vc-chip.active {
-  background: var(--vg-blue, #173b56);
-  color: #ffffff;
-  border-color: var(--vg-blue, #173b56);
+  background: var(--vg-blue);
+  color: var(--vg-white);
+  border-color: var(--vg-blue);
   box-shadow: 0 2px 6px rgba(16, 20, 23, 0.25);
 }
 
@@ -204,12 +204,49 @@
 }
 
 .vg-vc-slider {
+  appearance: none;
+  -webkit-appearance: none;
+  display: block;
   width: 100%;
+  height: 28px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.vg-vc-slider::-webkit-slider-runnable-track {
   height: 6px;
   border-radius: 3px;
-  background: var(--vg-limestone, #e5ded1);
+  background: var(--vg-limestone);
+}
+
+.vg-vc-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--vg-limestone);
+}
+
+.vg-vc-slider::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 22px;
+  height: 22px;
+  margin-top: -8px;
+  border-radius: 50%;
+  background: var(--vg-blue);
+  border: 3px solid var(--vg-white);
+  box-shadow: var(--vg-shadow-sm);
   cursor: pointer;
-  accent-color: var(--vg-blue, #173b56);
+}
+
+.vg-vc-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--vg-blue);
+  border: 3px solid var(--vg-white);
+  box-shadow: var(--vg-shadow-sm);
+  cursor: pointer;
 }
 
 .vg-vc-slider:focus:not(:focus-visible) {
@@ -232,7 +269,7 @@
 }
 
 .vg-vc-toggle-btn {
-  background: #ffffff;
+  background: var(--vg-white);
   border: 1.5px solid var(--vg-limestone, #e5ded1);
   border-radius: 8px;
   padding: 10px 12px;
@@ -334,8 +371,8 @@
 }
 
 .vg-vc-verdict-banner.status-exempt .vg-vc-verdict-status-badge {
-  background: var(--vg-jade, #0e6f5c);
-  color: #ffffff;
+  background: var(--vg-jade);
+  color: var(--vg-white);
 }
 
 .vg-vc-verdict-banner.status-exempt .vg-vc-badge-dot {
@@ -388,7 +425,7 @@
 
 /* Cost Card on Verdict */
 .vg-vc-cost-card {
-  background: #ffffff;
+  background: var(--vg-white);
   border-radius: 12px;
   padding: 18px 24px;
   box-shadow: 0 4px 14px rgba(16, 20, 23, 0.05);
@@ -546,8 +583,8 @@
   border-radius: 6px;
   font-size: 14px;
   font-weight: 600;
-  color: var(--vg-ink, #101417);
-  background: #ffffff;
+  color: var(--vg-ink);
+  background: var(--vg-white);
   box-sizing: border-box;
 }
 
@@ -629,7 +666,7 @@
 }
 
 .vg-vc-official-box {
-  background: #ffffff;
+  background: var(--vg-white);
   border: 1.5px solid var(--vg-blue, #173b56);
   border-radius: 8px;
   padding: 14px 16px;
@@ -680,8 +717,8 @@
   align-items: center;
   justify-content: center;
   gap: 6px;
-  background: var(--vg-blue, #173b56);
-  color: #ffffff !important;
+  background: var(--vg-blue);
+  color: var(--vg-white) !important;
   font-size: 13px;
   font-weight: 700;
   padding: 10px 16px;
@@ -724,7 +761,7 @@
   font-weight: 700;
   color: var(--vg-ink, #101417);
   cursor: pointer;
-  background: #ffffff;
+  background: var(--vg-white);
   transition: background 150ms ease;
   user-select: none;
 }

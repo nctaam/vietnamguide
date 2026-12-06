@@ -74,16 +74,16 @@ From Bai Lang, boats motor `10 minutes` out to the sheltered coral gardens of **
 > [!TIP]
 > **How to Avoid the "Mass Speedboat Life-Vest Herd" When Snorkeling**: On standard budget speedboat tours (`600,000 VND`), boat captains require all 30 passengers to wear bulky orange foam life jackets in the water, do **not** provide swim fins, and blow a whistle after only `35 minutes` at the reef. If you actually love snorkeling and want **real silicone masks, swim fins, and 2 full hours on quiet outer reefs**, book your day trip through **Cham Island Diving Center** (`88 Nguyễn Thái Học` in Hoi An Old Town; `~950,000–1,250,000 VND` for snorkelers). Their dedicated wooden dive boat visits two uncrowded reefs while the mass speedboats are already eating lunch!
 
-### 3. Seafood Lunch & Beach Relaxation at `Bãi Ông` or `Bãi Chồng` (`12:00–13:45 PM`)
+### 3. Seafood Lunch & Beach Relaxation at `Bãi Ông` or `Bãi Chồng` (`12:00–13:45`)
 Around noon, boats pull into either **Bai Ong (`Bãi Ông`)** or **Bai Chong (`Bãi Chồng`)**—two palm-shaded white-sand beaches separated by giant rounded granite boulders with freshwater showers (`free with lunch`). Lunch features Cham Islands specialties: **charcoal-grilled sea urchin with scallion oil (`nhum biển nướng mỡ hành`)**, **stir-fried wild mountain greens with garlic (`rau rừng xào tỏi`)**, **steamed horned sea snails (`ốc vú nàng`)**, and grilled snapper, followed by 60 minutes of swimming in crystal-clear water before the `14:00` speedboat back to Cua Dai Pier.
 
 ---
 
 ## Overnighting on Hon Lao (`Bãi Làng` & `Bãi Hương` Homestays) vs Day-Tripping
 
-Ninety percent of visitors to the Cham Islands arrive at `09:00 AM` and depart on the `14:00 PM` speedboat. If you have an extra night in your central Vietnam itinerary between May and August, staying **1 night on Hon Lao Island** reveals a completely different side of the archipelago once the day-tripper canoes return to the mainland:
+Ninety percent of visitors to the Cham Islands arrive at `09:00 AM` and depart on the `14:00` speedboat. If you have an extra night in your central Vietnam itinerary between May and August, staying **1 night on Hon Lao Island** reveals a completely different side of the archipelago once the day-tripper canoes return to the mainland:
 - **Where to Stay (`350,000–650,000 VND` / `$14–$26 USD` per night)**: Family-run homestays in **Bai Lang (`Bãi Làng`, such as Hammock Homestay, Sunbay Homestay, or Monkey Homestay)** and the quieter southern fishing hamlet of **Bai Huong (`Bãi Hương`)** offer clean private bedrooms with air-conditioning, mosquito nets, and harbor balconies. Because the island was connected to the national submarine power grid in 2016, homestays now have 24-hour electricity and reliable Wi-Fi.
-- **Renting a Scooter to Ride the Coastal Cliff Road (`150,000–200,000 VND/day`)**: After `14:30 PM`, rent a semi-automatic motorbike from your homestay host (`150,000 VND` including fuel) and ride the paved concrete cliff road winding along the southwestern coast from **`Bãi Làng` past `Bãi Xếp` and `Bãi Chồng` down to `Bãi Hương` (`~7 km`)**, stopping at the dramatic eastern cliff overlook of **Eo Gio (`Eo Gió`)** for sunset and sunrise over the open East Sea.
+- **Renting a Scooter to Ride the Coastal Cliff Road (`150,000–200,000 VND/day`)**: After `14:30`, rent a semi-automatic motorbike from your homestay host (`150,000 VND` including fuel) and ride the paved concrete cliff road winding along the southwestern coast from **`Bãi Làng` past `Bãi Xếp` and `Bãi Chồng` down to `Bãi Hương` (`~7 km`)**, stopping at the dramatic eastern cliff overlook of **Eo Gio (`Eo Gió`)** for sunset and sunrise over the open East Sea.
 - **Evening Harbor Dining & Night Squid Fishing**: Without day-tour crowds, you can sit on plastic stools along Bai Lang harbor at dusk eating freshly caught **grilled barracuda, steamed squid (`mực lá hấp gừng`, `180,000–250,000 VND`), and `ốc vú nàng`** at local village prices, or hire a small wooden basket boat (`400,000–600,000 VND`) for a 2-hour evening squid-jigging trip (`câu mực đêm`).
 
 ---
@@ -92,7 +92,7 @@ Ninety percent of visitors to the Cham Islands arrive at `09:00 AM` and depart o
 
 ### 1. First Step: Verify the Marine Forecast & Choose Your Boat Style (`Apr–Aug`)
 Check that winds are calm (`under 12 knots`), then choose between:
-- **Standard All-Inclusive Speedboat Day Tour (`600k–850k VND`)** if you want hotel pickup, cultural sightseeing at `Bãi Làng`, a 40-minute snorkel, and a beach seafood lunch back at your Hoi An hotel by `15:00 PM`.
+- **Standard All-Inclusive Speedboat Day Tour (`600k–850k VND`)** if you want hotel pickup, cultural sightseeing at `Bãi Làng`, a 40-minute snorkel, and a beach seafood lunch back at your Hoi An hotel by `15:00`.
 - **Dedicated Snorkel/Dive Boat (`950k–1.25M VND`)** if your #1 priority is extended coral reef time with proper fins.
 - **DIY Speedboat + Scooter (`400k VND` boat + `150k VND` scooter on Hon Lao)** if you want to skip the tour groups and ride the coastal cliff road from `Bãi Làng` to `Bãi Xếp`, `Eo Gió`, and quiet `Bãi Hương` fishing village on your own.
 
@@ -118,4 +118,4 @@ The best time to visit the Cham Islands is from **April through August** (with *
 In 2026, the mandatory **Cham Islands UNESCO Biosphere Reserve entrance ticket costs `70,000 VND` (`~$2.80 USD`) per person**, plus a **`20,000 to 30,000 VND` (`~$0.80–$1.20 USD`) ecological conservation fee** (`90,000–100,000 VND` / `$4.00 USD` total). If you book an organized day tour or official speedboat combo, this fee is already included in your ticket price.
 
 ### Can you stay overnight on the Cham Islands instead of doing a day trip?
-Yes! Once the last tourist speedboats depart back to Cua Dai Pier at `14:30 PM`, the islands become wonderfully quiet. You can stay in a clean, air-conditioned family homestay in **Bai Lang (`Bãi Làng`)** or **Bai Huong (`Bãi Hương`)** for **`350,000 to 650,000 VND` (`~$14–$26 USD`) per night**, rent a motorbike (`150,000 VND/day`) to watch sunset at **Eo Gio (`Eo Gió`)**, eat fresh squid with local fishermen on the harbourfront, and take the next afternoon's speedboat back to Hoi An.
+Yes! Once the last tourist speedboats depart back to Cua Dai Pier at `14:30`, the islands become wonderfully quiet. You can stay in a clean, air-conditioned family homestay in **Bai Lang (`Bãi Làng`)** or **Bai Huong (`Bãi Hương`)** for **`350,000 to 650,000 VND` (`~$14–$26 USD`) per night**, rent a motorbike (`150,000 VND/day`) to watch sunset at **Eo Gio (`Eo Gió`)**, eat fresh squid with local fishermen on the harbourfront, and take the next afternoon's speedboat back to Hoi An.

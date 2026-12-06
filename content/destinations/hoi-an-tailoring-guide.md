@@ -85,13 +85,13 @@ Never commission a custom suit if you only have 1 night in Hoi An. While shops b
 
 - **Appointment #1: Day 1 Morning (`09:00–11:00 AM`, `60–90 minutes`, Design, Fabric & 25 Measurements)**: Walk into your chosen shop on your very first morning in Hoi An. Bring high-resolution photos on your phone showing the exact lapel width (`e.g., 8.0–8.5 cm notch or peak lapel`), button stance, vent style (`double side vents`), and trouser break you want. The master cutter records 25 to 35 body measurements and posture notes (`such as a slightly dropped right shoulder`). You pay a **`40%–50%` deposit** (`cash VND or credit card`).
 - **Appointment #2: Day 2 Morning (`10:00–11:00 AM`, `30 minutes`, The Crucial "Skeleton / Basted" First Fitting)**: Twenty-four hours later, you try on the semi-constructed garment (`often with white basting threads and one sleeve pinned`). **Do not hold your breath or stand like a soldier**, sit down in a chair, cross your arms, button the jacket, and walk around. The master cutter (not just the sales assistant!) chalks adjustments to the shoulder seam, chest suppression, waist taper, and trouser seat.
-- **Appointment #3: Day 2 Late Afternoon (`17:00 PM`) or Day 3 Morning (`09:30 AM`, Second Precision Fitting)**: The suit is now 95% finished with buttons and lining attached. Check five critical details in the three-way mirror:
+- **Appointment #3: Day 2 Late Afternoon (`17:00`) or Day 3 Morning (`09:30 AM`, Second Precision Fitting)**: The suit is now 95% finished with buttons and lining attached. Check five critical details in the three-way mirror:
   1. **Collar Hug**: The jacket collar must rest flush against your shirt collar at the back of your neck with zero gap when you move your arms.
   2. **Shoulder Divots**: The upper sleeve should fall smoothly from the shoulder bone without pinching inward.
   3. **Jacket Length**: With arms relaxed at your sides, the bottom hem of the jacket should rest right in the curl of your fingers (`covering the curve of your seat`).
   4. **Shirt Cuff Exposure**: Exactly **`1.0 to 1.5 cm` (`half an inch`)** of shirt cuff should show beyond the jacket sleeve.
   5. **Trouser Break**: Check that the trousers skim the top of your leather shoes with a clean slight break (and ask them to reinforce all buttons and belt loops!).
-- **Final Pickup: Day 3 Afternoon (`15:00–18:00 PM`)**: Try the pressed garments on one final time after minor tweaks, settle the remaining 50% balance, and have them packed in a breathable garment bag (or shipped home via **DHL / FedEx Express** for **`$35–$65 USD` per suit** if you are backpacking onward through Vietnam).
+- **Final Pickup: Day 3 Afternoon (`15:00–18:00`)**: Try the pressed garments on one final time after minor tweaks, settle the remaining 50% balance, and have them packed in a breathable garment bag (or shipped home via **DHL / FedEx Express** for **`$35–$65 USD` per suit** if you are backpacking onward through Vietnam).
 
 ---
 

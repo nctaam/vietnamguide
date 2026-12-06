@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1564
+word_count: 1568
 ---
 # Best Islands in Vietnam: Phu Quoc, Con Dao, Cat Ba, and More
 
@@ -25,7 +25,7 @@ This comparative island guide ranks Vietnam's seven best islands using verified 
 | Island / Archipelago | Mainland Gateway | Transit Time & 2026 Fare | Peak Dry & Calm Sea Window | Primary Appeal & Atmosphere |
 | :--- | :--- | :--- | :--- | :--- |
 | **Phu Quoc Island** (`An Giang`, formerly `Kiên Giang`) | Flights (`PQC`) or Rach Gia / Ha Tien Ferries | `55 min` flight (`SGN`) or `1h 15m–2h 30m` ferry (`216,000–340,000 VND`) | November to April | International beach resorts, calm west-coast sunsets, 30-day visa-free air entry, family parks |
-| **Con Dao Archipelago** (`Ho Chi Minh City`, formerly `Bà Rịa-Vũng Tàu`) | Flights (`VCS`) or Tran De / Vung Tau Ferries | `50 min` flight (`SGN`) or `2h 30m–3h 45m` ferry (`310,000–950,000 VND`) | March to September (Calmest seas) | Protected marine national park, sea turtle nesting, prison history, low-density quiet |
+| **Con Dao Archipelago** (`Ho Chi Minh City`, formerly `Bà Rịa-Vũng Tàu`) | Flights (`VCS`) or Tran De / Vung Tau Ferries | `50 min` flight (`SGN`) or `2h 30m–3h 45m` ferry (`360,000–950,000 VND`) | March to September (Calmest seas) | Protected marine national park, sea turtle nesting, prison history, low-density quiet |
 | **Cat Ba Island** (`Hải Phòng`) | Hanoi Express Bus + Dong Bai Ferry Terminal (`Bến phà Đồng Bài`) | `3.5 hours` total door-to-door from Hanoi (`300,000–380,000 VND`) | October to November; March to May | Lan Ha Bay kayaking, limestone karst trekking, budget-friendly cruises |
 | **Cham Islands** (`Cù Lao Chàm`, `Đà Nẵng` / former `Quảng Nam`) | Cua Dai Pier (`Bến Cửa Đại`, Hoi An) | `15–20 min` speedboat (`400,000–450,000 VND` round-trip + `90,000–100,000 VND` fees) | March to August | UNESCO Biosphere Reserve snorkeling, plastic-free fishing villages, easy day trip |
 | **Ly Son Island** (`Quảng Ngãi`) | Sa Ky Port (`Cảng Sa Kỳ`, `45 km` from `VCL`) | `35–40 min` fast boat (`Super Biển Đông` / `An Vĩnh` / `Phú Quốc Express`, `160,000–182,000 VND` + `22k` port) | April to August | Extinct volcanic craters, basalt lava cliffs, garlic terraces, Be Island reefs |
@@ -42,7 +42,7 @@ Sitting in the warm waters of the Gulf of Thailand `45 km` west of Ha Tien, [Phu
 Along the sheltered western shoreline, Long Beach (`Bãi Trường`) and Ong Lang Beach (`Bãi Ông Lang`) enjoy flat, glassy water from November through April (`27°C–31°C`). On the southern tip, the `7,899.9-meter` Hon Thom 3-wire sea-crossing cable car (`850,000 VND` round-trip) links An Thoi port to the An Thoi Archipelago (`Quần đảo An Thới`), where speedboats visit fingernail-shaped coral keys such as Hon May Rut and Hon Gam Ghi (`850,000–1,100,000 VND` four-island day tour). Read our [Phu Quoc versus Con Dao Comparison](/compare/con-dao-vs-phu-quoc/) for a direct breakdown of accommodation tiers.
 
 ### The Con Dao Archipelago: Protected Marine Wilderness (`16 Islands`)
-Roughly `185 km` south of Vung Tau in the open South China Sea, [Con Dao](/destinations/con-dao-travel-guide/) is the antithesis of Phu Quoc's commercial scale. Eighty percent of the `76 km²` archipelago falls inside Con Dao National Park (`60,000 VND` conservation fee for jungle trails; `150,000 VND` for offshore marine zones). Because Co Ong Airport (`VCS`) has a `1,830-meter` runway without night approach lighting, daily capacity is capped by daytime ATR-72 turboprop and regional jet slots from Ho Chi Minh City (`50 minutes`, `1,650,000–2,400,000 VND` one-way) and Hanoi. Budget travelers board the Superdong (`310,000–363,000 VND`) or Phu Quoc Express (`390,000–450,000 VND`) catamarans from Tran De Port in Can Tho City (formerly Soc Trang; `2 hours 30 minutes` one-way).
+Roughly `185 km` south of Vung Tau in the open South China Sea, [Con Dao](/destinations/con-dao-travel-guide/) is the antithesis of Phu Quoc's commercial scale. Eighty percent of the `76 km²` archipelago falls inside Con Dao National Park (`60,000 VND` conservation fee for jungle trails; `150,000 VND` for offshore marine zones). Because Co Ong Airport (`VCS`) has a `1,830-meter` runway without night approach lighting, daily capacity is capped by daytime ATR-72 turboprop and regional jet slots from Ho Chi Minh City (`50 minutes`, `1,650,000–2,400,000 VND` one-way) and Hanoi. Budget travelers board the Superdong (`360,000–370,000 VND` adult Eco) or Phu Quoc Express (`390,000–450,000 VND` adult Eco) vessels from Tran De Port in Can Tho City (formerly Soc Trang; `2 hours 30 minutes` one-way).
 
 Morning hours in Con Son Town revolve around the sobering Con Dao Prison Complex (`60,000 VND` combined ticket effective Oct 1, 2026, covering Phu Hai Camp, the French Tiger Cages, the American Tiger Cages, and Con Dao Museum), followed by afternoon swimming at Dam Trau Beach (`Bãi Đầm Trầu`, `14 km` north of town) right beneath the aircraft approach path. Between June and September, female green sea turtles (*Chelonia mydas*) haul ashore at night on Bay Canh Island (`Hòn Bảy Cạnh`); ranger-guided overnight turtle-watching permits cost `600,000–1,200,000 VND` per person and must be reserved through the Con Dao National Park headquarters (`29 Võ Thị Sáu`).
 

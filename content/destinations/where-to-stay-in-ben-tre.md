@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1515
+word_count: 1514
 ---
 # Where to Stay in Ben Tre (2026): Best River & Eco-Stays
 
@@ -95,7 +95,7 @@ Consult [Ho Chi Minh City to Ben Tre Transport (2026): Van & Bus](/plan/ho-chi-m
 ## Frequently Asked Questions
 
 ### Is it better to stay overnight in Ben Tre or My Tho?
-Stay overnight in **Ben Tre**. My Tho is an urban highway transit point where day-trip buses unload passengers between **10:30 AM and 14:30 PM**. Crossing the Rach Mieu Bridge into Ben Tre's **Nhon Thanh** or **Phu Tuc** orchard canals gives you car-free cycling lanes, home-cooked Mekong dinners, and quiet **07:30 AM** sampan rides before any tour groups arrive.
+Stay overnight in **Ben Tre**. My Tho is an urban highway transit point where day-trip buses unload passengers between **10:30 AM and 14:30**. Crossing the Rach Mieu Bridge into Ben Tre's **Nhon Thanh** or **Phu Tuc** orchard canals gives you car-free cycling lanes, home-cooked Mekong dinners, and quiet **07:30 AM** sampan rides before any tour groups arrive.
 
 ### How many nights should I spend in Ben Tre?
 Spend **1 to 2 nights**. One night is ideal for a weekend break from Ho Chi Minh City (depart Saturday at **07:30 AM**, cycle the Nhon Thanh coconut paths in the afternoon, take a sunrise sampan ride Sunday morning, and return to HCMC before **14:00**). Two nights allow you to add **Cho Lach Fruit Island** or transfer onward to **Can Tho** (**115 km / 2.5 hours**) or **Tra Vinh** (**50 km / 1 hour 15 minutes** via the Co Chien Bridge).

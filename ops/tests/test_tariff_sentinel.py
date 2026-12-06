@@ -565,6 +565,39 @@ class TariffSentinelTests(unittest.TestCase):
             clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
             self.assertTrue(clean_res['passed'], f"Valid Round 8 facts triggered false positive: {clean_res}")
 
+    def test_round9_boost_ground_truth_and_timestamp_drifts(self):
+        """Regression test for Round 9 verified 2026 drifts: Con Dao CSH IATA error, Ha Long 590k overnight fee, Lan Ha 400k-500k legacy tier, Con Dao Prison 50k, Paradise Cave double-counted +25k buggy, and malformed 24h+AM/PM timestamps."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            (tmp_content / 'round9_drifts.md').write_text(
+                "Fly direct into Con Dao Airport (CSH) on ATR-72 aircraft.\n"
+                "Ha Long Bay overnight permit costs 590,000 VND per person.\n"
+                "Lan Ha Bay overnight permit costs 400,000-500,000 VND per night.\n"
+                "Con Dao Prison Complex tickets cost 50,000 VND adult.\n"
+                "Paradise Cave admission is 270,000 VND + 25,000 VND electric buggy.\n"
+                "The express train departs at 14:30 PM and returns at 19:00 PM.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 6, f"Expected >= 6 Round 9 drifts, got: {res['drifts']}")
+
+            (tmp_content / 'round9_drifts.md').write_text(
+                "Fly direct into Con Dao Airport (VCS) on Vietjet C909 or VASCO ATR-72.\n"
+                "Ha Long Bay Route 2 overnight permit costs 610,000 VND (550k bay + 60k port fee).\n"
+                "Lan Ha Bay overnight permit costs 400,000 VND (1-night) or 600,000 VND (2-night) under Res 47/2025.\n"
+                "Con Dao Prison Complex tickets cost 60,000 VND adult. Phu Quoc Prison is free with optional 50,000 VND audio guide.\n"
+                "Paradise Cave admission is 270,000 VND inclusive of electric buggy.\n"
+                "The express train departs at 14:30 and returns at 19:00 (or 7:00 PM).\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 9 facts triggered false positive: {clean_res}")
+
 
 if __name__ == '__main__':
     unittest.main()

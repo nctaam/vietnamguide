@@ -736,6 +736,48 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
             re.IGNORECASE,
         ),
     ),
+    (
+        'Wrong Con Dao Airport IATA code CSH (official IATA code is VCS; CSH is Solovki, Russia)',
+        re.compile(
+            rf'(?:Con\s+Dao|Co\s+Ong|SGN\s*->|ATR-72){_S}{{0,90}}\bCSH\b|\(`?CSH`?\)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Ha Long Bay overnight Route 2 permit 590,000 VND (2026 combined tariff is 610,000 VND = 550k permit + 60k port fee)',
+        re.compile(
+            rf'(?:Ha\s+Long|Quang\s+Ninh|Route\s*2|Overnight\s+(?:Bay\s+)?(?:Ticket|Permit|Fee)){_S}{{0,110}}\b590,000\s*VND\b|\b590,000\s*VND\b{_S}{{0,70}}(?:Quang\s+Ninh|overnight\s+(?:sightseeing|bay\s+permit))',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Lan Ha Bay overnight permit 400,000–500,000 VND (Hai Phong Res 47/2025/NQ-HDND exact adult tariff: 400k 2D1N / 600k 3D2N)',
+        re.compile(
+            rf'Lan\s+Ha\s+Bay\s+Overnight{_S}{{0,90}}400,000(?:\s*VND)?\s*(?:to|[\-–—])\s*500,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Con Dao Prison 50,000 VND multi-site pass (raised to 60,000 VND eff. Oct 1, 2026 under HCMC Res 29/2026/NQ-HDND)',
+        re.compile(
+            rf'(?<!audio\sguide\s)50,000\s*VND(?:(?!audio\s+guide){_S}){{0,75}}(?:Phu\s+Hai\s+Prison|Con\s+Dao\s+(?:Museum|Prison)|four-site\s+pass)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Double-counted Paradise Cave buggy fee (270,000 VND adult ticket already bundles electric buggy transfer)',
+        re.compile(
+            rf'Paradise\s+Cave{_S}{{0,90}}270,000\s*VND{_S}{{0,35}}(?:plus|\+)\s+\*?\*?25,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Malformed 24-hour + AM/PM timestamp (e.g. 13:00 PM..23:59 PM; use clean 24-hour HH:MM notation)',
+        re.compile(
+            r'\b(?:1[3-9]|2[0-3]):\d{2}\s*(?:PM|AM)\b|\b00:\d{2}\s*AM\b',
+            re.IGNORECASE,
+        ),
+    ),
 ]
 
 _DEFUNCT_PROVINCE_NAMES = (

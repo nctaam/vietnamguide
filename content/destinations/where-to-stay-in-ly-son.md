@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1449
+word_count: 1445
 ---
 # Where to Stay in Ly Son (2026): Big vs Small Island
 
@@ -34,7 +34,7 @@ Every trip starts on the mainland at **Sa Ky Port (Cảng Sa Kỳ)**. The termin
 
 Step off the Sa Ky high-speed ferry and you land directly along the southwest coast of **Big Island (Đảo Lớn)** in the former An Vinh ward. For 80% of visitors, sleeping within 1.5 km of the **Ly Son Port (Cảng Lý Sơn)** and the newer **Ben Dinh Pier (Cầu Cảng Mới Bến Đình)** is the smartest logistical move. Roll your bag straight into the lobby. You can rent a semi-automatic scooter on the spot (120,000–150,000 VND/day including a full tank of petrol) and access the island's primary **Agribank ATM**, pharmacy strip, and minimarts.
 
-Staying by the harbor also simplifies the early-morning dash to **Little Island (Đảo Bé)**. Passenger speed canoes depart from Ben Dinh between 07:30 AM and 08:30 AM (120,000–140,000 VND round-trip, 8–10 minutes crossing time) and return between 11:30 AM and 14:30 PM. At dusk, the harbor seawall transforms into an open-air seafood market. Plastic tables fill with plates of steamed **King Crab (Cua Huỳnh Đế, 750,000–1,100,000 VND/kg)**, grilled **Moon Snail (Ốc Cừ, 150,000–220,000 VND)**, raw sea urchin with scallion oil (Nhum biển, 25,000–35,000 VND each), and crunchy **Ly Son Garlic Stem Salad (Gỏi tỏi Lý Sơn, 60,000 VND)**.
+Staying by the harbor also simplifies the early-morning dash to **Little Island (Đảo Bé)**. Passenger speed canoes depart from Ben Dinh between 07:30 AM and 08:30 AM (120,000–140,000 VND round-trip, 8–10 minutes crossing time) and return between 11:30 AM and 14:30. At dusk, the harbor seawall transforms into an open-air seafood market. Plastic tables fill with plates of steamed **King Crab (Cua Huỳnh Đế, 750,000–1,100,000 VND/kg)**, grilled **Moon Snail (Ốc Cừ, 150,000–220,000 VND)**, raw sea urchin with scallion oil (Nhum biển, 25,000–35,000 VND each), and crunchy **Ly Son Garlic Stem Salad (Gỏi tỏi Lý Sơn, 60,000 VND)**.
 
 ### Top Stays Around An Vinh Port & South Coast
 
@@ -64,7 +64,7 @@ At the extreme eastern tip, a concrete causeway leads out to **Mu Cu Islet Light
 
 Three nautical miles north of Big Island lies **Little Island (Đảo Bé / Xã đảo An Bình)**, a tiny 0.69 km² basalt islet home to roughly 100 fishing and garlic-farming households. No cars exist here. Locals move visitors around the 3 km coastal perimeter road by electric buggy (30,000–50,000 VND/person) or scooter.
 
-While Big Island's coast is mostly dark volcanic rock, Little Island features **Bai Ngang (Bãi Ngang)**—a crescent cove of powdery white coral sand framed by coconut palms, black lava boulders, and clear turquoise water ideal for snorkeling over shallow coral gardens (60,000–100,000 VND wooden basket-boat thuyền thúng + mask rental). Between 08:30 AM and 14:00 PM, hundreds of day-trippers pack Bai Ngang. By 14:30 PM, the last scheduled canoe returns to Big Island, leaving overnight guests (Xa La Homestay, Gió Biển, Be Ecolodge, charging 750,000–1,300,000 VND / $30–$52 USD for A/C wooden beach bungalows or 400,000–700,000 VND for simpler fan/garden huts) with the entire island to themselves.
+While Big Island's coast is mostly dark volcanic rock, Little Island features **Bai Ngang (Bãi Ngang)**—a crescent cove of powdery white coral sand framed by coconut palms, black lava boulders, and clear turquoise water ideal for snorkeling over shallow coral gardens (60,000–100,000 VND wooden basket-boat thuyền thúng + mask rental). Between 08:30 AM and 14:00, hundreds of day-trippers pack Bai Ngang. By 14:30, the last scheduled canoe returns to Big Island, leaving overnight guests (Xa La Homestay, Gió Biển, Be Ecolodge, charging 750,000–1,300,000 VND / $30–$52 USD for A/C wooden beach bungalows or 400,000–700,000 VND for simpler fan/garden huts) with the entire island to themselves.
 
 **What to Expect Overnight on Little Island:** Although Little Island now connects to submarine power and solar-diesel microgrids alongside a seawater desalination plant, fresh water remains precious and high-draw appliances (like room air conditioners) may cycle during off-peak midday hours at smaller family homestays. Bring cash, insect repellent, and a flashlight for stargazing on the basalt cliff boardwalk, and pre-order your evening seafood BBQ (200,000–350,000 VND/person) with your host by noon.
 
@@ -72,7 +72,7 @@ While Big Island's coast is mostly dark volcanic rock, Little Island features **
 
 ## 2026 Sa Ky–Ly Son Ferry Tariffs, Canoe Rates & Landmark Distances
 
-Budgeting your island stay requires pairing nightly room rates with mainland-to-pier logistics and intra-island hops. High-speed boats operated by **Super Biển Đông**, **Chín Nghĩa Express**, and **An Vĩnh Express** cross the 30 km (15 nautical miles) strait from Sa Ky Port to Ben Dinh Pier in 30 minutes to 35 minutes. Outbound fares from Sa Ky run 200,000 VND to 240,000 VND ($8.00 to $9.60 USD) plus a 20,000 VND ($0.80 USD) terminal levy. Return tickets from Ly Son back to the mainland cost slightly less, typically 180,000 VND to 220,000 VND ($7.20 to $8.80 USD). First departures leave Sa Ky at 07:30 AM, with final crossings scheduled around 15:00 PM during the April–August peak.
+Budgeting your island stay requires pairing nightly room rates with mainland-to-pier logistics and intra-island hops. High-speed boats operated by **Super Biển Đông**, **Chín Nghĩa Express**, and **An Vĩnh Express** cross the 30 km (15 nautical miles) strait from Sa Ky Port to Ben Dinh Pier in 30 minutes to 35 minutes. Outbound fares from Sa Ky run 200,000 VND to 240,000 VND ($8.00 to $9.60 USD) plus a 20,000 VND ($0.80 USD) terminal levy. Return tickets from Ly Son back to the mainland cost slightly less, typically 180,000 VND to 220,000 VND ($7.20 to $8.80 USD). First departures leave Sa Ky at 07:30 AM, with final crossings scheduled around 15:00 during the April–August peak.
 
 | Transfer Leg or Island Landmark | Distance from Hub | Typical Transit Time | 2026 Verified Tariff (VND / USD) | Operational Note |
 | :--- | :--- | :--- | :--- | :--- |

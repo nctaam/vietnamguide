@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 18
-word_count: 3624
+word_count: 3640
 ---
 # 12 Best Beaches in Vietnam (2026): Where to Go by Month, Monsoon Calendar & Island Comparison
 
@@ -46,7 +46,7 @@ Because both 1.5 km crescent bays face east-southeast inside protected headlands
 ### 2. Bai Dam Trau & Hon Bay Canh: Con Dao Archipelago (Best: March to September)
 Positioned 185 km south of Vung Tau and 230 km southeast of Ho Chi Minh City, the 16-island **Con Dao National Park (Quần đảo Côn Đảo)** protects 14,000 hectares of marine coral reefs and primary forest.
 
-Travelers arrive via a 45 minutes flight from Ho Chi Minh City (SGN to VCS on Vietnam Airlines / VASCO, 1,650,000 VND to 2,400,000 VND, or $66.00 to $96.00 USD one-way) or by high-speed ferry from Tran De Port in Can Tho City (formerly Soc Trang; Superdong 310,000–363,000 VND or Phu Quoc Express 390,000–450,000 VND, 2.5 hours covering 90 km) or Vung Tau Cau Da Port (3.5 hours to 4.0 hours, 790,000 VND to 950,000 VND, or $30.40 to $36.50 USD).
+Travelers arrive via a 45 to 50 minute flight from Ho Chi Minh City (SGN to VCS on Vietnam Airlines / VASCO ATR-72 or Vietjet Air C909, 1,650,000 VND to 2,400,000 VND, or $63.50 to $92.30 USD one-way; Vietjet also flies direct HAN to VCS) or by high-speed ferry from Tran De Port in Can Tho City (formerly Soc Trang; Superdong 360,000–370,000 VND or Phu Quoc Express 390,000–450,000 VND adult Eco, 2.5 hours covering 90 km) or Vung Tau Cau Da Port (3.5 hours to 4.0 hours, 790,000 VND to 950,000 VND, or $30.40 to $36.50 USD).
 
 - **Dam Trau Beach (Bãi Đầm Trầu)**: Located 14 km north of Con Son Town right beside Co Ong Airport (20 minutes by rented scooter at 150,000 VND, or $6.00 USD per day, or 180,000 VND, or $7.20 USD taxi), this 1.2 km arc of golden-amber sand requires 0 VND ($0.00 USD) entrance fee. Bamboo shacks grill fresh squid and parrotfish for 120,000 VND to 180,000 VND ($4.80 to $7.20 USD) while ATR-72 aircraft descend 30 meters directly overhead.
 

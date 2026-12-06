@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1567
+word_count: 1565
 ---
 # Sapa to Mu Cang Chai Transport (2026): Bus & Route
 
@@ -50,13 +50,13 @@ Because Mu Cang Chai sits along a secondary mountain trunk road (`QL32`) rather 
 | Transport Mode | Vehicle & Route | One-Way Fare (VND / USD) | Transit Time | Departure Window | Best For |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Local County Bus (`Xe Khách`)** | 24–29 Seat Bus via QL4D & QL32 | 150,000–180,000 VND ($6.00–$7.20) | 4.5 to 5 hours (270–300 mins) | 07:30 AM, 08:30 AM, 12:30 PM | Budget backpackers traveling with light daypacks |
-| **Tourist Minivan / Limousine** | 9–16 Seat Ford Transit / Solati | 250,000–350,000 VND ($10.00–$14.00) | 4 to 4.5 hours (240–270 mins) | 08:00 AM–09:00 AM, 13:30 PM | Solo travelers and couples wanting hotel pickup in Sapa |
-| **Overnight Sleeper Bus** | 34–40 Berth Sapa–Nghia Lo–Yen Bai Bus | 220,000–280,000 VND ($8.80–$11.20) | 4.5 hours (270 mins) | 18:30 PM–19:30 PM | Evening transit (misses daytime O Quy Ho pass scenery) |
+| **Tourist Minivan / Limousine** | 9–16 Seat Ford Transit / Solati | 250,000–350,000 VND ($10.00–$14.00) | 4 to 4.5 hours (240–270 mins) | 08:00 AM–09:00 AM, 13:30 | Solo travelers and couples wanting hotel pickup in Sapa |
+| **Overnight Sleeper Bus** | 34–40 Berth Sapa–Nghia Lo–Yen Bai Bus | 220,000–280,000 VND ($8.80–$11.20) | 4.5 hours (270 mins) | 18:30–19:30 | Evening transit (misses daytime O Quy Ho pass scenery) |
 | **Private Car Charter (4–7 Seat)** | Sedan or SUV (Innova / Fortuner) | 1,800,000–2,400,000 VND ($72.00–$96.00) | 3.5 to 4.5 hours (210–270 mins) | Flexible morning start (07:00–09:30 AM) | Families, groups of 3–6, and harvest-season photographers |
 | **Self-Drive Motorbike (110–150cc)** | Manual/Semi-Auto via O Quy Ho & QL32 | 150,000–350,000 VND ($6.00–$14.00) rental + 110,000 VND fuel | 5 to 6 hours (300–360 mins) | Start by 07:30–08:30 AM | Confident riders continuing south via Khau Pha Pass to Nghia Lo |
 
 > [!WARNING]
-> **O Quy Ho Pass Fog & Monsoon Landslide Risk:** Between Km 12 and Km 25 on National Highway QL4D, dense orographic cloud banks frequently reduce visibility at O Quy Ho Pass (2,035 meters) to less than 10 meters after 15:00 PM. During the July and August rainy season, heavy downpours can trigger mudslides along the 40 km `QL32` gorge between Than Uyen and Mu Cang Chai town. Always depart Sapa between 07:00 AM and 09:00 AM so you clear the pass in morning sunlight and reach your homestay before 14:00 PM.
+> **O Quy Ho Pass Fog & Monsoon Landslide Risk:** Between Km 12 and Km 25 on National Highway QL4D, dense orographic cloud banks frequently reduce visibility at O Quy Ho Pass (2,035 meters) to less than 10 meters after 15:00. During the July and August rainy season, heavy downpours can trigger mudslides along the 40 km `QL32` gorge between Than Uyen and Mu Cang Chai town. Always depart Sapa between 07:00 AM and 09:00 AM so you clear the pass in morning sunlight and reach your homestay before 14:00.
 
 ## Local County Buses & Tourist Minivans (QL4D to QL32)
 
@@ -114,4 +114,4 @@ Two prime agricultural windows stand out: mid-May to early June during the water
 Do not get off at the central Mu Cang Chai Bus Station unless your hotel is inside the town center. Stay on the bus for another 15 km (20 to 25 minutes) southeast along National Highway QL32 until the village crossroads of Nga Ba Kim (`Ngã ba Kim`). From Nga Ba Kim, local homestay jeeps or `xe ôm` motorbike taxis carry you and your luggage 3 to 5 km up the mountain road into La Pan Tan or Che Cu Nha for 50,000 to 80,000 VND ($2.00 to $3.20).
 
 ### How do I travel from Mu Cang Chai back to Hanoi without returning to Sapa?
-Direct sleeper buses and 29-seat coaches operated by The Anh, Kien Huyen, and Cường Lan depart Mu Cang Chai town and Nga Ba Kim daily at 07:30 AM, 09:00 AM, 13:00 PM, and 20:00 PM heading south on `QL32`. The route crosses Khau Pha Pass (35 km south of Mu Cang Chai), passes Tu Le (`Tú Lệ`) and Nghia Lo (`Nghĩa Lộ`), and arrives at My Dinh Bus Station in Hanoi in 6.5 to 7.5 hours for 250,000 VND to 350,000 VND ($10.00 to $14.00).
+Direct sleeper buses and 29-seat coaches operated by The Anh, Kien Huyen, and Cường Lan depart Mu Cang Chai town and Nga Ba Kim daily at 07:30 AM, 09:00 AM, 13:00, and 20:00 heading south on `QL32`. The route crosses Khau Pha Pass (35 km south of Mu Cang Chai), passes Tu Le (`Tú Lệ`) and Nghia Lo (`Nghĩa Lộ`), and arrives at My Dinh Bus Station in Hanoi in 6.5 to 7.5 hours for 250,000 VND to 350,000 VND ($10.00 to $14.00).

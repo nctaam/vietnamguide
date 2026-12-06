@@ -6,8 +6,8 @@ description: "Best travel apps for Vietnam: Grab and Xanh SM ride-hailing, BusMa
 travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1499
+reading_time_minutes: 8
+word_count: 1538
 ---
 # Best Travel Apps for Vietnam (2026): Rides, Maps & Pay
 
@@ -67,14 +67,14 @@ Specialized local transport apps save hours of ticket-counter queuing when trave
 
 ### 12Go Asia & Baolau (Official Trains & Island Ferries)
 
-Because the official **Vietnam Railways (`dsvn.vn`)** payment gateway routinely declines non-Vietnamese bank cards at the 3D-Secure check, **12Go Asia** and **Baolau** serve as the best English-interface aggregators accepting foreign Visa, Mastercard, and American Express cards ($2.00 to $4.00 USD service fee). Both platforms connect directly to the railway inventory to let you choose exact berths on **SE1, SE3, SE19, and SE21 Reunification Express** 4-berth soft sleeper trains (850,000 VND to 1,450,000 VND / $34.00 to $58.00 USD) and send official QR boarding passes to your phone. They also sell confirmed tickets for **Superdong** and **Phu Quoc Express** high-speed catamarans linking Rach Gia, Ha Tien, and Vung Tau to Phu Quoc and Con Dao (230,000 VND to 340,000 VND, 1.5 hours to 2.5 hours).
+Because the official **Vietnam Railways (`dsvn.vn`)** payment gateway routinely declines non-Vietnamese bank cards at the 3D-Secure check, **12Go Asia** and **Baolau** serve as the best English-interface aggregators accepting foreign Visa, Mastercard, and American Express cards ($2.00 to $4.00 USD service fee). Both platforms connect directly to the railway inventory to let you choose exact berths on **SE1, SE3, SE19, and SE21 Reunification Express** 4-berth soft sleeper trains (850,000 VND to 1,450,000 VND / $34.00 to $58.00 USD) and send official QR boarding passes to your phone. They also sell confirmed tickets for **Superdong** and **Phu Quoc Express** high-speed catamarans linking Ha Tien and Rach Gia to Phu Quoc (230,000 VND to 340,000 VND, 1.25 to 2.5 hours), as well as Tran De and Vung Tau to Con Dao (360,000 VND to 1,200,000 VND, 2.5 to 3.75 hours).
 
 ### BusMap (`BusMap.vn`) & VinBus
 
 **BusMap** displays live GPS bus positions, stop names, and walking transfer paths across major Vietnamese cities:
 
 - **Hanoi Public Transit:** Track the orange **#86 Airport Express Bus** (45,000 VND / $1.80 USD, 50 minutes from Noi Bai Airport Terminal 1 and Terminal 2 directly to Long Bien, Hoan Kiem Lake, and Hanoi Railway Station), budget **#17** (15,000 VND), and **#47A** from Long Bien to Bat Trang Ceramic Village (7,000 VND / $0.28 USD).
-- **Ho Chi Minh City Transit:** Track airport buses **#109** and **#152** from Tan Son Nhat Airport to District 1 (5,000 VND to 15,000 VND, 30 minutes) and connect to **Metro Line 1 (`Bến Thành – Suối Tiên`)**, which runs 19.7 km across 14 underground and elevated stations for 7,000 VND to 20,000 VND ($0.28 to $0.80 USD) with contactless Visa or Mastercard tap-in at the gates.
+- **Ho Chi Minh City Transit:** Track airport buses **#152** (serving T2/T1 to Ben Thanh, 5,000 VND base fare / waived 0 VND Jul–Dec 2026) and **#109** (serving Domestic T3 only, 15,000 VND, 05:30–22:30, 30–40 minutes) and connect to **Metro Line 1 (`Bến Thành – Suối Tiên`)**, which runs 19.7 km across 14 underground and elevated stations for 7,000 VND to 20,000 VND cash (6,000–19,000 VND cashless, 40,000 VND day pass) with contactless Visa or Mastercard tap-in at the gates.
 - **Phu Quoc Electric VinBus:** Use **VinBus** or BusMap to track electric **VinBus Routes `17 & 19` (`20,000–50,000 VND` since Jan 1, 2026; internal North Island V-series shuttles remain free)** linking Phu Quoc Airport (PQC), Duong Dong Night Market, and Grand World every 15 minutes to 30 minutes day and night.
 
 ---

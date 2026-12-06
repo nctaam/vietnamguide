@@ -7,22 +7,22 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1418
+word_count: 1461
 ---
 # Con Dao vs Phu Quoc (2026): Remote Marine Sanctuary vs Mega-Resort Island
 
 Southern Vietnam's two premier island escapes sit on opposite sides of the Mekong Delta peninsula—and they could not be more different in scale, atmosphere, or ecological character. **Phu Quoc (`Đảo Phú Quốc`, `574 km²`)**, tucked into the warm, sheltered waters of the **Gulf of Thailand** (`45 km` west of Ha Tien), is Vietnam's largest and most commercialized resort island. It boasts an international airport (`PQC`) with a **unique 30-day visa-free exemption**, five-star beachfront hotel strips (`Long Beach`, `Bai Kem`, `Bai Sao`), the world's longest three-wire sea-crossing cable car (**Hon Thom Cable Car, `7,899.9 meters`**), and large-scale entertainment complexes (`Sunset Town`, `VinWonders`, `Grand World`).
 
-**Con Dao (`Quần Đảo Côn Đảo`, `76 km²`)**, lying **`185 kilometers` out in the open South China Sea (`Biển Đông`)** off Ho Chi Minh City (formerly Ba Ria–Vung Tau), is the exact antithesis of mass tourism. Over **80% of this 16-island archipelago is protected within Con Dao National Park (`Vườn Quốc Gia Côn Đảo`)**. There are no neon nightclubs, no theme parks, and no wide-body jet runways: you arrive aboard a twin-propeller **ATR-72 regional aircraft (`CSH`)** or a high-speed ocean catamaran, cycle down quiet almond-tree avenues (`Côn Sơn Town`), walk through the sobering French and American-era **Con Dao Prison complexes (`Tiger Cages`)**, and watch wild **green sea turtles (`Chelonia mydas`)** haul ashore at night on **Bay Canh Island (`Hòn Bảy Cạnh`)** between May and September. Here is the empirical 2026 comparison to help you choose the right island for your trip.
+**Con Dao (`Quần Đảo Côn Đảo`, `76 km²`)**, lying **`185 kilometers` out in the open South China Sea (`Biển Đông`)** off Ho Chi Minh City (formerly Ba Ria–Vung Tau), is the exact antithesis of mass tourism. Over **80% of this 16-island archipelago is protected within Con Dao National Park (`Vườn Quốc Gia Côn Đảo`)**. There are no neon nightclubs, no theme parks, and no wide-body jet runways: you arrive at **Con Dao Airport (`VCS`)** aboard a twin-propeller **ATR-72** or **COMAC C909** regional jet (or by high-speed ocean catamaran), cycle down quiet almond-tree avenues (`Côn Sơn Town`), walk through the sobering French and American-era **Con Dao Prison complexes (`Tiger Cages`)**, and watch wild **green sea turtles (`Chelonia mydas`)** haul ashore at night on **Bay Canh Island (`Hòn Bảy Cạnh`)** between May and September. Here is the empirical 2026 comparison to help you choose the right island for your trip.
 
 ---
 
 ## 2026 Head-to-Head Comparison Matrix: Con Dao vs Phu Quoc
 
-| Decision Dimension | **Con Dao Archipelago (`CSH`, South China Sea)** | **Phu Quoc Island (`PQC`, Gulf of Thailand)** | Winner / Verdict |
+| Decision Dimension | **Con Dao Archipelago (`VCS`, South China Sea)** | **Phu Quoc Island (`PQC`, Gulf of Thailand)** | Winner / Verdict |
 | :--- | :--- | :--- | :--- |
 | **Island Scale & Population** | `76 km²` across 16 islands (`~12,000 residents`); quiet, uncrowded coastal roads | `574 km²` (`~180,000 residents`); urban Duong Dong center + north/south resort towns | **Con Dao** for solitude & nature; **Phu Quoc** for variety & dining |
-| **Flight & Ferry Access (2026)** | **ATR-72 turboprop flights** from `SGN` (`50 min`, `1.6M–2.4M VND` one-way) or `VCA` (`Can Tho`), OR **High-Speed Ferry** from **Tran De (`2.5 hrs`, `310k–390k VND`)** / **Vung Tau (`3.75 hrs`, `790k–1.2M VND`)** | **25+ daily Airbus A320/A321/B787 flights** from `SGN` (`55 min`, `850k–1.6M VND`), `HAN` (`2 hrs`), `DAD`, plus direct international flights (`ICN`, `BKK`, `SIN`, `KUL`, `TPE`) | **Phu Quoc** (cheaper, higher-capacity jets & direct international routes) |
+| **Flight & Ferry Access (2026)** | **VASCO / Vietnam Airlines ATR-72** (`SGN`/`VCA`) & **Vietjet Air COMAC C909** (`HAN`/`SGN`, `50 min` from `SGN`, `1.6M–2.4M VND` one-way), OR **High-Speed Ferry** from **Tran De (`2.5 hrs`, `360k–450k VND` adult)** / **Vung Tau (`3.75 hrs`, `790k–1.2M VND`)** | **25+ daily Airbus A320/A321/B787 flights** from `SGN` (`55 min`, `850k–1.6M VND`), `HAN` (`2 hrs`), `DAD`, plus direct international flights (`ICN`, `BKK`, `SIN`, `KUL`, `TPE`) | **Phu Quoc** (cheaper, higher-capacity jets & direct international routes) |
 | **Visa Policy Advantage** | Standard Vietnam Visa / 45-Day Waiver / `$25 USD` e-Visa required | **Automatic 30-Day Visa-Free Entry** for all nationalities flying directly to `PQC` from abroad | **Phu Quoc** for visa-free short island holidays |
 | **Peak Calm-Sea & Dry Window** | **March to September** (calmest seas, `20–30m` diving visibility, sea turtle nesting **May–Sep**; windy `Gió Chướng` Nov–Feb) | **November to April** (sunny skies, flat-calm turquoise water on `Long Beach` & `Ong Lang`; rainy monsoon Jul–Sep) | **Phu Quoc** for winter (`Nov–Mar`); **Con Dao** for spring/summer (`Apr–Sep`) |
 | **Coral Reef & Wildlife Health** | **#1 in Vietnam**: Protected National Park reefs, green sea turtle hatchings (`Hòn Bảy Cạnh`), dugongs, primary rainforest trails | Overfished near main beaches; decent casual snorkeling at the **An Thoi Islands (`Hòn Móng Tay`, `Hòn Gầm Ghì`)** (`650k–950k VND` boat tour) | **Con Dao** by a wide margin for divers, snorkelers & eco-travelers |
@@ -52,7 +52,7 @@ The single most important scientific fact when comparing Con Dao and Phu Quoc is
 
 ### Con Dao's Unspoiled Highlights
 1. **Dam Trau Beach (`Bãi Đầm Trầu`)**: Located `14 km` north of Con Son Town right beside the Co Ong Airport runway, Dam Trau is a crescent of golden-amber sand framed by granite headlands and jungle, where **ATR-72 turboprop planes descend directly overhead (`30 meters` above the water)** before touchdown—while bamboo shacks serve fresh grilled squid and cold beer at sunset.
-2. **Con Dao Prison System & Hang Duong Cemetery (`Di Tích Nhà Tù Côn Đảo`)**: For 113 years (`1862–1975`), Con Dao served as French Indochina's and later the Saigon administration's most notorious island penitentiary. Purchase a **`50,000 VND` (`~$2.00 USD`) four-site pass** at the Con Dao Museum to walk through **Phu Hai Prison (`Trại Phú Hải`)**, the hidden **French Tiger Cages (`Chuồng Cọp Pháp`, discovered in 1970)**, and the **American Tiger Cages (`Trại Phú Bình`)**. At night (`21:00–23:30`), join respectful Vietnamese visitors at candlelit **Hang Duong Cemetery (`Nghĩa Trang Hàng Dương`)** to pay respects at the grave of teenage independence heroine **Vo Thi Sau (`1933–1952`)**.
+2. **Con Dao Prison System & Hang Duong Cemetery (`Di Tích Nhà Tù Côn Đảo`)**: For 113 years (`1862–1975`), Con Dao served as French Indochina's and later the Saigon administration's most notorious island penitentiary. Purchase a **`60,000 VND` (`~$2.30 USD`, eff. Oct 1, 2026) multi-site pass** at the Con Dao Museum to walk through **Phu Hai Prison (`Trại Phú Hải`)**, the hidden **French Tiger Cages (`Chuồng Cọp Pháp`, discovered in 1970)**, and the **American Tiger Cages (`Trại Phú Bình`)**. At night (`21:00–23:30`), join respectful Vietnamese visitors at candlelit **Hang Duong Cemetery (`Nghĩa Trang Hàng Dương`)** to pay respects at the grave of teenage independence heroine **Vo Thi Sau (`1933–1952`)**.
 3. **Bay Canh Island Snorkeling & Mangrove Eco-Tour**: Charter a National Park speedboat or join a small-group day boat (`650,000–950,000 VND` / `$26–$38 USD`) to snorkel over brain and staghorn coral gardens at **Hon Bay Canh (`Hòn Bảy Cạnh`)** and **Hon Tai (`Hòn Tài`)**.
 
 ### Phu Quoc's Resort & Entertainment Highlights
@@ -62,11 +62,11 @@ The single most important scientific fact when comparing Con Dao and Phu Quoc is
 
 ---
 
-## Transport Logistics: How to Reach Con Dao (`CSH`) vs Phu Quoc (`PQC`) in 2026
+## Transport Logistics: How to Reach Con Dao (`VCS`) vs Phu Quoc (`PQC`) in 2026
 
-Because Con Dao's Co Ong Airport (`CSH`) has a short `1,830-meter` runway sandwiched between two bays, it can only accommodate **70-seat ATR-72 turboprop aircraft** operated by **Vietnam Airlines / VASCO** from **Ho Chi Minh City (`SGN`, `50 minutes`, `1,600,000–2,450,000 VND` one-way)** and **Can Tho (`VCA`, `45 minutes`)**. Seats sell out four to eight weeks in advance during weekends and summer holidays.
+Because Con Dao's Co Ong Airport (`VCS`) has a short `1,830-meter` runway sandwiched between two bays, it handles **70-seat ATR-72 turboprops** operated by **Vietnam Airlines / VASCO** from **Ho Chi Minh City (`SGN` T3, `50 minutes`, `1,600,000–2,450,000 VND` one-way)** and **Can Tho (`VCA`, `45 minutes`)**, alongside **Vietjet Air COMAC C909 regional jets** operating direct services from both **Hanoi (`HAN`)** and **Ho Chi Minh City (`SGN` T1)**. Seats sell out four to eight weeks in advance during weekends and summer holidays.
 
-If flights to Con Dao are sold out, take a VIP limousine from Ho Chi Minh City or Can Tho to **Tran De Port (`Cảng Trần Đề`, Can Tho City, formerly Soc Trang)** and board the **Superdong or Phu Quoc Express catamaran (`2.5 hours`, `310,000–390,000 VND` / `$12.40–$15.60 USD` one-way)** to Ben Dam Port on Con Dao, or take the **Vung Tau – Con Dao Express Ferry (`3.75 hours`, `790,000–1,200,000 VND`)** during calm spring and summer months.
+If flights to Con Dao are sold out, take a VIP limousine from Ho Chi Minh City or Can Tho to **Tran De Port (`Cảng Trần Đề`, Can Tho City, formerly Soc Trang)** and board the **Superdong (`360,000–370,000 VND` adult Eco) or Phu Quoc Express catamaran (`390,000–450,000 VND` adult Eco, `2.5 hours`, `$13.85–$17.30 USD` one-way)** to Ben Dam Port on Con Dao, or take the **Vung Tau – Con Dao Express Ferry (`3.75 hours`, `790,000–1,200,000 VND`)** during calm spring and summer months.
 
 For **Phu Quoc (`PQC`)**, logistics are effortless: over **25 daily narrow-body and wide-body jets** (`Vietnam Airlines`, `VietJet Air`, `Sun PhuQuoc Airways`, `Vietravel Airlines`) fly directly from **Ho Chi Minh City (`55 minutes`, `850,000–1,600,000 VND`)**, **Hanoi (`2 hours 05 minutes`, `1,400,000–2,800,000 VND`)**, and **Da Nang**, alongside **Superdong and Phu Quoc Express fast ferries** from **Ha Tien (`1 hour 15 minutes`, `230,000–250,000 VND`)** and **Rach Gia (`2 hours 15 minutes`, `330,000–340,000 VND`)**.
 
@@ -94,7 +94,7 @@ On **Phu Quoc**, GrabCar and Xanh SM electric taxis operate island-wide (`80,000
 - **Traveling as a Couple, Diver, History Enthusiast, or Nature Purist**: Choose **Con Dao** (`Con Son Town`, `Dam Trau`, or `Six Senses Con Dao`).
 
 ### 3. Final Step: Lock In Your Island Transport
-- For **Con Dao**, reserve your `SGN -> CSH` ATR-72 flight (`1.6M–2.4M VND`) or `Tran De -> Ben Dam` ferry (`310k–390k VND`) at least 30 days ahead.
+- For **Con Dao**, reserve your `SGN -> VCS` or `HAN -> VCS` flight (`1.6M–2.4M VND`) or `Tran De -> Ben Dam` ferry (`360k–450k VND`) at least 30 days ahead.
 - For **Phu Quoc**, book a direct domestic flight or utilize the **30-day visa-free international arrival rule** at `PQC`.
 
 ---
@@ -107,10 +107,10 @@ Pair this section with [Best Islands in Vietnam: Phu Quoc, Con Dao, Cat Ba, and 
 **Con Dao** has significantly healthier, protected coral reefs (`Hon Bay Canh`, `Hon Tai`, `Hon Cau`), dramatic uncrowded golden bays (`Dam Trau`, `Nhat Beach`, `An Hai`), and nesting green sea turtles (`Chelonia mydas`) inside Con Dao National Park. **Phu Quoc** offers wider, calmer, resort-lined white-sand beaches (`Bai Sao`, `Bai Kem`, `Ong Lang`, `Long Beach`) with beach clubs, sun loungers, and calm swimming from November to April, though its nearshore reefs are more heavily visited.
 
 ### Can I visit Phu Quoc for 30 days without a Vietnam visa, and does that apply to Con Dao?
-Foreign travelers of **all nationalities** flying **directly into Phu Quoc International Airport (`PQC`)** from an international origin (or transiting airside through `HAN`/`SGN` without entering domestic Vietnam) receive an **automatic 30-day visa-free stay exclusively for Phu Quoc Island**. This special island exemption does **not** apply to **Con Dao (`CSH`)**, which requires a standard Vietnam visa-free waiver (for eligible 45-day passport holders) or a `$25 USD` Vietnam e-Visa.
+Foreign travelers of **all nationalities** flying **directly into Phu Quoc International Airport (`PQC`)** from an international origin (or transiting airside through `HAN`/`SGN` without entering domestic Vietnam) receive an **automatic 30-day visa-free stay exclusively for Phu Quoc Island**. This special island exemption does **not** apply to **Con Dao (`VCS`)**, which requires a standard Vietnam visa-free waiver (for eligible 45-day passport holders) or a `$25 USD` Vietnam e-Visa.
 
 ### When is sea turtle nesting season in Con Dao?
 Wild green sea turtles (`Chelonia mydas`) nest on the beaches of **Con Dao National Park**, primarily on **Bay Canh Island (`Hòn Bảy Cạnh`)** and **Hon Cau**, from **May through September**, with peak egg-laying and baby hatchling releases occurring in **June, July, and August**.
 
 ### How long is the ferry to Con Dao vs the ferry to Phu Quoc?
-To **Phu Quoc**, the fast ferry takes **`1 hour 15 minutes` from Ha Tien (`230,000–250,000 VND`)** or **`2 hours 15 minutes` from Rach Gia (`330,000–340,000 VND`)** across sheltered Gulf of Thailand waters. To **Con Dao**, the shortest ocean catamaran crossing is **`2 hours 30 minutes` from Tran De Port in Soc Trang (`310,000–390,000 VND`)** or **`3 hours 45 minutes` from Vung Tau (`790,000–1,200,000 VND`)** across the open South China Sea.
+To **Phu Quoc**, the fast ferry takes **`1 hour 15 minutes` from Ha Tien (`230,000–250,000 VND`)** or **`2 hours 15 minutes` from Rach Gia (`330,000–340,000 VND`)** across sheltered Gulf of Thailand waters. To **Con Dao**, the shortest ocean catamaran crossing is **`2 hours 30 minutes` from Tran De Port in Can Tho City (formerly Soc Trang; Superdong `360,000–370,000 VND` or Phu Quoc Express `390,000–450,000 VND` adult Eco)** or **`3 hours 45 minutes` from Vung Tau (`790,000–1,200,000 VND`)** across the open South China Sea.

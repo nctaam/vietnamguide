@@ -88,7 +88,7 @@ Taking public transit across this remote frontier requires an early start, as bu
 [Bao Lac Town Center Transit Hub: 10:30 – 11:30 AM]
          | (30-minute lunch pause at local market eateries)
          v (Continuation along QL34 via Tinh Tuc & Nguyen Binh)
-[Cao Bang City Interprovincial Bus Station: 15:00 – 16:00 PM]
+[Cao Bang City Interprovincial Bus Station: 15:00 – 16:00]
 ```
 
 ### 1. Boarding from Ha Giang City
@@ -115,7 +115,7 @@ A **two-day itinerary with an overnight stop in Bao Lac** is strongly recommende
 Distance: 110 – 150 km | Riding Time: 4.5 – 5.5 hours
 * Morning departure along Gam River canyon
 * Cross border into Cao Bang province
-* Arrive in Bao Lac by 15:00 PM; check into local stilt homestay or riverfront hotel
+* Arrive in Bao Lac by 15:00; check into local stilt homestay or riverfront hotel
 * Explore Bao Lac Central Market (Black Lolo and San Chi ethnic traders)
 
 [Day 2: Bao Lac over Khau Coc Cha Pass to Cao Bang City]
@@ -123,7 +123,7 @@ Distance: 115 – 135 km | Riding Time: 4.0 – 5.0 hours
 * Ride through Xuan Truong commune to Khau Coc Cha Pass
 * 45-minute mountain ridge hike to the 14-story hairpin panoramic viewpoint
 * Descend through Nguyen Binh tin valley or Ha Quang karst plains
-* Arrive in Cao Bang City by 16:30 PM
+* Arrive in Cao Bang City by 16:30
 ```
 
 ### Overnighting in Bao Lac and the Five-Day Market

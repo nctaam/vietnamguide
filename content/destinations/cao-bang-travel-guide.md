@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 13
-word_count: 2512
+word_count: 2511
 ---
 # Cao Bang Travel Guide: Ban Gioc Waterfall & Loop Routes
 
@@ -71,7 +71,7 @@ At the main Vietnamese ticketing plaza (located 800 meters from the river), adul
 To feel the spray 15 meters from the plunging curtain, purchase a boarding voucher at the riverside kiosk for 50,000 VND ($2.00 USD) per passenger to ride a motorized blue-canopy bamboo raft (`bè mảng`) on a 15 minutes to 20 minutes loop around the plunge pool (up to 12 passengers per raft, orange life vests mandatory). Chinese rafts (distinguished by yellow-and-red roofs) share the same 80 meters wide river basin, though strict border maritime rules forbid landing on the opposite bank. Before departing, walk 500 meters (8 minutes) south across the highway and climb 150 stone steps (15 minutes ascent, 0 VND / $0.00 USD entry) to **Phat Tich Truc Lam Ban Gioc Pagoda**, built at 380 meters elevation with an unobstructed aerial view over the entire 300 meters cascade and Chinese karst towers behind it.
 
 ### Optimal Daily Timing: The Upstream Hydroelectric Release Window
-During the rainy summer season (June through September, when monthly rainfall reaches 240 mm to 320 mm and daytime temperatures average 26°C to 32°C), both the main and auxiliary cascades thunder continuously. During the dry autumn and winter months (October through April, 12°C to 24°C, 75% humidity), upstream mini-hydroelectric dams along the Quay Son River hold back water overnight. Dam gates open daily between **10:30 AM and 13:30 PM** (a 180 minutes peak flow window), raising river depth by 0.5 meters and doubling the waterfall's volume within 25 minutes. Time your arrival for 10:45 AM to capture both bright midday sunlight and maximum water discharge.
+During the rainy summer season (June through September, when monthly rainfall reaches 240 mm to 320 mm and daytime temperatures average 26°C to 32°C), both the main and auxiliary cascades thunder continuously. During the dry autumn and winter months (October through April, 12°C to 24°C, 75% humidity), upstream mini-hydroelectric dams along the Quay Son River hold back water overnight. Dam gates open daily between **10:30 AM and 13:30** (a 180 minutes peak flow window), raising river depth by 0.5 meters and doubling the waterfall's volume within 25 minutes. Time your arrival for 10:45 AM to capture both bright midday sunlight and maximum water discharge.
 
 > [!NOTE]
 > Foreign citizens visiting Ban Gioc Waterfall, Nguom Ngao Cave, and Khuoi Ky Village do not need to purchase a separate $10.00 USD border police permit (unlike remote frontier communes in Ha Giang). However, because the waterfall basin sits 30 meters from Chinese territory, you must carry your physical passport (not a phone photo) for routine verification at the hotel registration desk and the waterfall turnstile.

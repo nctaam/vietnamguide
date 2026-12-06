@@ -77,10 +77,10 @@ For scenic immersion, the North-South railway line offers an exceptional daytime
 | SE22       | 07:10 AM           | 11:25 AM           | Air-conditioned soft seat      |
 |            |                    |                    | (Prime daylight coastal run)   |
 +------------+--------------------+--------------------+--------------------------------+
-| SE10       | 10:45 AM           | 15:10 PM           | Air-conditioned soft seat or   |
+| SE10       | 10:45 AM           | 15:10           | Air-conditioned soft seat or   |
 |            |                    |                    | 4-berth sleeper compartment    |
 +------------+--------------------+--------------------+--------------------------------+
-| SE4        | 13:20 PM           | 17:15 PM           | Air-conditioned soft seat      |
+| SE4        | 13:20           | 17:15           | Air-conditioned soft seat      |
 |            |                    |                    | (Afternoon coastal crossing)   |
 +------------+--------------------+--------------------+--------------------------------+
 | SE2        | 03:56 AM           | 08:05 AM           | 4-berth sleeper compartment    |

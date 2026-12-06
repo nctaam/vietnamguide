@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1756
+word_count: 1754
 ---
 # Ben Duoc vs Ben Dinh: Which Cu Chi Tunnels Site to Visit?
 
@@ -165,7 +165,7 @@ HO CHI MINH CITY TO CU CHI TRANSPORT VECTORS
     └── Fare: 1,200,000 to 1,600,000 VND (~$48–$64 USD) round-trip with driver waiting time
 ```
 
-Operating hours run daily from 07:00 AM to 17:00 PM at both sectors. For independent travelers heading to Ben Dinh, arriving between 07:30 AM and 08:30 AM beats the commercial coach convoys, which typically reach the parking lot between 09:30 AM and 11:00 AM. Ben Duoc stays calm all day.
+Operating hours run daily from 07:00 AM to 17:00 at both sectors. For independent travelers heading to Ben Dinh, arriving between 07:30 AM and 08:30 AM beats the commercial coach convoys, which typically reach the parking lot between 09:30 AM and 11:00 AM. Ben Duoc stays calm all day.
 
 ### 2026 Saigon-to-Cu Chi Transit Fare & Duration Matrix
 
@@ -177,7 +177,7 @@ Operating hours run daily from 07:00 AM to 17:00 PM at both sectors. For indepen
 | **Saigon River Speedboat** | Ben Dinh (48 km) or Ben Duoc (68 km) | 48 km to 68 km river channel | 75 mins (Ben Dinh) / 95 mins (Ben Duoc) | 1,900,000 VND ($76.00) to 2,400,000 VND ($96.00) all-in |
 | **Private 4-Seat Car Charter** | Ben Dinh or Ben Duoc | 50 km or 70 km | 90 mins or 130 mins each way | 1,200,000 VND ($48.00) to 1,600,000 VND ($64.00) return + wait |
 
-Departing early from District 1 pays off immediately on Highway 22, where container-truck bottlenecks near An Suong intersection routinely add 25 minutes after 08:00 AM. Bus 13 leaves 23/9 Park every 15 minutes starting at 05:00 AM, and Bus 79 connects out of Cu Chi Bus Station every 20 minutes with the last return departure to Cu Chi Station leaving Ben Duoc at 17:30 PM. Travelers pairing the tunnels with river life can review our [Cu Chi Tunnels vs Mekong Delta Day Trip](/compare/cu-chi-tunnels-vs-mekong-delta-day-trip/) guide or build a full southern itinerary from our [Ho Chi Minh City Travel Guide](/destinations/ho-chi-minh-city-travel-guide/).
+Departing early from District 1 pays off immediately on Highway 22, where container-truck bottlenecks near An Suong intersection routinely add 25 minutes after 08:00 AM. Bus 13 leaves 23/9 Park every 15 minutes starting at 05:00 AM, and Bus 79 connects out of Cu Chi Bus Station every 20 minutes with the last return departure to Cu Chi Station leaving Ben Duoc at 17:30. Travelers pairing the tunnels with river life can review our [Cu Chi Tunnels vs Mekong Delta Day Trip](/compare/cu-chi-tunnels-vs-mekong-delta-day-trip/) guide or build a full southern itinerary from our [Ho Chi Minh City Travel Guide](/destinations/ho-chi-minh-city-travel-guide/).
 
 ---
 

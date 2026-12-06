@@ -39,7 +39,7 @@ Travelers frequently debate whether to travel from north to south (Hanoi to Ho C
 3. **Culinary evolution**: Your palate starts with the subtle, savory, and herb-forward broths of northern cooking, shifts to the fiery chilies and lemongrass pastes of central cuisine, and finishes with the sweet coconut curries and abundant tropical produce of the southern delta.
 
 > [!TIP]
-> When booking internal flights between Hanoi, Da Nang, and Ho Chi Minh City, schedule departures between 10:00 AM and 13:00 PM. This avoids peak morning rush-hour traffic on airport access expressways and lines up cleanly with standard hotel checkout (11:00 or 12:00) and check-in (14:00) policies, eliminating dead luggage-holding time.
+> When booking internal flights between Hanoi, Da Nang, and Ho Chi Minh City, schedule departures between 10:00 AM and 13:00. This avoids peak morning rush-hour traffic on airport access expressways and lines up cleanly with standard hotel checkout (11:00 or 12:00) and check-in (14:00) policies, eliminating dead luggage-holding time.
 
 ```
                   TRANSIT CORRIDOR: DOMESTIC TRANSIT TIMELINE

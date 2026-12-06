@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1498
+word_count: 1491
 ---
 # Hanoi to Cao Bang Transport (2026): Limousine & Bus
 
@@ -73,7 +73,7 @@ For daytime departures, 9-to-11-seat luxury DCar limousines represent the premie
   - *Kim Dung Limousine*: Renowned for professional safety standards and punctual departures.
   - *Thuan An Limousine*: Excellent Old Quarter pickup coverage and modern vehicle interiors.
   - *Thanh Ly Limousine*: Daily runs connecting both central Hanoi and Noi Bai Airport directly to Cao Bang.
-- **Departure Schedules**: Morning vans depart hourly from **06:00 AM to 08:30 AM**; afternoon services depart between **13:00 PM and 15:30 PM**.
+- **Departure Schedules**: Morning vans depart hourly from **06:00 AM to 08:30 AM**; afternoon services depart between **13:00 and 15:30**.
 - **Pick-up Points**: Central hotels across Hoan Kiem, Ba Dinh, and Tay Ho districts. Alternatively, board at office pickup spots such as Big C Thang Long (Tran Duy Hung Street) or the Hanoi Opera House.
 - **Drop-off Point**: Direct delivery to hotels within Cao Bang City center (Song Hien, Hop Giang, and Song Bang wards).
 - **One-Way Fares**: 320,000 – 380,000 VND ($13.00 – $15.50 USD) per passenger. Front passenger seats adjacent to the driver typically cost 320,000 VND, while central luxury reclining seats run 360,000 to 380,000 VND.
@@ -96,7 +96,7 @@ Overnight sleeper coaches represent the most popular choice for travelers wishin
 - **Main Terminal**: **My Dinh Bus Station (*Bến xe Mỹ Đình*)**, Pham Hung Street, Nam Tu Liem District.
 - **Secondary Terminals**: **Giap Bat Bus Station (*Bến xe Giáp Bát*)** and **Yen Nghia Bus Station (*Bến xe Yên Nghĩa*)**.
 - **Timetable**:
-  - Evening departures roll out between **19:30 PM and 21:30 PM**.
+  - Evening departures roll out between **19:30 and 21:30**.
   - Buses reach the **Cao Bang Interprovincial Bus Station (*Bến xe Liên tỉnh Cao Bằng*, Km 5, Đề Thám)** between **03:30 AM and 04:30 AM**.
 
 > [!TIP]
@@ -152,7 +152,7 @@ Cao Bang City is the main logistical transit point. The majestic **Ban Gioc Wate
 
 ### Local Feeder Bus (Route 03 / Cao Bằng – Trùng Khánh – Bản Giốc)
 - **Boarding Points**: Cao Bang Bus Station (Km 5) or bus shelters along central Song Hien Street.
-- **Frequency & Operating Hours**: Buses depart every 30 to 45 minutes between **05:30 AM and 17:00 PM**.
+- **Frequency & Operating Hours**: Buses depart every 30 to 45 minutes between **05:30 AM and 17:00**.
 - **Fare**: 80,000 – 100,000 VND ($3.20 – $4.00 USD) per passenger.
 - **Travel Time**: 2.0 to 2.5 hours.
 - **Drop-off**: Directly in front of the Ban Gioc Waterfall ticket reception gate and the turnoff for Khuoi Ky Stone Village (*Làng đá Khuổi Ky*).
@@ -174,7 +174,7 @@ Cao Bang City is located **280 kilometers north of Hanoi**. Travel time takes **
 The primary terminal is **My Dinh Bus Station (*Bến xe Mỹ Đình*)** in western Nam Tu Liem District. Additional departures leave from **Giap Bat Bus Station (*Bến xe Giáp Bát*)** and **Yen Nghia Bus Station (*Bến xe Yên Nghĩa*)**. Daytime VIP limousines provide hotel pickup in the Old Quarter.
 
 ### Is an overnight sleeper bus or daytime limousine better for Cao Bang?
-If you want to save daylight sightseeing hours and the cost of a hotel night, the **VIP 22-cabin sleeper bus** departing My Dinh between 20:00 PM and 21:30 PM is best. If you prefer taking in dramatic limestone scenery along mountain passes or suffer from motion sickness, choose a **morning 9-seat DCar limousine**.
+If you want to save daylight sightseeing hours and the cost of a hotel night, the **VIP 22-cabin sleeper bus** departing My Dinh between 20:00 and 21:30 is best. If you prefer taking in dramatic limestone scenery along mountain passes or suffer from motion sickness, choose a **morning 9-seat DCar limousine**.
 
 ### How do I travel directly from Cao Bang to Ba Be Lake?
 Local direct minibuses run daily between Cao Bang Interprovincial Bus Station and Cho Ra / Ba Be Lake (**150,000 – 200,000 VND**, 130 km, 4.0 hours) departing each morning between 06:30 AM and 08:00 AM. Alternatively, charter a private taxi for 1,500,000 to 1,800,000 VND via the scenic Tinh Tuc and Mount Pia Oac pass route.
