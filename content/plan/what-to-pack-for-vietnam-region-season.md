@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1908
+word_count: 1911
 ---
 # What to Pack for Vietnam by Region & Season (2026): Clothing, Plugs & Dress Codes
 
@@ -87,7 +87,7 @@ Active Buddhist pagodas, Confucian academies, royal mausoleums, and state monume
 
 * **Hanoi Heritage Monuments**: Strictly enforced at the **Ho Chi Minh Mausoleum (`0 VND` entry, open 07:30–10:30 except Mondays and Fridays)**, **One Pillar Pagoda**, **Presidential Palace (`40,000 VND` / `$1.55 USD`)**, **Temple of Literature (`Văn Miếu`, `70,000 VND` / `$2.75 USD`)**, **Tran Quoc Pagoda (`West Lake`, `0 VND`)**, and **Ngoc Son Temple (`Hoan Kiem Lake`, `50,000 VND` / `$1.95 USD`)**.
 * **Central Vietnam Royal & Spiritual Sites**: Enforced across all 10 gates of the **Hue Imperial Citadel (`Đại Nội`, `200,000 VND` / `$7.85 USD` adult entry)**, the royal tombs of **Minh Mang, Tu Duc, and Khai Dinh (`150,000 VND` / `$5.90 USD` each or `420,000 VND` / `$16.50 USD` 3-tomb combo)**, **Thien Mu Pagoda (`5 km` west of Hue center)**, and **Linh Ung Pagoda (`Son Tra Peninsula`, `12 km` from Da Nang center)**.
-* **Ninh Binh & Southern Sanctuaries**: Enforced at **Bai Dinh Pagoda (`100,000 VND` / `$3.95 USD` electric tram + `100,000 VND` stupa lift)**, **Hoa Lu Ancient Capital (`20,000 VND` / `$0.80 USD`)**, **Jade Emperor Pagoda in Ho Chi Minh City**, and the **Cao Dai Holy See in Tay Ninh (`90 km` northwest of HCMC, `2.5 hours` by road)**.
+* **Ninh Binh & Southern Sanctuaries**: Enforced at **Bai Dinh Pagoda (`150,000 VND` / `$5.80 USD` adult round-trip electric tram + `60,000 VND` stupa lift)**, **Hoa Lu Ancient Capital (`20,000 VND` / `$0.80 USD`)**, **Jade Emperor Pagoda in Ho Chi Minh City**, and the **Cao Dai Holy See in Tay Ninh (`90 km` northwest of HCMC, `2.5 hours` by road)**.
 
 > [!IMPORTANT]
 > **Why Wrap Sarongs Are Rejected at State Mausoleums**: While small rural pagodas permit tying a woven scarf around your waist, security checkpoints at the **Ho Chi Minh Mausoleum** and **Hue Imperial Citadel (`200,000 VND` / `$7.85 USD`)** reject sheer beach sarongs wrapped over athletic shorts. Pack **2 dedicated temple outfits** consisting of lightweight linen trousers, midi skirts extending 5 cm below the knee, or zip-off convertible trekking pants paired with a short-sleeve collared shirt or crew-neck tee.
@@ -97,7 +97,7 @@ Active Buddhist pagodas, Confucian academies, royal mausoleums, and state monume
 ## 5. Footwear, Pharmacy Supplies (`FPT Long Chau` / `Pharmacity`) & Local Laundry
 
 ### The 2-Shoe Footwear Rotation
-1. **Breathable Mesh Trail-Running Sneakers (`300–600 grams`)**: Wear cushioned trail runners for logging 15,000–20,000 daily steps on Hanoi stone pavements, climbing the **486 stone steps at Hang Mua Peak (`Ninh Binh`, `150,000 VND` / `$5.75 USD` entry)**, ascending the **400 steps at Titop Island (`Ha Long Bay`)**, and trekking the **12 km Muong Hoa Valley trail (`Sa Pa`, `150,000 VND` / `$5.90 USD` village entry ticket)**.
+1. **Breathable Mesh Trail-Running Sneakers (`300–600 grams`)**: Wear cushioned trail runners for logging 15,000–20,000 daily steps on Hanoi stone pavements, climbing the **486 stone steps at Hang Mua Peak (`Ninh Binh`, `150,000 VND` / `$5.75 USD` entry)**, ascending the **400 steps at Titop Island (`Ha Long Bay`)**, and trekking the **12 km Muong Hoa Valley trail (`Sa Pa`, `75,000 VND` / `$2.90 USD` official village entry ticket)**.
 2. **Waterproof Heel-Strap Sandals (`Teva` / `Chaco` / `Keen`)**: Wear strapped amphibious sandals during May–October afternoon downpours, boarding wet wooden sampans in **Trang An (`300,000 VND` / `$11.55 USD` for `3 hours`)**, crossing shallow cave streams in **Phong Nha**, and slipping shoes off in 3 seconds when boarding **VIP 22-cabin sleeper buses (`350,000–450,000 VND` / `$13.75–$17.65 USD`)** where drivers provide plastic shoe bags at the door.
 
 ### Pharmacy OTC Supplies (`FPT Long Chau` & `Pharmacity`) vs Packing From Home

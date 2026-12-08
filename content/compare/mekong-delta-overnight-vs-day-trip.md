@@ -109,7 +109,7 @@ Extending your journey to 3 days and 2 nights (3D2N) adds the northwestern borde
 
 | Châu Đốc & An Giang Highlight | Distance from Châu Đốc Center | Official 2026 Tariff (VND / USD) | Duration & Operational Notes |
 | :--- | :--- | :--- | :--- |
-| **Trà Sư Cajuput Forest** (*Rừng Tràm Trà Sư*) | 28 km south (40 minutes by taxi/scooter) | 100,000 VND entry + 100,000 VND boats = **200,000 VND ($7.85 USD)** | 07:00 – 17:30 daily; includes motorboat + hand-rowed sampan on green duckweed |
+| **Trà Sư Cajuput Forest** (*Rừng Tràm Trà Sư*) | 28 km south (40 minutes by taxi/scooter) | 120,000 VND entry + 80,000 VND motorboat = **200,000 VND ($7.70 USD)** (+70,000 VND optional sampan) | 07:00 – 17:30 daily; motorboat through flooded melaleuca canals + optional hand-rowed sampan on green duckweed |
 | **Sam Mountain & Bà Chúa Xứ Temple** | 6 km west (12 minutes by Grab/taxi) | Temple 0 VND; Sam Mountain Cable Car 150,000 VND ($5.90 USD) | 284-meter peak overlooking Cambodian plains; sunset views 16:30 – 18:00 |
 | **Chăm Floating Village & Mubarak Mosque** | 2 km across Châu Đốc River via ferry | Wooden boat tour 150,000 – 250,000 VND ($5.90 – $9.80 USD) | 1.5-hour visit to fish-farming rafts (*bè cá*) & silk weaving |
 | **Hàng Châu Express Boat to Phnom Penh** | Departs Victoria Pier (1 Lê Lợi, Châu Đốc) | **890,000 – 1,070,000 VND ($35.00 – $42.00 USD)** one way | 07:00 departure; **130 km upriver (5 hours)** via Vĩnh Xương / Kaam Samnor border |

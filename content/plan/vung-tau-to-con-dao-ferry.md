@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1863
+word_count: 1880
 ---
 ## Crossing the Open South China Sea from Vung Tau to Con Dao
 
@@ -55,7 +55,7 @@ From **March through August** (and into early September), the sea corridor betwe
 
 Everything changes in mid-October. When the **Northeast Monsoon** (*Gió mùa Đông Bắc*) sweeps down the South China Sea, sustained winds funnel straight across the `185 km` channel at **Beaufort Force 6, 7, or 8** (`22 to 40 knots`), whipping up steep `3.0 to 4.5-meter` swells. The Maritime Administration of Ba Ria–Vung Tau enforces a strict port lockout whenever winds surpass **Beaufort Force 6–7**.
 
-Between **November and February**, the Vung Tau to Con Dao ferry frequently suspends operations for weeks at a time, or pauses completely for scheduled winter dry-dock maintenance. Even when the port authority grants clearance on a marginal **Force 5–6** winter morning, the 3.5-hour ride involves heavy pitching, sealed exterior doors, and widespread seasickness across the cabin. If the Maritime Administration cancels a sailing due to weather, Phu Quoc Express issues a 100% full ticket refund or free date transfer without penalty fees, though hotel deposits on Con Son Island remain your own responsibility unless your resort offers a weather-waiver clause. Travelers visiting between October and February who cannot secure direct flights from Ho Chi Minh City should consider the shorter 90 km (2.5-hour) sea crossing from Tran De Port (Can Tho City, formerly Soc Trang) or check the downtown Ho Chi Minh City sailing from **Nha Rong – Khanh Hoi Port (District 4)** operated by Phu Quy Express (`06:30` Mon/Wed/Sat, `5–5.5 hours`, replacing the permanently closed Hiep Phuoc route since June 2026), or compare island weather windows in our [Con Dao vs Phu Quoc](/compare/con-dao-vs-phu-quoc/) guide.
+Between **November and February**, the Vung Tau to Con Dao ferry frequently suspends operations for weeks at a time, or pauses completely for scheduled winter dry-dock maintenance. Even when the port authority grants clearance on a marginal **Force 5–6** winter morning, the 3.5-hour ride involves heavy pitching, sealed exterior doors, and widespread seasickness across the cabin. If the Maritime Administration cancels a sailing due to weather, Phu Quoc Express issues a 100% full ticket refund or free date transfer without penalty fees, though hotel deposits on Con Son Island remain your own responsibility unless your resort offers a weather-waiver clause. Travelers visiting between October and February who cannot secure direct flights from Ho Chi Minh City should consider the shorter 90 km (2.5-hour) sea crossing from Tran De Port (Can Tho City, formerly Soc Trang) or verify whether the downtown Ho Chi Minh City sailing from **Nha Rong – Khanh Hoi Port (District 4)** operated by Phu Quy Express (launched June 2026 replacing the permanently closed Hiep Phuoc route, then paused from September 1, 2026 for winter maintenance with resumption scheduled for February 2027) has resumed active service, or compare island weather windows in our [Con Dao vs Phu Quoc](/compare/con-dao-vs-phu-quoc/) guide.
 
 ---
 

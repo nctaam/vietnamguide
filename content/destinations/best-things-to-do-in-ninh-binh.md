@@ -7,7 +7,7 @@ travel_cluster: "ninh_binh"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1555
+word_count: 1564
 ---
 # Best Things to Do in Ninh Binh (2026): Trang An, Hang Mua, Tam Coc, Cuc Phuong & Cycling Routes
 
@@ -26,7 +26,7 @@ While millions of day-trippers get herded onto crowded midday buses from Hanoi (
 | **Hang Mua Dragon Peak (`Hang Múa`)** | `06:00–19:00` daily (`Lotus boardwalk open all day`) | **`150,000 VND`** (`~$5.75 USD`, revised 2026) + **`10,000–15,000 VND` official parking inside main gate** | **Never stop for street touts waving you into fake 50k VND parking lots outside!** Drive straight up to the official ticket barrier |
 | **Bich Dong Pagoda (`Chùa Bích Động`)** | `07:00–17:30` daily (`3 km` past Tam Coc pier) | **Entrance**: **Free (`0 VND`)**<br>**Official Bicycle/Scooter Parking**: `10,000–20,000 VND` | 1428 three-tiered cliffside pagoda (`Hạ, Trung, Thượng`) + hidden **Thuyen Quang Cave** overlooking lotus ponds |
 | **Hoa Lu Ancient Capital (`Cố Đô Hoa Lư`, `968–1010 AD`)** | `07:00–17:00` (Old Quarter Night Street open till `23:00`) | **King Dinh & King Le Temples**: `20,000 VND` (`~$0.80 USD`)<br>**Phổ Minh / Hoa Lư Old Quarter (`Phố Cổ Hoa Lư`)**: **Free** | Visit Hoa Lu Ancient Capital in the morning, then see the illuminated lakeside **Ky Lan Silver Pagoda (`Tháp Bạc Kỳ Lân`)** at `Phố Cổ Hoa Lư` after `19:00` |
-| **Bai Dinh Pagoda Complex (`Chùa Bái Đính`)** | `06:00–21:00` daily | **Entrance**: Free (Electric Buggy `60,000–100,000 VND` round-trip; `Bảo Tháp` Stupa Elevator `50,000 VND`) | Southeast Asia's largest Buddhist complex (`539 hectares`); allow `2.5–3 hours` and wear knee/shoulder-covering attire |
+| **Bai Dinh Pagoda Complex (`Chùa Bái Đính`)** | `06:00–21:00` daily | **Entrance**: Free (Adult Electric Buggy `150,000 VND` round-trip, `100,000 VND` child 1–1.3m; `Bảo Tháp` Stupa Elevator `60,000 VND`) | Southeast Asia's largest Buddhist complex (`539 hectares`); allow `2.5–3 hours` and wear knee/shoulder-covering attire |
 | **Van Long Wetland Nature Reserve (`Đầm Vân Long`)** | `07:30–17:30` (Best at `15:30–17:30`!) | **`100,000 VND`** (`~$4.00 USD` combined sightseeing + bamboo sampan for 2 pax, `1.5 hours`) | Wild, uncrowded mirror lagoon (`20 km` north of Tam Coc); home to critically endangered **Delacour's Langurs (`Voọc Mông Trắng`)** and thousands of storks |
 | **Cuc Phuong National Park (`Vườn Quốc Gia Cúc Phương`)** | `07:00–18:00` (`45 km` west of Tam Coc) | **Park Gate**: `60,000 VND` (`~$2.40 USD`)<br>**Endangered Primate Rescue Center (`EPRC`)**: `50,000 VND` (with ranger guide) | Vietnam's oldest national park (`1962`); **White Butterfly Season (`Mùa Bướm Trắng`) & Night Fireflies run `mid-April to late May`**! |
 
@@ -59,7 +59,7 @@ Located `45 km` (`1 hour` by car/scooter) west of Tam Coc/Trang An, **Cuc Phuong
 Walk the 10th-century royal courtyard of **King Dinh Tien Hoang** and **King Le Dai Hanh** at **Hoa Lu Ancient Capital (`Cố Đô Hoa Lư`, `20,000 VND`)**, stopping `800 meters` away at **Am Tien Cave (`Động Am Tiên` / `Tuyệt Tình Cốc`, `50,000 VND`)**—a sheer flooded crater-lake completely encircled by limestone cliffs. After `19:00`, head into Ninh Binh City to stroll the atmospheric pedestrian lakefront of **Hoa Lu Old Quarter (`Phố Cổ Hoa Lư`, `Núi Kỳ Lân`, Free Entry)**, where two illuminated wooden pagodas (**`Tháp Bạc` Silver Pagoda and `Tháp Tứ Ân`**) glow over Ky Lan Lake (`night boat ride with paper lanterns 100,000–150,000 VND`).
 
 ### 8. Marvel at the Monumental Scale of `Chùa Bái Đính` (`Bai Dinh Pagoda Complex`)
-Spanning `539 hectares` on the western edge of the Trang An karst massif, **Bai Dinh Pagoda (`Chùa Bái Đính`, free gate entry, mandatory electric tram `60,000–100,000 VND` round-trip)** blends an ancient 12th-century mountain cave temple (`Bái Đính Cổ Tự`, founded by Zen Master Nguyen Minh Khong) with a colossal modern Buddhist complex featuring **500 life-size carved green-stone Arhat statues (`Hành Lang La Hán` stretching `3 kilometers`)**, a `100-ton` gilded bronze Shakyamuni Buddha, and a **`100-meter-high` 13-story Buddhist Stupa (`Bảo Tháp`, elevator ticket `50,000 VND`)** with sweeping views across the entire limestone valley.
+Spanning `539 hectares` on the western edge of the Trang An karst massif, **Bai Dinh Pagoda (`Chùa Bái Đính`, free gate entry, mandatory adult electric tram `150,000 VND` round-trip since Feb 15, 2026; `100,000 VND` child 1–1.3m)** blends an ancient 12th-century mountain cave temple (`Bái Đính Cổ Tự`, founded by Zen Master Nguyen Minh Khong) with a colossal modern Buddhist complex featuring **500 life-size carved green-stone Arhat statues (`Hành Lang La Hán` stretching `3 kilometers`)**, a `100-ton` gilded bronze Shakyamuni Buddha, and a **`100-meter-high` 13-story Buddhist Stupa (`Bảo Tháp`, elevator ticket `60,000 VND`)** with sweeping views across the entire limestone valley.
 
 ---
 

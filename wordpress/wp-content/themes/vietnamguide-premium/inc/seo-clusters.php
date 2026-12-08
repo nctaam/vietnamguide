@@ -433,7 +433,7 @@ function vg_get_travel_clusters_registry(): array
             'hub'                => 'Phu Quoc & Con Dao',
             'hub_url'            => '/destinations/phu-quoc-travel-guide/',
             'destination_schema' => [
-                'addressRegion' => 'An Giang (Phu Quoc, formerly Kien Giang) & Ho Chi Minh City (Con Dao, formerly Ba Ria - Vung Tau)',
+                'addressRegion' => 'An Giang (Phu Quoc, formerly Kien Giang), Ho Chi Minh City (Con Dao, formerly Ba Ria - Vung Tau), Khanh Hoa (Nha Trang), Gia Lai (Quy Nhon, formerly Binh Dinh) & Quang Ngai (Ly Son)',
                 'geo'          => ['latitude' => 10.2899, 'longitude' => 103.984],
                 'name'         => 'Phu Quoc, Con Dao & Central Coast',
                 'description'  => 'Vietnam\'s offshore islands and south-central coastal bays, pairing sandy shorelines with protected coral reefs, marine national parks, and seasonal dry-weather swimming windows.',
@@ -541,7 +541,7 @@ function vg_get_travel_clusters_registry(): array
                 [
                     'name'    => 'Mang Den Pine Plateau',
                     'url'     => '/destinations/mang-den-travel-guide/',
-                    'transit' => '4 hrs north of Pleiku via QL24',
+                    'transit' => '2.5 hrs northeast of Pleiku via QL14 & QL24',
                     'badge'   => 'Pristine Eco Plateau',
                     'desc'    => 'Misty pine forests, cool year-round climate, untouched waterfalls, and serene mountain homestays.',
                 ],
@@ -728,7 +728,7 @@ function vg_get_travel_clusters_registry(): array
             'hub'                => 'Cao Bang & Ba Be',
             'hub_url'            => '/destinations/cao-bang-travel-guide/',
             'destination_schema' => [
-                'addressRegion' => 'Cao Bang, Thai Nguyen (formerly Bac Kan), Dien Bien, Lao Cai & Thanh Hoa',
+                'addressRegion' => 'Cao Bang, Thai Nguyen (formerly Bac Kan), Dien Bien, Lao Cai, Phu Tho (formerly Hoa Binh & Vinh Phuc) & Thanh Hoa',
                 'geo'          => ['latitude' => 22.6667, 'longitude' => 106.2500],
                 'name'         => 'Cao Bang & Far North Frontier',
                 'description'  => 'An overland frontier circuit spanning the freshwater lakes of Ba Be, the tiered cascades of Ban Gioc Waterfall on the northern border, and the mountain valleys of Mai Chau and Dien Bien Phu.',
@@ -929,8 +929,6 @@ function vg_find_travel_cluster_by_path(string $path): array
         || str_contains($normalized, 'tam-dao')
         || str_contains($normalized, 'northeast-vietnam')
         || str_contains($normalized, 'northwest-vietnam')
-        || str_contains($normalized, 'lang-co')
-        || str_contains($normalized, 'quang-ngai')
     ) {
         return $clusters['far_north_frontier'] ?? $clusters['national_circuit'];
     }
@@ -988,6 +986,7 @@ function vg_find_travel_cluster_by_path(string $path): array
         || str_contains($normalized, 'hue')
         || str_contains($normalized, 'cham-islands')
         || str_contains($normalized, 'ba-na')
+        || str_contains($normalized, 'lang-co')
         || str_contains($normalized, 'central-vietnam')
     ) {
         return $clusters['central_heritage'];
@@ -1012,6 +1011,7 @@ function vg_find_travel_cluster_by_path(string $path): array
         || str_contains($normalized, 'quy-nhon')
         || str_contains($normalized, 'mui-ne')
         || str_contains($normalized, 'ly-son')
+        || str_contains($normalized, 'quang-ngai')
         || str_contains($normalized, 'phu-yen')
         || str_contains($normalized, 'cam-ranh')
         || str_contains($normalized, 'phan-rang')

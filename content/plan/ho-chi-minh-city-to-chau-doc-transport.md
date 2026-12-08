@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1521
+word_count: 1528
 ---
 # Ho Chi Minh City to Chau Doc Transport (2026): Bus & Van
 
@@ -64,7 +64,7 @@ Two strong private competitors run high-frequency sleeper buses directly between
 
 If you dislike climbing into sleeper bus bunks or want daytime highway views from an upright leather captain's chair, book a 9-seat VIP DCar limousine van (260,000–320,000 VND / $10.40–$12.80 USD). Operators such as **Huynh Gia**, **Thai Duong Limousine**, and **Lien Hung** run daytime departures (06:00, 09:00, 12:00, 15:00, 18:00) with pickups near Tan Son Nhat Airport (SGN) and District 5, shaving 30 minutes off the coach schedule (5 to 5.5 hours total).
 
-For small groups, a private 4-seat sedan (2,400,000 VND / $96.00 USD) or 7-seat SUV (2,700,000–2,900,000 VND / $108.00–$116.00 USD) allows you to turn the transit day into a sightseeing loop—stopping at **Dong Thap's Gao Giong Ecotourism Park** or the **Tra Su Cajuput Forest** (27 km / 40 minutes south of Chau Doc, 100,000 VND entrance + 120,000 VND sampan & motorboat ticket) before checking into your hotel.
+For small groups, a private 4-seat sedan (2,400,000 VND / $96.00 USD) or 7-seat SUV (2,700,000–2,900,000 VND / $108.00–$116.00 USD) allows you to turn the transit day into a sightseeing loop—stopping at **Dong Thap's Gao Giong Ecotourism Park** or the **Tra Su Cajuput Forest** (27 km / 40 minutes south of Chau Doc, 120,000 VND entrance + 80,000 VND motorboat = 200,000 VND; optional +70,000 VND hand-rowed sampan) before checking into your hotel.
 
 ---
 

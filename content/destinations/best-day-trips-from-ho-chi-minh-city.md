@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1465
+word_count: 1478
 ---
 # 8 Best Day Trips from Ho Chi Minh City (2026): Cu Chi Tunnels, Mekong Delta, Can Gio, Ba Den & Vung Tau
 
@@ -94,7 +94,7 @@ Use [Southern Vietnam Itinerary (2026): 5 to 7-Day Route](/itineraries/southern-
 - **Best Compromise**: Book the **Full-Day Cu Chi Tunnels + Mekong Delta Combo (`07:30 AM – 19:00`, `$48–$68 USD` in a 9-to-16-seat VIP limousine)** so you don't have to skip either!
 
 ### Does the Vung Tau hydrofoil still run directly from Bach Dang Pier in District 1 in 2026?
-Because of Saigon River bridge and port renovation schedules in Ho Chi Minh City, **GreenlinesDP high-speed ferries** periodically adjust whether they embark directly at **Bach Dang Pier (`10B Tôn Đức Thắng`, District 1)** or connect via shuttle/metro to the terminal in **Thu Duc / Nha Be** (note: for Con Dao sea sailings, the old Hiep Phuoc route permanently ceased, the *Thang Long* Vung Tau ferry suspended in August 2026 for technical overhaul, and Phu Quy Express operates from downtown **Nha Rong – Khanh Hoi Port** since June 2026). Always check the live daily sailing schedule on `greenlines-dp.com` 24 hours before departure, or simply take a **VIP 9-seat DCar Limousine (`Hoa Mai`, `Toàn Thắng`, or `Huy Hoàng`, departing every 20 minutes from District 1 for `180,000–220,000 VND`, taking just `2.0 hours` door-to-door)**.
+Because of Saigon River bridge and port renovation schedules in Ho Chi Minh City, **GreenlinesDP high-speed ferries** periodically adjust whether they embark directly at **Bach Dang Pier (`10B Tôn Đức Thắng`, District 1)** or connect via shuttle/metro to the terminal in **Thu Duc / Nha Be** (note: for Con Dao sea sailings, the old Hiep Phuoc route permanently ceased, the *Thang Long* Vung Tau ferry suspended in August 2026 for technical overhaul, and Phu Quy Express launched from downtown **Nha Rong – Khanh Hoi Port** in June 2026 before entering a seasonal maintenance pause from September 1, 2026 until February 2027). Always check the live daily sailing schedule on `greenlines-dp.com` 24 hours before departure, or simply take a **VIP 9-seat DCar Limousine (`Hoa Mai`, `Toàn Thắng`, or `Huy Hoàng`, departing every 20 minutes from District 1 for `180,000–220,000 VND`, taking just `2.0 hours` door-to-door)**.
 
 ### Is Mui Ne doable as a day trip from Ho Chi Minh City now that the new expressway is open?
 **Yes!** Before the **`CT01` Dau Giay – Phan Thiet Expressway** opened in 2023, driving from Saigon to Mui Ne along `QL1A` took a grueling `4.5 to 5.5 hours` each way. Today, the expressway cuts the drive down to **`2.5 to 3.0 hours` each way (`200 km`)**. You can depart District 1 at `06:30 AM`, arrive in Mui Ne by `09:30 AM`, wade the **Fairy Stream (`Suối Tiên`)**, eat a beachfront seafood lunch, take a 4x4 Jeep over the **White Sand Dunes (`Bàu Trắng`)** and **Red Sand Dunes** at sunset, and be back in Ho Chi Minh City by `20:30`!

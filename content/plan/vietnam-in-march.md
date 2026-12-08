@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
-word_count: 2974
+word_count: 2989
 ---
 March represents one of the most balanced weather windows across the 1,650 km expanse of Vietnam. Spring arrives nationwide. Northern winter drizzle abates, replaced by mild warmth and mountain blossoms across high passes, while central coastal provinces enjoy clear skies and calm seas, and southern islands enter their sunny late-dry season.
 
@@ -61,7 +61,7 @@ Further south across the 21 km Hai Van Pass, [Da Nang](/destinations/da-nang-tra
 
 ### South-Central Coast and Central Highlands: Quy Nhon, Nha Trang, Mui Ne, and Da Lat
 
-March delivers dry sunshine across South-Central beaches. In [Quy Nhon](/destinations/quy-nhon-travel-guide/), daytime highs hit 29°C with 33 mm of monthly rain and 26°C ocean water. Visitors rent 125cc scooters for 150,000 VND ($6.00 USD) per day to drive 22 km to Ky Co Beach (entry and shuttle 150,000 VND / $6.00 USD) and the Cham Twin Towers (30,000 VND / $1.20 USD). Down the coast in [Nha Trang](/destinations/nha-trang-travel-guide/), rainfall stays near 35 mm with 8.5 hours of sun; a 3-island snorkeling boat trip across Nha Trang Bay costs 550,000 VND ($22.00 USD) for 5 hours, while Ponagar Cham Towers charge 30,000 VND ($1.20 USD) admission. In [Mui Ne](/destinations/best-things-to-do-in-mui-ne/), steady 25 km/h to 35 km/h afternoon thermal winds create prime kitesurfing conditions (2-hour beginner lessons cost 2,500,000 VND / $100.00 USD), and sunrise Jeep tours covering 35 km to the White Sand Dunes cost 550,000 VND ($22.00 USD) for a 4-hour private charter.
+March delivers dry sunshine across South-Central beaches. In [Quy Nhon](/destinations/quy-nhon-travel-guide/), daytime highs hit 29°C with 33 mm of monthly rain and 26°C ocean water. Visitors rent 125cc scooters for 150,000 VND ($6.00 USD) per day to drive 22 km to Ky Co Beach (100,000–120,000 VND entry + 90,000–100,000 VND mandatory round-trip shuttle = 190,000–220,000 VND / $7.30–$8.45 USD) and the Cham Twin Towers (20,000 VND / $0.80 USD). Down the coast in [Nha Trang](/destinations/nha-trang-travel-guide/), rainfall stays near 35 mm with 8.5 hours of sun; a 3-island snorkeling boat trip across Nha Trang Bay costs 550,000 VND ($22.00 USD) for 5 hours, while Ponagar Cham Towers charge 30,000 VND ($1.20 USD) admission. In [Mui Ne](/destinations/best-things-to-do-in-mui-ne/), steady 25 km/h to 35 km/h afternoon thermal winds create prime kitesurfing conditions (2-hour beginner lessons cost 2,500,000 VND / $100.00 USD), and sunrise Jeep tours covering 35 km to the White Sand Dunes cost 550,000 VND ($22.00 USD) for a 4-hour private charter.
 
 In the Central Highlands, [Da Lat](/destinations/da-lat-travel-guide/) enjoys 25°C days, crisp 13°C nights, and 8.0 hours of sunshine with only 25 mm of rain. Purple jacaranda trees (*hoa phượng tím*) bloom around Xuan Huong Lake (5 km perimeter). Langbiang Mountain jeep transfers to the 1,950-meter radar peak cost 120,000 VND ($4.80 USD) round-trip plus 50,000 VND ($2.00 USD) entry. North along Highway QL14 in Buon Ma Thuot and Pleiku (750 meters altitude), irrigated coffee plantations enter their second flowering wave, filling rural roads with white blossoms under 30°C sunshine and 48% humidity.
 

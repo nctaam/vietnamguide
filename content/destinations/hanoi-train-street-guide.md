@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 12
-word_count: 2413
+word_count: 2429
 ---
 # Hanoi Train Street Guide: Timetable, Checkpoints, and Safety Protocols
 
@@ -202,4 +202,4 @@ Because the 1,726 km North–South Reunification Railway between Hanoi and Ho Ch
 Because the distance from your seat to the side of the locomotive is only **0.8 meters to 2.5 meters**, standard 24 mm or 50 mm lenses are too narrow to frame both the locomotive headlights and the lantern-lit balconies. Use an **ultra-wide 0.5x smartphone lens (13 mm to 16 mm full-frame equivalent)** held vertically. For night passes at 19:25 or 19:55, switch to **4K 60fps video mode** rather than long-exposure still photos (which blur a train moving at 15 km/h), and lock exposure on the bright locomotive headlamp 10 seconds before it reaches your table so the highlights do not blow out.
 
 ### How do I fit Hanoi Train Street into a 1-day or 2-day Hanoi itinerary?
-As mapped in our [Hanoi in 2 days itinerary](/itineraries/hanoi-in-2-days/) and [best things to do in Hanoi guide](/destinations/best-things-to-do-in-hanoi/), the most efficient routing is to visit the Temple of Literature (70,000 VND, 15:00 to 16:30) and Hoa Lo Prison (50,000 VND, 16:45 to 18:00), walk 600 meters (8 minutes) north to **Checkpoint 1 at 5 Trần Phú by 18:20**, enjoy an egg coffee and beer while watching the **18:50 LP8, 19:25 SE3, and 19:55 SE19** trains pass, and then walk 400 meters east into the Old Quarter for an 20:15 dinner of bún chả (60,000 VND) or chả cá Thăng Long on Duong Thanh Street (180,000 VND / $7.20 USD).
+As mapped in our [Hanoi in 2 days itinerary](/itineraries/hanoi-in-2-days/) and [best things to do in Hanoi guide](/destinations/best-things-to-do-in-hanoi/), the most efficient routing is to visit the Temple of Literature (70,000 VND, 14:00 to 15:15) and Hoa Lo Prison (50,000 VND, 15:30 to 16:45, before its 17:00 daytime closing), pause for an afternoon coffee in the French Quarter, and walk 600 meters (8 minutes) north to **Checkpoint 1 at 5 Trần Phú by 18:20**, enjoy an egg coffee and beer while watching the **18:50 LP8, 19:25 SE3, and 19:55 SE19** trains pass, and then walk 400 meters east into the Old Quarter for an 20:15 dinner of bún chả (60,000 VND) or chả cá Thăng Long on Duong Thanh Street (180,000 VND / $7.20 USD).

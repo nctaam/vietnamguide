@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1789
+word_count: 1791
 ---
 # Ha Giang Easy Rider vs Self-Drive: Motorbike Route Guide
 
@@ -130,7 +130,7 @@ Understanding where expenses accrue helps determine whether the convenience of a
   - Semi-automatic Honda Future 125cc: 220,000 VND ($8.80) per day (880,000 VND / $35.20 for 4 days).
   - Manual Honda XR 150cc dual-sport: 400,000 VND ($16.00) to 450,000 VND ($18.00) per day (1,600,000 VND to 1,800,000 VND / $64.00 to $72.00 for 4 days).
 - **Daily RON 95 Fuel**: Steep highland climbs burn roughly 3.5 to 4.5 liters daily at 21,500 VND to 23,000 VND per liter, averaging 85,000 VND ($3.40) to 110,000 VND ($4.40) per day or 360,000 VND ($14.40) across the 400 km circuit.
-- **Mandatory Border Zone Permit**: Foreigner immigration permit required for Dong Van, Meo Vac, Yen Minh, and Quan Ba border districts costs **230,000 VND ($9.20)** at the Ha Giang Immigration Office or Dong Van police desk.
+- **Mandatory Border Zone Permit**: Foreigner immigration permit required for Dong Van, Meo Vac, Yen Minh, and Quan Ba border districts costs **$10 USD (~250,000–260,000 VND)** at the Ha Giang Immigration Office or Dong Van police desk.
 - **Accommodations**: Homestay private room or dorm bed in Yen Minh, Dong Van, and Du Gia runs 180,000 VND ($7.20) to 380,000 VND ($15.20) per night; 3-night total: 600,000 VND ($24.00) to 1,140,000 VND ($45.60).
 - **Meals, Sightseeing & Minor Repairs**: Budget 250,000 VND ($10.00) to 350,000 VND ($14.00) daily for meals (1,200,000 VND / $48.00 total), plus Nho Que River boat tickets (150,000 VND / $5.80 inclusive of shuttle), Hmong King Palace (30,000 VND / $1.20), Lung Cu Flag Tower (40,000 VND / $1.60), and roadside tube puncture patches (50,000 VND / $2.00, 20 minutes).
 - **Total Self-Drive Cost**: Approximately **3,250,000 VND to 4,850,000 VND ($130.00 to $194.00)**, assuming zero mechanical damage or police fines.

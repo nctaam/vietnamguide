@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1926
+word_count: 1934
 ---
 # Da Lat Waterfalls Guide: Top 5 Falls, Routes & Map (2026)
 
@@ -121,7 +121,7 @@ Rather than riding out and back twice, link Da Lat's three signature waterfalls 
 | **15:45–17:00** | Pongour north to Da Lat via QL20 / Prenn Pass (50 km, 65 mins) | Ride the divided highway and 4-lane Prenn Pass back to Xuan Huong Lake before 17:30 dusk. |
 
 ### Transport Costs: Self-Drive Scooter vs Private 8-Hour Car Charter
-- **125cc Motorbike Rental**: **130,000 VND to 180,000 VND ($5.20 to $7.20 USD)** per 24 hours (Honda AirBlade, Vision, or semi-automatic Wave/Blade) from hotels near Da Lat Market. Adding 3.5 liters of RON 95 petrol (**80,000 VND / $3.20 USD**) covers the entire 115-kilometer loop. Note that motorcycles are allowed on the rebuilt 4-lane **Prenn Pass** (speed limit 50–60 km/h) and **Ta Nung Pass**, but are banned from the fenced Lien Khuong – Prenn toll expressway (where cars pay a **36,000 VND to 40,000 VND / $1.44 to $1.60 USD** toll); follow blue motorbike lane signs onto parallel National Highway QL20 near Lien Khuong Airport.
+- **125cc Motorbike Rental**: **130,000 VND to 180,000 VND ($5.20 to $7.20 USD)** per 24 hours (Honda AirBlade, Vision, or semi-automatic Wave/Blade) from hotels near Da Lat Market. Adding 3.5 liters of RON 95 petrol (**80,000 VND / $3.20 USD**) covers the entire 115-kilometer loop. Note that motorcycles are allowed on the rebuilt 4-lane **Prenn Pass** (speed limit 50–60 km/h) and **Ta Nung Pass**, but are banned from the fenced Lien Khuong – Prenn toll expressway (where cars under 12 seats pay a **30,000 VND / $1.15 USD** Dinh An ETC toll, and 12–30 seat minibuses pay **40,000 VND**); follow blue motorbike lane signs onto parallel National Highway QL20 near Lien Khuong Airport.
 - **Private 4-Seat or 7-Seat Car Charter**: Booking a private car with driver through **Lado Taxi** (`0263 3666 777`), **GrabCar Charter**, or your hotel desk for an 8-hour, 120-kilometer 3-waterfall loop (Datanla, Elephant/Linh An, and Pongour) costs **950,000 VND to 1,300,000 VND ($38.00 to $52.00 USD)** total, including fuel, waiting time, and expressway tolls. Divided among 3 or 4 travelers, that works out to just **250,000 VND to 325,000 VND ($10.00 to $13.00 USD)** per person.
 
 ---

@@ -171,7 +171,7 @@ function vg_get_itinerary_finder_catalog(): array
             'gateway_label'   => 'Ho Chi Minh City',
             'gateway_value'   => 'hcmc',
             'route_summary'   => 'Ho Chi Minh City &rarr; Con Dao Island (or Phu Quoc)',
-            'description'     => 'An unhurried southern island extension reached via a 45-minute flight from Ho Chi Minh City (SGN to VCS/PQC) or 2.5-hour high-speed catamaran (320,000–500,000 VND), featuring marine national parks and quiet bays.',
+            'description'     => 'An unhurried southern island extension reached via a 45-minute flight from Ho Chi Minh City (SGN to VCS/PQC) or 2.5-hour high-speed catamaran (360,000–450,000 VND from Tran De to Con Dao, or 315,000–340,000 VND Rach Gia to Phu Quoc), featuring marine national parks and quiet bays.',
             'highlights'      => [
                 'Secluded golden-sand coves at Dam Trau Beach and sunset views along Bai Nhat',
                 'Con Dao National Park coral reef snorkeling and Bay Canh sea turtle nesting (May–Oct)',
@@ -208,9 +208,9 @@ function vg_render_itinerary_finder_html(): string
                 <p>2026 Recommended Classic Vietnam Routes (No-JavaScript Reference):</p>
                 <p>Interactive itinerary finder requires JavaScript. Core route benchmarks for first-timers:</p>
                 <ul>
-                    <li><strong>7-Day Golden Highlights:</strong> Hanoi (2d) &rarr; Ha Long Bay Cruise (1d) &rarr; Hoi An Ancient Town (3d).</li>
-                    <li><strong>10-Day Classic Route:</strong> Hanoi (2d) &rarr; Ha Long (1d) &rarr; Da Nang/Hoi An (3d) &rarr; HCMC &amp; Mekong Delta (3d).</li>
-                    <li><strong>14-Day Complete Cross-Country:</strong> Hanoi (2d) &rarr; Ninh Binh (2d) &rarr; Ha Long (1d) &rarr; Hue (2d) &rarr; Hoi An (3d) &rarr; HCMC &amp; Mekong (3d).</li>
+                    <li><strong>7-Day Northern Highlights:</strong> Hanoi (3d) &rarr; Ninh Binh (2d) &rarr; Ha Long Bay Cruise (2d).</li>
+                    <li><strong>10-Day Classic Route:</strong> Hanoi (2d) &rarr; Ha Long (2d) &rarr; Da Nang/Hoi An (3d) &rarr; HCMC &amp; Mekong Delta (3d).</li>
+                    <li><strong>14-Day Complete Cross-Country:</strong> Hanoi (2d) &rarr; Ninh Binh (2d) &rarr; Ha Long (2d) &rarr; Hue (2d) &rarr; Hoi An (3d) &rarr; HCMC &amp; Mekong (3d).</li>
                     <li><strong>21-Day In-Depth Northern Loop &amp; Islands:</strong> Adds Ha Giang Loop (4d) and Phu Quoc island beaches (3d).</li>
                 </ul>
             </div>

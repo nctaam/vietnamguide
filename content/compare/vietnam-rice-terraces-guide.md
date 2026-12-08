@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1585
+word_count: 1586
 ---
 # Vietnam Rice Terraces Guide (2026): Sapa vs Mu Cang Chai vs Hoang Su Phi vs Pu Luong
 
@@ -91,7 +91,7 @@ Located in the western half of Tuyen Quang Province (formerly Ha Giang) on the f
 ## 3. Sapa & Y Ty (`Lao Cai`): High-Altitude Comfort vs Cloud-Sea Wilderness
 
 **Sapa** is the most accessible high-altitude terrace hub thanks to the **`CT05` Noi Bai–Lao Cai Expressway** (`5.5 hours` door-to-door by VIP cabin bus `350,000–450,000 VND` or overnight `SP3`/`SP4` sleeper train `750,000–950,000 VND`). However, Sapa splits into two very different experiences:
-* **Muong Hoa Valley (`Lao Chai`, `Ta Van`, `Seo My Ty`)**: Just `7 to 12 km` below Sapa Town (`75,000–150,000 VND` valley ticket), offering broad, sweeping valley-floor terraces backed by the `3,143m` summit of **Fansipan** (`850,000 VND` cable car) and luxury mountainside resorts like **Topas Ecolodge** (`7,500,000+ VND/night`).
+* **Muong Hoa Valley (`Lao Chai`, `Ta Van`, `Seo My Ty`)**: Just `7 to 12 km` below Sapa Town (`75,000 VND` official valley ticket), offering broad, sweeping valley-floor terraces backed by the `3,143m` summit of **Fansipan** (`850,000 VND` cable car) and luxury mountainside resorts like **Topas Ecolodge** (`7,500,000+ VND/night`).
 * **Y Ty (`Ý Tý`, Bat Xat District, `70 km` northwest of Sapa)**: Sitting at `1,800 to 2,000 meters` on the Chinese border (`3 hours` by SUV or motorbike via Muong Hum), **The Pa Valley (`Thung Lũng Thề Pả`)** in Y Ty is farmed by Black Ha Nhi communities living in thick rammed-earth mushroom houses (`nhà trình tường`). Y Ty's terraces ripen earliest in Vietnam (**late August to mid-September**) and frequently sit above a dense white ocean of morning clouds (`săn mây`).
 
 ---

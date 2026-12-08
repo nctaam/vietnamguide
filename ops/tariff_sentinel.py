@@ -475,7 +475,7 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ),
     (
         'Stale Sun World Cat Ba cable car 100,000–150,000 VND fare (official fare is 70,000 VND one-way)',
-        re.compile(rf'(?:Cat\s+Hai|Phu\s+Long|Cat\s+Ba){_S}{{0,60}}cable\s+car{_S}{{0,60}}(?:100,000|150,000|100k–150k)|150,000\s*VND\s+cable\s+car|150,000\s*VND\s*\(\$6\.00\s*USD\)\s*for\s*adults', re.IGNORECASE),
+        re.compile(rf'(?:C[aá]t\s+H[aả]i|Ph[uù]\s+Long|C[aá]t\s+B[aà]){_S}{{0,60}}cable\s+car{_S}{{0,115}}(?:100,000|150,000|100k–150k)|cable\s+car\s+option:\s*100,000\s*VND|150,000\s*VND\s+cable\s+car|150,000\s*VND\s*\(\$6\.00\s*USD\)\s*for\s*adults', re.IGNORECASE),
     ),
     (
         'Stale Sun World Fansipan Cable Car 750k–850k or 950k Saturday/Holiday surcharge (2026 flat adult round-trip is 850,000 VND daily)',
@@ -788,7 +788,7 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     (
         'Stale Nho Que River boat ticket 120,000 VND (2026 adult ticket including electric shuttle is 150,000 VND)',
         re.compile(
-            rf'(?:Nho\s+Que|Tu\s+San\s+Canyon){_S}{{0,160}}\b120,000(?:\s*[\-–—]\s*150,000)?\s*VND\b|\b120,000\s*VND\s+boat\s+cruise{_S}{{0,80}}(?:Tu\s+San|Nho\s+Que)',
+            rf'(?:Nho\s+Qu[eế]|Tu\s+S[aả]n\s+Canyon){_S}{{0,160}}\b120,000(?:\s*[\-–—]\s*150,000)?\s*VND\b|\b120,000\s*VND\s+boat\s+cruise{_S}{{0,80}}(?:Tu\s+S[aả]n|Nho\s+Qu[eế])',
             re.IGNORECASE,
         ),
     ),
@@ -817,6 +817,259 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         'Corrupted Vietnamese toponym (Bãiài / Đoàn Văn instead of Bãi Dài / Đồng Văn)',
         re.compile(
             r'Bãiài|Đoàn\s+Văn',
+        ),
+    ),
+    (
+        'Wrong Chu Lai Airport IATA code CXI (CXI is Cassidy Intl, Kiribati; Chu Lai Airport is VCL)',
+        re.compile(
+            r'Chu\s+Lai\s+Airport[^\n]{0,30}\bCXI\b|\bCXI\b[^\n]{0,30}Chu\s+Lai',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Dismantled Kong: Skull Island Trang An film set presented as active (removed Sept 2019 per UNESCO)',
+        re.compile(
+            r'(?:Kong(?::\s*Skull\s+Island)?\s+(?:film\s+set|movie\s+set|Skull\s+Island\s+set)|aboriginal\s+village\s+from\s+the\s+2017\s+film)(?![^\n]{0,100}(?:dismantled|removed|demolished|2019))',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Defunct Citibank Vietnam retail ATMs recommended as active (sold to UOB Vietnam in March 2023)',
+        re.compile(
+            r'\bCitibank\b(?![^\n]{0,90}(?:exited|sold|UOB|2023|no\s+longer))',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Defunct Asia Park Da Nang brand (rebranded to Da Nang Downtown in June 2024)',
+        re.compile(
+            r'\bAsia\s+Park\b(?![^\n]{0,90}(?:rebranded|renamed|formerly|Da\s+Nang\s+Downtown|2024))',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale SGN Bus 109 serving International Terminal 2 (Bus 109 serves Domestic Terminal T3 only)',
+        re.compile(
+            r'Bus\s+109[^\n]{0,55}(?:from|at)\s+(?:International\s+)?Terminal\s*2\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale unilateral 45-day visa-free count "13 nations/countries" (24 countries under Res 44/NQ-CP + 229/NQ-CP)',
+        re.compile(
+            r'(?:44/NQ-CP|229/NQ-CP|45[\s-]days?\s+visa[\s-]free)[^\n]{0,65}\b13\s+(?:nations?|countries)\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Cat Ba National Park / Trung Trang Cave 80,000 VND adult rate (central route is 120,000 VND; full park 160,000 VND)',
+        re.compile(
+            r'(?:National\s+Park\s+main\s+gate\s*\([^)]*\)|Ngu\s+Lam\s+peak\s+hike|Trung\s+Trang\s+Cave)[^\n]{0,35}\b80,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Ha Long / Bai Tu Long 40,000 VND port surcharge or 290,000 VND overnight pass (60k port fee; 550k/750k overnight)',
+        re.compile(
+            r'(?:Halong|Ha\s+Long)\s+International\s+Port\s+Surcharge[^\n]{0,55}\b40,000\s*VND\b|overnight\s+pass\s+290,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Perfume Pagoda (Chua Huong) 220,000 VND combined boat + cable car (230k entry+boat + 260k RT cable car = 490k VND)',
+        re.compile(
+            r'(?:Perfume\s+Pagoda|Ch[uù]a\s+H[uư][oơ]ng)[^\n]{0,90}boat[^\n]{0,45}cable\s+car[^\n]{0,30}220,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Lien Khuong - Prenn Expressway Dinh An car toll (14,000 or 36,000 VND; official Group 1 car ETC toll is 30,000 VND)',
+        re.compile(
+            r'14,000\s*VND\s+Lien\s+Khuong\s+Expressway\s+toll|Lien\s+Khuong\s*[–-]\s*Prenn\s+toll\s+expressway[^\n]{0,45}36,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Wrong Hoa Lo Prison daytime closing hour 18:00 (daytime admission closes at 17:00)',
+        re.compile(
+            r'Hoa\s+Lo\s+Prison[^\n]{0,45}(?:to|[\-–—])\s*18:00',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Muong Hoa Funicular 150k/180k VND or Muong Hoa Valley entry 150k VND (funicular is 200k RT; valley ticket is 75k VND)',
+        re.compile(
+            r'Muong\s+Hoa\s+(?:mountain\s+railway|funicular|monorail)[^\n]{0,25}(?:150,000|180,000)\s*VND|150,000\s*VND[^\n]{0,35}Muong\s+Hoa\s+funicular|Muong\s+Hoa\s+(?:rice\s+terraces|terraced\s+valley|Valley(?:\s+(?:route|trail|entry))?)\s*\([^)\n]{0,45}150,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Pongour Waterfall 40,000 VND adult entry (official adult entry is 20,000 VND)',
+        re.compile(
+            r'Pongour\s+Waterfall[^\n]{0,50}\b40,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale pre-Nov-2024 Hanoi public bus fares (Bus 07: 12k, Bus 58: 15k, Bus 107: 20k under Decision 5290/QD-UBND)',
+        re.compile(
+            r'Bus\s*#?107[^\n]{0,15}9,000\s*VND|bus\s*#?07\s+from\s+Cau\s+Giay[^\n]{0,25}8,000\s*VND|bus\s*#?58\s+at\s+Long\s+Bien[^\n]{0,25}9,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale HCMC Bus #13 Cu Chi fare 7,000 or 15,000 VND (current single fare is 10,000 VND)',
+        re.compile(
+            r'bus\s*#?13\s+from\s+(?:23/9|September\s+23)\s+Park\s+to\s+Cu\s+Chi\s+(?:Bus\s+)?Station[^\n]{0,20}(?:7,000|15,000)\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Lao Cai Public Bus #01 fare 50,000 or 70,000 VND (official Bus #01 fare is 26,000–28,000 VND)',
+        re.compile(
+            r'50,000\s*VND\s+via\s+Bus\s*#?01|Bus\s*#?01\s+down\s+QL4D[^\n]{0,45}70,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Da Nang - Hoi An Public Bus 14 label (merged into unified FUTA Public Bus Route 02)',
+        re.compile(
+            r'DAD\s+Airport\s+Public\s+Shuttle\s+Bus\s+14|Public\s+Bus\s+14\s+Fare',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Sa Ky - Ly Son speedboat 178,000 VND (2026 Eco fare is 180,000 VND + ~18k-22k port fee)',
+        re.compile(
+            r'(?:Sa\s+Ky|Ly\s+Son)[^\n]{0,90}\b178,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate Pleiku to Mang Den 4-hour transit claim (100 km via QL14 & QL24 takes ~2–2.5 hours)',
+        re.compile(
+            r'4\s+hrs\s+north\s+of\s+Pleiku\s+via\s+QL24',
+            re.IGNORECASE,
+        ),
+    ),
+    # Round 12 adversarial deep-audit & live-DB parity guards (2026-12-08)
+    (
+        'Stale Bai Dinh Pagoda 60k/100k adult round-trip buggy or 50k stupa tariff (eff. Feb 15, 2026: adult RT buggy 150,000 VND, child 1-1.3m 100,000 VND, Bao Thap stupa 60,000 VND)',
+        re.compile(
+            r'B[aá]i\s+[DĐ][ií]nh[^\n]{0,180}(?:60,000\s*VND\s*(?:to\s*100,000\s*VND\s*buggy|round[\-\s]?trip)|60,000\s*[–-]\s*100,000\s*VND(?:</code>)?\s*round[\-\s]?trip|100,000\s*VND\s*\+\s*50,000\s*VND|100,000\s*VND`\s*/\s*`\$3\.95\s*USD`\s*electric\s+tram|stupa\s+(?:lift|elevator(?:\s+ticket)?)\s*(?:`|<code>)?50,000\s*VND)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Hanoi City Bus #47A 15,000 VND fare (Decision 5290/QD-UBND 15-25 km tier fare is 10,000 VND)',
+        re.compile(
+            r'Bus\s*#?47A[^\n]{0,70}\b15,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Hanoi VinBus 7,000-9,000 VND or VinBus E10 9,000-15,000 VND fare (Decision 5290/QD-UBND: E01/E02 12k, E03 15k, E10 Noi Bai 20k)',
+        re.compile(
+            r'VinBus\s+electric\s+routes[^\n]{0,30}7,000\s*[–-]\s*9,000\s*VND|VinBus\s+`?E10`?[^\n]{0,90}9,000\s*[–-]\s*15,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Ky Co Beach overland tariff (90k combined, 100k+40k shuttle, 140k-170k, or 100k-only without mandatory 90k-100k RT shuttle)',
+        re.compile(
+            r'K[yỳ]\s+Co\s+and\s+Eo\s+Gi[oó]\s*\(entry\s+90,000\s*VND|K[yỳ]\s+Co\s+Beach[^\n]{0,65}(?:100,000\s*VND\s*(?:entry\s*)?\+\s*40,000\s*VND|entry\s+and\s+shuttle\s+150,000\s*VND|140,000\s*[–-]\s*160,000\s*VND|costs\s+100,000\s*VND\.)|K[yỳ]\s+Co\s+(?:Cove|Beach\s*\((?:`|<code>)?25\s*km(?:`|</code>)?\)\s*entry)[^\n]{0,20}170,000\s*VND|K[yỳ]\s+Co[^\n]{0,55}100,000\s*[–-]\s*170,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Tra Su Cajuput Forest 190,000 VND or 100k+120k breakdown (official entry 120k + motorboat 80k = 200k VND; +70k optional sampan)',
+        re.compile(
+            r'Tr[aà]\s+S[uư][^\n]{0,95}(?:\b190,000\s*VND\b|100,000\s*VND\s+entrance\s*\+\s*120,000\s*VND|100,000\s*VND\s+entry\s*\+\s*100,000\s*VND\s+boats)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Ha Giang Border Permit 230,000 VND ($9.20) fee (statutory fee is $10 USD / ~250,000-260,000 VND)',
+        re.compile(
+            r'(?:border\s+(?:zone|area)[^\n]{0,120}\b230,000\s*VND\b|Decree\s+34/2014/ND-CP[^\n]{0,40}\b230,000\s*VND\b)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Dong Bai - Cai Vieng foot passenger ferry 20,000 VND fare (official walk-on ferry ticket is 12,000 VND)',
+        re.compile(
+            r'(?:[DĐ][oồ]ng\s+B[aà]i|C[aá]i\s+Vi[eề]ng)[^\n]{0,90}\b20,000\s*VND[^\n]{0,35}foot\s+passenger',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Tam Coc pre-2024 390,000 VND per couple fare (current unified ticket is 250,000 VND/adult = 500,000 VND per couple)',
+        re.compile(
+            r'390,000\s*VND\s+(?:per|for\s+a)\s+couple',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Cu Chi Tunnels Ben Duoc 90,000 VND foreign entrance fee (135,000 VND at both Ben Dinh & Ben Duoc since Feb 1, 2026)',
+        re.compile(
+            r'Cu\s+Chi\s+Tunnels\s*\(Ben\s+Duoc[^\n]{0,90}entrance\s+fee\s+90,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale GreenlinesDP HCMC-Vung Tau hydrofoil 360,000 VND fare (official rate is 320,000 VND weekday / 350,000 VND weekend)',
+        re.compile(
+            r'Greenlines\s*DP[^\n]{0,90}\b360,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Fake separate Thien Canh Son Cave 100,000 VND entry voucher (included in Route 4 VHL4 bay sightseeing permit)',
+        re.compile(
+            r'Thien\s+Canh\s+Son\s+Cave\s+Admission[^\n]{0,80}100,000\s*VND\s+entry\s+voucher',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Defunct ride-hailing app FastGo cited as active airport transport (use GrabCar & Xanh SM)',
+        re.compile(
+            r'\bFastGo\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Defunct branch train SQN1 cited as active service to Ga Quy Nhon (Reunification trains stop at Ga Dieu Tri)',
+        re.compile(
+            r'branch\s+train\s+SQN1\s+terminates\s+at\s+Ga\s+Quy\s+Nhon',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Defunct Da Nang - Hoi An Yellow Bus Route 1 / public bus line 1 cited as active (replaced by FUTA Bus Route 02)',
+        re.compile(
+            r'Yellow\s+Bus\s+Route\s+1\b|Hoi\s+An[^\n]{0,120}public\s+bus\s+line\s+1\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inverted or impossible DSVN train numbers/directions (SE1/SE3 do not run to Lao Cai/Sapa; odd-numbered SE3 runs southbound only)',
+        re.compile(
+            r'overnight\s+train\s+to\s+Lao\s+Cai\s*\(SE1/SP3\b|Overnight\s+Train\s*\(SP3\s*/\s*SE3\s+from\s+Ga\s+Hanoi\)|Nha\s+Trang\s+is\s+430\s*km\s+north[^\n]{0,85}train\s+SE3\b|Train\s+SE3\s+south\s+to\s+HCMC[^\n]{0,60}and\s+north\s+to\s+Da\s+Nang',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Suspended Bamboo Airways cited as active SGN-Con Dao carrier (Bamboo ended Con Dao in 2024 and suspended scheduled domestic flights in late 2026)',
+        re.compile(
+            r'Con\s+Dao[^\n]{0,200}\bon\s+Bamboo\s*/\s*VASCO\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Dead 404 or dissolved-province 502 external outbound URLs (replace with verified HTTP 200 official portals)',
+        re.compile(
+            r'en\.baochinhphu\.vn/commercial-operation-begins-on-hcmcs-first-metro-line-111241222151030258\.htm|noibaiairport\.vn/en/public-transportations-nid1\.html|vietnam\.travel/things-to-do/day-tripping-in-the-mekong-delta(?!/)|https?://vr\.com\.vn/en\b|dulichquynhon\.binhdinh\.gov\.vn|diemden\.baria-vungtau\.gov\.vn|ticket\.sunworld\.vn/khu-vui-choi/hon-thom-nature-park',
+            re.IGNORECASE,
         ),
     ),
 ]

@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1507
+word_count: 1502
 ---
 # Ha Long Bay vs Lan Ha Bay: Cruise Routes, Costs, and Port Selection
 
@@ -76,7 +76,7 @@ Coordinating your [Hanoi to Ha Long Bay transport](/plan/hanoi-to-ha-long-bay-tr
 2. **Step 2: Book the Morning Hanoi Highway Transfer (`CT04` & `CT06`)**:
    - **To Tuần Châu or Bãi Cháy Ports (for Hạ Long Bay & Luxury Lan Hạ Cruises)**: Shared 9-to-11-seat limousine vans pick up in Hanoi's Old Quarter between 08:00 and 08:45, travel 105 km east on the Hanoi–Hải Phòng Expressway (`CT04`) at 120 km/h, cross the 5.4-kilometer Bạch Đằng Bridge onto the 25 km Hải Phòng–Hạ Long Expressway (`CT06`), and reach Tuần Châu Marina between 11:00 and 11:30 (2 hours 15 minutes to 2 hours 30 minutes). One-way limousine seats cost 220,000 VND to 280,000 VND ($8.80 to $11.20 USD); private 4-seat sedans cost 1,350,000 VND to 1,600,000 VND ($54.00 to $64.00 USD). Note that 5-star Lan Hạ steel ships (such as Stellar of the Seas, Mon Cheri, Orchid, and Capella) check in at **Tuần Châu Lot 16 to Lot 32** and transfer guests south into Lan Hạ Bay via a 25-minute high-speed tender boat.
 3. **Step 3: Cross to Cát Bà Island via Đồng Bài Ferry or Sun World Cable Car (for Bến Bèo Departures)**:
-   - If you are taking a Cát Bà-based day boat or boutique junk from **Bến Bèo Pier**, take a combo bus (Cat Ba Express, Good Morning Cat Ba, or Daiichi Travel, 320,000 VND to 380,000 VND / $12.80 to $15.20 USD one-way, 3 hours 30 minutes total) from Hanoi down `CT04` and across the 5.44 km Tân Vũ – Lạch Huyện sea bridge to **Bến phà Đồng Bài** (which replaced Bến Gót in March 2024). From Đồng Bài, cross the 2.2 km channel by ferry (25 minutes, 20,000 VND / $0.80 USD per foot passenger) or speedometer speedboat (8 minutes) to Cái Viềng Pier, then ride 22 km (35 minutes) down Đường Xuyên Đảo to Cát Bà Town. To skip summer weekend ferry queues completely, ride the **3,955-meter Sun World Cát Bà Cable Car** from Cát Hải Station to Phù Long Station in 10 minutes for 100,000 VND to 150,000 VND ($4.00 to $6.00 USD) each way.
+   - If you are taking a Cát Bà-based day boat or boutique junk from **Bến Bèo Pier**, take a combo bus (Cat Ba Express, Good Morning Cat Ba, or Daiichi Travel, 320,000 VND to 380,000 VND / $12.80 to $15.20 USD one-way, 3 hours 30 minutes total) from Hanoi down `CT04` and across the 5.44 km Tân Vũ – Lạch Huyện sea bridge to **Bến phà Đồng Bài** (which replaced Bến Gót in March 2024). From Đồng Bài, cross the 2.2 km channel by ferry (25 minutes, 12,000 VND / $0.45 USD per foot passenger) or speedboat (8 minutes) to Cái Viềng Pier, then ride 22 km (35 minutes) down Đường Xuyên Đảo to Cát Bà Town. To skip summer weekend ferry queues completely, ride the **3,955-meter Sun World Cát Bà Cable Car** from Cát Hải Station to Phù Long Station in 10 minutes for 70,000 VND ($2.70 USD) one-way (140,000 VND round-trip).
 4. **Step 4: Connect Directly to or from Ninh Bình (`QL10` Corridor)**:
    - Do not backtrack through Hanoi if pairing a bay cruise with Tràng An. Book a direct 190 km [Ninh Binh to Ha Long Bay transfer](/plan/ninh-binh-to-ha-long-bay-transfer/) along `QL10` via Nam Định, Thái Bình, and Hải Phòng (3 hours 30 minutes, departing Tam Cốc at 07:15 to reach Tuần Châu by 10:45 for 280,000 VND to 350,000 VND / $11.20 to $14.00 USD).
 

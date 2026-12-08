@@ -631,6 +631,139 @@ class TariffSentinelTests(unittest.TestCase):
             clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
             self.assertTrue(clean_res['passed'], f"Valid Round 10 facts triggered false positive: {clean_res}")
 
+    def test_round11_deep_audit_and_live_db_parity_drifts(self):
+        """Regression test for Round 11 verified 2026 drifts: CXI Chu Lai, dismantled Kong set, Citibank ATMs, Asia Park, Bus 109 T2, 13 visa nations, Cat Ba 80k, Bai Tu Long 40k/290k, Perfume Pagoda 220k, Dinh An 14k/36k, Hoa Lo 18:00, Muong Hoa 150k/180k, Pongour 40k, Hanoi Bus 07/58/107, HCMC Bus 13 7k/15k, Lao Cai Bus 01 50k/70k, Da Nang Bus 14, Sa Ky 178k, Pleiku-Mang Den 4h, and Tu San diacritic 120k."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            (tmp_inc / 'guide-photo-dispatch.php').write_text(
+                "<?php\n$n = 'Motorboat passages through Tu Sản Canyon cost 120,000–150,000 VND per person.';\n"
+                "$t = '14,000 VND Lien Khuong Expressway toll';\n"
+                "$m = '4 hrs north of Pleiku via QL24';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round11_drifts.md').write_text(
+                "Sa Ky Port sits 45 km from Chu Lai Airport - CXI; ferry 178,000 VND one-way.\n"
+                "Route 2 stops at Vu Lam Palace and the Kong film set.\n"
+                "Withdraw VND at Citibank or HSBC ATMs.\n"
+                "Helio Night Market sits near Asia Park in Da Nang.\n"
+                "Bus 109 runs every 20 minutes from International Terminal 2 to Ben Thanh.\n"
+                "Resolutions 44/NQ-CP and 229/NQ-CP grants 45 days visa-free for 13 nations.\n"
+                "National Park main gate (Ngu Lam peak hike): 80,000 VND; Trung Trang Cave: 80,000 VND.\n"
+                "Halong International Port Surcharge: 40,000 VND; overnight pass 290,000 VND.\n"
+                "Perfume Pagoda (Chua Huong): boat ride on Yen Stream + cable car round-trip costs 220,000 VND.\n"
+                "Lien Khuong – Prenn toll expressway (where cars pay a 36,000 VND toll).\n"
+                "Visit Hoa Lo Prison (50,000 VND, 16:45 to 18:00).\n"
+                "Muong Hoa rice terraces (150,000 VND) and Muong Hoa mountain railway (180,000 VND).\n"
+                "Pongour Waterfall (50 km south of Da Lat, 40,000 VND entry).\n"
+                "Take Bus 107 (9,000 VND), bus #07 from Cau Giay Station for 8,000 VND, or bus #58 at Long Bien for 9,000 VND.\n"
+                "Board bus #13 from 23/9 Park to Cu Chi station (7,000 VND).\n"
+                "Mountain bus (50,000 VND via Bus #01) up the pass.\n"
+                "Public Bus 14 Fare: 30,000 VND.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 20, f"Expected >= 20 Round 11 drifts, got {len(res['drifts'])}: {res['drifts']}")
+
+            (tmp_inc / 'guide-photo-dispatch.php').write_text(
+                "<?php\n$n = 'Motorboat passages through Tu Sản Canyon cost 150,000 VND per person.';\n"
+                "$t = '30,000 VND Dinh An Expressway ETC toll';\n"
+                "$m = '2.5 hrs northeast of Pleiku via QL14 & QL24';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round11_drifts.md').write_text(
+                "Sa Ky Port sits 45 km from Chu Lai Airport (VCL); Eco ferry 180,000 VND + 20,000 VND port fee.\n"
+                "Route 2 visits Vu Lam Royal Palace (the Kong: Skull Island film set was dismantled in 2019).\n"
+                "Citibank exited Vietnam retail banking to UOB in 2023; use VPBank or HSBC ATMs.\n"
+                "Helio Night Market sits near Da Nang Downtown (rebranded from Asia Park in June 2024).\n"
+                "Bus 109 departs Domestic Terminal T3 (05:30-22:30, 15,000 VND).\n"
+                "Resolutions 44/NQ-CP and 229/NQ-CP grant 45 days visa-free for 24 nations.\n"
+                "Cat Ba National Park central route (Ngu Lam Peak + Trung Trang Cave): 120,000 VND adult.\n"
+                "Ha Long International Port fee is 60,000 VND; Route 2 overnight pass is 550,000 VND (2D1N).\n"
+                "Perfume Pagoda entry + boat combo is 230,000 VND; round-trip cable car is 260,000 VND.\n"
+                "Lien Khuong - Prenn toll expressway Group 1 car ETC toll is 30,000 VND.\n"
+                "Visit Hoa Lo Prison (50,000 VND, 15:30 to 16:45 before its 17:00 closing).\n"
+                "Muong Hoa Valley official checkpoint entry is 75,000 VND; Muong Hoa funicular is 200,000 VND RT.\n"
+                "Pongour Waterfall (50 km south of Da Lat, 20,000 VND entry).\n"
+                "Take Bus 107 (20,000 VND), bus #07 from Cau Giay (12,000 VND), or bus #58 from Long Bien (15,000 VND).\n"
+                "Board bus #13 from 23/9 Park to Cu Chi Bus Station (10,000 VND) + bus #79 (7,000 VND).\n"
+                "Take Public Bus #01 (26,000-28,000 VND) or shared van (70,000-100,000 VND) up QL4D.\n"
+                "FUTA Public Bus Route 02 Fare: 30,000 VND.\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 11 facts triggered false positive: {clean_res}")
+
+    def test_round12_adversarial_review_drifts(self):
+        """Regression test for Round 12 adversarial review drifts: Bai Dinh 60k/100k buggy & 50k stupa, Hanoi Bus 47A 15k, Hanoi VinBus 7-9k & E10 9-15k, Ky Co 90k/100k+40k/150k/170k, Tra Su 190k/100k+120k, Ha Giang permit 230k, Dong Bai ferry 20k, Sun World Cat Ba diacritic 100k-150k, Tam Coc 390k/couple, Cu Chi Ben Duoc 90k, GreenlinesDP 360k, Thien Canh Son 100k voucher, FastGo, SQN1, Da Nang Yellow Bus 1, inverted SE1/SE3 rail routes, Bamboo/VASCO Con Dao, and dead 404/502 external links."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            (tmp_inc / 'guide-photo-dispatch.php').write_text(
+                "<?php\n$n = 'Quy Nhơn Eo Gió costs 25,000 VND, and Kỳ Co Beach costs 100,000 VND.';\n"
+                "$m = 'Kỳ Co Beach costs 100,000 VND + 40,000 VND headland shuttle.';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round12_drifts.md').write_text(
+                "Bai Dinh Pagoda Complex: 60,000 VND round-trip buggy and stupa lift 50,000 VND.\n"
+                "Take City Bus #47A (Long Bien - Bat Trang, 15,000 VND).\n"
+                "Hanoi VinBus electric routes 7,000-9,000 VND; VinBus E10 costs 9,000-15,000 VND.\n"
+                "Visit Ky Co and Eo Gio (entry 90,000 VND) or Ky Co Cove (170,000 VND).\n"
+                "Tra Su Cajuput Forest boat combo 190,000 VND (or 100,000 VND entrance + 120,000 VND).\n"
+                "Border Area Travel Permit under Decree 34/2014/ND-CP; cost is 230,000 VND.\n"
+                "From Đồng Bài, cross by ferry (25 minutes, 20,000 VND per foot passenger).\n"
+                "Ride the Sun World Cát Bà Cable Car from Cát Hải Station to Phù Long Station in 10 minutes for 100,000 VND to 150,000 VND.\n"
+                "Tam Coc river route (390,000 VND per couple).\n"
+                "Cu Chi Tunnels (Ben Duoc - Authentic): 70 km northwest; entrance fee 90,000 VND.\n"
+                "Greenlines DP hydrofoil from Bach Dang Pier (ticket 360,000 VND one-way).\n"
+                "Thien Canh Son Cave Admission: 100,000 VND entry voucher.\n"
+                "Book GrabCar & FastGo from Noi Bai.\n"
+                "The branch train SQN1 terminates at Ga Quy Nhon in town.\n"
+                "Da Nang to Hoi An Yellow Bus Route 1: 30,000 VND.\n"
+                "Take the overnight train to Lao Cai (SE1/SP3) or Train SE3 south to HCMC (8.5 hrs) and north to Da Nang.\n"
+                "Con Dao Archipelago flights from SGN cost 1,800,000-2,400,000 VND on Bamboo / VASCO.\n"
+                "Check https://noibaiairport.vn/en/public-transportations-nid1.html and https://dulichquynhon.binhdinh.gov.vn/en/baikyco.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 18, f"Expected >= 18 Round 12 drifts, got {len(res['drifts'])}: {res['drifts']}")
+
+            (tmp_inc / 'guide-photo-dispatch.php').write_text(
+                "<?php\n$n = 'Quy Nhơn Eo Gió costs 25,000 VND, and Kỳ Co Beach overland access costs 100,000–120,000 VND entry plus 90,000–100,000 VND mandatory round-trip headland shuttle.';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round12_drifts.md').write_text(
+                "Bai Dinh Pagoda Complex: 150,000 VND adult round-trip buggy (100,000 VND child 1-1.3m) and Bao Thap stupa lift 60,000 VND.\n"
+                "Take City Bus #47A (Long Bien - Bat Trang, 10,000 VND under Decision 5290/QD-UBND).\n"
+                "Hanoi VinBus electric routes 12,000-20,000 VND; VinBus E10 costs 20,000 VND.\n"
+                "Visit Eo Gio (25,000 VND) and Ky Co Beach (100,000-120,000 VND entry + 90,000-100,000 VND mandatory round-trip shuttle).\n"
+                "Tra Su Cajuput Forest costs 120,000 VND entry + 80,000 VND motorboat = 200,000 VND (+70,000 VND optional sampan).\n"
+                "Border Area Travel Permit under Decree 34/2014/ND-CP costs $10 USD (~250,000-260,000 VND).\n"
+                "From Đồng Bài, cross by ferry (25 minutes, 12,000 VND per foot passenger).\n"
+                "Ride the Sun World Cát Bà Cable Car from Cát Hải Station to Phù Long Station in 10 minutes for 70,000 VND one-way.\n"
+                "Tam Coc river route costs 250,000 VND per adult (500,000 VND per couple).\n"
+                "Cu Chi Tunnels (Ben Duoc): 70 km northwest; entrance fee 135,000 VND (effective Feb 1, 2026).\n"
+                "Greenlines DP hydrofoil from Bach Dang Pier (ticket 320,000-350,000 VND one-way).\n"
+                "Thien Canh Son Cave admission is included in the Route 4 VHL4 sightseeing permit (200,000 VND day + 60,000 VND port fee).\n"
+                "Book GrabCar & Xanh SM from Noi Bai.\n"
+                "Mainline trains stop at Ga Dieu Tri (12 km from Quy Nhon center; branch train SQN1/SQN2 ceased regular operation).\n"
+                "Da Nang to Hoi An FUTA Bus Route 02: 30,000 VND.\n"
+                "Take overnight train SP3 to Lao Cai; take Train SE3 south to HCMC or northbound Train SE2/SE4 to Da Nang.\n"
+                "Con Dao flights from SGN operate via Vietnam Airlines / VASCO (T3) and Vietjet Air (T1).\n"
+                "Check https://noibaiairport.vn/en and https://vietnam.travel/things-to-do/day-tripping-mekong-delta/.\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 12 facts triggered false positive: {clean_res}")
+
 
 if __name__ == '__main__':
     unittest.main()

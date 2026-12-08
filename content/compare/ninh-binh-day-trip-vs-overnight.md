@@ -103,7 +103,7 @@ Executing an independent overnight trip or early-bird private day trip requires 
 | **Tam Cốc Boat & Sightseeing Ticket** | 250,000 VND standard (350,000 VND w/ electric buggy) | $9.60 USD standard ($13.45 USD w/ buggy) | Includes Ngo Dong River sampan ride (90 minutes to 110 minutes); max 2 foreign adults per boat. |
 | **Hang Múa (Mua Cave) Entrance** | 150,000 VND | $5.75 USD | Includes 486-step Ngoa Long peak climb and lotus boardwalk. Official gate parking: 10,000 VND ($0.40 USD) motorbike. |
 | **Hoa Lư Ancient Capital Admission** | 20,000 VND | $0.80 USD | Covers 10th-century Đinh Tiên Hoàng and Lê Đại Hành temples (45 minutes to 60 minutes visit). |
-| **Bái Đính Pagoda Electric Buggy & Stupa** | 100,000 VND + 50,000 VND | $4.00 + $2.00 USD | Round-trip electric tram across the 539-hectare complex (100,000 VND) plus 13-story Bảo Tháp elevator (50,000 VND). |
+| **Bái Đính Pagoda Electric Buggy & Stupa** | 150,000 VND + 60,000 VND | $5.80 + $2.30 USD | Round-trip adult electric tram across the 539-hectare complex (150,000 VND effective Feb 15, 2026; 100,000 VND child 1–1.3m) plus 13-story Bảo Tháp elevator (60,000 VND). |
 | **Bích Động Pagoda & Thung Nham Bird Park** | 0 VND / 150,000 VND | $0.00 / $6.00 USD | Bích Động entry is free (10,000 VND / $0.40 USD bike parking); Thung Nham Bird Valley costs 150,000 VND ($6.00 USD). |
 | **Sampan Rower Gratuity (Tip)** | 50,000 VND to 100,000 VND | $2.00 to $4.00 USD | Customary per passenger after a 2.0-hour to 3.0-hour manual row; hand directly to your rower at the return dock. |
 | **Motorbike / E-Bike Daily Rental** | 120,000 VND to 150,000 VND | $4.80 to $6.00 USD | 24-hour rental via homestay plus 40,000 VND ($1.60 USD) for 1.8 liters of petrol. |

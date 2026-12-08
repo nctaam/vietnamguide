@@ -113,7 +113,7 @@ Reputable operators (**G8 Open Tour, Sao Viet, Inter Bus Lines**) park at their 
         |       * Arrive Hanoi Old Quarter by 19:30 to 20:00 for dinner and hotel sleep
         |
         +---> [RETURN OPTION 2: EVENING SLEEPER TRAIN SP4 / SP8]
-                * Take 18:30 shared minivan or Bus 01 down QL4D to Lao Cai Station (35 km, 55 mins, 70,000 VND)
+                * Take 18:30 shared minivan (70,000 VND) or Public Bus 01 (26,000–28,000 VND) down QL4D to Lao Cai Station (35 km, 55 mins)
                 * Eat dinner outside Lao Cai Station plaza (pho or grilled duck, 50,000-100,000 VND / $2.00-$4.00 USD)
                 * Board SP4 Train at 21:30 (or SP8 at 20:35)
                 * Arrive Ga Hanoi at 05:25 AM the next morning

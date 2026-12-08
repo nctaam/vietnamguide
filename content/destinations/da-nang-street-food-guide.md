@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1888
+word_count: 1896
 ---
 # Da Nang Street Food Guide: Seafood, Mi Quang & Gems (2026)
 
@@ -110,7 +110,7 @@ Situated 1.8 km northwest of Dragon Bridge at the intersection of Hùng Vương 
 
 ### Evening Night Markets (17:30 – 23:30)
 - **Sơn Trà Night Market (Mai Hắc Đế & Lý Nam Đế, Sơn Trà):** Located 400 meters from the eastern head of Dragon Bridge, this pedestrian market runs from 17:30 to 24:00 daily. It is ideal on Friday, Saturday, and Sunday nights before the 21:00 Dragon Bridge fire-and-water show, serving grilled octopus skewers (30,000 to 50,000 VND / $1.20 to $2.00 USD), half-grilled lobster (150,000 to 220,000 VND / $5.90 to $8.65 USD), and sugarcane juice (15,000 VND / $0.60 USD).
-- **Helio Night Market (2 Tháng 9 Street, Hòa Cường Bắc, Hải Châu):** Located 2.5 km south of Dragon Bridge near Asia Park, operating 17:30 to 22:30 with live acoustic bands, craft beer booths, and over 100 food stalls charging 25,000 to 85,000 VND ($1.00 to $3.35 USD).
+- **Helio Night Market (2 Tháng 9 Street, Hòa Cường Bắc, Hải Châu):** Located 2.5 km south of Dragon Bridge near **Da Nang Downtown** (rebranded from Asia Park in June 2024), operating 17:30 to 22:30 with live acoustic bands, craft beer booths, and over 100 food stalls charging 25,000 to 85,000 VND ($1.00 to $3.35 USD).
 
 ---
 

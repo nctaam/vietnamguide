@@ -218,7 +218,7 @@ function vg_get_visual_dispatches_data(): array
                 'elevation' => '1,180m ASL',
                 'time_of_day' => '09:40 ICT',
             ],
-            'field_notes' => 'Motorboat and kayak passages through Tu Sản Canyon from Ta Lang or Xín Cái pier cost 120,000–150,000 VND per person. Further east in Cao Bằng, Bản Giốc Waterfall entrance is 45,000 VND (50,000 VND bamboo raft) and Ngườm Ngao Cave costs 45,000 VND.',
+            'field_notes' => 'Motorboat and kayak passages through Tu Sản Canyon from Ta Lang or Xín Cái pier cost 150,000 VND per person (including mandatory pier shuttle). Further east in Cao Bằng, Bản Giốc Waterfall entrance is 45,000 VND (50,000 VND bamboo raft) and Ngườm Ngao Cave costs 45,000 VND.',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/cao-bang-travel-guide/',
@@ -244,7 +244,7 @@ function vg_get_visual_dispatches_data(): array
                 'elevation' => '120m ASL',
                 'time_of_day' => '10:20 ICT',
             ],
-            'field_notes' => 'Rạch Giá – Phú Quốc high-speed ferries cost 315,000–340,000 VND and the 7.9km Hòn Thơm sea cable car costs 850,000 VND adult round-trip (includes Aquatopia Water Park). Along the South-Central coast, Nha Trang Po Nagar Cham Towers cost 30,000 VND, Quy Nhơn Eo Gió costs 25,000 VND, and Kỳ Co Beach costs 100,000 VND.',
+            'field_notes' => 'Rạch Giá – Phú Quốc high-speed ferries cost 315,000–340,000 VND and the 7.9km Hòn Thơm sea cable car costs 850,000 VND adult round-trip (includes Aquatopia Water Park). Along the South-Central coast, Nha Trang Po Nagar Cham Towers cost 30,000 VND, Quy Nhơn Eo Gió costs 25,000 VND, and Kỳ Co Beach overland access costs 100,000–120,000 VND entry plus 90,000–100,000 VND mandatory round-trip headland shuttle.',
             'photographer' => 'Tuoi Tre (tuoitre.vn)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/phu-quoc-travel-guide/',
@@ -549,8 +549,8 @@ function vg_render_photo_dispatch(array $atts): string
                             <tr>
                                 <th scope="row">Po Nagar Cham Towers, Kỳ Co Beach &amp; Eo Gió</th>
                                 <td>Khánh Hòa &amp; Gia Lai (formerly Bình Định)</td>
-                                <td>30,000 VND (Po Nagar) / 25,000–140,000 VND (Quy Nhơn)</td>
-                                <td>Nha Trang Po Nagar Cham Towers and Hòn Chồng each cost 30,000 VND; Quy Nhơn Eo Gió cliff walk costs 25,000 VND, Tháp Đôi costs 20,000 VND, and Kỳ Co Beach costs 100,000 VND + 40,000 VND headland shuttle.</td>
+                                <td>30,000 VND (Po Nagar) / 25,000–220,000 VND (Quy Nhơn)</td>
+                                <td>Nha Trang Po Nagar Cham Towers and Hòn Chồng each cost 30,000 VND; Quy Nhơn Eo Gió cliff walk costs 25,000 VND, Tháp Đôi costs 20,000 VND, and Kỳ Co Beach overland access costs 100,000–120,000 VND entry plus 90,000–100,000 VND mandatory round-trip headland shuttle (or 350,000–450,000 VND canoe tour from Nhơn Lý).</td>
                             </tr>
                             <tr>
                                 <th scope="row">Măng Đen Pa Sỹ Waterfall &amp; Đà Lạt Highland Sites</th>

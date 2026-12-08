@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1553
+word_count: 1564
 ---
 # Tet in Vietnam Travel Guide: Dates, Closures and Routes
 
@@ -65,7 +65,7 @@ For the next **48 to 72 hours**, **Hanoi's Old Quarter** and **Ho Chi Minh City'
 
 ### Phase C: Post-Tet Reverse Migration & Pagodas (Mùng 4 to Mùng 8 Tết)
 
-By **Mùng 4 Tết**, city restaurants and museums reopen to **85% capacity**, and domestic travelers flood coastal and highland resorts (**Phu Quoc, Nha Trang, Da Lat, Sapa, Ninh Binh, Ha Long**), pushing hotel rates up **30% to 50%** (**1,500,000 to 3,200,000 VND / $60.00 to $128.00 USD**). Avoid major pilgrimage pagodas between **Mùng 4 and Mùng 8 Tết**, where **40,000 to 80,000 worshippers** create **2-hour** cable-car and boat queues at **Perfume Pagoda (Chùa Hương, 60 km south of Hanoi, 480,000 VND combo)**, **Bái Đính (Ninh Binh, 95 km, 250,000 VND)**, **Yên Tử (Quảng Ninh, 130 km, 350,000 VND)**, and **Miếu Bà Chúa Xứ (Châu Đốc, 250 km)**. Simultaneously, **North-to-South flights (`HAN/DAD/VII -> SGN`)** and southbound **SE1/SE3** trains sell out completely.
+By **Mùng 4 Tết**, city restaurants and museums reopen to **85% capacity**, and domestic travelers flood coastal and highland resorts (**Phu Quoc, Nha Trang, Da Lat, Sapa, Ninh Binh, Ha Long**), pushing hotel rates up **30% to 50%** (**1,500,000 to 3,200,000 VND / $60.00 to $128.00 USD**). Avoid major pilgrimage pagodas between **Mùng 4 and Mùng 8 Tết**, where **40,000 to 80,000 worshippers** create **2-hour** cable-car and boat queues at **Perfume Pagoda (Chùa Hương, 60 km south of Hanoi, 490,000 VND combo: 230,000 VND entry+boat + 260,000 VND RT cable car)**, **Bái Đính (Ninh Binh, 95 km, 250,000 VND)**, **Yên Tử (Quảng Ninh, 130 km, 350,000 VND)**, and **Miếu Bà Chúa Xứ (Châu Đốc, 250 km)**. Simultaneously, **North-to-South flights (`HAN/DAD/VII -> SGN`)** and southbound **SE1/SE3** trains sell out completely.
 
 ---
 

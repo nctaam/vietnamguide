@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1630
+word_count: 1636
 ---
 # Where to Stay in Sapa: Town, Valley Lodge or Homestay?
 
@@ -75,7 +75,7 @@ Accommodation here splits into two tiers:
 * **Wooden Stilt Homestays (450,000 to 750,000 VND / $18 to $30 USD):** Traditional Giay and H'Mong timber homes in Ta Van Giay and Lao Chai offer private double rooms or loft beds with thick winter duvets and electric mattress pads. Joining the host family for a freshly cooked dinner of spring rolls, smoked pork, seasonal greens, and apple-cat rice wine (ruou tao meo) costs 120,000 to 150,000 VND ($4.80 to $6 USD) per person.
 * **Riverside & Terrace Eco-Bungalows (850,000 to 1,400,000 VND / $34 to $56 USD):** Cedar and stone bungalows built along suspension bridges and upper terrace steps provide private en-suite hot showers, floor-to-ceiling glass walls facing the paddies, and two-way inverter heat pumps.
 
-Factor valley logistics into your budget. Entering the Muong Hoa trekking route requires a village ticket (75,000 to 150,000 VND / $3 to $6 USD per adult). A taxi from Sapa Stone Church down to Ta Van takes 20 to 25 minutes and costs 200,000 to 250,000 VND ($8 to $10 USD) each way. Leave heavy 20 kg suitcases at your Sapa bus office and hike down with a light overnight backpack.
+Factor valley logistics into your budget. Entering the Muong Hoa trekking route requires an official village ticket (75,000 VND / $2.90 USD per adult; separate Cat Cat Village entry is 150,000 VND). A taxi from Sapa Stone Church down to Ta Van takes 20 to 25 minutes and costs 200,000 to 250,000 VND ($8 to $10 USD) each way. Leave heavy 20 kg suitcases at your Sapa bus office and hike down with a light overnight backpack.
 
 ## 4. Isolated Ridges & Luxury Valley Eco-Lodges: Best for Splurge Retreats
 

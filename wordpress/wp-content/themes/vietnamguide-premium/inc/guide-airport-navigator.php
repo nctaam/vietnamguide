@@ -391,7 +391,7 @@ function vg_get_airport_navigator_dataset(): array
                 'terminals' => 'Unified two-story terminal serving domestic and regional international flights in Duc Trong (closed March 4 – August 18, 2026 for ACV runway rehabilitation; reopened ahead of the original August 25 target at 00:00 August 19, 2026 with upgraded 4E runway).',
                 'distance_city' => '28–30 km south of Da Lat Market & Xuan Huong Lake (1,500m elevation)',
                 'travel_time' => '35–45 mins via Lien Khuong – Prenn Expressway and newly widened Prenn Pass',
-                'toll_fee' => '10,000 VND (~$0.40 USD) airport gate toll + 14,000 VND Lien Khuong Expressway toll',
+                'toll_fee' => '10,000 VND (~$0.40 USD) airport gate toll + 30,000 VND Dinh An Expressway ETC toll (cars under 12 seats)',
                 'official_taxi' => [
                     'brand' => 'Lado Taxi, Mai Linh Taxi & Xanh SM',
                     'phones' => 'Lado Taxi: 0263.3.666.777 | Mai Linh: 0263.38.38.38.38',
@@ -401,7 +401,7 @@ function vg_get_airport_navigator_dataset(): array
                 'grab_pickup' => [
                     't2_international' => 'Walk 40m past the curbside taxi line to the front parking zone.',
                     't1_domestic' => 'Same front parking lot pickup bay outside ground floor arrivals.',
-                    'warning' => 'Always verify whether the driver includes the 14,000 VND Lien Khuong Expressway toll. Lado Taxi fixed airport tickets sold at the official counter include highway tolls.',
+                    'warning' => 'Always verify whether the driver includes the 30,000 VND Dinh An Expressway ETC toll (cars under 12 seats). Lado Taxi fixed airport tickets sold at the official counter include highway tolls.',
                 ],
                 'public_bus' => [
                     'name' => 'Lien Khuong Airport Shuttle Bus (Blue/White Airport Coach)',

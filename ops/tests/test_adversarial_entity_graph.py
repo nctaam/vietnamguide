@@ -88,7 +88,8 @@ class TestAdversarialEntityGraph(unittest.TestCase):
             ('mai-chau-valley', 'far_north_frontier'),             # mai-chau in far_north_frontier
             ('mu-cang-chai-terraces', 'northern_highlands'),       # mu-cang-chai in northern_highlands
             ('quang-binh-caves', 'phong_nha_caves'),               # quang-binh in phong_nha_caves
-            ('quang-ngai-coast', 'far_north_frontier'),            # quang-ngai in far_north_frontier
+            ('quang-ngai-coast', 'coastal_islands'),               # quang-ngai in coastal_islands (Central Coast / Ly Son gateway)
+            ('lang-co-bay-lagoon', 'central_heritage'),            # lang-co in central_heritage (Hue-Da Nang corridor)
             ('saigon-nightlife-guide', 'southern_delta'),          # saigon alias properly resolves to southern_delta
         ]
 

@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1594
+word_count: 1600
 ---
 # Best Vietnam Cities for First-Time Visitors (2026): Ranking, Roles & Nights Needed
 
@@ -100,7 +100,7 @@ With 10 to 14 days on the ground, knowing which cities to cut is just as importa
 
 ## 2026 Airport Transfers & Daily Mid-Range Budgets Across the Core Five Cities
 
-Airport proximity and local spending shape your real pace just as much as sightseeing checklists. Under **Resolution 44/NQ-CP (2025–2028)**, citizens of 12 eligible countries receive 45-day visa-free entry, while most other nationalities enter on a 90-day [Vietnam e-Visa](/plan/vietnam-evisa/). That generous stay window removes any pressure to cram six cities into ten days.
+Airport proximity and local spending shape your real pace just as much as sightseeing checklists. Under **Resolutions 44/NQ-CP (2025–2028) and 229/NQ-CP (2025–2028)**, citizens of 24 eligible countries receive 45-day unilateral visa-free entry, while most other nationalities enter on a 90-day [Vietnam e-Visa](/plan/vietnam-evisa/). That generous stay window removes any pressure to cram six cities into ten days.
 
 | Core City | Airport & Distance | Transfer Time | 2026 Airport Fare (Bus vs Car) | Daily Mid-Range Budget (Per Person) |
 | :--- | :--- | :--- | :--- | :--- |

@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
-word_count: 2925
+word_count: 2941
 ---
 October brings sharp meteorological contrast across the 1,650 km length of Vietnam. Northern provinces welcome crisp autumn conditions with dropping humidity, whereas Central Vietnam faces peak annual rainfall, severe urban inundation, and tropical storm disruptions along the coast. Meanwhile, Southern Vietnam transitions out of southwest monsoon moisture, with Mekong waterways reaching peak seasonal depth and southern islands recording calmer seas.
 
@@ -64,7 +64,7 @@ In [Phong Nha-Ke Bang National Park](/destinations/phong-nha-travel-guide/), hea
 
 ### South-Central Coast and Central Highlands: Quy Nhon, Nha Trang, Mui Ne, and Da Lat
 
-Coastal bays below the 14th parallel shift from summer sun into late-autumn monsoon swells. In [Quy Nhon](/destinations/quy-nhon-travel-guide/), October brings 490 mm of rain and 1.5-meter surf at Ky Co and Eo Gio (entry 90,000 VND / $3.60 USD, located 22 km northeast of town). Further south, [Nha Trang](/destinations/nha-trang-travel-guide/) sees 240 mm of rain; morning boat trips to Hon Mun marine park (550,000 VND / $22.00 USD for a 4-hour excursion) still operate on calm days, though afternoon squalls reduce underwater visibility to 8 meters. Dry beaches wait further south. For reliable coastal sun in October, travel 215 km east of Ho Chi Minh City along the Phan Thiet expressway (2.5 hours by limousine bus for 320,000 VND / $12.80 USD) to [Mui Ne](/destinations/best-things-to-do-in-mui-ne/), where coastal dunes receive only 115 mm of monthly rain and daytime highs hold at 31°C.
+Coastal bays below the 14th parallel shift from summer sun into late-autumn monsoon swells. In [Quy Nhon](/destinations/quy-nhon-travel-guide/), October brings 490 mm of rain and 1.5-meter surf at Eo Gio (entry 25,000 VND / $1.00 USD) and Ky Co Beach (100,000–120,000 VND entry + 90,000–100,000 VND mandatory round-trip headland shuttle, located 22 km northeast of town). Further south, [Nha Trang](/destinations/nha-trang-travel-guide/) sees 240 mm of rain; morning boat trips to Hon Mun marine park (550,000 VND / $22.00 USD for a 4-hour excursion) still operate on calm days, though afternoon squalls reduce underwater visibility to 8 meters. Dry beaches wait further south. For reliable coastal sun in October, travel 215 km east of Ho Chi Minh City along the Phan Thiet expressway (2.5 hours by limousine bus for 320,000 VND / $12.80 USD) to [Mui Ne](/destinations/best-things-to-do-in-mui-ne/), where coastal dunes receive only 115 mm of monthly rain and daytime highs hold at 31°C.
 
 In the Central Highlands, [Da Lat](/destinations/da-lat-travel-guide/) rewards October visitors with drying mountain trails and crisp 14°C to 24°C air. Late October triggers the wild sunflower bloom along the 25 km Ta Nung Pass (DT725) and Cau Dat tea hills (24 km southeast of town at 1,650 meters altitude). Datanla Waterfall alpine coaster tickets cost 250,000 VND ($10.00 USD) round-trip, and sleeper buses from Ho Chi Minh City cover the 305 km climb up QL20 in 6.5 hours for 340,000 VND ($13.60 USD).
 

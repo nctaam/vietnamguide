@@ -7,7 +7,7 @@ travel_cluster: "ninh_binh"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1739
+word_count: 1747
 ---
 # Ninh Binh Travel Guide: Day Trip, Overnight, or Skip?
 
@@ -33,7 +33,7 @@ Every northern Vietnam itinerary faces a tactical decision here: *Should you vis
 | **Hang Mua (Dragon Peak)** | Khê Đầu Hạ Village (4.5 km from Tam Coc) | 150,000 VND ($5.75) adult | 1.5 hours (486 steps) | 06:00–07:30 sunrise or 16:45 sunset |
 | **Hoa Lu Ancient Capital** | Trường Yên Commune (11 km from Tam Coc) | 20,000 VND ($0.80) adult | 45 minutes to 60 minutes | 08:30–10:00 |
 | **Bich Dong Pagoda** | Ngu Nhạc Mountain (3 km from Tam Coc) | 0 VND entry; 10,000 VND bicycle/scooter parking | 45 minutes | 08:00–09:30 or 16:00–17:30 |
-| **Bai Dinh Pagoda Complex** | Gia Sinh Commune (18 km northwest) | 0 VND gate; 60,000 VND to 100,000 VND buggy; 50,000 VND stupa lift | 2.5 hours to 3 hours | 07:30–10:30 |
+| **Bai Dinh Pagoda Complex** | Gia Sinh Commune (18 km northwest) | 0 VND gate; 150,000 VND adult round-trip buggy (100,000 VND child 1–1.3m); 60,000 VND stupa lift | 2.5 hours to 3 hours | 07:30–10:30 |
 | **Van Long Wetland Reserve** | Gia Vân District (22 km north of Tam Coc) | 100,000 VND ($4.00) bamboo boat + entry combo | 1.5 hours | 16:00–17:30 (langur spotting) |
 | **Hanoi ⇄ Ninh Binh Limousine** | Old Quarter via CT01 Expressway (95 km) | 150,000 VND to 230,000 VND ($6.00–$9.20) one-way | 90 minutes to 120 minutes | Hourly 06:00–20:00 |
 | **Reunification Express Train** | Ga Hà Nội (120 Lê Duẩn) to Ga Ninh Bình (115 km) | 95,000 VND to 180,000 VND ($3.80–$7.20) soft seat | 2 hours 15 minutes | SE7 (06:00), SE5 (08:50), SE19 (19:40) |
@@ -58,7 +58,7 @@ Departing directly from the center of Tam Coc village along the Ngo Dong River:
 - **Hang Mua / Lying Dragon Peak (Khê Đầu Hạ Village, 4.5 km from Tam Coc):** Entry costs **150,000 VND** ($5.75) per person (06:00 to 19:00). Skip the 20,000 VND roadside parking touts on the village approach road and drive straight to the official main gate parking lot (**10,000 VND** for scooters, **5,000 VND** for bicycles). From the lotus boardwalk, climb **486 uneven stone steps** (30 minutes to 40 minutes) up the spine of Ngọa Long Mountain (140 meters elevation) for an unobstructed aerial view over the Ngo Dong River sampan corridor. See our [Hang Mua Ninh Binh guide](/destinations/hang-mua-ninh-binh-guide/) for photography angles.
 - **Hoa Lu Ancient Capital (Trường Yên Commune, 4 km north of Trang An):** Admission is **20,000 VND** ($0.80) per adult (07:00 to 17:00). Surrounded by 200-meter karst walls that served as Vietnam's imperial fortress under the Đinh and Early Lê dynasties from 968 to 1009 AD, the site preserves two 17th-century ironwood sanctuaries: the **Temple of King Đinh Tiên Hoàng** and **Temple of King Lê Đại Hành** (300 meters apart).
 - **Bich Dong Pagoda (3 km south of Tam Coc Wharf):** Built in 1428 across three cave tiers climbing Ngu Nhạc Mountain. Entry is **0 VND** (official parking **10,000 VND**; allow 45 minutes).
-- **Bai Dinh Pagoda & Van Long Reserve:** Covering 700 hectares 18 km northwest of Tam Coc, Bai Dinh offers free gate entry plus **60,000 VND to 100,000 VND** round-trip electric buggy transfers and a **50,000 VND** elevator to the 100-meter, 13-story Bảo Tháp stupa. For quiet wildlife viewing 22 km north, **Van Long Wetland Reserve** (**100,000 VND** bamboo boat combo, 90 minutes) shelters over 200 critically endangered Delacour's langurs on sheer cliffs at 16:30.
+- **Bai Dinh Pagoda & Van Long Reserve:** Covering 700 hectares 18 km northwest of Tam Coc, Bai Dinh offers free gate entry plus **150,000 VND** adult round-trip electric buggy transfers (effective Feb 15, 2026; 100,000 VND child 1–1.3m) and a **60,000 VND** elevator to the 100-meter, 13-story Bảo Tháp stupa. For quiet wildlife viewing 22 km north, **Van Long Wetland Reserve** (**100,000 VND** bamboo boat combo, 90 minutes) shelters over 200 critically endangered Delacour's langurs on sheer cliffs at 16:30.
 
 ## Step-by-Step Logistics: Hanoi Transit & 48-Hour Field Sequence
 

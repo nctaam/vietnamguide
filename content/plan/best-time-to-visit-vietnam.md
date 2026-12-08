@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1902
+word_count: 1918
 ---
 # Best Time to Visit Vietnam (2026): Month-by-Month Weather, Regions & Route Pivots
 
@@ -54,7 +54,7 @@ VIETNAM'S THREE CLIMATIC ZONES & OPTIMAL TRAVEL WINDOWS
 | **August: Highlands (`Da Lat` Plateau `1,500 meters`)** | `16–23°C`, `180 mm` afternoon rain, clear mornings | Lien Khuong (`DLI`) to Da Lat `30 km` (`35 minutes` shuttle) | Airport bus `50,000 VND` (`$1.95 USD`); Langbiang Jeep `120,000 VND` (`$4.70 USD`) |
 | **September: Northwest (`Hanoi` – `Mu Cang Chai`)** | `20–26°C`, `140 mm` rain, peak golden rice terraces | Hanoi to Mu Cang Chai `300 km` via QL32 (`6 hours` mountain bus) | Sleeper bus `350,000 VND` (`$13.75 USD`); Khau Pha pass motorbike `200,000 VND/day` (`$7.85 USD`) |
 | **October: Far North (`Hanoi` – `Ha Giang Loop`)** | `18–25°C`, `70 mm` rain, dry passes at `1,400–1,500 meters` | Hanoi to Ha Giang `300 km` (`6 hours` sleeper coach); Loop `350 km` (`4 days`) | VIP cabin bus `350,000 VND` (`$13.75 USD`); 4-day easy-rider tour `5,800,000 VND` (`$227.50 USD`) |
-| **November: Mekong (`HCMC` – `Can Tho` / `Chau Doc`)** | `26–31°C`, `95 mm` rain, high floating water levels; Nov 24 Vietnam Culture Day holiday | HCMC to Can Tho `170 km` via CT01 (`3 hours` Futa sleeper bus) | Futa bus `165,000 VND` (`$6.50 USD`); Tra Su boat combo `190,000 VND` (`$7.45 USD`) |
+| **November: Mekong (`HCMC` – `Can Tho` / `Chau Doc`)** | `26–31°C`, `95 mm` rain, high floating water levels; Nov 24 Vietnam Culture Day holiday | HCMC to Can Tho `170 km` via CT01 (`3 hours` Futa sleeper bus) | Futa bus `165,000 VND` (`$6.50 USD`); Tra Su entry + motorboat `200,000 VND` (`$7.70 USD`; `270,000 VND` with sampan) |
 | **December: Southern Islands (`Con Dao` / `Phu Quoc`)** | `26–31°C`, `35 mm` rain, dry northeast breeze | HCMC (`SGN`) to Con Dao (`VCS`) `230 km` (`55 minutes` ATR-72 flight) | One-way flight `1,850,000 VND` (`$72.50 USD`); Con Dao National Park `60,000 VND` (`$2.35 USD`) |
 
 ---
@@ -89,13 +89,13 @@ Sea conditions in the Gulf of Thailand stabilize with wave heights below 0.5 met
 
 From May through October, the Southwest Monsoon brings 250–320 mm of monthly rainfall to Ho Chi Minh City and the Mekong Delta. Precipitation arrives as concentrated 45–90 minute afternoon showers between 14:30 and 17:00, leaving mornings sunny for walking tours and river excursions.
 
-Between September and November, rising Mekong River water creates the annual floating season (*mùa nước nổi*) in An Giang and Dong Thap provinces. Visitors traveling 250 km west from Ho Chi Minh City (`6 hours` by coach, `210,000 VND` / `$8.25 USD`) to Chau Doc can glide through flooded cajuput forests at Tra Su Bird Sanctuary for 190,000 VND ($7.45 USD) over a 90-minute motorboat and hand-rowed sampan circuit.
+Between September and November, rising Mekong River water creates the annual floating season (*mùa nước nổi*) in An Giang and Dong Thap provinces. Visitors traveling 250 km west from Ho Chi Minh City (`6 hours` by coach, `210,000 VND` / `$8.25 USD`) to Chau Doc can glide through flooded cajuput forests at Tra Su Bird Sanctuary for 200,000 VND ($7.70 USD: 120,000 VND entry + 80,000 VND motorboat, or 270,000 VND with the optional 70,000 VND hand-rowed sampan) over a 90-minute circuit.
 
 ### 4. Central Highlands (Da Lat, Buon Ma Thuot, Mang Den)
 
 Elevated between 500 and 1,500 meters above sea level on a volcanic plateau, the Central Highlands serve as a cool thermal refuge when coastal cities reach 34–36°C. Da Lat at 1,500 meters and Mang Den at 1,200 meters maintain 18–24°C daytime highs and 11–14°C nights from November through April, with monthly rainfall staying below 50 mm from December to March.
 
-Wild sunflowers (*hoa dã quỳ*) bloom across the 25 km Cau Dat tea hill corridor in November, while pink *Mai Anh Đào* cherry blossoms open around Xuan Huong Lake in January. During the May–October rainy season (220–280 mm per month), clear mornings allow 3-hour treks up the 2,167-meter Langbiang Peak (`50,000 VND` / `$1.95 USD` gate fee plus `120,000 VND` / `$4.70 USD` round-trip Jeep) before afternoon rains swell Pongour Waterfall (`50 km` south of Da Lat, `40,000 VND` / `$1.55 USD` entry) and Datanla Alpine Coaster (`250,000 VND` / `$9.80 USD` round-trip ride).
+Wild sunflowers (*hoa dã quỳ*) bloom across the 25 km Cau Dat tea hill corridor in November, while pink *Mai Anh Đào* cherry blossoms open around Xuan Huong Lake in January. During the May–October rainy season (220–280 mm per month), clear mornings allow 3-hour treks up the 2,167-meter Langbiang Peak (`50,000 VND` / `$1.95 USD` gate fee plus `120,000 VND` / `$4.70 USD` round-trip Jeep) before afternoon rains swell Pongour Waterfall (`50 km` south of Da Lat, `20,000 VND` / `$0.80 USD` entry) and Datanla Alpine Coaster (`250,000 VND` / `$9.80 USD` round-trip ride).
 
 ---
 

@@ -56,7 +56,7 @@ Understanding the geographic corridor connecting Da Nang and Hoi An clarifies wh
            * Route: Võ Nguyên Giáp & Lạc Long Quân
            * Transit Time: 35 to 45 minutes
            * Grab/Taxi Fare: 250,000–350,000 VND ($10.00–$14.00 USD)
-           * Public Bus 14 Fare: 30,000 VND ($1.20 USD)
+           * FUTA Public Bus Route 02 Fare: 30,000 VND ($1.15 USD) full route
            =============================
                          |
                          v
@@ -191,7 +191,7 @@ Daily travel budgets diverge sharply once you factor in airport transfers, beach
 | Cost Category (2026 Verified) | Da Nang (My Khe & Han River) | Hoi An (Ancient Town & An Bang) | Distance / Transit Benchmark |
 | :--- | :--- | :--- | :--- |
 | **DAD Airport Private Transfer / GrabCar** | 80,000 VND ($3.20) to 150,000 VND ($6.00) | 280,000 VND ($11.20) to 350,000 VND ($14.00) | 3 km to 6 km (10–15 mins) vs 30 km (45–55 mins) |
-| **DAD Airport Public Shuttle Bus 14** | 10,000 VND ($0.40) local bus hop | 30,000 VND ($1.20) direct route | 70 mins from Da Nang center to Hoi An Bus Station |
+| **FUTA Public Bus Route 02 (City to Hoi An)** | 8,000–10,000 VND ($0.35) local Da Nang hop | 30,000 VND ($1.15) direct unified route (formerly LK02) | 70 mins from Da Nang Central Bus Station to Hoi An / Cua Dai (does not enter DAD terminal) |
 | **Mid-Range Boutique Hotel / Villa (Night)** | 750,000 VND ($30.00) to 1,600,000 VND ($64.00) | 900,000 VND ($36.00) to 2,200,000 VND ($88.00) | My Khe sea-view room vs An Bang / Cam Chau garden pool |
 | **Budget Homestay / Guesthouse (Night)** | 380,000 VND ($15.20) to 650,000 VND ($26.00) | 450,000 VND ($18.00) to 850,000 VND ($34.00) | Free bicycles included at 80% of Hoi An villas |
 | **5-Star Beachfront Resort (Night)** | 2,500,000 VND ($100.00) to 5,500,000 VND ($220.00) | 3,200,000 VND ($128.00) to 7,500,000 VND ($300.00) | High-rise infinity towers vs low-density An Bang resorts |

@@ -7,7 +7,7 @@ travel_cluster: "ninh_binh"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 14
-word_count: 2863
+word_count: 2884
 ---
 # Tam Coc vs Trang An Boat Tour: Which is Better in 2026?
 
@@ -28,7 +28,7 @@ NINH BINH RIVER EXPEDITION SELECTION
     ├── Tariff: 300,000 VND ($12.00 USD) adult; 150,000 VND ($6.00 USD) child
     ├── Fleet: 4 to 5 passengers per boat, two-hand wooden paddle rowing
     ├── Underground: 3 distinct circuits, up to 9 cave tunnels, 1,000m Hang Dot
-    └── Highlights: Suoi Tien Temple, Vu Lam Royal Palace, Kong Skull Island set
+    └── Highlights: Suoi Tien Temple, Vu Lam Royal Palace, karst lagoons
 ```
 
 ---
@@ -65,7 +65,7 @@ Trang An functions as an enclosed hydrological labyrinth of drowned sinkholes li
 Trang An Wharf provides three selectable routes at the ticketing hall, all priced identically at 300,000 VND ($12.00 USD) for a 2.5 hours to 3.5 hours voyage:
 
 - **Route 1 (The Speleological Circuit, 15 km, 3.5 hours):** Spans 9 cave passages and 3 spiritual shrines over 210 minutes. Key tunnels include Hang Toi (Dark Cave, 320 meters long, 12 minutes passage), Hang Sang (Bright Cave, 112 meters long, 4 minutes passage), and Hang Nau Ruou (Wine Brewing Cave, 250 meters long, 9 minutes passage, where royal distillers once tapped underground water at 10 meters depth). Shore stops include Trinh Temple (15 minutes), Tran Temple (25 minutes, climbing 239 stone steps), and Khong Temple (20 minutes).
-- **Route 2 (The Heritage and Film Balance, 12 km, 2.5 hours to 3.0 hours):** Enters 4 water caverns totaling 650 meters of underground passage: Hang Lam (90 meters), Hang Vang (160 meters), Hang Thanh Truot (250 meters), and Hang Dai (150 meters). Boats make 20 minutes landfalls at Cao Son Temple, Suoi Tien Temple, and the Vu Lam Royal Palace coupled with the reconstructed aboriginal village from the 2017 film *Kong: Skull Island*. Running 150 minutes to 180 minutes, Route 2 accounts for 65% of first-time visitor bookings.
+- **Route 2 (The Heritage & Temple Balance, 12 km, 2.5 hours to 3.0 hours):** Enters 4 water caverns totaling 650 meters of underground passage: Hang Lam (90 meters), Hang Vang (160 meters), Hang Thanh Truot (250 meters), and Hang Dai (150 meters). Boats make 20 minutes landfalls at Cao Son Temple, Suoi Tien Temple, and the Vu Lam Royal Palace (the temporary *Kong: Skull Island* tribal film set once located nearby was dismantled in September 2019 under UNESCO heritage preservation guidance, restoring the natural karst lagoon). Running 150 minutes to 180 minutes, Route 2 accounts for 65% of first-time visitor bookings.
 - **Route 3 (The Epic Cavern Route, 13.5 km, 3.0 hours):** Focuses on Hang Dot (Cloud Cave), an unbroken 1,000 meters (1.0 km) underground passage carved straight through a limestone massif. Gliding through Hang Dot at 3.5 km/h consumes 18 minutes to 20 minutes in cool, LED-illuminated darkness where cave air stays at 20°C before emerging into Vanh Cave (300 meters) and Dai Cave (150 meters). Route 3 also stops for 30 minutes at Trinh Temple and the Vu Lam Royal Palace Complex.
 
 > [!NOTE]
@@ -153,7 +153,7 @@ Check [Where to Stay in Tam Coc (2026): Homestays & Resorts](/destinations/where
 ## Frequently Asked Questions
 
 ### Which boat tour route in Trang An is best for first-timers?
-Route 2 (12 km, 150 minutes to 180 minutes, 300,000 VND / $12.00 USD) offers the best balance for first-time international visitors. It traverses 4 water caverns (totaling 650 meters underground), visits Suoi Tien and Cao Son temples, and stops for 30 minutes at Vu Lam Royal Palace and the Kong movie set. Choose Route 1 (15 km, 210 minutes) for 9 caves, or Route 3 (13.5 km, 180 minutes) for the 1,000 meters Hang Dot tunnel.
+Route 2 (12 km, 150 minutes to 180 minutes, 300,000 VND / $12.00 USD) offers the best balance for first-time international visitors. It traverses 4 water caverns (totaling 650 meters underground), visits Suoi Tien and Cao Son temples, and stops for 30 minutes at Vu Lam Royal Palace (note: the *Kong: Skull Island* village set was dismantled in 2019 per UNESCO rules). Choose Route 1 (15 km, 210 minutes) for 9 caves, or Route 3 (13.5 km, 180 minutes) for the 1,000 meters Hang Dot tunnel.
 
 ### How much should I tip the boat rower in Tam Coc and Trang An?
 A direct tip of 50,000 VND to 100,000 VND ($2.00 to $4.00 USD) per boat is customary at Tam Coc after the 90 minutes to 110 minutes (5.5 km) foot-rowed course. At Trang An, where 4 to 5 passengers share a boat for 2.5 hours to 3.5 hours, tipping 50,000 VND ($2.00 USD) per passenger (200,000 VND / $8.00 USD total per boat) at the exit dock is standard practice.

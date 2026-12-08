@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1500
+word_count: 1526
 ---
 # Where to Stay in Hue: Best Areas & Hotels (2026)
 
@@ -95,7 +95,7 @@ Use [Hue Street Food Guide: 9 Essential Dishes & Stalls (2026)](/destinations/hu
 For most travelers staying 2 nights, the **South Bank** (along Le Loi Boulevard or quiet Nguyen Cong Tru lanes in the Pham Ngu Lao Quarter) is more practical. You can walk 5 to 10 minutes to Hue Railway Station, riverside parks, and specialty restaurants while crossing Phu Xuan Bridge to the Imperial Citadel in 10 minutes on foot or 3 minutes by Grab (35,000 VND). Pick the **North Bank inside the Citadel** for silent evenings, traditional garden houses, and 07:00 Ngo Mon Gate entry.
 
 ### How much is a Grab or taxi from Phu Bai Airport (HUI) to Hue hotels in 2026?
-Phu Bai International Airport (`HUI` Terminal 2) sits 15 km southeast of central Hue. A metered GrabCar or Mai Linh taxi takes 20 minutes to reach South Bank or Citadel hotels and costs 200,000 to 250,000 VND ($8 to $10 USD) including the 10,000 VND airport toll. Airport Minibus Route 02 also runs every 30 to 45 minutes into Hung Vuong and Le Loi for 50,000 VND ($2 USD) per person.
+Phu Bai International Airport (`HUI` Terminal 2) sits 15 km southeast of central Hue. A metered GrabCar or Mai Linh taxi takes 20 minutes to reach South Bank or Citadel hotels and costs 200,000 to 250,000 VND ($8 to $10 USD) including the 10,000 VND airport toll. Dedicated Phu Bai Airport Shuttle minibuses depart curbside after each flight into Hung Vuong and Le Loi for 50,000–60,000 VND ($2.00–$2.30 USD) per person, while local public Bus #02 / #11 along Highway 1A (a 10-minute walk from the terminal) costs 7,000–10,000 VND.
 
 ### Where should I stay in Hue for the HD1/HD2 Heritage Train to Da Nang?
 Book along **western Le Loi Street** (such as Azerai La Residence or Silk Path Grand Hue) or **Bui Thi Xuan Street**, located 300 to 600 meters from Hue Railway Station (`02 Bui Thi Xuan`). From there, you can walk 5 minutes to catch the `07:45` (`HD1`) or `14:25` (`HD3`) Heritage Train to Da Nang (`207,000–234,000 VND`).

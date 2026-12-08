@@ -51,7 +51,7 @@ The reference matrix below summarizes verified geographic metrics, statutory ent
 
 | Parameter | Field Specification | Practical Travel Implication |
 | :--- | :--- | :--- |
-| **Geographic Coordinates** | Kon Plong District, Kon Tum (14.6000° N, 108.2833° E) | 50 km northeast of Kon Tum City; 100 km from Pleiku Airport (PXU); 135 km west of Quang Ngai |
+| **Geographic Coordinates** | Quang Ngai Province (formerly Kon Plong District, Kon Tum; 14.6000° N, 108.2833° E) | 50 km northeast of Kon Tum City; 100 km from Pleiku Airport (PXU); 135 km west of Quang Ngai |
 | **Plateau Altitude & Climate** | 1,200 meters (3,937 feet) above sea level | Annual mean temperature 18.5°C (16°C to 24°C daytime; 8°C to 15°C night); 82% average humidity |
 | **Primary Highway Corridor** | National Highway QL24 (Mang Den Pass & Violak Pass) | 7.5 meters wide asphalt highway; climbs from 520 m at Kon Tum to 1,200 m over a 12 km pass |
 | **Airport Limousine Transfer** | Pleiku Airport (PXU) to Mang Den (100 km) | 120 minutes to 150 minutes via QL14 and QL24; shared van 150,000 VND ($6.00 USD) per seat |

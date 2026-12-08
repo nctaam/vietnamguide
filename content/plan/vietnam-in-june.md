@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 14
-word_count: 2821
+word_count: 2831
 ---
 June brings Vietnam into full tropical summer across its 1,650 km coastline. As school terms conclude in Hanoi and Ho Chi Minh City at the end of May, domestic family tourism rises across coastal resort towns. Navigating [Vietnam in June](/plan/best-time-to-visit-vietnam/) requires matching regional microclimates with deliberate morning timing.
 
@@ -59,7 +59,7 @@ From [Hue](/destinations/hue-imperial-city-guide/) across the 21 km Hai Van Pass
 
 ### South-Central Coast and Central Highlands: Quy Nhon, Nha Trang, Mui Ne, and Da Lat
 
-Coastal bays below the 14th parallel shine throughout June. [Quy Nhon](/destinations/quy-nhon-travel-guide/) and [Nha Trang](/destinations/nha-trang-travel-guide/) record 10.5 hours to 11.0 hours of daily sunshine, 34°C highs, and just 40 mm to 45 mm of monthly rainfall. In Quy Nhon, rent a 125cc scooter for 150,000 VND ($6.00 USD) per day to ride 22 km to Eo Gio cliff boardwalks (entry 40,000 VND / $1.60 USD) and Ky Co Beach (150,000 VND / $6.00 USD), where crystal water reveals coral reefs 3 meters below the surface. In Nha Trang, 2-tank scuba dives at Hon Mun Marine Protected Area cost 1,600,000 VND ($64.00 USD) with 25-meter visibility, while I-Resort mineral mud baths cost 450,000 VND ($18.00 USD) for a 3-hour soak. Further south in [Mui Ne](/destinations/best-things-to-do-in-mui-ne/) (215 km from Saigon, 2.5 hours by expressway bus for 320,000 VND / $12.80 USD), morning dunes stay dry for 4-hour Jeep tours (550,000 VND / $22.00 USD).
+Coastal bays below the 14th parallel shine throughout June. [Quy Nhon](/destinations/quy-nhon-travel-guide/) and [Nha Trang](/destinations/nha-trang-travel-guide/) record 10.5 hours to 11.0 hours of daily sunshine, 34°C highs, and just 40 mm to 45 mm of monthly rainfall. In Quy Nhon, rent a 125cc scooter for 150,000 VND ($6.00 USD) per day to ride 22 km to Eo Gio cliff boardwalks (standard entry 25,000 VND / $1.00 USD) and Ky Co Beach (100,000–120,000 VND entry + 90,000–100,000 VND mandatory round-trip headland shuttle), where crystal water reveals coral reefs 3 meters below the surface. In Nha Trang, 2-tank scuba dives at Hon Mun Marine Protected Area cost 1,600,000 VND ($64.00 USD) with 25-meter visibility, while I-Resort mineral mud baths cost 450,000 VND ($18.00 USD) for a 3-hour soak. Further south in [Mui Ne](/destinations/best-things-to-do-in-mui-ne/) (215 km from Saigon, 2.5 hours by expressway bus for 320,000 VND / $12.80 USD), morning dunes stay dry for 4-hour Jeep tours (550,000 VND / $22.00 USD).
 
 In the Central Highlands, [Da Lat](/destinations/da-lat-travel-guide/) sits at 1,500 meters altitude, maintaining 23°C daytime highs and 15°C nights. Afternoon showers produce 160 mm of monthly rain between 14:30 and 16:00, keeping Datanla (80,000 VND / $3.10 USD gate) and Pongour waterfalls (50 km south, 20,000 VND / $0.80 USD adult entry) flowing strongly while mornings remain sunny for specialty Arabica farm tours in Cau Dat (25 km, 350,000 VND / $14.00 USD for 3 hours).
 

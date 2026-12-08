@@ -7,7 +7,7 @@ travel_cluster: "ninh_binh"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1461
+word_count: 1470
 ---
 # Where to Stay in Ninh Binh: Best Areas
 
@@ -45,7 +45,7 @@ This valley is the premier tactical base for early risers. You sit just **5 minu
 
 Immediately north of the Trang An boat complex lies **Hoa Lu Ancient Capital** (20,000 VND entry), Vietnam's 10th- and 11th-century royal seat under the Dinh and Early Le dynasties, and the flooded cliffside crater lake of **Am Tien Cave (*Tuyệt Tình Cốc*)** (50,000 VND entry).
 
-Boutique homestays along the Hoa Lu edge (**700,000–1,800,000 VND / $28–$72 USD** per night) place you halfway between the massive **Bai Dinh Pagoda** complex (**15 km** west; electric tram and stupa tickets 100,000–300,000 VND) and the revitalized **Hoa Lu Old Quarter** night market (10 minutes east). Hoa Lu Old Quarter charges **free admission (0 VND)** and lights up every evening from 19:00 to 23:00 with twin illuminated pagodas, street snacks, and lit wooden boats on **Ky Lan Lake** (100,000 VND night ride).
+Boutique homestays along the Hoa Lu edge (**700,000–1,800,000 VND / $28–$72 USD** per night) place you halfway between the massive **Bai Dinh Pagoda** complex (**15 km** west; adult electric tram 150,000 VND and stupa lift 60,000 VND, combo packages up to 300,000 VND) and the revitalized **Hoa Lu Old Quarter** night market (10 minutes east). Hoa Lu Old Quarter charges **free admission (0 VND)** and lights up every evening from 19:00 to 23:00 with twin illuminated pagodas, street snacks, and lit wooden boats on **Ky Lan Lake** (100,000 VND night ride).
 
 ## 4. Van Long Wetland & Gia Vien (18 km North of Tam Coc)
 

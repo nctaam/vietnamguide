@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1624
+word_count: 1635
 ---
 # Hanoi to Tam Dao Transport (2026): Bus, Van & Bike
 
@@ -38,7 +38,7 @@ Lowland traffic exits northern Hanoi via Nhat Tan Bridge or Thang Long Bridge, c
 |                      |                    |                    |                 | Thuy             | fixed schedules |
 +----------------------+--------------------+--------------------+-----------------+------------------+-----------------+
 | Public Multi-Bus Hop | Bus #58 / #07,     | 35,000–50,000 VND  | 3.0 – 3.5 hours | Long Bien / Cau  | Ultra-budget    |
-| (Hanoi to VP Bus 01) | Vinh Phuc Bus #01  | ($1.40 – $2.00)    |                 | Giay transfer    | backpackers,    |
+| (Hanoi to Bus 01)    | Phu Tho (ex-VP) #01| ($1.60 – $2.00)    |                 | Giay transfer    | backpackers,    |
 |                      | + uphill shuttle   | total combination  |                 | hubs             | students        |
 +----------------------+--------------------+--------------------+-----------------+------------------+-----------------+
 | Private Car Transfer | Grab Intercity,    | 850,000–1,200,000  | 1.5 – 1.8 hours | Door-to-door     | Families, senior|
@@ -74,8 +74,8 @@ Booking a limousine seat requires messaging the operator via hotline or reservin
 
 Backpackers and budget-conscious students can reach the base of Tam Dao Mountain using Hanoi's integrated metropolitan bus network combined with Phu Tho (formerly Vinh Phuc) provincial transit for under 50,000 VND ($1.95 USD). While economical, this option requires vehicle transfers and luggage handling:
 
-1. **Stage 1 (Hanoi to Me Linh Plaza)**: Board Hanoi public bus #58 at Long Bien Interchange for 9,000 VND, or take bus #07 from Cau Giay Station for 8,000 VND. Ride northwest across Thang Long Bridge to Me Linh Plaza along Highway QL2A (50 to 65 minutes).
-2. **Stage 2 (Me Linh Plaza to Vinh Yen)**: Across from Me Linh Plaza, board Vinh Phuc bus #01 for 15,000 VND. Ride westward for 40 minutes into Vinh Yen City.
+1. **Stage 1 (Hanoi to Me Linh Plaza)**: Board Hanoi public bus #58 at Long Bien Interchange for 15,000 VND, or take bus #07 from Cau Giay Station for 12,000 VND (distance-tiered fares under Hanoi Decision 5290/QD-UBND). Ride northwest across Thang Long Bridge to Me Linh Plaza along Highway QL2A (50 to 65 minutes).
+2. **Stage 2 (Me Linh Plaza to Vinh Yen)**: Across from Me Linh Plaza, board Phu Tho (formerly Vinh Phuc) provincial bus #01 for 15,000 VND. Ride westward for 40 minutes into Vinh Yen City.
 3. **Stage 3 (Vinh Yen to Tam Dao Foothills)**: Transfer to local bus #07 (Phu Tho / former Vinh Phuc) for 12,000 VND. This bus climbs Highway QL2B as far as the Doc Tho foothill terminal.
 4. **Final Ascent to Town Center**: Because municipal buses do not climb the mountain pass, passengers hire a shared van or local motorbike taxi (*xe ôm*) at Doc Tho for 40,000 VND to 60,000 VND to complete the final 13 km into town.
 

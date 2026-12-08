@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1513
+word_count: 1519
 ---
 # Hanoi Airport (HAN) to Old Quarter Transfer Guide (2026): Express Bus 86, Grab, Taxi & Late-Night Cars
 
@@ -26,7 +26,7 @@ Because Hanoi does not yet have a direct metro line connecting Noi Bai Airport t
 | **GrabCar 7-Seater / Xanh SM Luxury** | `360,000–450,000 VND` (`~$14.40–$18.00 USD`) + `10,000–15,000 VND` toll | `35–50 min` | 24/7 | **T1**: Level 1 Outer Lane **Pillar 14–16**<br>**T2**: Level 1 Outer Island **Pillar 7–9** | Families of 3–5 travelers or groups with 3+ full-size (`24–28 inch`) bags |
 | **Pre-Booked Private Car (Hotel / Klook)** | `350,000–450,000 VND` (`~$14.00–$18.00 USD`) all-inclusive | `35–50 min` | 24/7 (tracks flight number) | **T1**: Arrivals Hall A/E Exit<br>**T2**: International Exit **A1 / A2** (Name Sign) | Flights landing **after `22:30`**, families, or first-timers wanting zero arrival stress |
 | **Official Metered Taxi (`G7`, `Mai Linh`, `Noi Bai`)** | `350,000–420,000 VND` (`~$14.00–$16.80 USD`) | `35–50 min` | 24/7 | **T1**: Level 1 Curb **Pillar 3–6**<br>**T2**: Level 1 Left Curb **Pillar 10–14** | Travelers without a phone app who want immediate curb departure |
-| **Public City Buses (`Bus 17`, `Bus 90`, `VinBus E10`)** | `15,000 VND` (`~$0.60 USD`) | `70–90 min` | `05:10 – 22:00` (every `15–20 min`) | **T1**: Bus Terminal East Wing<br>**T2**: West Parking Bus Bay | Ultra-budget backpackers carrying only a `40L` daypack |
+| **Public City Buses (`Bus 17`, `Bus 90`, `VinBus E10`)** | `15,000 VND` (`Bus 17`/`90`) / `20,000 VND` (`E10`) (`~$0.60–$0.80 USD`) | `70–90 min` | `05:10 – 22:00` (every `15–20 min`) | **T1**: Bus Terminal East Wing<br>**T2**: West Parking Bus Bay | Ultra-budget backpackers carrying only a `40L` daypack |
 
 ---
 
@@ -97,7 +97,7 @@ Travelers carrying only a compact `35L–40L` backpack who want to pay local com
 - **Public Bus `17` (`Noi Bai T1 <-> Long Bien Transshipment Hub`)**: Costs **`15,000 VND`** (`05:00–22:00`, every `15–20 minutes`). Unlike Bus 86, Bus 17 only picks up at the **Terminal 1 Domestic bus bay** (it does not loop through T2 International), takes a slow detour through Dong Anh and Gia Lam districts (`75 to 90 minutes` total), and lacks luggage racks.
 - **Public Bus `90` (`Noi Bai T1/T2 <-> Kim Ma / Hao Nam Metro Station`)**: Costs **`15,000 VND`** (`05:30–22:10`). Drops passengers along **`Au Co` (`West Lake`), `Lieu Giai` (`Lotte Center Hanoi`), and `Kim Ma` (`Cat Linh Metro Line 2A`)**, useful if you are staying in Ba Dinh or Tay Ho rather than Hoan Kiem.
 - **Public Bus `07` (`Noi Bai T1/T2 <-> Cau Giay`)**: Costs **`15,000 VND`** (`05:00–21:30`) and serves western Hanoi (`Cau Giay` university and business district).
-- **VinBus `E10` Electric Bus (`Noi Bai T1/T2 <-> Vinhomes Ocean Park`)**: Costs **`9,000–15,000 VND`** via modern green VinFast electric city buses with USB charging ports, passing **`Long Bien Bridge / Aeon Mall Long Bien`** before continuing east across the Red River.
+- **VinBus `E10` Electric Bus (`Noi Bai T1/T2 <-> Vinhomes Ocean Park`)**: Costs **`20,000 VND`** (`>40 km` tier under Hanoi Decision 5290/QĐ-UBND) via modern green VinFast electric city buses with USB charging ports, passing **`Long Bien Bridge / Aeon Mall Long Bien`** before continuing east across the Red River.
 
 ---
 

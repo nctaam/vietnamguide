@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1735
+word_count: 1751
 ---
 # How to Get to Con Dao: Flight vs High-Speed Ferry (2026)
 
@@ -58,7 +58,7 @@ Located **105 kilometers (56 nautical miles)** northwest of Con Dao at the mouth
 
 ### Route 2B: Vung Tau (Cau Da Port) to Con Dao: The Closest Port to Ho Chi Minh City
 Located at **09 Ha Long Street, Vung Tau** (110 km / 2.0 hours southeast of Ho Chi Minh City via DCar limousine van costing 180,000–220,000 VND), **Cau Da Port (*Cảng Cầu Đá*)** handles the longer **185-kilometer (3.5-to-4.0-hour)** sea crossing:
-- **Operators & Schedule**: Operated seasonally by Phu Quoc Express catamarans (*Con Dao Express 36*); note that the 1,017-passenger *Thang Long* vessel was **temporarily suspended starting August 2026** following an August 1 technical fault, and Vung Tau sailings do not run daily (suspending frequently during the October–February Northeast Monsoon). When operating, morning departures leave Vung Tau at **07:30 or 08:00 AM**, returning from Con Dao at **13:00 or 13:30**. From central Ho Chi Minh City, Phu Quy Express also operates a downtown route out of **Nha Rong – Khanh Hoi Port (District 4)** since June 2026 (`06:30` Mon/Wed/Sat outbound, `12:00` Tue/Thu/Sun return, `5.0–5.5 hours`, replacing the permanently discontinued Hiep Phuoc pier).
+- **Operators & Schedule**: Operated seasonally by Phu Quoc Express catamarans (*Con Dao Express 36*); note that the 1,017-passenger *Thang Long* vessel was **temporarily suspended starting August 2026** following an August 1 technical fault, and Vung Tau sailings do not run daily (suspending frequently during the October–February Northeast Monsoon). When operating, morning departures leave Vung Tau at **07:30 or 08:00 AM**, returning from Con Dao at **13:00 or 13:30**. From central Ho Chi Minh City, Phu Quy Express also launched a downtown route out of **Nha Rong – Khanh Hoi Port (District 4)** in June 2026 (`06:30` Mon/Wed/Sat outbound, `12:00` Tue/Thu/Sun return, `5.0–5.5 hours`, replacing the permanently discontinued Hiep Phuoc pier), before entering a seasonal maintenance/monsoon pause from **September 1, 2026** (scheduled to resume **February 2027**).
 - **2026 Fares**: **790,000 to 950,000 VND ($30.40–$36.55 USD)** for Economy seats; **1,100,000 to 1,200,000 VND ($42.30–$46.15 USD)** for VIP business cabins (plus ~18,000 VND port fee).
 
 > [!WARNING]

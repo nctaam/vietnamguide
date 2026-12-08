@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1518
+word_count: 1534
 ---
 # Da Nang Airport (DAD) to Hoi An & My Khe Beach Transfer Guide (2026): Private Car, Grab & Shuttle Bus
 
@@ -25,7 +25,7 @@ From the terminal gates of `DAD`, **My Khe Beach (`Biển Mỹ Khê`)** is a mer
 | **GrabCar / Xanh SM Electric Taxi** | **4-Seater**: `340,000–410,000 VND` (`$13.60–$16.40 USD`)<br>**7-Seater**: `420,000–520,000 VND` (`$16.80–$20.80 USD`) | **4-Seater**: `85,000–125,000 VND` (`$3.40–$5.00 USD`)<br>**7-Seater**: `110,000–155,000 VND` | 24/7 | **T1 & T2**: Designated **Ride-Hailing Parking Lot** (`120m` walk across inner lane) | **#1 Best Choice for My Khe Beach / Da Nang City** or on-the-spot bookings |
 | **Shared Airport Shuttle (`Hoi An Express` / `Barri Ann`)** | `130,000–150,000 VND` (`~$5.20–$6.00 USD`) per seat (incl. hotel drop-off) | N/A (Hoi An dedicated) | `07:00 – 22:00` (every `60–75 min`) | **T1 Arrivals**: Café / Counter A3<br>**T2 Int'l**: Outer Curb Pillar 6 | Solo travelers wanting door-to-door Hoi An hotel drop-off under `$6 USD` |
 | **Official Metered Taxi (`Mai Linh`, `Vinasun`, `Tien Sa`)** | `380,000–480,000 VND` (`~$15.20–$19.20 USD`) | `100,000–145,000 VND` (`~$4.00–$5.80 USD`) | 24/7 | **T1 & T2**: Immediate Terminal Curb Queue (`10,000 VND` gate fee) | Travelers heading to Da Nang hotels who don't want to walk `120m` to the Grab lot |
-| **Public Bus `LK02` (Replaced Old Yellow Bus #1)** | `30,000–45,000 VND` (`~$1.20–$1.80 USD`) + taxi to bus stop | `8,000–15,000 VND` (City Bus `R16` / `05`) | `05:30 – 18:00` (every `20–30 min`) | Does **not** enter `DAD` terminal; requires `2 km` transfer to city bus stop | Backpackers without large suitcases traveling midday |
+| **FUTA Public Bus `Route 02` (Unified from `LK02` / Old Bus #1)** | `30,000 VND` (`~$1.15 USD`) max full-route fare + taxi to city bus stop | `8,000–15,000 VND` (City Bus `R16` / `05` / `02` short hop) | `05:30 – 18:00` (every `20–30 min`) | Does **not** enter `DAD` terminal; requires `2 km` transfer to city bus stop (~8k luggage surcharge) | Backpackers without large suitcases traveling midday |
 
 ---
 
@@ -64,13 +64,13 @@ If you are traveling **solo** to Hoi An during the daytime (`07:00–22:00`), a 
 
 ---
 
-## Crucial Hoi An Rule: Ancient Town Pedestrian Zone Curfews & Public Bus `LK02` Reality Check
+## Crucial Hoi An Rule: Ancient Town Pedestrian Zone Curfews & Public Bus `Route 02` (`LK02`) Reality Check
 
 Automobiles (including Grab, Xanh SM, metered taxis, and private hotel sedans) are **permanently banned from driving onto the narrow heritage streets inside Hoi An's UNESCO Ancient Town core** (`Trần Phú`, `Nguyễn Thái Học`, `Bạch Đằng`, `Công Nữ Ngọc Hoa`, and the Japanese Covered Bridge precinct). Furthermore, motorcycles and cyclos are barred during daily pedestrian hours (**`09:00–11:00`** and **`15:00–21:30`**).
 
 If your boutique hotel, tailor shop, or homestay is located inside the pedestrian perimeter or across the footbridge on **An Hoi Islet (`Nguyễn Phúc Chu`)**, your airport driver will legally drop you at the nearest perimeter barrier, such as **`Hai Bà Trưng / Phan Châu Trinh`**, **`Lý Thường Kiệt`**, or **`Ngô Quyền / Cầu An Hội`**. From the barrier, your lobby is a flat `100 to 250-meter` walk; most Ancient Town hotels provide a complimentary electric buggy or luggage porter if you send your WhatsApp or Zalo ETA when leaving Da Nang Airport.
 
-What about the old yellow Public Bus #1 mentioned on older backpacking blogs? Be aware that **old Bus #1 was suspended and reorganized into the inter-provincial `LK02` bus route** (`Da Nang VKU University <-> Hoi An Cua Dai`). Because `LK02` does **not** enter Da Nang Airport (`DAD`), riding it requires paying `70,000–100,000 VND` for a taxi out of the airport to a suburban stop, waiting `25 minutes` in the tropical sun, and paying a second taxi from Hoi An's outer bus station to your hotel, making it neither cheap nor practical when carrying luggage.
+What about the old yellow Public Bus #1 or legacy `LK02` mentioned on older backpacking blogs? Transit authorities merged inner-city Route 02 and the adjacent `LK02` corridor into a **single unified FUTA Public Bus `Route 02`** (`Da Nang Central Bus Station <-> Marble Mountains <-> Hoi An Bus Station / Cua Dai`, maximum full-route fare `30,000 VND` cash on board, plus ~`8,000 VND` for bulky suitcases). Because `Route 02` still does **not** enter Da Nang Airport (`DAD`), riding it requires paying `70,000–100,000 VND` for a taxi out of the airport to a city corridor stop, waiting `25 minutes` in the tropical sun, and paying a second taxi from Hoi An's outer bus station to your hotel, making it neither cheap nor practical when carrying luggage.
 
 > [!IMPORTANT]
 > **Luggage Capacity Warning (`4-Seater` Sedan vs `7-Seater` SUV)**: In central Vietnam, standard 4-seater cars (`Toyota Vios`, `Hyundai Accent`, `Kia Soluto`, `VinFast VF 5`) have compact rear trunks that can only accommodate **two `24-inch` medium suitcases** plus soft backpacks on the cabin floor. If you are a couple traveling with **two oversized `28-inch` hard-shell suitcases**, or a group of **3 to 4 passengers**, always select a **7-seater SUV (`330,000–390,000 VND` / `$13.20–$15.60 USD`)** when pre-booking so the third-row seats can be folded flat for your baggage.
