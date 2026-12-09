@@ -13,12 +13,12 @@ word_count: 1628
 
 Covering the 140 km southwest corridor from central Hanoi to the Mai Chau valley in Phu Tho Province (formerly Hoa Binh) takes between 3 hours and 4 hours by road. No rail line serves Hoa Binh. No commercial airport operates in the province. Every traveler leaving Hanoi must choose between four road formats: 9-seat to 11-seat VIP DCar limousine vans, 29-seat tourist shuttle buses, local interprovincial coaches from western bus terminals, or self-guided motorbike and private car transit along National Highway 6 (QL6).
 
-Two road upgrades define the 2026 journey. First, the 30 km CT08 Thang Long Boulevard and the connecting 26 km Hoa Lac - Hoa Binh Expressway bypass the urban congestion of Ha Dong and Xuan Mai, trimming 45 minutes off the outbound leg from Hanoi. Second, resurfaced asphalt along QL6 through Cao Phong and Tan Lac districts allows steady 60 km/h cruising before the road climbs to the 1,000 m crest of Thung Khe Pass (Deo Da Trang). Once across the pass, vehicles descend 12 km of hairpin switchbacks to the Tong Dau T-junction (Nga Ba Tong Dau) before dropping another 5 km into Ban Lac and Pom Coong villages.
+Two road upgrades define the 2026 journey. First, the 30 km CT03 Thang Long Boulevard and the connecting 26 km Hoa Lac - Hoa Binh Expressway bypass the urban congestion of Ha Dong and Xuan Mai, trimming 45 minutes off the outbound leg from Hanoi. Second, resurfaced asphalt along QL6 through Cao Phong and Tan Lac districts allows steady 60 km/h cruising before the road climbs to the 1,000 m crest of Thung Khe Pass (Deo Da Trang). Once across the pass, vehicles descend 12 km of hairpin switchbacks to the Tong Dau T-junction (Nga Ba Tong Dau) before dropping another 5 km into Ban Lac and Pom Coong villages.
 
 ```
 [Hanoi Old Quarter / Opera House] 
        │
-       ├─► (CT08 Thang Long Blvd: 30 km, 25 mins)
+       ├─► (CT03 Thang Long Blvd: 30 km, 25 mins)
        ▼
 [Hoa Lac Interchange] 
        │
@@ -57,7 +57,7 @@ Book a limousine van. For 90 percent of independent visitors, the 9-seat or 11-s
 Three dedicated fleet operators dominate the Hanoi to Mai Chau corridor in 2026:
 
 1. **Xuan Trang Limousine**: Runs 9-seat Ford Transit DCar vans departing every 2 hours between 07:00 and 17:00. Standard fares cost 250,000 VND ($10.00) for rear bench seats, 280,000 VND ($11.20) for middle VIP captain chairs, and 220,000 VND ($8.80) for the two front seats next to the driver.
-2. **Manh Kien Limousine**: Operates daily departures at 07:30, 09:30, 13:30, and 16:30. Tickets run 250,000 VND to 300,000 VND ($10.00 to $12.00) per person one way. Vans collect passengers at the Hanoi Opera House (1 Trang Tien) and Gate 1 of Big C Thang Long (222 Tran Duy Hung) before entering CT08 Thang Long Boulevard.
+2. **Manh Kien Limousine**: Operates daily departures at 07:30, 09:30, 13:30, and 16:30. Tickets run 250,000 VND to 300,000 VND ($10.00 to $12.00) per person one way. Vans collect passengers at the Hanoi Opera House (1 Trang Tien) and Gate 1 of Big C Thang Long (222 Tran Duy Hung) before entering CT03 Thang Long Boulevard.
 3. **Pu Luong Express / Mai Chau Eco Bus**: Runs 11-seat to 16-seat Fuso Rosa and Felix limousines serving Mai Chau Ecolodge, Mai Chau Hideaway, and Avana Retreat. Morning pickups run between 07:00 and 07:30 across Hoan Kiem District, costing 300,000 VND to 350,000 VND ($12.00 to $14.00) one way.
 
 Return vans from Ban Lac back to Hanoi depart at 09:00, 13:00, 15:00, and 17:00, reaching Big C Thang Long in 3 hours and the Old Quarter in 3.5 hours. Weekend demand spikes sharply. Friday afternoon and Saturday morning vans sell out 3 days to 5 days in advance.
@@ -86,7 +86,7 @@ Groups of three to five travelers often book private cars. A 4-seat sedan from H
 Riding a motorbike covers 140 km in 4 hours to 5 hours. Riders must obey an expressway ban leaving Hanoi.
 
 > [!WARNING]
-> **Motorbike Expressway Ban & Thung Khe Fog Hazard**: Two-wheeled motorbikes are banned from the central expressway lanes of CT08 Thang Long Boulevard and the entire Hoa Lac - Hoa Binh Expressway. Entering the expressway toll plaza on a motorbike carries a traffic police fine of 2,500,000 VND ($100.00). Furthermore, Thung Khe Pass at 1,000 m elevation experiences dense fog between October and March that drops visibility below 10 meters while crushed limestone dust makes wet asphalt slick.
+> **Motorbike Expressway Ban & Thung Khe Fog Hazard**: Two-wheeled motorbikes are banned from the central expressway lanes of CT03 Thang Long Boulevard and the entire Hoa Lac - Hoa Binh Expressway. Entering the expressway toll plaza on a motorbike carries a traffic police fine of 2,500,000 VND ($100.00). Furthermore, Thung Khe Pass at 1,000 m elevation experiences dense fog between October and March that drops visibility below 10 meters while crushed limestone dust makes wet asphalt slick.
 
 Follow this two-wheel route:
 1. **Hanoi to Xuan Mai (38 km, 65 minutes)**: Ride the outer service frontage road (duong gom) of Thang Long Boulevard for 30 km to Hoa Lac, then turn south on QL21A for 12 km to Xuan Mai. This avoids heavy cement trucks on old QL6 through Ha Dong.

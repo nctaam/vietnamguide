@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1518
+word_count: 1558
 ---
 # Where to Stay in Ca Mau (2026): City Hotels to Dat Mui Eco-Lodges
 
@@ -99,7 +99,7 @@ U Minh Ha National Park lies 42 km northwest of Ca Mau City, covering 8,286 hect
 - **Song Tram Forest Farmstay (Khanh An Commune):** Rustic timber bungalows rent for 350,000 VND to 600,000 VND per night. Guests can observe traditional honey collection (Gác kèo ong) during morning patrols.
 - **Vo Doi Ranger Outpost Area Guesthouses:** Small family-run rooms along Provincial Road DT968 cost 250,000 VND to 400,000 VND per night. Facilities are basic, featuring hard mattresses, wall-mounted fans, and cold-water bucket showers.
 
-Staying near U Minh Ha requires independent transport. Renting a 110cc semi-automatic scooter from downtown Ca Mau City costs 150,000 VND ($6.00) per day, plus 70,000 VND ($2.80) for a full tank of RON 95 gasoline. Park admission at the U Minh Ha ranger station costs 20,000 VND ($0.80), climbing the 24-meter steel fire-watch tower is included, and a 45-minute hand-paddled wooden canoe through the amber peat canals runs 180,000 VND ($7.20) per boat.
+Staying near U Minh Ha requires independent transport. Renting a 110cc semi-automatic scooter from downtown Ca Mau City costs 150,000 VND ($6.00) per day, plus 70,000 VND ($2.80) for a full tank of RON 95 gasoline. Park admission at the U Minh Ha ranger station costs 10,000–20,000 VND ($0.40–$0.80), climbing the 24-meter steel fire-watch tower is included, and a 45-minute hand-paddled wooden canoe through the amber peat canals runs 200,000 VND ($7.70) per boat (or 300,000–600,000 VND per motorized `vỏ lãi` launch charter for groups).
 
 ### Nam Can Town: The Halfway River Crossing Alternative
 Drivers riding scooters or catching public Bus 01 southward often pause overnight in **Nam Can**, positioned exactly 58 km (75 minutes) south of Ca Mau City and 52 km (65 minutes) north of Cape Ca Mau. Commercial mini-hotels along National Route QL1A near Nam Can Market charge 320,000 VND to 650,000 VND ($12.80 to $26.00) for clean air-conditioned rooms with fresh municipal tap water, reliable Wi-Fi, and walking access to Agribank and VietinBank ATMs before crossing the Cua Lon River into the cash-only mangrove belt.
@@ -108,7 +108,7 @@ Drivers riding scooters or catching public Bus 01 southward often pause overnigh
 
 ## Transit, Logistics & Highway Connections
 
-Reaching Ca Mau and transiting to Cape Ca Mau involves clear logistical links. Ca Mau Airport (CAH) on Ly Thuong Kiet handles turboprop ATR-72 flights from Ho Chi Minh City on select weekdays via Vietnam Airlines, with one-way airfares averaging 1,150,000 VND ($46.00) to 1,850,000 VND ($74.00) and a 2 km (6-minute, 35,000 VND / $1.40) taxi run into Ward 1 hotels.
+Reaching Ca Mau and transiting to Cape Ca Mau involves clear logistical links. **2026 Airport Upgrade Notice:** **Ca Mau Airport (CAH)** on Ly Thuong Kiet closed temporarily from **October 30, 2025** for ACV's VND 2.4 trillion expansion to Level 4C (enabling Airbus A320/A321 narrowbody service), with commercial reopening scheduled for **December 18, 2026** (once resumed, SGN–CAH flights take ~55 minutes and connect via a 2 km / 6-minute / 35,000 VND taxi into Ward 1 hotels; during the closure window, route overland via Can Tho Airport `VCA` or direct HCMC sleeper bus).
 
 | Southern Delta Corridor & Park Tariff (2026) | Distance | Transit Duration | 2026 Verified Tariff (VND / USD) | Operational Notes |
 | :--- | :--- | :--- | :--- | :--- |
@@ -116,13 +116,13 @@ Reaching Ca Mau and transiting to Cape Ca Mau involves clear logistical links. C
 | **Can Tho (BX Trung Tam) → Ca Mau Coach** | 155 km via QL1A | 3.5 hours | 145,000 VND ($5.80) per seat | Runs every 45 mins via Soc Trang and Bac Lieu |
 | **Ca Mau Ly Bon Pier → Dat Mui Speedboat** | 95 km riverways | 2.0 hours (120 mins) | 140,000 VND ($5.60) one-way | Scheduled launches at 06:30, 08:30, 12:30 |
 | **Ca Mau Bus Station → Nam Can (Public Bus 01)** | 58 km south | 75 mins | 45,000 VND ($1.80) per rider | Green provincial bus; connect by taxi (350,000 VND / $14.00) for final 52 km |
-| **Ca Mau City → U Minh Ha National Park** | 42 km northwest | 60 mins | 450,000 VND ($18.00) taxi / 20,000 VND ($0.80) park gate | 45-min peat canal canoe 180,000 VND ($7.20) per boat |
+| **Ca Mau City → U Minh Ha National Park** | 42 km northwest | 60 mins | 450,000 VND ($18.00) taxi / 10,000–20,000 VND park gate | 45-min peat canal canoe 200,000 VND ($7.70) per 2-person boat |
 | **Dat Mui Pier → Mui Ca Mau GPS 0001 Park** | 5.0 km coastal spur | 10 mins motorbike taxi | 30,000 VND ($1.20) xe om + 30,000 VND ($1.20) entry | Optional park electric tram 20,000 VND ($0.80) round-trip |
 
 Travelers routing through the deep Mekong Delta can plan feeder schedules with our [Can Tho to Ca Mau Transport Guide](/plan/can-tho-to-ca-mau-transport/), [Where to Stay in Can Tho](/destinations/where-to-stay-in-can-tho/), and [Mekong Delta Travel Guide](/destinations/mekong-delta-travel-guide/).
 
 ```
-[Ho Chi Minh City Airport (SGN)] ───ATR-72 Flight (55 mins / 1,450,000 VND)───> [Ca Mau Airport (CAH)]
+[Ho Chi Minh City Airport (SGN)] ───Flight (55 mins; reopens Dec 18, 2026 as 4C)───> [Ca Mau Airport (CAH)]
                                                                                          │
                                                                                     2 km taxi
                                                                                          │

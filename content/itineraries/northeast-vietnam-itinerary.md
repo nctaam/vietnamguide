@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1952
+word_count: 1962
 ---
 # Northeast Vietnam Itinerary (2026): 5 to 7-Day Ba Be, Cao Bang & Ha Giang Loop
 
@@ -111,7 +111,7 @@ On the afternoon drive back toward Cao Bang City, choose one of two uncrowded ka
 
 ### Option A: Completing the 5-Day Loop via Pac Bo & Lang Son
 If your schedule ends on Day 5:
-* **Day 4**: Drive `52 km` northwest from Cao Bang City to the **Pac Bo Historical Site** (`45,000 VND` including electric buggy) near the Chinese border, where Ho Chi Minh lived in Coc Bo Cave above the chalky-blue **Lenin Stream (`Suối Lê Nin`)** in 1941. In the afternoon, drive south along historic **Highway `QL4A`** through **Dong Khe** and **That Khe**, the decisive 1950 border campaign valleys, to sleep either in Cao Bang City or Lang Son City (`130 km` south).
+* **Day 4**: Drive `52 km` northwest from Cao Bang City to the **Pac Bo Historical Site** (`0 VND` free admission effective July 4, 2026 under Cao Bang Res. `12/2026/NQ-HĐND`; optional `20,000 VND` electric buggy) near the Chinese border, where Ho Chi Minh lived in Coc Bo Cave above the chalky-blue **Lenin Stream (`Suối Lê Nin`)** in 1941. In the afternoon, drive south along historic **Highway `QL4A`** through **Dong Khe** and **That Khe**, the decisive 1950 border campaign valleys, to sleep either in Cao Bang City or Lang Son City (`130 km` south).
 * **Day 5**: Board a morning VIP limousine van from Cao Bang (`300,000–350,000 VND`, `5.5 hours`) or drive south from Lang Son down the `CT01` Bac Giang–Lang Son Expressway (`2.5 hours`) to reach Hanoi by mid-afternoon.
 
 ### Option B: Extending into the 7-Day Ha Giang Loop (`QL34` -> `QL4C`)

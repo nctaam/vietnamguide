@@ -7,13 +7,13 @@ travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1638
+word_count: 1643
 ---
 # Ho Chi Minh City to Da Lat: Bus, Flight & Car
 
 Trading the tropical heat of the southern delta for the pine-forested hills of Lam Dong Province requires climbing **1,500m** in elevation across **305 km** of highway and mountain switchbacks. No railway connects the two cities. Instead, travelers choose between frequent overnight sleeper coaches, luxury 22-cabin and 24-cabin highway buses, short domestic flights into Lien Khuong Airport (**DLI**), or door-to-door private cars.
 
-Overland vehicles follow a single primary highway corridor. Coaches exit eastern Ho Chi Minh City along the Ho Chi Minh City–Long Thanh–Dau Giay Expressway (**CT01**) for **55 km** before turning north onto National Highway **QL20** at the Dau Giay junction in Dong Nai Province. From there, the two-lane road crosses the La Nga River bridge, climbs Chuoi Pass (**Đèo Chuối**) past Madagui at **350m** elevation, and tackles the demanding **10 km** ascent of Bao Loc Pass (**Đèo Bảo Lộc**), which winds through **108** sharp curves to reach the **900m** tea plateau of Bao Loc. After passing Di Linh and Duc Trong, traffic joins the **19 km** Lien Khuong–Prenn Expressway (**CT14**) and ascends the newly widened four-lane Prenn Pass (**Đèo Prenn**, reopened in 2024 with a **14m** roadbed) straight into central Da Lat.
+Overland vehicles follow a single primary highway corridor. Coaches exit eastern Ho Chi Minh City along the Ho Chi Minh City–Long Thanh–Dau Giay Expressway (**CT01**) for **55 km** before turning north onto National Highway **QL20** at the Dau Giay junction in Dong Nai Province. From there, the two-lane road crosses the La Nga River bridge, climbs Chuoi Pass (**Đèo Chuối**) past Madagui at **350m** elevation, and tackles the demanding **10 km** ascent of Bao Loc Pass (**Đèo Bảo Lộc**), which winds through **108** sharp curves to reach the **900m** tea plateau of Bao Loc. After passing Di Linh and Duc Trong, traffic joins the **19 km** Lien Khuong–Prenn Expressway (**CT27**) and ascends the newly widened four-lane Prenn Pass (**Đèo Prenn**, reopened in 2024 with a **14m** roadbed) straight into central Da Lat.
 
 > [!IMPORTANT]
 > **Prenn Pass & Eastern Bus Station Updates:** The widened four-lane **Prenn Pass (Đèo Prenn)** is fully open to passenger buses and private cars, cutting **20 to 30 minutes** off the final approach into Da Lat compared to the older Mimosa Pass detour. In Ho Chi Minh City, interprovincial sleeper buses officially route through **Ben Xe Mien Dong Moi** (New Eastern Bus Station in Thu Duc), but major operators provide free shuttle vans from central **District 1 (Pham Ngu Lao)** and **District 5 (Le Hong Phong)** ticket offices so you do not have to commute to Thu Duc on your own.
@@ -66,11 +66,11 @@ If you suffer from motion sickness on mountain roads or prefer daytime travel wi
 
 ### Transferring from Lien Khuong Airport (DLI) to Da Lat City Center (30 km)
 
-Lien Khuong Airport sits in Duc Trong District at **962m** elevation, **30 km** south of Da Lat Market along the four-lane Lien Khuong–Prenn Expressway (**CT14**) and widened Prenn Pass (**Đèo Prenn**). Three ground transfer options wait outside the arrivals curb:
+Lien Khuong Airport sits in Duc Trong District at **962m** elevation, **30 km** south of Da Lat Market along the four-lane Lien Khuong–Prenn Expressway (**CT27**) and widened Prenn Pass (**Đèo Prenn**). Three ground transfer options wait outside the arrivals curb:
 
 1. **Airport Shuttle Bus (40,000–50,000 VND / $1.60–$2.00 USD):** Blue and white airport coaster buses park directly outside the domestic arrivals exit and depart **20 to 25 minutes** after each flight lands. Buy your ticket at the baggage claim counter or onboard. The bus takes **35 to 40 minutes** up the expressway and drops passengers at the Ngoc Phat Hotel (**10 Ho Tung Mau**, beside Xuan Huong Lake) or along Pasteur and Le Thi Hong Gam streets near [Where to Stay in Da Lat](/destinations/where-to-stay-in-da-lat/).
-2. **Fixed-Rate Airport Taxi (250,000–300,000 VND / $10.00–$12.00 USD):** Lado Taxi (light blue EVs and sedans), Mai Linh Taxi (green), and Quoc Te Taxi run dedicated airport dispatch queues. Rather than running the meter (**420,000+ VND**), ask the dispatcher for the standard fixed airport-to-center package (*trọn gói sân bay - trung tâm Đà Lạt*), which costs **250,000 VND** (**$10.00 USD**) for a 4-seater car or **300,000 to 350,000 VND** (**$12.00 to $14.00 USD**) for a 7-seater SUV, inclusive of the **22,000 VND** expressway toll.
-3. **GrabCar:** Available via the Grab app for **280,000 to 340,000 VND** (**$11.20 to $13.60 USD**), though passengers pay the airport gate fee (**15,000 VND**) and **CT14** expressway toll (**22,000 VND**) on top of the app fare.
+2. **Fixed-Rate Airport Taxi (250,000–300,000 VND / $10.00–$12.00 USD):** Lado Taxi (light blue EVs and sedans), Mai Linh Taxi (green), and Quoc Te Taxi run dedicated airport dispatch queues. Rather than running the meter (**420,000+ VND**), ask the dispatcher for the standard fixed airport-to-center package (*trọn gói sân bay - trung tâm Đà Lạt*), which costs **250,000 VND** (**$10.00 USD**) for a 4-seater car or **300,000 to 350,000 VND** (**$12.00 to $14.00 USD**) for a 7-seater SUV, inclusive of the **30,000 VND** Dinh An ETC expressway toll.
+3. **GrabCar:** Available via the Grab app for **280,000 to 340,000 VND** (**$11.20 to $13.60 USD**), though passengers pay the airport gate fee (**10,000 VND**) and **CT27** Dinh An expressway toll (**30,000 VND**) on top of the app fare.
 
 ---
 

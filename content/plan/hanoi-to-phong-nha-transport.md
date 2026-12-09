@@ -24,9 +24,9 @@ Direct overnight VIP 22-cabin and standard sleeper buses bypass coastal Dong Hoi
    │     └── Direct Drop-off at 04:00 - 04:30 AM ──► [Son Trach Main Street DT20, Phong Nha]
    │
    ├─► OVERNIGHT RAIL + ROAD CORRIDOR (522 km Rail + 45 km Road | 10.5 - 11.5 hours Total)
-   │     ├── Hanoi Station (120 Le Duan): SE19 (19:40), SE3 (19:20), SE1 (20:55)
+   │     ├── Hanoi Station (120 Le Duan): SE19 (19:40), SE3 (19:20), SE1 (22:20)
    │     ├── 4-Berth Soft Sleeper (650,000 - 1,050,000 VND) / Lotus Train (1,450,000 - 1,750,000 VND)
-   │     └── [Dong Hoi Station 05:20 - 06:50] ──► Bus B4 (35,000 - 50,000 VND) or Taxi (550,000 VND)
+   │     └── [Dong Hoi Station 05:20 - 07:21] ──► Bus B4 (35,000 - 50,000 VND) or Taxi (550,000 VND)
    │
    └─► AIR + ROAD CORRIDOR (1h 15m Flight + 50m Road | 3.5 hours Door-to-Door)
          ├── Noi Bai (HAN) T1 -> Dong Hoi Airport (VDH): Vietnam Airlines (1,200,000 - 2,400,000 VND)
@@ -60,14 +60,14 @@ Following the opening of new CT01 expressway sections through Ninh Binh, Thanh H
 If you cannot sleep on swaying highway coaches or need a full 190 cm flat bed, book an overnight Reunification Express train from **Hanoi Railway Station (Main Gate, 120 Le Duan Street)** down the 522 km rail line to **Dong Hoi Railway Station** (`Ga Đồng Hới`). Three prime evening departures wake you up at a civil morning hour:
 * **Train `SE3` (Flagship Express):** Departs Hanoi at **19:20**, arriving in Dong Hoi at **05:20 AM** (10 hours).
 * **Train `SE19` (Regional Tourist Express):** Departs Hanoi at **19:40**, arriving in Dong Hoi at **06:10 AM** (10 hours 30 minutes).
-* **Train `SE1` (Express):** Departs Hanoi at **20:55**, arriving in Dong Hoi at **06:50 AM** (9 hours 55 minutes).
+* **Train `SE1` (Express):** Departs Hanoi at **22:20**, arriving in Dong Hoi at **07:21 AM** (9 hours 01 minute).
 
 Inside each train composition, you can choose between state-run Vietnam Railways carriages and private luxury tourist carriages attached to the same locomotive:
 1. **Vietnam Railways 4-Berth Soft Sleeper (`Khoang 4 điều hòa - AnL`):** Costs **650,000 VND to 1,050,000 VND ($26.00 to $42.00 USD)** per berth one-way (lower berths cost 50,000–80,000 VND more than upper berths). Avoid 6-berth hard sleepers (`BnL`, 480,000–620,000 VND) unless on a strict budget, as the middle and top bunks have only 55 cm of vertical headroom.
 2. **Private Luxury 4-Berth Tourist Carriages (Lotus Train, Livitrans Express, Violette Train, Laman Express):** Coupled to `SE1` and `SE19`, priced at **1,450,000 VND to 1,750,000 VND ($58.00 to $70.00 USD)** per berth. These upgraded carriages offer thicker mattresses, noise insulation, complimentary snacks, craft beer or water, and dedicated cabin attendants maintaining clean toilets.
 
 ### The 45 km Transfer from Dong Hoi Station to Phong Nha
-Once you step off at Dong Hoi Station between 05:20 AM and 06:50 AM, two road transfer options cover the 45 km west to Son Trach:
+Once you step off at Dong Hoi Station between 05:20 AM and 07:21 AM, two road transfer options cover the 45 km west to Son Trach:
 * **Private 4-Seat or 7-Seat Car / Grab Taxi:** Takes **50 minutes** door-to-door directly from the station forecourt to your Phong Nha hotel for **500,000 VND to 650,000 VND ($20.00 to $26.00 USD)** per vehicle. Pre-booking through your Phong Nha homestay guarantees a driver holding a name sign on the platform at 05:20 AM.
 * **Public Bus Route B4 (Dong Hoi – Phong Nha):** Costs **35,000 VND to 50,000 VND ($1.40 to $2.00 USD)** per person and takes **75 minutes**. Note that Bus B4 does not enter Dong Hoi Train Station; you must walk or take a 40,000 VND Grab bike 2.5 km east to Nam Ly Bus Station (`Bến xe Nam Lý`) or catch it along Ly Thuong Kiet Street between 05:30 and 17:00.
 

@@ -29,7 +29,7 @@ The matrix below benchmarks Hanoi's eight premier attractions by district addres
 | **Temple of Literature (58 Phố Quốc Tử Giám)** | 2.2 km west | 70,000 VND ($2.80); Student 35,000 VND ($1.40) | 08:00 to 09:45 daily (Night tour 19:00) | 90 minutes |
 | **Hoa Lo Prison Relic (1 Phố Hỏa Lò)** | 0.8 km southwest | 50,000 VND ($2.00) + Audio 50,000 VND ($2.00) | 13:00 to 14:45 during hot midday sun | 90 minutes |
 | **Ho Chi Minh Mausoleum & Stilt House (Ba Đình)** | 2.8 km northwest | Mausoleum 0 VND; Gardens 40,000 VND ($1.60) | 07:30 to 09:30 (Tue, Wed, Thu, Sat, Sun) | 120 minutes |
-| **Imperial Citadel of Thang Long (19C Hoàng Diệu)** | 2.0 km west | 100,000 VND ($3.85) | 09:30 to 11:00 (Closed Mondays) | 90 minutes |
+| **Imperial Citadel of Thang Long (19C Hoàng Diệu)** | 2.0 km west | 100,000 VND ($3.85) | 09:30 to 11:00 (Open daily incl. Mondays) | 90 minutes |
 | **Thang Long Water Puppet (57B Đinh Tiên Hoàng)** | 0.1 km northeast | 100,000 VND to 200,000 VND ($4.00 to $8.00) | 16:10 or 17:20 show (50 minutes runtime) | 50 minutes |
 | **Ngoc Son Temple & Weekend Walking Street** | 0.1 km east | 50,000 VND ($1.95) temple; Street 0 VND | Fri 19:00 through Sun 24:00 car-free | 60 minutes |
 | **Museum of Ethnology (Đường Nguyễn Văn Huyên)** | 8.0 km west (Cầu Giấy) | 40,000 VND ($1.60) + Camera 50,000 VND ($2.00) | 08:30 to 11:30 (Closed Mondays) | 150 minutes |
@@ -86,7 +86,7 @@ From **19:00 Friday through 24:00 Sunday**, police close the 1.7 km road loop ar
 ## On-the-Ground Pro-Tips
 
 > [!WARNING]
-> **Monday Museum Closures & Mausoleum Autumn Maintenance:** The Ho Chi Minh Mausoleum, Imperial Citadel of Thang Long, Vietnam Museum of Ethnology, and Fine Arts Museum all close on **Mondays** (and the Mausoleum also closes Fridays plus 60 days each autumn for maintenance). Schedule your Old Quarter walk, Temple of Literature, and Hoa Lo Prison for Mondays if your arrival falls on a weekend.
+> **Monday Museum Closures & Mausoleum Autumn Maintenance:** The Ho Chi Minh Mausoleum, Vietnam Museum of Ethnology, Vietnam Military History Museum, and Fine Arts Museum all close on **Mondays** (and the Mausoleum and Military History Museum also close Fridays, with the Mausoleum closing 60 days each autumn for maintenance). Schedule your Old Quarter walk, Temple of Literature, Imperial Citadel of Thang Long, and Hoa Lo Prison for Mondays if your arrival falls on a weekend, as all four remain open daily.
 
 - **Strict Monument Dress Code:** Guards at the Ho Chi Minh Mausoleum, One Pillar Pagoda, Ngoc Son Temple, and Temple of Literature deny entry to anyone wearing shorts or skirts above the knee or sleeveless tops.
 - **Avoid Cyclo Overcharging:** Negotiate and write down the exact price per person (typically 150,000 VND / $6.00 per 45 minutes loop) before stepping onto an Old Quarter pedal cyclo.

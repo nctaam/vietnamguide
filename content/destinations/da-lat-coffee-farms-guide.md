@@ -169,7 +169,7 @@ DA LAT COFFEE ANNUAL AGRICULTURAL & CLIMATIC CALENDAR
 ### Transport & Independent Navigation Costs (2026):
 - **Motorbike Rental:** Exploring Cau Dat (25 km), Lac Duong (12 km), and Ta Nung (18 km) independently by 110cc Honda Wave semi-automatic or 125cc Honda AirBlade automatic scooter costs 120,000 VND ($4.80 USD) to 150,000 VND ($6.00 USD) per 24 hours, plus 50,000 VND ($2.00 USD) for 2 liters of RON 95 petrol. Maintain speeds under 45 km/h on mountain switchbacks when early morning fog reduces visibility below 50 meters.
 - **Private Car & Driver Charter:** Hiring a 4-seat sedan for a half-day (4 hours, covering 1 corridor) costs 500,000 VND ($20.00 USD) to 650,000 VND ($26.00 USD). A full 8-hour day charter covering up to 80 km (combining K'Ho Coffee in the morning and Cau Dat Plantation in the afternoon) costs 750,000 VND ($30.00 USD) to 950,000 VND ($38.00 USD), inclusive of driver, fuel, and highway tolls.
-- **Airport Connection (Lien Khuong DLI):** Lien Khuong Airport sits 30 km south of Da Lat via the Lien Khuong–Prenn Expressway (CT14). Airport shuttle buses charge 40,000 VND ($1.60 USD) to 50,000 VND ($2.00 USD) for the 40-minute ride into town, while fixed-rate airport taxis charge 250,000 VND ($10.00 USD) to 300,000 VND ($12.00 USD).
+- **Airport Connection (Lien Khuong DLI):** Lien Khuong Airport sits 30 km south of Da Lat via the Lien Khuong–Prenn Expressway (CT27). Airport shuttle buses charge 40,000 VND ($1.60 USD) to 50,000 VND ($2.00 USD) for the 40-minute ride into town, while fixed-rate airport taxis charge 250,000 VND ($10.00 USD) to 300,000 VND ($12.00 USD).
 
 ---
 

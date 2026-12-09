@@ -68,7 +68,7 @@ Six daily Reunification Express trains serve this sector:
 * **SE7 (Morning Day-Tripper)**: Departs Hanoi at 06:00, arrives at 08:13 (2 hours 13 minutes). Ideal for reaching Tam Coc or Trang An piers before tour buses arrive at 10:00.
 * **SE5 (Mid-Morning Express)**: Departs Hanoi at 08:50, arrives at 11:01 (2 hours 11 minutes). Fits an 08:00 hotel checkout and noon lodge arrival.
 * **SE9 (Afternoon Regional)**: Departs Hanoi at 12:50, arrives at 15:11 (2 hours 21 minutes).
-* **SE3, SE19, and SE1 (Evening Southbound)**: Depart Hanoi at 19:20 (SE3, arrives 21:35), 19:40 (SE19, arrives 21:54), and 20:55 (SE1, arrives 23:06).
+* **SE3, SE19, and SE1 (Evening Southbound)**: Depart Hanoi at 19:20 (SE3, arrives 21:35), 19:40 (SE19, arrives 21:54), and 22:20 (SE1, arrives 00:00).
 
 Skip sleeper berths and book an air-conditioned soft seat (`Ngoi mem dieu hoa`, code `NML`). Soft-seat tickets cost 116,000 VND to 165,000 VND ($4.65 to $6.60) on weekdays and up to 210,000 VND ($8.40) on weekends. Carriages feature overhead racks that hold 28-inch suitcases, 220V wall sockets, and clean restrooms.
 
@@ -82,7 +82,7 @@ From Ninh Binh Station (01 Hoang Hoa Tham Street), take a metered Mai Linh Taxi 
 
 For groups of three or four, a private car costs barely more per person than limousine tickets. A 4-seat sedan (Toyota Vios or Hyundai Accent) from any Hanoi Old Quarter hotel straight to Tam Coc or Trang An costs 1,150,000 VND to 1,300,000 VND ($46.00 to $52.00) one-way, including the 125,000 VND ($5.00) CT01 expressway toll. A 7-seat MPV or SUV (Mitsubishi Xpander or Toyota Innova) costs 1,350,000 VND to 1,600,000 VND ($54.00 to $64.00) and holds four adults with four large suitcases. Without intermediary pickup loops, driving time drops to 1 hour 35 minutes.
 
-From Noi Bai International Airport (HAN), book a direct transfer down Ring Road 3 (CT20) onto the CT01 expressway. The 125 km airport-to-Tam Coc drive takes 1 hour 50 minutes to 2 hours 10 minutes. Private sedans from HAN cost 1,450,000 VND to 1,750,000 VND ($58.00 to $70.00), while shared airport limousine vans run by Trang An and Duy Khang charge 300,000 VND to 400,000 VND ($12.00 to $16.00) per seat.
+From Noi Bai International Airport (HAN), book a direct transfer down Ring Road 3 (CT37) onto the CT01 expressway. The 125 km airport-to-Tam Coc drive takes 1 hour 50 minutes to 2 hours 10 minutes. Private sedans from HAN cost 1,450,000 VND to 1,750,000 VND ($58.00 to $70.00), while shared airport limousine vans run by Trang An and Duy Khang charge 300,000 VND to 400,000 VND ($12.00 to $16.00) per seat.
 
 Public coaches from Giap Bat Bus Station (Km 6 Giai Phong Street, 6.5 km south of Hoan Kiem) and Nuoc Ngam Bus Station (01 Ngoc Hoi Street, 8.5 km south) cost 80,000 VND to 120,000 VND ($3.20 to $4.80). Once you add an 85,000 VND ($3.40) Grab ride to Giap Bat plus a 100,000 VND ($4.00) taxi from Ninh Binh Central Bus Station (207 Le Dai Hanh Street) to Tam Coc, you pay more and spend 45 minutes longer than taking a limousine van.
 

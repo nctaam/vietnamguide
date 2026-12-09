@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1451
+word_count: 1452
 ---
 # Vietnam Train vs Flight (2026): Travel Comparison
 
@@ -57,9 +57,9 @@ On regional hops under `300 km`, commercial flights either do not exist or lose 
 
 Between `450 km` and `790 km`, evening departure schedules turn the Reunification Express into a rolling hotel. For a complete cabin breakdown, see our [Vietnam Night Trains Guide](/plan/vietnam-train-travel/).
 
-* **Hanoi to Lao Cai / Sapa (`294 km` rail, `8 hours`):** Night trains `SP3` (`22:00` departure) and `SP4` reach Lao Cai Station at `05:55 AM`, followed by a `55-minute` uphill minibus (`35 km`) to Sapa town. State-run 4-berth cabins cost `450,000–680,000 VND` (`$18–$27 USD`), while private wooden carriages (Chapa, Sapaly, Victoria) run `1,350,000–1,950,000 VND` (`$54–$78 USD`).
-* **Hanoi to Dong Hoi / Phong Nha (`522 km`, `10 hours`):** Boarding `SE1` (`20:55`), `SE3` (`19:20`), or `SE19` (`19:40`) in Hanoi puts you into Dong Hoi Station between `05:10 AM` and `06:15 AM` for `720,000–1,050,000 VND` (`$29–$42 USD`) in a 4-berth soft sleeper (`ANL`). That beats limited regional flights into Dong Hoi Airport (`VDH`), which often price at `1,250,000–2,300,000 VND` (`$50–$92 USD`).
-* **Hanoi to Hue (`688 km`, `13 hours 15 minutes`):** As detailed in our [Hanoi to Hue Transport](/plan/hanoi-to-hue-transport/) breakdown, standard VNR 4-berth sleepers on `SE3` (`19:20–08:32`) and `SE1` (`20:55–09:53`) cost `850,000–1,250,000 VND` (`$34–$50 USD`). Upgraded private tourist compartments (Lotus Train, Violette Express, Laman Express) attached to `SE19/SE20` charge `1,650,000–2,100,000 VND` (`$66–$84 USD`). By contrast, a `1 hour 15 minute` flight from Hanoi (`HAN`) to Hue (`HUI`) takes `4 to 4.5 hours` door-to-door and costs `1,100,000–2,400,000 VND` (`$44–$96 USD`).
+* **Hanoi to Lao Cai / Sapa (`294 km` rail, `8 hours`):** Night trains `SP3` (`22:00` departure) and `SP4` reach Lao Cai Station at `05:55 AM`, followed by a `55-minute` uphill minibus (`35 km`) to Sapa town. State-run 4-berth cabins cost `450,000–680,000 VND` (`$18–$27 USD`), while private wooden carriages (Chapa, Sapaly, Laman Express) run `1,350,000–1,950,000 VND` (`$54–$78 USD`).
+* **Hanoi to Dong Hoi / Phong Nha (`522 km`, `9–10 hours`):** Boarding `SE1` (`22:20`), `SE3` (`19:20`), or `SE19` (`19:40`) in Hanoi puts you into Dong Hoi Station between `05:20 AM` and `07:21 AM` for `720,000–1,050,000 VND` (`$29–$42 USD`) in a 4-berth soft sleeper (`ANL`). That beats limited regional flights into Dong Hoi Airport (`VDH`), which often price at `1,250,000–2,300,000 VND` (`$50–$92 USD`).
+* **Hanoi to Hue (`688 km`, `12–13.5 hours`):** As detailed in our [Hanoi to Hue Transport](/plan/hanoi-to-hue-transport/) breakdown, standard VNR 4-berth sleepers on `SE3` (`19:20–08:45`) and `SE1` (`22:20–10:25`) cost `850,000–1,250,000 VND` (`$34–$50 USD`). Upgraded private tourist compartments (Lotus Train, Violette Express, Laman Express) attached to `SE19/SE20` charge `1,650,000–2,100,000 VND` (`$66–$84 USD`). By contrast, a `1 hour 15 minute` flight from Hanoi (`HAN`) to Hue (`HUI`) takes `4 to 4.5 hours` door-to-door and costs `1,100,000–2,400,000 VND` (`$44–$96 USD`).
 * **Hanoi to Da Nang (`791 km`, `16 hours`):** While `SE1`, `SE3`, and `SE19` stay popular with rail enthusiasts who want to wake up for the morning Hai Van Pass crossing between `08:30 AM` and `11:30 AM`, `16 hours` onboard pushes the limit for tight 10-day itineraries. Check our [Hanoi to Da Nang Transport](/plan/hanoi-to-hue-transport/) guide if you are weighing the `1 hour 20 minute` flight into Da Nang International Airport (`DAD`, just `3.5 km` from the Dragon Bridge).
 * **HCMC to Nha Trang (`411 km`, `8–9 hours`):** The dedicated `SNT2` (`20:30` departure from Saigon Station) and `SE22` reach Nha Trang around `05:30 AM` for `620,000–980,000 VND` (`$25–$39 USD`). Flying into Cam Ranh International Airport (`CXR`) takes `1 hour 05 minutes` in the air but requires a `35 km` (`45-minute`) highway transfer into Nha Trang city.
 

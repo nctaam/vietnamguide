@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1483
+word_count: 1491
 ---
 # Where to Stay in Vung Tau (2026): Best Beaches & Hotels
 
@@ -50,7 +50,7 @@ At the southern tip of `Thùy Vân Street`, hike the **847 stone steps** up **Sm
 
 ## 2. Front Beach (`Bãi Trước / Quang Trung & Hạ Long Street`: Sunset Bay & Food Hub)
 
-Facing west across a sheltered crescent bay framed by coconut palms and anchored fishing boats, **Front Beach (`Bãi Trước`)** is the historic, culinary, and social heart of Vung Tau. **GreenlinesDP hydrofoil ferries** dock right here at **Cau Da Pier**, immediately below the **Ho May Park Cable Car (`Cáp treo Hồ Mây`, 400,000 VND** round-trip ticket to the mountaintop amusement park) and the French colonial **White Palace (`Bạch Dinh`, 15,000 VND** entry, built in 1898 as a retreat for Governor-General Paul Doumer).
+Facing west across a sheltered crescent bay framed by coconut palms and anchored fishing boats, **Front Beach (`Bãi Trước`)** is the historic, culinary, and social heart of Vung Tau. **GreenlinesDP hydrofoil ferries** dock right here at **Cau Da Pier**, immediately below the **Ho May Park Cable Car (`Cáp treo Hồ Mây`, 500,000 VND** adult all-day cable car and park ticket; `~475,000 VND` online) and the French colonial **White Palace (`Bạch Dinh`, 30,000 VND** entry effective Oct 1, 2026 under HCMC Res. `29/2026/NQ-HĐND`, built in 1898 as a retreat for Governor-General Paul Doumer).
 
 ### Top Hotels in Front Beach
 * **Fusion Suites Vung Tau (`2 Trương Công Định`)**: Located one block behind the Front Beach park, this wellness-focused lifestyle hotel features light-filled suites, multi-level swimming pools, a 19th-floor rooftop infinity pool gazing over the entire bay, and spa treatments available on-site (**2,200,000–3,800,000 VND / $88–$152 USD**).

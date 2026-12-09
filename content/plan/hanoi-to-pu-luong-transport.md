@@ -14,14 +14,14 @@ word_count: 1586
 Reaching Pu Luong Nature Reserve in Ba Thuoc and Quan Hoa districts of Thanh Hoa Province requires covering 160 km to 180 km southwest of Hanoi over 4 hours to 4.5 hours. No train stops near the reserve. Public interprovincial coaches stop at lowland district towns 18 km away from the terraced valleys. Travelers leaving Hanoi must choose between three practical road methods: direct 11-seat to 16-seat tourist limousine shuttles via Mai Chau, private 4-seat or 7-seat car charters, or self-guided motorbike loops along either the high-altitude National Highway 6 (QL6) corridor or the lowland Ho Chi Minh Trail via Cam Thuy and Canh Nang.
 
 Two distinct highway approaches feed into the reserve's spine road, **National Highway 15C (QL15C)**:
-- **The Northern Highland Route (165 km, 4.0 to 4.5 hours)**: Follows CT08 Thang Long Boulevard (30 km), the Hoa Lac - Hoa Binh Expressway (26 km), and QL6 over the 1,000 m Thung Khe Pass (White Rock Pass) to Tong Dau T-junction. Vehicles then turn south on QL15 through Mai Chau and Co Luong before climbing QL15C past Lung Cao (Son Ba Muoi Turnoff) into **Ban Don** and **Bam Bam / Hieu Village**. All tourist eco-buses use this route.
+- **The Northern Highland Route (165 km, 4.0 to 4.5 hours)**: Follows CT03 Thang Long Boulevard (30 km), the Hoa Lac - Hoa Binh Expressway (26 km), and QL6 over the 1,000 m Thung Khe Pass (White Rock Pass) to Tong Dau T-junction. Vehicles then turn south on QL15 through Mai Chau and Co Luong before climbing QL15C past Lung Cao (Son Ba Muoi Turnoff) into **Ban Don** and **Bam Bam / Hieu Village**. All tourist eco-buses use this route.
 - **The Southern Lowland Route (180 km, 4.25 to 4.75 hours)**: Follows the Ho Chi Minh Highway (Duong Ho Chi Minh) south through Xuan Mai, Cuc Phuong periphery, and **Cam Thuy**, turning west on QL217 to **Canh Nang town** (Ba Thuoc District) before ascending QL15C from the southeast. Local buses from Giap Bat and My Dinh stations and heavy rain-season private cars favor this lower-gradient road.
 
 ```
 [Hanoi Old Quarter / Hanoi Opera House]
        │
        ├──► NORTHERN HIGHLAND ROUTE (165 km - Used by Eco-Bus & Limousines)
-       │      ├─► CT08 Thang Long Blvd (30 km) + Hoa Lac - Hoa Binh Expy (26 km)
+       │      ├─► CT03 Thang Long Blvd (30 km) + Hoa Lac - Hoa Binh Expy (26 km)
        │      ├─► QL6 via Cao Phong & Tan Lac over Thung Khe Pass (1,000 m, 62 km)
        │      ├─► Tong Dau T-Junction ──► QL15 south via Mai Chau & Co Luong (22 km)
        │      └─► Climb QL15C via Lung Cao / Son Ba Muoi (25 km) ──► [Ban Don / Pu Luong]
@@ -82,7 +82,7 @@ Experienced riders can complete a loop by entering via Mai Chau (QL6 + QL15C) an
 > **QL15C & Son Ba Muoi 18% Gradient Hazard**: The northern entry along QL15C near Lung Cao (and the side climb to Son Ba Muoi (three highland villages at 1,200 m elevation)) features 15% to 18% blind hairpin gradients and steep downhill engine-braking zones. Never ride a 110cc/125cc automatic belt scooter (Honda Vision, Lead, or AirBlade) here. Rent a manual 150cc bike (Honda XR150L) or geared 110cc/125cc semi-automatic (Honda Wave or Future) to descend in 1st or 2nd gear without brake fade.
 
 Follow these motorbike checkpoints:
-1. **Outbound via QL6 and Mai Chau (165 km, 5 hours)**: Exit Hanoi on the outer service road (duong gom) of CT08 Thang Long Boulevard (entering the car expressway lanes triggers a 2,500,000 VND / $100.00 fine). Follow QL6 over the 1,000 m Thung Khe Pass, and refuel at Tong Dau or Co Luong before climbing QL15C.
+1. **Outbound via QL6 and Mai Chau (165 km, 5 hours)**: Exit Hanoi on the outer service road (duong gom) of CT03 Thang Long Boulevard (entering the car expressway lanes triggers a 2,500,000 VND / $100.00 fine). Follow QL6 over the 1,000 m Thung Khe Pass, and refuel at Tong Dau or Co Luong before climbing QL15C.
 2. **Return via Canh Nang and Ho Chi Minh Trail (180 km, 4.75 hours)**: Descend QL15C southeast past Cham Stream into Canh Nang, ride QL217 east for 22 km to Cam Thuy, and cruise north on the two-lane Ho Chi Minh Highway back to Xuan Mai and Hanoi.
 
 ## Step-by-Step Booking and Arrival Protocol

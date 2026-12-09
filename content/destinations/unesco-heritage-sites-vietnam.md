@@ -6,12 +6,12 @@ description: "Choose which UNESCO heritage sites in Vietnam fit your route, with
 travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 9
-word_count: 1870
+reading_time_minutes: 10
+word_count: 1909
 ---
 # UNESCO Heritage Sites in Vietnam: 2026 Route Guide
 
-Vietnam holds nine inscribed **UNESCO World Cultural and Natural Heritage Sites**, divided geographically between the Red River Delta and Gulf of Tonkin in the north, the Annamite karst mountains of the North-Central coast, and the former royal and maritime capitals of Central Vietnam. Following the September 2023 World Heritage Committee boundary expansion that merged **Cat Ba Archipelago** into the **Ha Long Bay** inscription and the July 12, 2025 inscription of the **Yen Tu – Vinh Nghiem – Con Son, Kiep Bac Complex of Monuments and Landscapes** (Vietnam's first serial cultural property across Quang Ninh, Bac Ninh, and Hai Phong), Vietnam now protects six Cultural Sites, two Natural Sites, and one Mixed Cultural and Natural Site (**Trang An Landscape Complex**), alongside four UNESCO Global Geoparks in the northern and central highlands.
+Vietnam holds nine inscribed **UNESCO World Cultural and Natural Heritage Sites**, divided geographically between the Red River Delta and Gulf of Tonkin in the north, the Annamite karst mountains of the North-Central coast, and the former royal and maritime capitals of Central Vietnam. Following the September 2023 World Heritage Committee boundary expansion that merged **Cat Ba Archipelago** into the **Ha Long Bay** inscription and the July 12, 2025 inscription of the **Yen Tu – Vinh Nghiem – Con Son, Kiep Bac Complex of Monuments and Landscapes** (Vietnam's first serial cultural property across Quang Ninh, Bac Ninh, and Hai Phong), Vietnam now protects six Cultural Sites, two Natural Sites, and one Mixed Cultural and Natural Site (**Trang An Landscape Complex**), alongside four UNESCO Global Geoparks and twelve UNESCO World Biosphere Reserves (including **Phong Nha–Kẻ Bàng**, designated Vietnam's 12th Biosphere Reserve on June 5, 2026).
 
 Trying to visit all nine World Heritage sites on a standard 10-to-14-day itinerary forces excessive highway and airport transfers while duplicating similar historical eras or karst formations. This 2026 field guide organizes every inscribed UNESCO site by geographic cluster, verified 2026 entrance fees in Vietnamese Dong (VND), minimum time commitment, and practical skip-or-prioritize rules so you can select the exact heritage stops that fit your route.
 
@@ -25,7 +25,7 @@ Trying to visit all nine World Heritage sites on a standard 10-to-14-day itinera
 | **Trang An Landscape Complex** | Mixed Cultural & Natural (2014) | Ninh Binh / Tam Coc (95 km from Hanoi) | `300,000 VND` (`~$11.55 USD`) per passenger (`3-hour` sampan) | 1 to 2 Days | **Tier 1 Essential** (Best regulated river-cave boat operation in Vietnam) |
 | **Imperial Citadel of Thang Long** | Cultural (2010) | Ba Dinh District, Hanoi (`19C Hoàng Diệu`) | `100,000 VND` (`~$4.00 USD`) per adult | 1.5 to 2.5 Hours | **Tier 2 Selective** (High historical value for 1967 D67 War Bunker & archaeology) |
 | **Citadel of the Ho Dynasty** | Cultural (2011) | Vinh Loc, Thanh Hoa (150 km south of Hanoi) | `40,000 VND` (`~$1.55 USD`) per adult | 1.5 Hours (+ 4h detour) | **Tier 3 Specialist** (Skip on first trips unless driving QL217 to Pu Luong) |
-| **Yen Tu – Vinh Nghiem – Con Son, Kiep Bac Complex** | Cultural (2025) | Quang Ninh, Bac Ninh & Hai Phong (`130 km` east of Hanoi) | `40,000 VND` Yen Tu site fee (`290k–380k VND` optional cable car) | 1 Day (en route to Ha Long) | **Tier 2 Cultural Add-On** (Birthplace of 13th-century Truc Lam Zen Buddhism) |
+| **Yen Tu – Vinh Nghiem – Con Son, Kiep Bac Complex** | Cultural (2025) | Quang Ninh, Bac Ninh & Hai Phong (`130 km` east of Hanoi) | `0 VND` Yen Tu site entry (waived `2026–2028`); `390,000 VND` optional 2-stage cable car | 1 Day (en route to Ha Long) | **Tier 2 Cultural Add-On** (Birthplace of 13th-century Truc Lam Zen Buddhism) |
 | **Phong Nha-Ke Bang National Park** | Natural (2003 / 2015) | Son Trach, Quang Tri (formerly Quang Binh; 45 km from Dong Hoi) | `150,000–270,000 VND` show caves (`2M–80M VND` treks) | 2 to 4 Days | **Tier 1 Essential for Active Travelers** (Asia's oldest karst cave systems) |
 | **Complex of Hue Monuments** | Cultural (1993) | Hue City (100 km north of Da Nang) | `200,000 VND` Imperial City (`530,000 VND` 4-site combo pass) | 1 to 2 Days | **Tier 1 Essential** (Restored Kiến Trung Palace + Nguyen royal tombs) |
 | **Hoi An Ancient Town** | Cultural (1999) | Da Nang City, formerly Quang Nam (30 km south of Da Nang Airport) | `120,000 VND` (`~$4.60 USD`) heritage ticket (5 sight coupons) | 2 to 3 Days | **Tier 1 Essential** (Best walked at `06:00–08:30 AM` and after `19:00`) |
@@ -49,7 +49,7 @@ Located 95 kilometers south of Hanoi (`1.5 to 2 hours` via Expressway CT01), **T
 
 ### 3. Imperial Citadel of Thang Long, Hanoi (Cultural Heritage, Inscribed 2010)
 Situated at `19C Hoàng Diệu` in Ba Dinh District, this complex served as the continuous seat of northern Vietnamese political power for more than 1,000 years—from the Ly Dynasty (`1010 AD`) through the Tran and Le dynasties to the North Vietnamese military high command during the American War.
-- **Admission & Hours**: **`100,000 VND` (`~$4.00 USD`) per adult**, open **`08:00 to 17:00`** daily (closed Mondays for maintenance).
+- **Admission & Hours**: **`100,000 VND` (`~$4.00 USD`) per adult**, open daily **`08:00 to 17:00`** (including Mondays).
 - **What Is Actually Worth Seeing**: While many surface palaces were destroyed in the late 19th century, three specific zones justify a 90-minute visit: the **18 Hoang Dieu Archaeological Excavation Pit** (displaying stacked brick foundations, drainage conduits, and ceramic roof tiles from the 7th to 19th centuries), the **Doan Mon Southern Gate**, and the underground **D67 Revolutionary Command Bunker (`Nhà và Hầm D67`)**, built with 1.5-meter reinforced concrete to shelter General Vo Nguyen Giap and the Politburo between 1967 and 1975.
 
 ### 4. Citadel of the Ho Dynasty, Thanh Hoa (Cultural Heritage, Inscribed 2011)
@@ -58,7 +58,7 @@ Built in 1397 under reformer Ho Quy Ly along the Ma River basin in Vinh Loc Dist
 
 ### 5. Yen Tu – Vinh Nghiem – Con Son, Kiep Bac Complex (Cultural Heritage, Inscribed July 2025)
 Inscribed on July 12, 2025 at the 47th UNESCO World Heritage Committee session, this 12-component serial cultural property spans **Quang Ninh, Bac Ninh, and Hai Phong** (`115–135 km` east of Hanoi along the Ha Long Bay highway corridor). Centered on sacred **Yen Tu Mountain (`1,068m`)**, the complex preserves 13th-to-14th-century Tran Dynasty pagodas, wooden printing-block archives at Vinh Nghiem Pagoda, and forest shrines tied to monk-king Tran Nhan Tong and **Truc Lam Zen Buddhism**.
-- **Admission & Routing**: Yen Tu scenic entrance costs **`40,000 VND` (`~$1.55 USD`)** per adult, with optional two-stage cable cars (`290,000–380,000 VND` round-trip) bypassing steep granite pilgrimage stairs to Dong Pagoda. It pairs smoothly as a half-day cultural stop between Hanoi and Ha Long Bay.
+- **Admission & Routing**: Under **Quang Ninh Resolution `101/2026/NQ-HĐND`**, Yen Tu scenic site entrance is **waived (`0 VND` free)** for three years from **February 5, 2026 through December 31, 2028**; optional two-stage round-trip cable cars (`390,000 VND` adult covering both Hoa Yen and An Ky Sinh stages plus electric buggy) bypass the steep granite pilgrimage stairs to Dong Pagoda. It pairs smoothly as a half-day cultural stop between Hanoi and Ha Long Bay.
 
 > [!TIP]
 > **Avoiding Karst Fatigue in the North**: Do not book three back-to-back single-night stops in Ha Long Bay, Cat Ba, and Ninh Binh in the same 72-hour window. Pair **one marine karst stay** (a 2-day Lan Ha Bay / Bai Tu Long cruise or Cat Ba Island base) with **one terrestrial karst stay** (2 nights in Tam Coc or Trang An, Ninh Binh) so you spend your time on the water and cycling trails rather than inside transfer vans.

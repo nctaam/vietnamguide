@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1571
+word_count: 1573
 ---
 Traveling south from Hanoi to the former imperial capital of Hue covers a 660 km highway corridor along the CT01 North-South Expressway and National Route 1A, or a 688 km rail journey along the Reunification Express trunk line. Because that distance sits right at the threshold where daytime overland transit consumes a full vacation day, most travelers choose between three primary options: boarding an evening sleeper train from central Hanoi (13 to 13.5 hours), catching a direct domestic flight into Phu Bai International Airport (1 hour 15 minutes in the air), or booking an overnight VIP 22-cabin sleeper bus (12 to 13.5 hours).
 
@@ -17,10 +17,10 @@ Each mode carries distinct trade-offs in terminal access, sleep quality, and tot
 [Hanoi City Center / Hoan Kiem District]
    │
    ├─► OVERNIGHT SLEEPER TRAIN (688 km | 13.0 - 13.5 hours)
-   │     ├── Depart: Hanoi Railway Station (120 Le Duan) at 19:20 (SE3), 19:40 (SE19), 20:50 (SE1)
+   │     ├── Depart: Hanoi Railway Station (120 Le Duan) at 19:20 (SE3), 19:40 (SE19), 22:20 (SE1)
    │     ├── VNR 4-Berth ANL: 850,000 - 1,250,000 VND ($34 - $50 USD)
    │     ├── Tourist Carriages (Lotus / Violette / Livitrans): 1,650,000 - 2,100,000 VND ($66 - $84 USD)
-   │     └── Arrive: Hue Railway Station (02 Bui Thi Xuan) at 08:45 - 09:50 (1.8 km from Citadel)
+   │     └── Arrive: Hue Railway Station (02 Bui Thi Xuan) at 08:45 - 10:25 (1.8 km from Citadel)
    │
    ├─► DIRECT DOMESTIC FLIGHT (1 hour 15 minutes air | 4.0 hours door-to-door)
    │     ├── Depart: Noi Bai Airport (HAN Terminal T1) via Bus 86 (45,000 VND) or Grab (300,000 VND)
@@ -53,7 +53,7 @@ Three evening departures dominate the Hanoi-to-Hue timetable:
 
 * **SE3 Express**: Departs Hanoi at 19:20 and arrives in Hue at 08:45 the next morning (13 hours 25 minutes). Flagship north-south service with upgraded third-generation Vietnam Railways carriages.
 * **SE19 Regional Tourist Train**: Departs Hanoi at 19:40 and arrives in Hue at 09:15 (13 hours 35 minutes). Terminates in Da Nang, ensuring calm boarding in Hanoi and strong punctuality.
-* **SE1 Express**: Departs Hanoi at 20:50 and arrives in Hue at 09:50 (13 hours). Ideal if you want a full dinner in Hanoi before heading to 120 Le Duan around 20:15.
+* **SE1 Express**: Departs Hanoi at 22:20 and arrives in Hue at 10:25 (12 hours 05 minutes). Ideal if you want a full dinner in Hanoi before heading to 120 Le Duan around 21:40.
 * **Daytime Alternatives (SE7 and SE5)**: SE7 departs at 06:00 (arriving 19:50, 13 hours 50 minutes) and SE5 departs at 08:50 (arriving 22:40, 13 hours 50 minutes).
 
 ### Vietnam Railways (VNR) vs. Private Tourist Carriages

@@ -67,7 +67,7 @@ If you suffer from bus motion sickness or prefer spacious railway carriages, tak
 - **Option A: Private Taxi / GrabCar (380,000–450,000 VND / $15.20–$18.00 USD)**: Takes **45 to 50 minutes** door-to-door from your Son Trach hotel directly to the front plaza of **Dong Hoi Station (*Ga Đồng Hới*, Tiểu khu 4, Nam Lý Ward)**.
 - **Option B: Public Bus B4 (35,000–45,000 VND / $1.40–$1.80 USD per person)**: Flag down the yellow-and-green **Bus B4** anywhere along the main road (DT20) in Phong Nha between **05:30 AM and 17:00** (runs every 60 minutes). Tell the conductor *"Ga Đồng Hới"*; the bus drops you on Ly Thuong Kiet / Truong Phap street in Dong Hoi (a 50,000 VND / 8-minute taxi hop from the train station), taking **70 to 80 minutes** total.
 
-### Step 2: Board the Reunification Express Train from Dong Hoi (VDH) to Hue (HUE)
+### Step 2: Board the Reunification Express Train from Dong Hoi Station (*Ga Đồng Hới*) to Hue Station (*Ga Huế*)
 - **Distance & Duration**: **166 kilometers** by rail, taking **3 hours 00 minutes to 3 hours 25 minutes**.
 - **Best Daytime Departures from Dong Hoi Station (2026 Schedule)**:
   - **Train SE7**: Departs Dong Hoi at **15:20** -> Arrives Hue Station at **18:40**.

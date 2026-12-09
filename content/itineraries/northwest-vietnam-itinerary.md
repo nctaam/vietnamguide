@@ -46,7 +46,7 @@ NORTHWEST VIETNAM 6-TO-8-DAY DUAL-CORRIDOR BLUEPRINT
 
 | Day | Overnight Base | Highway Corridor | Distance & Drive Time | Primary Landmarks & Verified Tariffs |
 | :--- | :--- | :--- | :--- | :--- |
-| **Day 1** | Mai Chau Valley (Lac / Pom Coong) | Hanoi -> `CT02` -> `QL6` Hoa Binh -> Thung Khe Pass -> Mai Chau | `140 km` / `3.5 hrs` | Thung Khe White Stone Pass (`1,000m`), Chieu Cave (`1,200 steps`), cycling White Thai rice paddies |
+| **Day 1** | Mai Chau Valley (Lac / Pom Coong) | Hanoi -> `CT03` -> `QL6` Hoa Binh -> Thung Khe Pass -> Mai Chau | `140 km` / `3.5 hrs` | Thung Khe White Stone Pass (`1,000m`), Chieu Cave (`1,200 steps`), cycling White Thai rice paddies |
 | **Day 2** | Pu Luong Nature Reserve (Don Village) | Mai Chau -> Co Luong (`QL15C`) -> Cham Stream -> Don Village | `45 km` / `1.5 hrs` | Giant bamboo waterwheels (`30,000 VND`), Suoi Cham bamboo rafting (`100,000 VND`), Kho Muong Cave |
 | **Day 3 (8-Day)** | Nghia Lo or Tu Le (Lao Cai, formerly Yen Bai) | Pu Luong -> Mai Chau -> Moc Chau (`QL6`) -> Phu Yen (`QL37`) -> Nghia Lo (`QL32`) | `235 km` / `6.0 hrs` | Moc Chau heart tea hills, Black River reservoir bridge (`Cầu Tạ Khoa`), Tu Le hot springs & green rice |
 | **Day 4 (8-Day)** | Mu Cang Chai Town / La Pan Tan | Tu Le -> **Khau Pha Pass** (`QL32`) -> La Pan Tan -> Sang Nhu | `50 km` / `2.0 hrs` | Khau Pha Pass (`1,200m`), Raspberry Hill (`Đồi Mâm Xôi`, `xe ôm` `100,000 VND`), Horseshoe Hill (`Đồi Móng Ngựa`) |
@@ -61,7 +61,7 @@ NORTHWEST VIETNAM 6-TO-8-DAY DUAL-CORRIDOR BLUEPRINT
 ## Days 1 & 2: Mai Chau Valley & Pu Luong Nature Reserve (`QL6` & `QL15C`)
 
 ### Day 1: Crossing Thung Khe Pass into Mai Chau (`140 km`)
-Depart Hanoi's Old Quarter at `07:30` by 9-seat VIP limousine (`250,000–300,000 VND` per seat) or private SUV heading west along the `CT02` Thang Long Boulevard to Hoa Binh. Climbing along National Highway `QL6`, stop at `10:00` atop **Thung Khe Pass (`Đèo Thung Khe` / `Đèo Đá Trắng`, `1,000 meters`)**, where road construction exposed chalk-white limestone cliffs overlooking the green floor of Mai Chau Valley. Grab a roadside snack of roasted corn and boiled sugarcane (`15,000–25,000 VND`) from Muong vendors before descending the final switchbacks to the **Mai Chau Flagpole viewpoint**.
+Depart Hanoi's Old Quarter at `07:30` by 9-seat VIP limousine (`250,000–300,000 VND` per seat) or private SUV heading west along the `CT03` Thang Long Boulevard to Hoa Binh. Climbing along National Highway `QL6`, stop at `10:00` atop **Thung Khe Pass (`Đèo Thung Khe` / `Đèo Đá Trắng`, `1,000 meters`)**, where road construction exposed chalk-white limestone cliffs overlooking the green floor of Mai Chau Valley. Grab a roadside snack of roasted corn and boiled sugarcane (`15,000–25,000 VND`) from Muong vendors before descending the final switchbacks to the **Mai Chau Flagpole viewpoint**.
 
 Check into a wooden White Thai stilt house in **Pom Coong** or **Na Phon** village (avoiding the busier souvenir stalls of central Lac Village) or an infinity-pool lodge like Mai Chau Ecolodge by `11:30`. Spend the afternoon pedaling a flat `12 km` bicycle circuit (`50,000 VND` rental) along narrow concrete dike paths connecting **Lac, Pom Coong, Chieng Chau, and Na Meo** villages, where women weave cotton brocade on under-house looms. Before sunset, climb the `1,200` stone steps up **Chieu Cave (`Hang Chiều`, `20,000 VND` ticket)** for a west-facing panorama across the valley floor.
 

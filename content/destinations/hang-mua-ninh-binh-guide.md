@@ -100,7 +100,7 @@ Hang Mua sits at the dead-end of a 1.8 km paved village lane branching west off 
 
 - **Trang An Wharf Corridor (4.0 km)**: 8 minutes south via Tràng An Boulevard by taxi (70,000 VND to 100,000 VND, or $2.80 to $4.00 USD) or 16 minutes by bicycle along flat karst-bordered lanes.
 
-- **Ninh Binh Railway Station & Bus Terminal (5.5 km to 6.0 km)**: Reunification Express trains SE1, SE3, SE5, SE7, and SE19 from Hanoi Station (115 Le Duan) cover the 115 km rail track in 2.2 hours (soft seat 110,000 VND to 160,000 VND, or $4.40 to $6.40 USD; 4-berth sleeper 210,000 VND, or $8.40 USD). Outside Ga Ninh Bình, a 12 minutes taxi to Hang Mua costs 90,000 VND to 130,000 VND ($3.60 to $5.20 USD), and the luggage office next to the Hang Mua ticket booth stores backpacks for 20,000 VND ($0.80 USD) per bag.
+- **Ninh Binh Railway Station & Bus Terminal (5.5 km to 6.0 km)**: Reunification Express trains SE1, SE3, SE5, SE7, and SE19 from Hanoi Station (120 Le Duan) cover the 115 km rail track in 2.2 hours (soft seat 110,000 VND to 160,000 VND, or $4.40 to $6.40 USD; 4-berth sleeper 210,000 VND, or $8.40 USD). Outside Ga Ninh Bình, a 12 minutes taxi to Hang Mua costs 90,000 VND to 130,000 VND ($3.60 to $5.20 USD), and the luggage office next to the Hang Mua ticket booth stores backpacks for 20,000 VND ($0.80 USD) per bag.
 
 ```
 [Tam Coc Pier] ---> (3.7 km rural paved road) ---> [Khe Ha Village Turnoff]

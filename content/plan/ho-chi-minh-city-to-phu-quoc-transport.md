@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1513
+word_count: 1550
 ---
 # Ho Chi Minh City to Phu Quoc: Flights, Sleeper Buses, and Fast Ferries (2026 Guide)
 
@@ -33,9 +33,9 @@ Flying is the fastest, most reliable link between southern Vietnam's commercial 
 
 ### Terminal Assignments and Ground Access at SGN
 
-Domestic flights at Tan Son Nhat International Airport (SGN), located 8 km north of District 1, operate across Domestic Terminal T1 and Domestic Terminal T3. Check your e-ticket carrier code carefully. Vietnam Airlines Group and Vietravel Airlines consolidate domestic trunk operations through Terminal T3, whereas VietJet Air utilizes Terminal T1.
+Domestic flights at Tan Son Nhat International Airport (SGN), located 8 km north of District 1, operate across Domestic Terminal T1 and Domestic Terminal T3. Check your e-ticket carrier code carefully. Vietnam Airlines Group, Sun PhuQuoc Airways (9G), and Vietravel Airlines consolidate domestic trunk operations through Terminal T3, whereas VietJet Air utilizes Terminal T1.
 
-From central District 1 (Ben Thanh Market or Pham Ngu Lao Street), a metered Vinasun or Mai Linh 4-seat taxi to SGN costs 140,000–190,000 VND ($5.60–$7.60 USD) and takes 25 to 45 minutes. Solo travelers can ride Airport Bus #109 from Saigon Bus Station (23/9 Park) to the domestic terminals for 15,000 VND ($0.60 USD) between 05:45 and 23:30. Arrive at least 90 minutes prior to takeoff; domestic check-in counters close strictly 40 minutes before departure.
+From central District 1 (Ben Thanh Market or Pham Ngu Lao Street), a metered Vinasun or Mai Linh 4-seat taxi to SGN costs 140,000–190,000 VND ($5.60–$7.60 USD) and takes 25 to 45 minutes. Solo travelers departing Terminal T3 can ride Electric Bus #109 from Saigon Bus Station (23/9 Park) directly to Domestic Terminal T3 for 15,000 VND ($0.60 USD) between 05:30 and 22:30 (passengers departing T1 can take City Bus #152, 0 VND free through Dec 31, 2026 via tap/QR validation, or use the free inter-terminal shuttle between T1 and T3). Arrive at least 90 minutes prior to takeoff; domestic check-in counters close strictly 40 minutes before departure.
 
 ### Airfares and Baggage Allowances
 

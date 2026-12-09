@@ -19,7 +19,7 @@ The secret to a calm, deeply rewarding 48-hour stay lies in neighborhood cluster
           48-HOUR HANOI GEOGRAPHIC CLUSTERING BLUEPRINT
 ==================================================================
 DAY 1: HOAN KIEM, DYNASTIC CORE & THE 36 GUILD STREETS
-08:00 - Hoan Kiem Lake Morning Walk & Ngoc Son Temple (30k VND)
+08:00 - Hoan Kiem Lake Morning Walk & Ngoc Son Temple (50k VND)
 09:30 - Temple of Literature (Van Mieu) & Stone Stelae (70k VND)
 12:00 - Charcoal Bun Cha Lunch & Cafe Giang Egg Coffee (105k VND)
 14:00 - Hoa Lo Prison Relic & Audio Tour (100k VND combined)
@@ -109,7 +109,7 @@ Take an early Grab car (45,000 VND) to **Ba Dinh Square**, where Ho Chi Minh rea
 You will pass the grand mustard-yellow 1906 French Governor-General's Palace, which Ho Chi Minh declined to live in, before reaching his modest timber **Stilt House** (*Nha San Bac Ho*), built in 1958 beside a quiet carp pond shaded by mango and pomelo trees. Exit past the **One Pillar Pagoda** (*Chua Mot Cot*), originally constructed in 1049 by Emperor Ly Thai Tong in the shape of a lotus blossom rising from a square pond.
 
 > [!WARNING]
-> **Monday Closure Rule**: Several state monuments and museums in Hanoi (including the Ho Chi Minh Mausoleum, the Imperial Citadel of Thang Long, the Vietnam Museum of Ethnology, and the Vietnam Fine Arts Museum) are **closed on Mondays** (and the Mausoleum is also closed on Fridays). If Day 2 of your trip falls on a Monday, swap the Museum of Ethnology from Day 2 with the Temple of Literature and Hoa Lo Prison on Day 1, as both the Temple of Literature and Hoa Lo Prison remain open 7 days a week.
+> **Monday Closure Rule**: Several state monuments and museums in Hanoi (including the Ho Chi Minh Mausoleum, the Vietnam Museum of Ethnology, the Vietnam Military History Museum, and the Vietnam Fine Arts Museum) are **closed on Mondays** (and the Mausoleum and Military History Museum are also closed on Fridays). If Day 2 of your trip falls on a Monday, swap the Museum of Ethnology from Day 2 with the Temple of Literature, Imperial Citadel of Thang Long, and Hoa Lo Prison on Day 1, as all three remain open 7 days a week.
 
 ### 10:30 – Vietnam Museum of Ethnology
 

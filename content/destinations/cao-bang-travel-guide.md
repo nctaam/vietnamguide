@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 13
-word_count: 2511
+word_count: 2531
 ---
 # Cao Bang Travel Guide: Ban Gioc Waterfall & Loop Routes
 
@@ -51,7 +51,7 @@ The reference matrix below outlines verified 2026 admission fees in VND and USD,
 | **Truc Lam Ban Gioc Pagoda** | 84.5 km northeast (500 m from falls, 5 mins) | 0 VND ($0.00 USD) free entry; parking 10,000 VND ($0.40 USD) | 150 stone steps (15 minutes climb) to panoramic border overlook |
 | **Angel Eye Mountain (`Núi Mắt Thần`)** | 32 km northeast (50 minutes via QL3 & DT205) | 0 VND ($0.00 USD) entry; parking 10,000 VND ($0.40 USD) | 50 m circular rock tunnel piercing a 200 m karst peak; 15 hectares meadow |
 | **Thang Hen Lake (`Hồ Thang Hen`)** | 35 km northeast (3 km from Angel Eye, 10 mins) | 50,000 VND ($2.00 USD) adult; boat 50,000 VND ($2.00 USD) | Largest of 36 interconnected subterranean karst lakes at 600 m elevation |
-| **Pac Bo Sanctuary (`Khu Di Tích Pác Bó`)** | 52 km northwest (80 minutes via DT203) | 45,000 VND ($1.80 USD) entry + 20,000 VND ($0.80 USD) electric buggy | Open 07:30 to 17:00 (9.5 hours); 2.0 km riverside walk along Lenin Stream |
+| **Pac Bo Sanctuary (`Khu Di Tích Pác Bó`)** | 52 km northwest (80 minutes via DT203) | 0 VND ($0.00 USD) free site entry (eff. July 4, 2026) + 20,000 VND ($0.80 USD) optional electric buggy | Open 07:30 to 17:00 (9.5 hours); 2.0 km riverside walk along Lenin Stream |
 | **Khau Coc Cha 14-Tier Pass** | 115 km northwest (3.0 hours via QL4A & DT204) | 0 VND ($0.00 USD) public highway; tea stall parking 10,000 VND ($0.40) | 14 stacked hairpin switchbacks over 2.5 km; 1.2 km viewpoint hike (30 mins) |
 | **Semi-Automatic Motorbike Rental** | Cao Bang City Center (Kim Dong Street) | 150,000 VND to 200,000 VND ($6.00 to $8.00 USD) per 24 hours | 110cc Honda Wave Alpha or Blade; 2,000,000 VND ($80.00 USD) deposit or ID |
 | **Hanoi to Cao Bang Bus / Limousine** | 285 km (5.5 hours limousine / 6.5 hours bus) | 320,000 VND to 450,000 VND ($12.80 to $18.00 USD) one-way | Departs My Dinh Station or Old Quarter via CT07 and QL3 over Deo Gio Pass |
@@ -112,7 +112,7 @@ Just 3.0 km (8 minutes ride) uphill from Angel Eye Mountain sits **Thang Hen Lak
 West of Cao Bang City, the landscape transitions into steep border gorges and 1,900 meters granite massifs.
 
 ### 1. Pac Bo Historical Complex (`Khu Di Tích Pác Bó`, 52 km northwest via DT203)
-Located 80 minutes northwest of Cao Bang City at the end of paved road DT203 (1.0 km from the Chinese border in Ha Quang district), **Pac Bo** is where Ho Chi Minh crossed Border Marker 108 into Vietnam on January 28, 1941, after 30 years abroad. Visitors pay 45,000 VND ($1.80 USD) entry plus 20,000 VND ($0.80 USD) for the 1.5 km round-trip electric buggy to the streamhead. A 2.0 km paved trail follows the mineral-rich turquoise **Lenin Stream** (`Suối Lê-nin`, 1.5 meters deep with 100% bottom visibility) to the base of **Karl Marx Mountain** (`Núi Các Mác`), the stone worktable (`Bàn Đá`), and **Coc Bo Cave** (`Hang Cốc Bó`, 15 square meters), plus a 1.5 km steep forest hike (45 minutes) up to **Milestone 108** on the Chinese ridge.
+Located 80 minutes northwest of Cao Bang City at the end of paved road DT203 (1.0 km from the Chinese border in Ha Quang district), **Pac Bo** is where Ho Chi Minh crossed Border Marker 108 into Vietnam on January 28, 1941, after 30 years abroad. Under **Cao Bang Resolution 12/2026/NQ-HĐND** (effective July 4, 2026), admission to Special National Relics including Pac Bo is **0 VND ($0.00 USD) free**, with an optional 20,000 VND ($0.80 USD) fee for the 1.5 km round-trip electric buggy to the streamhead. A 2.0 km paved trail follows the mineral-rich turquoise **Lenin Stream** (`Suối Lê-nin`, 1.5 meters deep with 100% bottom visibility) to the base of **Karl Marx Mountain** (`Núi Các Mác`), the stone worktable (`Bàn Đá`), and **Coc Bo Cave** (`Hang Cốc Bó`, 15 square meters), plus a 1.5 km steep forest hike (45 minutes) up to **Milestone 108** on the Chinese ridge.
 
 ### 2. Khau Coc Cha 14-Tier Pass (`Đèo Khau Cốc Chà`, 115 km northwest via QL4A & DT204)
 Situated between Xuan Truong commune and Bao Lac town on road DT204, **Khau Coc Cha Pass** is northern Vietnam's most vertically stacked mountain road. Built between 2009 and 2011 to replace a 0.8 m horse track, the 2.5 km paved road climbs 500 vertical meters from 600 meters to 1,100 meters elevation across **14 tight 180-degree hairpin tiers** (totaling 15 curves including the base).
@@ -148,7 +148,7 @@ CAO BANG UNESCO GEOPARK 3-DAY MOTORBIKE CIRCUIT (295 KM)
 │   ├── 10:30: Arrive Ban Gioc for peak dam water release (45,000 VND entry + 50,000 VND / $2.00 raft)
 │   └── 13:30: Climb Truc Lam Pagoda (150 steps, 0 VND); ride 85 km back to Cao Bang City by 17:00
 └── Day 3: Cao Bang City -> Pac Bo Sanctuary -> Khau Coc Cha Pass or Hanoi Return (105 km, 3.5 hrs)
-    ├── 07:30: Ride 52 km northwest on DT203 to Pac Bo & Lenin Stream (45,000 VND + 20,000 VND tram)
+    ├── 07:30: Ride 52 km northwest on DT203 to Pac Bo & Lenin Stream (0 VND free entry + 20,000 VND optional tram)
     ├── 12:30: Return to Cao Bang City for Pho Chua Quyen lunch (45,000 VND / $1.80 USD)
     └── 14:30: Board 5.5 hours VIP Limousine to Hanoi (420,000 VND / $16.80) OR ride 115 km west to Bao Lac
 ```

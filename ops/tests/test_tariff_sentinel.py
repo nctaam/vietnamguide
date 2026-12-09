@@ -764,6 +764,78 @@ class TariffSentinelTests(unittest.TestCase):
             clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
             self.assertTrue(clean_res['passed'], f"Valid Round 12 facts triggered false positive: {clean_res}")
 
+    def test_vietnamese_diacritic_folding_and_round13_drifts(self):
+        """Regression test for global Vietnamese diacritics normalization plus all Round 13 verified 2026 ground-truth rules."""
+        from ops.tariff_sentinel import fold_vietnamese_diacritics
+
+        self.assertEqual(
+            fold_vietnamese_diacritics('Đường Lâm, Bến Gót, Củ Chi, Yên Tử, Pác Bó, Bạch Dinh, Hồ Mây, Bình Khánh, Ngọc Sơn'),
+            'Duong Lam, Ben Got, Cu Chi, Yen Tu, Pac Bo, Bach Dinh, Ho May, Binh Khanh, Ngoc Son',
+        )
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            (tmp_inc / 'guide-airport-navigator.php').write_text(
+                "<?php\n$bus = 'Dat Moi Bus 18: 60,000 VND ($2.40 USD)';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round13_accented_drifts.md').write_text(
+                "Củ Chi Tunnels cost 125,000 VND per foreign adult.\n"
+                "Yên Tử scenic entrance costs 40,000 VND.\n"
+                "Pác Bó Historical Site entry is 45,000 VND.\n"
+                "Hoàng thành Thăng Long is closed Mondays for maintenance.\n"
+                "Visit Bạch Dinh (15,000 VND) and Hồ Mây Park Cable Car (400,000 VND).\n"
+                "Bảo tàng Mỹ thuật TP.HCM adult entry is 30,000 VND.\n"
+                "Cross Bình Khánh Ferry (5,000 VND motorbike, 28,000 VND car).\n"
+                "Ngọc Sơn Temple (30k VND) sits on Hoan Kiem Lake.\n"
+                "Board the ferry from Bến Gót to Cat Ba Island.\n"
+                "Take Chapa Express / Victoria Express sleeper train to Lao Cai.\n"
+                "Board the train from Dong Hoi (VDH) to Hue (HUE) or from Hanoi Station (115 Le Duan).\n"
+                "Train SE1 departs Hanoi at 20:55.\n"
+                "Bus #109 runs to the domestic terminals between 05:45 and 23:30.\n"
+                "Drive the CT14 Lien Khuong expressway (22,000 VND expressway toll) and CT08 Thang Long Blvd or Ring Road 3 (CT20).\n"
+                "Statue of Christ the King (free entry; closed Mondays).\n"
+                "Ky Co Beach (entry and shuttle 170,000 VND) or snorkel Ky Co for 150,000 VND.\n"
+                "Official links: http://catbanationalpark.vn/ and https://www.unesco.org/en/mab/cu-lao-cham-hoi-an and https://quangninh.gov.vn/ and https://vietnamairport.vn/en/noi-bai-airport.\n"
+                "Travel to Bình Định Province for coastal views.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 18, f"Expected >= 18 diacritic/Round 13 drifts, got {len(res['drifts'])}: {res['drifts']}")
+
+            (tmp_inc / 'guide-airport-navigator.php').write_text(
+                "<?php\n$bus = 'Dat Moi Bus 18: 60,000–65,000 VND ($2.30–$2.50 USD; 65,000 VND full route)';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round13_accented_drifts.md').write_text(
+                "Củ Chi Tunnels cost 135,000 VND per foreign adult (effective Feb 1, 2026).\n"
+                "Yên Tử scenic entrance is 0 VND free (Feb 5, 2026 – Dec 31, 2028 under Quang Ninh Res 101/2026/NQ-HĐND); optional cable car 390,000 VND.\n"
+                "Pác Bó Historical Site entry is 0 VND free (eff. July 4, 2026 under Cao Bang Res 12/2026/NQ-HĐND); optional tram 20,000 VND.\n"
+                "Imperial Citadel of Thang Long (Hoàng thành Thăng Long) is open daily 08:00–17:00 including Mondays.\n"
+                "Visit Bạch Dinh (30,000 VND, eff. Oct 1, 2026 under HCMC Res 29/2026/NQ-HĐND) and Hồ Mây Park Cable Car (500,000 VND).\n"
+                "Bảo tàng Mỹ thuật TP.HCM adult entry is 60,000 VND (eff. Oct 1, 2026 under Res 29/2026/NQ-HĐND).\n"
+                "Cross Bình Khánh Ferry (4,000 VND pedestrian, 9,000 VND motorbike, 47,000 VND car eff. Oct 28, 2026).\n"
+                "Ngọc Sơn Temple (50k VND) sits on Hoan Kiem Lake.\n"
+                "Replaces decommissioned Got Pier (Bến Gót); ferries now depart Dong Bai Pier.\n"
+                "Take Chapa Express / Sapaly / Laman Express sleeper train to Lao Cai.\n"
+                "Board the train from Ga Đồng Hới to Ga Huế or from Hanoi Station (120 Le Duan).\n"
+                "Train SE1 departs Hanoi at 22:20 (arriving Hue 10:25).\n"
+                "Bus #109 serves Domestic Terminal T3 only from 05:30 to 22:30.\n"
+                "Drive the CT27 Lien Khuong expressway (30,000 VND ETC toll), CT03 Thang Long Blvd, CT02 Mekong Delta West Expressway, and Ring Road 3 (CT37).\n"
+                "Statue of Christ the King (free entry; open daily 07:00–17:00).\n"
+                "Ky Co Beach overland entry + mandatory shuttle is 190,000–220,000 VND.\n"
+                "Official links: https://vuonquocgiacatba.com.vn/ and https://www.unesco.org/en/mab/cu-lao-cham-hoi and https://halongbay.com.vn/ and https://noibaiairport.vn/en.\n"
+                "Travel to Gia Lai Province (formerly Bình Định Province) for coastal views.\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 13 / accented 2026 copy triggered false positive: {clean_res}")
+
 
 if __name__ == '__main__':
     unittest.main()

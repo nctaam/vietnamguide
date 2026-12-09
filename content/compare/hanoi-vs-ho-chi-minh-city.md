@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
-word_count: 3033
+word_count: 3058
 ---
 # Hanoi vs Ho Chi Minh City: Which Should You Visit First?
 
@@ -149,7 +149,7 @@ The surrounding geography within a 50-kilometer to 150-kilometer radius differs 
    |                                    |     |                                    |
    | [Sa Pa / Fansipan Ridge (3,143m)]  |     | [Can Gio Mangrove Biosphere]       |
    | * 315 km NW (5.5h via CT05 highway)|     | * 50 km south (1.5h road + ferry)  |
-   | * Cable car 850,000 VND ($32.70)   |     | * Monkey Island ticket 70,000 VND  |
+   | * Cable car 850,000 VND ($32.70)   |     | * Monkey Island 35k–70k VND        |
    +------------------------------------+     +------------------------------------+
 ```
 
@@ -163,7 +163,7 @@ Hanoi acts as the transport hub for northern Vietnam's UNESCO karst landscapes a
 Excursions radiating from Saigon focus on 20th-century underground battlefield engineering and tropical river delta ecology:
 - **Cu Chi Tunnels (50 km to 70 km northwest)**: Ben Dinh sits 50 km away (1.5 hours via National Route QL22, foreign admission 135,000 VND / $5.20 USD) and Ben Duoc sits 70 km away (2 hours via QL22 and Provincial Road DT15, same 135,000 VND / $5.20 USD foreign rate). Half-day 5.5-hour minivan tours cost 450,000 VND ($18.00 USD) to 950,000 VND ($38.00 USD), while 75-minute Saigon River speedboats from Bach Dang Pier cost 2,125,000 VND ($85.00 USD) to 2,850,000 VND ($114.00 USD).
 - **Mekong Delta Gateway at My Tho & Ben Tre (85 km southwest)**: Reachable in 1.5 hours to 2 hours via the Ho Chi Minh City–Trung Luong Expressway (CT01). Full-day 8.5-hour tours (650,000 VND / $26.00 USD to 1,350,000 VND / $54.00 USD) cross the Tien River by motor launch and paddle 1.5 km through shaded nipa-palm canals in wooden sampans.
-- **Can Gio Mangrove Biosphere Reserve (50 km south)**: Located 1.5 hours south via the Binh Khanh Ferry (ferry toll 5,000 VND / $0.20 USD per motorbike, 28,000 VND / $1.12 USD per car). Entry to Vam Sat Eco-Park and Monkey Island costs 70,000 VND ($2.80 USD) to 100,000 VND ($4.00 USD).
+- **Can Gio Mangrove Biosphere Reserve (50 km south)**: Located 1.5 hours south via the Binh Khanh Ferry (effective Oct 28, 2026: ferry toll 4,000 VND pedestrian, 9,000 VND / $0.35 USD per motorbike, 47,000 VND / $1.80 USD per car under 7 seats). Entry to Monkey Island (`Lâm Viên Cần Giờ`) costs 35,000 VND standard (up to 70,000 VND weekend/bundled) and Vam Sat Eco-Park packages range from 70,000 VND ($2.70 USD) to 100,000 VND ($3.85 USD).
 
 ---
 

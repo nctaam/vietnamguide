@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1447
+word_count: 1461
 ---
 # Where to Stay in Cao Bang (2026): City vs Waterfall
 
@@ -51,7 +51,7 @@ Located **280 km** (**5.5 to 6.5 hours**) north of Hanoi along the **CT07** expr
 - **Loop Staging Homestays & Motorbike Rental Hubs (300,000–950,000 VND privates / 150,000–250,000 VND dorms):** **Primrose Homestay**, **Cao Bang Eco Homestay**, and **Hao's Homestay** welcome riders arriving at **04:30 AM**. They offer early-morning rest beds, free suitcase storage, loop map briefings, and well-maintained **110cc–150cc motorbikes** for **150,000–250,000 VND per day** (**$6–$10 USD**).
 
 ### City Bus Connections, ATMs & Local Specialties
-Car-free travelers can rely on Cao Bang City's public bus network. Local **Bus #07** departs near the central market and **Muong Thanh Luxury** every **30 to 45 minutes** from **05:30 AM to 17:30**, covering the **85 km** route to **Nguom Ngao Cave** and **Ban Gioc Waterfall** in **2.5 hours** for **70,000 VND** (**$2.80 USD**). Heading northwest, **Bus #01** and **Bus #03** run **52 km** to the **Pac Bo Historical Site (Suối Lê-nin)** near the Chinese border (**45,000 VND** entrance ticket plus electric buggy). Withdraw cash from **Vietcombank**, **BIDV**, or **Agribank** ATMs in Hop Giang before leaving town. Fuel up on **Bánh cuốn trứng Cao Bằng** (steamed rice rolls in hot pork-bone broth with poached egg and sausage for **35,000–45,000 VND**) and **Phở vịt quay** (crispy roasted duck pho for **45,000–60,000 VND**).
+Car-free travelers can rely on Cao Bang City's public bus network. Local **Bus #07** departs near the central market and **Muong Thanh Luxury** every **30 to 45 minutes** from **05:30 AM to 17:30**, covering the **85 km** route to **Nguom Ngao Cave** and **Ban Gioc Waterfall** in **2.5 hours** for **70,000 VND** (**$2.80 USD**). Heading northwest, **Bus #01** and **Bus #03** run **52 km** to the **Pac Bo Historical Site (Suối Lê-nin)** near the Chinese border (**0 VND** free relic admission effective July 4, 2026 under Cao Bang Res. 12/2026/NQ-HĐND; **20,000 VND** optional electric buggy). Withdraw cash from **Vietcombank**, **BIDV**, or **Agribank** ATMs in Hop Giang before leaving town. Fuel up on **Bánh cuốn trứng Cao Bằng** (steamed rice rolls in hot pork-bone broth with poached egg and sausage for **35,000–45,000 VND**) and **Phở vịt quay** (crispy roasted duck pho for **45,000–60,000 VND**).
 
 ---
 

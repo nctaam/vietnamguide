@@ -63,7 +63,7 @@ The single biggest limitation of the railway is schedule clustering. Vietnam Rai
 * **SE9**: Departs Hanoi 12:50 → Arrives Ninh Binh 15:11 (2 hours 21 minutes). Good for afternoon resort check-in.
 * **SE3**: Departs Hanoi 19:20 → Arrives Ninh Binh 21:35 (2 hours 15 minutes).
 * **SE19**: Departs Hanoi 19:40 → Arrives Ninh Binh 21:54 (2 hours 14 minutes).
-* **SE1**: Departs Hanoi 20:55 → Arrives Ninh Binh 23:06 (2 hours 11 minutes).
+* **SE1**: Departs Hanoi 22:20 → Arrives Ninh Binh 00:00 (1 hour 40 minutes).
 
 Notice the 4-hour gap between 08:50 (SE5) and 12:50 (SE9), and the 6.5-hour gap between 12:50 (SE9) and 19:20 (SE3). On the return leg from Ninh Binh to Hanoi, daytime trains are even tighter: **SE8** departs Ninh Binh around 16:28 (arriving Hanoi 19:12) and **SE6** departs around 17:51 (arriving Hanoi 20:20). All other northbound trains pass through Ninh Binh between 02:30 and 05:30 in the morning.
 

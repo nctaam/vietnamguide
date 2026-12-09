@@ -28,7 +28,7 @@ Sa Pa has no commercial airport. All travelers cover the 315 km journey from Han
 | **Standard 34-Berth Sleeper Bus** | Sao Viet, Sapa Express, Inter Bus Lines | 350,000 – 420,000 VND ($14.00 – $16.80 USD) | 5.5 – 6.0 hours | My Dinh / Old Quarter to Sa Pa Bus Station (QL4D) |
 | **VIP 22-Cabin Bus (Single / Double)** | G8 Open Tour, Kadham Bus, Inter Valentine | 450,000 – 750,000 VND ($18.00 – $30.00 USD) | 5.5 – 6.0 hours | Hanoi Old Quarter / Noi Bai Airport (HAN) to Sa Pa Town |
 | **9-Seat Dcar Limousine Van** | Eco Sapa, Dream Transport, Luxury Van | 450,000 – 520,000 VND ($18.00 – $20.80 USD) | 5.0 – 5.5 hours | Door-to-door pickup in Hoan Kiem District to Sa Pa hotel |
-| **SP3 / SP4 Overnight Sleeper Train** | Chapa Express, Sapaly, Victoria, Fanxipan | 680,000 – 950,000 VND ($27.20 – $38.00 USD) | 7 hrs 55 mins + 55 min van | Hanoi Station (Ga B, Tran Quy Cap) to Lao Cai Station |
+| **SP3 / SP4 Overnight Sleeper Train** | Chapa Express, Sapaly, Laman Express, Fansipan Express | 680,000 – 950,000 VND ($27.20 – $38.00 USD) | 7 hrs 55 mins + 55 min van | Hanoi Station (Ga B, Tran Quy Cap) to Lao Cai Station |
 | **Private 4-Seat / 7-Seat Charter Car** | Direct highway sedan or SUV charter | 2,800,000 – 3,600,000 VND ($112.00 – $144.00 USD) | 4.5 – 5.0 hours | Any Hanoi address or HAN Terminal 2 directly to Ta Van / Sa Pa |
 
 ### Highway Cabin Buses and Limousine Vans (CT05 Route)
@@ -103,12 +103,12 @@ Ascending Mount Fansipan on foot requires a 1-day or 2-day guided climb through 
 | **Fansipan 3-Wire Cable Car** | 1,650m to 3,000m (6,292.5 m) | 850,000 VND ($32.70) | 550,000 VND ($21.15 USD) | Round-trip; 15 mins; 950,000 VND on Saturdays/holidays |
 | **Fansipan Peak Funicular (Up)** | 3,000m to 3,143m (0.4 km) | 170,000 VND ($6.55) | 170,000 VND ($6.55) | One-way climb; 2.5 mins bypassing 600 steep stone steps |
 | **Fansipan Peak Funicular (Down)** | 3,143m to 3,000m (0.4 km) | 150,000 VND ($5.75) | 150,000 VND ($5.75) | One-way descent; optional (walking down takes 20 mins) |
-| **Love Waterfall (Thac Tinh Yeu)** | 1,900m (14.0 km NW of town) | 75,000 VND ($3.00 USD) | 50,000 VND ($2.00 USD) | 1.5 km stone forest trail inside Hoang Lien National Park |
+| **Love Waterfall (Thac Tinh Yeu)** | 1,900m (14.0 km NW of town) | 70,000–75,000 VND ($2.70–$2.90 USD) | 30,000–35,000 VND ($1.15–$1.35 USD) | 1.5 km stone forest trail inside Hoang Lien National Park |
 | **Silver Waterfall (Thac Bac)** | 1,800m (12.0 km NW of town) | 20,000 VND ($0.80 USD) | 10,000 VND ($0.40 USD) | 200-meter roadside cascade right on National Route 4D |
 | **Rong May Glass Bridge** | 2,200m (18.0 km NW of town) | 500,000 VND ($20.00 USD) | 300,000 VND ($12.00 USD) | 300-meter cliffside elevator + glass skywalk on O Quy Ho Pass |
 
 > [!TIP]
-> **Cloud Check Before Buying Cable Car Tickets**: Never pre-purchase non-refundable Fansipan cable car tickets days in advance. Low stratus fog frequently blankets the 3,143-meter peak, reducing summit visibility to 10 meters while the valley below remains clear. Walk to Sun Plaza at 07:30, ask the ticket desk to show the live summit webcam feed on their monitor, and only pay the 800,000 to 1,200,000 VND total combo fare when the peak sits above the cloud deck.
+> **Cloud Check Before Buying Cable Car Tickets**: Never pre-purchase non-refundable Fansipan cable car tickets days in advance. Low stratus fog frequently blankets the 3,143-meter peak, reducing summit visibility to 10 meters while the valley below remains clear. Walk to Sun Plaza at 07:30, ask the ticket desk to show the live summit webcam feed on their monitor, and only pay the 850,000 to 1,250,000 VND cable car or full combo fare when the peak sits above the cloud deck.
 
 ---
 

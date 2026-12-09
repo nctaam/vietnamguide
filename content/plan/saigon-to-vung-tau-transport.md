@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1443
+word_count: 1451
 ---
 # Saigon to Vung Tau Transport (2026): Ferry vs Limousine
 
@@ -81,7 +81,7 @@ Unlike the Greenlines DP ferry (which terminates at Front Beach), all five limou
 Riding a motorbike down National Highway `QL51` alongside 40-ton container trucks heading to Cai Mep – Thi Vai Port is dusty and stressful. Instead, two-wheel riders take the coastal island-hopping route through **Can Gio Mangrove Forest** and board the **Can Gio – Vung Tau Sea Ferry** (*Phà biển Cần Giờ – Vũng Tàu*).
 
 ### Step-by-Step Two-Wheel Itinerary (`95 km` total)
-1. **Saigon to Binh Khanh Ferry (`18 km`, `35 minutes`):** Ride south through District 7 down Huynh Tan Phat Street to **Binh Khanh Ferry Terminal** (*Phà Bình Khánh*) in Nha Be (`6,000 VND` / `$0.24 USD` for motorbike + rider, `10-minute` crossing).
+1. **Saigon to Binh Khanh Ferry (`18 km`, `35 minutes`):** Ride south through District 7 down Huynh Tan Phat Street to **Binh Khanh Ferry Terminal** (*Phà Bình Khánh*) in Nha Be (`9,000 VND` / `$0.35 USD` for motorbike + rider effective Oct 28, 2026, `4,000 VND` pedestrian, `47,000 VND` car <7 seats, `10-minute` crossing).
 2. **Binh Khanh to Tac Suat Pier (`40 km`, `50 minutes`):** Follow tree-lined *Đường Rừng Sác* through the Can Gio Mangrove Biosphere Reserve to Can Thanh town and **Tac Suat Pier** (*Bến phà Tắc Suất*). Watch for strict `60 km/h` speed checks near Duyen Hai bridge.
 3. **Can Gio to Vung Tau Sea Ferry (`15 km` across Ganh Rai Bay, `30 minutes`):** Board the double-deck roll-on/roll-off steel sea ferry carrying cars, motorbikes, and foot passengers across the bay to **Vung Tau Sea Ferry Terminal** at `127 Tran Phu Street` (*Bến Đá*, `3 km` north of Front Beach).
 

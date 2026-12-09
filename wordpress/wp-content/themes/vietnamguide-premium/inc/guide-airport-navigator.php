@@ -243,7 +243,7 @@ function vg_get_airport_navigator_dataset(): array
                 ],
                 'public_bus' => [
                     'name' => 'Dat Moi Airport Shuttle Bus (Bus 18)',
-                    'fare' => '60,000 VND (~$2.40 USD) per passenger',
+                    'fare' => '60,000–65,000 VND (~$2.30–$2.50 USD) per passenger (65,000 VND full route)',
                     'route' => 'Cam Ranh Airport → Yersin Stadium / Nha Trang Center.',
                     'frequency' => 'Every 30 mins matching flight arrivals from 05:30 to 21:30.',
                 ],
@@ -254,7 +254,7 @@ function vg_get_airport_navigator_dataset(): array
                         'time' => '40–50 min',
                         'grab_fare' => '320,000 – 380,000 VND ($13 – $15 USD)',
                         'taxi_fare' => '300,000 – 350,000 VND ($12 – $14 USD fixed)',
-                        'bus_fare' => 'Dat Moi Bus 18: 60,000 VND ($2.40 USD)',
+                        'bus_fare' => 'Dat Moi Bus 18: 60,000–65,000 VND ($2.30–$2.50 USD)',
                         'best_choice' => 'Fixed-rate Taxi or Bus 18',
                     ],
                     [
@@ -637,7 +637,7 @@ function vg_render_airport_navigator_html(): string
                     <li><strong>Hanoi Noi Bai (HAN):</strong> Express Bus 86 costs 45,000 VND (Pillar 2, T2); GrabCar to Hoan Kiem costs 280,000–320,000 VND (40 mins).</li>
                     <li><strong>HCMC Tan Son Nhat (SGN):</strong> Electric Bus 109 costs 15,000 VND from Domestic T3 only (05:30–22:30; take free inter-terminal shuttle from T2 Lane B Pillars B12–B16 / T1 B17–B20) to Ben Thanh; Bus 152 serves T2/T1 (0 VND free through Dec 31, 2026 via tap/QR auth; standard 5,000–6,000 VND); GrabCar pickup from Lane B / Lane C, columns 8–12 (T2 International) costs 120,000–180,000 VND (30–50 mins).</li>
                     <li><strong>Da Nang International (DAD):</strong> 3.5 km to downtown; GrabCar to city center costs 70,000–100,000 VND (My Khe Beach: 110,000–150,000 VND); to Hoi An costs 320,000–400,000 VND (45 mins).</li>
-                    <li><strong>Cam Ranh / Nha Trang (CXR):</strong> Dat Moi Bus 18 costs 60,000 VND; GrabCar to Nha Trang costs 320,000–380,000 VND (45 mins).</li>
+                    <li><strong>Cam Ranh / Nha Trang (CXR):</strong> Dat Moi Bus 18 costs 60,000–65,000 VND (65,000 VND full route); GrabCar to Nha Trang costs 320,000–380,000 VND (45 mins).</li>
                     <li><strong>Phu Quoc International (PQC):</strong> 10 km to Duong Dong town; VinBus Routes 17 &amp; 19 run electric shuttles to Duong Dong &amp; Grand World (20,000–50,000 VND since Jan 1, 2026; internal North Island V-shuttles remain free); GrabCar/Xanh SM to Duong Dong costs 140,000–190,000 VND (15–20 mins).</li>
                     <li><strong>Hue Phu Bai T2 (HUI):</strong> 14.5 km to Hue center; Airport Shuttle costs 50,000–60,000 VND; GrabCar/Xanh SM costs 200,000–250,000 VND (25 mins).</li>
                     <li><strong>Da Lat Lien Khuong (DLI):</strong> 30 km to Da Lat Market via Prenn Pass; Airport Shuttle costs 40,000–50,000 VND; Lado Fixed Taxi costs 250,000–300,000 VND (40 mins).</li>

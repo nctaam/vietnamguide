@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 17
-word_count: 3326
+word_count: 3333
 ---
 # Hanoi Travel Guide: Where to Stay, What to Do & Route Fit (2026)
 
@@ -202,8 +202,8 @@ Every weekend from **19:00 Friday continuously through 24:00 Sunday**, Hanoi clo
 
 ### Are museums and monuments in Hanoi open every day of the week?
 **No.** Several major institutions in Hanoi close on **Mondays** (`and occasionally Fridays`), so check your calendar before booking a Grab ride:
-- **Open 7 Days a Week (Including Mondays, 08:00–17:00):** **Temple of Literature (`70,000 VND` / `$2.80 USD`)**, **Hỏa Lò Prison (`50,000 VND` / `$2.00 USD`)**, **Ngoc Son Temple (`50,000 VND` / `$2.00 USD`)**, and **Vietnamese Women's Museum (`36 Lý Thường Kiệt`, `40,000 VND` / `$1.60 USD`)**.
-- **Closed Every Monday:** **Imperial Citadel of Thang Long (`100,000 VND` / `$3.85 USD`)**, **Vietnam Museum of Ethnology (`40,000 VND` / `$1.60 USD`)**, **Vietnam Fine Arts Museum (`66 Nguyễn Thái Học`, `40,000 VND` / `$1.60 USD`)**, and **Vietnam National Museum of History (`01 Tràng Tiền`, `40,000 VND` / `$1.60 USD`, closed first Monday of each month)**.
+- **Open 7 Days a Week (Including Mondays, 08:00–17:00):** **Imperial Citadel of Thang Long (`19C Hoàng Diệu`, `100,000 VND` / `$3.85 USD`)**, **Temple of Literature (`70,000 VND` / `$2.80 USD`)**, **Hỏa Lò Prison (`50,000 VND` / `$2.00 USD`)**, **Ngoc Son Temple (`50,000 VND` / `$2.00 USD`)**, and **Vietnamese Women's Museum (`36 Lý Thường Kiệt`, `40,000 VND` / `$1.60 USD`)**.
+- **Closed Every Monday:** **Vietnam Museum of Ethnology (`40,000 VND` / `$1.60 USD`)**, **Vietnam Fine Arts Museum (`66 Nguyễn Thái Học`, `40,000 VND` / `$1.60 USD`)**, **Vietnam Military History Museum (`Km6+500 Đại lộ Thăng Long`, `40,000 VND`, closed Mondays & Fridays)**, and **Vietnam National Museum of History (`01 Tràng Tiền`, `40,000 VND` / `$1.60 USD`, closed first Monday of each month)**.
 - **Closed Monday & Friday Mornings (Open 07:30–10:30/11:00 Only):** **Ho Chi Minh Mausoleum interior (`0 VND`)** (though the outer Presidential Palace grounds and One Pillar Pagoda remain open daily).
 
 ### What is the best way to travel from Hanoi to Sa Pa, Ha Long Bay, and Ninh Binh in 2026?

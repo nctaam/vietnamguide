@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 14
-word_count: 2773
+word_count: 2789
 ---
 August marks the late summer transition across the 1,650 km length of Vietnam. Domestic family vacation crowds taper off after August 15 as schools prepare for the new academic year. Hotel tariffs drop 20% to 35% along the coast, opening quiet beach pockets and immediate flight availability for international travelers.
 
@@ -96,7 +96,7 @@ This route capitalizes on central coast weather stability and post-August 15 hot
 
 - **Days 1–2: Hanoi Architectural Heritage.** Arrive at Noi Bai International Airport (HAN). Walk the French Quarter and Temple of Literature (70,000 VND / $2.80 USD) between 07:00 and 10:30. Escape 34°C midday heat at the Vietnam Fine Arts Museum (40,000 VND / $1.60 USD) before dining on *bún chả* (60,000 VND / $2.40 USD).
 - **Days 3–6: Da Nang and Hoi An Coast.** Board a 1-hour 20-minute morning flight from Hanoi to Da Nang (DAD) for 1,100,000 VND ($44.00 USD). Base yourself in Hoi An's An Bang beach ward, where boutique resort tariffs drop 25% to 1,200,000 VND ($48.00 USD) per night after August 15. Cycle 8 km through Cam Thanh coconut groves at 07:30 (basket boat ride 150,000 VND / $6.00 USD for 45 minutes) and stroll lantern-lit streets at night.
-- **Days 7–10: Quy Nhon and Nha Trang Bays.** Ride morning train SE1 south along the coast from Da Nang to Dieu Tri station in Quy Nhon (300 km, 6 hours, 280,000 VND / $11.20 USD soft seat). Spend 2 days snorkeling Hon Kho and Ky Co for 150,000 VND ($6.00 USD), then continue 215 km south by limousine bus (4 hours, 250,000 VND / $10.00 USD) to Nha Trang for 2 days of island hopping.
+- **Days 7–10: Quy Nhon and Nha Trang Bays.** Ride morning train SE1 south along the coast from Da Nang to Dieu Tri station in Quy Nhon (300 km, 6 hours, 280,000 VND / $11.20 USD soft seat). Spend 2 days exploring Hon Kho (100,000–150,000 VND boat) and Ky Co Beach (190,000–220,000 VND overland entry + mandatory shuttle, or 350,000–450,000 VND speedboat), then continue 215 km south by limousine bus (4 hours, 250,000 VND / $10.00 USD) to Nha Trang for 2 days of island hopping.
 
 ### The Northern Valley & Rice Terrace Route (7 Days)
 

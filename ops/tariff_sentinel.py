@@ -22,6 +22,7 @@ from pathlib import Path
 import re
 import sys
 from typing import Any
+import unicodedata
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(REPO_ROOT) not in sys.path:
@@ -32,6 +33,15 @@ from ops.route_contract import compile_php_registry
 DEFAULT_REGISTRY_PATH = REPO_ROOT / 'ops' / 'route_registry.json'
 DEFAULT_THEME_DIR = REPO_ROOT / 'wordpress' / 'wp-content' / 'themes' / 'vietnamguide-premium'
 DEFAULT_THEME_INC_DIR = DEFAULT_THEME_DIR / 'inc'
+
+
+def fold_vietnamese_diacritics(text: str) -> str:
+    """Normalize Vietnamese diacritics to ASCII equivalents so regex guards catch accented toponyms uniformly."""
+    replaced = text.replace('đ', 'd').replace('Đ', 'D')
+    return ''.join(
+        ch for ch in unicodedata.normalize('NFD', replaced)
+        if unicodedata.category(ch) != 'Mn'
+    )
 
 THEME_ROOT_DRIFT_SCAN_FILES: list[str] = [
     'front-page.php',
@@ -455,7 +465,7 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ),
     (
         'Inflated Cu Lao Cham 170,000 VND / 100,000 VND marine fee (statutory entry 70k + eco 20k–30k = 90k–100k VND)',
-        re.compile(r'170,000\s*VND\s*\(Cù\s+Lao\s+Chàm\)|100,000\s*VND\s+marine\s+fee', re.IGNORECASE),
+        re.compile(r'170,000\s*VND\s*\(Cu\s+Lao\s+Cham\)|100,000\s*VND\s+marine\s+fee', re.IGNORECASE),
     ),
     (
         'Stale Datanla Waterfall 50,000 VND adult entry (current adult gate is 80,000 VND; child is 50,000 VND)',
@@ -702,16 +712,9 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         ),
     ),
     (
-        'Stale SGN Bus 109 T1/T2 direct boarding or 23:40/23:45 cutoff (Bus 109 serves Domestic T3 only and runs 05:30-22:30)',
+        'Stale SGN Bus 109 T1/T2 direct boarding or 23:30/23:40/23:45 cutoff (Bus 109 serves Domestic T3 only and runs 05:30-22:30)',
         re.compile(
-            rf'(?:Bus\s+`?109`?(?:(?!no\s+longer|does\s+not|T3\s+only|shuttle){_S}){{0,140}}(?:23:4[05]|T3/T2/T1|from\s+T1/T2/T3|T2\s+Lane\s+B|Terminal\s+2\s*\(Column\s+12\))|Bus\s+`?109`?{_S}{{0,80}}(?<![\d,])20,000\s*VND)',
-            re.IGNORECASE,
-        ),
-    ),
-    (
-        'Closed Ben Got ferry dock cited as active Cat Ba pier (permanently replaced by Dong Bai Ferry Terminal in March 2024)',
-        re.compile(
-            rf'(?<!replaced\s)(?<!former\s)(?<!decommissioned\s)(?<!old\s)\bBen\s+Got\b(?!{_S}{{0,50}}(?:replaced|decommission|closed|former))',
+            rf'(?:Bus\s+#?`?109`?(?:(?!no\s+longer|does\s+not|T3\s+only|shuttle){_S}){{0,160}}(?:23:4[05]|23:30|05:45|T3/T2/T1|from\s+T1/T2/T3|T2\s+Lane\s+B|Terminal\s+2\s*\(Column\s+12\)|to\s+the\s+domestic\s+terminals)|Bus\s+#?`?109`?{_S}{{0,80}}(?<![\d,])20,000\s*VND)',
             re.IGNORECASE,
         ),
     ),
@@ -1066,13 +1069,141 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         ),
     ),
     (
-        'Dead 404 or dissolved-province 502 external outbound URLs (replace with verified HTTP 200 official portals)',
+        'Dead 404, plain-HTTP, timeout, or dissolved-province external outbound URLs (replace with verified HTTP 200 official portals)',
         re.compile(
-            r'en\.baochinhphu\.vn/commercial-operation-begins-on-hcmcs-first-metro-line-111241222151030258\.htm|noibaiairport\.vn/en/public-transportations-nid1\.html|vietnam\.travel/things-to-do/day-tripping-in-the-mekong-delta(?!/)|https?://vr\.com\.vn/en\b|dulichquynhon\.binhdinh\.gov\.vn|diemden\.baria-vungtau\.gov\.vn|ticket\.sunworld\.vn/khu-vui-choi/hon-thom-nature-park',
+            r'en\.baochinhphu\.vn/commercial-operation-begins-on-hcmcs-first-metro-line-111241222151030258\.htm|noibaiairport\.vn/en/public-transportations-nid1\.html|vietnam\.travel/things-to-do/day-tripping-in-the-mekong-delta(?!/)|https?://vr\.com\.vn/en\b|dulichquynhon\.binhdinh\.gov\.vn|diemden\.baria-vungtau\.gov\.vn|ticket\.sunworld\.vn/khu-vui-choi/hon-thom-nature-park|catbanationalpark\.vn|unesco\.org/en/mab/cu-lao-cham-hoi-an\b|quangngai\.gov\.vn/web/portal-qni/|https?://(?:www\.)?quangninh\.gov\.vn/?(?:["\'\s)]|$)|https?://(?:www\.)?vietnamairport\.vn/|phuquocexpress\.com/lich-tau-tuyen-ha-tien-phu-quoc-2024',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Yen Tu 40,000 VND entrance fee (waived to 0 VND from Feb 5, 2026 through Dec 31, 2028 under Quang Ninh Res 101/2026/NQ-HDND)',
+        re.compile(
+            rf'Yen\s+Tu(?:(?!waived|formerly|previous|0\s*VND){_S}){{0,160}}(?<![\d,])40,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Pac Bo 45,000 VND entrance fee (waived to 0 VND eff. July 4, 2026 under Cao Bang Res 12/2026/NQ-HDND; optional tram 20,000 VND)',
+        re.compile(
+            rf'Pac\s+Bo(?:(?!waived|formerly|0\s*VND|Pho\s+Chua){_S}){{0,120}}(?<![\d,])45,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate Imperial Citadel of Thang Long Monday closure (open daily 08:00-17:00 including Mondays per hoangthanhthanglong.vn)',
+        re.compile(
+            rf'(?:Imperial\s+Citadel\s+of\s+Thang\s+Long|Thang\s+Long\s+Imperial\s+Citadel|Hoang\s+thanh\s+Thang\s+Long)(?:(?!open\s+daily\s+including\s+Mondays|including\s+Mondays){_S}){{0,140}}(?:closed\s+(?:on\s+)?Mondays?)|Closed\s+Every\s+Monday:{_S}{{0,80}}Imperial\s+Citadel\s+of\s+Thang\s+Long',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale White Palace (Bach Dinh, Vung Tau) 15,000 VND entry (doubled to 30,000 VND eff. Oct 1, 2026 under HCMC Res 29/2026/NQ-HDND)',
+        re.compile(
+            rf'(?:White\s+Palace|Bach\s+Dinh)(?:(?!30,000){_S}){{0,80}}(?<![\d,])15,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale HCMC municipal museum 30,000 VND adult entry (HCMC Fine Arts, History & City Museums raised to 60,000 VND eff. Oct 1, 2026 under Res 29/2026/NQ-HDND)',
+        re.compile(
+            rf'(?:HCMC\s+Museum\s+of\s+Fine\s+Arts|Ho\s+Chi\s+Minh\s+City\s+Museum(?:\s+of\s+Fine\s+Arts)?|History\s+Museum\s+of\s+Ho\s+Chi\s+Minh\s+City|Bao\s+tang\s+My\s+thuat\s+TP\.?\s*HCM)(?:(?!60,000|concession|50%|reduced){_S}){{0,90}}(?<![\d,])30,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Ho May Park Vung Tau 400,000 VND cable car ticket (2026 adult all-day cable car + park ticket is 500,000 VND / ~475k online)',
+        re.compile(
+            rf'Ho\s+May(?:\s+Park)?\s+Cable\s+Car(?:(?!500,000){_S}){{0,70}}(?<![\d,])400,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Binh Khanh Ferry pre-Oct-28-2026 tolls 2k/5k/6k/28k VND (raised Oct 28, 2026 to 4,000 ped / 9,000 moto / 47,000 car)',
+        re.compile(
+            rf'Binh\s+Khanh\s+Ferry(?:(?!4,000|9,000|47,000|formerly){_S}){{0,95}}(?:(?<![\d,])(?:2,000|5,000|6,000|28,000)\s*VND\b)|(?<![\d,])5,000\s*VND`?\s+\*?\*?Binh\s+Khanh\s+Ferry',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Ngoc Son Temple 30k VND shorthand (official adult admission is 50,000 VND / 50k VND)',
+        re.compile(
+            rf'Ngoc\s+Son\s+Temple(?:(?!50k|50,000){_S}){{0,45}}\b30k\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Discontinued Victoria Express Sapa sleeper carriage listed as active (replace with Chapa / Sapaly / Laman / Fansipan Express)',
+        re.compile(
+            rf'(?:Chapa(?:\s+Express)?|Sapaly|Livitrans|Violette){_S}{{0,45}}\bVictoria(?:\s+Express)?\b|\bVictoria\s+Express\s+overnight\s+sleeper\s+train\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Wrong Hue airport/station code HUE (HUE is Humera, Ethiopia; Phu Bai Airport is HUI and railway station is Ga Hue)',
+        re.compile(
+            r'Hue\s*\(HUE\)',
+        ),
+    ),
+    (
+        'Wrong Hanoi Railway Station street address 115 Le Duan (official address is 120 Le Duan)',
+        re.compile(
+            r'\b115\s+Le\s+Duan\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Lien Khuong Expressway code CT14, 22,000 VND toll, or 15,000 VND gate fee (official: CT27, 30,000 VND ETC car toll, 10,000 VND gate fee)',
+        re.compile(
+            rf'\bCT14\b|Lien\s+Khuong{_S}{{0,160}}(?:22,000\s*VND\s+expressway\s+toll|airport\s+gate\s+fee\s*\(\*?\*?15,000\s*VND\*?\*?\))|\b22,000\s*VND\b{_S}{{0,30}}expressway\s+toll',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Superseded expressway codes CT08/CT02 for Thang Long Blvd or CT20 for Hanoi Ring Road 3 (Decision 1454/QD-TTg: CT03 Thang Long Blvd, CT37 Ring Road 3)',
+        re.compile(
+            rf'\bCT08\b|\bCT02`?\s+Thang\s+Long\s+Boulevard|Hanoi\s*->\s*`?CT02`?\s*->\s*`?QL6`?|Ring\s+Road\s+3\s*\(`?CT20`?\)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale DSVN Train SE1 Hanoi departure 20:50/20:55 (current DSVN timetable departs Hanoi at 22:20 / 21:45-22:20)',
+        re.compile(
+            rf'\bSE1`?\*?\*?\s*(?:\(Express\):?\s*)?(?:Express\*?\*?:?\s*)?(?::\s*)?(?:departs\s+(?:Hanoi\s+(?:at\s+)?)?|\(\s*`?)\*?\*?20:5[05]\b|\b20:5[05]`?\s*(?:for\s+`?SE1\b|\(\s*`?SE1\b)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate Vung Tau Christ the King Statue Monday closure (open daily 07:00-17:00 including Mondays)',
+        re.compile(
+            rf'Christ\s+the\s+King{_S}{{0,120}}closed\s+Mondays',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Ky Co Beach 170,000 or 150,000 VND overland entry + shuttle (2026 official overland rate is 100k-120k entry + 90k-100k mandatory shuttle = 190,000-220,000 VND)',
+        re.compile(
+            rf'Ky\s+Co(?:\s+(?:Turquoise\s+Cove|Beach))?{_S}{{0,165}}(?:`?170,000\s*VND`?\*?\*?\s*\(\s*`?120k`?\s*gate|entry\s+and\s+shuttle\s+170,000\s*VND)|\bKy\s+Co\s+for\s+150,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inconsistent Dat Moi Bus 18 solo 60,000 VND fare (harmonize to 60,000-65,000 VND / 65,000 VND full route to Nha Trang center)',
+        re.compile(
+            rf'Dat\s+Moi\s+(?:Airport\s+Shuttle\s+Bus\s*\(Bus\s+18\)|Bus\s+#?18)(?:(?!65,000){_S}){{0,55}}\b60,000\s*VND\b(?!\s*[–-])',
             re.IGNORECASE,
         ),
     ),
 ]
+
+RAW_TEXT_DRIFT_LABELS: frozenset[str] = frozenset({
+    'Corrupted Vietnamese toponym (Bãiài / Đoàn Văn instead of Bãi Dài / Đồng Văn)',
+})
+
+CLOSED_BEN_GOT_RE = re.compile(r'\bBen\s+Got\b', re.IGNORECASE)
+CLOSED_BEN_GOT_QUALIFIER_RE = re.compile(
+    r'\b(?:replaced|replaces|replacing|former|formerly|decommissioned|decommissioning|closed|legacy|old)\b',
+    re.IGNORECASE,
+)
 
 _DEFUNCT_PROVINCE_NAMES = (
     r'Qu[aả]ng\s+B[iì]nh|Qu[aả]ng\s+Nam|Ki[eê]n\s+Giang|B[aà]\s+R[iị]a[\s\-–—]+V[uũ]ng\s+T[aà]u|'
@@ -1229,21 +1360,44 @@ def _strip_code_comments(raw_text: str) -> str:
     return re.sub(r'(^|\s)//[^\n]*', ' ', cleaned, flags=re.MULTILINE)
 
 
+def _scan_closed_ben_got(folded_text: str, rel_name: str, drifts: list[dict[str, str]]) -> None:
+    """Detect closed Ben Got (Bến Gót) ferry dock cited as an active pier outside historical replacement context."""
+    for match in CLOSED_BEN_GOT_RE.finditer(folded_text):
+        line_start = folded_text.rfind('\n', 0, match.start()) + 1
+        line_end = folded_text.find('\n', match.end())
+        if line_end == -1:
+            line_end = len(folded_text)
+        ctx_start = max(line_start, match.start() - 80)
+        ctx_end = min(line_end, match.end() + 80)
+        local_ctx = folded_text[ctx_start:ctx_end]
+        if CLOSED_BEN_GOT_QUALIFIER_RE.search(local_ctx):
+            continue
+        drifts.append({
+            'file': rel_name,
+            'issue': 'Closed Ben Got ferry dock cited as active Cat Ba pier (permanently replaced by Dong Bai Ferry Terminal in March 2024)',
+            'match': local_ctx.strip()[:160],
+        })
+        break
+
+
 def _scan_text_for_drifts(
     text: str,
     rel_name: str,
     drifts: list[dict[str, str]],
 ) -> None:
+    folded = fold_vietnamese_diacritics(text)
     for label, pattern in STALE_THEME_DRIFT_PATTERNS:
-        match = pattern.search(text)
+        haystack = text if label in RAW_TEXT_DRIFT_LABELS else folded
+        match = pattern.search(haystack)
         if match:
             drifts.append({
                 'file': rel_name,
                 'issue': label,
                 'match': match.group(0).strip()[:160],
             })
-    _scan_defunct_provinces(text, rel_name, drifts)
-    _scan_stale_provincial_capitals(text, rel_name, drifts)
+    _scan_closed_ben_got(folded, rel_name, drifts)
+    _scan_defunct_provinces(folded, rel_name, drifts)
+    _scan_stale_provincial_capitals(folded, rel_name, drifts)
 
 
 def scan_theme_for_drifts(
