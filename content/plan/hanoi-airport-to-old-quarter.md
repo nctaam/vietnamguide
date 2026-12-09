@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1519
+word_count: 1529
 ---
 # Hanoi Airport (HAN) to Old Quarter Transfer Guide (2026): Express Bus 86, Grab, Taxi & Late-Night Cars
 
@@ -76,7 +76,7 @@ Booking a private car in advance through your Old Quarter boutique hotel or via 
 3. **Direct Old Quarter Hotel Coordination**: When your hotel dispatches its own driver, the driver already knows whether your specific alley (`ngõ`) is wide enough for a car or requires a porter with a luggage trolley at the corner.
 
 ### Official Metered Airport Taxis (`G7`, `Mai Linh`, `Noi Bai Taxi`)
-If you prefer to walk out and hop straight into a waiting cab without an app, use the official airport taxi queue at **T2 Left Curb (`Pillar 10–14`)** or **T1 Curb (`Pillar 3–6`)**. Stick strictly to **Mai Linh Taxi** (distinctive kelly-green cars, hotline `1055`), **G7 Taxi** (silver/grey cars with red-and-blue roof sign, hotline `(024) 32 32 32 32`), or **Noi Bai Airport Taxi**. Confirm with the uniformed curb dispatcher whether you are paying the **fixed airport-to-Hoan-Kiem board tariff (`350,000–400,000 VND` all-in)** or the meter plus the `15,000 VND` airport exit toll.
+If you prefer to walk out and hop straight into a waiting cab without an app, use the official airport taxi queue at **T2 Left Curb (`Pillar 10–14`)** or **T1 Curb (`Pillar 3–6`)**. Stick strictly to **Mai Linh Taxi** (distinctive kelly-green cars, hotline `1055`), **G7 Taxi** (silver/grey cars with red-and-blue roof sign, hotline `(024) 32 32 32 32`), or **Noi Bai Airport Taxi**. Confirm with the uniformed curb dispatcher whether you are paying the **fixed airport-to-Hoan-Kiem board tariff (`350,000–400,000 VND` all-in)** or the meter plus the `9,000–10,000 VND` airport exit toll (`cars under 9 seats`; `14,000–15,000 VND` for `10–29 seat` vans).
 
 ---
 
@@ -93,10 +93,10 @@ Neither Grab, Xanh SM, metered taxis, nor private hotel sedans are legally permi
 
 ## Option 4: Ultra-Budget Public City Buses (`Bus 17`, `Bus 90`, `Bus 07` & `VinBus E10`)
 
-Travelers carrying only a compact `35L–40L` backpack who want to pay local commuter rates (`15,000 VND` / `~$0.60 USD`) have four public bus alternatives, though none match the comfort or central routing of Express Bus 86:
+Travelers carrying only a compact `35L–40L` backpack who want to pay local commuter rates (`12,000–20,000 VND` / `~$0.45–$0.80 USD` under Hanoi Decision `5290/QĐ-UBND`) have four public bus alternatives, though none match the comfort or central routing of Express Bus 86:
 - **Public Bus `17` (`Noi Bai T1 <-> Long Bien Transshipment Hub`)**: Costs **`15,000 VND`** (`05:00–22:00`, every `15–20 minutes`). Unlike Bus 86, Bus 17 only picks up at the **Terminal 1 Domestic bus bay** (it does not loop through T2 International), takes a slow detour through Dong Anh and Gia Lam districts (`75 to 90 minutes` total), and lacks luggage racks.
 - **Public Bus `90` (`Noi Bai T1/T2 <-> Kim Ma / Hao Nam Metro Station`)**: Costs **`15,000 VND`** (`05:30–22:10`). Drops passengers along **`Au Co` (`West Lake`), `Lieu Giai` (`Lotte Center Hanoi`), and `Kim Ma` (`Cat Linh Metro Line 2A`)**, useful if you are staying in Ba Dinh or Tay Ho rather than Hoan Kiem.
-- **Public Bus `07` (`Noi Bai T1/T2 <-> Cau Giay`)**: Costs **`15,000 VND`** (`05:00–21:30`) and serves western Hanoi (`Cau Giay` university and business district).
+- **Public Bus `07` (`Noi Bai T1/T2 <-> Cau Giay`)**: Costs **`12,000 VND`** (`25–30 km` tier under Hanoi Decision `5290/QĐ-UBND`; runs `05:00–21:30`) and serves western Hanoi (`Cau Giay` university and business district).
 - **VinBus `E10` Electric Bus (`Noi Bai T1/T2 <-> Vinhomes Ocean Park`)**: Costs **`20,000 VND`** (`>40 km` tier under Hanoi Decision 5290/QĐ-UBND) via modern green VinFast electric city buses with USB charging ports, passing **`Long Bien Bridge / Aeon Mall Long Bien`** before continuing east across the Red River.
 
 ---

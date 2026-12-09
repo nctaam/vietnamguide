@@ -7,7 +7,7 @@ travel_cluster: "ninh_binh"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1672
+word_count: 1685
 ---
 # Trang An vs Tam Coc Boat Tour Guide (2026): Routes 1–3, Ticket Prices & Rice Harvest Season
 
@@ -88,7 +88,7 @@ Crowd density flips dramatically across a single morning at both piers. Between 
 
 Photographers get two clean shooting windows. Dawn light from 07:00 AM to 08:30 AM strikes the limestone walls from the east without harsh overhead shadows. Late afternoon light between 15:15 and 16:45 softens water glare across the Ngo Dong paddies while tour buses are already pulling back onto the highway toward Hanoi.
 
-Travelers spending two nights in Ninh Binh do not have to treat this choice as strictly either-or. Base yourself overnight in Tam Coc village for walkable goat restaurants and lotus lanes, board Trang An Route 2 or Route 3 at 07:15 AM on Day 1 for deep caves and quiet shrines, then ride Tam Coc at 07:00 AM on Day 2 if visiting between April and early June. During dry winter months from November through February, stick with Trang An and spend your second morning cycling out to Thung Nham Bird Park (6.5 km west of Tam Coc, 150,000 VND / $6.00 entry) or Hoa Lu Ancient Capital (11 km north). For full village lodging and cycling routes, see our [Tam Coc Travel Guide](/destinations/tam-coc-travel-guide/), [Hang Mua Guide](/destinations/hang-mua-ninh-binh-guide/), [Hanoi to Ninh Binh Train vs Limousine](/plan/hanoi-to-ninh-binh-train-vs-limousine/), and [Ninh Binh Day Trip vs Overnight](/compare/ninh-binh-day-trip-vs-overnight/).
+Travelers spending two nights in Ninh Binh do not have to treat this choice as strictly either-or. Base yourself overnight in Tam Coc village for walkable goat restaurants and lotus lanes, board Trang An Route 2 or Route 3 at 07:15 AM on Day 1 for deep caves and quiet shrines, then ride Tam Coc at 07:00 AM on Day 2 if visiting between April and early June. During dry winter months from November through February, stick with Trang An and spend your second morning cycling out to Thung Nham Bird Park (6.5 km west of Tam Coc, 250,000 VND / $9.60 adult entry eff. April 1, 2026; 150,000 VND child 1.0–1.3m) or Hoa Lu Ancient Capital (11 km north). For full village lodging and cycling routes, see our [Tam Coc Travel Guide](/destinations/tam-coc-travel-guide/), [Hang Mua Guide](/destinations/hang-mua-ninh-binh-guide/), [Hanoi to Ninh Binh Train vs Limousine](/plan/hanoi-to-ninh-binh-train-vs-limousine/), and [Ninh Binh Day Trip vs Overnight](/compare/ninh-binh-day-trip-vs-overnight/).
 
 ---
 

@@ -7,11 +7,11 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1407
+word_count: 1413
 ---
 # Where to Stay in Mui Ne: Beach Resorts & Coast Areas
 
-Stretching across an 18 km arc of palm-fringed shoreline between Phan Thiet City and the red sand headlands of Hon Rom, Mui Ne no longer requires a five-hour highway crawl behind slow freight trucks. Since the opening of the 99 km Dau Giay–Phan Thiet Expressway (CT01), door-to-door limousine vans from Ho Chi Minh City reach the beach strip in 2.5 to 3 hours for 200,000 to 350,000 VND ($8 to $14 USD) per seat. Rail passengers can instead board the morning SPT2 train departing Saigon Station at 06:40 and arriving at Phan Thiet Station at 10:35 for 185,000 to 265,000 VND ($7.40 to $10.60 USD), followed by a 20-minute taxi ride (180,000 VND) east to the coast.
+Stretching across an 18 km arc of palm-fringed shoreline between Phan Thiet City and the red sand headlands of Hon Rom, Mui Ne no longer requires a five-hour highway crawl behind slow freight trucks. Since the opening of the 99 km Dau Giay–Phan Thiet Expressway (CT01), door-to-door limousine vans from Ho Chi Minh City reach the beach strip in 2.5 to 3 hours for 200,000 to 350,000 VND ($8 to $14 USD) per seat. On weekends (Friday–Sunday), rail passengers can instead board the morning SPT2 train departing Saigon Station at 06:45 and arriving at Phan Thiet Station at 10:42 for 185,000 to 265,000 VND ($7.40 to $10.60 USD), followed by a 20-minute taxi ride (180,000–250,000 VND) east to the coast.
 
 Geography governs every hotel booking along this bay. Most visitors assume "Mui Ne" refers to a single compact beach town, yet the coastal corridor actually spans four distinct wards linked by a single two-lane road that changes names from Nguyen Thong to Nguyen Dinh Chieu and finally Huynh Thuc Khang. Pick the wrong street number and you may find concrete seawalls instead of dry sand outside your bungalow.
 

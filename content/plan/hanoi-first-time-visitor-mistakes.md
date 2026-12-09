@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1530
+word_count: 1533
 ---
 # 12 Hanoi First-Time Visitor Mistakes to Avoid (2026): Train Street, Mausoleum Hours, Taxis & Scams
 
@@ -41,7 +41,7 @@ Spending 48 hours in the **Old Quarter (`Phố Cổ Hà Nội`)** or basing here
 ### 1. The Ho Chi Minh Mausoleum & Ba Dinh Square Schedule Trap
 Unlike standard museums such as the **Temple of Literature (`Văn Miếu`, open daily `08:00–17:00`, ticket `70,000 VND`)** or **Hoa Lo Prison (`Nhà Tù Hỏa Lò`, open daily `08:00–17:00` plus evening tours, ticket `50,000 VND`)**, the **Ho Chi Minh Mausoleum (`Lăng Chủ Tịch Hồ Chí Minh`)** operates under strict state military protocol:
 - **Morning-Only Hours**: The interior mausoleum chamber is open **only in the morning**—from **`07:30 to 10:30`** during the hot months (`April to October`, extended to `11:00` on weekends) and **`08:00 to 11:00`** during winter (`November to March`).
-- **Closed Days**: The mausoleum is **completely closed inside every Monday and every Friday** for maintenance, and typically undergoes an annual 6-to-8-week restoration closure around **June–August**. (Even when the inner mausoleum is closed on Mondays and Fridays, the adjacent **Ho Chi Minh Stilt House, Presidential Palace Gardens, and One Pillar Pagoda (`Chùa Một Cột`)** remain open `07:30–11:00` and `13:30–16:00` for **`40,000 VND`**).
+- **Closed Days**: The mausoleum is **completely closed inside every Monday and every Friday** for maintenance, and typically undergoes an annual 6-to-8-week restoration closure around **June–August**. (Even when the inner mausoleum is closed on Mondays and Fridays, the adjacent **Ho Chi Minh Stilt House, Presidential Palace Gardens, and One Pillar Pagoda (`Chùa Một Cột`)** remain open `07:30–11:00` and `13:30–16:00` for **`25,000 VND`** foreign adult admission).
 - **Strict Dress Code**: Guards at the security scanner will turn you away if you wear shorts above the knee, miniskirts, tank tops, or sleeveless dresses—and **tying a thin sarong over shorts is not accepted** at the Mausoleum checkpoint.
 
 ### 2. Hanoi Train Street (`Phố Đường Tàu`): Timetable & Barricade Reality in 2026

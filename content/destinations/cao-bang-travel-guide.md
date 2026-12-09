@@ -33,7 +33,7 @@ CAO BANG UNESCO GEOPARK ATTRACTION & TRANSIT VECTORS (2026)
  - Lenin Stream (Suối Lê-nin)    - Ma Phuc Pass (22 km, 620m)      - Khau Coc Cha 14-Tier Pass (115 km)
  - Coc Bo Cave (Hang Cốc Bó)     - Angel Eye Mountain (32 km, 0 VND)- Phia Oac Peak (75 km, 1,931m)
  - Border Landmark 108 (1.5 km)  - Thang Hen 36 Lakes (35 km, 50k) - Bao Lac Town (130 km via QL34)
- - Tariff: 45,000 VND + 20k tram - Nguom Ngao Cave (89 km, 45,000) - Meo Vac / Ha Giang (210 km, 6.5h)
+ - Tariff: 0 VND free + 20k tram - Nguom Ngao Cave (89 km, 45,000) - Meo Vac / Ha Giang (210 km, 6.5h)
                                  - Ban Gioc Falls (85 km, 45k+50k)
 ========================================================================================
 ```

@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2119
+word_count: 2122
 ---
 # 21 Days in Vietnam: The Definitive Three-Week Route Guide
 
@@ -124,7 +124,7 @@ Transfer directly from Ninh Binh at 07:30 AM eastward to Tuan Chau Harbor or Don
 
 - **Day 8**: Board your 5-star cruise ship into **Lan Ha Bay** (3,500,000–7,500,000 VND per cabin for 2 days/1 night all-inclusive). Paddle sea kayaks through the tidal arch of Dark and Bright Cave into calm saltwater lagoons. Watch twilight settle over the limestone pillars from the top deck. Savor an elegant multi-course seafood dinner.
 - **Day 9**: Practice morning Tai Chi at sunrise. Explore limestone grottos on Cat Ba Island or cycle through Viet Hai village. Enjoy brunch while cruising back to the harbor, disembarking at 11:30 AM. Transfer back to Hanoi.
-- **Overnight Rail Transit**: Board the comfortable overnight sleeper train **SE1** departing Hanoi Station at 22:15, bound for Dong Hoi (arriving at 08:00 AM). Book a 4-berth air-conditioned soft sleeper compartment (700,000–900,000 VND).
+- **Overnight Rail Transit**: Board the comfortable overnight sleeper train **SE1** departing Hanoi Station at 22:20, bound for Dong Hoi (arriving around 07:20–07:45 AM). Book a 4-berth air-conditioned soft sleeper compartment (750,000–1,050,000 VND).
 
 ### Days 10–11: The Subterranean Kingdom: Phong Nha - Kẻ Bàng
 

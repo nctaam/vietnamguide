@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1593
+word_count: 1608
 ---
 # Best Things to Do in Mui Ne (2026): White Sand Dunes Sunrise Jeep, Fairy Stream, Kitesurfing & Seafood
 
@@ -26,7 +26,7 @@ Beyond its palm-shaded resort beaches along **Nguyen Dinh Chieu Street**, Mui Ne
 | **Fairy Stream (`Suối Tiên Mũi Né`)** | `Huỳnh Thúc Kháng Street`, Ham Tien (`1.8 km` barefoot ankle-deep red-sand canyon walk) | **Official Entrance Ticket**: **`15,000 VND` (`~$0.60 USD`)** | **Ignore unofficial "shoe-watchers" or touts outside the bridge**; carry your sandals in your hand or daypack! |
 | **Red Sand Dunes (`Đồi Cát Đỏ` / `Đồi Cát Bay`)** | `Hòn Rơm` junction (`3 km` north of Mui Ne market) | **Entrance**: **Free (`0 VND`)**<br>**Plastic Sand-Sled Rental**: `20,000–30,000 VND` (`agree on price before taking sled!`) | Best visited at **`16:30–18:00` for sunset** overlooking the ocean (`whereas White Dunes are best at sunrise`) |
 | **Po Sah Inu Cham Towers (`Tháp Chăm Phố Hài`)** | `Phú Hài` Hill (`7 km` west of Ham Tien toward Phan Thiet) | **Entrance Ticket**: **`15,000 VND` (`~$0.60 USD`)** | 8th–9th century Hoa Lai-style Hindu brick temples of the Champa Kingdom with panoramic bay views |
-| **Saigon (`SGN` / D1) ↔ Mui Ne Express Bus / Train** | **`CT01` Expressway Bus**: `2.5 to 3.0 hours` (`Hạnh Cafe, Phương Trang FUTA, G5Car, Nam Á Châu`)<br>**Train `SPT2`**: Departs `Ga Sài Gòn` `06:40 AM` → `Ga Phan Thiết` `10:35 AM` | **VIP Limousine / Sleeper**: `200,000–350,000 VND` (`$8–$14 USD`)<br>**Train `SPT2/SPT1`**: `185,000–265,000 VND` (`+200k VND taxi to Ham Tien`) | Highway buses along `CT01` drop you directly at your **Nguyen Dinh Chieu Street** resort gate (`saving the 18 km taxi from Phan Thiet Station`) |
+| **Saigon (`SGN` / D1) ↔ Mui Ne Express Bus / Train** | **`CT01` Expressway Bus**: `2.5 to 3.0 hours` (`Hạnh Cafe, Phương Trang FUTA, G5Car, Nam Á Châu`)<br>**Train `SPT2` (Fri–Sun only)**: Departs `Ga Sài Gòn` `06:45 AM` → `Ga Phan Thiết` `10:42 AM` (`SPT1` returns `13:00`) | **VIP Limousine / Sleeper**: `200,000–350,000 VND` (`$8–$14 USD`)<br>**Train `SPT2/SPT1`**: `185,000–265,000 VND` (`+200k VND taxi to Ham Tien`) | Highway buses along `CT01` run daily and drop you directly at your **Nguyen Dinh Chieu Street** resort gate (`saving the 18 km taxi from Phan Thiet Station`) |
 
 ---
 
@@ -69,7 +69,7 @@ Along **`116–190 Nguyễn Đình Chiểu Street`** (the Bờ Kè Hàm Tiến S
 ## Step-by-Step HowTo: Planning a 2-Day / 1-Night (`or 3D2N`) Mui Ne Escape from Saigon
 
 ### 1. First Step: Day 1 Morning: `2.5-Hour` `CT01` Expressway Limousine from Saigon & Beach Afternoon
-Catch a **`07:30 or 08:00 AM` VIP Limousine van (`250,000–350,000 VND`)** from Ho Chi Minh City District 1 via the **`CT01` Dau Giay–Phan Thiet Expressway** (or board the `06:40 AM` `SPT2` train from Saigon Station), checking into your **Central Ham Tien (`Nguyễn Đình Chiểu`)** resort by **`10:45 AM`**. Enjoy a beachfront lunch of **`Lẩu Thả` (`Flower Hotpot`)** and fresh coconut water, relax under the palms during the midday heat, and at **`15:00`** walk barefoot up **`Suối Tiên` (`Fairy Stream`, `15,000 VND`)** before watching sunset from **`Po Sah Inu Cham Towers`** or a beachfront beanbag at **Pineapple / Hanna Beach Bar**.
+Catch a **`07:30 or 08:00 AM` VIP Limousine van (`250,000–350,000 VND`)** from Ho Chi Minh City District 1 via the **`CT01` Dau Giay–Phan Thiet Expressway** (or board the Fri–Sun `06:45 AM` `SPT2` train from Saigon Station), checking into your **Central Ham Tien (`Nguyễn Đình Chiểu`)** resort by **`11:15 AM`**. Enjoy a beachfront lunch of **`Lẩu Thả` (`Flower Hotpot`)** and fresh coconut water, relax under the palms during the midday heat, and at **`15:00`** walk barefoot up **`Suối Tiên` (`Fairy Stream`, `15,000 VND`)** before watching sunset from **`Po Sah Inu Cham Towers`** or a beachfront beanbag at **Pineapple / Hanna Beach Bar**.
 
 ### 2. Second Step: Day 2 Dawn (`04:30–08:30 AM`): Private Sunrise Jeep to `Bàu Trắng` & Fishing Harbor
 Wake up for your **`04:30 AM` private 4x4 Jeep pickup (`600,000 VND/jeep`)**. Watch the **`05:20 AM` sunrise** over the towering **White Sand Dunes (`Bàu Trắng`)**, take photos on the yellow coastal desert highway, stop at the **`Làng Chài Mũi Né` (`Fishing Harbor`) at `07:00 AM`** as the night fleet unloads, and slide down the **Red Sand Dunes** before returning to your resort at `08:30 AM` for breakfast and an afternoon `CT01` highway bus back to Saigon (or continuing north to [Da Lat](/destinations/da-lat-travel-guide/) or [Nha Trang](/destinations/nha-trang-travel-guide/)!).
@@ -102,7 +102,7 @@ Use [Mui Ne vs Nha Trang: Which Beach Base Is Better?](/compare/mui-ne-vs-nha-tr
 ## Frequently Asked Questions (FAQ)
 
 ### How long does it take to get from Ho Chi Minh City (`Saigon`) to Mui Ne in 2026?
-It is now a quick morning trip. Thanks to the **`CT01` Dau Giay–Phan Thiet Expressway**, traveling from Ho Chi Minh City to Mui Ne takes only **`2.5 to 3 hours` by highway limousine or sleeper bus (`200,000–350,000 VND` / `$8–$14 USD`)**, cutting the old `5-hour` Highway `QL1A` drive in half. Alternatively, the comfortable **`SPT2` morning tourist train** departs **Saigon Railway Station (`Ga Sài Gòn`) at `06:40 AM`** and arrives at **Phan Thiet Station at `10:35 AM` (`3 hours 55 minutes`, `185,000–265,000 VND`)**.
+It is now a quick morning trip. Thanks to the **`CT01` Dau Giay–Phan Thiet Expressway**, traveling from Ho Chi Minh City to Mui Ne takes only **`2.5 to 3 hours` by highway limousine or sleeper bus (`200,000–350,000 VND` / `$8–$14 USD`)**, cutting the old `5-hour` Highway `QL1A` drive in half. Alternatively, on Fridays through Sundays the **`SPT2` morning tourist train** departs **Saigon Railway Station (`Ga Sài Gòn`) at `06:45 AM`** and arrives at **Phan Thiet Station at `10:42 AM` (`~4 hours`, `185,000–265,000 VND`; return `SPT1` departs `13:00`; Mon–Thu rail riders use mainline `SE` trains to `Ga Bình Thuận`)**.
 
 ### Should I book the Sunrise or Sunset Jeep Tour in Mui Ne?
 Sunrise wins hands down. Choose the **`04:30 AM` Sunrise Jeep Tour (`550,000–650,000 VND` per private Jeep)** if you want cool temperatures (`23°C–25°C`), untouched wind-rippled sand at the **White Sand Dunes (`Bàu Trắng`)**, and the lively morning seafood market at **Mui Ne Fishing Village** (which is empty in the afternoon!). Reserve the **`13:30` Sunset Jeep Tour** only if you prefer sleeping in and want golden-hour photos at the **Red Sand Dunes**.

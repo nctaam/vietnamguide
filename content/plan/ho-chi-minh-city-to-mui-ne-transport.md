@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1588
+word_count: 1617
 ---
 # Ho Chi Minh City to Mui Ne: Express Bus, Train & Car
 
@@ -55,12 +55,12 @@ If you want to stretch out flat or are traveling on a backpacker budget with lar
 
 ## Option 2: The SPT2 / SPT1 Tourist Train to Phan Thiet Station
 
-Vietnam Railways operates one dedicated daily pair of daytime tourist trains (**SPT2** northbound/eastbound and **SPT1** return) linking **Saigon Railway Station** (**01 Nguyen Thong, Ward 9, District 3**) with **Phan Thiet Railway Station** (**Le Duan Street, Phong Nam Commune, Phan Thiet**).
+Vietnam Railways operates one dedicated **weekend-only (Friday through Sunday)** pair of daytime tourist trains (**SPT2** northbound/eastbound and **SPT1** return) linking **Saigon Railway Station** (**01 Nguyen Thong, Ward 9, District 3**) with **Phan Thiet Railway Station** (**Le Duan Street, Phong Nam Commune, Phan Thiet**). On Monday through Thursday, take a CT01 expressway limousine directly to your Mui Ne hotel or ride a mainline `SE` train to Binh Thuan Station (`Ga Bình Thuận`).
 
 ### 2026 Train Schedules and Ticket Prices
 
-* **Outbound Train SPT2 (HCMC to Phan Thiet):** Departs Saigon Railway Station daily at **06:40** and arrives at Phan Thiet Railway Station at **10:35** (**3 hours 55 minutes** total). On Friday through Sunday peak weekends, Vietnam Railways occasionally adds the **SPT4** morning train departing at **07:30**.
-* **Return Train SPT1 (Phan Thiet to HCMC):** Departs Phan Thiet Railway Station daily at **13:10** and arrives back at Saigon Railway Station at **17:10** (**4 hours** total).
+* **Outbound Train SPT2 (HCMC to Phan Thiet, Fri–Sun only):** Departs Saigon Railway Station at **06:45** and arrives at Phan Thiet Railway Station at **10:42** (**3 hours 57 minutes** total). On peak holiday weekends, Vietnam Railways occasionally adds the **SPT4** morning train departing at **07:30**.
+* **Return Train SPT1 (Phan Thiet to HCMC, Fri–Sun only):** Departs Phan Thiet Railway Station at **13:00** and arrives back at Saigon Railway Station around **17:00** (**4 hours** total).
 * **Seat & Berth Fares:**
   * **Air-Conditioned 64-Seat Soft Seat (*Ngồi mềm điều hòa*):** **185,000 to 235,000 VND** (**$7.40 to $9.40 USD**) on weekdays; **250,000 VND** (**$10.00 USD**) on weekends.
   * **4-Berth Soft Sleeper Cabin (*Nằm khoang 4 điều hòa*):** **265,000 to 285,000 VND** (**$10.60 to $11.40 USD**).
@@ -68,9 +68,9 @@ Vietnam Railways operates one dedicated daily pair of daytime tourist trains (**
 
 ### Connecting from Phan Thiet Railway Station to Mui Ne Resorts (22 km)
 
-When **SPT2** pulls into Phan Thiet Station at **10:35**, you are still **18 to 25 km** west of the hotels on **Nguyen Dinh Chieu** and **Huynh Thuc Khang** streets:
+When **SPT2** pulls into Phan Thiet Station at **10:42**, you are still **18 to 25 km** west of the hotels on **Nguyen Dinh Chieu** and **Huynh Thuc Khang** streets:
 
-1. **Public Bus #9 (35,000 VND / $1.40 USD):** Red-and-yellow **Bus #9** (operated by Binh Thuan Bus) waits inside the Phan Thiet Railway Station forecourt specifically timed to meet the **10:35** **SPT2** arrival. Conductors ask for your hotel name on board and drop you directly at your resort gate along Nguyen Dinh Chieu and Huynh Thuc Khang streets in **35 to 45 minutes**. Fare is **35,000 VND** (**$1.40 USD**) per passenger.
+1. **Public Bus #9 (35,000 VND / $1.40 USD):** Red-and-yellow **Bus #9** (operated by Binh Thuan Bus) waits inside the Phan Thiet Railway Station forecourt specifically timed to meet the **10:42** **SPT2** arrival. Conductors ask for your hotel name on board and drop you directly at your resort gate along Nguyen Dinh Chieu and Huynh Thuc Khang streets in **35 to 45 minutes**. Fare is **35,000 VND** (**$1.40 USD**) per passenger.
 2. **Metered Taxi or GrabCar (250,000–320,000 VND / $10.00–$12.80 USD):** Sun Taxi (white), Mai Linh Taxi (green), and Vinasun wait outside the station gates. A ride to central Ham Tien (**Nguyen Dinh Chieu Street**) costs **250,000 to 280,000 VND** (**$10.00 to $11.20 USD**), while resorts further east near Mui Ne Market or Suoi Nuoc cost **300,000 to 350,000 VND** (**$12.00 to $14.00 USD**) and take **25 to 30 minutes**.
 
 ---

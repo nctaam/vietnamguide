@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1534
+word_count: 1541
 ---
 # Mui Ne vs Nha Trang: Sand Dunes & Surf vs Urban Island Beachfront
 
@@ -251,7 +251,7 @@ Travel logistics from major transit hubs represent another critical distinction.
 +------------------+-----------------------------+--------------------------------------+
 ```
 
-The opening of the **Dau Giay – Phan Thiet Expressway (CT01)** dramatically reduced travel times between Ho Chi Minh City and Mui Ne from six grueling hours to just 2.5 to 3 hours by private car or limousine bus (fares: 220,000 to 320,000 VND). Alternatively, Vietnam Railways operates the daily morning **SPT2 tourist train** from Saigon Station to Phan Thiet Station (3 hours 45 minutes; tickets 170,000 to 240,000 VND), followed by a 25-minute taxi to Ham Tien resorts.
+The opening of the **Dau Giay – Phan Thiet Expressway (CT01)** dramatically reduced travel times between Ho Chi Minh City and Mui Ne from six grueling hours to just 2.5 to 3 hours by private car or limousine bus (fares: 220,000 to 320,000 VND). Alternatively, Vietnam Railways operates the weekend-only (Friday–Sunday) morning **SPT2 tourist train** departing Saigon Station at 06:45 and arriving Phan Thiet Station at 10:42 (~4 hours; tickets 185,000 to 265,000 VND), followed by a 25-minute taxi to Ham Tien resorts.
 
 Nha Trang, located 435 kilometers northeast of Ho Chi Minh City, is best reached via **Cam Ranh International Airport (CXR)**. Multiple domestic flights daily connect CXR with Hanoi, Da Nang, and Ho Chi Minh City in under an hour (typical fares: 800,000 to 1,800,000 VND). The North-South railway also passes directly through the heart of Nha Trang, with overnight sleeper trains (SE2, SE4) offering an efficient route from Da Nang or Saigon.
 

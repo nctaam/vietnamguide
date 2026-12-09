@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1699
+word_count: 1700
 ---
 ## Quick Verdict: Which Region Should You Visit First?
 
@@ -73,7 +73,7 @@ Avoid squeezing all three regions into one week, which burns 40% of your dayligh
 ## On-the-Ground Pro-Tips for Multi-Region Itineraries
 
 - **Book Open-Jaw International Flights (`HAN` In, `SGN` Out):** Backtracking 1,726 km from Saigon to Hanoi wastes 5 hours of airport transit and 1,800,000 VND ($72.00 USD) per passenger. Book multi-city international tickets into `HAN` and out of `SGN`.
-- **Use Overnight Trains Selectively on the 688 km Hanoi–Hue Sector:** Skip the 32-hour end-to-end rail trip from Hanoi to Saigon. Board `SE1` or `SE3` at 19:50 or 22:15 from Ga Hà Nội (or 21:45 from Ga Ninh Bình) to reach Ga Huế at 09:30, saving 1 hotel night before riding the daytime train over Hải Vân Pass to Da Nang.
+- **Use Overnight Trains Selectively on the 688 km Hanoi–Hue Sector:** Skip the 32-hour end-to-end rail trip from Hanoi to Saigon. Board `SE3` at 19:20 or `SE1` at 22:20 from Ga Hà Nội (or `SE3` at 21:40 from Ga Ninh Bình) to reach Ga Huế the next morning (`08:45–10:25`), saving 1 hotel night before riding the daytime train over Hải Vân Pass to Da Nang.
 - **Pack a 2-Layer Shell System When Crossing Latitudes:** Between December and March, flying 2 hours from `SGN` (33°C) to `HAN` (15°C) brings an 18°C drop at Noi Bai Airport. Keep a fleece pullover and rain shell in your carry-on bag.
 - **Anchor Airport Transfers with Verified Apps or Express Buses:** At `HAN`, take Express Bus 86 (45,000 VND / $1.80 USD, 45 minutes to Ga Hà Nội) or GrabCar (350,000 VND / $14.00 USD); at `DAD`, GrabCar reaches Mỹ Khê Beach in 15 minutes for 120,000 VND ($4.80 USD); at `SGN`, use the TCP garage lane for GrabCar pickup (150,000 VND / $6.00 USD, 30 minutes to District 1).
 

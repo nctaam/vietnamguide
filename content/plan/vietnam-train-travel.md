@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1660
+word_count: 1687
 ---
 # Vietnam Train Travel: 2026 Reunification Express, Sleeper Cabins & Scenic Routes
 
@@ -39,8 +39,8 @@ Vietnam Railways assigns odd train numbers (**`SE1`, `SE3`, `SE5`, `SE7`, `SE19`
 4. **`HD1 / HD2` & `HD3 / HD4` ("Connecting Central Heritage" / *Kết nối Di sản Miền Trung*)**: Launched specifically for sightseers on the **103 km Hue–Da Nang coastal stretch**, these dedicated tourist trains depart **Hue at 07:45 (`HD1`) and 14:25 (`HD3`)** and depart **Da Nang at 07:50 (`HD2`) and 15:00 (`HD4`)**. Tickets cost **207,000 VND to 234,000 VND** ($7.95–$9.00 USD standard soft seat; VIP carriage 395,000–407,000 VND) and grant access to a central cultural carriage featuring live traditional **`Ca Huế` chamber music**, Hue royal cakes (`Bánh Ít`, `Bánh Lọc`), panoramic windows, and a scheduled **10-minute platform stop at Lang Co Station (`Ga Lăng Cô`)** for lagoon photos.
 5. **Regional Overnight & Coastal Specialists (`SP3/SP4`, `SNT1/SNT2`, `SPT1/SPT2`)**:
    - **`SP3 / SP4` (Hanoi to Lao Cai for Sapa)**: Covers the 294 km northern mountain line in 8 hours overnight (22:00 departure from Hanoi Gate B on Tran Quy Cap Street, arriving Lao Cai at 05:55), where Public Bus #01 (26,000–28,000 VND) or shared limousines (90,000–200,000 VND; private taxi 350,000+ VND) climb the final 35 km (55 minutes) up to Sapa town.
-   - **`SNT1 / SNT2` (Ho Chi Minh City to Nha Trang)**: The premier southern overnight sleeper (411 km, 8.5 hours), departing Saigon Station at 20:30 (`SNT2`) and arriving in central Nha Trang at 05:00.
-   - **`SPT1 / SPT2` (Ho Chi Minh City to Phan Thiet / Mui Ne)**: Convenient daytime coastal train (185 km, 3 hours 50 minutes) departing Saigon at 06:40 (`SPT2`, 185,000 to 265,000 VND).
+   - **`SNT1 / SNT2` (Ho Chi Minh City to Nha Trang)**: The premier southern overnight sleeper (411 km, ~8 hours), departing Saigon Station at 21:45 (`SNT2`) and arriving in central Nha Trang at 05:40.
+   - **`SPT1 / SPT2` (Ho Chi Minh City to Phan Thiet / Mui Ne)**: Weekend-only daytime coastal train (185 km, ~4 hours; operates Fridays–Sundays through 2026) departing Saigon at 06:45 (`SPT2`, arrives Phan Thiet 10:42; `SPT1` returns 13:00; 185,000 to 265,000 VND). Mon–Thu riders use `CT01` highway limousines or mainline `SE` trains to `Ga Bình Thuận`.
 
 ---
 
@@ -60,7 +60,7 @@ Vietnam Railways assigns odd train numbers (**`SE1`, `SE3`, `SE5`, `SE7`, `SE19`
 Rather than riding all 1,726 km from Hanoi to Saigon nonstop (33 hours), smart itineraries combine 2 or 3 high-impact rail segments:
 
 1. **Hanoi to Ninh Binh (115 km | 2 hours 15 minutes)**
-   - **Best Trains & Fare**: `SE7` (06:10), `SE5` (08:50), `SE3` (19:30), `SE19` (19:40); Air-Conditioned Soft Seat (`NML`) **130,000 VND to 190,000 VND** ($5.20–$7.60 USD). Drops at Ninh Binh Station (01 Hoang Hoa Tham), 6 km (10 minutes by 80,000 VND GrabCar) from Tam Coc and Trang An.
+   - **Best Trains & Fare**: `SE7` (06:10), `SE5` (08:50), `SE3` (19:20), `SE19` (19:40–19:45); Air-Conditioned Soft Seat (`NML`) **130,000 VND to 190,000 VND** ($5.20–$7.60 USD). Drops at Ninh Binh Station (01 Hoang Hoa Tham), 6 km (10 minutes by 80,000 VND GrabCar) from Tam Coc and Trang An.
 2. **Hanoi to Dong Hoi (Phong Nha), Hue, or Da Nang Overnight (522–791 km | 10 to 16 hours)**
    - **Best Trains & Fare**: `SE3` (19:20), `SE19` (19:40), `SE1` (22:20) from **Hanoi Station (120 Le Duan, Gate A)**. Vietnam Railways 4-Berth Soft Sleeper (`AnL`): **950,000 VND to 1,450,000 VND** ($38.00–$58.00 USD), or **1,950,000 VND to 2,400,000 VND** ($78.00–$96.00 USD) in a `Lotus Train` / `Violette` boutique 4-berth cabin. Wake up at 05:25–07:21 in **Dong Hoi** (for Phong Nha caves) or roll through **Hue (08:45–10:25)** and across the **Hai Van Pass into Da Nang (11:30–13:15)**.
 3. **Hue to Da Nang via Hai Van Pass & Lang Co Bay (103 km | 2.5 to 3 hours)**
@@ -68,7 +68,7 @@ Rather than riding all 1,726 km from Hanoi to Saigon nonstop (33 hours), smart i
 4. **Da Nang to Quy Nhon (`Diêu Trì Station`) or Nha Trang (300–524 km | 6 to 10.5 hours)**
    - **Best Trains & Fare**: `SE1`, `SE3`, `SE5`, `SE21`; **280,000 VND to 580,000 VND** ($11.20–$23.20 USD) to **Dieu Tri Station** (11 km west of Quy Nhon beach), or **620,000 VND to 950,000 VND** ($24.80–$38.00 USD) in a 4-berth sleeper to **Nha Trang Station (17 Thai Nguyen)**.
 5. **Ho Chi Minh City (`Ga Sài Gòn`, 01 Nguyen Thong, District 3) to Phan Thiet (`SPT2`) or Nha Trang (`SNT2`)**
-   - **Best Trains & Fare**: Morning **`SPT2` (06:40 departure, 3 hours 50 minutes)** to **Phan Thiet (185,000 to 265,000 VND / $7.40–$10.60 USD)** for Mui Ne beach resorts; or overnight **`SNT2` (20:30 departure, 8.5 hours)** to **Nha Trang (650,000 to 980,000 VND / $26.00–$39.20 USD)** in a 4-berth sleeper.
+   - **Best Trains & Fare**: Weekend morning **`SPT2` (Fri–Sun only, 06:45 departure → 10:42 arrival)** to **Phan Thiet (185,000 to 265,000 VND / $7.40–$10.60 USD)** for Mui Ne beach resorts; or overnight **`SNT2` (21:45 departure → 05:40 arrival, ~8 hours)** to **Nha Trang (650,000 to 980,000 VND / $26.00–$39.20 USD)** in a 4-berth sleeper.
 
 > [!TIP]
 > **The Golden Window Rule for the Hai Van Pass (`Hue <-> Da Nang`):** To sit directly on the ocean cliff side as the train climbs the Hai Van Pass, always choose a seat or berth on the **LEFT side of the carriage when traveling South (from Hue to Da Nang)**, or on the **RIGHT side of the carriage when traveling North (from Da Nang to Hue)**. In Soft Sleeper (`AnL`) carriages, the standing corridor runs along the east/ocean side on most compositions, meaning you can stand by the wide corridor windows with your camera as the train slows to `30 km/h` around the horseshoe curves.

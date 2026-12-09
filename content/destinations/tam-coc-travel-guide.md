@@ -7,7 +7,7 @@ travel_cluster: "ninh_binh"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1656
+word_count: 1668
 ---
 # Tam Coc Travel Guide: Ninh Binh Base, Boat and Route Tips
 
@@ -25,7 +25,7 @@ Planning a smooth stay in Tam Coc in 2026 requires understanding three operation
 | **Bich Dong Pagoda** (`Chùa Bích Động`) | `2.8 km` west (`10 min` bicycle ride) | **Free Admission** (`10,000–20,000 VND` official bicycle/scooter parking lot) | `45 to 60 Minutes` | `07:00 – 17:30` (Best at `08:00 AM` when lotus ponds catch morning light) |
 | **Hang Mua Viewpoint & Dragon Peak** (`Hang Múa`) | `4.5 km` northeast (`15 min` bike / `8 min` taxi) | `150,000 VND` (`~$5.75 USD`) per adult + `10,000–15,000 VND` official parking | `1.5 to 2.0 Hours` | `06:00 – 19:00` (Climb the **486 stone steps** at `06:30 AM` or `16:30`) |
 | **Thai Vi Temple** (`Đền Thái Vi`) | `1.8 km` southeast along valley lane | **Free Admission** | `30 to 40 Minutes` | `07:30 – 17:00` (13th-century Tran Dynasty stone-pillar shrine in rice fields) |
-| **Thung Nham Bird Park** (`Vườn Chim Thung Nham`) | `6.5 km` west past Bich Dong | `150,000 VND` (`~$6.00 USD`) per adult (includes evening stork boat/viewing) | `2.0 to 2.5 Hours` | `07:00 – 18:00` (Arrive at **`16:30–17:30`** when thousands of storks roost) |
+| **Thung Nham Bird Park** (`Vườn Chim Thung Nham`) | `6.5 km` west past Bich Dong | `250,000 VND` (`~$9.60 USD`) per adult eff. Apr 1, 2026 (`150,000 VND` child `1.0–1.3m`; includes Bird Garden & But Cave boats) | `2.0 to 2.5 Hours` | `07:00 – 18:00` (Arrive at **`16:30–17:30`** when thousands of storks roost) |
 | **Trang An Boat Wharf** (`Bến thuyền Tràng An`) | `7.5 km` north (`12 min` taxi: `90k–120k VND`) | `300,000 VND` (`~$11.55 USD`, revised Jan 1, 2026) per adult (4 adults/boat; `2.5–3.0 hrs`) | `2.5 to 3.0 Hours` | `07:00 – 16:30` (Zero touts; best year-round cave circuit) |
 
 ---
@@ -65,7 +65,7 @@ Because the karst towers around Tam Coc rise out of dead-flat alluvial farmland,
 1. **Leg 1 — Tam Coc Pier to Thai Vi Temple (`1.8 km` southeast)**: Turn right before the main boat dock onto the narrow paved lane winding past duck ponds and limestone cliffs to **Thai Vi Temple (`Đền Thái Vi`)**, built in the 13th century using monolithic carved green stone pillars that chime when tapped. Admission is free.
 2. **Leg 2 — Tam Coc to Bich Dong Pagoda (`2.8 km` west)**: Pedal west along the quiet road fringed with lotus ponds to **Bich Dong Pagoda (`Chùa Bích Động`, 1428)**. Cross the ancient brick bridge over the lotus moat and climb the dark stone steps cut through the mountain cavern to inspect the **Lower (`Chùa Hạ`)**, **Middle (`Chùa Trung`)**, and **Upper (`Chùa Thượng`)** cave pagodas.
 3. **Leg 3: Backroad Rice-Field Lane to Hang Mua (`4.5 km` northeast)**: Follow the flat dirt-and-concrete backroad along the eastern foot of the karst ridge to **Hang Mua (`150,000 VND` entry)**. Climb the **486 stone steps** to the **Lying Dragon Peak (`Đỉnh Ngọa Long`)** for the iconic aerial view of the Ngo Dong River sampans winding through the Tam Coc valley below.
-4. **Leg 4: Extended West Valley Push to Thung Nham Bird Park (`6.5 km` west) & Galaxy Grotto (`9.0 km` west)**: Cyclists with an extra afternoon can continue 3.7 km past Bich Dong Pagoda along a quiet walled limestone road to **Thung Nham Bird Park (`150,000 VND` / `$6.00` admission plus `40,000 VND` / `$1.60` twilight boat)**. Arrive by 16:30 as thousands of white storks, herons, and bitterns wheel into the wetland canopy to roost. Further west at 9 km (30 minutes cycling or 15 minutes by scooter), **Galaxy Grotto (`Động Thiên Hà`, `200,000 VND` / `$8.00` combined boat-and-cave ticket)** offers dry crystal galleries and an underground river channel almost entirely untouched by Hanoi tour groups.
+4. **Leg 4: Extended West Valley Push to Thung Nham Bird Park (`6.5 km` west) & Galaxy Grotto (`9.0 km` west)**: Cyclists with an extra afternoon can continue 3.7 km past Bich Dong Pagoda along a quiet walled limestone road to **Thung Nham Bird Park (`250,000 VND` / `$9.60` adult all-inclusive admission effective April 1, 2026, covering the Bird Garden and But Cave boats; `150,000 VND` child `1.0–1.3m`)**. Arrive by 16:30 as thousands of white storks, herons, and bitterns wheel into the wetland canopy to roost. Further west at 9 km (30 minutes cycling or 15 minutes by scooter), **Galaxy Grotto (`Động Thiên Hà`, `200,000 VND` / `$8.00` combined boat-and-cave ticket)** offers dry crystal galleries and an underground river channel almost entirely untouched by Hanoi tour groups.
 
 > [!WARNING]
 > **The Fake Parking Flag Scam Outside Bich Dong & Hang Mua**: Approaching the final `300 meters` before Hang Mua and Bich Dong Pagoda, private café owners stand in the middle of the road waving whistles and conical hats to trick cyclists and scooter riders into turning into their private yards (where they demand `30,000–50,000 VND` or force you to buy drinks). **Do not stop for roadside flag-wavers.** Ride all the way to the **official brick entrance gate (`Cổng Khu Du Lịch`)**, where municipal ticketed parking costs a fixed **`10,000 VND` per bicycle and `15,000 VND` per motorbike**.

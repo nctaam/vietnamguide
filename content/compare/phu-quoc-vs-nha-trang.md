@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1974
+word_count: 1981
 ---
 # Phu Quoc vs Nha Trang: Which Beach Is Better?
 
@@ -88,7 +88,7 @@ Because Phú Quốc sits sheltered inside the Gulf of Thailand at 10°N latitude
   - **Grab Car / Xanh SM Electric Taxi:** **150,000 to 200,000 VND ($5.90 to $7.85 USD)** for the 10 km, 15-to-20-minute ride to Dương Đông; **280,000 to 350,000 VND ($11.00 to $13.70 USD)** for the 18 km, 25-minute ride south to Sunset Town (An Thới).
 - **Cam Ranh Airport (CXR) to Nha Trang Trần Phú Strip (35 km, 40–45 minutes):**
   - **Đất Mới Public Airport Bus (Route #18):** White-and-yellow air-conditioned buses depart right outside the CXR domestic and international arrival curb every 30 minutes from 05:30 to 21:30, driving 35 km north along Nguyễn Tất Thành coastal boulevard and Trần Phú Street to Yersin Stadium. Official tariff: **65,000 VND ($2.55 USD)** per passenger.
-  - **Grab Car / Pre-Booked Airport Taxi:** **300,000 to 380,000 VND ($11.80 to $14.90 USD)** one-way including the 15,000 VND airport toll gate fee, taking 40 to 45 minutes to downtown Trần Phú hotels.
+  - **Grab Car / Pre-Booked Airport Taxi:** **300,000 to 380,000 VND ($11.80 to $14.90 USD)** one-way including the 9,000–10,000 VND airport gate exit toll for cars under 9 seats, taking 40 to 45 minutes to downtown Trần Phú hotels.
 
 ---
 

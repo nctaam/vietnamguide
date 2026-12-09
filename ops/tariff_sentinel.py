@@ -631,7 +631,7 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     (
         'Suspended Bamboo Airways recommended as an active scheduled carrier (suspended commercial flights Q3 2026 during restructuring)',
         re.compile(
-            rf'(?:Vietnam\s+Airlines|VietJet\s+Air|Vietjet\s+Air|Terminal\s+(?:1|3|T1|T3)|operated\s+by|handled\s+by|via){_S}{{0,110}}Bamboo(?:\s+Airways|(?=\s*[,/&]))(?!{_S}{{0,80}}(?:suspend|discontinu|restructur|halt|ceas))',
+            rf'(?:Vietnam\s+Airlines|VietJet(?:\s+Air)?|Vietjet(?:\s+Air)?|Terminal\s+(?:1|3|T1|T3)|operated\s+by|handled\s+by|via){_S}{{0,110}}Bamboo(?:\s+Airways|(?=\s*[,/&`)]))(?!{_S}{{0,80}}(?:suspend|discontinu|restructur|halt|ceas))',
             re.IGNORECASE,
         ),
     ),
@@ -712,9 +712,9 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         ),
     ),
     (
-        'Stale SGN Bus 109 T1/T2 direct boarding or 23:30/23:40/23:45 cutoff (Bus 109 serves Domestic T3 only and runs 05:30-22:30)',
+        'Stale SGN Bus 109 T1/T2 direct boarding or 23:30/23:40/23:45 cutoff (Bus 109 serves Domestic T3 only; runs 05:30-22:40 from T3 / 05:45-22:30 from 23/9 Park)',
         re.compile(
-            rf'(?:Bus\s+#?`?109`?(?:(?!no\s+longer|does\s+not|T3\s+only|shuttle){_S}){{0,160}}(?:23:4[05]|23:30|05:45|T3/T2/T1|from\s+T1/T2/T3|T2\s+Lane\s+B|Terminal\s+2\s*\(Column\s+12\)|to\s+the\s+domestic\s+terminals)|Bus\s+#?`?109`?{_S}{{0,80}}(?<![\d,])20,000\s*VND)',
+            rf'(?:Bus\s+#?`?109`?(?:(?!no\s+longer|does\s+not|T3\s+only|shuttle){_S}){{0,160}}(?:23:4[05]|23:30|T3/T2/T1|from\s+T1/T2/T3|T2\s+Lane\s+B|Terminal\s+2\s*\(Column\s+12\)|to\s+the\s+domestic\s+terminals)|Bus\s+#?`?109`?{_S}{{0,80}}(?<![\d,])20,000\s*VND)',
             re.IGNORECASE,
         ),
     ),
@@ -1085,14 +1085,14 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     (
         'Stale Pac Bo 45,000 VND entrance fee (waived to 0 VND eff. July 4, 2026 under Cao Bang Res 12/2026/NQ-HDND; optional tram 20,000 VND)',
         re.compile(
-            rf'Pac\s+Bo(?:(?!waived|formerly|0\s*VND|Pho\s+Chua){_S}){{0,120}}(?<![\d,])45,000\s*VND\b',
+            rf'Pac\s+Bo(?:(?!waived|formerly|0\s*VND|Pho\s+Chua){_S}){{0,120}}(?<![\d,])45,000\s*VND\b|\b45,000\s*VND\s*\+\s*20k\s*tram\b',
             re.IGNORECASE,
         ),
     ),
     (
-        'Inaccurate Imperial Citadel of Thang Long Monday closure (open daily 08:00-17:00 including Mondays per hoangthanhthanglong.vn)',
+        'Inaccurate Imperial Citadel of Thang Long Monday closure or stale 70,000 VND fee (open daily 08:00-17:00 including Mondays; 100,000 VND adult eff. Jan 1, 2025)',
         re.compile(
-            rf'(?:Imperial\s+Citadel\s+of\s+Thang\s+Long|Thang\s+Long\s+Imperial\s+Citadel|Hoang\s+thanh\s+Thang\s+Long)(?:(?!open\s+daily\s+including\s+Mondays|including\s+Mondays){_S}){{0,140}}(?:closed\s+(?:on\s+)?Mondays?)|Closed\s+Every\s+Monday:{_S}{{0,80}}Imperial\s+Citadel\s+of\s+Thang\s+Long',
+            rf'(?:Imperial\s+Citadel\s+of\s+Thang\s+Long|Thang\s+Long\s+Imperial\s+Citadel|Hoang\s+thanh\s+Thang\s+Long|Imperial\s+Citadel\s*\(Hanoi\))(?:(?!open\s+daily\s+including\s+Mondays|including\s+Mondays){_S}){{0,140}}(?:closed\s+(?:on\s+)?Mondays?|open\s+Tuesday\s+(?:to|through)\s+Sunday)|Closed\s+Every\s+Monday:{_S}{{0,80}}Imperial\s+Citadel\s+of\s+Thang\s+Long|Imperial\s+Citadel\s+of\s+Thang\s+Long[\s\S]{{0,520}}(?:Tuesday\s+through\s+Sunday[^\n]{{0,40}}closed\s+Mondays?|Adult\s+admission\s+is\s+\*\*70,000\s*VND)',
             re.IGNORECASE,
         ),
     ),
@@ -1166,9 +1166,9 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         ),
     ),
     (
-        'Stale DSVN Train SE1 Hanoi departure 20:50/20:55 (current DSVN timetable departs Hanoi at 22:20 / 21:45-22:20)',
+        'Stale DSVN Train SE1 Hanoi departure 20:45/20:50/20:55/22:15 (current DSVN timetable departs Hanoi at 22:20 / 21:45-22:20)',
         re.compile(
-            rf'\bSE1`?\*?\*?\s*(?:\(Express\):?\s*)?(?:Express\*?\*?:?\s*)?(?::\s*)?(?:departs\s+(?:Hanoi\s+(?:at\s+)?)?|\(\s*`?)\*?\*?20:5[05]\b|\b20:5[05]`?\s*(?:for\s+`?SE1\b|\(\s*`?SE1\b)',
+            rf'\bSE1`?\*?\*?\s*(?:\(Express\):?\s*)?(?:Express\*?\*?:?\s*)?(?::\s*)?(?:departs?\s+(?:(?:Ga\s+)?Hanoi(?:\s+Station)?\s+(?:at\s+)?)?|departing\s+(?:Ga\s+)?Hanoi(?:\s+Station)?\s+at\s+|\(\s*`?|at\s+`?)\*?\*?(?:20:45|20:5[05]|22:15)\b|\b(?:20:45|20:5[05]|22:15)`?\s*(?:[–-]\s*21:00\*\*?\s*\|\s*SE1\b|for\s+`?SE1\b|\(\s*`?SE1\b)|\bSE1\b{_S}{{0,35}}22:15\b',
             re.IGNORECASE,
         ),
     ),
@@ -1190,6 +1190,76 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         'Inconsistent Dat Moi Bus 18 solo 60,000 VND fare (harmonize to 60,000-65,000 VND / 65,000 VND full route to Nha Trang center)',
         re.compile(
             rf'Dat\s+Moi\s+(?:Airport\s+Shuttle\s+Bus\s*\(Bus\s+18\)|Bus\s+#?18)(?:(?!65,000){_S}){{0,55}}\b60,000\s*VND\b(?!\s*[–-])',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Grossly inflated Vietnam Military History Museum 180,000 VND admission (official tariff under Circular 90/2025/TT-BTC is 40,000 VND adult)',
+        re.compile(
+            rf'Vietnam\s+Military\s+History\s+Museum{_S}{{0,80}}(?<![\d,])180,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Thung Nham Bird Park 150,000 VND adult ticket (raised to 250,000 VND adult / 150,000 VND child 1.0-1.3m effective April 1, 2026)',
+        re.compile(
+            rf'Thung\s+Nham(?:\s+(?:Bird\s+(?:Park|Valley|Sanctuary(?:\s+Boat)?)))?(?:(?!250,000|child){_S}){{0,95}}(?<![\d,])150,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate Presidential Palace & Ho Chi Minh Stilt House 40,000 VND / 40k ticket (foreign adult admission is 25,000 VND; 40,000 VND is the separate Ho Chi Minh Museum)',
+        re.compile(
+            rf'(?:Presidential\s+(?:Palace(?:\s+(?:Gardens|Grounds|Historical\s+Site|Stilt\s+House))?|Stilt\s+House)|Ho\s+Chi\s+Minh(?:\'s\s+1958\s+Wooden)?\s+Stilt\s+House|Mausoleum\s+(?:Complex\s+)?&\s+Stilt\s+House)(?:(?!25,000|25k|Ho\s+Chi\s+Minh\s+Museum){_S}){{0,145}}(?:(?<![\d,])40,000\s*VND|\b40k\s*VND)\b|Ho\s+Chi\s+Minh\s+Gardens\s*\(\s*40,000\s*VND\s*\)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Incomplete Ho Chi Minh Museum closure schedule (closed Mondays and Fridays, not Mondays only)',
+        re.compile(
+            rf'Ho\s+Chi\s+Minh\s+Museum{_S}{{0,120}}\bclosed\s+Mondays?\b(?!\s*(?:&|and)\s*Fridays?)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Hoa Lo Prison 100,000 VND audio guide fee alone (official headset rental is 50,000 VND; 100,000 VND is entry + audio combined)',
+        re.compile(
+            rf'Hoa\s+Lo\s+Prison[\s\S]{{0,650}}audio\s+headset\s*\(\*?\*?100,000\s*VND',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale DSVN Train SNT2 Saigon departure 20:30 (2026 timetable departs Ga Sai Gon at 21:45, arrives Nha Trang 05:40)',
+        re.compile(
+            rf'\bSNT2`?\*?\*?{_S}{{0,55}}20:30\b|\b20:30`?{_S}{{0,30}}\bSNT2\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale DSVN Train SPT2/SPT1 daily or 06:40/13:10 timetable (operates Fri-Sun only: SPT2 06:45->10:42, SPT1 13:00->17:00)',
+        re.compile(
+            rf'\bSPT[12]`?\*?\*?(?:[^|\n]){{0,110}}(?:06:40|13:10|\bdaily\b)|(?:06:40|13:10|\bdaily\b)(?:[^|\n]){{0,65}}\bSPT[12]\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale DSVN Train SE3 19:30/19:50 departure or understated SE1 Hanoi-Da Nang 720,000 VND soft sleeper (SE3 departs 19:20; SE1 Da Nang soft sleeper is 1,050,000-1,250,000 VND)',
+        re.compile(
+            rf'\bSE3`?\s*(?:\(\s*`?19:[35]0\b|at\s+19:50\b)|\bSE1\b{_S}{{0,20}}or\s+`?SE3`?\s+at\s+19:50\b|\bSE1\b{_S}{{0,90}}Da\s+Nang{_S}{{0,60}}720,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate Noi Bai (HAN) airport exit toll 15,000 VND for passenger cars under 9 seats or Bus 07 15,000 VND fare (ACV HAN <9-seat gate toll is 9,000-10,000 VND; Bus 07 is 12,000 VND under Decision 5290/QD-UBND)',
+        re.compile(
+            rf'(?:plus\s+(?:the\s+)?|pays\s+|including\s+the\s+)15,000\s*VND\s*(?:\([^)]*\)\s*)?(?:airport\s+(?:(?:exit|entrance)\s+)?)?toll\b|\'toll_fee\'\s*=>\s*\'15,000\s*VND|vg-an-b-toll">15,000\s*VND|Public\s+Bus\s+`?07`?{_S}{{0,60}}15,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Mismatched internal link anchor Hanoi to Da Nang Transport pointing to /plan/hanoi-to-hue-transport/',
+        re.compile(
+            r'\[Hanoi\s+to\s+Da\s+Nang\s+Transport\]\(/plan/hanoi-to-hue-transport/\)|href="/plan/hanoi-to-hue-transport/">Hanoi\s+to\s+Da\s+Nang\s+Transport</a>',
             re.IGNORECASE,
         ),
     ),

@@ -7,7 +7,7 @@ travel_cluster: "ninh_binh"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1539
+word_count: 1553
 ---
 # Where to Stay in Tam Coc (2026): Homestays & Resorts
 
@@ -40,7 +40,7 @@ Because through-traffic and gravel trucks cannot use this cul-de-sac, the riverb
 
 ## 3. Dam Khe Trong & Bich Dong Pagoda Road (1.5–3.0 km West)
 
-Heading west past the boat pier along the winding two-lane road toward **Bich Dong Pagoda (`Đường vào Chùa Bích Động`)** and the inner hamlet of **Dam Khe Trong (`Đầm Khê Trong`)** brings you into Tam Coc's premier boutique resort and bamboo-bungalow corridor. Here the valley opens into broad alluvial flats framed by horse-shoe karst amphitheaters. You stand 1.5 km to 3.0 km west of the town center, 5 minutes by bike from 15th-century **Bich Dong Pagoda** (**0 VND** entry), and 5 km east of **Thung Nham Bird Park** (**150,000 VND / $6 USD** entry; visit at **16:30** when 40,000 storks and herons return to roost).
+Heading west past the boat pier along the winding two-lane road toward **Bich Dong Pagoda (`Đường vào Chùa Bích Động`)** and the inner hamlet of **Dam Khe Trong (`Đầm Khê Trong`)** brings you into Tam Coc's premier boutique resort and bamboo-bungalow corridor. Here the valley opens into broad alluvial flats framed by horse-shoe karst amphitheaters. You stand 1.5 km to 3.0 km west of the town center, 5 minutes by bike from 15th-century **Bich Dong Pagoda** (**0 VND** entry), and 5 km east of **Thung Nham Bird Park** (**250,000 VND / $9.60 USD** adult all-inclusive entry effective April 1, 2026, incl. Bird Garden & But Cave boats; `150,000 VND` child `1.0–1.3m`; visit at **16:30** when 40,000 storks and herons return to roost).
 
 ### Luxury Retreats & Mid-Range Boutique Hotels
 

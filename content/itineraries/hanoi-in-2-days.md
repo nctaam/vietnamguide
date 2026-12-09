@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1931
+word_count: 1933
 ---
 # Hanoi in 2 Days: A Calm First-Time Itinerary
 
@@ -27,7 +27,7 @@ DAY 1: HOAN KIEM, DYNASTIC CORE & THE 36 GUILD STREETS
 19:00 - Thang Long Water Puppet Theatre & Old Quarter Night Walk
 
 DAY 2: BA DINH MONUMENTS, ETHNOLOGY, WEST LAKE & FRENCH QUARTER
-08:00 - Ba Dinh Square, Mausoleum Complex & Stilt House (40k VND)
+08:00 - Ba Dinh Square, Mausoleum Complex & Stilt House (25k VND)
 10:30 - Vietnam Museum of Ethnology Outdoor Dwellings (40k VND)
 13:00 - Cha Ca Thang Long Turmeric Fish Feast (180k VND)
 15:00 - West Lake (Tay Ho) & 6th-Century Tran Quoc Pagoda
@@ -95,7 +95,7 @@ Spend your evening walking through the **36 Guild Streets** (*36 Pho Phuong*). O
 | Monument / Stop               | Opening Hours  | Admission Fee    |
 +-------------------------------+----------------+------------------+
 | Ho Chi Minh Mausoleum         | 07:30-10:30 AM | Free (Closed M/F)|
-| Presidential Stilt House      | 07:30-16:00    | 40,000 VND       |
+| Presidential Stilt House      | 07:30-16:00    | 25,000 VND       |
 | Museum of Ethnology           | 08:30-17:30    | 40,000 VND (Cl M)|
 | Tran Quoc Pagoda (West Lake)  | 08:00-16:00    | Free Admission   |
 | Imperial Citadel Thang Long   | 08:00-17:00    | 100,000 VND      |
@@ -104,7 +104,7 @@ Spend your evening walking through the **36 Guild Streets** (*36 Pho Phuong*). O
 
 ### 08:00 – Ba Dinh Square and the Presidential Stilt House
 
-Take an early Grab car (45,000 VND) to **Ba Dinh Square**, where Ho Chi Minh read Vietnam's Declaration of Independence on September 2, 1945. Even if you choose not to queue for the interior of the **Ho Chi Minh Mausoleum** (open Tuesday, Wednesday, Thursday, Saturday, and Sunday mornings from 07:30 to 10:30 AM; strict dress code requiring trousers/long skirts below the knee and covered shoulders), walk through the adjacent botanical grounds of the **Presidential Palace Historical Site** (40,000 VND).
+Take an early Grab car (45,000 VND) to **Ba Dinh Square**, where Ho Chi Minh read Vietnam's Declaration of Independence on September 2, 1945. Even if you choose not to queue for the interior of the **Ho Chi Minh Mausoleum** (open Tuesday, Wednesday, Thursday, Saturday, and Sunday mornings from 07:30 to 10:30 AM; strict dress code requiring trousers/long skirts below the knee and covered shoulders), walk through the adjacent botanical grounds of the **Presidential Palace Historical Site** (25,000 VND foreign adult).
 
 You will pass the grand mustard-yellow 1906 French Governor-General's Palace, which Ho Chi Minh declined to live in, before reaching his modest timber **Stilt House** (*Nha San Bac Ho*), built in 1958 beside a quiet carp pond shaded by mango and pomelo trees. Exit past the **One Pillar Pagoda** (*Chua Mot Cot*), originally constructed in 1049 by Emperor Ly Thai Tong in the shape of a lotus blossom rising from a square pond.
 

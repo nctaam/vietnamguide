@@ -31,7 +31,7 @@ function vg_get_airport_navigator_dataset(): array
                 'terminals' => 'T1 (Domestic) & T2 (International) — Free shuttle bus runs between T1 & T2 every 15–20 mins.',
                 'distance_city' => '28–32 km to Hanoi Old Quarter (Hoan Kiem)',
                 'travel_time' => '40–55 mins (Expressway Vo Nguyen Giap)',
-                'toll_fee' => '15,000 VND (~$0.60 USD) statutory airport gate exit toll',
+                'toll_fee' => '9,000–10,000 VND (~$0.40 USD) statutory airport gate exit toll (cars under 9 seats; 14,000–15,000 VND for 10–29 seat vans)',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi & G7 Taxi',
                     'phones' => 'Mai Linh: 024.38.38.38.38 | G7 Taxi: 024.32.32.32.32',
@@ -113,7 +113,7 @@ function vg_get_airport_navigator_dataset(): array
                     'name' => 'Electric Shuttle Bus 109 (T3) & Standard Bus 152 (T1/T2 — links to HCMC Metro Line 1)',
                     'fare' => 'Bus 109: 15,000 VND ($0.60 USD) full route (8,000 VND short leg) | Bus 152: 0 VND free through Dec 31, 2026 via tap/QR auth (standard 5,000–6,000 VND) | Metro Line 1: 6,000–20,000 VND',
                     'route' => 'Bus 109: Domestic T3 direct (no T1/T2 curb stop — take free T2/T1-to-T3 shuttle at T2 Lane B Pillars B12–B16 / T1 B17–B20) → Ham Nghi → Ben Thanh Market (Metro Line 1 interchange) → September 23rd Park. Bus 152: T2/T1 → Ben Thanh → Trung Son (does not stop at T3).',
-                    'frequency' => 'Bus 109 runs every 20–30 mins from 05:30 to 22:30 (last departure ~22:00–22:40). Bus 152 runs every 15–20 mins from 05:15 to 19:00.',
+                    'frequency' => 'Bus 109 runs every 20–30 mins: 05:30 to 22:40 from Domestic T3 (05:45 to 22:30 from September 23rd Park). Bus 152 runs every 15–20 mins from 05:15 to 19:00.',
                 ],
                 'zones' => [
                     [
@@ -677,7 +677,7 @@ function vg_render_airport_navigator_html(): string
                 <div class="vg-an-banner-meta">
                     <span class="vg-an-meta-item">Distance: <strong id="vg-an-b-dist">28–32 km to Hanoi Old Quarter</strong></span>
                     <span class="vg-an-meta-item">Transit: <strong id="vg-an-b-time">40–55 mins</strong></span>
-                    <span class="vg-an-meta-item">Toll: <strong id="vg-an-b-toll">15,000 VND</strong></span>
+                    <span class="vg-an-meta-item">Toll: <strong id="vg-an-b-toll">9,000–10,000 VND</strong></span>
                 </div>
                 <div class="vg-an-terminal-note" id="vg-an-b-terminals">
                     T1 (Domestic) & T2 (International) — Free shuttle bus runs between T1 & T2 every 15–20 mins.

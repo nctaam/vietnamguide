@@ -836,6 +836,65 @@ class TariffSentinelTests(unittest.TestCase):
             clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
             self.assertTrue(clean_res['passed'], f"Valid Round 13 / accented 2026 copy triggered false positive: {clean_res}")
 
+    def test_round14_verified_drifts_and_bus109_bamboo_fixes(self):
+        """Regression test for Round 14 verified 2026 ground-truth rules, Bamboo boundary fix, and Bus #109 05:45 false-positive removal."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            (tmp_inc / 'guide-airport-navigator.php').write_text(
+                "<?php\n$toll = ['toll_fee' => '15,000 VND (~$0.60 USD) statutory airport gate exit toll'];\n"
+                "echo '<strong id=\"vg-an-b-toll\">15,000 VND</strong>';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round14_drifts.md').write_text(
+                "Vietnam Military History Museum: 180,000 VND adult international.\n"
+                " - Tariff: 45,000 VND + 20k tram\n"
+                "### Imperial Citadel of Thang Long\n"
+                "- **2026 Hours & Tariffs:** Open **Tuesday through Sunday from 08:00 to 17:00 (closed Mondays)**. Adult admission is **70,000 VND ($2.80 USD)**.\n"
+                "Imperial Citadel (Hanoi): 100,000 VND admission; open Tuesday to Sunday 08:00-17:00.\n"
+                "Thung Nham Bird Park costs 150,000 VND per adult.\n"
+                "Presidential Palace Stilt House (40,000 VND / $1.60) and Ho Chi Minh Museum (40,000 VND, closed Mondays).\n"
+                "Hoa Lo Prison audio headset (**100,000 VND / $4.00 USD**).\n"
+                "Overnight SNT2 (20:30 departure) to Nha Trang.\n"
+                "Daily SPT2 train departs Saigon at 06:40 and SPT1 returns at 13:10.\n"
+                "Board SE1 or SE3 at 19:50 or 22:15 from Ga Ha Noi, or SE1 at 20:45; SE1 arrives Da Nang (soft sleeper 720,000 VND).\n"
+                "Domestic Flights (`Vietnam Airlines`, `VietJet`, `Bamboo`) operate 45+ daily non-stops (Vietnam Airlines, Vietjet, Bamboo).\n"
+                "GrabCar costs 280,000 VND plus the 15,000 VND airport exit toll; Public Bus `07` costs `15,000 VND`.\n"
+                "Check our [Hanoi to Da Nang Transport](/plan/hanoi-to-hue-transport/) guide.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 14, f"Expected >= 14 Round 14 drifts, got {len(res['drifts'])}: {res['drifts']}")
+
+            (tmp_inc / 'guide-airport-navigator.php').write_text(
+                "<?php\n$toll = ['toll_fee' => '9,000–10,000 VND (~$0.40 USD) statutory airport gate exit toll (cars under 9 seats; 14,000–15,000 VND vans)'];\n"
+                "echo '<strong id=\"vg-an-b-toll\">9,000–10,000 VND</strong>';\n"
+                "$bus109 = 'Bus 109 serves Domestic T3 only: 05:30 to 22:40 from T3 (05:45 to 22:30 from 23/9 Park).';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round14_drifts.md').write_text(
+                "Vietnam Military History Museum: 40,000 VND adult (Circular 90/2025/TT-BTC; closed Mondays & Fridays).\n"
+                " - Tariff: 0 VND free + 20k tram\n"
+                "### Imperial Citadel of Thang Long\n"
+                "- **2026 Hours & Tariffs:** Open **daily from 08:00 to 17:00 (including Mondays)**. Adult admission is **100,000 VND ($3.85 USD)**.\n"
+                "Thung Nham Bird Park costs 250,000 VND per adult (effective April 1, 2026; 150,000 VND child 1.0-1.3m).\n"
+                "Presidential Palace Stilt House (25,000 VND / $1.00 foreign adult) and Ho Chi Minh Museum (40,000 VND, closed Mondays and Fridays).\n"
+                "Hoa Lo Prison audio headset (**50,000 VND / $2.00 USD**; 100,000 VND combined with ticket).\n"
+                "Overnight SNT2 (21:45 departure from Ga Sai Gon, arrives Nha Trang 05:40).\n"
+                "Weekend-only SPT2/SPT1 tourist trains operate Fri-Sun: SPT2 departs Saigon at 06:45 (arrives Phan Thiet 10:42); SPT1 returns at 13:00.\n"
+                "Board SE3 at 19:20 or SE1 at 22:20 from Ga Ha Noi; SE1 Hanoi-Da Nang soft sleeper costs 1,050,000-1,250,000 VND.\n"
+                "Domestic Flights (`Vietnam Airlines`, `VietJet Air`, `Vietravel Airlines`, `Sun PhuQuoc Airways 9G`) dominate trunk routes (Bamboo Airways suspended scheduled flights in Q3 2026).\n"
+                "GrabCar costs 280,000 VND plus the 9,000-10,000 VND airport exit toll for cars under 9 seats; Public Bus `07` costs `12,000 VND` under Decision 5290/QD-UBND.\n"
+                "Check our [Hanoi to Hue Transport](/plan/hanoi-to-hue-transport/) guide.\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 14 2026 copy triggered false positive: {clean_res}")
+
 
 if __name__ == '__main__':
     unittest.main()
