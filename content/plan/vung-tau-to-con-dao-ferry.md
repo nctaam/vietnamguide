@@ -4,10 +4,10 @@ slug: "vung-tau-to-con-dao-ferry"
 route_path: "plan/vung-tau-to-con-dao-ferry"
 description: "Vung Tau to Con Dao ferry: Con Dao Express 36 fast catamaran timetables, 2026 ticket prices, Cau Da pier transfers, and open-ocean crossing advice."
 travel_cluster: "southern_delta"
-last_verified: "2026-12-06"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1880
+word_count: 1883
 ---
 ## Crossing the Open South China Sea from Vung Tau to Con Dao
 
@@ -42,7 +42,7 @@ The **VIP Cabin** (`1,100,000–1,200,000 VND` / `$42.30–$46.15 USD`) occupies
 
 ## 2026 Ferry Timetable and Seasonal Monsoon Disruptions
 
-Unlike river ferries that run `365 days` a year, the Vung Tau to Con Dao route operates on a strict weather- and vessel-dependent calendar (`non-daily` outside peak summer, and Phu Quoc Express temporarily suspended *Thăng Long* super-ferry sailings starting **August 2026** following an August 1 technical fault pending inspection). When active, one scheduled rotation runs in each direction:
+Unlike river ferries that run `365 days` a year, the Vung Tau to Con Dao route operates on a strict weather- and vessel-dependent calendar (`non-daily` outside peak summer, and Phu Quoc Express has temporarily suspended *Thăng Long* super-ferry sailings since **August 3, 2026** for dry-dock maintenance, with resumption projected for early 2027). When active, one scheduled rotation runs in each direction:
 
 * **Vung Tau (Cau Da Pier) to Con Dao (Ben Dam Port):** Departs at `08:00` sharp (occasional peak-summer adjustments shift boarding to `07:30`). Arrival at Ben Dam Port falls between `11:30` and `11:50` (`3 hours 30 minutes` to `3 hours 50 minutes`).
 * **Con Dao (Ben Dam Port) to Vung Tau (Cau Da Pier):** Departs at `13:00` (boarding closes at `12:45`). Arrival back in Vung Tau occurs between `16:30` and `16:50`.

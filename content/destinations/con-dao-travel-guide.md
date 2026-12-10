@@ -4,10 +4,10 @@ slug: "con-dao-travel-guide"
 route_path: "destinations/con-dao-travel-guide"
 description: "Con Dao travel guide: pristine coral reefs, sea turtle nesting seasons, historic prison sites, flights from Saigon, boutique resorts, and island weather."
 travel_cluster: "coastal_islands"
-last_verified: "2026-12-06"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1900
+word_count: 1905
 ---
 # Con Dao Travel Guide: Best Time, Where to Stay & Costs (2026)
 
@@ -99,7 +99,7 @@ Air travel provides the fastest and most dependable connection to the island.
 ### 2. High-Speed Sea Ferries from the Mainland
 For budget travelers or those exploring the Mekong Delta, modern catamarans provide scenic ocean crossings during calm months.
 - **From Trần Đề Port (Can Tho City, formerly Soc Trang):** The shortest and most reliable sea crossing. **Superdong** and **Phú Quốc Express** operate daily high-speed vessels across 90 kilometers of open sea into Ben Dam Port. Crossing duration is **1.75 to 2.5 hours**. Standard adult one-way tickets cost **360,000 to 370,000 VND (~$13.85 to $14.25 USD)** on Superdong (reduced senior/child fares from 310,000 VND) and **390,000 VND (Mon–Thu) to 450,000 VND (Fri–Sun/holidays)** on Phu Quoc Express (VIP cabin **590,000 VND**).
-- **From Vũng Tàu (Cầu Đá Port) & Ho Chi Minh City (Nhà Rồng – Khánh Hội Port):** Phu Quoc Express operates the `185 km` Vung Tau–Con Dao crossing (`3.5 to 4.0 hours`; standard one-way Economy **790,000 VND** Mon–Thu to **950,000 VND** Fri–Sun/holidays; VIP **1,100,000–1,200,000 VND** plus 18,000 VND Ben Dam port fee), though sailings are non-daily and the **Thăng Long super-ferry was temporarily suspended starting August 2026** following an August 1 technical fault pending overhaul. Meanwhile, Ho Chi Minh City's direct sea route permanently exited Hiep Phuoc Port and relocated from **June 2026** to downtown **Nhà Rồng – Khánh Hội Port (District 4)** on Phu Quy Express (`06:30` Mon/Wed/Sat outbound, `12:00` Tue/Thu/Sun return, `5.0 to 5.5 hours`), though Phu Quy Express subsequently entered a seasonal maintenance and Northeast Monsoon suspension starting **September 1, 2026** (planned resumption **February 2027**). Always confirm live sailing status 48 hours prior.
+- **From Vũng Tàu (Cầu Đá Port) & Ho Chi Minh City (Nhà Rồng – Khánh Hội Port):** Phu Quoc Express operates the `185 km` Vung Tau–Con Dao crossing (`3.5 to 4.0 hours`; standard one-way Economy **790,000 VND** Mon–Thu to **950,000 VND** Fri–Sun/holidays; VIP **1,100,000–1,200,000 VND** plus 18,000 VND Ben Dam port fee), though sailings are non-daily and the **Thăng Long super-ferry has been temporarily suspended since August 3, 2026** for dry-dock overhaul and technical maintenance (projected to resume early 2027). Meanwhile, Ho Chi Minh City's direct sea route permanently exited Hiep Phuoc Port and relocated from **June 2026** to downtown **Nhà Rồng – Khánh Hội Port (District 4)** on Phu Quy Express (`06:30` Mon/Wed/Sat outbound, `12:00` Tue/Thu/Sun return, `5.0 to 5.5 hours`), though Phu Quy Express subsequently entered a seasonal maintenance and Northeast Monsoon suspension starting **September 1, 2026** (planned resumption **February 2027**). Always confirm live sailing status 48 hours prior.
 - **Important Ferry Advisory:** Avoid sea crossings between December and February unless you possess strong sea legs, as open-ocean swells can induce severe motion sickness.
 
 ### 3. 2026 Con Dao National Park Bay Canh Turtle Release, Diving & Ferry Logistics Matrix
@@ -109,7 +109,7 @@ Use the operational schedule and tariff ledger below to compare sea ferry tiers,
 | Transit Leg / National Park Activity | Distance & Route | Duration | Verified 2026 Fare / Permit (VND / USD) | Operational Schedule & Booking Rules |
 | :--- | :--- | :--- | :--- | :--- |
 | **Can Tho (Tran De, formerly Soc Trang) → Ben Dam Ferry** | `90 km` sea channel | `1.75–2.5 hours` | `360,000–450,000 VND` (`$13.85–$17.30 USD`) | Superdong (`360k–370k` adult Eco, `08:00`/`13:15`) & Phu Quoc Express (`390k` Mon–Thu / `450k` Fri–Sun, `08:30`; VIP `590,000 VND`) |
-| **Vung Tau (Cau Da) → Ben Dam Ferry** | `185 km` open ocean | `3.5–4.0 hours` | `790,000–950,000 VND` Eco (`$30.40–$36.50 USD`) | Seasonal/non-daily Phu Quoc Express (`07:30`/`08:00` dep., `13:00` ret.; Thang Long suspended Aug 2026 for overhaul; VIP `1,100k–1,200k` + `18k` fee) |
+| **Vung Tau (Cau Da) → Ben Dam Ferry** | `185 km` open ocean | `3.5–4.0 hours` | `790,000–950,000 VND` Eco (`$30.40–$36.50 USD`) | Seasonal/non-daily Phu Quoc Express (`07:30`/`08:00` dep., `13:00` ret.; Thang Long suspended since Aug 3, 2026, expected early 2027; VIP `1,100k–1,200k` + `18k` fee) |
 | **Co Ong Airport (`VCS`) → Con Son Town** | `14 km` coastal road | `20–25 mins` | `50,000–250,000 VND` (`$2.00–$10 USD`) | Shared shuttle van `50,000 VND`/pax; private 4-seat taxi `200,000–250,000 VND` |
 | **Ben Dam Port → Con Son Town Transfer** | `12 km` southwest | `18–20 mins` | `40,000–180,000 VND` (`$1.60–$7.20 USD`) | Shared minibus `40,000 VND`/pax; metered taxi `150,000–180,000 VND` |
 | **Marine Park Entry & Snorkeling Permit** | Offshore coral zones | `4–6 hours` boat | `60,000–150,000 VND` (`$2.40–$6.00 USD`) | Collected at town pier before boarding shared speedboat (`650,000 VND`/pax) |

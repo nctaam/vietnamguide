@@ -4,7 +4,7 @@ slug: "cham-islands-travel-guide"
 route_path: "destinations/cham-islands-travel-guide"
 description: "Cham Islands travel guide: speedboats from Hoi An, UNESCO biosphere marine reserve snorkeling, Bai Chong beach, homestay visits, and rough sea season advice."
 travel_cluster: "central_heritage"
-last_verified: "2026-10-22"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
 word_count: 1466
@@ -24,7 +24,7 @@ Because high-speed canoes cross from Hoi An's Cua Dai Pier (`Bến Cửa Đại`
 
 | Trip Format / Fee Item | Departure Window & Duration | Verified 2026 Price (VND / USD) | What Is Included & Key Rules |
 | :--- | :--- | :--- | :--- |
-| **Mandatory Island Entrance & Eco Fee** | Collected at Cua Dai Pier before boarding | `90,000 VND` (`~$3.55 USD`) total | `70,000 VND` biosphere ticket + `20,000 VND` environmental fee |
+| **Mandatory Island Entrance & Eco Fee** | Collected at Cua Dai Pier before boarding | `100,000 VND` (`~$3.85 USD`) total | `70,000 VND` biosphere ticket + `30,000 VND` environmental fee |
 | **Independent High-Speed Canoe** (`Ca nô`) | `08:30–09:00` out; `14:00` return (`15–20 min` ride) | `350,000–450,000 VND` (`~$14–$18 USD`) round-trip | Speedboat transfer + `90,000 VND` island fees; **no motorbikes** allowed |
 | **All-Inclusive Snorkeling Day Tour** | `08:00–14:30` (`6.5 hours` door-to-door) | `650,000–850,000 VND` (`~$26–$33 USD`) | Hoi An hotel pickup, canoe, fees, 2 snorkel stops, Bai Ong seafood lunch |
 | **2-Tank Certified SCUBA Dive Trip** | `07:45–15:30` (`March to September` only) | `2,200,000–2,650,000 VND` (`~$86–$104 USD`) | Custom dive boat, 2 reef dives (`Hon Dai`/`Bai Xep`), gear, lunch |
@@ -91,7 +91,7 @@ Use this line-item tariff ledger to budget exact mainland transfers, marine bios
 | **Hoi An Ancient Town → Cua Dai Pier** | `6 km` east via Cua Dai Road | `15 mins` | `80,000–110,000 VND` (`$3.20–$4.40 USD`) | GrabCar or metered Mai Linh taxi; arrive by `08:00` for border guard check |
 | **Cua Dai Pier → Bai Lang Speedboat** | `15 km` offshore channel | `18–20 mins` | `350,000–450,000 VND` (`$14–$18 USD`) return | Overnight return adds `50,000–100,000 VND` (`$2–$4 USD`) seat-hold surcharge |
 | **Cua Dai Pier → Bai Lang Wooden Boat** | `15 km` offshore channel | `75–90 mins` | `200,000 VND` (`$8.00 USD`) one-way | Local fare `100,000 VND`; foreign visitor ticket `200,000 VND` + `50,000 VND`/motorbike |
-| **Cham Islands MPA Entrance & Eco Fee** | Collected at Cua Dai terminal | `5 mins` gate | `90,000 VND` (`$3.60 USD`) mandatory | `70,000 VND` MPA admission + `20,000 VND` ecological fee |
+| **Cham Islands MPA Entrance & Eco Fee** | Collected at Cua Dai terminal | `5 mins` gate | `100,000 VND` (`$3.85 USD`) mandatory | `70,000 VND` MPA admission + `30,000 VND` ecological fee |
 | **Bai Lang Pier → Bai Ong Beach** | `1.2 km` north coastal path | `4 mins` bike / `15 mins` walk | `30,000 VND` (`$1.20 USD`) *xe ôm* | Freshwater shower & changing locker `15,000–20,000 VND` |
 | **Bai Lang Pier → Bai Chong Beach** | `3.0 km` south cliff road | `8 mins` scooter | `50,000 VND` (`$2.00 USD`) *xe ôm* | Beach hammock & stream access `20,000–30,000 VND` |
 | **Bai Lang Pier → Bai Huong Village** | `5.5 km` south coastal road | `12 mins` scooter | `150,000–200,000 VND` (`$6–$8 USD`) 24h rental | Private wooden sampan reef charter from Bai Huong: `350,000–500,000 VND` (`2 hours`) |

@@ -4,10 +4,10 @@ slug: "hue-to-phong-nha-transport"
 route_path: "plan/hue-to-phong-nha-transport"
 description: "Hue to Phong Nha transport: tourist buses, trains to Dong Hoi with cave shuttles, and DMZ private car tours. 2026 fares, schedules, and route advice."
 travel_cluster: "phong_nha_caves"
-last_verified: "2026-11-01"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1524
+word_count: 1533
 ---
 Connecting the imperial citadel of Hue with the karst valleys of Phong Nha-Ke Bang National Park requires a 210 km door-to-door journey north through Hue City (formerly Thua Thien Hue) and expanded Quang Tri Province (including former Quang Binh). Unlike major intercity hubs, Phong Nha town (officially **Son Trach** commune) has neither an airport nor a railway station; the nearest railhead and airport sit 45 km east on the coast in **Dong Hoi**. Consequently, travelers moving from Hue to Phong Nha choose between three distinct routing strategies: boarding a direct tourist bus (4 to 4.5 hours), turning the transit day into a guided **Demilitarized Zone (DMZ)** historical transfer (7 to 8 hours), or taking a Reunification Express train 166 km to Dong Hoi (2 hours 45 minutes to 3 hours 15 minutes) followed by a 45 km road transfer to the caves.
 
@@ -88,7 +88,7 @@ Travelers who dislike highway buses can ride the Reunification Express train 166
 
 ### Step 1: Hue to Dong Hoi by Train (2h 45m – 3h 15m)
 
-Multiple daily northbound trains connect Hue and Dong Hoi, including early morning **SE20** and **SE8**, mid-day **SE10** (12:15 to 15:18, 3 hours 03 minutes), and afternoon flagship expresses **SE4** (15:10 to 18:06, 2 hours 56 minutes) and **SE2** (15:54 to 18:41, 2 hours 47 minutes). Train fares run 130,000 to 175,000 VND ($5.20 to $7.00 USD) for an air-conditioned soft seat (NML) or 210,000 to 280,000 VND ($8.40 to $11.20 USD) for a sleeper berth.
+Multiple daily northbound trains connect Hue and Dong Hoi, including mid-day **SE10** (12:15 to 15:18, 3 hours 03 minutes), afternoon flagship expresses **SE4** (15:10 to 18:06, 2 hours 56 minutes) and **SE2** (15:54 to 18:41, 2 hours 47 minutes), plus evening regional express **SE20** (departing Hue around 20:38, arriving Dong Hoi near midnight). Train fares run 130,000 to 175,000 VND ($5.20 to $7.00 USD) for an air-conditioned soft seat (NML) or 210,000 to 280,000 VND ($8.40 to $11.20 USD) for a sleeper berth.
 
 ### Step 2: Dong Hoi to Phong Nha (45 km)
 

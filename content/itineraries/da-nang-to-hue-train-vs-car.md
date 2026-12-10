@@ -4,7 +4,7 @@ slug: "da-nang-to-hue-train-vs-car"
 route_path: "itineraries/da-nang-to-hue-train-vs-car"
 description: "Da Nang to Hue train vs car comparison: compare the scenic heritage train over Hai Van Pass with private car sightseeing stops, costs, and travel times."
 travel_cluster: "central_heritage"
-last_verified: "2026-10-22"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
 word_count: 1397
@@ -36,7 +36,7 @@ DA NANG <-> HUE CORRIDOR: THREE ELEVATION PROFILES (100 KM)
 > **The Window-Side Rule on the Hai Van Railway:** On the `90-minute` coastal rail segment between Da Nang Station and Lang Co Station, one side of the train faces a vertical rock wall while the other looks straight down `100-meter` granite cliffs into turquoise coves.
 > * **Traveling North (Da Nang -> Hue)**: Book a window seat on the **RIGHT-HAND (EAST) SIDE** of the direction of travel.
 > * **Traveling South (Hue -> Da Nang)**: Book a window seat on the **LEFT-HAND (EAST) SIDE** of the direction of travel.
-> Be aware that at **Da Nang Railway Station (`202 Hai Phong`)**, through-trains arriving from Ho Chi Minh City (`SE2`, `SE4`, `SE6`, `SE8`) reverse direction to exit the terminal spur; if booking online at `dsvn.vn`, confirm with station staff or move to the open **Community Cultural Carriage (`Toa Cộng Đồng`)** on `HD1–HD4` trains as soon as the train passes Lien Chieu Bay.
+> Be aware that at **Da Nang Railway Station (`791 Hai Phong`)**, through-trains arriving from Ho Chi Minh City (`SE2`, `SE4`, `SE6`, `SE8`) reverse direction to exit the terminal spur; if booking online at `dsvn.vn`, confirm with station staff or move to the open **Community Cultural Carriage (`Toa Cộng Đồng`)** on `HD1–HD4` trains as soon as the train passes Lien Chieu Bay.
 
 ---
 
@@ -73,13 +73,13 @@ Unlike long-distance `SE` overnight trains that arrive tired after a 16-hour run
 2. **Regional Street-Food Counter**: The dining bar serves freshly steamed Hue rice cakes (`bánh bột lọc`, `bánh ít ram`, `bánh bèo` at `25,000–45,000 VND` per plate), salted iced coffee (`cà phê muối`, `35,000 VND`), and cold Huda beer (`25,000 VND`).
 3. **The Cliffside Crawl (`30–35 km/h`)**: Between Kim Lien (north Da Nang) and Lang Co, the locomotive slows to `30 km/h` as it winds across the 1906 stone arches of **Don Ca Viaduct (`Cầu Vòm Đồn Cả`)** and ducks through six short granite tunnels, giving passengers unobstructed views down into isolated rocky coves where no road exists.
 
-### Navigating Da Nang (`202 Hai Phong`) & Hue (`2 Bui Thi Xuan`) Railway Stations
+### Navigating Da Nang (`791 Hai Phong`) & Hue (`2 Bui Thi Xuan`) Railway Stations
 Understanding the physical layout of both stations saves valuable transit time:
-* **Da Nang Railway Station (`Ga Đà Nẵng`, `202 Hai Phong`, Thanh Khe District)**: Located in the city center just `3.5 kilometers` (`10 minutes` by Grab, `45,000–60,000 VND`) west of the Dragon Bridge (`Cầu Rồng`) and `6.5 kilometers` (`15 minutes`, `85,000–110,000 VND`) from My Khe Beach hotels. Arrive `25 minutes` before departure. Because `Da Nang Station` is a dead-end terminus stub connected to the main north-south line via a Y-junction at Thanh Khe, southbound and northbound `SE` trains reverse direction out of the platform, whereas `HD2` and `HD4` originate directly at Da Nang Station with fixed carriage numbering. Display your QR e-ticket on your smartphone at the platform gate (`Cửa Kiểm Soát Vé`); printed paper tickets are no longer required.
+* **Da Nang Railway Station (`Ga Đà Nẵng`, `791 Hai Phong`, Thanh Khe District)**: Located in the city center just `3.5 kilometers` (`10 minutes` by Grab, `45,000–60,000 VND`) west of the Dragon Bridge (`Cầu Rồng`) and `6.5 kilometers` (`15 minutes`, `85,000–110,000 VND`) from My Khe Beach hotels. Arrive `25 minutes` before departure. Because `Da Nang Station` is a dead-end terminus stub connected to the main north-south line via a Y-junction at Thanh Khe, southbound and northbound `SE` trains reverse direction out of the platform, whereas `HD2` and `HD4` originate directly at Da Nang Station with fixed carriage numbering. Display your QR e-ticket on your smartphone at the platform gate (`Cửa Kiểm Soát Vé`); printed paper tickets are no longer required.
 * **Hue Railway Station (`Ga Huế`, `2 Bui Thi Xuan`, Phuong Duc Ward)**: Built in 1906 in French colonial brick style at the western end of Le Loi Boulevard on the southern bank of the Perfume River (`Sông Hương`). Exiting the front courtyard puts you `1.8 kilometers` (`5 minutes` by Grab, `35,000–45,000 VND`) from the **Hue Imperial Citadel (`Đại Nội`)**, `2.5 kilometers` from the Pham Ngu Lao / Chu Van An walking street hotels, and `3.5 kilometers` east of **Thien Mu Pagoda (`Chùa Thiên Mụ`)**. If you arrive in Hue on the `11:05` `HD2` train and plan to return to Da Nang the same evening on a private car or `SE` train, the station supervisor office on the right side of the main hall offers manned left-luggage storage (`Gửi Hành Lý`) for `30,000–50,000 VND` per bag.
 
 > [!WARNING]
-> **The Hoi An Transfer Factor:** Neither Hoi An nor Da Nang Beach has a train station. If you are staying in **Hoi An Ancient Town**, taking the `07:50` `HD2` train requires departing your Hoi An hotel by **`06:30`** in a Grab or private car (`45–50 minutes`, `320,000–380,000 VND`) to reach Da Nang Railway Station at `202 Hai Phong`. Once factoring in the `350,000 VND` taxi to Da Nang Station, two train tickets (`360,000 VND`), and a `60,000 VND` Grab from Hue Station to your hotel (`770,000 VND` total for two people), a door-to-door private car from Hoi An to Hue (`1,450,000 VND`) costs only `680,000 VND` (`~$27 USD`) more while saving 90 minutes of terminal transfers.
+> **The Hoi An Transfer Factor:** Neither Hoi An nor Da Nang Beach has a train station. If you are staying in **Hoi An Ancient Town**, taking the `07:50` `HD2` train requires departing your Hoi An hotel by **`06:30`** in a Grab or private car (`45–50 minutes`, `320,000–380,000 VND`) to reach Da Nang Railway Station at `791 Hai Phong`. Once factoring in the `350,000 VND` taxi to Da Nang Station, two train tickets (`360,000 VND`), and a `60,000 VND` Grab from Hue Station to your hotel (`770,000 VND` total for two people), a door-to-door private car from Hoi An to Hue (`1,450,000 VND`) costs only `680,000 VND` (`~$27 USD`) more while saving 90 minutes of terminal transfers.
 
 ---
 

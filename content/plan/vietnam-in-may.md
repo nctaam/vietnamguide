@@ -4,10 +4,10 @@ slug: "vietnam-in-may"
 route_path: "plan/vietnam-in-may"
 description: "Complete Vietnam in May guide: post-holiday shoulder season, central coast beach sunshine, early southern monsoon rains, northern warmth, and packing."
 travel_cluster: "national_circuit"
-last_verified: "2026-11-02"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1996
+word_count: 2030
 ---
 # Vietnam in May: Shoulder Season Value, Water Pouring, and Coastal Sun
 
@@ -69,7 +69,7 @@ May sits squarely inside Central Vietnam's dry summer window. Shielded by the Tr
 
 * **Da Nang & Hoi An (`30 km` corridor, `45 minutes` by road)**: Swim at **My Khe Beach** and **An Bang Beach**, ride the **20-minute speedboat (`18 km` from Cua Dai Pier, `650,000–850,000 VND` / `$25.50–$33.30 USD`)** to snorkel 20-meter visibility reefs at the **Cham Islands**, or visit **My Son Sanctuary (`45 km` west of Hoi An, `1 hour`, `150,000 VND` / `$5.90 USD` ticket)** at 07:30.
 * **Quy Nhon (`Ky Co – Eo Gio`, `25 km` northeast of Quy Nhon center, `35 minutes`)**: Linked to Hanoi (`HAN`) and Ho Chi Minh City (`SGN`) via 60–90 minute flights to Phu Cat Airport (`UIH`, `32 km` from town, airport bus `50,000 VND` / `$1.95 USD`), Quy Nhon offers uncrowded bays in May. Drive 25 km across the Thi Nai sea bridge (`7 km` overwater span) to **Eo Gio (`25,000 VND` / `$1.00 USD` entry)** and **Ky Co Beach (`100,000–120,000 VND` entry + `90,000–100,000 VND` mandatory round-trip cliff shuttle = `190,000–220,000 VND` / `$7.30–$8.45 USD`)**, where crystalline turquoise coves sit beneath granite cliffs.
-* **Nha Trang & Vinh Hy Bay (`Khanh Hoa`, incl. former `Ninh Thuan`)**: Morning boat charters to **Hon Mun Marine Park (`12 km` offshore, `30 minutes`, `650,000–950,000 VND` / `$25.50–$37.25 USD` for 2-tank dive or snorkel tour)** enjoy calm `< 0.4 meters` swells throughout May.
+* **Nha Trang & Vinh Hy Bay (`Khanh Hoa`, incl. former `Ninh Thuan`)**: Morning boat charters to **Nha Trang Bay & Hon Mun Marine Park outer permitted zones (`12 km` offshore, `30 minutes`, `650,000–950,000 VND` / `$25.00–$36.50 USD` for guided surface snorkel tour; `1,500,000–1,900,000 VND` for licensed 2-tank scuba dives at outer reefs, as scuba inside Hon Mun's strict core protection zone remains suspended for coral recovery)** enjoy calm `< 0.4 meters` swells throughout May.
 
 ### 4. Phong Nha-Ke Bang Full Dry-Season Cave Access
 
@@ -135,4 +135,4 @@ May marks a split marine transition between Vietnam's two primary southern islan
 On **Phu Quoc Island** in the Gulf of Thailand (45 km from Ha Tien, 75 minutes by Superdong ferry at 230,000 VND / $8.85 USD), early southwest breezes bring mild swells to western Long Beach by late May. Travelers shift beach hours to sheltered eastern coves at Bai Sao and Bai Kem, where 4-star and 5-star resorts discount nightly tariffs by 30% to 1,400,000–2,500,000 VND ($55.00–$98.00 USD).
 
 ### Can I trek Ha Giang and Cao Bang waterfalls comfortably in May?
-Yes. In **Ha Giang** (300 km north of Hanoi, 6 hours by sleeper bus at 350,000 VND / $13.75 USD) and **Cao Bang** (360 km northeast of Hanoi, 6.5 hours by sleeper coach at 380,000 VND / $14.90 USD), May brings 22–28°C daytime mountain temperatures and early summer showers that feed highland rivers. At **Ban Gioc Waterfall** on the Quay Son River (85 km northeast of Cao Bang city, 2 hours by road, 45,000 VND / $1.75 USD admission plus 50,000 VND / $1.95 USD bamboo raft), water volume expands across the 300-meter-wide limestone cascades while the adjacent 2 km Nguom Ngao Cave (45,000 VND / $1.75 USD entry) stays cool at 20°C.
+Yes. In **Ha Giang** (300 km north of Hanoi, 6 hours by sleeper bus at 350,000 VND / $13.75 USD) and **Cao Bang** (360 km northeast of Hanoi, 6.5 hours by sleeper coach at 380,000 VND / $14.90 USD), May brings 22–28°C daytime mountain temperatures and early summer showers that feed highland rivers. At **Ban Gioc Waterfall** on the Quay Son River (85 km northeast of Cao Bang city, 2 hours by road, 40,000 VND / $1.55 USD statutory admission under Cao Bang Res 12/2026 plus 50,000 VND / $1.95 USD bamboo raft), water volume expands across the 300-meter-wide limestone cascades while the adjacent 2 km Nguom Ngao Cave (40,000 VND / $1.55 USD entry) stays cool at 20°C.

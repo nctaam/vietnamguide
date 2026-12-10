@@ -4,10 +4,10 @@ slug: "cham-islands-day-trip-guide"
 route_path: "plan/cham-islands-day-trip-guide"
 description: "Complete Cham Islands day trip guide: speedboats from Cua Dai pier, snorkeling at Bai Ong, seafood lunch, UNESCO biosphere rules, tickets, and season."
 travel_cluster: "central_heritage"
-last_verified: "2026-10-22"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1411
+word_count: 1416
 ---
 # Cham Islands (Cu Lao Cham) Day Trip Guide from Hoi An (2026): Cua Dai Speedboat, Snorkeling & Fees
 
@@ -21,9 +21,9 @@ Because high-speed canoes cross from **Cua Dai Tourist Pier (`Cảng Du Lịch C
 
 | Travel Option | 2026 Total Cost (`VND` / `USD`) | Crossing Time from Cua Dai Pier | Schedule (`Departure -> Return`) | What Is Included | Best For |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Small-Group Snorkeling & Island Day Tour** | `600,000–850,000 VND` (`~$24.00–$34.00 USD`) per adult | `15–20 min` by 25–35 seat high-speed canoe | Hotel pickup `08:00` → Boat `09:00` → Return to Cua Dai `14:00–14:30` | Hoi An/Da Nang hotel pickup, round-trip speedboat, **`70,000 VND` biosphere ticket + `20,000 VND` eco fee**, 1–2 snorkeling stops, `Bãi Làng` walk, and fresh seafood lunch at `Bãi Ông` / `Bãi Chồng` | First-time visitors wanting hassle-free logistics and a half-day commitment |
+| **Small-Group Snorkeling & Island Day Tour** | `600,000–850,000 VND` (`~$24.00–$34.00 USD`) per adult | `15–20 min` by 25–35 seat high-speed canoe | Hotel pickup `08:00` → Boat `09:00` → Return to Cua Dai `14:00–14:30` | Hoi An/Da Nang hotel pickup, round-trip speedboat, **`70,000 VND` biosphere ticket + `30,000 VND` eco fee** (`100,000 VND` total), 1–2 snorkeling stops, `Bãi Làng` walk, and fresh seafood lunch at `Bãi Ông` / `Bãi Chồng` | First-time visitors wanting hassle-free logistics and a half-day commitment |
 | **Dedicated 2-Reef Scuba / Freedive / Snorkel Boat (`Cham Island Diving`)** | **Snorkel**: `950,000–1,250,000 VND` (`~$38–$50 USD`)<br>**2-Tank Dive**: `2,100,000–2,500,000 VND` (`~$84–$100 USD`) | `20–35 min` by dedicated dive vessel | Depart `08:15` → 2 long sessions at `Hòn Dài` / `Bãi Bắc` → Return `15:30–16:00` | PADI/SSI dive master, proper fins (not just life vests!), 2 full hours in the water away from mass speedboats, beach lunch at `Bãi Chồng` | Strong swimmers, snorkelers who want real fins, and certified or discovery scuba divers |
-| **Independent Return Speedboat Ticket (`DIY Day Trip` or `Overnight`)** | `350,000–450,000 VND` (`~$14.00–$18.00 USD`) round-trip canoe + `90,000 VND` island fees | `15–20 min` | Morning departure `08:30–09:00` from `Cửa Đại Pier` → Return `14:00` (or next day) | Round-trip high-speed canoe seat + biosphere entrance & ecological permits (`you rent a scooter or private wooden boat on Hon Lao`) | Independent travelers wanting to explore `Bãi Hương` & `Eo Gió` or stay overnight in a homestay |
+| **Independent Return Speedboat Ticket (`DIY Day Trip` or `Overnight`)** | `350,000–450,000 VND` (`~$13.45–$17.30 USD`) round-trip canoe + `100,000 VND` island fees | `15–20 min` | Morning departure `08:30–09:00` from `Cửa Đại Pier` → Return `14:00` (or next day) | Round-trip high-speed canoe seat + biosphere entrance & ecological permits (`you rent a scooter or private wooden boat on Hon Lao`) | Independent travelers wanting to explore `Bãi Hương` & `Eo Gió` or stay overnight in a homestay |
 | **Local Wooden Supply Boat (`Tàu Gỗ Chợ`)** | `150,000–200,000 VND` (`~$6.00–$8.00 USD` for foreign visitors, incl. island fee; `+50k VND` to bring a motorbike) | `75–90 min` | Departs `Cửa Đại Pier` at **`07:30–08:00 AM`** → Returns from `Bãi Làng` at **`11:30–12:00 PM`** | Slow, authentic cargo/passenger ferry carrying market produce and locals | **Overnight homestay travelers only** (since the return boat leaves at noon, leaving only 2.5 hours for a day trip!) |
 
 ---
@@ -49,8 +49,8 @@ Unlike inland Hoi An Ancient Town or the sheltered rivers of Ninh Binh, the 15-k
 Every domestic and international passenger stepping onto **Hon Lao (`Bãi Làng`)** must pass through the **Cua Dai Pier Border Guard manifest check** and comply with two strict biosphere regulations:
 1. **Official 2026 Cham Islands Entrance & Eco-Conservation Tariffs**:
    - **Biosphere Reserve Sightseeing Ticket (`Vé Tham Quan Cù Lao Chàm`)**: **`70,000 VND` (`~$2.80 USD`)** per person.
-   - **Marine Ecological Conservation Fee (`Phí Sinh Thái`)**: **`20,000 to 30,000 VND` (`~$0.80–$1.20 USD`)** per person.
-   - *(Note: Combined **`90,000–100,000 VND` (`~$4.00 USD`)** mandatory island fee is automatically bundled into all `600k–850k VND` organized day tours and official `400k VND` speedboat packages; keep your paper ticket stub to show at the Bai Lang gate).*
+   - **Marine Ecological Conservation Fee (`Phí Sinh Thái`)**: **`30,000 VND` (`~$1.15 USD`)** per person (`100,000 VND` total with the `70,000 VND` entrance ticket).
+   - *(Note: Combined **`100,000 VND` (`~$3.85 USD`)** mandatory island fee is automatically bundled into all `600k–850k VND` organized day tours and official `400k VND` speedboat packages; keep your paper ticket stub to show at the Bai Lang gate).*
    - **Passport / ID Requirement**: Because the Cham Islands occupy an offshore maritime border zone, tour operators must submit your **full name, nationality, birth year, and passport number** to the Cua Dai Coast Guard manifest prior to departure. Bring a photo of your passport bio page on your phone.
 2. **Strict Ban on Single-Use Plastic Bags (`Nói Không Với Túi Nilon`)**:
    - Since 2009, the Cham Islands have enforced Vietnam's strictest **zero-plastic-bag campaign**. Security marshals at Cua Dai Pier and Bai Lang Dock inspect bags and fine visitors who bring disposable plastic shopping bags (`túi nilon`) onto the island. Pack your sunscreen, towel, and dry clothes inside a reusable cloth tote or waterproof dry bag.
@@ -115,7 +115,7 @@ All boats depart from **Cua Dai Tourist Pier (`Cảng Du Lịch Cửa Đại`)**
 The best time to visit the Cham Islands is from **April through August** (with **March and early September** as shoulder months), when seas are flat-calm, skies are sunny, and underwater visibility reaches **`12 to 20 meters`**. Avoid planning a Cham Islands trip between **October and February**, when rough winter monsoon waves frequently force the Coast Guard to suspend all boats.
 
 ### How much is the Cham Islands entrance fee in 2026?
-In 2026, the mandatory **Cham Islands UNESCO Biosphere Reserve entrance ticket costs `70,000 VND` (`~$2.80 USD`) per person**, plus a **`20,000 to 30,000 VND` (`~$0.80–$1.20 USD`) ecological conservation fee** (`90,000–100,000 VND` / `$4.00 USD` total). If you book an organized day tour or official speedboat combo, this fee is already included in your ticket price.
+In 2026, the mandatory **Cham Islands UNESCO Biosphere Reserve entrance ticket costs `70,000 VND` (`~$2.70 USD`) per person**, plus a **`30,000 VND` (`~$1.15 USD`) ecological conservation fee** (`100,000 VND` / `$3.85 USD` total). If you book an organized day tour or official speedboat combo, this fee is already included in your ticket price.
 
 ### Can you stay overnight on the Cham Islands instead of doing a day trip?
 Yes! Once the last tourist speedboats depart back to Cua Dai Pier at `14:30`, the islands become wonderfully quiet. You can stay in a clean, air-conditioned family homestay in **Bai Lang (`Bãi Làng`)** or **Bai Huong (`Bãi Hương`)** for **`350,000 to 650,000 VND` (`~$14–$26 USD`) per night**, rent a motorbike (`150,000 VND/day`) to watch sunset at **Eo Gio (`Eo Gió`)**, eat fresh squid with local fishermen on the harbourfront, and take the next afternoon's speedboat back to Hoi An.

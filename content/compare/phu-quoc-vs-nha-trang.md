@@ -4,10 +4,10 @@ slug: "phu-quoc-vs-nha-trang"
 route_path: "compare/phu-quoc-vs-nha-trang"
 description: "Phu Quoc vs Nha Trang: compare island resort relaxation with active city-beach energy, water sports, dining scenes, direct flights, and rainy seasons."
 travel_cluster: "coastal_islands"
-last_verified: "2026-11-02"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1981
+word_count: 2012
 ---
 # Phu Quoc vs Nha Trang: Which Beach Is Better?
 
@@ -32,7 +32,7 @@ PHU QUOC VS NHA TRANG SPATIAL & LOGISTICAL ARCHITECTURE (2026)
 │   ├── Đất Mới Bus #18 (65,000 VND / $2.55 USD) OR Grab/Taxi (300,000–380,000 VND / $11.80–$14.90)
 ├── Urban Core: High-rise hotels cross 4-lane Trần Phú Boulevard to 6 km public sand beach
 ├── Heritage & Mud Baths: Po Nagar Towers (30,000 VND) & I-Resort (350,000–450,000 VND)
-└── Cầu Đá / Vĩnh Trường Pier: Hòn Tre VinWonders Cable Car (1,050,000 VND / $40.40 USD) & Hòn Mun
+└── Vĩnh Trường Tourist Pier (replaced closed Cầu Đá): Hòn Tre VinWonders Cable Car (1,050,000 VND / $40.40 USD) & Nha Trang Bay Reefs
 ========================================================================================
 ```
 
@@ -115,14 +115,14 @@ Because Phú Quốc sits sheltered inside the Gulf of Thailand at 10°N latitude
 | **Nha Trang 3-Island Canoe Tour** | Departs Vĩnh Trường Pier (Hòn Mun, Làng Chài, Hòn Tằm) | **550,000 – 850,000 VND ($21.60 – $33.30 USD)** | 08:00 – 15:30 (7.5 hours); speedboat, snorkel mask, lunch, mud bath option |
 | **Po Nagar Chăm Towers** | 2 Tháng 4 Street, 2.5 km north of Trần Phú Bridge | **30,000 VND ($1.20 USD)** entrance ticket | 06:00 – 17:30 daily; 8th–12th century brick Hindu sanctuary |
 | **I-Resort Mineral Mud Bath** | Tổ 19 Xuân Ngọc, Vĩnh Ngọc (7 km north, 15 mins Grab) | **350,000 – 450,000 VND ($13.70 – $17.65 USD)** | 08:00 – 17:30 daily; 20-min warm mineral mud tub + hot waterfalls |
-| **PADI 2-Tank Scuba Dive** | Hòn Mun Marine Protected Area (10 km offshore Nha Trang) | **1,650,000 – 2,150,000 VND ($65.00 – $85.00 USD)** | 07:30 – 13:30; 2 boat dives (12m–18m depth), dive master, equipment |
+| **PADI 2-Tank Scuba Dive** | Nha Trang Bay Permitted Outer Reefs (Hon Mun core zone suspended) | **1,650,000 – 2,150,000 VND ($63.50 – $82.70 USD)** | 07:30 – 13:30; 2 boat dives (12m–18m depth), dive master, equipment |
 
 ### Comparing the Two Over-Sea Cable Cars
 - **Phú Quốc Hòn Thơm Cable Car (850,000 VND / $32.70 USD):** Spans **7,899.9 meters** across four islands from Sunset Town (An Thới) to Hòn Thơm Island in 15 minutes at 70 meters to 160 meters altitude. The 850,000 VND ($32.70 USD) adult ticket (700,000 VND / $26.90 USD for children 100–140 cm) includes entry to Aquatopia Water Park and Exotica Village roller coasters. A combo ticket adding the mango buffet lunch costs 1,150,000 VND ($44.25 USD).
 - **VinWonders Nha Trang Hòn Tre Cable Car (1,050,000 VND / $40.40 USD):** Reopened with high-capacity 8-seat cabins spanning **3,320 meters** across Nha Trang Bay in 12 minutes. The 1,050,000 VND ($40.40 USD) standard adult pass (800,000 VND / $30.80 USD for children 1.0m–1.4m and seniors 60+) covers round-trip cable car or high-speed ferry transport plus unlimited rides across the 50-hectare Hòn Tre theme park, alpine coaster, botanical domes, and Tata evening multimedia show. Evening-only passes after 16:00 cost 660,000 VND ($25.40 USD).
 
 ### Scuba Diving, Snorkeling & Wellness Deep-Dive
-- **Hòn Mun Marine Protected Area (Nha Trang):** Divers prioritizing underwater topography and depth choose Nha Trang. Situated 10 km southeast of Cầu Đá / Vĩnh Trường Pier (45 minutes by wooden dive boat or 20 minutes by speedboat), Hòn Mun features drop-offs descending 18 meters to 28 meters around Madonna Rock and Moray Beach. PADI 2-tank morning excursions cost **1,650,000 to 2,150,000 VND ($65.00 to $85.00 USD)**, and 3-day PADI Open Water certification courses cost **8,500,000 to 9,800,000 VND ($333.00 to $384.00 USD)**.
+- **Nha Trang Bay & Hòn Mun Marine Protected Area (Nha Trang):** Divers prioritizing underwater topography and depth choose Nha Trang. Departing **Vĩnh Trường Tourist Pier** (which permanently replaced old Cầu Đá Pier; 45 minutes by wooden dive boat or 20 minutes by speedboat), licensed PADI dive operators navigate designated outer Nha Trang Bay reefs while scuba diving inside Hòn Mun's strict core protection zone remains suspended for coral recovery (surface swimming and guided shallow snorkeling remain permitted in designated buffer zones with strict no-fish-feeding rules). PADI 2-tank morning excursions cost **1,650,000 to 2,150,000 VND ($63.50 to $82.70 USD)**, and 3-day PADI Open Water certification courses cost **8,500,000 to 9,800,000 VND ($327.00 to $377.00 USD)**.
 - **An Thới Coral Reefs (Phú Quốc):** Phú Quốc favors casual surface snorkelers. The southern granite islets of **Hòn Gầm Ghì** and **Hòn Mây Rút** (20 minutes by canoe from An Thới Port) feature shallow coral shelves at 1.5 meters to 4 meters depth where families snorkel directly off the beach on 3-island canoe tours priced at **650,000 to 950,000 VND ($25.50 to $37.25 USD)**.
 - **Nha Trang Mud Baths & Chăm Heritage:** On rest days between boat excursions, Nha Trang provides strong mainland cultural and spa infrastructure. Visitors ride 2.5 km north of Trần Phú Bridge (40,000 VND / $1.55 USD Grab) to the **Po Nagar Chăm Towers** (**30,000 VND / $1.20 USD** entry), built between the 8th and 12th centuries with unmortared fired red brick. From there, continue 4.5 km along the Cái River to **I-Resort** (**350,000 to 450,000 VND / $13.70 to $17.65 USD** per adult for a 20-minute private warm volcanic mineral mud soak, hydrotherapy waterfalls, and hot mineral swimming pools).
 - **Phú Quốc Pepper & Fish Sauce Craft:** On Phú Quốc, inland exploration centers on agricultural producers and history. Tour traditional wooden barrel houses at **Khải Hoàn or Phụng Hưng Fish Sauce Factories** in Dương Đông (**0 VND** entry; 40°N protein fish sauce fermenting for 12 months in 3-meter *bời lời* timber vats), walk through **Khu Tượng Pepper Farms** (6 km northeast of Dương Đông, **0 VND** entry, organic pepper sold at 120,000 to 180,000 VND / $4.70 to $7.05 USD per 500g pack), and visit the **Phú Quốc Prison Museum** in An Thới (**0 VND** entry, 08:00 to 11:30 and 13:30 to 17:00).

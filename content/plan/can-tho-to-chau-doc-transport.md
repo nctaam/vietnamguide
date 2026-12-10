@@ -4,10 +4,10 @@ slug: "can-tho-to-chau-doc-transport"
 route_path: "plan/can-tho-to-chau-doc-transport"
 description: "Can Tho to Chau Doc transport: Futa express buses vs shared limousine minivans and private cars via Highway 91. 2026 schedules, ticket fares, and advice."
 travel_cluster: "mekong_delta"
-last_verified: "2026-10-25"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1581
+word_count: 1583
 ---
 # Can Tho to Chau Doc Transport: Bus, Limousine, and Cambodia Speedboat Guide
 
@@ -105,7 +105,7 @@ Follow this structured protocol to board your intercity bus smoothly:
 2. **Collect Paper Boarding Pass**: Walk directly into the primary terminal hall to the designated FUTA ticket counter. Show your smartphone booking reservation QR code. The counter clerk will print your paper ticket indicating your bus registration number, seat assignment, and departure bay.
 3. **Stow Cargo Baggage**: Proceed outside to the bus departure bays. Hand suitcases and oversized rucksacks to the baggage handler. Make sure an adhesive bag tag is affixed to your luggage and keep the plastic claim stub safely in your pocket. Carry cash, electronics, and travel documents in your small daypack.
 4. **Take Your Seat**: Step aboard the coach and present your ticket to the conductor. Locate your assigned seat number printed along the overhead bin. Fasten your safety belt and adjust your air-conditioning vent overhead.
-5. **Arrival in Chau Doc**: The bus terminates at Ben xe Chau Doc on National Route 91. Retrieve your baggage from the lower cargo compartment using your claim ticket. Hail an official Mai Linh taxi (0296 3838 3838) waiting outside the terminal gates to reach your hotel in downtown Chau Doc (2 km west, fare roughly 35,000 to 45,000 VND).
+5. **Arrival in Chau Doc**: The bus terminates at Ben xe Chau Doc on National Route 91. Retrieve your baggage from the lower cargo compartment using your claim ticket. Hail an official Mai Linh taxi (1055 / 0296 3 838 383) waiting outside the terminal gates to reach your hotel in downtown Chau Doc (2 km west, fare roughly 35,000 to 45,000 VND).
 
 ---
 

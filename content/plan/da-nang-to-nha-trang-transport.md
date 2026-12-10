@@ -4,10 +4,10 @@ slug: "da-nang-to-nha-trang-transport"
 route_path: "plan/da-nang-to-nha-trang-transport"
 description: "How to travel from Da Nang to Nha Trang: Reunification Express sleeper train vs day seats, sleeper coaches, flights, and travel times with 2026 VND fares."
 travel_cluster: "central_heritage"
-last_verified: "2026-11-01"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1475
+reading_time_minutes: 8
+word_count: 1505
 ---
 Covering 530 km (329 miles) along Vietnam's South Central Coast, the corridor between Da Nang and Nha Trang in Khanh Hoa Province links two of the country's largest beachfront hubs. Three transit modes compete across this distance in 2026. You can fly nonstop in 1 hour 05 minutes, ride the Reunification Express railway for 9.5 to 10.5 hours past the granite headlands of Phu Yen, or book an overnight highway sleeper coach for 9.5 to 11 hours down the CT01 and QL1A trunk roads.
 
@@ -42,7 +42,7 @@ Six daily southbound Reunification Express trains cover the 524 km track between
 * **SE5 (Morning North-South Express):** Leaves Da Nang around 04:25 and pulls into Nha Trang at 14:10 (9 hours 45 minutes). The early boarding hour is tough, but the entire run through Quang Ngai, Binh Dinh, Phu Yen, and Van Phong Bay unfolds in daylight.
 * **SE7 (Overnight Arrival Express):** Departs Da Nang around 17:25 and reaches Nha Trang at 03:35 (10 hours 10 minutes). Avoid this slot unless you book a sleeper berth and accept a pre-dawn arrival.
 * **SE3 & SE1 (Mainline Premier Trains):** SE3 departs Da Nang around 10:45–11:00 and arrives in Nha Trang at 20:15–20:30 (9 hours 30 minutes). SE1 leaves Da Nang around 12:40 and reaches Nha Trang at 21:55 (9 hours 15 minutes). Both run the newest shock-absorbed carriages on the network, though the final 90 minutes into Khanh Hoa happen after sunset.
-* **SE19 (Tourist Express):** Departs Da Nang around 08:30 and reaches Nha Trang at 18:55 (10 hours 25 minutes), featuring refurbished wood-paneled 4-berth cabins.
+* **SE5 (Midday Reunification Express):** Departs Da Nang around 01:30–02:00 (or catch **SE1** departing Da Nang around 13:55, arriving Nha Trang at 23:07 in ~9 hours 12 minutes, featuring refurbished 4-berth sleeper carriages; note that regional tourist train SE19 terminates at Da Nang and does not continue south to Nha Trang).
 
 ### 2026 Seat Classes and Ticket Fares
 

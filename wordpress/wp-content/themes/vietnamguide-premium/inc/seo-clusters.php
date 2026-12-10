@@ -259,7 +259,7 @@ function vg_get_travel_clusters_registry(): array
                 [
                     'name'    => 'Hue Imperial Citadel & Tombs',
                     'url'     => '/destinations/hue-imperial-city-guide/',
-                    'transit' => '2 hrs via Hai Van Pass',
+                    'transit' => '2 hrs via Hai Van Tunnel (2.5–3 hrs over Pass)',
                     'badge'   => 'Imperial Dynasty',
                     'desc'    => 'Nguyen dynasty royal palaces, ornate emperor tombs, and Perfume River dragon boat rides.',
                 ],
@@ -406,7 +406,7 @@ function vg_get_travel_clusters_registry(): array
                 [
                     'name'    => 'Pu Luong Nature Reserve',
                     'url'     => '/destinations/pu-luong-travel-guide/',
-                    'transit' => '3.5 hrs via Mai Chau valley',
+                    'transit' => '4–4.5 hrs southwest of Hanoi via Mai Chau',
                     'badge'   => 'Eco Valley Retreat',
                     'desc'    => 'Tranquil waterwheels, terraced limestone valleys, and traditional Thai stilt house homestays.',
                 ],
@@ -472,7 +472,7 @@ function vg_get_travel_clusters_registry(): array
                 [
                     'name'    => 'Con Dao Protected Archipelago',
                     'url'     => '/destinations/con-dao-travel-guide/',
-                    'transit' => 'Flight via SGN or Can Tho ferry',
+                    'transit' => 'Flight via SGN or Tran De ferry (Can Tho)',
                     'badge'   => 'Eco Sanctuary',
                     'desc'    => 'Pristine marine national park, green sea turtle nesting grounds, and secluded serenity.',
                 ],
@@ -792,7 +792,7 @@ function vg_get_travel_clusters_registry(): array
                 [
                     'name'    => 'Hanoi Capital Gateway',
                     'url'     => '/destinations/hanoi-travel-guide/',
-                    'transit' => '4.5 hrs via Thai Nguyen Expressway',
+                    'transit' => '6–6.5 hrs via QL3 & Thai Nguyen Expressway',
                     'badge'   => 'Northern Hub',
                     'desc'    => 'Return overland to Hanoi for recovery, street-food comforts, and international flight onward connections.',
                 ],

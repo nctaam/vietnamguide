@@ -143,7 +143,7 @@ function vg_get_packing_checklist_catalog(): array
             'category' => 'clothing',
             'category_label' => __('Clothing & Modesty', 'vietnamguide-premium'),
             'item'     => __('Packable lightweight rain jacket or poncho', 'vietnamguide-premium'),
-            'context'  => __('Afternoon tropical convection showers can hit suddenly between May and October across central and southern Vietnam.', 'vietnamguide-premium'),
+            'context'  => __('Afternoon tropical convection showers can hit suddenly between May and October across northern and southern Vietnam, and from September to December across central Vietnam.', 'vietnamguide-premium'),
             'tags'     => ['all', 'first-time', 'hagiang', 'islands'],
         ],
         [

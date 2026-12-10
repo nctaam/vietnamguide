@@ -4,10 +4,10 @@ slug: "where-to-stay-in-nha-trang"
 route_path: "destinations/where-to-stay-in-nha-trang"
 description: "Find where to stay in Nha Trang with our 2026 district guide covering Tran Phu beachfront, city center, and Bai Dai resorts with hotel rates in VND."
 travel_cluster: "coastal_islands"
-last_verified: "2026-10-24"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1555
+word_count: 1569
 ---
 # Where to Stay in Nha Trang: Best Areas & Hotels
 
@@ -32,7 +32,7 @@ Curving 6 km along the bay, **Tran Phu Boulevard** forms Nha Trang's signature u
 
 High-rise towers lining Central Tran Phu offer direct beach access across the four-lane boulevard and rooftop infinity pools at 1,200,000–4,800,000 VND ($48–$192 USD) per night. Flagship five-star addresses include **InterContinental Nha Trang** (2,900,000–4,800,000 VND, featuring three outdoor swimming pools and immediate access to Sailing Club Beach Bar) and **Sheraton Nha Trang Hotel & Spa** (2,600,000–4,200,000 VND, famed for its 6th-floor infinity edge pool and 28th-floor Altitude rooftop lounge). Mid-range travelers book **Novotel Nha Trang** (1,800,000–2,900,000 VND, where every balcony overlooks Hon Tre Island), **Havana Nha Trang Hotel** (1,200,000–1,900,000 VND, connected straight to the beach via a private underground pedestrian tunnel beneath Tran Phu Boulevard), or **Panorama Nha Trang** (1,200,000–1,700,000 VND, known for its 40th-floor cantilevered glass-bottom sky pool).
 
-Island logistics are effortless here. Ride 10 minutes south by GrabCar (4.5 km, 65,000–90,000 VND) to **Vinh Truong Tourist Pier** (*Bến tàu Du lịch Nha Trang*, 388 Vo Thi Sau) for 3-island wooden boat and speedboat tours (650,000–890,000 VND / $26–$36 USD with lunch and snorkeling gear) and morning PADI dive boats to Hon Mun Marine Park (1,400,000–1,800,000 VND for two dives). Right next door sits the **VinWonders Cable Car** terminal (1,050,000 VND / $40.40 USD round-trip with theme park admission).
+Island logistics are effortless here. Ride 10 minutes south by GrabCar (4.5 km, 65,000–90,000 VND) to **Vinh Truong Tourist Pier** (*Bến tàu Du lịch Nha Trang*, 388 Vo Thi Sau) for 3-island wooden boat and speedboat tours (650,000–890,000 VND / $26–$36 USD with lunch and snorkeling gear) and morning PADI dive boats to permitted outer Nha Trang Bay reefs (1,400,000–1,800,000 VND for two dives; scuba inside Hon Mun's strict core zone remains suspended for coral recovery). Right next door sits the **VinWonders Cable Car** terminal (1,050,000 VND / $40.40 USD round-trip with theme park admission).
 
 ## 2. Nguyen Thien Thuat, Hung Vuong & Biet Thu Inner Grid (1–3 Blocks Behind Tran Phu)
 

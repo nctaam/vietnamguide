@@ -4,10 +4,10 @@ slug: "nha-trang-travel-guide"
 route_path: "destinations/nha-trang-travel-guide"
 description: "Nha Trang travel guide: urban beachfront hotels, island hopping boat tours, mud baths, diving spots, Cam Ranh airport transfers, and seasonal timing."
 travel_cluster: "coastal_islands"
-last_verified: "2026-11-02"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2004
+word_count: 2027
 ---
 # Nha Trang Travel Guide: Beach, Food, Cam Ranh and Islands
 
@@ -73,7 +73,7 @@ Most island-hopping speedboats and dive vessels now depart from **Vinh Truong To
 | Excursion / Wellness Facility | Location / Departure Hub | 2026 Adult Tariff (VND / USD) | 2026 Child Tariff (1.0m – 1.4m) | Package Inclusions & Duration |
 | :--- | :--- | :--- | :--- | :--- |
 | **3-Island Speedboat Tour** | Vinh Truong Port (08:30 – 15:30) | 650,000 – 950,000 VND ($26 – $38) | 450,000 – 660,000 VND ($18 – $26) | Speedboat to Hon Mun/Coral Bay + fishing village lunch + Hon Tam |
-| **Hon Mun 2-Tank Scuba Dive** | Vinh Truong Port (07:30 – 13:30) | 1,450,000 – 1,950,000 VND ($58 – $78) | 1,450,000 VND (Min age 10 yrs) | 2 guided boat dives, full Aqualung gear, lunch, 22,000 VND fee |
+| **Nha Trang Bay 2-Tank Scuba Dive** | Vinh Truong Port (07:30 – 13:30) | 1,450,000 – 1,950,000 VND ($56 – $75) | 1,450,000 VND (Min age 10 yrs) | 2 guided dives at permitted outer reefs (Hon Mun core zone suspended), gear, lunch |
 | **Hon Tam Mudbath Seaday (Pkg A)** | Hon Tam Pier (Every 60 mins) | 740,000 – 850,000 VND ($30 – $34) | 520,000 – 590,000 VND ($21 – $24) | Round-trip speedboat + ocean mud bath + infinity pool + buffet |
 | **Hon Tam Mudbath Only (No Lunch)**| Hon Tam Pier (08:00 – 16:00) | 350,000 – 490,000 VND ($14 – $20) | 260,000 – 350,000 VND ($10 – $14) | Round-trip speedboat + 25-min mineral mud soak + hydrotherapy |
 | **I-Resort Nha Trang Mud Bath** | Vinh Ngoc Ward (7.0 km NW) | 350,000 – 400,000 VND ($14 – $16) | 180,000 – 200,000 VND ($7 – $8) | 1-to-3 person stone mud tub + mineral waterfalls + 5 hot pools |
@@ -143,4 +143,4 @@ Allocate **2 to 3 nights (3 full days)**. Spend Day 1 relaxing on Tran Phu Beach
 Base yourself in **central Nha Trang (Tran Phu Boulevard)** if you want to walk out of your hotel lobby to dozens of local *nem nướng* and seafood eateries, craft breweries, and island boat piers without paying for long taxi rides. Choose **Cam Ranh (Bai Dai)** if you want a quiet, self-contained 5-star beachfront resort 10 minutes from CXR airport with powdery sand and calm wading water for children.
 
 ### Are Hon Mun coral reefs open for scuba diving in 2026?
-Yes, regulated outer reef sites around Hon Mun, Madonna Rock, Moray Beach, and neighboring Hon Rom remain open to licensed PADI and SSI dive operators under the Khanh Hoa Bay Management Board's conservation zoning. To protect shallow regenerating staghorn coral beds, unguided mass-tour helmet walking is restricted to designated sandy platforms off Hon Tam and Mini Beach.
+Scuba diving inside Hon Mun's strict core protection zone remains suspended under Khanh Hoa Bay Management Board coral-recovery rules (feeding fish is also strictly prohibited). Guided surface snorkeling and swimming are permitted in designated shallow buffer zones, while licensed PADI and SSI dive centers conduct boat dives at approved outer Nha Trang Bay reef sites such as Hon Rom, Hon Mot, and Coral Bay. Unguided mass-tour helmet walking is restricted to designated sandy platforms off Hon Tam and Mini Beach.

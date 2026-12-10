@@ -4,10 +4,10 @@ slug: "vietnam-in-march"
 route_path: "plan/vietnam-in-march"
 description: "Complete Vietnam in March guide: regional weather patterns, ideal nationwide routes, beach conditions in Central Vietnam, crowd levels, and packing advice."
 travel_cluster: "national_circuit"
-last_verified: "2026-10-25"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
-word_count: 2989
+word_count: 2994
 ---
 March represents one of the most balanced weather windows across the 1,650 km expanse of Vietnam. Spring arrives nationwide. Northern winter drizzle abates, replaced by mild warmth and mountain blossoms across high passes, while central coastal provinces enjoy clear skies and calm seas, and southern islands enter their sunny late-dry season.
 
@@ -39,7 +39,7 @@ Winter chill recedes from the northern frontier during the first 10 days of Marc
 
 Over in [Sa Pa](/destinations/sapa-travel-guide/), daytime highs reach 18°C to 21°C with 55 mm of total monthly rain across 6 light shower days. Morning valley fog lifts by 09:30, opening 20 km views across the Muong Hoa valley. Guided 15 km day treks from Y Linh Ho to Ta Van cost 650,000 VND ($26.00 USD) plus a 70,000 VND ($2.80 USD) village entry ticket. Sun World Fansipan cable car tickets cost 850,000 VND ($34.00 USD) round-trip for the 20-minute ascent to 3,143 meters, where rhododendron forests (*hoa đỗ quyên*) begin blooming at 2,200 meters altitude.
 
-Further south along National Route QL32 in [Mu Cang Chai](/destinations/mu-cang-chai-travel-guide/) and across the Dien Bien frontier, March brings white *hoa ban* (bauhinia) blossoms across mountain passes at 1,200 meters to 1,500 meters elevation. In [Cao Bang](/destinations/cao-bang-travel-guide/), 280 km northeast of Hanoi via a 6.5-hour sleeper bus costing 340,000 VND ($13.60 USD), Ban Gioc Waterfall charges 45,000 VND ($1.80 USD) entry plus 50,000 VND ($2.00 USD) for a 30-minute bamboo raft ride beneath the 30-meter cascades.
+Further south along National Route QL32 in [Mu Cang Chai](/destinations/mu-cang-chai-travel-guide/) and across the Dien Bien frontier, March brings white *hoa ban* (bauhinia) blossoms across mountain passes at 1,200 meters to 1,500 meters elevation. In [Cao Bang](/destinations/cao-bang-travel-guide/), 280 km northeast of Hanoi via a 6.5-hour sleeper bus costing 340,000 VND ($13.60 USD), Ban Gioc Waterfall charges 40,000 VND ($1.55 USD; Cao Bang Res 12/2026) entry plus 50,000 VND ($1.95 USD) for a 30-minute bamboo raft ride beneath the 30-meter cascades.
 
 ### Hanoi, Ninh Binh, and Ha Long Bay
 
@@ -134,7 +134,7 @@ Several major traditional celebrations take place across the country throughout 
 
 ### Perfume Pagoda Festival (Chùa Hương)
 
-Located 65 km south of central Hanoi in My Duc district (2 hours by car or Bus 103 from My Dinh station for 20,000 VND / $0.80 USD), Chùa Hương draws Buddhist pilgrims throughout the second lunar month. Visitors purchase a combined 220,000 VND ($8.80 USD) sightseeing and steel rowboat ticket for the 1-hour glide along the 4 km Yen Stream, followed by a 2.5 km stone staircase climb or a 15-minute cable car ride (220,000 VND / $8.80 USD round-trip) to the Huong Tich cavern shrine. Arrive before 06:30 to beat weekend river congestion.
+Located 65 km south of central Hanoi in My Duc district (2 hours by car or Bus 103 from My Dinh station for 20,000 VND / $0.80 USD), Chùa Hương draws Buddhist pilgrims throughout the second lunar month. Visitors purchase a combined 230,000 VND ($8.85 USD) sightseeing and steel rowboat ticket for the 1-hour glide along the 4 km Yen Stream, followed by a 2.5 km stone staircase climb or a 15-minute cable car ride (260,000 VND / $10.00 USD round-trip) to the Huong Tich cavern shrine. Arrive before 06:30 to beat weekend river congestion.
 
 ### Buon Ma Thuot Coffee Festival and Ban Flower Festival
 

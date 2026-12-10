@@ -103,7 +103,7 @@ function vg_get_season_matrix_dataset(): array
                 'risk' => 'low',
                 'risk_label' => 'Prime',
                 'swimming' => 'Comfortable (23–24°C); An Bang beach opens',
-                'elevation_offset' => 'Bana Hills & Hai Van Pass have clear vistas with zero typhoon threats.',
+                'elevation_offset' => 'Ba Na Hills & Hai Van Pass have clear vistas with zero typhoon threats.',
                 'highlights' => 'Hue imperial citadel dry and walkable; Hoi An ancient town lantern celebrations with clear night skies.',
             ],
             'south' => [

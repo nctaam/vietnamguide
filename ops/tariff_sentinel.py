@@ -15,11 +15,14 @@ tri-file SHA-256 byte parity, and the interactive travel toolkits in wordpress/w
 from __future__ import annotations
 
 import argparse
+import base64
 from datetime import date, datetime
 import hashlib
+import html as html_lib
 import json
 from pathlib import Path
 import re
+import shlex
 import sys
 from typing import Any
 import unicodedata
@@ -1263,6 +1266,83 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
             re.IGNORECASE,
         ),
     ),
+    (
+        'Invalid DSVN Train SE21/SE22 routed on Hue-Da Nang sector (SE21/SE22 operate Da Nang <-> Saigon only; use SE19/SE20 or HD1-HD4 for Hue <-> Da Nang)',
+        re.compile(
+            rf'\bSE19\s*/\s*SE21\b|\bHue{_S}{{0,80}}\bSE2[12]\b(?![^\n]{{0,45}}(?:does\s+not|not\s+serve|Saigon|Da\s+Nang\s+to\s+Saigon))',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Invalid DSVN Train SE19 routed south of Da Nang to Nha Trang (SE19/SE20 operate Hanoi <-> Da Nang only)',
+        re.compile(
+            rf'\bSE19\b(?:\s*\([^)]*\))?:?(?:(?!does\s+not|not\s+continue|terminates){_S}){{0,90}}(?:reaches|arrives(?:\s+in)?|to)\s+Nha\s+Trang\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Invalid DSVN Train SE20 morning Da Nang or pre-dawn Hue timetable (SE20 departs Da Nang ~18:00, passes Hue ~20:38, Dong Hoi ~23:42-00:38)',
+        re.compile(
+            rf'\bSE20\b{_S}{{0,70}}(?:06:00|07:05|00:55)|(?:pre-dawn|early\s+morning)\s+\*?\*?SE20\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Outdated Da Nang Railway Station address 202 Hai Phong (official Vietnam Railways station address is 791 Hai Phong Street)',
+        re.compile(
+            r'\b202\s+Hai\s+Phong\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Fabricated regional Mai Linh / Vinasun / Asia Taxi phone number using invalid 12-digit or HCMC 38.38.38.38 suffix (use nationwide 1055 or verified 11-digit regional dispatch)',
+        re.compile(
+            r'\b02(?:4|25|29|32|34|36|58|63|96|97)[.\s-]?38[.\s-]?38[.\s-]?38(?:[.\s-]?38)?\b|\b0297[.\s-]?38[.\s-]?27[.\s-]?27[.\s-]?27\b|\b0258[.\s-]?35[.\s-]?35[.\s-]?35[.\s-]?35\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Pre-July-2026 Ban Gioc Waterfall or Nguom Ngao Cave 45,000 VND ticket (Cao Bang Res 12/2026/NQ-HDND eff. July 4, 2026 sets adult admission at 40,000 VND)',
+        re.compile(
+            rf'(?:Ban\s+Gioc(?:\s+Waterfall)?|Nguom\s+Ngao(?:\s+Cave)?)(?:(?!40,000){_S}){{0,130}}(?<![\d,])45,000\s*(?:VND)?\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Outdated Cham Islands 20,000 VND eco fee or 90,000 VND total (statutory mandatory fees are 70,000 VND admission + 30,000 VND ecological fee = 100,000 VND)',
+        re.compile(
+            rf'(?:Cham\s+Islands?|Cu\s+Lao\s+Cham)(?:(?!30,000|100,000){_S}){{0,180}}(?:20,000\s*VND\s*(?:\([^)]*\)\s*)?(?:eco(?:logical)?|environmental|conservation)|totaling\s+`?90,000\s*VND|`?90,000\s*VND`?\s*\([^)]*\)\s*(?:total|mandatory))|70,000\s*VND(?:(?!30,000|100,000){_S}){{0,80}}20,000\s*VND\s*(?:\([^)]*\)\s*)?(?:eco(?:logical)?|environmental)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Perfume Pagoda (Chua Huong) 220,000 VND ticket or cable car (2026 tariff is 230,000 VND sightseeing + rowboat and 260,000 VND round-trip cable car)',
+        re.compile(
+            rf'(?:Perfume\s+Pagoda|Chua\s+Huong)(?:(?!230,000|260,000){_S}){{0,180}}(?<![\d,])220,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Closed Nha Trang Cau Da Tourist Pier cited as active boat pier (all Nha Trang Bay tourist boats depart Vinh Truong Pier)',
+        re.compile(
+            r'\bCau\s+Da\s*/\s*Vinh\s+Truong\s+Pier\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate Hanoi Train Street routing claiming southbound SE1/SE3/SE19 pass through northern Phung Hung section (SE trains exit south via Alley 224 Le Duan only)',
+        re.compile(
+            r'Both\s+Southern\s*\(SE1/SE3\)|carries\s+\*?\*?both\s+southbound\s+Reunification\s+Express\s+trains\*?\*?\s*\(looping\s+north|three\s+trains\s+in\s+75\s+minutes\s*\(18:50\s+LP8,\s*19:25\s+SE3',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Outdated Hon Mun scuba diving claim omitting core-zone coral protection suspension (scuba in Hon Mun strict core zone remains suspended; dives use outer Nha Trang Bay reefs)',
+        re.compile(
+            r'Hon\s+Mun\s+2-Tank\s+Scuba\s+Dive|Hon\s+Mun\s+offers\s+deeper\s+scuba\s+diving|Hon\s+Mun\s+Marine\s+Park[^\n]{0,95}2-tank\s+dive',
+            re.IGNORECASE,
+        ),
+    ),
 ]
 
 RAW_TEXT_DRIFT_LABELS: frozenset[str] = frozenset({
@@ -1565,6 +1645,163 @@ def scan_theme_for_drifts(
     }
 
 
+_HTML_BLOCK_TAG_RE = re.compile(
+    r'</?(?:p|div|li|ul|ol|tr|td|th|table|thead|tbody|h[1-6]|br|hr|section|article|aside|header|footer|nav|blockquote|figure|figcaption|pre|dl|dt|dd)\b[^>]*>',
+    re.IGNORECASE,
+)
+_HTML_ANY_TAG_RE = re.compile(r'<[^>]+>')
+_INTERNAL_HREF_RE = re.compile(
+    r'href=["\'](?:https?://(?:www\.)?vietnamguide\.net)?(/[^"\'#?]+)',
+    re.IGNORECASE,
+)
+_EDITORIAL_IMG_RE = re.compile(r'editorial-2026/', re.IGNORECASE)
+_ASSET_PATH_PREFIXES = ('wp-content/', 'wp-admin/', 'wp-includes/', 'wp-json/')
+_ASSET_EXT_RE = re.compile(r'\.(?:xml|png|jpe?g|webp|gif|svg|pdf|ico|css|js)$', re.IGNORECASE)
+
+
+def html_to_sentinel_text(raw_html: str) -> str:
+    """Convert WordPress/Gutenberg HTML into newline-delimited plaintext for deterministic regex drift scanning."""
+    if not raw_html:
+        return ''
+    # Remove HTML comments (including Gutenberg block delimiters) so JSON attributes don't pollute copy lines.
+    cleaned = re.sub(r'<!--.*?-->', '\n', raw_html, flags=re.DOTALL)
+    cleaned = _HTML_BLOCK_TAG_RE.sub('\n', cleaned)
+    cleaned = _HTML_ANY_TAG_RE.sub(' ', cleaned)
+    cleaned = html_lib.unescape(cleaned)
+    lines = [re.sub(r'[ \t\r\f\v]+', ' ', line).strip() for line in cleaned.splitlines()]
+    return '\n'.join(line for line in lines if line)
+
+
+def audit_live_db_posts(
+    posts: list[dict[str, Any]],
+    *,
+    registry_path: Path = DEFAULT_REGISTRY_PATH,
+    min_editorial_images: int = 820,
+) -> dict[str, Any]:
+    """Read-only sentinel audit over live WordPress Sf5bm6_posts rows (MD compiled + Gutenberg + custom non-MD pages)."""
+    md_routes: set[str] = set()
+    if registry_path.is_file():
+        raw_reg = json.loads(registry_path.read_text(encoding='utf-8'))
+        md_routes = {str(r.get('path', '')).strip('/') for r in raw_reg.get('routes', []) if r.get('path')}
+
+    live_uris: set[str] = {str(p.get('uri', '')).strip('/') for p in posts}
+    valid_internal_paths = live_uris | {''}
+
+    drifts: list[dict[str, str]] = []
+    broken_internal_links: list[dict[str, str]] = []
+    editorial_image_refs = 0
+    counts = {
+        'total_posts': len(posts),
+        'md_compiled': 0,
+        'gutenberg_md': 0,
+        'custom_non_md': 0,
+    }
+
+    for post in posts:
+        pid = str(post.get('ID', post.get('id', '')))
+        uri = str(post.get('uri', '')).strip('/')
+        raw_content = str(post.get('post_content', post.get('content', '')) or '')
+        label = f'live-db:ID={pid} ({uri or "home"})'
+
+        is_md = uri in md_routes
+        has_gutenberg = '<!-- wp:' in raw_content
+        if not is_md:
+            counts['custom_non_md'] += 1
+        elif has_gutenberg:
+            counts['gutenberg_md'] += 1
+        else:
+            counts['md_compiled'] += 1
+
+        editorial_image_refs += len(_EDITORIAL_IMG_RE.findall(raw_content))
+
+        for match in _INTERNAL_HREF_RE.finditer(raw_content):
+            rel_path = match.group(1).strip('/')
+            if any(rel_path.startswith(pfx) for pfx in _ASSET_PATH_PREFIXES) or _ASSET_EXT_RE.search(rel_path):
+                continue
+            if rel_path not in valid_internal_paths:
+                broken_internal_links.append({
+                    'post': label,
+                    'href': match.group(1),
+                })
+
+        plain_text = html_to_sentinel_text(raw_content)
+        _scan_text_for_drifts(plain_text, label, drifts)
+
+    missing_md_routes = sorted(md_routes - live_uris) if md_routes else []
+    passed = (
+        len(drifts) == 0
+        and len(broken_internal_links) == 0
+        and len(missing_md_routes) == 0
+        and editorial_image_refs >= min_editorial_images
+    )
+    return {
+        'passed': passed,
+        'counts': counts,
+        'editorial_image_refs': editorial_image_refs,
+        'min_editorial_images': min_editorial_images,
+        'missing_md_routes': missing_md_routes,
+        'broken_internal_links': broken_internal_links,
+        'drifts': drifts,
+    }
+
+
+_READONLY_LIVE_DB_PHP = r"""
+define('WP_USE_THEMES', false);
+require $argv[1] . '/wp-load.php';
+global $wpdb;
+$rows = $wpdb->get_results(
+    "SELECT ID, post_type, post_status, post_name, post_parent, post_title, post_modified_gmt, post_content
+     FROM {$wpdb->posts}
+     WHERE post_status = 'publish' AND post_type IN ('page', 'post')
+     ORDER BY ID ASC",
+    ARRAY_A
+);
+$out = [];
+foreach ($rows as $row) {
+    $pid = (int) $row['ID'];
+    $row['uri'] = (string) get_page_uri($pid);
+    $row['owner'] = (string) get_post_meta($pid, '_vg_content_owner', true);
+    $row['lock'] = (string) get_post_meta($pid, '_vg_admin_lock', true);
+    $out[] = $row;
+}
+echo wp_json_encode($out, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+"""
+
+
+def fetch_live_db_snapshot_readonly() -> list[dict[str, Any]]:
+    """Fetch all published pages/posts from Production WordPress DB via strictly read-only SELECT over env-configured SSH."""
+    from ops.deploy_config import load_deploy_config
+    from ops.deploy_theme_updates import connect_ssh
+
+    config = load_deploy_config()
+    encoded_php = base64.b64encode(_READONLY_LIVE_DB_PHP.encode('utf-8')).decode('ascii')
+    remote_root_q = shlex.quote(config.remote_root.rstrip('/'))
+    cmd = (
+        f"php -r 'eval(base64_decode(\"{encoded_php}\"));' -- {remote_root_q}"
+    )
+
+    ssh = connect_ssh(config)
+    try:
+        _stdin, stdout, stderr = ssh.exec_command(cmd, timeout=90)
+        raw_out = stdout.read().decode('utf-8', errors='replace')
+        exit_status = stdout.channel.recv_exit_status()
+        raw_err = stderr.read().decode('utf-8', errors='replace').strip()
+    finally:
+        ssh.close()
+
+    if exit_status != 0:
+        raise RuntimeError(f'Read-only live DB export failed ({exit_status}): {raw_err[:400]}')
+
+    # Strip any stray PHP startup notices before the JSON array.
+    json_start = raw_out.find('[')
+    if json_start == -1:
+        raise RuntimeError(f'Read-only live DB export returned non-JSON output: {raw_out[:300]}')
+    data = json.loads(raw_out[json_start:])
+    if not isinstance(data, list):
+        raise RuntimeError('Read-only live DB export did not return a JSON list of posts')
+    return data
+
+
 def run_sentinel(
     registry_path: Path = DEFAULT_REGISTRY_PATH,
     theme_inc_dir: Path = DEFAULT_THEME_INC_DIR,
@@ -1618,6 +1855,23 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument('--reference-date', type=str, default='')
     parser.add_argument('--max-age-days', type=int, default=180)
     parser.add_argument('--min-empirical-pct', type=float, default=98.0)
+    parser.add_argument(
+        '--live-db',
+        action='store_true',
+        help='also run strictly read-only sentinel audit against live Production WordPress Sf5bm6_posts via env-configured SSH',
+    )
+    parser.add_argument(
+        '--live-db-snapshot',
+        type=Path,
+        default=None,
+        help='run read-only live-DB sentinel audit against a previously exported JSON snapshot file',
+    )
+    parser.add_argument(
+        '--min-editorial-images',
+        type=int,
+        default=820,
+        help='minimum editorial-2026/ image reference count required in live-DB audit (default: 820)',
+    )
     parser.add_argument('--json', action='store_true', help='emit full JSON report')
     args = parser.parse_args(argv)
 
@@ -1629,6 +1883,27 @@ def main(argv: list[str] | None = None) -> int:
         max_age_days=args.max_age_days,
         min_empirical_pct=args.min_empirical_pct,
     )
+
+    live_db_report: dict[str, Any] | None = None
+    if args.live_db_snapshot is not None:
+        snapshot_posts = json.loads(args.live_db_snapshot.read_text(encoding='utf-8'))
+        live_db_report = audit_live_db_posts(
+            snapshot_posts,
+            registry_path=args.registry,
+            min_editorial_images=args.min_editorial_images,
+        )
+    elif args.live_db:
+        live_posts = fetch_live_db_snapshot_readonly()
+        live_db_report = audit_live_db_posts(
+            live_posts,
+            registry_path=args.registry,
+            min_editorial_images=args.min_editorial_images,
+        )
+
+    if live_db_report is not None:
+        report['live_db'] = live_db_report
+        passed = passed and live_db_report['passed']
+        report['status'] = 'PASS' if passed else 'FAIL'
 
     if args.json:
         print(json.dumps(report, indent=2))
@@ -1657,6 +1932,20 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Theme Tariff Drifts    : {len(drifts)} stale references across {len(report.get('theme_drifts', {}).get('scanned_files', []))} files")
         for d in drifts:
             print(f"  ! [{d['file']}] {d['issue']} -> '{d['match']}'")
+        if 'live_db' in report:
+            ldb = report['live_db']
+            c = ldb['counts']
+            print(
+                f"Live DB Read-Only Gate : {c['total_posts']} posts "
+                f"(md={c['md_compiled']}, gutenberg_md={c['gutenberg_md']}, custom_non_md={c['custom_non_md']}), "
+                f"editorial-2026 refs={ldb['editorial_image_refs']}/{ldb['min_editorial_images']}, "
+                f"broken_links={len(ldb['broken_internal_links'])}, missing_md={len(ldb['missing_md_routes'])}, "
+                f"drifts={len(ldb['drifts'])}"
+            )
+            for d in ldb['drifts']:
+                print(f"  ! [{d['file']}] {d['issue']} -> '{d['match']}'")
+            for bl in ldb['broken_internal_links'][:20]:
+                print(f"  ! [BROKEN LINK] {bl['post']} -> {bl['href']}")
         print('------------------------------------------------------------')
         print(f"OVERALL SENTINEL STATUS: {report['status']}")
         print('============================================================')

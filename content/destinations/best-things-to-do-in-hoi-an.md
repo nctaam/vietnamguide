@@ -4,10 +4,10 @@ slug: "best-things-to-do-in-hoi-an"
 route_path: "destinations/best-things-to-do-in-hoi-an"
 description: "Best things to do in Hoi An: Ancient Town heritage ticket rules, lantern night walks, An Bang beach, My Son Sanctuary day trips, and regional food tips."
 travel_cluster: "central_heritage"
-last_verified: "2026-11-02"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1867
+word_count: 1876
 ---
 # Best Things to Do in Hoi An: What Is Actually Worth It
 
@@ -29,7 +29,7 @@ Use this verified benchmark table to audit tour operator quotes, municipal entry
 | **An Bang & Cam An Beaches** | `4.5 km` east (`15 minutes` bike) | `0 VND` entry (`10,000 VND` / `$0.40 USD` bike park) | Sunbeds `50,000–100,000 VND` (`$2.00–$3.95 USD`) or free with dining |
 | **Cam Thanh Coconut Forest** | `5.0 km` southeast (`15 minutes` car) | `30,000 VND` (`$1.20 USD`) entry + `150,000 VND` (`$5.90 USD`) boat | `45-minute` bamboo basket boat for `2` adults; go before `08:30` |
 | **Hoi An Memories Show** | `1.8 km` south (`7 minutes` taxi) | `600,000–1,200,000 VND` (`$23.50–$47.05 USD`) | `60-minute` outdoor show (`20:00–21:00`, closed Tuesdays) |
-| **Cham Islands Speedboat** | `6 km` to Cua Dai Pier + `18 km` sea (`20 minutes`) | `650,000–850,000 VND` (`$25.50–$33.30 USD`) | Includes `70,000 VND` (`$2.75 USD`) reserve fee + `20,000 VND` (`$0.80 USD`) eco fee |
+| **Cham Islands Speedboat** | `6 km` to Cua Dai Pier + `18 km` sea (`20 minutes`) | `650,000–850,000 VND` (`$25.00–$32.70 USD`) | Includes `70,000 VND` (`$2.70 USD`) reserve fee + `30,000 VND` (`$1.15 USD`) eco fee (`100,000 VND` total) |
 | **My Son Sanctuary Excursion** | `42 km` southwest (`60 minutes` drive) | `150,000 VND` (`$5.90 USD`) entry ticket | Includes `2 km` electric shuttle & `15-minute` Cham dance performance |
 | **Da Nang Airport (DAD) Transfer** | `30 km` northwest (`45 minutes` drive) | `300,000–350,000 VND` (`$11.80–$13.70 USD`) | Private 4-seater sedan; shared shuttle bus costs `140,000 VND` (`$5.50 USD`) |
 
@@ -80,7 +80,7 @@ Located `18 km` offshore from Cua Dai Pier (`6 km` east of Hoi An Ancient Town, 
 
 ### Speedboat vs. Wooden Ferry Logistics & Tariffs
 1. **High-Speed Canoe (`20 minutes` crossing):** Speedboats depart Cua Dai Pier between `08:00` and `09:00` and return between `14:00` and `14:30`. A full-day snorkeling and island package—including hotel pickup, `20-minute` speedboat transfer, `2` reef snorkeling stops at Hon Dai or Bai Xep (`45 minutes` each), a `6-dish` seafood lunch at Bai Chong or Bai Ong, and all statutory permits—costs `650,000–850,000 VND` (`$25.50–$33.30 USD`) per person.
-2. **Statutory Island Fees:** Independent travelers booking standalone boat tickets (`350,000–400,000 VND` / `$13.70–$15.70 USD` round-trip) must also pay the mandatory **Marine Nature Reserve Entrance Fee** of `70,000 VND` (`$2.75 USD`) and the **Ecological Conservation Fee** of `20,000 VND` (`$0.80 USD`), totaling `90,000 VND` (`$3.55 USD`) at Bai Lang Pier.
+2. **Statutory Island Fees:** Independent travelers booking standalone boat tickets (`350,000–400,000 VND` / `$13.45–$15.40 USD` round-trip) must also pay the mandatory **Marine Nature Reserve Entrance Fee** of `70,000 VND` (`$2.70 USD`) and the **Ecological Conservation Fee** of `30,000 VND` (`$1.15 USD`), totaling `100,000 VND` (`$3.85 USD`) at Cua Dai / Bai Lang Pier (most speedboat day-tour combos already bundle this `100,000 VND`).
 3. **Local Wooden Supply Ferry (*Tàu gỗ*):** Departs Cua Dai Pier once daily at `08:30` (`80 minutes` crossing, returning from Bai Lang at `11:30`). Foreign passenger tickets cost `150,000 VND` (`$5.90 USD`) one-way, plus `50,000 VND` (`$2.00 USD`) to transport a motorbike for overnight homestay trips (`350,000–500,000 VND` / `$13.70–$19.60 USD` per night at Bai Huong or Bai Lang).
 
 > [!WARNING]

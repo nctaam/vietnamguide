@@ -4,7 +4,7 @@ slug: "where-to-stay-in-rach-gia"
 route_path: "destinations/where-to-stay-in-rach-gia"
 description: "Where to stay in Rach Gia: convenient passenger ferry port hotels for early Phu Quoc boats vs central city waterfront stays. 2026 room rates and advice."
 travel_cluster: "mekong_delta"
-last_verified: "2026-10-25"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 13
 word_count: 2532
@@ -61,7 +61,7 @@ Choosing Central Rach Gia rewards travelers arriving before 15:00 who want cultu
 - **Lac Hong Coastal Park & Phu Cuong Sophia Sunset Promenade (`Công viên Lạc Hồng` & `Đường Tôn Đức Thắng`, 2.0 km to 3.8 km south of the pier)**: Every afternoon between 16:30 and 21:30, sea breezes cool the coastal walkway to 27°C while open-air seafood terraces and coffee lounges look west across the Gulf of Thailand.
 
 ### Transit Reality Between Central Hotels and the Ferry Pier
-Central Rach Gia hotels sit **1.5 kilometers to 3.8 kilometers** south of the Nguyen Cong Tru passenger pier. A morning ride with **Mai Linh Taxi** (hotline `0297 38 38 38 38`), **Taxi Phu Quoc Kien Giang** (`0297 3 68 68 68`), **GrabCar**, or **Xanh SM Electric Taxi** takes **6 minutes to 11 minutes** and costs **35,000 VND to 75,000 VND ($1.40 to $3.00 USD)**. Always ask your hotel receptionist at 20:00 the night before to pre-book a 06:00 metered cab if you hold a 07:00 ferry ticket.
+Central Rach Gia hotels sit **1.5 kilometers to 3.8 kilometers** south of the Nguyen Cong Tru passenger pier. A morning ride with **Mai Linh Taxi** (hotline `1055` / `0297 3 97 97 97`), **Taxi Phu Quoc Kien Giang** (`0297 3 68 68 68`), **GrabCar**, or **Xanh SM Electric Taxi** takes **6 minutes to 11 minutes** and costs **35,000 VND to 75,000 VND ($1.40 to $3.00 USD)**. Always ask your hotel receptionist at 20:00 the night before to pre-book a 06:00 metered cab if you hold a 07:00 ferry ticket.
 
 ### Recommended Central & Seafront Properties
 - **Sai Gon Rach Gia Hotel** (`844 Nguyen Trung Truc`, 3.2 km from the ferry pier; 8-minute taxi costing 55,000 VND / $2.20 USD): The premier four-star full-service hotel in An Giang Province (formerly Kien Giang). Spacious 36 m² deluxe rooms cost **950,000 VND to 1,600,000 VND ($38.00 to $64.00 USD)** per night, including a 40-dish hot buffet breakfast starting at 06:00, a 25-meter outdoor swimming pool, gym, and complimentary scheduled shuttle service to **Rach Gia Airport (`VKG`)**.

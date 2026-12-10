@@ -4,10 +4,10 @@ slug: "best-things-to-do-in-nha-trang"
 route_path: "destinations/best-things-to-do-in-nha-trang"
 description: "Explore the best things to do in Nha Trang: island snorkeling tours, Po Nagar Cham Towers, mud baths, scuba diving, and seafood feasts with 2026 prices."
 travel_cluster: "coastal_islands"
-last_verified: "2026-10-22"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1608
+word_count: 1620
 ---
 # Best Things to Do in Nha Trang (2026): Po Nagar Cham Towers, Mud Baths, Island Snorkeling & Seafood
 
@@ -44,7 +44,7 @@ Directly behind Po Nagar Hill, natural underground fault lines pump mineral-rich
 
 ### 3. Take an Island-Hopping Speedboat (`Hòn Mun`, `Bãi Tranh`, `Vịnh San Hô` & `Hòn Tằm`)
 All regulated island speedboats now depart from the modern **Nha Trang Tourist Pier (`Bến Tàu Du Lịch Nha Trang` / `Cảng Vĩnh Trường`, `388 Võ Thị Sáu`, `5 km` south of town)**. Depending on whether you want serious reef diving or a relaxed beach-and-snorkeling day, choose carefully:
-- **For Certified Scuba Divers & Dedicated Snorkelers (`Hon Mun Marine Protected Area`, `Khu Bảo Tồn Biển Hòn Mun`)**: Because authorities periodically restrict mass tour-group boats around sensitive coral zones at **Hon Mun (`Hòn Mun`)** to protect recovering reefs, book directly with a licensed PADI dive center (**Sailing Club Divers**, **Rainbow Divers**, or **Angel Dive**: `1,500,000–1,900,000 VND` for 2 guided boat dives, or `900,000–1,100,000 VND` for a dedicated 2-stop snorkeling boat to **Madonna Rock** and **Moray Beach**).
+- **For Certified Scuba Divers & Dedicated Snorkelers (`Nha Trang Bay & Hon Mun Marine Protected Area`, `Khu Bảo Tồn Biển Hòn Mun`)**: Because scuba diving inside **Hon Mun (`Hòn Mun`)**'s strict core protection zone remains suspended for coral recovery (and fish-feeding is strictly banned), book directly with a licensed PADI dive center (**Sailing Club Divers**, **Rainbow Divers**, or **Angel Dive**: `1,500,000–1,900,000 VND` for 2 guided boat dives at permitted outer Nha Trang Bay reef sites, or `900,000–1,100,000 VND` for a dedicated 2-stop guided surface snorkeling boat in approved shallow buffer zones).
 - **For Casual 3-Island Speedboat Day Trips (`650,000–890,000 VND` / `$26–$36 USD`)**: A fast 20-seat canoe takes you to **Coral Bay (`Vịnh San Hô`) or Mini Beach (`Bãi Mini` on `Hòn Miễu`, the cleanest boutique beach cove in the bay!)**, stops at a floating seafood raft (`Làng Chài`) for lunch, and finishes with an afternoon mud bath or beach lounger at **Hon Tam Island (`Hòn Tằm`)**.
 
 ### 4. Climb the `193` Steps to the Giant White Buddha at `Chùa Long Sơn` (And Skip the Gate Scam!)
@@ -80,7 +80,7 @@ Nha Trang stretches linearly along the coast, so grouping northern river sights 
 | **Cam Ranh Airport (CXR) → Tran Phu Center (Bus #18)** | 35 km | 50 mins | 65,000 VND ($2.60) per seat | Dat Moi yellow shuttle every 30 mins (05:30–21:30) |
 | **Cam Ranh Airport (CXR) → Downtown (Private Car / Grab)** | 35 km | 40 to 45 mins | 250,000 VND ($10.00) to 380,000 VND ($15.20) | Scenic Cu Hin Pass coastal highway; fixed pre-booked rates best |
 | **Tran Phu Center → Vinh Truong Tourist Pier** | 5.0 km south | 12 mins | 70,000 VND ($2.80) GrabCar | Departure hub for Hon Mun, Coral Bay, Mini Beach, Hon Tam |
-| **Vinh Truong Pier → Hon Mun MPA Dive Boat** | 12 km offshore | 25 mins canoe | 1,500,000 VND ($60.00) to 1,900,000 VND ($76.00) | 2 guided PADI boat dives; dedicated snorkel trip 900,000 VND ($36.00) |
+| **Vinh Truong Pier → Nha Trang Bay Dive Boat** | 12 km offshore | 25 mins canoe | 1,500,000 VND ($58.00) to 1,900,000 VND ($73.00) | 2 guided PADI outer-reef dives (Hon Mun core zone suspended); snorkel trip 900,000 VND ($34.60) |
 | **Tran Phu Center → VinWonders Cable Car Station** | 4.5 km south | 10 mins | 65,000 VND ($2.50) GrabCar + 1,050,000 VND ($40.40) pass | 3,320 m cable car takes 12 mins across Nha Trang Bay |
 | **Tran Phu Center → Po Nagar Cham Towers** | 3.0 km north | 8 mins | 45,000 VND ($1.80) GrabCar + 30,000 VND ($1.20) entry | Cross Tran Phu Bridge; combine with Thap Ba seafood lane |
 | **Po Nagar Towers → I-Resort Hot Mineral Mud Bath** | 4.0 km inland | 10 mins | 55,000 VND ($2.20) GrabCar + 400,000 VND ($16.00) tub | Total 7 km (15 mins) from downtown Tran Phu Square |

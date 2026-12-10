@@ -4,10 +4,10 @@ slug: "14-days-in-vietnam"
 route_path: "itineraries/14-days-in-vietnam"
 description: "Plan 14 days in Vietnam by month, route shape, and travel style, with a two-week route chooser, transfer checks, route photos, and booking sequence."
 travel_cluster: "national_circuit"
-last_verified: "2026-10-22"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 13
-word_count: 2573
+word_count: 2575
 ---
 # 14 Days in Vietnam: The Definitive Two-Week Route Guide
 
@@ -116,7 +116,7 @@ Wake at 06:15 AM for sunrise Tai Chi over the bay.
 - **10:00 – Brunch and Harbor Return**: Enjoy an early lunch while sailing back to the terminal. Disembark by 11:30 AM.
 - **12:00 – Highway Return to Hanoi**: Take an express limousine van back along the CT04 Expressway to Hanoi (2 hours).
 - **Evening Transit to Hue (Choice of Two Options)**:
-  - *Option A (Romantic Heritage Rail)*: Board the overnight sleeper train **SE19** departing Hanoi Station at 19:50 and arriving in Hue at 09:30 the next morning. Book a 4-berth air-conditioned soft sleeper compartment (900,000–1,100,000 VND per berth).
+  - *Option A (Romantic Heritage Rail)*: Board the overnight sleeper train **SE19** departing Hanoi Station at 19:40–19:45 and arriving in Hue at 09:30 the next morning. Book a 4-berth air-conditioned soft sleeper compartment (900,000–1,100,000 VND per berth).
   - *Option B (Time-Saver Flight)*: Transfer directly from the cruise to Noi Bai Airport (HAN) for an evening 70-minute flight to Hue (HUI), checking into a riverside hotel along the Perfume River by 21:00.
 
 ### Day 6: The Nguyen Dynasty Imperial Citadel in Hue

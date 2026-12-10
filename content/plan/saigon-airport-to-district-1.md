@@ -4,7 +4,7 @@ slug: "saigon-airport-to-district-1"
 route_path: "plan/saigon-airport-to-district-1"
 description: "Complete Saigon airport to District 1 guide: compare Bus 109, Grab car pickup at TCP garage, metered taxi fares, travel times, and airport scam traps."
 travel_cluster: "southern_delta"
-last_verified: "2026-12-06"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
 word_count: 1770
@@ -85,7 +85,7 @@ If you arrive with a backpack or a single rolling carry-on and want to reach Dis
 - **Key Stops in District 3 & District 1**: `Võ Thị Sáu` -> `War Remnants Museum area (Nam Kỳ Khởi Nghĩa / Nguyễn Đình Chiểu)` -> `Independence Palace (Reunification Palace / Pasteur)` -> `Hàm Nghi / Bến Thành` -> **`23/9 Park (Phạm Ngũ Lão)`**.
 
 ### 2. Public City Bus `152` (`Tan Son Nhat T2/T1 <-> Ben Thanh Market <-> Trung Son`)
-- **Schedule, Terminals & Fare**: Serves **T2 International (`Lane B, Pillar 12–15`) and T1 Domestic** (does **not** stop at `T3`). Runs **`05:15 to 19:00`** every `15–20 minutes`. Under Ho Chi Minh City's 134-route subsidized public bus policy, **Bus 152 is 100% free (`0 VND`) from July 1 through December 31, 2026** (Phase 2 starting October 1, 2026 requires tapping a bank card, e-wallet, MultiGo app, VNeID, or onboard QR code for ride validation; outside the promotional window, the standard baseline fare is **`5,000–6,000 VND` (`~$0.20 USD`)** per passenger plus an extra ticket for a large suitcase). Note that non-subsidized Airport Bus `109` remains paid at `15,000 VND`.
+- **Schedule, Terminals & Fare**: Serves **T2 International (`Lane B, Pillar 12–15`) and T1 Domestic** (does **not** stop at `T3`). Runs **`05:15 to 19:00`** every `15–20 minutes`. Under Ho Chi Minh City's 134-route subsidized public bus policy, **Bus 152 is 100% free (`0 VND`) from July 1 through December 31, 2026** (Phase 2 starting October 1, 2026 requires tapping a bank card, e-wallet, MultiGo app, VNeID, or onboard QR code for ride validation; outside the promotional window, the standard baseline fare is **`5,000–6,000 VND` (`~$0.20–$0.23 USD`)** per passenger plus an extra ticket for a large suitcase). Note that non-subsidized Airport Bus `109` remains paid at `15,000 VND`.
 - **Verdict**: Great during midday hours (`10:00–15:30`), but avoid Bus 152 with heavy bags during commuter rush hour (`16:30–18:30`) when local students and office workers pack the aisle.
 
 ---

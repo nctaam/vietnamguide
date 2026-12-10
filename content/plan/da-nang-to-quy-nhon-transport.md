@@ -4,7 +4,7 @@ slug: "da-nang-to-quy-nhon-transport"
 route_path: "plan/da-nang-to-quy-nhon-transport"
 description: "Da Nang to Quy Nhon transport guide: Reunification Express train berths vs luxury Vietage rail carriages, limousine vans, and coastal highway travel times."
 travel_cluster: "central_heritage"
-last_verified: "2026-10-20"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1687
@@ -91,7 +91,7 @@ The North-South railway line offers a dependable and scenic daytime connection b
 
 ### The Rail Route and Station Logistics
 
-Trains depart from **Da Nang Railway Station** (*Ga Đà Nẵng*), situated at 202 Hai Phong street in downtown Da Nang. As the locomotive departs the city, tracks follow the coastal plain south through expanded Da Nang City (formerly Quang Nam), crossing the Thu Bon river near Duy Xuyen and passing Tam Ky (the former provincial capital of Quang Nam).
+Trains depart from **Da Nang Railway Station** (*Ga Đà Nẵng*), situated at 791 Hai Phong street in downtown Da Nang. As the locomotive departs the city, tracks follow the coastal plain south through expanded Da Nang City (formerly Quang Nam), crossing the Thu Bon river near Duy Xuyen and passing Tam Ky (the former provincial capital of Quang Nam).
 
 South of Quang Ngai, the tracks run closer to the ocean, skirting the natural seawater lagoons of Sa Huynh where vast geometric salt evaporation pans glitter under the tropical sun. 
 
@@ -323,7 +323,7 @@ From **late September through December**, central Vietnam receives the brunt of 
 | Step 1 | Reserve Tickets    | Book seats at least 3 days ahead via dsvn.vn or trusted |
 |        | Online             | booking portals (Baolau / 12Go). Select train SE21.     |
 +--------+--------------------+---------------------------------------------------------+
-| Step 2 | Station Arrival    | Arrive at Da Nang Station (202 Hai Phong) 30 minutes    |
+| Step 2 | Station Arrival    | Arrive at Da Nang Station (791 Hai Phong) 30 minutes    |
 |        | (Da Nang)          | before departure. Have digital QR codes ready on phone. |
 +--------+--------------------+---------------------------------------------------------+
 | Step 3 | Boarding Platform  | Check departures board for platform number. Match your  |

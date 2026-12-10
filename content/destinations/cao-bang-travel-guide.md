@@ -4,10 +4,10 @@ slug: "cao-bang-travel-guide"
 route_path: "destinations/cao-bang-travel-guide"
 description: "Cao Bang travel guide: how to visit Ban Gioc Waterfall, Non Nuoc UNESCO Geopark, Nguom Ngao Cave, and integrate Cao Bang into a Northern Vietnam loop."
 travel_cluster: "far_north_frontier"
-last_verified: "2026-10-21"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 13
-word_count: 2531
+word_count: 2543
 ---
 # Cao Bang Travel Guide: Ban Gioc Waterfall & Loop Routes
 
@@ -33,8 +33,8 @@ CAO BANG UNESCO GEOPARK ATTRACTION & TRANSIT VECTORS (2026)
  - Lenin Stream (Suối Lê-nin)    - Ma Phuc Pass (22 km, 620m)      - Khau Coc Cha 14-Tier Pass (115 km)
  - Coc Bo Cave (Hang Cốc Bó)     - Angel Eye Mountain (32 km, 0 VND)- Phia Oac Peak (75 km, 1,931m)
  - Border Landmark 108 (1.5 km)  - Thang Hen 36 Lakes (35 km, 50k) - Bao Lac Town (130 km via QL34)
- - Tariff: 0 VND free + 20k tram - Nguom Ngao Cave (89 km, 45,000) - Meo Vac / Ha Giang (210 km, 6.5h)
-                                 - Ban Gioc Falls (85 km, 45k+50k)
+ - Tariff: 0 VND free + 20k tram - Nguom Ngao Cave (89 km, 40,000) - Meo Vac / Ha Giang (210 km, 6.5h)
+                                 - Ban Gioc Falls (85 km, 40k+50k)
 ========================================================================================
 ```
 
@@ -46,8 +46,8 @@ The reference matrix below outlines verified 2026 admission fees in VND and USD,
 
 | Destination / Service | Distance & Transit Time from Hub | Statutory Tariff (VND / USD) | Practical Field Specification |
 | :--- | :--- | :--- | :--- |
-| **Ban Gioc Waterfall (`Thác Bản Giốc`)** | 85 km northeast (2.2 hours via QL3 & DT206) | 45,000 VND ($1.80 USD) entry + 50,000 VND ($2.00 USD) raft | Open 07:00 to 17:30 (10.5 hours); peak water release 10:30 to 13:30 (3 hours) |
-| **Nguom Ngao Cave (`Động Ngườm Ngao`)** | 89 km northeast (4 km from Ban Gioc, 8 mins) | 45,000 VND ($1.80 USD) walk; 195,000 VND ($7.80 USD) expedition | 980 m lighted walkway (60 mins) or 3.0 km wet caving route (2.5 hours) |
+| **Ban Gioc Waterfall (`Thác Bản Giốc`)** | 85 km northeast (2.2 hours via QL3 & DT206) | 40,000 VND ($1.55 USD; Cao Bang Res 12/2026 eff. Jul 4, 2026) entry + 50,000 VND ($1.95 USD) raft | Open 07:00 to 17:30 (10.5 hours); peak water release 10:30 to 13:30 (3 hours) |
+| **Nguom Ngao Cave (`Động Ngườm Ngao`)** | 89 km northeast (4 km from Ban Gioc, 8 mins) | 40,000 VND ($1.55 USD; Res 12/2026) walk; 195,000 VND ($7.50 USD) expedition | 980 m lighted walkway (60 mins) or 3.0 km wet caving route (2.5 hours) |
 | **Truc Lam Ban Gioc Pagoda** | 84.5 km northeast (500 m from falls, 5 mins) | 0 VND ($0.00 USD) free entry; parking 10,000 VND ($0.40 USD) | 150 stone steps (15 minutes climb) to panoramic border overlook |
 | **Angel Eye Mountain (`Núi Mắt Thần`)** | 32 km northeast (50 minutes via QL3 & DT205) | 0 VND ($0.00 USD) entry; parking 10,000 VND ($0.40 USD) | 50 m circular rock tunnel piercing a 200 m karst peak; 15 hectares meadow |
 | **Thang Hen Lake (`Hồ Thang Hen`)** | 35 km northeast (3 km from Angel Eye, 10 mins) | 50,000 VND ($2.00 USD) adult; boat 50,000 VND ($2.00 USD) | Largest of 36 interconnected subterranean karst lakes at 600 m elevation |
@@ -66,7 +66,7 @@ Straddling the sovereign boundary between Dam Thuy commune (Trung Khanh district
 Fed by the **Quay Son River** (`Sông Quây Sơn`), which enters Vietnam at Ngoc Khe commune and winds 48 km through cornfields and bamboo waterwheels, the cascade drops 30 meters in vertical height across three travertine limestone shelves totaling 300 meters in width. The eastern main multi-tiered cascade (`Thác Chính`, 150 meters wide) bisects the international border channel near Border Marker 836(2), while the western high cascade (`Thác Phụ`, 150 meters wide) stands 100% inside Vietnamese territory.
 
 ### Statutory Admission, Bamboo Rafts & Truc Lam Overlook
-At the main Vietnamese ticketing plaza (located 800 meters from the river), adults pay a statutory entrance fee of 45,000 VND ($1.80 USD), children measuring 1.0 meter to 1.3 meters pay 20,000 VND ($0.80 USD), and motorbike parking costs 10,000 VND ($0.40 USD) (cars pay 20,000 VND / $0.80 USD). Open daily from 07:00 to 17:30 (10.5 hours), a 600 meters paved path leads across footbridges to the grassy riverfront.
+At the main Vietnamese ticketing plaza (located 800 meters from the river), adults pay a statutory entrance fee of 40,000 VND ($1.55 USD; Cao Bang Res 12/2026 eff. July 4, 2026), children aged 6 to 15 pay 20,000 VND ($0.80 USD, free under 6), and motorbike parking costs 10,000 VND ($0.40 USD) (cars pay 20,000 VND / $0.80 USD). Open daily from 07:00 to 17:30 (10.5 hours), a 600 meters paved path leads across footbridges to the grassy riverfront.
 
 To feel the spray 15 meters from the plunging curtain, purchase a boarding voucher at the riverside kiosk for 50,000 VND ($2.00 USD) per passenger to ride a motorized blue-canopy bamboo raft (`bè mảng`) on a 15 minutes to 20 minutes loop around the plunge pool (up to 12 passengers per raft, orange life vests mandatory). Chinese rafts (distinguished by yellow-and-red roofs) share the same 80 meters wide river basin, though strict border maritime rules forbid landing on the opposite bank. Before departing, walk 500 meters (8 minutes) south across the highway and climb 150 stone steps (15 minutes ascent, 0 VND / $0.00 USD entry) to **Phat Tich Truc Lam Ban Gioc Pagoda**, built at 380 meters elevation with an unobstructed aerial view over the entire 300 meters cascade and Chinese karst towers behind it.
 
@@ -83,7 +83,7 @@ During the rainy summer season (June through September, when monthly rainfall re
 Located 4.0 km (8 minutes drive along DT206) south of Ban Gioc Waterfall at Gun Village, **Nguom Ngao Cave** (`Động Ngườm Ngao`) is a 300-million-year-old river cave system carved through a limestone massif.
 
 In the local Tay language, *Ngườm Ngao* means "Tiger Cave" (or "Cave of the Roaring Wind," referencing the subterranean stream echoing through its chambers). Surveyed by the British Cave Research Association at 2,144 meters in total length with three natural entrances (`Ngườm Ngao`, `Ngườm Lồm`, and `Bản Thuôn`), the cave stays at a cool 18°C to 21°C year-round. Travelers choose between two official ticket tiers at the entrance booth (open 07:00 to 17:00, parking 10,000 VND / $0.40 USD):
-- **Standard Illuminated Walkway (980 meters, 45 minutes to 60 minutes, 45,000 VND / $1.80 USD per adult, 20,000 VND / $0.80 USD per child):** Follows a concrete footpath with safety handrails past the **Inverted Golden Lotus** (`Bông Sen Vàng Ngược`, a 4 meters wide tiered calcite stalagmite), the **Sky Pillar** (`Cột Đỡ Trời`, a 25 meters high limestone column), terraced rimstone pools resembling miniature rice paddies, and the shimmering **Silver Waterfall** (`Thác Bạc`).
+- **Standard Illuminated Walkway (980 meters, 45 minutes to 60 minutes, 40,000 VND / $1.55 USD per adult under Res 12/2026, 20,000 VND / $0.80 USD per child):** Follows a concrete footpath with safety handrails past the **Inverted Golden Lotus** (`Bông Sen Vàng Ngược`, a 4 meters wide tiered calcite stalagmite), the **Sky Pillar** (`Cột Đỡ Trời`, a 25 meters high limestone column), terraced rimstone pools resembling miniature rice paddies, and the shimmering **Silver Waterfall** (`Thác Bạc`).
 - **Ban Thuon Discovery Route (3.0 km total caving loop, 2.0 hours to 2.5 hours, 195,000 VND / $7.80 USD per person):** Includes a trained Geopark guide, caving helmet, 500-lumen headlamp, rubber wading boots, and a 400 meters bamboo raft crossing inside the unlit underground river branch during high water.
 
 Halfway between Ban Gioc and Nguom Ngao (2.0 km from the waterfall) stands **Khuoi Ky Stone Village** (`Làng Đá Khuổi Ky`, entry 20,000 VND / $0.80 USD for day visitors, or 0 VND / $0.00 USD for overnight guests). Established in 1594 during the Mac Dynasty, this 1-hectare settlement comprises 14 traditional Tay stilt houses built entirely of dry-stacked gray limestone walls measuring 40 cm thick on 2.5 meters stone pillars. Overnight homestays inside the stone houses (**Khuổi Ky Eco Homestay** or **Yến Nhi Homestay**) cost 150,000 VND ($6.00 USD) for a dorm mattress or 350,000 VND to 500,000 VND ($14.00 to $20.00 USD) for a private room, with home-cooked Tay family dinners at 120,000 VND ($4.80 USD) per person.
@@ -144,8 +144,8 @@ CAO BANG UNESCO GEOPARK 3-DAY MOTORBIKE CIRCUIT (295 KM)
 │   ├── 09:30: Climb Ma Phuc Pass (22 km, 620m); detour 10 km to Angel Eye Mountain (0 VND) & Thang Hen (50k)
 │   └── 15:30: Ride 55 km east via QL3 & DT206 to Khuoi Ky Stone Village (homestay 350,000 VND / $14.00)
 ├── Day 2: Nguom Ngao Cave -> Ban Gioc Waterfall -> Truc Lam Pagoda -> Cao Bang City (95 km, 3.0 hrs)
-│   ├── 08:00: Explore Nguom Ngao Cave (45,000 VND / $1.80, 60 minutes walk inside 2,144m cavern)
-│   ├── 10:30: Arrive Ban Gioc for peak dam water release (45,000 VND entry + 50,000 VND / $2.00 raft)
+│   ├── 08:00: Explore Nguom Ngao Cave (40,000 VND / $1.55, 60 minutes walk inside 2,144m cavern)
+│   ├── 10:30: Arrive Ban Gioc for peak dam water release (40,000 VND entry + 50,000 VND / $1.95 raft)
 │   └── 13:30: Climb Truc Lam Pagoda (150 steps, 0 VND); ride 85 km back to Cao Bang City by 17:00
 └── Day 3: Cao Bang City -> Pac Bo Sanctuary -> Khau Coc Cha Pass or Hanoi Return (105 km, 3.5 hrs)
     ├── 07:30: Ride 52 km northwest on DT203 to Pac Bo & Lenin Stream (0 VND free entry + 20,000 VND optional tram)
@@ -160,7 +160,7 @@ Pair this section with [Where to Stay in Cao Bang (2026): City vs Waterfall](/de
 ## Frequently Asked Questions
 
 ### Do foreigners need a travel permit to visit Ban Gioc Waterfall?
-No special border police permit is required in 2026 for foreign visitors touring Ban Gioc Waterfall, Nguom Ngao Cave, Khuoi Ky Stone Village, or Pac Bo. However, because Ban Gioc sits directly on the Chinese border, you must carry your original physical passport with a valid Vietnamese visa or entry stamp for inspection at the 45,000 VND ($1.80 USD) ticket turnstile and your overnight homestay.
+No special border police permit is required in 2026 for foreign visitors touring Ban Gioc Waterfall, Nguom Ngao Cave, Khuoi Ky Stone Village, or Pac Bo. However, because Ban Gioc sits directly on the Chinese border, you must carry your original physical passport with a valid Vietnamese visa or entry stamp for inspection at the 40,000 VND ($1.55 USD) ticket turnstile and your overnight homestay.
 
 ### What is the best month to visit Cao Bang?
 September and October offer the best overall conditions: daytime temperatures sit at 22°C to 27°C, humidity drops to 74%, the Quay Son River still carries strong post-summer volume over all 300 meters of Ban Gioc Waterfall, and the surrounding Trung Khanh rice paddies turn golden for the autumn harvest. July and August deliver maximum water volume but bring 300 mm of monthly rain, while December to February brings dry, misty 10°C to 18°C days.

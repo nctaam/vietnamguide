@@ -4,10 +4,10 @@ slug: "hue-to-dong-hoi-transport"
 route_path: "plan/hue-to-dong-hoi-transport"
 description: "Hue to Dong Hoi transport: Reunification Express trains vs shared limousine vans and private cars along Highway 1A. 2026 ticket fares and travel times."
 travel_cluster: "phong_nha_caves"
-last_verified: "2026-11-01"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1771
+word_count: 1781
 ---
 Moving north from the former imperial capital of Hue to Dong Hoi, the coastal administrative center of Quang Tri Province (formerly Quang Binh), covers 166 km (103 miles) on the North-South Railway or 165 km (102.5 miles) by road via National Highway QL1A and the Cam Lo–La Son Expressway (CT01). While many travelers treat Dong Hoi strictly as a rail and airport hub for [Hue to Phong Nha Transport](/plan/hue-to-phong-nha-transport/), the city itself anchors Nhat Le Beach, the Bao Ninh sand peninsula, and Dong Hoi Airport (VDH).
 
@@ -23,7 +23,7 @@ Trains win on price and legroom. Limousine vans win on door-to-door hotel conven
 | Transport Mode | Departure Point (Hue) | Arrival Point (Dong Hoi) | Travel Time | 2026 Fare Range (VND / USD) | Best For |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Reunification Express (Soft Seat NML)** | Hue Railway Station (02 Bui Thi Xuan) | Dong Hoi Railway Station (Nam Ly Ward) | 2h 45m – 3h 15m | 125,000–175,000 VND ($5.00–$7.00 USD) | Daytime value, reliability, luggage space |
-| **Reunification Express (Sleeper BnLT / AnLT)** | Hue Railway Station (02 Bui Thi Xuan) | Dong Hoi Railway Station (Nam Ly Ward) | 2h 45m – 3h 15m | 220,000–350,000 VND ($8.80–$14.00 USD) | Early morning departures (SE20, SE8, SE6), flat rest |
+| **Reunification Express (Sleeper BnLT / AnLT)** | Hue Railway Station (02 Bui Thi Xuan) | Dong Hoi Railway Station (Nam Ly Ward) | 2h 45m – 3h 15m | 220,000–350,000 VND ($8.80–$14.00 USD) | Daytime (SE10, SE4, SE2) & evening (SE20) departures |
 | **9-Seat Limousine Van** | Hue hotels (Phu Hoi) or 132 Ly Thai To | Dong Hoi hotels or Nhat Le Beach | 3h 00m – 3h 30m | 180,000–250,000 VND ($7.20–$10.00 USD) | Door-to-door hotel transfers without station taxis |
 | **Direct Private Car (4–7 Seat)** | Any Hue hotel | Any Dong Hoi or Nhat Le hotel | 2h 45m – 3h 00m | 1,700,000–2,100,000 VND ($68.00–$84.00 USD) | Families, groups of 3–5, flexible schedule |
 | **DMZ Sightseeing Private Car** | Any Hue hotel | Any Dong Hoi hotel via Vinh Moc | 5h 30m – 6h 30m | 2,200,000–2,600,000 VND ($88.00–$104.00 USD) | Combining transit with 17th Parallel and Vinh Moc Tunnels |
@@ -42,14 +42,14 @@ All northbound trains call at **Dong Hoi Railway Station** (Ga Dong Hoi, Sub-zon
 
 Six Reunification Express services cover the northbound Hue-to-Dong Hoi sector daily. Because five originate 688 km south in Ho Chi Minh City (and SE20 originates 102 km south in Da Nang), minor cumulative delays of 10 to 25 minutes occasionally occur at Hue:
 
-* **Train SE20:** Departs Hue at 00:55, arrives Dong Hoi at 04:08 (3 hours 13 minutes).
+* **Train SE20 (Evening Regional Express):** Departs Hue around 20:38 (originating at Da Nang at 18:00), arrives Dong Hoi around 23:42–00:38 (~3 hours 05 minutes).
 * **Train SE8:** Departs Hue at 02:17, arrives Dong Hoi at 05:22 (3 hours 05 minutes).
 * **Train SE6:** Departs Hue at 04:49, arrives Dong Hoi at 08:13 (3 hours 24 minutes).
 * **Train SE10:** Departs Hue at 12:15, arrives Dong Hoi at 15:18 (3 hours 03 minutes).
 * **Train SE4:** Departs Hue at 15:10, arrives Dong Hoi at 18:06 (2 hours 56 minutes).
 * **Train SE2:** Departs Hue at 15:54, arrives Dong Hoi at 18:41 (2 hours 47 minutes).
 
-Skip pre-dawn SE20 and SE8 departures unless connecting to an early morning cave trek in Phong Nha. For travelers checking out of a Hue hotel after breakfast or lunch, **SE10 (12:15)**, **SE4 (15:10)**, and **SE2 (15:54)** offer the cleanest daytime schedules. Flagship consists SE4 and SE2 complete the trip in under 3 hours.
+Skip late-night `SE20` (arriving Dong Hoi near midnight) unless you pre-booked a Dong Hoi station hotel. For travelers checking out of a Hue hotel after breakfast or lunch, **SE10 (12:15)**, **SE4 (15:10)**, and **SE2 (15:54)** offer the cleanest daytime schedules. Flagship consists SE4 and SE2 complete the trip in under 3 hours.
 
 ### Seat Classes and 2026 Fares
 

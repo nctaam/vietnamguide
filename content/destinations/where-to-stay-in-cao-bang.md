@@ -4,16 +4,16 @@ slug: "where-to-stay-in-cao-bang"
 route_path: "destinations/where-to-stay-in-cao-bang"
 description: "Bang River hotels in Cao Bang City vs Nguom Ngao and Ban Gioc waterfall stone homestays 85 km away in Trung Khanh. 2026 room rates and border tips."
 travel_cluster: "far_north_frontier"
-last_verified: "2026-10-24"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1461
+word_count: 1467
 ---
 # Where to Stay in Cao Bang (2026): City vs Waterfall
 
 Planning where to stay in **Cao Bang** hinges on a single geographic reality inside the **Non Nuoc Cao Bang UNESCO Global Geopark**: the provincial capital of **Cao Bang City** and the frontier valley of **Ban Gioc Waterfall (Thác Bản Giốc)** in **Trung Khanh District** sit **85 km apart**. Driving between them takes **2.0 to 2.5 hours** over the seven-tier limestone hairpins of **Ma Phuc Pass (Đèo Mã Phục)** along **QL3** and **DT206**. Travelers who book all their nights in Cao Bang City face a grueling **170 km round-trip day ride** that puts them at the waterfall after **10:30 AM**, right when tour buses arrive and midday glare flattens the cascades. A smarter route divides your nights between a staging hotel or motorbike hostel on the **Bang Giang River** in **Cao Bang City** (Night 1) and a traditional Tay stone stilt house in **Khuoi Ky Ancient Stone Village** just **2 km** from the falls (Night 2). That two-base split eliminates backtracking.
 
-> **Upstream Hydroelectric Dam Release & Border Registration Rule:** Upstream dams on the **Quay Son River** hold back water overnight and release the main flow between **09:30 AM and 10:30 AM** daily. An overnight stay in **Khuoi Ky Village** or **Dam Thuy Commune** lets you enter **Ban Gioc Waterfall** (**45,000 VND** entrance ticket + **50,000 VND** bamboo raft) at **07:30–08:30 AM** when mist rises over empty travertine tiers, then watch the water volume double by **09:45 AM** before day-trippers arrive from Cao Bang City. Pack your original physical passport. Every hotel and homestay in **Trung Khanh** files your **border-belt temporary residence registration (Khai báo tạm trú vùng biên giới)** online at no extra charge. Unlike Ha Giang, **no separate $10 USD border permit is required** for foreign tourists staying at **Khuoi Ky** or **Ban Gioc**, provided you stay on public roads and avoid restricted military border markers.
+> **Upstream Hydroelectric Dam Release & Border Registration Rule:** Upstream dams on the **Quay Son River** hold back water overnight and release the main flow between **09:30 AM and 10:30 AM** daily. An overnight stay in **Khuoi Ky Village** or **Dam Thuy Commune** lets you enter **Ban Gioc Waterfall** (**40,000 VND** entrance ticket under Cao Bang Res 12/2026 + **50,000 VND** bamboo raft) at **07:30–08:30 AM** when mist rises over empty travertine tiers, then watch the water volume double by **09:45 AM** before day-trippers arrive from Cao Bang City. Pack your original physical passport. Every hotel and homestay in **Trung Khanh** files your **border-belt temporary residence registration (Khai báo tạm trú vùng biên giới)** online at no extra charge. Unlike Ha Giang, **no separate $10 USD border permit is required** for foreign tourists staying at **Khuoi Ky** or **Ban Gioc**, provided you stay on public roads and avoid restricted military border markers.
 
 ---
 
@@ -63,7 +63,7 @@ Situated along **DT206** in **Dam Thuy Commune (Trung Khanh District)**, just **
 - **Yen Nhi Stone Homestay, Khuoi Ky Eco Homestay, Lan's Homestay, Minh Phuong & Lang Da Homestay (400,000–1,100,000 VND / $16–$44 USD):** Upstairs in the timber loft beneath yin-yang roof tiles, individual padded floor mattresses with mosquito nets rent for **150,000–200,000 VND per person** (**$6–$8 USD**). Private stone-walled rooms and stream-view bungalows with en-suite hot showers run **400,000–1,100,000 VND**. Order a home-cooked Tay dinner by **16:00** (**150,000–200,000 VND/person**) featuring river fish, smoked sausage (**Lạp sườn**), wild **Rau dạ hiến** greens, and **Trung Khanh chestnuts (Hạt dẻ Trùng Khánh, 80,000–120,000 VND/kg)**.
 
 ### The 07:30 AM Waterfall & Cave Advantage
-Sleeping in Khuoi Ky unlocks the quietest hours at the border. Ride **5 minutes** (**2 km**) to the **Ban Gioc Waterfall** gate by **07:30 AM** (**45,000 VND** entrance ticket + **50,000 VND** bamboo raft). You get the lower riverbank to yourself for two hours before the **09:30–10:30 AM Upstream Hydroelectric Dam Water Release (Xả nước thủy điện)** swells the cascades and before **10:30 AM** tour buses arrive from Cao Bang City. Afterward, climb to **Truc Lam Phat Tich Pagoda (0 VND entry)** for panoramic views over the **Quay Son River** border with China, then walk **1 km** from Khuoi Ky into **Nguom Ngao Cave (Động Ngườm Ngao)** (**45,000 VND** standard walkway or **195,000 VND** deep branch expedition).
+Sleeping in Khuoi Ky unlocks the quietest hours at the border. Ride **5 minutes** (**2 km**) to the **Ban Gioc Waterfall** gate by **07:30 AM** (**40,000 VND** entrance ticket under Cao Bang Res 12/2026 + **50,000 VND** bamboo raft). You get the lower riverbank to yourself for two hours before the **09:30–10:30 AM Upstream Hydroelectric Dam Water Release (Xả nước thủy điện)** swells the cascades and before **10:30 AM** tour buses arrive from Cao Bang City. Afterward, climb to **Truc Lam Phat Tich Pagoda (0 VND entry)** for panoramic views over the **Quay Son River** border with China, then walk **1 km** from Khuoi Ky into **Nguom Ngao Cave (Động Ngườm Ngao)** (**40,000 VND** standard walkway or **195,000 VND** deep branch expedition).
 
 ---
 

@@ -34,7 +34,7 @@ function vg_get_airport_navigator_dataset(): array
                 'toll_fee' => '9,000–10,000 VND (~$0.40 USD) statutory airport gate exit toll (cars under 9 seats; 14,000–15,000 VND for 10–29 seat vans)',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi & G7 Taxi',
-                    'phones' => 'Mai Linh: 024.38.38.38.38 | G7 Taxi: 024.32.32.32.32',
+                    'phones' => 'Mai Linh: 1055 / 024.38.333.333 | G7 Taxi: 024.32.32.32.32',
                     'location' => 'Arrivals Hall ground floor curbside queue (follow Taxi signs outside Door 2 & 3).',
                     'meter_rate' => '~12,500 – 14,000 VND / km after flag fall (first 1 km ~20,000 VND)',
                 ],
@@ -100,7 +100,7 @@ function vg_get_airport_navigator_dataset(): array
                 'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Vinasun Taxi & Mai Linh Taxi',
-                    'phones' => 'Vinasun: 028.38.27.27.27 | Mai Linh: 028.38.38.38.38',
+                    'phones' => 'Vinasun: 028.38.27.27.27 | Mai Linh: 1055 / 028.38.38.38.38',
                     'location' => 'T2 International: Exit left, walk past column 1–3 to the uniformed dispatcher desk. T1/T3 Domestic: Designated ground curbside taxi queues.',
                     'meter_rate' => '~15,000 – 17,500 VND / km after flag fall (first 500m ~11,000 VND)',
                 ],
@@ -166,7 +166,7 @@ function vg_get_airport_navigator_dataset(): array
                 'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi & Tien Sa Taxi',
-                    'phones' => 'Mai Linh: 0236.38.38.38.38 | Tien Sa: 0236.379.79.79',
+                    'phones' => 'Mai Linh: 1055 / 0236.3.56.56.56 | Tien Sa: 0236.3.79.79.79',
                     'location' => 'Curbside taxi line directly outside T1 and T2 arrival exits.',
                     'meter_rate' => '~13,000 – 15,000 VND / km',
                 ],
@@ -176,10 +176,10 @@ function vg_get_airport_navigator_dataset(): array
                     'warning' => 'Drivers in arrivals often offer a "flat rate 500,000 VND to Hoi An." An official GrabCar ride costs 320,000–380,000 VND.',
                 ],
                 'public_bus' => [
-                    'name' => 'Public Bus & Hoi An Express Shuttle',
-                    'fare' => 'Hoi An Express Shared Shuttle: ~130,000 – 150,000 VND ($5–$6 USD) per person',
-                    'route' => 'Direct transfer from Da Nang Airport to Hoi An hotels.',
-                    'frequency' => 'Scheduled every 60 mins from 07:00 to 21:00.',
+                    'name' => 'FUTA Public Bus (Route 02 to Hoi An / Route 03 Direct to Ba Na Hills) & Hoi An Express Shuttle',
+                    'fare' => 'FUTA Bus 02 (city corridor to Hoi An): 8,000–30,000 VND ($0.30–$1.15 USD) | FUTA Bus 03 (DAD Airport → Ba Na Hills): 30,000 VND ($1.15 USD) | Hoi An Express Shared Shuttle: 130,000–150,000 VND ($5–$6 USD)',
+                    'route' => 'Hoi An Express departs DAD direct to Hoi An hotels; FUTA Bus 03 runs direct from DAD to Ba Na Hills; unified FUTA Route 02 links Da Nang city stops (500m outside airport gate) to Hoi An / Cua Dai.',
+                    'frequency' => 'Hoi An Express every 60 mins (07:00–21:00); FUTA Bus 02 every 15–30 mins (05:45–18:00); FUTA Bus 03 daily 07:00–19:00.',
                 ],
                 'zones' => [
                     [
@@ -215,7 +215,7 @@ function vg_get_airport_navigator_dataset(): array
                         'time' => '35–45 min',
                         'grab_fare' => '300,000 – 380,000 VND ($12 – $15 USD)',
                         'taxi_fare' => '330,000 – 400,000 VND ($13 – $16 USD)',
-                        'bus_fare' => 'Private car / Tour shuttle',
+                        'bus_fare' => 'FUTA Public Bus Route 03 (direct from DAD): 30,000 VND ($1.15 USD)',
                         'best_choice' => 'Pre-booked Private Transfer',
                     ],
                 ],
@@ -232,7 +232,7 @@ function vg_get_airport_navigator_dataset(): array
                 'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi & Asia Taxi (Yellow)',
-                    'phones' => 'Mai Linh: 0258.38.38.38.38 | Asia Taxi: 0258.35.35.35.35',
+                    'phones' => 'Mai Linh: 1055 / 0258.3.838.383 | Asia Taxi: 0258.3.53.53.53',
                     'location' => 'Curbside taxi counter and ranks outside T1/T2 arrivals.',
                     'meter_rate' => 'Fixed airport contract fare typically ~300,000 – 350,000 VND to Nha Trang center.',
                 ],
@@ -280,7 +280,7 @@ function vg_get_airport_navigator_dataset(): array
                 'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport exit toll',
                 'official_taxi' => [
                     'brand' => 'Phu Quoc Taxi & Mai Linh Taxi & Vinasun',
-                    'phones' => 'Mai Linh: 0297.38.38.38.38 | Vinasun: 0297.38.27.27.27',
+                    'phones' => 'Mai Linh: 1055 / 0297.3.97.97.97 | Vinasun: 0297.3.827.727',
                     'location' => 'Curbside directly outside the main arrival doors.',
                     'meter_rate' => '~15,000 – 18,000 VND / km',
                 ],
@@ -337,7 +337,7 @@ function vg_get_airport_navigator_dataset(): array
                 'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi, Thanh Cong Taxi & Xanh SM Electric',
-                    'phones' => 'Mai Linh: 0234.38.38.38.38 | Thanh Cong: 0234.3.57.57.57',
+                    'phones' => 'Mai Linh: 1055 / 0234.3.89.89.89 | Thanh Cong: 0234.3.57.57.57',
                     'location' => 'Ground level curbside taxi rank directly outside Terminal T2 Arrival Gate A.',
                     'meter_rate' => '~13,500 – 15,500 VND / km (or 220,000 – 250,000 VND flat airport contract to Hue center)',
                 ],
@@ -394,7 +394,7 @@ function vg_get_airport_navigator_dataset(): array
                 'toll_fee' => '10,000 VND (~$0.40 USD) airport gate toll + 30,000 VND Dinh An Expressway ETC toll (cars under 12 seats)',
                 'official_taxi' => [
                     'brand' => 'Lado Taxi, Mai Linh Taxi & Xanh SM',
-                    'phones' => 'Lado Taxi: 0263.3.666.777 | Mai Linh: 0263.38.38.38.38',
+                    'phones' => 'Lado Taxi: 0263.3.666.777 | Mai Linh: 1055 / 0263.3.511.511',
                     'location' => 'Curbside taxi rank directly outside the ground floor baggage claim exit.',
                     'meter_rate' => 'Fixed airport contract fare: 250,000 – 300,000 VND (4-seater) or 320,000 – 380,000 VND (7-seater) to Da Lat center.',
                 ],
@@ -442,7 +442,7 @@ function vg_get_airport_navigator_dataset(): array
                 'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi, Xanh SM & Sun Taxi Quang Binh',
-                    'phones' => 'Mai Linh: 0232.38.38.38.38 | Sun Taxi: 0232.3.68.68.68',
+                    'phones' => 'Mai Linh: 1055 / 0232.3.85.85.85 | Sun Taxi: 0232.3.68.68.68',
                     'location' => 'Curbside rank immediately outside the arrival hall sliding doors.',
                     'meter_rate' => '~13,500 – 15,000 VND / km; negotiated private transfer to Phong Nha town is 450,000 – 550,000 VND.',
                 ],
@@ -490,7 +490,7 @@ function vg_get_airport_navigator_dataset(): array
                 'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi, Xanh SM & Hoang Anh Taxi (Pink)',
-                    'phones' => 'Mai Linh: 0225.38.38.38.38 | Hoang Anh: 0225.3.222.222',
+                    'phones' => 'Mai Linh: 1055 / 0225.3.833.833 | Hoang Anh: 0225.3.222.222',
                     'location' => 'Ground floor arrival curbside rank outside Gate 1 & Gate 2.',
                     'meter_rate' => '~13,500 – 15,000 VND / km; flat airport car to Dong Bai Ferry Terminal is 320,000 – 400,000 VND.',
                 ],
@@ -576,7 +576,7 @@ function vg_get_airport_navigator_dataset(): array
                 'severity' => 'Medium',
                 'icon' => '!',
                 'pattern' => 'At the airport exit toll booth, the driver demands 100,000 – 200,000 VND cash from you, claiming it is an "international airport passenger tax".',
-                'antidote' => 'The official statutory airport gate toll across all Vietnamese airports is strictly 10,000 – 15,000 VND (~$0.40 – $0.60 USD). On Grab, this toll is automatically added into your digital receipt.',
+                'antidote' => 'The official statutory airport gate toll for standard passenger cars under 9 seats is 9,000–10,000 VND (~$0.35–$0.40 USD; 14,000–15,000 VND for 10–29 seat vans) for the first 10 minutes. On Grab, this toll is automatically added into your digital receipt.',
             ],
         ],
 
@@ -742,7 +742,7 @@ function vg_render_airport_navigator_html(): string
                     <ul class="vg-an-card-features">
                         <li>Queue at official curbside dispatcher booth</li>
                         <li>Always confirm meter is activated at flag fall</li>
-                        <li>Driver phone: <strong id="vg-an-phones-taxi">024.38.38.38.38</strong></li>
+                        <li>Driver phone: <strong id="vg-an-phones-taxi">Mai Linh: 1055 / 024.38.333.333</strong></li>
                     </ul>
                     <div class="vg-an-card-verdict">Best for: No active data SIM upon landing</div>
                 </div>

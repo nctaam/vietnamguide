@@ -107,7 +107,7 @@ function vg_get_regional_corridors_data(): array
             'vietnamese' => 'Hải Đảo (Phú Quốc & Côn Đảo)',
             'focal_nodes' => ['Phú Quốc', 'Côn Đảo', 'Phú Quý'],
             'distance_from_hanoi' => '1,850–2,050 km',
-            'transit_summary' => 'Direct flights to PQC (GPS 10.1699, 103.9931) or VCS; high-speed catamarans (Phú Quốc Express, Superdong) operating from Rạch Giá, Hà Tiên, and Vũng Tàu; express sea routes to Phú Quý from Phan Thiết harbor (GPS 10.9234, 108.1062).',
+            'transit_summary' => 'Direct flights to PQC (GPS 10.1699, 103.9931) or VCS; high-speed catamarans (Phú Quốc Express, Superdong) operating from Rạch Giá, Hà Tiên, Trần Đề (Cần Thơ), and Vũng Tàu (seasonal); express sea routes to Phú Quý from Phan Thiết harbor (GPS 10.9234, 108.1062).',
             'transit_hours' => '50m flight from HCMC · 2.5h fast ferry',
             'typical_daily_spend' => '1,600,000–4,200,000 VND',
             'spend_usd' => '~$62–$162 USD',

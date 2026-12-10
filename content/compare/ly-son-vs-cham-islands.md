@@ -4,10 +4,10 @@ slug: "ly-son-vs-cham-islands"
 route_path: "compare/ly-son-vs-cham-islands"
 description: "Ly Son vs Cham Islands comparison: volcanic geology vs coral reef biosphere, speedboat transfers from Sa Ky or Hoi An, homestays, and 2026 VND costs."
 travel_cluster: "central_heritage"
-last_verified: "2026-10-21"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
-word_count: 3085
+word_count: 3092
 ---
 # Ly Son vs Cham Islands: Which Central Island to Pick? (2026)
 
@@ -49,7 +49,7 @@ The operational comparison matrix below details the logistical, environmental, a
 | **Public Wooden Boat Option** | Dao Lon to Dao Be tender: 120,000 VND ($4.80 USD) round-trip | Tàu Chợ cargo boat: 150,000 VND ($6.00 USD) one-way (75 mins) |
 | **Vessel Fleet Type** | 300-seat twin-hull catamarans & enclosed monohulls | 25-to-40-seat open composite speed canoes (*ca nô*) |
 | **Crossing Duration** | 35 minutes to 45 minutes | 18 minutes to 22 minutes (speed canoe) |
-| **Mandatory Entry & Eco Fees** | 22,000 VND ($0.85 USD) port fee; 70,000 VND ($2.70 USD) island fee | 70,000 VND ($2.70 USD) marine ticket + 20,000–30,000 VND ($0.75–$1.15 USD) eco fee |
+| **Mandatory Entry & Eco Fees** | 22,000 VND ($0.85 USD) port fee; 70,000 VND ($2.70 USD) island fee | 70,000 VND ($2.70 USD) marine ticket + 30,000 VND ($1.15 USD) eco fee (100,000 VND total) |
 | **Single-Use Plastic Ban** | Partial reduction campaign on Dao Be | Strictly enforced at Cua Dai security gate |
 | **Primary Aquatic Activity** | Intertidal basalt reef walking, free-diving at Dao Be | PADI scuba diving (12 m to 28 m), sea-trekking, snorkeling |
 | **Recommended Stay Length** | 2 days to 3 days (48 hours to 72 hours total) | 6-hour day trip or 1 overnight (24 hours) |
@@ -104,7 +104,7 @@ MAINLAND TO ISLAND FERRY TRANSIT CORRIDORS
     ├── Operators: Song Hoi, Danang Explorer, Cham Island Diving, wooden Tàu Chợ
     ├── Distance: 15 km to 18 km across the Thu Bon estuary channel
     ├── Transit Time: 18 minutes to 22 minutes on 30-to-40-seat open speedboats
-    ├── Round-Trip Fare: 350,000 VND to 450,000 VND ($14.00 to $18.00 USD) + 90,000 VND fees
+    ├── Round-Trip Fare: 350,000 VND to 450,000 VND ($13.45 to $17.30 USD) + 100,000 VND fees
     └── Mainland Access: 5 km from Hoi An Old Town (10 mins); 30 km from Da Nang (45 mins)
 ```
 
@@ -122,7 +122,7 @@ At Sa Ky terminal, four high-speed ferry lines operate 6 to 8 daily departures b
 ### 2. Cua Dai Port to Cham Islands Logistics
 Reaching the Cham Islands requires far less road travel. **Cua Dai Pier** (*Bến Cửa Đại*) sits 5 kilometers east of Hoi An Ancient Town (a 10-minute GrabCar ride costing 75,000 VND to 90,000 VND, or $3.00 to $3.60 USD) and 30 kilometers south of Da Nang Airport (45 minutes by car for 350,000 VND, or $14.00 USD).
 
-High-speed open composite canoes (*ca nô cao tốc*) depart Cua Dai between 08:00 and 09:30 each morning and return from Bai Lang between 13:30 and 14:30. The 15-kilometer crossing takes 18 minutes to 22 minutes. Independent round-trip speedboat tickets cost 350,000 VND to 450,000 VND ($14.00 to $18.00 USD), plus two mandatory municipal tickets collected at the terminal gate: a 70,000 VND ($2.80 USD) Marine Protected Area entrance ticket and a 20,000 VND ($0.80 USD) environmental fee. All-inclusive day tours from Hoi An hotels bundle hotel pickup, speedboat transfers, the 90,000 VND ($3.60 USD) entrance fees, snorkeling gear, and a seafood lunch at Bai Ong or Bai Chong for 650,000 VND to 800,000 VND ($26.00 to $32.00 USD).
+High-speed open composite canoes (*ca nô cao tốc*) depart Cua Dai between 08:00 and 09:30 each morning and return from Bai Lang between 13:30 and 14:30. The 15-kilometer crossing takes 18 minutes to 22 minutes. Independent round-trip speedboat tickets cost 350,000 VND to 450,000 VND ($13.45 to $17.30 USD), plus two mandatory municipal tickets collected at the terminal gate: a 70,000 VND ($2.70 USD) Marine Protected Area entrance ticket and a 30,000 VND ($1.15 USD) environmental fee (100,000 VND / $3.85 USD total). All-inclusive day tours from Hoi An hotels bundle hotel pickup, speedboat transfers, the 100,000 VND ($3.85 USD) entrance fees, snorkeling gear, and a seafood lunch at Bai Ong or Bai Chong for 650,000 VND to 800,000 VND ($25.00 to $30.75 USD).
 
 Budget travelers staying overnight can board the wooden public supply vessel (**Tàu Chợ Cù Lao Chàm**), which departs Cua Dai Pier daily at 08:00 (and leaves Bai Lang at 11:30). The 75-minute wooden boat ride costs 150,000 VND ($6.00 USD) per foreign passenger (including the 70,000 VND island ticket), and transporting a rented motorbike costs an extra 50,000 VND ($2.00 USD) each way.
 

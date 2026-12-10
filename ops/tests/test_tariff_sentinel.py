@@ -895,6 +895,138 @@ class TariffSentinelTests(unittest.TestCase):
             clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
             self.assertTrue(clean_res['passed'], f"Valid Round 14 2026 copy triggered false positive: {clean_res}")
 
+    def test_round15_verified_drifts_and_clean_remediation(self):
+        """Regression test for Round 15 multi-source ground-truth rules (rail routes, Da Nang 791, Mai Linh hotlines, Cao Bang Res 12/2026, Cham eco fee, Perfume Pagoda, Train Street, Hon Mun)."""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            (tmp_inc / 'guide-airport-navigator.php').write_text(
+                "<?php\n"
+                "$a = 'Mai Linh: 024.38.38.38.38 | Mai Linh DAD: 0236.38.38.38.38 | Asia Taxi: 0258.35.35.35.35 | Vinasun PQC: 0297.38.27.27.27';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round15_drifts.md').write_text(
+                "Hue to Da Nang: Train SE19/SE21 crosses Hai Van Pass.\n"
+                "SE19 (Tourist Express): Departs Da Nang around 08:30 and reaches Nha Trang at 18:55.\n"
+                "Train SE20 typically departs Da Nang between 06:00 and 07:05, or early morning SE20 departs Hue at 00:55.\n"
+                "Arrive at Da Nang Railway Station (202 Hai Phong Street).\n"
+                "Hail Mai Linh Ninh Binh (0229.38.38.38) or Chau Doc (0296 3838 3838).\n"
+                "Ban Gioc Waterfall charges 45,000 VND entry and Nguom Ngao Cave costs 45,000 VND.\n"
+                "Cham Islands entrance is 70,000 VND plus 20,000 VND ecological fee, totaling 90,000 VND.\n"
+                "Chua Huong combined ticket is 220,000 VND plus 220,000 VND round-trip cable car.\n"
+                "Boats depart Cau Da / Vinh Truong Pier to Hon Mun.\n"
+                "Phung Hung carries **both southbound Reunification Express trains** (looping north out of Ga Ha Noi).\n"
+                "Hon Mun 2-Tank Scuba Dive or Hon Mun offers deeper scuba diving.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 11, f"Expected >= 11 Round 15 drifts, got {len(res['drifts'])}: {res['drifts']}")
+
+            (tmp_inc / 'guide-airport-navigator.php').write_text(
+                "<?php\n"
+                "$a = 'Mai Linh: 1055 / 024.38.333.333 | SGN: 028.38.38.38.38 | DAD: 0236.3.56.56.56 | Asia: 0258.3.53.53.53 | Vinasun PQC: 0297.3.827.727';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round15_drifts.md').write_text(
+                "Hue to Da Nang: Train SE19 or Heritage Train HD1-HD4 crosses Hai Van Pass (SE21/SE22 operate Da Nang to Saigon only).\n"
+                "SE1 departs Da Nang at 13:55 and reaches Nha Trang at 23:07 (SE19 terminates at Da Nang).\n"
+                "Train SE20 departs Da Nang at 18:00, passes Hue around 20:38, and reaches Dong Hoi around 23:42-00:38.\n"
+                "Arrive at Da Nang Railway Station (791 Hai Phong Street).\n"
+                "Hail Mai Linh Ninh Binh (1055 / 0229.6.25.25.25) or Chau Doc (1055 / 0296 3 838 383).\n"
+                "Ban Gioc Waterfall charges 40,000 VND entry (Cao Bang Res 12/2026) and Nguom Ngao Cave costs 40,000 VND.\n"
+                "Cham Islands entrance is 70,000 VND plus 30,000 VND ecological conservation fee, totaling 100,000 VND.\n"
+                "Chua Huong combined sightseeing + rowboat ticket is 230,000 VND plus 260,000 VND round-trip cable car.\n"
+                "Boats depart Vinh Truong Tourist Pier (which permanently replaced closed Cau Da Pier).\n"
+                "Phung Hung carries only northern/eastbound Hai Phong LP/HP and Sapa SP1-SP4 trains; southbound SE trains exit Alley 224 Le Duan.\n"
+                "Nha Trang Bay 2-tank scuba dives visit permitted outer reefs while Hon Mun strict core zone scuba remains suspended.\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 15 copy triggered false positive: {clean_res}")
+
+    def test_live_db_readonly_audit_gate_and_html_normalization(self):
+        """Verify strictly read-only live-DB sentinel gate catches Gutenberg/custom-page drifts, broken links, missing routes, and image loss."""
+        from ops.tariff_sentinel import (
+            _READONLY_LIVE_DB_PHP,
+            audit_live_db_posts,
+            html_to_sentinel_text,
+        )
+
+        # Contract check: remote PHP snapshot exporter MUST be strictly read-only SELECT.
+        upper_php = _READONLY_LIVE_DB_PHP.upper()
+        self.assertIn('SELECT ', upper_php)
+        for forbidden in ('UPDATE ', 'DELETE ', 'INSERT ', 'DROP ', 'ALTER ', 'TRUNCATE ', 'WP_UPDATE_POST', 'WP_INSERT_POST', 'WP_DELETE_POST'):
+            self.assertNotIn(forbidden, upper_php, f'Read-only DB exporter must not contain {forbidden}')
+
+        # HTML-to-text normalization preserves block newlines and strips Gutenberg JSON comments.
+        raw_html = (
+            '<!-- wp:paragraph {"className":"lead"} -->\n'
+            '<p>Hue to Da Nang via Train SE19 &amp; HD1&ndash;HD4.</p>\n'
+            '<!-- /wp:paragraph -->\n'
+            '<ul><li>Ban Gioc Waterfall: 40,000 VND</li><li>Da Nang Station: 791 Hai Phong</li></ul>'
+        )
+        normalized = html_to_sentinel_text(raw_html)
+        self.assertNotIn('wp:paragraph', normalized)
+        self.assertIn('\n', normalized)
+        self.assertIn('Hue to Da Nang via Train SE19 & HD1–HD4.', normalized)
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            mini_reg = Path(tmpdir) / 'route_registry.json'
+            mini_reg.write_text(
+                json.dumps({'routes': [{'path': 'destinations/hanoi-travel-guide'}]}),
+                encoding='utf-8',
+            )
+
+            # Failing live DB snapshot: drift in custom non-MD hub, broken link, missing editorial image count
+            bad_posts = [
+                {
+                    'ID': '7',
+                    'uri': 'destinations',
+                    'post_content': (
+                        '<!-- wp:paragraph --><p>Hue to Da Nang: Train SE19/SE21 scenic ride. '
+                        '<a href="/plan/dead-broken-route/">Broken</a></p><!-- /wp:paragraph -->'
+                    ),
+                },
+                {
+                    'ID': '287',
+                    'uri': 'destinations/hanoi-travel-guide',
+                    'post_content': '<p>Clean Hanoi guide with <img src="/wp-content/uploads/editorial-2026/hanoi.jpg"></p>',
+                },
+            ]
+            bad_res = audit_live_db_posts(bad_posts, registry_path=mini_reg, min_editorial_images=2)
+            self.assertFalse(bad_res['passed'])
+            self.assertEqual(bad_res['counts']['custom_non_md'], 1)
+            self.assertEqual(bad_res['counts']['md_compiled'], 1)
+            self.assertEqual(len(bad_res['drifts']), 1)
+            self.assertEqual(len(bad_res['broken_internal_links']), 1)
+            self.assertEqual(bad_res['editorial_image_refs'], 1)
+
+            # Passing live DB snapshot
+            good_posts = [
+                {
+                    'ID': '7',
+                    'uri': 'destinations',
+                    'post_content': (
+                        '<!-- wp:paragraph --><p>Hue to Da Nang: Train SE19 or Heritage Train HD1–HD4. '
+                        '<a href="/destinations/hanoi-travel-guide/">Hanoi</a>'
+                        '<img src="/wp-content/uploads/editorial-2026/hue.jpg"></p><!-- /wp:paragraph -->'
+                    ),
+                },
+                {
+                    'ID': '287',
+                    'uri': 'destinations/hanoi-travel-guide',
+                    'post_content': '<p>Clean Hanoi guide <img src="/wp-content/uploads/editorial-2026/hanoi.jpg"></p>',
+                },
+            ]
+            good_res = audit_live_db_posts(good_posts, registry_path=mini_reg, min_editorial_images=2)
+            self.assertTrue(good_res['passed'], f"Clean live DB snapshot failed: {good_res}")
+            self.assertEqual(good_res['editorial_image_refs'], 2)
+            self.assertEqual(len(good_res['missing_md_routes']), 0)
+
 
 if __name__ == '__main__':
     unittest.main()

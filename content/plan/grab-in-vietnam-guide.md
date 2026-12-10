@@ -4,10 +4,10 @@ slug: "grab-in-vietnam-guide"
 route_path: "plan/grab-in-vietnam-guide"
 description: "Complete guide to Grab in Vietnam: foreign card setup, cash payments, airport pickup zones in Hanoi and Saigon, GrabBike safety, and app alternatives."
 travel_cluster: "national_circuit"
-last_verified: "2026-12-06"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1704
+word_count: 1723
 ---
 # Using Grab in Vietnam (2026): Airport Pickups, Foreign Card Fees & Xanh SM
 
@@ -33,7 +33,7 @@ Setting up Grab correctly requires ten minutes of preparation at home before you
 1. **Download and Register at Home**: Install the **Grab Superapp** (`iOS` / `Android`) while connected to your home cellular network. Register using your primary mobile number or Apple/Google account.
 2. **Add Two Payment Cards Before Departure**: Navigate to **Finance -> Payment Settings -> Add Card** and input a zero-foreign-transaction-fee **Visa** or **Mastercard** (such as *Chase Sapphire*, *Capital One*, *Revolut*, or *Wise*). Grab will execute a small temporary authorization hold and trigger your bank's **3-D Secure (`3DS`)** verification screen. Complete the SMS or banking-app approval while your home SIM is still active.
 3. **Understand the 4% Foreign Card Fee**: Since mid-2024, Grab Vietnam levies a **`4.0%` foreign-issued card processing fee** on all rides paid via non-Vietnamese bank cards. For a short `50,000 VND` (`$2.00 USD`) urban hop across District 1, that surcharge is a negligible `2,000 VND` (`$0.08 USD`). Longer `380,000 VND` (`$15.20 USD`) airport transfers from Da Nang to Hoi An add `15,200 VND` (`$0.61 USD`).
-4. **When to Use Cash (`Tiền Mặt`) vs Card**: Paying by linked card eliminates change disputes, prevents drivers from claiming "no small bills," and automatically settles airport toll gate charges (`10,000–15,000 VND`). If you prefer to avoid the `4%` surcharge by selecting **Cash** in the app, carry a dedicated pocket stash of **`10,000 VND`, `20,000 VND`, and `50,000 VND` polymer notes**. Never hand a `500,000 VND` (`$20 USD`) blue note to a GrabBike rider for a `32,000 VND` fare at 08:00 AM.
+4. **When to Use Cash (`Tiền Mặt`) vs Card**: Paying by linked card eliminates change disputes, prevents drivers from claiming "no small bills," and automatically settles airport toll gate charges (`9,000–10,000 VND` for standard cars under 9 seats; `14,000–15,000 VND` for 10–29 seat vans). If you prefer to avoid the `4%` surcharge by selecting **Cash** in the app, carry a dedicated pocket stash of **`10,000 VND`, `20,000 VND`, and `50,000 VND` polymer notes**. Never hand a `500,000 VND` (`$20 USD`) blue note to a GrabBike rider for a `32,000 VND` fare at 08:00 AM.
 
 | Vehicle Tier | Passenger & Luggage Capacity | Typical Urban Base Fare (First 2 km) | Per-Kilometer Rate (`km 3+`) | Ideal Travel Use Case |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ As you step out of the sliding glass doors holding your phone, a well-dressed ma
 - **Hanoi Noi Bai Airport (`HAN`)**:
   - **International Terminal (`T2`)**: Exit the arrival hall after customs, turn right along the covered walkway, and cross the first pedestrian zebra crossing to the outer island between **Columns `7` and `9`** (or **Column `12–14`** during peak afternoon wide-body arrivals as indicated on your live Grab map pin).
   - **Domestic Terminal (`T1`)**: Exit Lobby A or Lobby E and walk across to the outer pickup lane at **Pillar `14–16`**.
-  - **Expected Fare to Old Quarter (`Hoan Kiem`, `28 km`)**: `300,000–370,000 VND` (`~$12.00–$14.80 USD`, including the `10,000–15,000 VND` airport exit toll).
+  - **Expected Fare to Old Quarter (`Hoan Kiem`, `28 km`)**: `300,000–370,000 VND` (`~$11.55–$14.25 USD`, including the `9,000–10,000 VND` <9-seat airport exit toll).
 - **Ho Chi Minh City Tan Son Nhat Airport (`SGN`)**:
   - **International Terminal (`T2`)**: Exit through the sliding doors and walk straight across the taxi lane to the outer covered island at **Column `12`**.
   - **Domestic Terminal `T1` (`Vietjet Air`)**: Do **not** wait at the immediate arrival curb. Walk straight across the pedestrian crosswalk into the **TCP Multi-Story Parking Garage (`Nhà Xe TCP`)**, take the elevator or escalator to **Lane `D1` or `D2`** (Tech-Car Pickup Zone), and select your exact pillar number (`D1-01` to `D2-12`) inside the Grab app.
@@ -110,7 +110,7 @@ While Grab dominates Vietnam's major metropolitan corridors, its driver density 
 1. **Step 1 — Pin a Specific Storefront, Not a Generic Street Name**: Vietnamese street numbering (`hẻm` / alleys with slashes like `142/18/4 Nguyễn Thị Minh Khai`) can confuse GPS satellites beneath dense tree cover or high-rise canyons. Stand in front of a clear landmark (*Highlands Coffee*, *Circle K*, *Pharmacity*, or a hotel porte-cochère) and drag the green pickup pin directly onto that storefront before tapping **Book**.
 2. **Step 2 — Screenshot the Booking Screen Immediately**: Once a driver is assigned, take a quick screenshot showing the **vehicle model, yellow license plate number (`biển số vàng`), driver name, and fixed VND fare**.
 3. **Step 3: Refuse Any Demands for Off-App Cash Surcharges**: If a driver messages you in chat asking you to **"cancel the app and pay the same price in cash"** (`hủy chuyến đi ngoài`), refuse and book another driver. Canceling the trip disables GPS safety tracking, voids Grab's personal accident insurance, and allows the driver to inflate the price upon arrival.
-4. **Step 4: Check Tolls and Tipping Etiquette**: Urban bridges and tunnels require no extra cash. Only airport entry/exit gates (`10,000–15,000 VND`) or intercity expressways (such as the Hanoi–Hai Phong `QL5B` highway) incur tolls, which the driver adds via the regulated in-app toll receipt field. Tipping is completely optional in Vietnam, though rounding up by `10,000–20,000 VND` (`$0.40–$0.80 USD`) or tapping the in-app tip button after a driver hauls heavy suitcases in `36°C` heat is warmly appreciated.
+4. **Step 4: Check Tolls and Tipping Etiquette**: Urban bridges and tunnels require no extra cash. Only airport entry/exit gates (`9,000–10,000 VND` for cars under 9 seats; `14,000–15,000 VND` for vans) or intercity expressways (such as the Hanoi–Hai Phong `QL5B` highway) incur tolls, which the driver adds via the regulated in-app toll receipt field. Tipping is completely optional in Vietnam, though rounding up by `10,000–20,000 VND` (`$0.40–$0.80 USD`) or tapping the in-app tip button after a driver hauls heavy suitcases in `36°C` heat is warmly appreciated.
 
 ---
 

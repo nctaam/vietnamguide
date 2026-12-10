@@ -4,7 +4,7 @@ slug: "quy-nhon-to-hoi-an-transport"
 route_path: "plan/quy-nhon-to-hoi-an-transport"
 description: "Quy Nhon to Hoi An transport: trains from Dieu Tri to Tra Kieu, limousine sleeper buses, and coastal private cars. 2026 fares, times, and route advice."
 travel_cluster: "central_heritage"
-last_verified: "2026-11-01"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1510
@@ -51,7 +51,7 @@ Budget 20 minutes for the 11 km transfer from central Quy Nhon (Xuan Dieu Boulev
 
 ### Route B: Alighting at Da Nang Railway Station (More Schedules & The Vietage)
 
-Express trains **SE2**, **SE4**, and **SE6** bypass Tra Kieu completely and run nonstop to **Da Nang Railway Station** (202 Hai Phong Street). Trains SE8, SE10, and SE22 also continue to Da Nang.
+Express trains **SE2**, **SE4**, and **SE6** bypass Tra Kieu completely and run nonstop to **Da Nang Railway Station** (791 Hai Phong Street). Trains SE8, SE10, and SE22 also continue to Da Nang.
 
 * **Rail Transit Time:** 5 to 5.5 hours (300 km track distance).
 * **2026 Train Fares (Dieu Tri to Da Nang):** Soft seats cost 220,000 to 340,000 VND ($8.80 to $13.60 USD), while 4-berth soft sleepers cost 380,000 to 560,000 VND ($15.20 to $22.40 USD).

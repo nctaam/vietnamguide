@@ -4,10 +4,10 @@ slug: "northeast-vietnam-itinerary"
 route_path: "itineraries/northeast-vietnam-itinerary"
 description: "Plan your Northeast Vietnam itinerary: 5 to 7 days from Hanoi through Ba Be Lake to Ban Gioc Waterfall and Cao Bang karst valleys with 2026 route maps."
 travel_cluster: "far_north_frontier"
-last_verified: "2026-10-22"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1962
+word_count: 1974
 ---
 # Northeast Vietnam Itinerary (2026): 5 to 7-Day Ba Be, Cao Bang & Ha Giang Loop
 
@@ -48,7 +48,7 @@ Travelers with five days should focus exclusively on Ba Be (Thai Nguyen, formerl
 | :--- | :--- | :--- | :--- | :--- |
 | **Day 1** | Pac Ngoi / Bo Lu (Ba Be Lake) | Hanoi -> `CT07` Thai Nguyen -> `QL3` -> `DT254` Cho Ra | `230 km` / `4.5–5.0 hrs` | Tay ethnic stilt-house village walk, sunset kayak on Pé Lầm basin |
 | **Day 2** | Cao Bang City | Ba Be Lake boat tour -> `DT254` -> `QL3` Nguyen Binh -> Cao Bang | `130 km` / `3.5–4.0 hrs` | Puong Cave bat cavern, Dau Dang Rapids, Tinh Tuc tin-mining valley |
-| **Day 3** | Khuoi Ky Stone Village or Cao Bang | Cao Bang -> Ma Phuc Pass -> Trung Khanh -> Phong Nam -> Cao Bang | `180 km` round-trip / `4.5 hrs` | Ban Gioc Waterfall (`45,000 VND`), Nguom Ngao Cave (`45,000 VND`), Phong Nam Valley, Angel Eye Mountain |
+| **Day 3** | Khuoi Ky Stone Village or Cao Bang | Cao Bang -> Ma Phuc Pass -> Trung Khanh -> Phong Nam -> Cao Bang | `180 km` round-trip / `4.5 hrs` | Ban Gioc Waterfall (`40,000 VND`, Cao Bang Res 12/2026), Nguom Ngao Cave (`40,000 VND`), Phong Nam Valley, Angel Eye Mountain |
 | **Day 4 (5-Day)** | Pac Bo ->Cao Bang (or Lang Son) | Cao Bang -> Pac Bo Historical Site -> That Khe (`QL4A`) | `105 km` / `2.5–3.0 hrs` | Lenin Stream, Karl Marx Mountain, Milestone 108, Dong Khe battle site |
 | **Day 5 (5-Day)** | Hanoi (Arrival `18:00`) | Cao Bang / Lang Son -> `CT01` Bac Giang Expressway -> Hanoi | `280 km` / `4.5–5.0 hrs` | Chi Lang Pass gorge, afternoon expressway arrival in Hanoi Old Quarter |
 | **Day 4 (7-Day)** | Dong Van Ancient Town | Cao Bang -> `QL34` Bao Lac -> Meo Vac -> Ma Pi Leng -> Dong Van | `165 km` / `5.5–6.0 hrs` | Bao Lac river gorge, Nho Que River boat (`150,000 VND` incl. shuttle) in Tu San Canyon, Ma Pi Leng Skywalk |
@@ -89,10 +89,10 @@ Return to Pac Ngoi for an early lunch of grilled lake shrimp and bamboo-tube sti
 Leave Cao Bang City at `07:30` heading east on `DT206` toward Trung Khanh district (`90 km`, `2 hours 15 minutes`). Thirty-five kilometers east of the city, the road ascends **Ma Phuc Pass (`Đèo Mã Phục`)**, a seven-tier limestone switchback gateway into the Non Nuoc Cao Bang UNESCO Global Geopark, before dropping through the traditional blacksmithing village of **Phuc Sen** (famous for hand-forged carbon-steel agricultural blades quenched in spring water) and the incense-making hamlet of **Phia Thap**.
 
 ### Morning at Nguom Ngao Cave (`09:45–11:15`)
-Visit **Nguom Ngao Cave** (`Động Ngườm Ngao`, meaning "Tiger Cave" in the Tay language) in Gun Village first while morning mist clears off the river valley. Standard admission costs **`45,000 VND`** per adult (`20,000 VND` for children) and covers a `1 km` well-lit concrete walkway through massive subterranean chambers featuring inverted lotus-bud stalactites, coral-like calcium carbonate columns, and golden terraced travertine pools. For travelers seeking unlit caving, the park operates a guided **Bản Thuôn Discovery Branch (`195,000 VND` per person**, helmets and headlamps provided) that penetrates deeper along the underground stream.
+Visit **Nguom Ngao Cave** (`Động Ngườm Ngao`, meaning "Tiger Cave" in the Tay language) in Gun Village first while morning mist clears off the river valley. Standard admission costs **`40,000 VND`** per adult under Cao Bang Res 12/2026 (`20,000 VND` for children) and covers a `1 km` well-lit concrete walkway through massive subterranean chambers featuring inverted lotus-bud stalactites, coral-like calcium carbonate columns, and golden terraced travertine pools. For travelers seeking unlit caving, the park operates a guided **Bản Thuôn Discovery Branch (`195,000 VND` per person**, helmets and headlamps provided) that penetrates deeper along the underground stream.
 
 ### Midday at Ban Gioc Waterfall (`11:15–13:15`)
-Three kilometers from Nguom Ngao stands **Ban Gioc Waterfall (`Thác Bản Giốc`)**, the fourth-largest transboundary waterfall in the world after Iguazu, Victoria, and Niagara, spanning `300 meters` across the Quay Son River along the Vietnam–China border (`45,000 VND` entrance fee + `10,000 VND` motorbike or `20,000 VND` car parking).
+Three kilometers from Nguom Ngao stands **Ban Gioc Waterfall (`Thác Bản Giốc`)**, the fourth-largest transboundary waterfall in the world after Iguazu, Victoria, and Niagara, spanning `300 meters` across the Quay Son River along the Vietnam–China border (`40,000 VND` entrance fee under Cao Bang Res 12/2026 + `10,000 VND` motorbike or `20,000 VND` car parking).
 * **Hydroelectric Water Release Window**: Upstream dam gates typically release peak water volume between **`10:30` and `14:30`** daily. Arriving at `11:15` guarantees full multi-tiered flow across both the main international cascade and the secondary tree-lined Vietnamese curtain.
 * **Bamboo Raft Experience**: Pay **`50,000 VND`** per person at the riverbank jetty to board a motorized bamboo raft (`15 minutes`, life jackets mandatory) that maneuvers into the spray basin right beneath the `30-meter` main drop, sharing the mid-river boundary channel with rafts departing from the Detian side in Guangxi, China.
 * **Truc Lam Ban Gioc Buddhist Pagoda**: Climb the `15-minute` stone staircase up Phia Nhằm hill just south of the entrance gate (admission free) for an elevated wide-angle view looking straight down over the turquoise cascade, gold-gilded border monument 836(2), and the surrounding karst cones.
