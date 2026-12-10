@@ -4,10 +4,10 @@ slug: "dong-hoi-to-hue-transport"
 route_path: "plan/dong-hoi-to-hue-transport"
 description: "Reunification Express trains (3 hours, 110,000-160,000 VND) vs direct limousine vans and private DMZ car transfers across 165 km. 2026 rail timetables."
 travel_cluster: "phong_nha_caves"
-last_verified: "2026-11-01"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1497
+word_count: 1498
 ---
 Heading south from Dong Hoi, the coastal administrative center of Quang Tri Province (formerly Quang Binh) and the rail and airport gateway to Phong Nha-Ke Bang National Park, into the former imperial capital of Hue covers 166 km (103 miles) on the North-South Railway or 165 km (102.5 miles) by road along National Highway QL1A and the Cam Lo–La Son Expressway (CT01). Travelers completing cave treks in Phong Nha or beach stays on the Nhat Le and Bao Ninh coastline rely on this southbound corridor to link northern Quang Tri (formerly Quang Binh) with Central Vietnam's heritage belt.
 
@@ -41,7 +41,7 @@ Vietnam Railways (dsvn.vn) operates five primary southbound SE express trains da
 
 ### Station Locations and Boarding Logistics
 
-Passengers board at **Dong Hoi Railway Station** (Ga Dong Hoi, Sub-zone 4, Nam Ly Ward), located 5 km (3.1 miles) inland from Nhat Le Beach and 6.5 km from Bao Ninh. A metered Mai Linh (0232 385 8585), Sun Taxi (0232 368 6868), or Xanh SM electric taxi from Nhat Le waterfront hotels takes 10 to 15 minutes and costs 70,000–100,000 VND ($2.80–$4.00 USD). Arrive 25 minutes before departure.
+Passengers board at **Dong Hoi Railway Station** (Ga Dong Hoi, Sub-zone 4, Nam Ly Ward), located 5 km (3.1 miles) inland from Nhat Le Beach and 6.5 km from Bao Ninh. A metered Mai Linh (1055 / 0232 385 8585), Sun Taxi (0232 353 5353), or Xanh SM electric taxi from Nhat Le waterfront hotels takes 10 to 15 minutes and costs 70,000–100,000 VND ($2.80–$4.00 USD). Arrive 25 minutes before departure.
 
 All southbound services arrive at **Hue Railway Station** (Ga Hue, 02 Bui Thi Xuan Street, Duc Ward) on the south bank of the Perfume River. Metered taxis and GrabCars reach hotels in Hue's Phu Hoi and Vinh Ninh wards (1.8 to 2.5 km east) in 6 to 10 minutes for 40,000–65,000 VND ($1.60–$2.60 USD).
 

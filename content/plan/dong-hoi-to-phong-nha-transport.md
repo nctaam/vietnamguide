@@ -4,7 +4,7 @@ slug: "dong-hoi-to-phong-nha-transport"
 route_path: "plan/dong-hoi-to-phong-nha-transport"
 description: "Bus B4 (50,000 VND, 75 mins) from Dong Hoi station vs taxis (350,000-450,000 VND, 45 mins) covering 45 km to Phong Nha town. 2026 schedules and transit tips."
 travel_cluster: "phong_nha_caves"
-last_verified: "2026-10-20"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1544
@@ -79,7 +79,7 @@ Private vehicular transfers provide direct door-to-door transit to any hotel, ho
 - **Reputable Fleets**:
   - **Mai Linh Taxi** (Green fleet): Hotline `0232.3858585`
   - **Sun Taxi** (White and orange fleet): Hotline `0232.3535353`
-  - **Tien Sa Taxi** (Yellow fleet): Hotline `0232.3585858`
+  - **Tien Sa Taxi** (Yellow fleet): Hotline `0232.3.79.79.79`
 - **Pricing Reality**: While standard taximeters calculate fares around 550,000–620,000 VND based on 45 km distance, drivers waiting outside Dong Hoi Station and Dong Hoi Airport routinely accept negotiated flat-rate charters of **400,000 to 450,000 VND** ($16.00–$18.00 USD) for a 4-seat sedan, or **500,000 to 600,000 VND** ($20.00–$24.00 USD) for a 7-seat SUV.
 - **Grab Availability**: The Grab app operates within Dong Hoi urban limits. While securing an outgoing GrabCar to Phong Nha is feasible during daytime hours, return drivers from Phong Nha back to Dong Hoi cannot be booked on Grab; return transit must be arranged via local taxis or hotel dispatchers.
 

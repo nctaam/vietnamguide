@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1505
+word_count: 1518
 ---
 Covering 530 km (329 miles) along Vietnam's South Central Coast, the corridor between Da Nang and Nha Trang in Khanh Hoa Province links two of the country's largest beachfront hubs. Three transit modes compete across this distance in 2026. You can fly nonstop in 1 hour 05 minutes, ride the Reunification Express railway for 9.5 to 10.5 hours past the granite headlands of Phu Yen, or book an overnight highway sleeper coach for 9.5 to 11 hours down the CT01 and QL1A trunk roads.
 
@@ -70,7 +70,7 @@ Flight time is 1 hour 05 minutes. Da Nang Airport sits 4 km (12 minutes, 60,000�
 Do not confuse Cam Ranh Airport with downtown Nha Trang. The passenger terminal sits on the southern Cam Ranh Peninsula, 35 km south of Tran Phu Beach along the coastal Nguyen Tat Thanh Boulevard and Cu Hin Pass. After landing and claiming your checked luggage (allow 25 minutes from touchdown), three reliable ground transfer options cover the drive into the city center in 40 to 50 minutes:
 
 1. **Dat Moi Airport Bus #18:** Bright yellow-and-white shuttle buses park outside the Domestic Arrivals curb (Gate 4) and depart 30 minutes after every commercial flight lands. Tickets cost 65,000 VND ($2.60 USD) per passenger, dropping travelers along Nguyen Thien Thuat, Tran Quang Khai, and Tran Phu streets before terminating at Yersin Gate.
-2. **Grab or Fixed-Rate Airport Taxi:** Pre-booking a 4-seat Grab car on your phone or buying a fixed-rate voucher at the Mai Linh, Vinasun, or Sun Taxi counter inside the Arrivals hall costs 320,000 to 400,000 VND ($12.80 to $16.00 USD) inclusive of the 15,000 VND airport toll gate.
+2. **Grab or Fixed-Rate Airport Taxi:** Pre-booking a 4-seat Grab car on your phone or buying a fixed-rate voucher at the Mai Linh, Vinasun, or Sun Taxi counter inside the Arrivals hall costs 320,000 to 400,000 VND ($12.80 to $16.00 USD) inclusive of the 10,000 VND statutory airport exit toll (for passenger cars under 9 seats; vans 14,000–15,000 VND).
 3. **Bai Dai Resort Strip:** If your beachfront resort is along Cam Ranh Long Beach (Bai Dai—including Alma, Radisson Blu, The Anam, or Mövenpick), you are only 6 to 12 km (10 to 15 minutes, 120,000–180,000 VND / $4.80–$7.20 USD by metered cab) north of CXR Terminal T1.
 
 ## Option 3: Overnight Sleeper Buses

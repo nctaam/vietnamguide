@@ -138,9 +138,10 @@ class TestAgSearchClient(unittest.TestCase):
             "70,000 / 100,000 / 50,000 VND",
             "850,000 / 1,000,000 / 850,000 VND",
             "340,000 / 390,000 VND",
-            "45,000 / 150,000 VND",
+            "40,000 / 150,000 VND",
         ):
             self.assertIn(expected_tariff, content)
+        self.assertNotIn("45,000 / 150,000 VND", content)
         self.assertEqual(len(re.findall(r"<h2\b", content, re.IGNORECASE)), 0)
 
     def test_no_hardcoded_sk_api_secret(self):

@@ -4,7 +4,7 @@ slug: "vietnam-in-october"
 route_path: "plan/vietnam-in-october"
 description: "Plan Vietnam in October across regions: shoulder season transition, central coast typhoon and flood watchouts, and dry northern trekking clear windows."
 travel_cluster: "national_circuit"
-last_verified: "2026-10-25"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
 word_count: 2941
@@ -113,8 +113,8 @@ Emergency Hotline Directory:
 - 113: National Police Emergency Response
 - 114: Fire and Rescue Department
 - 115: Medical Emergency and Ambulance Dispatch
-- 1900-1523: Vietnam Railways Customer Support (Hanoi)
-- 024-3825-4088: Consular Assistance Bureau (Hanoi Central)
+- 1900 0109 (North) / 1900 1520 (South): Vietnam Railways Official Customer Support
+- 024 3799 3125: Consular Department, Ministry of Foreign Affairs (40 Tran Phu, Hanoi)
 ```
 
 Check weather advisories on the NCHMF portal (`nchmf.gov.vn`) and track tropical depressions via the Joint Typhoon Warning Center (JTWC).

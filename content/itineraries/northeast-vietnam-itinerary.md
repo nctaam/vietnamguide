@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1974
+word_count: 1995
 ---
 # Northeast Vietnam Itinerary (2026): 5 to 7-Day Ba Be, Cao Bang & Ha Giang Loop
 
@@ -125,7 +125,7 @@ If you have seven days, link Cao Bang directly into the Ha Giang UNESCO Global G
 
 ## Step-by-Step How-To: Executing the Northeast Frontier Loop Safely
 
-1. **Choose Your Legal Transport Mode Before Leaving Hanoi**: Vietnam does **not** recognize the 1949 Geneva International Driving Permit (held by US, UK, Australian, and Canadian travelers). Unless you carry a 1968 Vienna Convention IDP paired with a matching domestic motorcycle license, book either a **private 7-seat SUV with driver** (`2,500,000–3,200,000 VND/day` all-inclusive) for the entire 5-to-7-day loop, or take VIP limousine buses between Hanoi, Ba Be, and Cao Bang and hire local **Easy Rider motorbike drivers** (`1,400,000–1,800,000 VND/day` including fuel and bike).
+1. **Choose Your Legal Transport Mode Before Leaving Hanoi**: Vietnam does **not** recognize the 1949 Geneva International Driving Permit (the only IDP issued to US, Australian, and Canadian travelers; UK riders must specifically obtain a 1968 Vienna IDP at PayPoint/Post Office alongside a full UK motorcycle license). Unless you carry a 1968 Vienna Convention IDP paired with a matching domestic motorcycle license, book either a **private 7-seat SUV with driver** (`2,500,000–3,200,000 VND/day` all-inclusive) for the entire 5-to-7-day loop, or take VIP limousine buses between Hanoi, Ba Be, and Cao Bang and hire local **Easy Rider motorbike drivers** (`1,400,000–1,800,000 VND/day` including fuel and bike).
 2. **Pre-Arrange Your Ha Giang Border Permit (`Giấy Phép Biên Giới`)**: While Cao Bang's Ban Gioc Waterfall no longer requires a special military permit for tourists staying on the main tourist corridor, overnight stays in Ha Giang's border communes (Meo Vac, Dong Van, Lung Cu) still require a **`250,000 VND` (`$10 USD`)** border permit issued at the Ha Giang Immigration Office (`296 Tran Phu`) or via your Dong Van/Meo Vac hotel upon passport check-in.
 3. **Carry Physical VND Cash in Small Denominations**: Outside Cao Bang City, Dong Van, and Ha Giang City, ATMs frequently run out of bills or reject foreign chip cards, and boat cooperatives at Ba Be Lake (`500,000–800,000 VND`) and Nho Que River (`150,000 VND`) accept cash only. Carry at least **`3,500,000 VND`** per person in `50,000`, `100,000`, and `200,000 VND` notes.
 4. **Target the Golden Seasonal Windows**: Plan this itinerary for **late September to November** (high waterfall volume at Ban Gioc, golden rice harvests in Phong Nam, crisp `18–24°C` mountain air, and buckwheat flowers in Ha Giang) or **March to May** (clear skies, blooming kapok and peach blossoms, and calm emerald water on Ba Be Lake). Avoid late July and August when heavy monsoon rains trigger rockslides along `QL34` and turn the Quay Son River brown with silt.

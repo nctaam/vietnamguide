@@ -1281,9 +1281,17 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertIn('USD_TO_VND: 26000', rb_js)
         self.assertNotIn('USD_TO_VND: 25500', rb_js)
 
-        # 7. Photo Dispatch & Interactive Map: Cham Islands 90k-100k, Datanla 80k, Fansipan flat 850k, Island Retreat typo fixed
+        # 7. Photo Dispatch, Cost Calculator, Airport Navigator & Interactive Map: Cham Islands 100k (70k+30k), Ban Gioc 40k, verified PQC/VDH hotlines, Datanla 80k, Fansipan flat 850k, Island Retreat typo fixed
         pd_code = Path(THEME_DIR, 'inc', 'guide-photo-dispatch.php').read_text(encoding='utf-8')
-        self.assertIn('90,000–100,000 VND (Cù Lao Chàm)', pd_code)
+        self.assertIn('100,000 VND (Cù Lao Chàm)', pd_code)
+        self.assertNotIn('90,000–100,000 VND (Cù Lao Chàm)', pd_code)
+        self.assertNotIn('20,000–30,000 VND eco', pd_code)
+        self.assertIn('40,000 / 150,000 VND', cc_code)
+        self.assertNotIn('45,000 / 150,000 VND', cc_code)
+        self.assertIn('0297.3.827.272', an_code)
+        self.assertNotIn('0297.3.827.727', an_code)
+        self.assertIn('0232.3.53.53.53', an_code)
+        self.assertNotIn('Sun Taxi: 0232.3.68.68.68', an_code)
         self.assertIn('Datanla Waterfall costs 80,000 VND', pd_code)
         self.assertIn('850,000 VND adult round-trip flat daily', pd_code)
         self.assertNotIn('950,000 VND Saturdays', pd_code)

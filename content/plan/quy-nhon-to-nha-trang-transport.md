@@ -4,10 +4,10 @@ slug: "quy-nhon-to-nha-trang-transport"
 route_path: "plan/quy-nhon-to-nha-trang-transport"
 description: "Coastal trains from Dieu Tri Station (4-4.5 hours, 140,000-210,000 VND) vs Highway 1D limousine vans (215 km). 2026 departure timetables and transfer tips."
 travel_cluster: "coastal_islands"
-last_verified: "2026-11-01"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1931
+word_count: 1952
 ---
 # Quy Nhon to Nha Trang Transport (2026): Train vs Bus
 
@@ -40,11 +40,11 @@ Getting from hotels listed in our [Where to Stay in Quy Nhon](/destinations/wher
 
 Six core Vietnam Railways (*Duong Sat Viet Nam*) passenger trains cover the 219 km rail segment daily:
 
-* **Train SE7 (Early Morning Express):** Departs Dieu Tri at **04:20**, stops briefly in Tuy Hoa at 06:16, and arrives at Nha Trang Station at **08:35** (4 hours 15 minutes). Ideal if you want a full morning in Nha Trang, though you must wake up at 03:30 in Quy Nhon.
-* **Train SE5 (Morning Coastal Daylight Run):** Departs Dieu Tri at **09:18**, passes Tuy Hoa at 11:12, and reaches Nha Trang at **13:35** (4 hours 17 minutes). This is the top daytime choice for admiring the Deo Ca cliffside track in full sunlight without a pre-dawn alarm.
-* **Train SE9 (Midday Standard Service):** Departs Dieu Tri at **11:05** and arrives in Nha Trang at **15:40** (4 hours 35 minutes). Makes additional county stops at Bong Son and Ninh Hoa.
-* **Train SE21 (Afternoon Regional Express):** Departs Dieu Tri at **15:52**, stops in Tuy Hoa at 17:50, and pulls into Nha Trang at **20:15** (4 hours 23 minutes). Originating in Da Nang rather than Hanoi, SE21 tends to suffer fewer cumulative northern delays.
-* **Train SE3 & Train SE1 (Late-Night / Overnight Runs):** **SE3** departs Dieu Tri at **16:42** (arriving Nha Trang at **20:50**), while **SE1** departs at **18:10** (arriving Nha Trang at **22:18**). Both travel the Phu Yen coastal cliffs after sunset.
+* **Train SE7 (Pre-Dawn Express):** Departs Dieu Tri around **04:12–04:20**, stops briefly in Tuy Hoa around 06:16, and arrives at Nha Trang Station around **08:35–08:40** (~4 hours 20–28 minutes). Ideal if you want a full morning in Nha Trang, though you must wake up at 03:30 in Quy Nhon.
+* **Train SE5 (Early Morning Coastal Daylight Run):** Departs Dieu Tri around **06:02**, passes Tuy Hoa around 07:55, and reaches Nha Trang around **10:17** (~4 hours 15 minutes). This is the top morning daylight choice for admiring the Deo Ca cliffside track with a full afternoon left in Nha Trang.
+* **Train SE9 (Midday Scenic Service):** Departs Dieu Tri around **12:29** and arrives in Nha Trang around **16:52** (~4 hours 23 minutes), giving full afternoon coastal views without an early wake-up.
+* **Train SE21 (Afternoon Regional Express):** Departs Dieu Tri around **14:15–14:23** and pulls into Nha Trang around **18:36–19:18** (~4 hours 20–55 minutes). Originating in Da Nang rather than Hanoi, SE21 tends to suffer fewer cumulative northern delays.
+* **Train SE3 & Train SE1 (Evening Runs):** **SE3** departs Dieu Tri around **16:54** (arriving Nha Trang around **21:05**), while **SE1** departs around **18:50** (arriving Nha Trang around **22:35**). Both travel the Phu Yen coastal cliffs after sunset.
 
 ### Fares, Classes & The Left-Side Window Rule
 
@@ -55,7 +55,7 @@ For a 4-hour daytime ride on **SE5** or **SE21**, book an **Air-Conditioned Soft
 
 ### Luxury Option: The Vietage by Anantara
 
-Travelers celebrating a special occasion can book **The Vietage by Anantara**, a custom-built 12-seat luxury carriage hitched to the morning southbound train departing Dieu Tri around **08:15 to 09:18** and arriving in Nha Trang around **13:00 to 13:35**. One-way tickets cost approximately **10,500,000 VND ($420.00 USD)** per passenger and include private semi-enclosed booths, a three-course gourmet lunch featuring Quy Nhon seafood and French cheeses, free-flow wine and craft cocktails at the curved sit-up bar, and a 15-minute head-and-shoulder spa treatment.
+Travelers celebrating a special occasion can book **The Vietage by Anantara**, a custom-built 12-seat luxury carriage hitched to the afternoon southbound `SE21` train departing Dieu Tri around **14:10 to 14:22** and arriving in Nha Trang around **18:36 to 18:58** (~4.5 hours). One-way tickets cost approximately **10,500,000 VND ($420.00 USD)** per passenger and include private semi-enclosed booths, an afternoon tea and gourmet dining service featuring local caviar, artisanal cheeses, and Quy Nhon seafood, free-flow wine and craft cocktails at the curved sit-up bar, and a 15-minute head-and-shoulder spa treatment.
 
 ---
 
@@ -92,7 +92,7 @@ For groups of 3 to 5 passengers or travelers who want to see Phu Yen's volcanic 
 
 ## Step-by-Step Booking & Station Transfer Checklist
 
-1. **Book Morning Daylight Slots 3 to 5 Days Ahead:** If you want left-side window seats on **Train SE5 (09:18)** or middle-row captain chairs on a morning **Sao Limousine** van, reserve online via `dsvn.vn` or `vexere.com` at least 72 hours in advance. Weekend runs fill quickly with domestic beach travelers from Gia Lai (formerly Binh Dinh) and Khanh Hoa.
+1. **Book Morning Daylight Slots 3 to 5 Days Ahead:** If you want left-side window seats on **Train SE5 (~06:02)** or **SE9 (~12:29)** or middle-row captain chairs on a morning **Sao Limousine** van, reserve online via `dsvn.vn` or `vexere.com` at least 72 hours in advance. Weekend runs fill quickly with domestic beach travelers from Gia Lai (formerly Binh Dinh) and Khanh Hoa.
 2. **Coordinate Bai Xep Pickups carefully:** If you are staying 13 km south of Quy Nhon in **Bai Xep Fishing Village**, do not backtrack 24 km north to Dieu Tri Railway Station unless you are taking *The Vietage*. Instead, arrange for a southbound limousine van (`220,000 to 280,000 VND`) to flag you down directly at the **Bai Xep welcome arch on Highway QL1D** 20 minutes after its `71 Tay Son` departure.
 3. **Verify Nha Trang Arrival Points:** Train passengers arrive right downtown at `17 Thai Nguyen`, whereas standard highway coaches terminate 7 km inland at the Southern Bus Station on `23/10 Street` (`90,000 to 120,000 VND` / `$3.60 to $4.80 USD` Grab ride to Tran Phu Beach if you do not use Futa's complimentary transfer shuttle).
 
@@ -106,7 +106,7 @@ Door-to-door transit times are almost identical at 4.5 hours, even though the ra
 
 ### How do I book the scenic east-side window seat on Train SE5?
 
-Open Vietnam Railways' official portal (`dsvn.vn`), choose `Diêu Trì` to `Nha Trang`, select morning Train SE5 (09:18 departure, arriving 13:35) or afternoon Train SE21 (15:52), and pick an Air-Conditioned Soft Seat (`NML`) coach. Check the carriage seat map orientation before paying. Southbound chairs facing forward place ocean-facing windows along the left-hand (east) wall, delivering clear views 50 meters above Vung Ro Bay and Dai Lanh Beach roughly 2 hours 15 minutes after departing Dieu Tri. Reserve 3 to 5 days ahead during April–August beach weeks so east-side window pairs remain available.
+Open Vietnam Railways' official portal (`dsvn.vn`), choose `Diêu Trì` to `Nha Trang`, select morning Train SE5 (~06:02 departure, arriving ~10:17), midday SE9 (~12:29), or afternoon Train SE21 (~14:15–14:23), and pick an Air-Conditioned Soft Seat (`NML`) coach. Check the carriage seat map orientation before paying. Southbound chairs facing forward place ocean-facing windows along the left-hand (east) wall, delivering clear views 50 meters above Vung Ro Bay and Dai Lanh Beach roughly 2 hours 15 minutes after departing Dieu Tri. Reserve 3 to 5 days ahead during April–August beach weeks so east-side window pairs remain available.
 
 ### Can I connect directly from Quy Nhon to Cam Ranh International Airport (CXR)?
 

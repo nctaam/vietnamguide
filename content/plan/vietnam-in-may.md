@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2030
+word_count: 2033
 ---
 # Vietnam in May: Shoulder Season Value, Water Pouring, and Coastal Sun
 
@@ -99,7 +99,7 @@ Because international peak season has ended, 4-star boutique hotels in District 
 
 ### Itinerary 2: The 8-Day Phong Nha Caves & Central Coast Beach Circuit
 1. **Days 1–3: Phong Nha-Ke Bang Dry Caving (`500 km` south of Hanoi)**: Board the `19:20` `SE3` sleeper train from Hanoi to Dong Hoi (`500 km`, `9.5 hours`, `780,000 VND` / `$30.60 USD` soft sleeper). Spend 2 full days touring **Paradise Cave (`31 km` long, `270,000 VND` / `$10.60 USD`)**, **Phong Nha Cave (`700,000 VND` / `$26.90 USD` boat + `150,000 VND` / `$5.75 USD` ticket)**, and **Dark Cave (`450,000 VND` / `$17.65 USD` zipline and kayak package)**.
-2. **Days 4–5: Hue Imperial Citadel & Da Nang Coast (`210 km` + `100 km` rail)**: Ride a morning train 210 km south (`3.5 hours`, `180,000 VND` / `$7.05 USD`) to Hue (`28–33°C`). Explore the **Imperial Citadel (`200,000 VND` / `$7.85 USD`)** and **Minh Mang Tomb (`150,000 VND` / `$5.90 USD`)**, then take the **100 km Hai Van Pass heritage train (`3 hours`, `207,000–234,000 VND` / `$7.95–$9.00 USD`)** to Da Nang.
+2. **Days 4–5: Hue Imperial Citadel & Da Nang Coast (`165 km` + `100 km` rail)**: Ride a morning train 165 km south from Dong Hoi (`3 to 3.5 hours`, `180,000 VND` / `$7.05 USD`) to Hue (`28–33°C`). Explore the **Imperial Citadel (`200,000 VND` / `$7.85 USD`)** and **Minh Mang Tomb (`150,000 VND` / `$5.90 USD`)**, then take the **100 km Hai Van Pass heritage train (`3 hours`, `207,000–234,000 VND` / `$7.95–$9.00 USD`)** to Da Nang.
 3. **Days 6–8: Hoi An, Cham Islands & Quy Nhon Bays (`30 km` + `280 km`)**: Spend 2 days in Hoi An (`4-star boutique resort $55.00 USD/night` shoulder tariff) with a **20-minute Cham Islands snorkeling boat (`18 km`, `700,000 VND` / `$27.50 USD`)**, followed by a 5-hour train (`280 km`, `280,000 VND` / `$11.00 USD`) to **Quy Nhon** to swim at **Eo Gio (`25,000 VND`) & Ky Co Beach (`25 km`, `35 minutes`, `190,000–220,000 VND` / `$7.30–$8.45 USD` entry + shuttle)**.
 
 ---

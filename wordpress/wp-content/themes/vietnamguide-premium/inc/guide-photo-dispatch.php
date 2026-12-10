@@ -62,7 +62,7 @@ function vg_get_visual_dispatches_data(): array
                 'elevation' => '4m ASL',
                 'time_of_day' => '19:15 ICT',
             ],
-            'field_notes' => 'Old Town heritage tickets cost 120,000 VND (5 sight coupons) and Hoài River wooden sampans charge 150,000–200,000 VND per 20-minute loop. Nearby Mỹ Sơn UNESCO Sanctuary costs 150,000 VND (including electric buggy), and Cù Lao Chàm Biosphere Reserve costs 70,000 VND sightseeing entry + 20,000–30,000 VND eco fee (90,000–100,000 VND total).',
+            'field_notes' => 'Old Town heritage tickets cost 120,000 VND (5 sight coupons) and Hoài River wooden sampans charge 150,000–200,000 VND per 20-minute loop. Nearby Mỹ Sơn UNESCO Sanctuary costs 150,000 VND (including electric buggy), and Cù Lao Chàm Biosphere Reserve costs 70,000 VND sightseeing entry + 30,000 VND eco conservation fee (100,000 VND total).',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/best-things-to-do-in-hoi-an/',
@@ -537,8 +537,8 @@ function vg_render_photo_dispatch(array $atts): string
                             <tr>
                                 <th scope="row">Mỹ Sơn UNESCO Sanctuary &amp; Cù Lao Chàm Biosphere</th>
                                 <td>Đà Nẵng (Hội An Hub, formerly Quảng Nam)</td>
-                                <td>150,000 VND (Mỹ Sơn) / 90,000–100,000 VND (Cù Lao Chàm)</td>
-                                <td>Mỹ Sơn ticket includes electric buggy shuttle and Cham dance performance; Cù Lao Chàm combines 70,000 VND island sightseeing fee + 20,000–30,000 VND eco conservation fee (20-min Cửa Đại speedboat 400,000–650,000 VND round-trip).</td>
+                                <td>150,000 VND (Mỹ Sơn) / 100,000 VND (Cù Lao Chàm)</td>
+                                <td>Mỹ Sơn ticket includes electric buggy shuttle and Cham dance performance; Cù Lao Chàm combines 70,000 VND island sightseeing fee + 30,000 VND eco conservation fee (20-min Cửa Đại speedboat 400,000–650,000 VND round-trip).</td>
                             </tr>
                             <tr>
                                 <th scope="row">Cát Bà National Park &amp; Đồng Bài – Cái Viềng Ferry</th>

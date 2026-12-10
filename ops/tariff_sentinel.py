@@ -464,7 +464,7 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ),
     (
         'Stale Con Dao Prison 40,000/50,000 VND tariff (raised to 60,000 VND effective Oct 1, 2026 under HCMC Res 29/2026/NQ-HDND)',
-        re.compile(rf'(?:Con\s+Dao\s+Prison(?:s|\s+Complex)?|Tiger\s+Cages|Multi-Site\s+Heritage\s+Ticket)(?:(?!60,000){_S}){{0,85}}(?<![\d,])(?:40,000|50,000)\s*VND\b', re.IGNORECASE),
+        re.compile(rf'(?:Con\s+Dao\s+Prison(?:s|\s+Complex)?|Tiger\s+Cages|Multi-Site\s+Heritage\s+Ticket)(?:(?!(?<![\d,])60,000)[^\n]){{0,185}}(?<![\d,])(?:40,000|50,000)\s*VND\b', re.IGNORECASE),
     ),
     (
         'Inflated Cu Lao Cham 170,000 VND / 100,000 VND marine fee (statutory entry 70k + eco 20k–30k = 90k–100k VND)',
@@ -492,7 +492,7 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ),
     (
         'Stale Sun World Fansipan Cable Car 750k–850k or 950k Saturday/Holiday surcharge (2026 flat adult round-trip is 850,000 VND daily)',
-        re.compile(rf'Fansipan{_S}{{0,120}}(?:950,000\s*VND\s*(?:Saturdays|Saturday)|750,000\s*VND\s+to\s+850,000\s*VND)', re.IGNORECASE),
+        re.compile(rf'Fansipan{_S}{{0,210}}(?:950,000\s*VND\s*(?:on\s+)?(?:Saturdays|Saturday)|750,000\s*VND\s+to\s+850,000\s*VND)', re.IGNORECASE),
     ),
     (
         'Stale Phong Nha Cave 550,000 VND dragon boat charter (revised to 700,000 VND effective Oct 1, 2025)',
@@ -1253,9 +1253,9 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         ),
     ),
     (
-        'Inaccurate Noi Bai (HAN) airport exit toll 15,000 VND for passenger cars under 9 seats or Bus 07 15,000 VND fare (ACV HAN <9-seat gate toll is 9,000-10,000 VND; Bus 07 is 12,000 VND under Decision 5290/QD-UBND)',
+        'Inaccurate Noi Bai (HAN) or Cam Ranh (CXR) airport exit toll 15,000 VND for passenger cars under 9 seats or Bus 07 15,000 VND fare (ACV <9-seat gate toll is 9,000-10,000 VND; Bus 07 is 12,000 VND under Decision 5290/QD-UBND)',
         re.compile(
-            rf'(?:plus\s+(?:the\s+)?|pays\s+|including\s+the\s+)15,000\s*VND\s*(?:\([^)]*\)\s*)?(?:airport\s+(?:(?:exit|entrance)\s+)?)?toll\b|\'toll_fee\'\s*=>\s*\'15,000\s*VND|vg-an-b-toll">15,000\s*VND|Public\s+Bus\s+`?07`?{_S}{{0,60}}15,000\s*VND\b',
+            rf'(?:plus\s+(?:the\s+)?|pays\s+|including\s+the\s+|inclusive\s+of\s+the\s+)15,000\s*VND\s*(?:\([^)]*\)\s*)?(?:airport\s+(?:(?:exit|entrance)\s+)?)?toll\b|\'toll_fee\'\s*=>\s*\'15,000\s*VND|vg-an-b-toll">15,000\s*VND|Public\s+Bus\s+`?07`?{_S}{{0,60}}15,000\s*VND\b',
             re.IGNORECASE,
         ),
     ),
@@ -1304,14 +1304,14 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     (
         'Pre-July-2026 Ban Gioc Waterfall or Nguom Ngao Cave 45,000 VND ticket (Cao Bang Res 12/2026/NQ-HDND eff. July 4, 2026 sets adult admission at 40,000 VND)',
         re.compile(
-            rf'(?:Ban\s+Gioc(?:\s+Waterfall)?|Nguom\s+Ngao(?:\s+Cave)?)(?:(?!40,000){_S}){{0,130}}(?<![\d,])45,000\s*(?:VND)?\b',
+            rf'(?:Ban\s+Gioc(?:\s+Waterfall)?|Nguom\s+Ngao(?:\s+Cave)?)(?:(?!(?<![\d,])40,000)[^\n]){{0,220}}(?<![\d,–-])45,000\s*(?:VND|/)\b(?!\s*[–-])|(?<![\d,])45,000\s*/\s*150,000\s*VND',
             re.IGNORECASE,
         ),
     ),
     (
         'Outdated Cham Islands 20,000 VND eco fee or 90,000 VND total (statutory mandatory fees are 70,000 VND admission + 30,000 VND ecological fee = 100,000 VND)',
         re.compile(
-            rf'(?:Cham\s+Islands?|Cu\s+Lao\s+Cham)(?:(?!30,000|100,000){_S}){{0,180}}(?:20,000\s*VND\s*(?:\([^)]*\)\s*)?(?:eco(?:logical)?|environmental|conservation)|totaling\s+`?90,000\s*VND|`?90,000\s*VND`?\s*\([^)]*\)\s*(?:total|mandatory))|70,000\s*VND(?:(?!30,000|100,000){_S}){{0,80}}20,000\s*VND\s*(?:\([^)]*\)\s*)?(?:eco(?:logical)?|environmental)',
+            rf'(?:Cham\s+Islands?|Cu\s+Lao\s+Cham)(?:(?!30,000|100,000){_S}){{0,180}}(?:20,000\s*VND\s*(?:\([^)]*\)\s*)?(?:eco(?:logical)?|environmental|conservation)|totaling\s+`?90,000\s*VND|`?90,000\s*VND`?\s*\([^)]*\)\s*(?:total|mandatory))|70,000\s*VND(?:(?!30,000|100,000){_S}){{0,80}}20,000\s*VND\s*(?:\([^)]*\)\s*)?(?:eco(?:logical)?|environmental)|20,000\s*[–-]\s*30,000\s*VND\s*(?:\([^)]*\)\s*)?(?:eco(?:logical)?|environmental)|90,000\s*[–-]\s*100,000\s*VND\s*(?:\(\s*Cu\s+Lao\s+Cham|total\b)',
             re.IGNORECASE,
         ),
     ),
@@ -1339,7 +1339,42 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     (
         'Outdated Hon Mun scuba diving claim omitting core-zone coral protection suspension (scuba in Hon Mun strict core zone remains suspended; dives use outer Nha Trang Bay reefs)',
         re.compile(
-            r'Hon\s+Mun\s+2-Tank\s+Scuba\s+Dive|Hon\s+Mun\s+offers\s+deeper\s+scuba\s+diving|Hon\s+Mun\s+Marine\s+Park[^\n]{0,95}2-tank\s+dive',
+            r'Hon\s+Mun\s+2-Tank\s+Scuba\s+Dive|Hon\s+Mun\s+offers\s+deeper\s+scuba\s+diving|Hon\s+Mun\s+Marine\s+Park[^\n]{0,95}2-tank\s+dive|\bHon\s+Mun\s+Diving\b|(?:2-tank\s+scuba\s+dives?|PADI\s+scuba\s+diving|scuba\s+diving)\s+(?:at|around)\s+Hon\s+Mun\b(?![^\n]{0,75}(?:suspend|core\s+zone|outer|buffer|closed|prohibit))|1,500,000\s*VND[^\n]{0,65}at\s+Hon\s+Mun\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Repealed Decree 144/2021/ND-CP cited as active overstay penalty statute (replaced by Decree 282/2025/ND-CP Art. 21 effective Dec 15, 2025)',
+        re.compile(
+            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)\bDecree\s+144/2021/ND-CP\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Superseded Circular 29/2015/TT-BGTVT cited as active IDP rule (replaced by MPS Circular 12/2025/TT-BCA effective Feb 28, 2025)',
+        re.compile(
+            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)\bCircular\s+29/2015/TT-BGTVT\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate UK 1949-only IDP claim (the United Kingdom issues BOTH 1949 and 1968 IDPs; UK riders with a 1968 IDP + full Category A motorcycle license may ride legally)',
+        re.compile(
+            r'United\s+Kingdom[^\n]{0,95}(?:signatories\s+only\s+to\s+the\s+\*?\*?1949|issue\s+only\s+the\s+\*?\*?1949)|Why\s+US,\s*UK,\s*Australian,\s*and\s*Canadian\s+IDPs\s+Are\s+Invalid|US/UK/(?:AU|AUS)[^\n]{0,25}1949\s+IDP|(?:held\s+by|issued\s+in\s+the)\s+US,\s*(?:UK,\s*Australian,\s*and\s*Canadian|Australia,\s*Canada,\s*and\s*the\s*UK)\b|US,\s*UK,\s*Australian,\s*and\s*Canadian\s+`?1949\s+Geneva',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate or typo regional taxi, rail, consular, VNAT, or hospital phone number (use verified 2026 dispatch numbers)',
+        re.compile(
+            r'\b0297[.\s-]?3[.\s-]?827[.\s-]?727\b|Sun\s+Taxi[^\n]{0,30}0232[.\s-]?3[.\s-]?68[.\s-]?68[.\s-]?68\b|Tien\s+Sa[^\n]{0,35}0232[.\s-]?3585858\b|\b0297[\s.-]399[\s.-]9888\b|Vu\s+Linh[^\n]{0,45}1900[\s.-]*(?:7009|7070)\b|\b1900[\s.-]1523\b|\b024[\s.-]3825[\s.-]4088\b|\b1900[.\s-]6868\b|\b(?:\+84\s*)?0?219[\s.-]*(?:386[\s.-]*6415|3866[\s.-]*425)\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate South-Central DSVN train schedule (SE1 departs Da Nang ~13:30 not morning; SE21 departs Da Nang 08:00 and Dieu Tri ~14:15-14:23; SE5 departs Dieu Tri ~06:02)',
+        re.compile(
+            r'\bmorning\s+train\s+SE1\b|\bSE21`?\*?\*?[^\n]{0,65}(?:06:00|07:05|15:52)\b|\bSE5\b[^\n]{0,55}\b09:18\b',
             re.IGNORECASE,
         ),
     ),
@@ -1535,9 +1570,16 @@ def _scan_text_for_drifts(
     rel_name: str,
     drifts: list[dict[str, str]],
 ) -> None:
-    folded = fold_vietnamese_diacritics(text)
+    # When PHP/HTML templates embed multi-line <tr>...<td>...</td></tr> rows,
+    # append flattened single-line table rows so single-line tariff regexes audit HTML tables too.
+    scan_source = text
+    if '<tr' in text.lower():
+        flat_rows = _extract_flattened_html_table_rows(text)
+        if flat_rows:
+            scan_source = text + '\n' + flat_rows
+    folded = fold_vietnamese_diacritics(scan_source)
     for label, pattern in STALE_THEME_DRIFT_PATTERNS:
-        haystack = text if label in RAW_TEXT_DRIFT_LABELS else folded
+        haystack = scan_source if label in RAW_TEXT_DRIFT_LABELS else folded
         match = pattern.search(haystack)
         if match:
             drifts.append({
@@ -1645,11 +1687,15 @@ def scan_theme_for_drifts(
     }
 
 
+_HTML_TR_RE = re.compile(r'<tr\b[^>]*>(.*?)</tr>', re.IGNORECASE | re.DOTALL)
+_HTML_CELL_RE = re.compile(r'<t[dh]\b[^>]*>(.*?)</t[dh]>', re.IGNORECASE | re.DOTALL)
 _HTML_BLOCK_TAG_RE = re.compile(
-    r'</?(?:p|div|li|ul|ol|tr|td|th|table|thead|tbody|h[1-6]|br|hr|section|article|aside|header|footer|nav|blockquote|figure|figcaption|pre|dl|dt|dd)\b[^>]*>',
+    r'</?(?:p|div|li|ul|ol|tr|table|thead|tbody|h[1-6]|br|hr|section|article|aside|header|footer|nav|blockquote|figure|figcaption|pre|dl|dt|dd)\b[^>]*>',
     re.IGNORECASE,
 )
 _HTML_ANY_TAG_RE = re.compile(r'<[^>]+>')
+_PHP_TAG_RE = re.compile(r'<\?(?:php|=)?|\?>', re.IGNORECASE)
+_PHP_ESC_WRAPPER_RE = re.compile(r'\b(?:esc_html_e|esc_html__|esc_attr_e|esc_attr__|__|_e)\s*\(\s*[\'"]([^\'"]+)[\'"][^)]*\)')
 _INTERNAL_HREF_RE = re.compile(
     r'href=["\'](?:https?://(?:www\.)?vietnamguide\.net)?(/[^"\'#?]+)',
     re.IGNORECASE,
@@ -1659,12 +1705,40 @@ _ASSET_PATH_PREFIXES = ('wp-content/', 'wp-admin/', 'wp-includes/', 'wp-json/')
 _ASSET_EXT_RE = re.compile(r'\.(?:xml|png|jpe?g|webp|gif|svg|pdf|ico|css|js)$', re.IGNORECASE)
 
 
+def _flatten_html_tr_match(match: re.Match[str]) -> str:
+    row_inner = match.group(1)
+    cells = _HTML_CELL_RE.findall(row_inner)
+    if not cells:
+        return '\n' + row_inner + '\n'
+    cleaned_cells: list[str] = []
+    for cell in cells:
+        c = _PHP_ESC_WRAPPER_RE.sub(r'\1', cell)
+        c = _PHP_TAG_RE.sub(' ', c)
+        c = _HTML_ANY_TAG_RE.sub(' ', c)
+        c = html_lib.unescape(c)
+        c = re.sub(r'\s+', ' ', c).strip()
+        if c:
+            cleaned_cells.append(c)
+    return '\n' + ' | '.join(cleaned_cells) + '\n'
+
+
+def _extract_flattened_html_table_rows(raw_text: str) -> str:
+    rows: list[str] = []
+    for m in _HTML_TR_RE.finditer(raw_text):
+        flat = _flatten_html_tr_match(m).strip()
+        if flat:
+            rows.append(flat)
+    return '\n'.join(rows)
+
+
 def html_to_sentinel_text(raw_html: str) -> str:
-    """Convert WordPress/Gutenberg HTML into newline-delimited plaintext for deterministic regex drift scanning."""
+    """Convert WordPress/Gutenberg HTML into newline-delimited plaintext with single-line table rows for deterministic regex drift scanning."""
     if not raw_html:
         return ''
     # Remove HTML comments (including Gutenberg block delimiters) so JSON attributes don't pollute copy lines.
     cleaned = re.sub(r'<!--.*?-->', '\n', raw_html, flags=re.DOTALL)
+    # Flatten HTML table rows so <td>/<th> cells stay on one line separated by ' | ', matching Markdown tables.
+    cleaned = _HTML_TR_RE.sub(_flatten_html_tr_match, cleaned)
     cleaned = _HTML_BLOCK_TAG_RE.sub('\n', cleaned)
     cleaned = _HTML_ANY_TAG_RE.sub(' ', cleaned)
     cleaned = html_lib.unescape(cleaned)
@@ -1724,7 +1798,10 @@ def audit_live_db_posts(
                     'href': match.group(1),
                 })
 
+        post_title = str(post.get('post_title', '') or '').strip()
         plain_text = html_to_sentinel_text(raw_content)
+        if post_title:
+            plain_text = html_lib.unescape(post_title) + '\n' + plain_text
         _scan_text_for_drifts(plain_text, label, drifts)
 
     missing_md_routes = sorted(md_routes - live_uris) if md_routes else []

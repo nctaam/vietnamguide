@@ -4,14 +4,14 @@ slug: "where-to-stay-in-soc-trang"
 route_path: "destinations/where-to-stay-in-soc-trang"
 description: "Where to stay in Soc Trang: central city hotels near Khmer pagodas vs Tran De port transit stays for Con Dao ferries. 2026 room rates and travel advice."
 travel_cluster: "mekong_delta"
-last_verified: "2026-10-25"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1456
+word_count: 1489
 ---
 # Where to Stay in Soc Trang (2026): Best Hotels & Stays
 
-Soc Trang stands at the crossroad of Khmer and Vietnamese communities in the lower Mekong Delta. The town sits **230 km** (**4 hours 30 minutes to 5 hours**) southwest of Ho Chi Minh City along **National Highway 1A (QL1A)** and **60 km** (**1 hour 15 minutes**) south of Can Tho. Modern sleeper coaches operate every **30 minutes** from Western Bus Station (`Bến xe Miền Tây`) in Ho Chi Minh City for **180,000–220,000 VND ($7.20–$8.80 USD)**. Most visitors pause briefly to explore Bat Pagoda before heading onward to Can Tho or Bac Lieu. Others stay overnight to catch the **08:00 AM** or **08:30 AM** high-speed ferries from **Tran De Port (`Cảng Trần Đề`)** across to Con Dao Island. High-speed boat tickets cost **390,000–420,000 VND ($15.60–$16.80 USD)** for the **2 hours 15 minutes** crossing.
+Soc Trang stands at the crossroad of Khmer and Vietnamese communities in the lower Mekong Delta. The town sits **230 km** (**4 hours 30 minutes to 5 hours**) southwest of Ho Chi Minh City along **National Highway 1A (QL1A)** and **60 km** (**1 hour 15 minutes**) south of Can Tho. Modern sleeper coaches operate every **30 minutes** from Western Bus Station (`Bến xe Miền Tây`) in Ho Chi Minh City for **180,000–220,000 VND ($7.20–$8.80 USD)**. Most visitors pause briefly to explore Bat Pagoda before heading onward to Can Tho or Bac Lieu. Others stay overnight to catch the **08:00 AM** or **08:30 AM** high-speed ferries from **Tran De Port (`Cảng Trần Đề`)** across to Con Dao Island. High-speed boat tickets cost **310,000–363,000 VND ($11.90–$13.95 USD)** on Superdong or **390,000–450,000 VND ($15.00–$17.30 USD)** on Phu Quoc Express for the **1 hour 45 minutes to 2 hours 30 minutes** crossing.
 
 Location decisions reflect transit goals. Travelers who stay in downtown Soc Trang enjoy historic Theravada Buddhist temples, night food stalls along the Maspero River, and central taxi dispatchers. Those who select a lodge **35 km** southeast at Tran De port eliminate early morning highway transfers before morning ferry departures.
 
@@ -113,7 +113,7 @@ Soc Trang hotel prices remain stable through most of the year, but spike sharply
 
 ## 6. Practical Safety & Scam Prevention
 
-* **Unauthorized Ferry Ticket Scalpers**: Street touts outside Tran De port gates claim boats are sold out, attempting to sell marked-up tickets for **550,000 VND**. Never buy from street scalpers. High-speed boat operators require your passport or citizen ID card (`CCCD`) printed directly on the boarding pass. Purchase tickets only at authorized ticket windows or verified online portals for the official **390,000–420,000 VND** price.
+* **Unauthorized Ferry Ticket Scalpers**: Street touts outside Tran De port gates claim boats are sold out, attempting to sell marked-up tickets for **550,000 VND**. Never buy from street scalpers. High-speed boat operators require your passport or citizen ID card (`CCCD`) printed directly on the boarding pass. Purchase tickets only at authorized ticket windows or verified online portals for the official **310,000–363,000 VND** (Superdong) or **390,000–450,000 VND** (Phu Quoc Express economy) tariff.
 * **Temple Donation Solicitations**: When visiting Bat Pagoda or Som Rong Pagoda, disregard unauthorized touts selling small sticks of incense for **50,000 VND** at courtyard gates. Monasteries charge zero entrance fees. Place donations directly into locked charity boxes inside prayer halls.
 * **Pia Cake Authenticity**: Soc Trang is famed for flaky mung bean and durian pastry (`Bánh Pía`). Counterfeit boxes packed with artificial durian essence crowd random highway roadside stalls. Buy fresh genuine pastries from established flagships like **Tan Hue Vien (`Tân Huê Viên`)** along QL1A, where sealed boxes range from **65,000 to 140,000 VND**.
 * **Canal Night Driving Precautions**: Rural roads toward My Xuyen and Tran De feature narrow concrete bridges lacking guardrails. Avoid driving rented motorbikes along unlit village canals after **20:00**.

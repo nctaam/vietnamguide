@@ -4,10 +4,10 @@ slug: "vietnam-in-july"
 route_path: "plan/vietnam-in-july"
 description: "Complete Vietnam in July guide: explore prime central coast beach weather, northern summer rain patterns, southern monsoon rhythms, packing, and crowds."
 travel_cluster: "national_circuit"
-last_verified: "2026-10-25"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 14
-word_count: 2759
+word_count: 2785
 ---
 # Vietnam in July: Coastal Sunshine, Mountain Trails, and Summer Travel
 
@@ -59,7 +59,7 @@ Across the Mekong Delta in [Can Tho](/destinations/where-to-stay-in-can-tho/) (1
 | **Ha Giang (1,200 m Karst)** | 28°C | 21°C | 340 mm | 5.0 hrs/day | Monitor afternoon rockfall alerts on QL4C passes |
 | **Da Nang & Hoi An (Central)** | 35°C | 26°C | 40 mm | 10.5 hrs/day | Peak dry beach weather; 20 m to 25 m reef visibility |
 | **Quy Nhon (South-Central)** | 35°C | 27°C | 35 mm | 11.0 hrs/day | Glassy turquoise coves at Ky Co (25 km from city) |
-| **Nha Trang (South-Central)** | 33°C | 26°C | 40 mm | 10.0 hrs/day | Prime PADI scuba diving at Hon Mun (25 m clarity) |
+| **Nha Trang (South-Central)** | 33°C | 26°C | 40 mm | 10.0 hrs/day | Prime PADI scuba diving at permitted outer Nha Trang Bay reefs (25 m clarity; Hon Mun core zone suspended) |
 | **Da Lat (1,500 m Plateau)** | 23°C | 15°C | 210 mm | 5.5 hrs/day | Cool highland escape; 45-min rain at 15:00 |
 | **Ho Chi Minh City (South)** | 32°C | 25°C | 290 mm | 5.5 hrs/day | Dry mornings 06:00 to 13:30; 45-min rain at 14:30 |
 | **Can Tho (Mekong Delta)** | 32°C | 25°C | 310 mm | 5.0 hrs/day | 05:30 Cai Rang floating market & peak fruit harvest |
@@ -77,7 +77,7 @@ Build your July route around the dry central coastline and early-morning cultura
 ### 1. The Central Coast Sun, Reef & Heritage Circuit (9 Days)
 This 9-day itinerary pairs UNESCO towns with calm summer beaches and coral reefs:
 * **Days 1 to 3: Da Nang Coastal Base.** Fly into Da Nang International Airport (DAD, located 5 km from My Khe Beach, a 12-minute GrabCar ride costing 75,000 VND / $3.00 USD). Climb the **Marble Mountains** (*Ngũ Hành Sơn*, 9 km south of downtown, entry ticket 40,000 VND / $1.60 USD, elevator 15,000 VND / $0.60 USD) between 06:30 and 09:00 before rock temperatures reach 35°C. At 16:30, ride 12 kilometers up **Son Tra Peninsula** (693 meters peak) to see the 67-meter Lady Buddha statue at Linh Ung Pagoda (free entry) and swim at My Khe Beach in 29°C water.
-* **Days 4 to 6: Hoi An & Cham Islands Biosphere.** Transfer 30 kilometers south from Da Nang to Hoi An by private 4-seat car (45 minutes, 320,000 VND to 380,000 VND / $12.80 to $15.20 USD). Walk the lantern-lit streets of Hoi An Ancient Town at 06:30 AM (heritage ticket 120,000 VND / $4.80 USD). On Day 5, board an 08:30 speed canoe from Cua Dai Pier (5 km east of Old Town) across 15 kilometers of flat water (20 minutes) to the **Cham Islands** for a 2-spot snorkeling tour (650,000 VND to 800,000 VND / $26.00 to $32.00 USD including the 70,000 VND / $2.80 USD marine fee) or a 2-tank PADI scuba dive (1,850,000 VND / $74.00 USD) in 22-meter visibility.
+* **Days 4 to 6: Hoi An & Cham Islands Biosphere.** Transfer 30 kilometers south from Da Nang to Hoi An by private 4-seat car (45 minutes, 320,000 VND to 380,000 VND / $12.80 to $15.20 USD). Walk the lantern-lit streets of Hoi An Ancient Town at 06:30 AM (heritage ticket 120,000 VND / $4.80 USD). On Day 5, board an 08:30 speed canoe from Cua Dai Pier (5 km east of Old Town) across 15 kilometers of flat water (20 minutes) to the **Cham Islands** for a 2-spot snorkeling tour (650,000 VND to 800,000 VND / $26.00 to $32.00 USD including the 100,000 VND / $3.85 USD statutory admission + ecological conservation fee: 70,000 VND entry + 30,000 VND eco fee) or a 2-tank PADI scuba dive (1,850,000 VND / $74.00 USD) in 22-meter visibility.
 * **Days 7 to 9: Quy Nhon Coves & Cham Towers.** Board Reunification Express train SE3 or SE1 from Da Nang Railway Station to Dieu Tri Station (300 km south, taking 5 hours 30 minutes; soft seat 240,000 VND / $9.60 USD, 4-berth sleeper 420,000 VND / $16.80 USD), followed by an 11-kilometer taxi into Quy Nhon center (20 minutes, 160,000 VND / $6.40 USD). Rent a 125cc scooter for 150,000 VND ($6.00 USD) per day to drive 25 kilometers northeast across the 2.5-kilometer Thi Nai Sea Bridge to **Eo Gio** (entry 25,000 VND / $1.00 USD) and **Ky Co Beach** (overland entry + mandatory shuttle 190,000–220,000 VND / $7.30–$8.45 USD, or speedboat package 350,000–450,000 VND / $13.50–$17.30 USD). Dine on grilled squid and jumping shrimp pancakes (*Bánh xèo tôm nhảy*) along Xuan Dieu Boulevard for 150,000 VND to 220,000 VND ($6.00 to $8.80 USD).
 
 ### 2. The Northern Green Terraces & Karst Waterways Circuit (7 Days)
@@ -113,7 +113,7 @@ Follow this 4-step daily field rhythm to stay comfortable across Vietnam in July
 ## Key Seasonal Highlights in July
 
 * **Green Sea Turtle Nesting on Con Dao National Park:** Between June and August, female green sea turtles (*Chelonia mydas*) swim ashore at high tide on **Hon Bay Canh Islet** (5 km east of Con Son town, a 25-minute speedboat ride) to dig nests and lay clutches of 80 to 120 eggs. Overnight ranger-guided conservation permits cost 350,000 VND ($14.00 USD) per person plus boat charter fees of 1,500,000 VND to 2,200,000 VND ($60.00 to $88.00 USD) split among up to 8 passengers, strictly capped at 30 visitors per night.
-* **Peak Coral Visibility at Cu Lao Cham & Hon Mun:** With zero northeast monsoon sediment and 10.5 hours of overhead July sun, underwater visibility reaches 20 meters to 25 meters across central Vietnam's marine parks. Two-tank certified dives cost 1,850,000 VND ($74.00 USD) off Hoi An and 1,500,000 VND to 1,750,000 VND ($60.00 to $70.00 USD) at Hon Mun in Nha Trang.
+* **Peak Coral Visibility at Cu Lao Cham & Nha Trang Bay:** With zero northeast monsoon sediment and 10.5 hours of overhead July sun, underwater visibility reaches 20 meters to 25 meters across central Vietnam's marine parks. Two-tank certified dives cost 1,850,000 VND ($74.00 USD) off Hoi An and 1,500,000 VND to 1,750,000 VND ($60.00 to $70.00 USD) at permitted outer Nha Trang Bay reefs (scuba inside Hon Mun's strict core zone remains suspended for coral restoration).
 * **Lotus Season in Hanoi & Ninh Binh:** Pink West Lake lotuses (*Sen Hồ Tây*) reach full bloom in early July. Visit the lotus ponds at **Hang Mua (Ninh Binh)** (entry 150,000 VND / $5.75 USD) or **West Lake (Hanoi)** at 06:00 AM to taste artisan lotus-scented green tea (*Trà sen Tây Hồ*) for 40,000 VND to 70,000 VND ($1.60 to $2.80 USD) per pot.
 
 ---

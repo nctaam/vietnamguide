@@ -4,10 +4,10 @@ slug: "vietnam-evisa"
 route_path: "plan/vietnam-evisa"
 description: "Vietnam e-visa application guide: official portal link, exact fees, photo rules, entry port requirements, processing times, and common mistake prevention."
 travel_cluster: "national_circuit"
-last_verified: "2026-11-02"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2038
+word_count: 2050
 ---
 # Vietnam E-Visa Guide (2026): Official evisa.gov.vn Portal, Fees & Photo Rules
 
@@ -119,17 +119,19 @@ When crossing overland by bus, international train, or Mekong River boat, select
 
 ---
 
-## 6. Overstay Fines & Extension Rules (Decree 144/2021/ND-CP)
+## 6. Overstay Fines & Extension Rules (Decree 282/2025/ND-CP)
 
-Tourist e-Visas (90 days) and unilateral visa exemptions (45 days) **cannot be extended inside Vietnam**. Travelers wishing to stay longer must exit the country before 23:59 on their permitted expiration date, either via a 2-hour flight to Bangkok or Kuala Lumpur (**1,800,000 to 3,200,000 VND / $72.00 to $128.00 USD** round-trip) or a same-day border run to Moc Bai (70 km from Saigon) or Lao Bao (80 km from Dong Ha). Overstaying even by 24 hours triggers mandatory administrative fines under **Decree 144/2021/ND-CP**:
+Tourist e-Visas (90 days) and unilateral visa exemptions (45 days) **cannot be extended inside Vietnam**. Travelers wishing to stay longer must exit the country before 23:59 on their permitted expiration date, either via a 2-hour flight to Bangkok or Kuala Lumpur (**1,800,000 to 3,200,000 VND / $72.00 to $128.00 USD** round-trip) or a same-day border run to Moc Bai (70 km from Saigon) or Lao Bao (80 km from Dong Ha). Overstaying even by 24 hours triggers mandatory administrative fines under **Article 21 of Decree 282/2025/ND-CP** (effective December 15, 2025, replacing Decree 144/2021/ND-CP):
 
 | Overstay Duration | Statutory Fine Range (VND) | Equivalent Fine (USD) | Immigration Consequence at Exit Gate |
 | :--- | :--- | :--- | :--- |
-| **1 to 15 Days Overstay** | 500,000 – 2,000,000 VND | $20.00 – $80.00 USD | Can usually pay cash in VND at the airport immigration supervisor desk (allow 45 extra mins). |
-| **16 to 29 Days Overstay** | 3,000,000 – 5,000,000 VND | $120.00 – $200.00 USD | Requires an exit payment receipt from the Immigration Office in Hanoi/HCMC before flying. |
-| **30 to 59 Days Overstay** | 5,000,000 – 10,000,000 VND | $200.00 – $400.00 USD | Mandatory interrogation at municipal Immigration Department; missed flight risk. |
-| **60 to 89 Days Overstay** | 10,000,000 – 15,000,000 VND | $400.00 – $600.00 USD | Formal exit visa requirement plus risk of 1-to-3 year entry blacklist. |
-| **90+ Days Overstay** | 15,000,000 – 20,000,000 VND | $600.00 – $800.00 USD | Deportation order and up to 5-year ban from re-entering Vietnam. |
+| **1 to 15 Days Overstay** (Point đ, Clause 2) | 500,000 – 2,000,000 VND | $19.25 – $77.00 USD | Can usually pay cash in VND at the airport immigration supervisor desk (allow 45 extra mins). |
+| **16 to 29 Days Overstay** (Point b, Clause 4) | 5,000,000 – 10,000,000 VND | $192.30 – $384.60 USD | Requires an exit payment receipt from the Immigration Office in Hanoi/HCMC before flying. |
+| **30 to 59 Days Overstay** (Point b, Clause 5) | 10,000,000 – 15,000,000 VND | $384.60 – $576.90 USD | Mandatory processing at municipal Immigration Department; missed flight risk. |
+| **60 to 89 Days Overstay** (Point b, Clause 6) | 15,000,000 – 20,000,000 VND | $576.90 – $769.25 USD | Formal exit visa requirement plus risk of multi-year entry blacklist. |
+| **90 to 179 Days Overstay** (Point d, Clause 7) | 20,000,000 – 25,000,000 VND | $769.25 – $961.55 USD | Deportation order and multi-year ban from re-entering Vietnam. |
+| **180 to 364 Days Overstay** (Clause 8) | 25,000,000 – 30,000,000 VND | $961.55 – $1,153.85 USD | Mandatory deportation and multi-year entry ban. |
+| **1 Year or More Overstay** (Point e, Clause 9) | 30,000,000 – 40,000,000 VND | $1,153.85 – $1,538.45 USD | Maximum statutory administrative penalty, deportation, and long-term entry ban. |
 
 ---
 

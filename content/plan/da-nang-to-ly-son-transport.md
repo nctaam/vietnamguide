@@ -4,10 +4,10 @@ slug: "da-nang-to-ly-son-transport"
 route_path: "plan/da-nang-to-ly-son-transport"
 description: "Express train to Quang Ngai (2.5 hours, 95,000 VND), 20 km taxi to Sa Ky Port, and 35-minute speedboat to Ly Son Island. 2026 schedules and weather tips."
 travel_cluster: "central_heritage"
-last_verified: "2026-11-01"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1541
+word_count: 1569
 ---
 ## The 3-Leg Multimodal Journey from Da Nang to Ly Son Island
 
@@ -62,10 +62,10 @@ Because the last afternoon speedboat from Sa Ky Port to Ly Son normally departs 
 
 Vietnam Railways (`VNR`) operates six daily southbound express trains (`SE1`, `SE3`, `SE5`, `SE7`, `SE9`, and `SE21`) from **Da Nang Railway Station** (`791 Hải Phòng`) to **Quang Ngai Railway Station** (`204 Nguyễn Chí Thanh, Quảng Ngai`).
 
-* **Best Morning Trains for Same-Day Ferries**:
-  * **Train `SE21`**: Departs Da Nang around **06:00 to 07:05**, arriving in Quang Ngai around **08:45 to 09:35** (2 hours 30 minutes to 2 hours 45 minutes). This connects comfortably with the **11:30** or **13:30** Sa Ky speedboat.
-  * **Train `SE1` / `SE3`**: Depart Da Nang between **08:00 and 09:30**, reaching Quang Ngai between **10:30 and 12:05** in time for the **13:30** or **15:00** crossing.
-  * **Train `SE7` / `SE5`**: Depart Da Nang between **11:15 and 14:40**; if you take the afternoon `SE5`, plan to sleep overnight in Quang Ngai City and catch the **07:30** ferry the next morning.
+* **Best Morning & Midday Trains for Same-Day Ferries**:
+  * **Train `SE9`**: Departs Da Nang early morning around **06:03 to 07:50**, arriving in Quang Ngai around **08:40 to 10:15** (~2 hours 30 minutes). Connects smoothly with the **11:30** or **13:30** Sa Ky speedboat.
+  * **Train `SE21`**: Originates at Da Nang at **08:00**, reaching Quang Ngai at **10:58** (2 hours 58 minutes) in time for the **13:30** or **15:00** crossing.
+  * **Train `SE3` / `SE1` (Midday & Early Afternoon)**: `SE3` departs Da Nang around **11:25–11:28** (reaching Quang Ngai ~**13:55** for the **15:00** ferry, tight buffer), while `SE1` departs around **13:29–13:45** (arriving Quang Ngai ~**15:55**, requiring an overnight stay in Quang Ngai City for the **07:30** ferry next morning). Overnight trains **`SE7`** (~22:30) and **`SE5`** (~00:36–01:21) arrive Quang Ngai pre-dawn (`01:10–03:50`).
 * **2026 Train Fares**: An air-conditioned soft seat (`Ngồi mềm điều hòa` / NML) costs **95,000 to 160,000 VND ($3.80 to $6.40 USD)** depending on the train code and weekday vs weekend tariff. Sleeper berths cost 180,000 to 310,000 VND ($7.20 to $12.40 USD) but are unnecessary for a 2.5-hour daytime ride.
 
 ### Option B: Highway `CT01` Limousine Van or Direct Private Car (130–150 km)

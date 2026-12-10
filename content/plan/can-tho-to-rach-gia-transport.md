@@ -4,7 +4,7 @@ slug: "can-tho-to-rach-gia-transport"
 route_path: "plan/can-tho-to-rach-gia-transport"
 description: "Futa buses and limousine vans covering 110 km (2.5-3 hours, 120,000-160,000 VND) for morning Phu Quoc speedboats. 2026 timetables and pier transfer tips."
 travel_cluster: "mekong_delta"
-last_verified: "2026-10-25"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
 word_count: 2054
@@ -26,7 +26,7 @@ Travelers moving 115 kilometers westward from Can Tho to Rach Gia choose between
 | Transport Mode | Operator Options | Departure Station (Can Tho) | Arrival Station (Rach Gia) | Duration | Ticket Price (VND / USD) | Departure Frequency |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Fixed-Route Coach** | FUTA Bus Lines (Phương Trang, 1900 6067) | Bến xe Trung tâm Cần Thơ (6.5 km south of Ninh Kieu) | Bến xe Rạch Giá (260A Mai Thị Hồng Hạnh, 7.0 km from port) | 2.5 hours to 3.0 hours | 130,000 VND to 140,000 VND ($5.20 to $5.60 USD) | Every 60 minutes, 05:00 to 18:00 |
-| **Limousine Shuttle Van** | Vũ Linh (1900 7070), Nam Quân, Quân Bưu | Hotel pickup in Ninh Kieu District or bus station | Bến tàu Rạch Giá (Nguyen Cong Tru port gate) | 2.0 hours to 2.2 hours | 150,000 VND to 190,000 VND ($6.00 to $7.60 USD) | Every 60 minutes, 04:00 to 17:30 |
+| **Limousine Shuttle Van** | Vũ Linh (1900 8181), Nam Quân, Quân Bưu | Hotel pickup in Ninh Kieu District or bus station | Bến tàu Rạch Giá (Nguyen Cong Tru port gate) | 2.0 hours to 2.2 hours | 150,000 VND to 190,000 VND ($6.00 to $7.60 USD) | Every 60 minutes, 04:00 to 17:30 |
 | **Private Hired Car** | Local 4-seat or 7-seat charter, GrabCar | On-demand hotel door pickup | Bến tàu Rạch Giá (Passenger Port Pier 1–4) | 1.8 hours to 2.0 hours | 1,100,000 VND to 1,400,000 VND ($44.00 to $56.00 USD) | On-demand 24/7 |
 | **Rented Motorbike** | Ninh Kieu rental shops (150,000 VND / $6.00 USD day) | Independent departure via QL91 & QL80 | Port overnight parking lot (25,000 VND / $1.00 USD) | 3.0 hours to 3.5 hours | 50,000 VND to 65,000 VND ($2.00 to $2.60 USD) fuel | Flexible daylight hours |
 
@@ -47,7 +47,7 @@ Every FUTA ticket includes a free city shuttle transfer (*xe trung chuyển*, wo
 
 ### 2. Premium 9-Seat & 11-Seat Limousine Minivans
 
-Shared limousine operators including **Vũ Linh Limousine** (hotline 1900 7070), **Nam Quân Limousine**, and **Thiện Thành** run customized Ford Transit and Hyundai Solati vans fitted with 9 to 11 wide leather captain chairs, individual USB-A/USB-C charging ports, cold bottled water, and cabin Wi-Fi. One-way tickets cost 150,000 VND to 190,000 VND ($6.00 to $7.60 USD) per passenger.
+Shared limousine operators including **Vũ Linh Limousine** (hotline 1900 8181), **Nam Quân Limousine**, and **Thiện Thành** run customized Ford Transit and Hyundai Solati vans fitted with 9 to 11 wide leather captain chairs, individual USB-A/USB-C charging ports, cold bottled water, and cabin Wi-Fi. One-way tickets cost 150,000 VND to 190,000 VND ($6.00 to $7.60 USD) per passenger.
 
 Limousines depart Can Tho every 60 minutes between 04:00 AM and 17:30. Because 9-seat vans skip lengthy bus depot boarding queues and cruise at 80 km/h along the 51.5-kilometer **Lo Te–Rach Soi Expressway (CT02)**, they complete the 110-kilometer run in 2.0 hours to 2.2 hours and drop passengers directly outside the Superdong and Phu Quoc Express ticket counters at Rach Gia Port.
 

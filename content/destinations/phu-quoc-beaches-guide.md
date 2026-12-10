@@ -4,7 +4,7 @@ slug: "phu-quoc-beaches-guide"
 route_path: "destinations/phu-quoc-beaches-guide"
 description: "Complete Phu Quoc beaches guide: compare Sao Beach, Ong Lang sunsets, Bai Khem resorts, starfish ethics at Rach Vem, seasonal winds, and clear water."
 travel_cluster: "coastal_islands"
-last_verified: "2026-11-02"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
 word_count: 1846
@@ -125,7 +125,7 @@ Travelers arriving by sea from the Mekong Delta land at **Bai Vong Fast Ferry Po
 **Bai Sao** (`25 km` southeast of Duong Dong) and **Bai Kem** (`26 km` south) share the whitest silica sand and brightest turquoise water on the main island. Between **November and April**, both bays look like shallow swimming lagoons with `8 to 10 meters` of water clarity. During the **June to September** southwest monsoon, **Bai Kem** maintains the cleanest manicured shoreline because resort teams rake the `2.5 km` cove each morning at `05:30`. For coral snorkeling clarity (`10 to 15 meters`), take a `20-minute` speedboat from An Thoi Port to **Hon Gam Ghi** and **Hon May Rut**.
 
 ### How do I get back to Duong Dong from Rach Vem or Bai Sao if no GrabCar is nearby?
-While hailing a GrabCar outbound from Duong Dong to **Bai Sao** (`25 km`, `280,000–350,000 VND` / `$11.00–$13.70 USD`) or **Rach Vem** (`24 km`, `320,000–400,000 VND` / `$12.55–$15.70 USD`) takes under `5 minutes`, empty return cars rarely wait along the rural dirt tracks of Rach Vem after `16:30`. Always negotiate a round-trip waiting fare (`600,000–750,000 VND` / `$23.50–$29.40 USD` including `2 to 3 hours` beach wait time) with your outbound driver, or ask the floating raft cashier to dial **Xanh SM Electric Taxi** (`1900 2088`) or **Mai Linh Taxi** (`0297 399 9888`).
+While hailing a GrabCar outbound from Duong Dong to **Bai Sao** (`25 km`, `280,000–350,000 VND` / `$11.00–$13.70 USD`) or **Rach Vem** (`24 km`, `320,000–400,000 VND` / `$12.55–$15.70 USD`) takes under `5 minutes`, empty return cars rarely wait along the rural dirt tracks of Rach Vem after `16:30`. Always negotiate a round-trip waiting fare (`600,000–750,000 VND` / `$23.50–$29.40 USD` including `2 to 3 hours` beach wait time) with your outbound driver, or ask the floating raft cashier to dial **Xanh SM Electric Taxi** (`1900 2088`) or **Mai Linh Taxi** (`1055` / `0297 397 9797`).
 
 ### Is Phu Quoc visa-free for 30 days for all international travelers?
 Yes. Under Vietnam Government Resolution `80/NQ-CP`, foreign nationals of **all countries** flying directly into **Phu Quoc International Airport (`PQC`)** from an international port (or transiting through Hanoi `HAN` or Ho Chi Minh City `SGN` while remaining inside the international transit area without clearing mainland immigration) receive a **30-day Visa Exemption** (`0 VND` / `$0.00 USD`) valid exclusively on Phu Quoc Island. If you plan to take the high-speed ferry to the mainland ([Rach Gia to Phu Quoc Ferry Guide](/plan/rach-gia-to-phu-quoc-ferry/)) or visit other regions, obtain a `$25 USD` (`~650,000 VND`) single-entry 90-day Vietnam e-Visa prior to departure. Compare island trips in our [Best Things to Do in Phu Quoc](/destinations/best-things-to-do-in-phu-quoc/) and [Con Dao vs. Phu Quoc Comparison](/compare/con-dao-vs-phu-quoc/).

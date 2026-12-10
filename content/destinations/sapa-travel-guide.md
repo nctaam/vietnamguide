@@ -4,7 +4,7 @@ slug: "sapa-travel-guide"
 route_path: "destinations/sapa-travel-guide"
 description: "Authoritative Sapa travel guide: plan trekking routes, village vs town lodging, Fansipan weather windows, sleeper bus transit from Hanoi, and pacing."
 travel_cluster: "northern_highlands"
-last_verified: "2026-11-02"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
 word_count: 2161
@@ -100,7 +100,7 @@ Ascending Mount Fansipan on foot requires a 1-day or 2-day guided climb through 
 | Fansipan & Pass Component | Elevation Span & Length | 2026 Adult Tariff (VND / USD) | 2026 Child Tariff (1.0m – 1.4m) | Operational Notes & Transit Time |
 | :--- | :--- | :--- | :--- | :--- |
 | **Muong Hoa Funicular Train** | 1,580m to 1,650m (2.0 km) | 200,000 VND ($7.70) | 200,000 VND ($7.70) | Round-trip; 6 mins from Sun Plaza to Cable Station |
-| **Fansipan 3-Wire Cable Car** | 1,650m to 3,000m (6,292.5 m) | 850,000 VND ($32.70) | 550,000 VND ($21.15 USD) | Round-trip; 15 mins; 950,000 VND on Saturdays/holidays |
+| **Fansipan 3-Wire Cable Car** | 1,650m to 3,000m (6,292.5 m) | 850,000 VND ($32.70) | 550,000 VND ($21.15 USD) | Round-trip; 15 mins; flat daily adult tariff |
 | **Fansipan Peak Funicular (Up)** | 3,000m to 3,143m (0.4 km) | 170,000 VND ($6.55) | 170,000 VND ($6.55) | One-way climb; 2.5 mins bypassing 600 steep stone steps |
 | **Fansipan Peak Funicular (Down)** | 3,143m to 3,000m (0.4 km) | 150,000 VND ($5.75) | 150,000 VND ($5.75) | One-way descent; optional (walking down takes 20 mins) |
 | **Love Waterfall (Thac Tinh Yeu)** | 1,900m (14.0 km NW of town) | 70,000–75,000 VND ($2.70–$2.90 USD) | 30,000–35,000 VND ($1.15–$1.35 USD) | 1.5 km stone forest trail inside Hoang Lien National Park |

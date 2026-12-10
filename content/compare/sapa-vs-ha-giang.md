@@ -4,10 +4,10 @@ slug: "sapa-vs-ha-giang"
 route_path: "compare/sapa-vs-ha-giang"
 description: "Compare Sapa vs Ha Giang: choose Sapa, Ha Giang, both, or neither by mountain scenery style, comfort, season, road safety, and Hanoi transfer pressure."
 travel_cluster: "northern_highlands"
-last_verified: "2026-10-22"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1449
+word_count: 1466
 ---
 # Sa Pa vs Ha Giang (2026): Terraced Trekking & Fansipan vs Karst Motorbike Loop
 
@@ -70,7 +70,7 @@ Because Sa Pa focuses on **irrigated rice terraces** while Ha Giang focuses on *
 - **Why You Cannot Rush Ha Giang in 2 Days**: Just getting from Hanoi to Ha Giang City (`Km 0 Milestone`) takes **6 to 6.5 hours** each way, and the `350 km` loop around Dong Van and Meo Vac requires **at least 3 full days (`ideally 4 days / 3 nights`)** on the mountain passes. Attempting Ha Giang with fewer than 3 full days on the loop plus transit nights results in 14 hours of exhausting bus rides for only a few hours of scenery.
 
 ### 2. Legal & Safety Reality (`Decree 168/2024/ND-CP` on the Ha Giang Loop)
-Under Vietnam's **Decree 168/2024/ND-CP** (effective January 1, 2025), traffic police checkpoints at **Km 0 Ha Giang City, Bac Sum Pass, Quan Ba, and Dong Van** strictly impound motorbikes and levy **`2,000,000 to 8,000,000 VND` (`$80–$320 USD`) fines** against foreign riders who do not hold a valid **1968 Vienna Convention International Driving Permit (`IDP`)** with a motorcycle endorsement (note that US, UK, Australian, and Canadian `1949 Geneva` permits are not valid in Vietnam). If you do not hold a 1968 IDP, book a **1-on-1 local Easy Rider (`1,400,000–1,800,000 VND/day` all-inclusive)** to ride pillion, or hire a **private 7-seater SUV (`2,500,000–3,200,000 VND/day`)**. In **Sa Pa**, no driving license is needed—you simply lace up your trail shoes and walk with your local Hmong guide.
+Under Vietnam's **Decree 168/2024/ND-CP** (effective January 1, 2025), traffic police checkpoints at **Km 0 Ha Giang City, Bac Sum Pass, Quan Ba, and Dong Van** strictly impound motorbikes and levy **`2,000,000 to 8,000,000 VND` (`$80–$320 USD`) fines** against foreign riders who do not hold a valid **1968 Vienna Convention International Driving Permit (`IDP`)** with a motorcycle endorsement (note that US, Australian, and Canadian `1949 Geneva` permits are not valid in Vietnam, while UK riders must specifically carry a UK `1968 Vienna` IDP from PayPoint/Post Office plus a full motorcycle license). If you do not hold a 1968 IDP, book a **1-on-1 local Easy Rider (`1,400,000–1,800,000 VND/day` all-inclusive)** to ride pillion, or hire a **private 7-seater SUV (`2,500,000–3,200,000 VND/day`)**. In **Sa Pa**, no driving license is needed—you simply lace up your trail shoes and walk with your local Hmong guide.
 
 ---
 

@@ -4,7 +4,7 @@ slug: "ha-giang-to-dong-van-transport"
 route_path: "plan/ha-giang-to-dong-van-transport"
 description: "QL4C mountain highway across 135 km: local passenger minibuses (4.5-5 hours, 120,000 VND) vs motorbike self-drive and Easy Riders with 2026 VND fares."
 travel_cluster: "northern_highlands"
-last_verified: "2026-10-31"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
 word_count: 1626
@@ -92,7 +92,7 @@ Established shops in Ha Giang City (including QT Motorbikes, Jasmine Hostel, Ha 
 The 140 km climb consumes 3.5 to 4.5 liters of RON 95 petrol, costing 85,000 VND to 110,000 VND ($3.40 to $4.40 USD). Fill your tank at the Km 0 Petrolimex station before leaving Ha Giang City. Official Petrolimex stations along the route operate at Tam Son Town (Km 49), Yen Minh Town (Km 98), and Dong Van Town (Km 139).
 
 > [!WARNING]
-> **CSGT Police Checkpoints & 1968 IDP Enforcement:** Traffic Police (CSGT) staff daily checkpoints at the northern exit of Ha Giang City (Km 4 QL4C), the base of Bac Sum Pass (Km 18), and Tam Son Town (Km 48). Under Decree 168/2024/ND-CP (effective January 1, 2025, replacing Decree 100/2019/ND-CP), foreign riders must carry both a home motorcycle license and a physical **1968 Vienna Convention International Driving Permit (IDP)** with Category A or A1 stamped. Permits under the 1949 Geneva Convention (issued in the US, Australia, Canada, and the UK) are invalid in Vietnam. Riding without a valid 1968 IDP brings a fine of 2,000,000 VND to 4,000,000 VND ($80 to $155 USD) for motorbikes up to 125cc (or 6,000,000 VND to 8,000,000 VND for over 125cc), 7-day bike impoundment, and voided medical insurance.
+> **CSGT Police Checkpoints & 1968 IDP Enforcement:** Traffic Police (CSGT) staff daily checkpoints at the northern exit of Ha Giang City (Km 4 QL4C), the base of Bac Sum Pass (Km 18), and Tam Son Town (Km 48). Under Decree 168/2024/ND-CP (effective January 1, 2025, replacing Decree 100/2019/ND-CP), foreign riders must carry both a home motorcycle license and a physical **1968 Vienna Convention International Driving Permit (IDP)** with Category A or A1 stamped. Permits under the 1949 Geneva Convention (the only version issued in the US, Australia, and Canada; UK riders must specifically request a 1968 IDP at PayPoint/Post Office) are invalid in Vietnam. Riding without a valid 1968 IDP brings a fine of 2,000,000 VND to 4,000,000 VND ($80 to $155 USD) for motorbikes up to 125cc (or 6,000,000 VND to 8,000,000 VND for over 125cc), 7-day bike impoundment, and voided medical insurance.
 
 Travelers without a 1968 IDP can hire an **Easy Rider** chauffeur for 1,100,000 VND to 1,500,000 VND ($44.00 to $60.00 USD) per day. That price includes a 150cc bike, fuel, rain gear, helmet, and the driver's homestay in Dong Van.
 

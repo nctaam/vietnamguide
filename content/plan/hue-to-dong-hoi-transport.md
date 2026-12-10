@@ -7,7 +7,7 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1781
+word_count: 1782
 ---
 Moving north from the former imperial capital of Hue to Dong Hoi, the coastal administrative center of Quang Tri Province (formerly Quang Binh), covers 166 km (103 miles) on the North-South Railway or 165 km (102.5 miles) by road via National Highway QL1A and the Cam Lo–La Son Expressway (CT01). While many travelers treat Dong Hoi strictly as a rail and airport hub for [Hue to Phong Nha Transport](/plan/hue-to-phong-nha-transport/), the city itself anchors Nhat Le Beach, the Bao Ninh sand peninsula, and Dong Hoi Airport (VDH).
 
@@ -95,7 +95,7 @@ Because the 17th Parallel sits at the Ben Hai River (95 km north of Hue and 70 k
 
 From **Dong Hoi Railway Station (Sub-zone 4, Nam Ly Ward)**, onward transfers split into two directions:
 
-* **To Dong Hoi Center & Nhat Le Beach (4.5 to 6 km):** Metered **Mai Linh (0232 385 8585)**, **Sun Taxi (0232 368 6868)**, and **Xanh SM electric taxis** wait outside the exit. A ride to central Dong Hoi (Tran Hung Dao Street) takes 8 minutes and costs 55,000–75,000 VND ($2.20–$3.00 USD). Crossing the bridge to **Nhat Le Beach (Truong Phap Street)** or **Bao Ninh Peninsula (Vo Nguyen Giap Street)** covers 5 to 7.5 km (12 to 15 minutes) for 70,000–100,000 VND ($2.80–$4.00 USD).
+* **To Dong Hoi Center & Nhat Le Beach (4.5 to 6 km):** Metered **Mai Linh (1055 / 0232 385 8585)**, **Sun Taxi (0232 353 5353)**, and **Xanh SM electric taxis** wait outside the exit. A ride to central Dong Hoi (Tran Hung Dao Street) takes 8 minutes and costs 55,000–75,000 VND ($2.20–$3.00 USD). Crossing the bridge to **Nhat Le Beach (Truong Phap Street)** or **Bao Ninh Peninsula (Vo Nguyen Giap Street)** covers 5 to 7.5 km (12 to 15 minutes) for 70,000–100,000 VND ($2.80–$4.00 USD).
 * **To Phong Nha-Ke Bang National Park (45 km northwest):** A private 4-seat taxi from Dong Hoi Station along Highway DT20 to Son Trach takes 45 to 55 minutes and costs 500,000–600,000 VND ($20.00–$24.00 USD). Budget travelers can take a 35,000 VND ($1.40 USD) taxi 2.2 km east to **Nam Ly Bus Station (Tran Hung Dao Street)** to board **Public Bus B4 (Dong Hoi – Phong Nha)**, departing every 45 to 60 minutes between 05:30 and 17:30 (75 minutes, 35,000–50,000 VND / $1.40–$2.00 USD cash onboard). For southbound return schedules, see [Dong Hoi to Hue Transport](/plan/dong-hoi-to-hue-transport/).
 
 ## Frequently Asked Questions

@@ -280,7 +280,7 @@ function vg_get_airport_navigator_dataset(): array
                 'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport exit toll',
                 'official_taxi' => [
                     'brand' => 'Phu Quoc Taxi & Mai Linh Taxi & Vinasun',
-                    'phones' => 'Mai Linh: 1055 / 0297.3.97.97.97 | Vinasun: 0297.3.827.727',
+                    'phones' => 'Mai Linh: 1055 / 0297.3.97.97.97 | Vinasun: 0297.3.827.272',
                     'location' => 'Curbside directly outside the main arrival doors.',
                     'meter_rate' => '~15,000 – 18,000 VND / km',
                 ],
@@ -442,7 +442,7 @@ function vg_get_airport_navigator_dataset(): array
                 'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi, Xanh SM & Sun Taxi Quang Binh',
-                    'phones' => 'Mai Linh: 1055 / 0232.3.85.85.85 | Sun Taxi: 0232.3.68.68.68',
+                    'phones' => 'Mai Linh: 1055 / 0232.3.85.85.85 | Sun Taxi: 0232.3.53.53.53',
                     'location' => 'Curbside rank immediately outside the arrival hall sliding doors.',
                     'meter_rate' => '~13,500 – 15,000 VND / km; negotiated private transfer to Phong Nha town is 450,000 – 550,000 VND.',
                 ],

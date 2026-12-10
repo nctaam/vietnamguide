@@ -4,10 +4,10 @@ slug: "vietnam-in-april"
 route_path: "plan/vietnam-in-april"
 description: "Complete Vietnam in April guide: pleasant northern spring, central beach conditions, southern heat prep, April 30 national holiday surge, and packing."
 travel_cluster: "national_circuit"
-last_verified: "2026-11-02"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1872
+word_count: 1876
 ---
 # Vietnam in April: Weather Transitions, Coastal Heat, and Holidays
 
@@ -96,7 +96,7 @@ Vietnam celebrates two back-to-back national public holidays on **April 30 (Reun
 4. **Days 7–8: Hoi An Ancient Town & Cham Islands Snorkeling (`30 km` + `18 km` Boat)**: Transfer 30 km south (`45 minutes`, `350,000 VND` / `$13.75 USD`) to Hoi An. Tour the Ancient Town (`120,000 VND` / `$4.70 USD` heritage ticket) and take a 20-minute speedboat (`18 km`, `750,000 VND` / `$29.40 USD`) to the Cham Islands.
 
 ### Itinerary 2: The 6-Day Holiday-Proof Rural Escape (April 28 – May 3)
-If your travel dates overlap the April 30 – May 1 holiday, bypass crowded beach cities and spend 6 days across **Mai Chau (`140 km` southwest of Hanoi, `3.5 hours`, `250,000 VND` / `$9.80 USD` van)**, **Pu Luong Nature Reserve (`45 km` further, `90 minutes`, valley eco-lodges `1,200,000–2,200,000 VND` / `$47.00–$86.25 USD` per night)**, and **Ninh Binh (`120 km` east, `2.5 hours`, `250,000 VND` / `$9.80 USD` boat)**.
+If your travel dates overlap the April 30 – May 1 holiday, bypass crowded beach cities and spend 6 days across **Mai Chau (`140 km` southwest of Hanoi, `3.5 hours`, `250,000 VND` / `$9.80 USD` van)**, **Pu Luong Nature Reserve (`45 km` further, `90 minutes`, valley eco-lodges `1,200,000–2,200,000 VND` / `$47.00–$86.25 USD` per night)**, and **Ninh Binh (`120 km` east, `2.5 hours`, `250,000 VND` Tam Coc / `300,000 VND` Trang An boat)**.
 
 1. **Days 1–2: Mai Chau Valley Cycling (`140 km` from Hanoi)**: Depart Hanoi at 07:30 via the CT03 highway (`3.5 hours`, `250,000 VND` / `$9.80 USD` limousine van) over Thung Khe Pass (`1,000 meters` elevation, `22°C`) down into Mai Chau Valley (`26°C`). Rent a bicycle (`50,000 VND/day` / `$1.95 USD`) to ride `15 km` of flat concrete paths linking Lac Village and Pom Coong Village while White Thai weavers work beneath wooden stilt houses (`homestay private bungalow 650,000–1,100,000 VND` / `$25.50–$43.15 USD` per night).
 2. **Days 3–4: Pu Luong Terraces & Cham Stream Rafting (`45 km` transfer)**: Transfer 45 km south (`90 minutes`, `350,000 VND` / `$13.75 USD` private car) into **Pu Luong Nature Reserve (`Thanh Hoa Province`)**. Trek the **11 km Kho Muong Bat Cave to Ban Don trail (`4 hours`, local guide `450,000 VND` / `$17.65 USD`)**, inspect giant bamboo waterwheels (`guồng nước`) along Cham Stream (`100,000 VND` / `$3.95 USD` bamboo raft ride for `60 minutes`), and swim at Hieu Waterfall (`25,000 VND` / `$1.00 USD` village conservation fee).

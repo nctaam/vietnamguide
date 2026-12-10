@@ -4,7 +4,7 @@ slug: "can-tho-to-ca-mau-transport"
 route_path: "plan/can-tho-to-ca-mau-transport"
 description: "Futa express buses (150,000 VND, 3.5 hours) vs limousine minivans covering 150 km south via Highway 1A. 2026 departure times, ticket fares, and Dat Mui tips."
 travel_cluster: "mekong_delta"
-last_verified: "2026-10-25"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
 word_count: 1461
@@ -66,7 +66,7 @@ Limousine services run converted Ford Transit and Hyundai Solati vans configured
 
 - **Fare**: 180,000 to 220,000 VND ($7.20–$8.80 USD) per seat. Front passenger seats beside the driver cost 180,000 VND; central reclining captain seats with massage features cost 220,000 VND.
 - **Key Operators & Hotlines**:
-  - **Vu Linh Limousine**: Hotline 1900 7009 / 0292 3831 831. Vans set out every hour between 05:00 and 18:30.
+  - **Vu Linh Limousine**: Hotline 1900 8181 / 0292 3777 999. Vans set out every hour between 05:00 and 18:30.
   - **Giap Diep Limousine**: Hotline 0290 3888 888 / 0939 600 011. Fleets roll every 90 minutes.
   - **Hao Limousine**: Hotline 0290 3575 757. Shared vans leave every two hours between 06:00 and 17:00.
 - **Transit Duration**: 3.0 hours door-to-door.
@@ -88,7 +88,7 @@ For family units, elderly travelers, or those carrying bulky photography equipme
 | Operator            | Service Type      | Hotline Phone        | Main Can Tho Depot| Online Booking     |
 +---------------------+-------------------+----------------------+-------------------+--------------------+
 | FUTA (Phuong Trang) | Sleeper / Seater  | 1900 6067            | Ben xe Trung Tam  | futabus.vn         |
-| Vu Linh             | VIP Limousine     | 1900 7009            | Ninh Kieu Office  | vexere.com         |
+| Vu Linh             | VIP Limousine     | 1900 8181            | Ninh Kieu Office  | xevulinh.vn        |
 | Giap Diep           | VIP Limousine     | 0290 3888 888        | Cai Rang Depot    | giapdiep.vn        |
 | Tuan Hiep           | Sleeper Coach     | 1900 6491            | Ben xe Trung Tam  | vexere.com         |
 | Mai Linh Taxi       | Private Taxi/Van  | 0292 365 6565        | Ninh Kieu Hub     | Mai Linh App       |

@@ -356,7 +356,7 @@ function vg_render_cost_calculator_html(): string
                                     <tr>
                                         <th scope="row"><?php esc_html_e('Far North Frontier', 'vietnamguide-premium'); ?></th>
                                         <td><?php esc_html_e('Ban Gioc Waterfall (Cao Bang) / Nho Que River Boat (Tu San)', 'vietnamguide-premium'); ?></td>
-                                        <td>45,000 / 150,000 VND</td>
+                                        <td>40,000 / 150,000 VND</td>
                                         <td><?php esc_html_e('Quay Son bamboo raft optional (50,000 VND); Nho Que 150,000 VND adult ticket (80,000 VND child <=1.2m) includes round-trip shuttle to dock', 'vietnamguide-premium'); ?></td>
                                     </tr>
                                 </tbody>

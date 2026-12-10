@@ -66,7 +66,7 @@ Founded in 1886 and relocated to the base of Trai Thuy Hill after a 1900 cyclone
 
 ---
 
-## 3. Island Speedboats, Hon Mun Diving & Geothermal Mud Baths (2026 Tariffs)
+## 3. Island Speedboats, Nha Trang Bay Diving & Geothermal Mud Baths (2026 Tariffs)
 
 Most island-hopping speedboats and dive vessels now depart from **Vinh Truong Tourist Port (`Cảng Du lịch Vĩnh Trường`)**, located 6.0 km south of central Tran Phu (a 12-minute, **80,000 to 110,000 VND** GrabCar ride), while dedicated resorts run private terminals at **Hon Tam Pier** and **Vinpearl Cau Da Port**.
 
@@ -122,7 +122,7 @@ Cam Ranh International Airport (**CXR**) sits 35 km south of central Nha Trang. 
 
 Because Khanh Hoa province sits at the northern edge of Vietnam's south-central rain-shadow belt, its dry season lasts 8 full months from January through August—making it an ideal summer beach alternative when Phu Quoc and Saigon face daily monsoon squalls.
 
-| Season & Months | Daytime Temp (°C) | Monthly Rainfall (mm) | Hon Mun Diving Visibility | Sea State & Activity Verdict |
+| Season & Months | Daytime Temp (°C) | Monthly Rainfall (mm) | Nha Trang Bay Diving Visibility | Sea State & Activity Verdict |
 | :--- | :--- | :--- | :--- | :--- |
 | **Early Dry (Jan – Mar)** | 24°C – 29°C | 25 – 45 mm | 10 – 15 meters | Mild breeze, comfortable 25°C water, great for sightseeing & mud baths |
 | **Prime Marine Window (Apr – Aug)**| 29°C – 35°C | 40 – 90 mm | 18 – 28 meters | Glassy flat bay, 28°C water, peak scuba diving & island speedboats |

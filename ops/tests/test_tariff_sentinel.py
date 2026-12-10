@@ -928,7 +928,7 @@ class TariffSentinelTests(unittest.TestCase):
 
             (tmp_inc / 'guide-airport-navigator.php').write_text(
                 "<?php\n"
-                "$a = 'Mai Linh: 1055 / 024.38.333.333 | SGN: 028.38.38.38.38 | DAD: 0236.3.56.56.56 | Asia: 0258.3.53.53.53 | Vinasun PQC: 0297.3.827.727';\n",
+                "$a = 'Mai Linh: 1055 / 024.38.333.333 | SGN: 028.38.38.38.38 | DAD: 0236.3.56.56.56 | Asia: 0258.3.53.53.53 | Vinasun PQC: 0297.3.827.272';\n",
                 encoding='utf-8',
             )
             (tmp_content / 'round15_drifts.md').write_text(
@@ -1026,6 +1026,110 @@ class TariffSentinelTests(unittest.TestCase):
             self.assertTrue(good_res['passed'], f"Clean live DB snapshot failed: {good_res}")
             self.assertEqual(good_res['editorial_image_refs'], 2)
             self.assertEqual(len(good_res['missing_md_routes']), 0)
+
+    def test_round16_table_flattening_and_deep_audit_drifts(self):
+        """Regression test for Round 16: HTML table row flattening in live DB & PHP, post_title scanning, Decree 282/2025, Circular 12/2025, UK 1968 IDP, regional hotlines, and south-central DSVN schedules."""
+        from ops.tariff_sentinel import audit_live_db_posts, html_to_sentinel_text
+
+        # HTML table row flattening must keep <td>/<th> cells on one single line separated by ' | '.
+        html_tbl = (
+            '<table><tbody><tr>'
+            '<th scope="row">Far North</th>'
+            '<td>Ban Gioc Waterfall (Cao Bang)</td>'
+            '<td>45,000 / 150,000 VND</td>'
+            '</tr></tbody></table>'
+        )
+        flat = html_to_sentinel_text(html_tbl)
+        self.assertIn('Ban Gioc Waterfall (Cao Bang) | 45,000 / 150,000 VND', flat)
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            # Multi-line PHP HTML table + typo Vinasun PQC .727 + wrong Sun Taxi QB .68 + Cham 20k-30k range
+            (tmp_inc / 'guide-cost-calculator.php').write_text(
+                "<?php\n"
+                "echo '<tr>\n<td>Ban Gioc Waterfall (Cao Bang)</td>\n<td>45,000 / 150,000 VND</td>\n</tr>';\n",
+                encoding='utf-8',
+            )
+            (tmp_inc / 'guide-airport-navigator.php').write_text(
+                "<?php\n"
+                "$pqc = 'Vinasun: 0297.3.827.727';\n"
+                "$vdh = 'Sun Taxi: 0232.3.68.68.68';\n",
+                encoding='utf-8',
+            )
+            (tmp_inc / 'guide-photo-dispatch.php').write_text(
+                "<?php\n"
+                "$note = 'Cu Lao Cham costs 70,000 VND + 20,000–30,000 VND eco fee (90,000–100,000 VND total).';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round16_drifts.md').write_text(
+                "Overstay fines apply under Decree 144/2021/ND-CP.\n"
+                "Under Circular 29/2015/TT-BGTVT, foreign licenses require a 1968 IDP.\n"
+                "Because the United States, United Kingdom, Canada, and Australia are signatories only to the 1949 Geneva Convention.\n"
+                "Call Tien Sa Taxi 0232.3585858, Mai Linh Phu Quoc 0297 399 9888, Vu Linh 1900 7009, DSVN 1900-1523, Consular 024-3825-4088, VNAT 1900.6868, or Ha Giang Hospital +84 219 386 6415.\n"
+                "Fansipan 3-Wire Cable Car | 850,000 VND | Round-trip; 15 mins; 950,000 VND on Saturdays/holidays.\n"
+                "Con Dao Museum and Tiger Cages and Phu Tuong Isolated Cow Shed. A single combined ticket costs 40,000 VND.\n"
+                "Hon Mun Diving offers PADI scuba diving at Hon Mun.\n"
+                "Ride morning train SE1 from Da Nang, or SE21 at 06:00, or SE5 from Dieu Tri at 09:18.\n"
+                "GrabCar from CXR costs 350,000 VND inclusive of the 15,000 VND airport toll gate.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            flagged_files = {d['file'] for d in res['drifts']}
+            for expected in ('guide-cost-calculator.php', 'guide-airport-navigator.php', 'guide-photo-dispatch.php', 'content/round16_drifts.md'):
+                self.assertIn(expected, flagged_files, f"Expected drift in {expected}, got: {res['drifts']}")
+            self.assertGreaterEqual(len(res['drifts']), 12, f"Expected >= 12 Round 16 drifts, got: {res['drifts']}")
+
+            # Verify live-DB table drift AND post_title drift are both detected
+            mini_reg = Path(tmpdir) / 'route_registry.json'
+            mini_reg.write_text(json.dumps({'routes': []}), encoding='utf-8')
+            live_bad = [
+                {
+                    'ID': '999',
+                    'uri': 'plan/test-table',
+                    'post_title': 'Guide with VNAT 1900.6868',
+                    'post_content': html_tbl + '<img src="/wp-content/uploads/editorial-2026/a.jpg">',
+                }
+            ]
+            live_res = audit_live_db_posts(live_bad, registry_path=mini_reg, min_editorial_images=1)
+            self.assertFalse(live_res['passed'])
+            self.assertGreaterEqual(len(live_res['drifts']), 2, f"Expected title + table drifts, got: {live_res['drifts']}")
+
+            # Verify remediated Round 16 copy passes cleanly
+            (tmp_inc / 'guide-cost-calculator.php').write_text(
+                "<?php\n"
+                "echo '<tr>\n<td>Ban Gioc Waterfall (Cao Bang)</td>\n<td>40,000 / 150,000 VND</td>\n</tr>';\n",
+                encoding='utf-8',
+            )
+            (tmp_inc / 'guide-airport-navigator.php').write_text(
+                "<?php\n"
+                "$pqc = 'Vinasun: 0297.3.827.272';\n"
+                "$vdh = 'Sun Taxi: 0232.3.53.53.53';\n",
+                encoding='utf-8',
+            )
+            (tmp_inc / 'guide-photo-dispatch.php').write_text(
+                "<?php\n"
+                "$note = 'Cu Lao Cham costs 70,000 VND + 30,000 VND eco fee (100,000 VND total).';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round16_drifts.md').write_text(
+                "Overstay fines apply under Decree 282/2025/ND-CP (replacing Decree 144/2021/ND-CP effective Dec 15, 2025).\n"
+                "Under Circular 12/2025/TT-BCA (replacing Circular 29/2015/TT-BGTVT), foreign licenses require a 1968 IDP.\n"
+                "The US, Australia, and Canada issue only 1949 IDPs; UK riders can obtain a 1968 IDP at PayPoint/Post Office.\n"
+                "Call Tien Sa Taxi 0232.3.79.79.79, Mai Linh Phu Quoc 1055 / 0297.3.97.97.97, Vu Linh 1900 8181, DSVN 1900 0109 / 1900 1520, Consular 024 3799 3125, VNAT +84 24 3942 3760, or Ha Giang Hospital 0219 3866 843.\n"
+                "Fansipan 3-Wire Cable Car | 850,000 VND | Round-trip; 15 mins; flat daily adult tariff.\n"
+                "Con Dao Museum and Tiger Cages combined ticket costs 60,000 VND (effective Oct 1, 2026).\n"
+                "Nha Trang Bay Diving uses permitted outer reefs (scuba inside Hon Mun strict core zone remains suspended).\n"
+                "Ride morning train SE21 (08:00 from Da Nang) or afternoon SE1 (~13:30); SE5 departs Dieu Tri ~06:02 and SE21 ~14:15-14:23.\n"
+                "GrabCar from CXR costs 350,000 VND inclusive of the 10,000 VND airport exit toll for cars under 9 seats.\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 16 copy triggered false positive: {clean_res}")
 
 
 if __name__ == '__main__':

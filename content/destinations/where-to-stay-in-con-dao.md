@@ -4,10 +4,10 @@ slug: "where-to-stay-in-con-dao"
 route_path: "destinations/where-to-stay-in-con-dao"
 description: "Where to stay in Con Dao: Con Son town heritage guesthouses vs Dat Doc bay luxury villas and quiet beaches with verified 2026 nightly hotel rates in VND."
 travel_cluster: "coastal_islands"
-last_verified: "2026-10-24"
+last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1559
+word_count: 1569
 ---
 # Where to Stay in Con Dao (2026): Best Areas & Resorts
 
@@ -31,7 +31,7 @@ Where you book on this 15 km island dictates how you move after dark. Arrival ga
 
 Shaded by century-old tropical almond trees (`cây bàng cổ thụ`), wide colonial boulevards run parallel to the half-moon seafront promenade on Ton Duc Thang Street. Staying in this compact grid lets you walk everywhere without renting a motorbike.
 
-Right at the center of the seawall stands **Pier 914 (Cầu Tàu 914)**, where fishermen land morning catches of cobia, red snapper, and squid at 06:00 AM. Two blocks inland along Nguyen Hue and Vo Thi Sau streets sit the **Con Dao Museum** and the **4-Site Historic Prison Complex** (**Phu Hai Prison, French Tiger Cages / Chuồng Cọp Pháp, American Tiger Cages / Chuồng Cọp Mỹ, and Phu Tuong Isolated Cow Shed**). A single combined ticket costs 40,000 VND ($1.60 USD) at the museum booth; check opening hours carefully, as the prison sites close for midday break between 11:30 AM and 13:30.
+Right at the center of the seawall stands **Pier 914 (Cầu Tàu 914)**, where fishermen land morning catches of cobia, red snapper, and squid at 06:00 AM. Two blocks inland along Nguyen Hue and Vo Thi Sau streets sit the **Con Dao Museum** and the **4-Site Historic Prison Complex** (**Phu Hai Prison, French Tiger Cages / Chuồng Cọp Pháp, American Tiger Cages / Chuồng Cọp Mỹ, and Phu Tuong Isolated Cow Shed**). A single combined ticket costs 60,000 VND ($2.30 USD, effective October 1, 2026 under HCMC Res 29/2026/NQ-HDND) at the museum booth; check opening hours carefully, as the prison sites close for midday break between 11:30 AM and 13:30.
 
 Walk 400 meters further up Vo Thi Sau Street to #29 and you reach the **Con Dao National Park Headquarters**. Eco-travelers must stop here to purchase the 60,000 VND ($2.40 USD) rainforest trail and reef snorkeling permit or register for the strictly quota-controlled **May to September Green Sea Turtle (`vích`) Night Egg-Laying Tours** on **Hon Bay Canh Islet** (1,800,000 to 2,600,000 VND / $72 to $104 USD per person for overnight speedboat transfer and ranger-guided nesting observation). Come evening, the **Con Dao Night Market** along Tran Phu and Vo Thi Sau serves grilled blood cockles (`sò huyết`), sea urchin (`nhum biển`) with scallion oil (45,000 VND each), and roasted `hạt bàng` (tropical almond nuts, 120,000 VND per jar). Midnight floral offerings at **Hang Duong Cemetery** (where national heroine Vo Thi Sau is buried) also lie within a 15-minute walk.
 
