@@ -7,7 +7,7 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1386
+word_count: 1396
 ---
 # Phong Nha to Hue Transport: Bus, Train & DMZ Car (2026)
 
@@ -70,12 +70,13 @@ If you suffer from bus motion sickness or prefer spacious railway carriages, tak
 ### Step 2: Board the Reunification Express Train from Dong Hoi Station (*Ga Đồng Hới*) to Hue Station (*Ga Huế*)
 - **Distance & Duration**: **166 kilometers** by rail, taking **3 hours 00 minutes to 3 hours 25 minutes**.
 - **Best Daytime Departures from Dong Hoi Station (2026 Schedule)**:
-  - **Train SE7**: Departs Dong Hoi at **15:20** -> Arrives Hue Station at **18:40**.
-  - **Train SE5**: Departs Dong Hoi at **01:45 AM** (overnight) / **Train SE3**: Departs **06:10 AM** -> Arrives Hue at **09:15 AM** / **Train SE1**: Departs **07:15 AM** -> Arrives Hue at **10:25 AM** / **Train SE19**: Departs **06:45 AM** -> Arrives Hue at **09:55 AM**.
+  - **Train SE7**: Departs Dong Hoi at **16:27** -> Arrives Hue Station at **19:38**.
+  - **Train SE5**: Departs Dong Hoi at **18:11** -> Arrives Hue Station at **21:35**.
+  - **Morning Southbound Expresses**: **Train SE3** departs Dong Hoi around **04:57–05:20** -> arrives Hue ~**07:50–08:30**; **Train SE19** departs **05:28** -> arrives Hue **08:45**; **Train SE1** departs **07:33** -> arrives Hue **10:25** (always confirm live slots on `dsvn.vn`).
 - **2026 Fare**: **135,000 to 190,000 VND ($5.40–$7.60 USD)** for an air-conditioned **Soft Seat (*Ngồi mềm điều hòa*)**; **220,000 to 310,000 VND** for a 4-berth **Soft Sleeper (*Nằm mềm*)** if you want to lie flat.
 
 > [!IMPORTANT]
-> **Morning vs Afternoon Train Timing Reality Check**: Notice that the majority of southbound Reunification Express trains (SE1, SE3, SE19) pass through Dong Hoi Station early in the morning (**between 06:10 AM and 07:30 AM**, having departed Hanoi the night before), followed by a midday gap until **Train SE7 at 15:20**. If you want to catch the **07:15 AM SE1 train**, you must depart Phong Nha by private taxi at **05:45 AM**. Otherwise, spend the morning visiting a cave in Phong Nha, take the **12:30 PM Bus B4 or a 13:30 taxi** to Dong Hoi, and board the **15:20 SE7 train** into Hue!
+> **Morning vs Afternoon Train Timing Reality Check**: Notice that the morning southbound Reunification Express trains (SE3, SE19, SE1) pass through Dong Hoi Station between **04:57 and 07:33** (having departed Hanoi the night before), followed by an afternoon gap until **Train SE7 at 16:27** and **Train SE5 at 18:11**. If you want to catch the **07:33 SE1 train**, depart Phong Nha by private taxi around **06:00**. Otherwise, spend the morning visiting a cave in Phong Nha, take an afternoon **Bus B4 or a 14:45 taxi** to Dong Hoi, and board the **16:27 SE7** (or **18:11 SE5**) train into Hue!
 
 ---
 

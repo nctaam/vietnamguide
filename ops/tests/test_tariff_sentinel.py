@@ -1224,6 +1224,89 @@ class TariffSentinelTests(unittest.TestCase):
             clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
             self.assertTrue(clean_res['passed'], f"Valid Round 17 copy triggered false positive: {clean_res}")
 
+    def test_round18_parser_hardening_and_ground_truth_drifts(self):
+        """Regression test for Round 18: html_to_sentinel_text must strip <script>/<style> bodies and quoted '>' in HTML attributes, audit_live_db_posts must catch dead external <a href> URLs, and Round 18 guards must catch Vietnamese-diacritic statutes, wrong phones, Dong Hoi->Hue rail times, Tet 20% refund, Trang An/Ninh Binh/Hue/Bai Tu Long errors, South Korea IDP, and leaked draft notes without false positives."""
+        from ops.tariff_sentinel import html_to_sentinel_text, audit_live_db_posts
+
+        # 1. Parser hardening: <script>/<style> stripping & quoted '>' inside attributes
+        tricky_html = (
+            '<style>.vg-card { content: "Decree 13/2023/ND-CP"; }</style>'
+            '<script>const legacy = "0296 3866 211";</script>'
+            '<p data-label="age > 12" title="A -> B">Clean visible copy for ages 12+.</p>'
+        )
+        flat = html_to_sentinel_text(tricky_html)
+        self.assertNotIn('Decree 13/2023/ND-CP', flat)
+        self.assertNotIn('0296 3866 211', flat)
+        self.assertNotIn('12">', flat)
+        self.assertIn('Clean visible copy for ages 12+.', flat)
+
+        # 2. Live DB external href dead-URL detection (previously invisible after tag stripping)
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+            mini_reg = Path(tmpdir) / 'route_registry.json'
+            mini_reg.write_text(json.dumps({'routes': []}), encoding='utf-8')
+
+            live_bad = audit_live_db_posts(
+                [
+                    {
+                        'ID': '997',
+                        'uri': 'destinations/dead-url-test',
+                        'post_title': 'Dead External URL Test',
+                        'post_content': (
+                            '<p>See <a href="https://www.unesco.org/en/mab/kien-giang">UNESCO Kien Giang</a>, '
+                            '<a href="https://www.unesco.org/en/mab/cat-ba">UNESCO Cat Ba</a>, '
+                            '<a href="https://www.unesco.org/en/mab/cu-lao-cham-hoi">UNESCO Cu Lao Cham</a>, '
+                            '<a href="https://danangairport.vn/en">Da Nang Airport</a>, and '
+                            '<a href="https://www.aboutads.info">aboutads.info</a>.</p>'
+                            '<img src="/wp-content/uploads/editorial-2026/a.jpg">'
+                        ),
+                    }
+                ],
+                registry_path=mini_reg,
+                min_editorial_images=1,
+            )
+            self.assertFalse(live_bad['passed'])
+            self.assertEqual(len(live_bad['drifts']), 5, f"Expected 5 dead external URL drifts, got: {live_bad['drifts']}")
+
+            # 3. Round 18 drift guards (Vietnamese diacritic statutes + phones + schedules + arithmetic + leaked drafts)
+            (tmp_content / 'round18_drifts.md').write_text(
+                "Theo Nghị định 49/2017/NĐ-CP và Nghị định 13/2023/NĐ-CP và Thông tư 19/2016/TT-NHNN và Thông tư 35/2017/TT-BQP và Nghị định 100/2019/NĐ-CP.\n"
+                "Ministry of Information and Communications regulations apply; Quang Nam Department of Culture oversees tickets; Department of Transport / CSGT handles conversion.\n"
+                "30k VND for Dien Bien Phu Victory Museum.\n"
+                "Route 2 (Kong Skull Island film set & 4 caves, 2.5 hours).\n"
+                "An Giang Hospital 0296 3866 451, Police 0296 3866 211, Bao Lac 0206 3870 244, Thuong Nga 0962 111 247, Bac Lieu Taxi 0291 392 9292, Viet Tan 0260 3911 911, Thao Nga 0296 386 8868, Thinh Phat 1900 6681, Quang Nghi (0915 448 933), Soc Trang Taxi (0299 383 8383).\n"
+                "Train SE5: Departs Dong Hoi at 01:45 AM; Train SE3: Departs 06:10 AM; Train SE19: Departs 06:45 AM.\n"
+                "Peak ticket return fee is 20% under railway regulation.\n"
+                "2.5 to 3-hour circuit (250,000 VND). Children 1.0m-1.4m: 120,000 VND. 400,000 VND (Trang An + Hang Mua). 420,000 VND (saves 60,000 VND). Route 4 Bai Tu Long Sightseeing Permit | 250,000 VND day.\n"
+                "Countries Issuing ONLY 1949 Geneva IDPs (100% Invalid in Vietnam): United States, Australia, Canada, and South Korea.\n"
+                "Search evidence shaping this draft: Recent Search Console data for vietnamguide.net shows queries. Keep the final recommendation in WordPress. Manual check before publishing.\n",
+                encoding='utf-8',
+            )
+            bad_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(bad_res['passed'])
+            self.assertGreaterEqual(len(bad_res['drifts']), 14, f"Expected >= 14 Round 18 drifts, got: {bad_res['drifts']}")
+
+            # 4. Remediated Round 18 copy must pass with zero false positives
+            (tmp_content / 'round18_drifts.md').write_text(
+                "Theo Nghị định 163/2024/NĐ-CP, Luật 91/2025/QH15, Thông tư 18/2024/TT-NHNN, Nghị định 288/2025/NĐ-CP và Nghị định 168/2024/NĐ-CP.\n"
+                "Ministry of Science and Technology (formerly Ministry of Information and Communications) regulations apply; Da Nang City Department of Culture oversees tickets; Provincial Traffic Police (Phong CSGT, transferred from former So GTVT) handles conversion.\n"
+                "100,000 VND for Dien Bien Phu Victory Museum with Panorama; 20,000 VND for A1 Hill.\n"
+                "Route 2 (4 caves and 3 temples, 2.5 hours; the temporary Kong film set was dismantled in 2019).\n"
+                "An Giang Hospital 0296 3569 568, Police 113, Bao Lac Hospital 0206 3870 301, Thuong Nga 0989 151 838, Bac Lieu Taxi 0291 3922 922, Viet Tan 0260 3913 999, Manh Viet 1900 636 499, Quang Nghi 0917 744 733, Cau Me 0915 448 933, Mekong Taxi 0299 383 8383, Soc Trang Taxi 0299 3663 939.\n"
+                "Train SE3 departs Dong Hoi ~04:57-05:20; Train SE19 ~05:28; Train SE1 ~07:33; Train SE7 ~16:27; Train SE5 ~18:11.\n"
+                "Peak Tet DSVN ticket refund/exchange fee is 30% under railway regulation.\n"
+                "2.5 to 3-hour circuit (300,000 VND). Children 1.0m-1.3m: 150,000 VND. 450,000 VND (Trang An + Hang Mua). 420,000 VND (saves 80,000 VND). Route 4 Bai Tu Long Sightseeing Permit | 200,000 VND day.\n"
+                "South Korea holds a bilateral IDP recognition agreement with Vietnam (effective July 23, 2023).\n"
+                "Verify live timetables directly with operators before booking.\n"
+                "Links: https://www.unesco.org/en/networking/kien-giang https://www.unesco.org/en/networking/cat-ba https://www.unesco.org/en/networking/cu-lao-cham-hoi-an https://danangairportonline.com/ https://optout.aboutads.info/\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 18 copy triggered false positive: {clean_res}")
+
 
 if __name__ == '__main__':
     unittest.main()

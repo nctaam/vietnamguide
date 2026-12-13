@@ -213,7 +213,7 @@ Use the reference table below to verify exact 2026 room tariffs, point-to-point 
 | **Dong Bao & Hai Chau Hotels** (Town Core) | `0.4 km` from Chau Doc Market | `5 mins` walk | `300,000–650,000 VND` (`$12–$26 USD`) | `1.5 km` (`6 mins`, `35,000 VND` taxi) from Chau Doc Floating Market |
 | **Victoria Nui Sam Lodge** (Sam Mountain) | `6 km` southwest via QL91 + `3.5 km` ascent | `15 mins` by taxi | `1,600,000–3,000,000 VND` (`$64–$120 USD`) | `80,000–110,000 VND` (`$3.20–$4.40 USD`) Mai Linh taxi from town |
 | **Sam Mountain Cable Car** (*Cáp treo Núi Sam*) | `5.5 km` southwest of Chau Doc | `12 mins` by car | `150,000 VND` (`$6.00 USD`) round-trip | Operates `24 hours` during peak pilgrimage days; `10 mins` ride |
-| **Tra Su Cajuput Forest Eco-Homestays** | `22 km` south of Sam Mountain (`28 km` from town) | `35 mins` by car | `250,000–450,000 VND` (`$10–$18 USD`) | Forest entry `100,000 VND` + motorboat & paddle sampan `100,000 VND` |
+| **Tra Su Cajuput Forest Eco-Homestays** | `22 km` south of Sam Mountain (`28 km` from town) | `35 mins` by car | `250,000–450,000 VND` (`$10–$18 USD`) | Forest entry `120,000 VND` + motorboat `80,000 VND` (`200,000 VND` combo; optional paddle sampan `+70,000 VND`) |
 | **Cam Mountain Cable Car & Resorts** (*Núi Cấm*) | `37 km` south of Chau Doc via DT948 | `50 mins` by car | `220,000–350,000 VND` (`$8.80–$14 USD`) ticket | `710 m` elevation; hillside guesthouses `300,000–750,000 VND` (`$12–$30 USD`) |
 | **Long Xuyen Central Hotels** (Hoa Binh / Lara) | `62 km` southeast via QL91 highway | `1.5 hours` by bus | `400,000–1,200,000 VND` (`$16–$48 USD`) | `5 km` (`10 mins`) to O Moi Pier for `05:30` floating market sampans |
 
@@ -228,8 +228,8 @@ TACTICAL CONTACT DIRECTORY
 ----------------------------------------------------------------------------------------
 Service Provider            Location                  Contact Number
 ----------------------------------------------------------------------------------------
-An Giang Regional Hospital  Chau Doc City Center      Emergency: 0296 3866 451 (24/7)
-Chau Doc Tourist Police     Tran Hung Dao Wharf       0296 3866 211
+An Giang Regional Hospital  917 Ton Duc Thang, Chau Doc Emergency: 0296 3569 568 / 0969 861 919 (24/7)
+Police / Tourist Support    Chau Doc & An Giang Desk    Emergency: 113 / Tourism Center: 0296 3952 920
 Futa Bus Chau Doc Office    Ton Duc Thang Terminal    1900 6067
 Hang Chau Speedboat Office  Le Loi Wharf, Chau Doc    0296 3562 771
 ----------------------------------------------------------------------------------------

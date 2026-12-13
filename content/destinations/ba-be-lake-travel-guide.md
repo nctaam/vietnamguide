@@ -130,7 +130,7 @@ Through the National Park Visitor Center or licensed homestays, hikers can hire 
 ```
 HANOI TO BA BE NATIONAL PARK TRANSIT VECTORS (220 KM)
 ├── Vector A: Direct 9-Seat DCar Limousine Van (Fastest & Most Convenient)
-│   ├── Operators: Thuong Nga Limousine (Hotline: 0962 111 247), An Binh Limousine
+│   ├── Operators: Thuong Nga Limousine (Hotline: 0989 151 838 / 0973 136 668), An Binh Limousine
 │   ├── Origin: Hanoi Old Quarter hotel pickup (06:30–07:00 & 13:00) or Noi Bai Airport (08:00)
 │   ├── Routing: CT07 Hanoi–Thai Nguyen Expressway (70 km) -> QL3 -> DT258 via Cho Ra -> Pac Ngoi
 │   ├── Transit Time: 4.5 hours to 5.0 hours (including one 20-minute rest stop in Thai Nguyen)

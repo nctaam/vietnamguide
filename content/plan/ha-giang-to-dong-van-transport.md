@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1626
+word_count: 1627
 ---
 # Ha Giang to Dong Van Transport (2026): Bus vs Motorbike
 
@@ -61,8 +61,8 @@ Public routes originate at Ha Giang Provincial Bus Station (Bến xe khách Hà 
 
 Three primary transport companies run daily departures on the Ha Giang–Dong Van corridor:
 
-1. **Quang Nghi Transport (Nhà xe Quang Nghị, Hotline `0915 448 933`):** Operates 16-seat Ford Transit vans (150,000 VND / $6.00 USD) and 9-seat VIP Limousines (200,000 VND to 250,000 VND / $8.00 to $10.00 USD) at 07:00, 08:30, 13:00, and 14:30, with free hostel pickups in Ha Giang City.
-2. **Cau Me Bus Company (Nhà xe Cầu Mè):** Runs 29-seat County coasters departing Cau Me Terminal at 05:00, 06:30, and 11:30 daily for 120,000 VND ($4.80 USD) paid in cash on board.
+1. **Quang Nghi Transport (Nhà xe Quang Nghị, Hotline `0917 744 733` / `0949 744 733`):** Operates 16-seat Ford Transit vans (150,000 VND / $6.00 USD) and 9-seat VIP Limousines (200,000 VND to 250,000 VND / $8.00 to $10.00 USD) at 07:00, 08:30, 13:00, and 14:30, with free hostel pickups in Ha Giang City.
+2. **Cau Me Bus Company (Nhà xe Cầu Mè, Hotline `0915 448 933`):** Runs 29-seat County coasters departing Cau Me Terminal at 05:00, 06:30, and 11:30 daily for 120,000 VND ($4.80 USD) paid in cash on board.
 3. **A Sinh & Ngoc Cuong (Nhà xe A Sinh / Ngọc Cường):** Depart at 07:30 and 12:30 from Cau Me Station for 130,000 VND to 150,000 VND ($5.20 to $6.00 USD), pausing at Km 0 to collect pre-booked riders.
 
 Local County buses double as highland freight carriers. Conductors load produce sacks and hardware parts into the rear bay, pausing for 3 minutes at markets in Tam Son and Yen Minh. Expect sharp lateral swaying across more than 120 hairpin turns. Take motion sickness medication 45 minutes before departure and reserve Seat 1 or Seat 2 behind the driver.

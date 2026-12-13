@@ -497,6 +497,90 @@ function Find-PublicRawTextEnd {
     return $null
 }
 
+function Convert-MediaTagFetchAttributes {
+    param([string]$TagToken)
+
+    # Attribute-aware neutralization: rename only real attribute names (src, srcset, poster)
+    # outside quoted attribute values so alt="check src=foo" is never corrupted.
+    $Length = $TagToken.Length
+    $Output = [System.Text.StringBuilder]::new($Length + 32)
+    $Pos = 0
+
+    # Copy opening '<tagName'
+    $HeaderMatch = [regex]::Match($TagToken, '^<\s*[A-Za-z][A-Za-z0-9:-]*')
+    if (-not $HeaderMatch.Success) {
+        return $TagToken
+    }
+    [void]$Output.Append($HeaderMatch.Value)
+    $Pos = $HeaderMatch.Length
+
+    while ($Pos -lt $Length) {
+        $Ch = $TagToken[$Pos]
+        if ([char]::IsWhiteSpace($Ch)) {
+            [void]$Output.Append($Ch)
+            $Pos++
+            continue
+        }
+        if ($Ch -eq '>' -or ($Ch -eq '/' -and ($Pos + 1) -lt $Length -and $TagToken[$Pos + 1] -eq '>')) {
+            [void]$Output.Append($TagToken.Substring($Pos))
+            break
+        }
+
+        # Read attribute name
+        $NameStart = $Pos
+        while ($Pos -lt $Length -and -not [char]::IsWhiteSpace($TagToken[$Pos]) -and $TagToken[$Pos] -notin @('=', '>', '/')) {
+            $Pos++
+        }
+        $AttrName = $TagToken.Substring($NameStart, $Pos - $NameStart)
+
+        # Preserve any whitespace before '='
+        $WsStart = $Pos
+        while ($Pos -lt $Length -and [char]::IsWhiteSpace($TagToken[$Pos])) {
+            $Pos++
+        }
+        $WsBeforeEq = $TagToken.Substring($WsStart, $Pos - $WsStart)
+
+        if ($Pos -lt $Length -and $TagToken[$Pos] -eq '=') {
+            if ($AttrName -imatch '^(?:src|srcset|poster)$') {
+                [void]$Output.Append('data-vg-inert-' + $AttrName)
+            } else {
+                [void]$Output.Append($AttrName)
+            }
+            [void]$Output.Append($WsBeforeEq)
+            [void]$Output.Append('=')
+            $Pos++
+
+            while ($Pos -lt $Length -and [char]::IsWhiteSpace($TagToken[$Pos])) {
+                [void]$Output.Append($TagToken[$Pos])
+                $Pos++
+            }
+            if ($Pos -lt $Length -and ($TagToken[$Pos] -eq '"' -or $TagToken[$Pos] -eq "'")) {
+                $Quote = $TagToken[$Pos]
+                $ValStart = $Pos
+                $Pos++
+                while ($Pos -lt $Length -and $TagToken[$Pos] -ne $Quote) {
+                    $Pos++
+                }
+                if ($Pos -lt $Length) {
+                    $Pos++
+                }
+                [void]$Output.Append($TagToken.Substring($ValStart, $Pos - $ValStart))
+            } else {
+                $ValStart = $Pos
+                while ($Pos -lt $Length -and -not [char]::IsWhiteSpace($TagToken[$Pos]) -and $TagToken[$Pos] -ne '>') {
+                    $Pos++
+                }
+                [void]$Output.Append($TagToken.Substring($ValStart, $Pos - $ValStart))
+            }
+        } else {
+            [void]$Output.Append($AttrName)
+            [void]$Output.Append($WsBeforeEq)
+        }
+    }
+
+    return $Output.ToString()
+}
+
 function Convert-PublicHtmlForMshtml {
     param(
         [string]$Html,
@@ -596,11 +680,7 @@ function Convert-PublicHtmlForMshtml {
             } elseif (-not $IsClosing -and $TagName -in @('img', 'source', 'video', 'audio')) {
                 # Neutralize media fetch attributes before loading into Windows MSHTML HTMLFile so legacy Trident
                 # does not fetch or decode remote WebP/JPEG images (preventing spurious libjpeg stderr errors).
-                $InertMediaToken = [regex]::Replace(
-                    $Token,
-                    '(?i)(\s)(srcset|src|poster)(\s*=)',
-                    '$1data-vg-inert-$2$3'
-                )
+                $InertMediaToken = Convert-MediaTagFetchAttributes -TagToken $Token
                 [void]$Output.Append($InertMediaToken)
             } else {
                 [void]$Output.Append($Token)
@@ -938,6 +1018,15 @@ if ($MediaInertConverted -match '(?i)<(?:img|source)\b[^>]*\s(?:src|srcset)\s*='
 $MediaInertSnapshot = Get-PublicDomSnapshot -Label 'MSHTML media neutralization fixture' -Html $MediaInertProbeHtml
 if ($null -eq $MediaInertSnapshot -or ($MediaInertSnapshot.Ids -join ',') -ne 'hero-img') {
     $Failures.Add('MSHTML media neutralization fixture lost element id inventory')
+}
+$MediaQuotedAttrHtml = '<html><body><img id="quoted-attr-img" alt="diagram src=foo srcset=bar poster=baz" src="https://vietnamguide.net/a.jpg" srcset="https://vietnamguide.net/a.jpg 1x"></body></html>'
+$MediaQuotedAttrConverted = Convert-PublicHtmlForMshtml -Html $MediaQuotedAttrHtml -NavMarker 'media-quoted-attr-probe'
+if (
+    -not $MediaQuotedAttrConverted.Contains('alt="diagram src=foo srcset=bar poster=baz"') `
+        -or -not $MediaQuotedAttrConverted.Contains('data-vg-inert-src="https://vietnamguide.net/a.jpg"') `
+        -or -not $MediaQuotedAttrConverted.Contains('data-vg-inert-srcset="https://vietnamguide.net/a.jpg 1x"')
+) {
+    $Failures.Add('MSHTML media neutralization corrupted quoted attribute text or missed real fetch attributes')
 }
 
 $CssFixtureSpec = $ExpectedAssets.css

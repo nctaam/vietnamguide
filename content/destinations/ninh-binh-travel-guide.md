@@ -73,10 +73,10 @@ Departing directly from the center of Tam Coc village along the Ngo Dong River:
 | :--- | :--- | :--- | :--- |
 | **Hanoi ⇄ Ninh Binh Transit** | 340,000 VND ($13.60) return van | 400,000 VND ($16.00) VIP limousine | 440,000 VND ($17.60) limousine / train |
 | **Accommodation** | 0 VND | 850,000 VND ($34.00) 1 night bungalow | 3,200,000 VND ($128.00) 2 nights resort |
-| **Boat & Sightseeing Tickets** | 400,000 VND (Trang An + Hang Mua) | 420,000 VND (Trang An + Hang Mua + Hoa Lu) | 770,000 VND (add Tam Coc + Van Long) |
+| **Boat & Sightseeing Tickets** | 450,000 VND (Trang An + Hang Mua) | 470,000 VND (Trang An + Hang Mua + Hoa Lu) | 820,000 VND (add Tam Coc + Van Long) |
 | **Local Bike / Scooter / Taxi** | 150,000 VND (2 Grab/taxi hops) | 150,000 VND (scooter + fuel + parking) | 300,000 VND (2 days scooter + parking) |
 | **Meals & Goat Specialties** | 220,000 VND (lunch + coffee) | 480,000 VND (3 meals + Com Chay) | 950,000 VND (6 meals + drinks) |
-| **Total Per Person** | **1,110,000 VND ($44.40)** | **2,300,000 VND ($92.00)** | **5,660,000 VND ($226.40)** |
+| **Total Per Person** | **1,160,000 VND ($46.40)** | **2,350,000 VND ($94.00)** | **5,710,000 VND ($228.40)** |
 
 ## On-the-Ground Pro-Tips & Regional Dining
 

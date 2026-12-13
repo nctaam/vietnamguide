@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-23"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
-word_count: 3096
+word_count: 3090
 ---
 # Mekong Delta Travel Guide: Day Trip, Overnight or Skip?
 
@@ -91,9 +91,9 @@ Located in Tinh Bien District 28 km southwest of Chau Doc (40 minutes by taxi, 3
 
 Operating daily from 06:30 to 17:30, Tra Su charges a tiered tariff:
 
-- **Entrance and 500 meters Bamboo Bridge Walk**: 100,000 VND to 120,000 VND ($4.00 to $4.80 USD) per adult; free for children under 1.3 meters.
+- **Entrance and 500 meters Bamboo Bridge Walk**: 120,000 VND ($4.60 USD) per adult; free for children under 1.3 meters.
 
-- **Motorboat (Tắc Ráng) & Hand-Rowed Sampan Combo**: 100,000 VND to 130,000 VND ($4.00 to $5.20 USD) per person for a 50 minutes circuit (3.5 km by narrow motorboat followed by 25 minutes silently gliding through the inner duckweed sanctuary on a 4-seat paddleboat).
+- **Motorboat (Tắc Ráng) & Optional Hand-Rowed Sampan**: 80,000 VND ($3.10 USD) per person for the motorboat circuit (`200,000 VND` combined with gate entry), plus an optional 70,000 VND ($2.70 USD) per person for a 25-minute silent glide through the inner duckweed sanctuary on a 4-seat hand-rowed sampan.
 
 - **25 meters Observation Tower Telescope**: 10,000 VND ($0.40 USD) for panoramic views across the 845-hectare canopy out to Sam Mountain (284 meters elevation) and Cam Mountain (710 meters elevation).
 

@@ -31,7 +31,7 @@ Travelers moving 115 kilometers westward from Can Tho to Rach Gia choose between
 | **Rented Motorbike** | Ninh Kieu rental shops (150,000 VND / $6.00 USD day) | Independent departure via QL91 & QL80 | Port overnight parking lot (25,000 VND / $1.00 USD) | 3.0 hours to 3.5 hours | 50,000 VND to 65,000 VND ($2.00 to $2.60 USD) fuel | Flexible daylight hours |
 
 > [!IMPORTANT]
-> Maritime safety rules enforced by the Kien Giang Port Authority require high-speed ferry operators to close passenger check-in manifests **30 minutes to 45 minutes before departure**. If your Phu Quoc Express or Superdong boat leaves Rach Gia Port at 08:30 AM, you must present your physical passport at the pier gate by 07:45 AM.
+> Maritime safety rules enforced by the An Giang (formerly Kien Giang) Port Authority require high-speed ferry operators to close passenger check-in manifests **30 minutes to 45 minutes before departure**. If your Phu Quoc Express or Superdong boat leaves Rach Gia Port at 08:30 AM, you must present your physical passport at the pier gate by 07:45 AM.
 
 ---
 
@@ -111,7 +111,7 @@ Interprovincial coaches terminate at **Bến xe Rạch Giá** (260A Mai Thị H�
 |                   RACH GIA PASSENGER PORT (BEN TAU RACH GIA)                      |
 |                                                                                   |
 |  [Superdong High-Speed Ferries]             [Phu Quoc Express 5-Star Catamarans]  |
-|  14 Nguyen Cong Tru | Tel: 0297 3877 742    Harbor Pier 2 | Tel: 0989 566 889     |
+|  14 Nguyen Cong Tru | Tel: 0297 3877 742    Harbor Pier 2 | Tel: 0901 868 871     |
 |                                                                                   |
 |  --> Rach Gia to Phu Quoc (120 km / 2.5h)   --> Rach Gia to Phu Quoc (120 km / 2.25h)
 |      Depart: 07:00 | 08:10 | 10:40 | 13:10      Depart: 07:30 | 08:30 | 10:30 | 13:30

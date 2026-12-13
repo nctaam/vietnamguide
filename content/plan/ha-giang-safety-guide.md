@@ -6,8 +6,8 @@ description: "Authoritative Ha Giang safety guide: evaluate easy rider vs self-d
 travel_cluster: "northern_highlands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1686
+reading_time_minutes: 9
+word_count: 1718
 ---
 # Ha Giang Loop Safety Guide (2026): Decree 168 Fines, 1968 IDP Rules & Easy Riders
 
@@ -32,8 +32,8 @@ The single most dangerous myth circulating in Hanoi backpacker hostels is that *
 
 ### Why 1949 Geneva IDPs (US, Australia, Canada) Are Invalid
 Vietnam ratified the **1968 Vienna Convention on Road Traffic**, not the earlier 1949 Geneva Convention. Under **Ministry of Public Security Circular 12/2025/TT-BCA** (effective February 28, 2025, replacing Circular 29/2015/TT-BGTVT), a foreign driver's license is only valid in Vietnam if accompanied by a physical **1968 Vienna Convention IDP booklet** (which remains valid for up to 3 years and lists categories `A1` and `A` on the inner French-language page) AND your original plastic home-country license showing an active motorcycle endorsement.
-- **Countries Issuing Valid 1968 Vienna IDPs**: **France, Germany, Italy, Switzerland, Austria, Poland, Belgium, Sweden, Norway, Finland, Denmark, South Africa, Thailand, and the Philippines** (plus UK residents who specifically obtain a 1968 IDP from the Post Office/PayPoint rather than a 1949 permit, provided they hold a full UK Category A motorcycle license).
-- **Countries Issuing ONLY 1949 Geneva IDPs (100% Invalid in Vietnam)**: **United States (`AAA`), Australia (`AAA`), Canada (`CAA`), New Zealand (`AA`), Ireland, Japan, Singapore, and South Korea**. Citizens of these countries have **zero legal pathway** to ride a gas motorbike in Vietnam on a tourist e-Visa.
+- **Countries Issuing Valid 1968 Vienna IDPs (Plus South Korea Bilateral Pact)**: **France, Germany, Italy, Switzerland, Austria, Poland, Belgium, Sweden, Norway, Finland, Denmark, South Africa, Thailand, and the Philippines** (plus UK residents who specifically obtain a 1968 IDP from the Post Office/PayPoint alongside a full UK Category A motorcycle license, and **South Korean** license holders whose Korean-issued IDP is recognized in Vietnam for up to 1 year under the **Vietnam–South Korea bilateral IDP agreement effective July 23, 2023** when paired with the original Korean license).
+- **Countries Issuing ONLY 1949 Geneva IDPs (100% Invalid in Vietnam)**: **United States (`AAA`), Australia (`AAA`), Canada (`CAA`), New Zealand (`AA`), Ireland, Japan, and Singapore**. Citizens of these countries have **zero legal pathway** to ride a gas motorbike in Vietnam on a tourist e-Visa.
 
 ### Beware of the "Instant Online IDP" Scam
 Dozens of slick Instagram ads and hostel posters sell **"International Drivers Association" (`IDA`) or "Digital IDP" cards** for `$35–$55 USD`, promising instant PDF approval in 10 minutes. These are **unofficial private translations with zero legal standing**. Ha Giang traffic police (`Cảnh Sát Giao Thông`) confiscate fake online IDP cards on sight and issue the full unlicensed vehicle penalty.

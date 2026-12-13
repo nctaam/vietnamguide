@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1522
+word_count: 1532
 ---
 # Where to Stay in Bao Lac: Transit Hotels & Lolo Homestays
 
@@ -123,7 +123,7 @@ Beginning at 15:00 on the afternoon *before* a market day (Lunar days 4, 9, 14, 
 
 - **Verified Motorcycle Mechanics on QL34**: Three repair bays sit within 300 meters of the Bao Lac bridge (including **Dung Motorbike Repair**, open 06:30 to 20:00). Punctured inner-tube replacement costs **80,000 VND to 110,000 VND ($3.20 to $4.40 USD)**; 1-liter Castrol or Honda 10W-30 oil changes cost **100,000 VND to 130,000 VND ($4.00 to $5.20 USD)**; front or rear brake pad replacement before tackling the 14 tiers of Khau Coc Cha Pass costs **90,000 VND to 120,000 VND ($3.60 to $4.80 USD)**.
 - **Unlicensed Bridge Touts for Khuoi Khon**: Freelance touts waiting at the DT217 turnoff frequently wave down foreign riders claiming that Bản Khuổi Khon requires a mandatory 350,000 VND to 500,000 VND ($14.00 to $20.00 USD) entry permit or guide fee. This is false: entering Khuoi Khon Village is **0 VND ($0.00 USD)**, and Google Maps pins the exact 9-kilometer road. Ride up independently and pay your 150,000 VND ($6.00 USD) bed fee and 150,000 VND ($6.00 USD) dinner fee directly to your Black Lolo host family.
-- **Medical Clinic, Cash ATMs & Wet-Gear Drying**: **Bao Lac District General Hospital** (*Bệnh viện Đa khoa Huyện Bảo Lạc*) operates a 24-hour emergency room in Khu 1 (phone `0206 3870 244`) for road rash or sprains, charging 100,000 VND to 250,000 VND ($4.00 to $10.00 USD) for wound dressing. Cash is essential across the district because neither Khuoi Khon homestays nor Petrolimex Station No. 34 accept foreign Visa or Mastercard payments; withdraw 2,000,000 VND ($80.00 USD) to 3,000,000 VND ($120.00 USD) at the **Agribank ATM** along Tran Hung Dao Street before 20:00. If you arrive soaked after a 2-hour cloudburst in the Gam River canyon, Sunny Hotel and Viet Hoang Hotel rent portable electric clothes dryers for 40,000 VND ($1.60 USD) overnight so your riding boots and gloves dry by 06:30.
+- **Medical Clinic, Cash ATMs & Wet-Gear Drying**: **Bao Lac General Hospital / Medical Center** (*Bệnh viện / Trung tâm Y tế Bảo Lạc*, upgraded 110-bed facility inaugurated December 2026) operates a 24-hour emergency room in Khu 1 (phone `0206 3870 301`, hotline `096 539 1818`, emergency `115`) for road rash or sprains, charging 100,000 VND to 250,000 VND ($4.00 to $10.00 USD) for wound dressing. Cash is essential across the district because neither Khuoi Khon homestays nor Petrolimex Station No. 34 accept foreign Visa or Mastercard payments; withdraw 2,000,000 VND ($80.00 USD) to 3,000,000 VND ($120.00 USD) at the **Agribank ATM** along Tran Hung Dao Street before 20:00. If you arrive soaked after a 2-hour cloudburst in the Gam River canyon, Sunny Hotel and Viet Hoang Hotel rent portable electric clothes dryers for 40,000 VND ($1.60 USD) overnight so your riding boots and gloves dry by 06:30.
 
 ---
 

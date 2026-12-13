@@ -93,7 +93,7 @@ Connecting to Bac Lieu is straightforward via land transit:
 * **Bac Lieu Interprovincial Bus Station (`Bến xe Bạc Liêu`)**: Situated on **National Highway 1A**, approximately **3.5 km** northwest of the old market. FUTA Bus Lines operates free shuttle minibuses (`Xe trung chuyển`) delivering passengers straight to hotel doors within Ward 1, Ward 3, and Ward 7.
 * **Direct Coach Options from Saigon**: Sleeper coaches operated by **Phuong Trang**, **Tuan Hiep**, and **Tri Nhan** depart Ho Chi Minh City regularly. Travel time takes **5 hours 30 minutes to 6 hours**. Limousine 22-cabin sleeper tickets cost **290,000–340,000 VND ($11.60–$13.60 USD)**.
 * **Connecting to Ca Mau & Can Tho**: Regional buses to Ca Mau (**65 km**, **1 hour 30 minutes**) leave every **20 minutes** for **60,000–80,000 VND**. Vans north to Can Tho (**110 km**, **2 hours 15 minutes**) run continuously for **110,000–130,000 VND**.
-* **Local Metered Taxis**: **Mai Linh Taxi (`0291 385 8585`)** and **Bac Lieu Taxi (`0291 392 9292`)** operate metered fleets. Base flag drops start at **12,000 VND**, followed by **15,500 VND** per km.
+* **Local Metered Taxis**: **Mai Linh Taxi (`1055` / `0291 385 8585`)** and **Bac Lieu Taxi (`0291 3922 922`)** operate metered fleets. Base flag drops start at **12,000 VND**, followed by **15,500 VND** per km.
 
 ---
 

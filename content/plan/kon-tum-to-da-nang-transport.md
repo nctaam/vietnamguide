@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1498
+word_count: 1491
 ---
 # Kon Tum to Da Nang Transport (2026): Bus vs Car
 
@@ -21,7 +21,7 @@ Travelers in 2026 choose between two primary public vehicle configurations (dayt
 
 | Transport Mode | Primary Operators | Departure Slots | Travel Time | 2026 Fare (VND) | 2026 Fare (USD) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **9/11-Seat VIP Limousine** | Minh Quoc, Viet Tan Phat | 07:00–08:00 & 19:30–20:30 | 5.5–6.5 hours | 280,000–350,000 VND | $11.20–$14.00 USD |
+| **9/11-Seat VIP Limousine** | Minh Quoc, Viet Tan | 07:00–08:00 & 19:30–20:30 | 5.5–6.5 hours | 280,000–350,000 VND | $11.20–$14.00 USD |
 | **34-Berth Limousine Sleeper** | Minh Quoc, Mai Linh Express | 19:00–20:30 (Overnight) | 6.5–7.5 hours | 280,000–330,000 VND | $11.20–$13.20 USD |
 | **40-Berth Standard Sleeper** | Viet Tan, Phuc Thuan Thao | 18:30–20:00 (Overnight) | 7.0–8.0 hours | 230,000–280,000 VND | $9.20–$11.20 USD |
 | **Private 4-Seat Sedan** | Local Charter (QL14 or QL24) | Flexible (06:00–14:00 best) | 5.5–6.0 hours | 2,900,000–3,200,000 VND | $116.00–$128.00 USD |
@@ -57,7 +57,7 @@ For daytime travelers who want to watch the dramatic transition from highland co
 ### Leading Operators and 2026 Schedules
 
 - **Minh Quoc Limousine (0260 3855 855):** Kon Tum's flagship locally owned transport company, headquartered at 647 Nguyen Hue Street, Kon Tum City. The dispatcher runs daytime VIP limousine vans departing Kon Tum between 07:00 and 08:00 (arriving in Da Nang by 13:00 to 14:00) as well as evening departures at 19:30 and 20:00. Fares are 300,000 to 350,000 VND ($12.00 to $14.00 USD) for leather massage-chair middle rows (Seats 3 to 6) and 280,000 VND ($11.20 USD) for front or rear bench seats.
-- **Viet Tan Phat / Viet Tan (0260 3911 911):** Operates both morning 07:30 limousine shuttles (280,000 to 320,000 VND / $11.20 to $12.80 USD) and evening sleeper coaches.
+- **Viet Tan (`Nhà xe Việt Tân`, `0260 3913 999` / `0260 3911 888`):** Operates both morning 07:30 limousine shuttles (280,000 to 320,000 VND / $11.20 to $12.80 USD) and evening sleeper coaches.
 - **Mang Den–Da Nang Direct Limousines (Quoc Dat, Phuong Thu):** If you are staying up in Mang Den rather than downtown Kon Tum, dedicated 9-seat limousines depart Mang Den town at 08:00, 13:00, and 20:00 via the QL24 Violak Pass + CT01 Expressway route (320,000 to 350,000 VND / $12.80 to $14.00 USD, 5 to 5.5 hours).
 
 ### Pickup and Drop-Off Logistics
@@ -92,5 +92,5 @@ For groups of three to six travelers, or anyone connecting directly to an aftern
 ## Step-by-Step Booking & Mountain Pass Protocol
 
 1. **Select Daytime Limousine Over Night Bus if Motion-Sick:** The 27 km concrete descent of Lo Xo Pass involves dozens of tight curves through Song Thanh Nature Reserve. Booking a morning 07:30 VIP limousine (Seats 3, 4, or 5) reduces motion sickness compared to riding an upper-tier sleeper bunk in pitch darkness.
-2. **Confirm Your Da Nang Drop-Off Zone Before Boarding:** Da Nang Central Bus Station (185 Ton Duc Thang Street) lies 8 km northwest of My Khe Beach and 32 km northwest of Hoi An Ancient Town. Ask Minh Quoc or Viet Tan Phat dispatchers to put you on their free downtown shuttle van to avoid a 130,000 VND ($5.20 USD) taxi fare from the bus terminal.
+2. **Confirm Your Da Nang Drop-Off Zone Before Boarding:** Da Nang Central Bus Station (185 Ton Duc Thang Street) lies 8 km northwest of My Khe Beach and 32 km northwest of Hoi An Ancient Town. Ask Minh Quoc or Viet Tan dispatchers to put you on their free downtown shuttle van to avoid a 130,000 VND ($5.20 USD) taxi fare from the bus terminal.
 3. **Carry a Light Hoodie for the Overnight Cabin:** Sleeper coaches set cabin air-conditioning to 20°C (68°F) while crossing the 1,050m summit of Lo Xo Pass at midnight, and the provided thin fleece blanket rarely covers tall passengers.

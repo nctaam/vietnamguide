@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1583
+word_count: 1595
 ---
 # Can Tho to Chau Doc Transport: Bus, Limousine, and Cambodia Speedboat Guide
 
@@ -30,8 +30,8 @@ Choosing transport depends on whether you stay in Chau Doc or connect directly w
 | Intercity Bus/Coach  | FUTA (Phuong Trang)| 130,000–150,000 VND| 3.0 – 3.5 hours | Ben xe Can Tho to  | Solo travelers, |
 | (Seater / Sleeper)   | Hue Nghia          | ($5.20 – $6.00)    |                 | Ben xe Chau Doc    | budget backpack |
 +----------------------+--------------------+--------------------+-----------------+--------------------+-----------------+
-| 9-Seat VIP Limousine | Thao Nga,          | 160,000–200,000 VND| 2.5 – 3.0 hours | Urban hotel pickup | Couples, comfort|
-| (Shared Minivan)     | Thinh Phat         | ($6.40 – $8.00)    |                 | to Chau Doc center | business, remote|
+| 9-Seat VIP Limousine | Manh Viet,         | 160,000–200,000 VND| 2.5 – 3.0 hours | Urban hotel pickup | Couples, comfort|
+| (Shared Minivan)     | Hue Nghia          | ($6.40 – $8.00)    |                 | to Chau Doc center | business, remote|
 +----------------------+--------------------+--------------------+-----------------+--------------------+-----------------+
 | Private Car Transfer | Grab Intercity,    | 1,100,000–1,500,000| 2.2 – 2.5 hours | Door-to-door hotel | Families, tight |
 | (Sedan or 7-Seat SUV)| Mai Linh charter   | ($44.00 – $60.00)  |                 | doorstep pickup    | boat schedules  |
@@ -66,9 +66,9 @@ Executive limousine services utilize converted Ford Transit vans fitted with nin
 
 - **Fare**: 160,000 to 200,000 VND ($6.40–$8.00 USD). Front cockpit seats beside the driver cost 160,000 VND; central massaging seats run 200,000 VND.
 - **Key Operators & Hotlines**:
-  - **Thao Nga Limousine**: Hotline 0296 386 8868. Vans depart every 60 minutes from 05:30 to 18:30.
-  - **Thinh Phat Limousine**: Hotline 1900 6681. Services run every two hours from 06:00 to 17:00.
-  - **Hue Nghia Limousine**: Hotline 1900 636 497. Departures every 90 minutes throughout the day.
+  - **Manh Viet Limousine**: Hotline `1900 636 499`. Daily 9-seat VIP minivans operate directly between Can Tho and Chau Doc throughout the day.
+  - **FUTA Bus Lines (Phuong Trang)**: Hotline `1900 6067`. Frequent daily coaches run from Can Tho Central Bus Station (Ben xe Trung tam Can Tho) to Chau Doc Bus Station.
+  - **Hue Nghia Limousine**: Hotline `1900 636 497`. Regular delta corridor departures (confirm Can Tho pickup point when booking).
 - **Transit Duration**: 2.5 hours to 3 hours.
 - **Luggage Constraints**: Standard luggage racks in minivans hold soft duffels or 20-inch carry-on rollers easily. If traveling with hard-shell suitcases larger than 26 inches, reserve an extra baggage space during telephone booking.
 
@@ -88,9 +88,9 @@ Hiring an air-conditioned private vehicle provides the fastest, most flexible tr
 | Operator            | Service Type      | Hotline Phone        | Main Can Tho Depot| Online Booking     |
 +---------------------+-------------------+----------------------+-------------------+--------------------+
 | FUTA (Phuong Trang) | Express Coach     | 1900 6067            | Ben xe Trung Tam  | futabus.vn         |
-| Thao Nga            | VIP Limousine     | 0296 386 8868        | Ninh Kieu Office  | vexere.com         |
+| Manh Viet           | VIP Limousine     | 1900 636 499         | Can Tho Pickup    | vexere.com         |
 | Hue Nghia           | Limousine / Bus   | 1900 636 497         | Cai Rang Depot    | huenghia.com       |
-| Thinh Phat          | VIP Minivan       | 1900 6681            | 30 Thang 4 Office | vexere.com         |
+| FUTA Bus Lines      | Express Coach     | 1900 6067            | Can Tho Central   | futabus.vn         |
 | Mai Linh Taxi       | Private Sedan/SUV | 0292 365 6565        | Ninh Kieu Hub     | Mai Linh App       |
 +---------------------+-------------------+----------------------+-------------------+--------------------+
 ```

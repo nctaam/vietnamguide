@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1791
+word_count: 1792
 ---
 # Ha Giang Easy Rider vs Self-Drive: Motorbike Route Guide
 
@@ -70,7 +70,7 @@ If you are an American, Australian, or Canadian citizen:
 - Rental shops in Ha Giang City will still rent you a motorbike without checking paperwork, as civil rental contracts do not enforce police regulations.
 - However, you are driving illegally under Vietnamese law.
 - In the event of a collision or mechanical accident, your international travel medical insurance (including World Nomads, SafetyWing, Allianz, or credit card policies) will **summarily deny all injury claims, hospital bills, and medical evacuation costs**. Emergency helicopter evacuation from Ha Giang to an international hospital in Hanoi can exceed $15,000 to $25,000 USD out of pocket.
-- Local traffic police checkpoints (*CSGT*) operate regularly along QL4C outside Ha Giang City (km 5), Quan Ba, Yen Minh, and Dong Van. Under updated 2025–2026 traffic penalty decrees (Decree 168/2024/ND-CP replacing older Decree 100 tiers), unlicensed foreign riders operating motorbikes under 125cc face on-the-spot administrative fines of **2,000,000 VND to 4,000,000 VND ($80.00 to $160.00)** plus vehicle impoundment risk, while unlicensed riders on 150cc dual-sport bikes face fines of **6,000,000 VND to 8,000,000 VND ($240.00 to $320.00)**.
+- Local traffic police checkpoints (*CSGT*) operate regularly along QL4C outside Ha Giang City (km 5), Quan Ba, Yen Minh, and Dong Van. Under updated 2025–2026 traffic penalty decrees (Decree 168/2024/ND-CP replacing Decree 100/2019/ND-CP tiers), unlicensed foreign riders operating motorbikes under 125cc face on-the-spot administrative fines of **2,000,000 VND to 4,000,000 VND ($80.00 to $160.00)** plus vehicle impoundment risk, while unlicensed riders on 150cc dual-sport bikes face fines of **6,000,000 VND to 8,000,000 VND ($240.00 to $320.00)**.
 
 > [!WARNING]
 > **Passenger Legal Status**: Choosing an **Easy Rider tour** circumvents all license and insurance invalidation risks. Because you travel strictly as a pillion passenger on a vehicle piloted by a licensed Vietnamese citizen, your standard travel insurance policy covers you without requiring an IDP or motorcycle endorsement.

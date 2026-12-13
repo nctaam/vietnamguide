@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1592
+word_count: 1616
 ---
 # Vietnam Motorbike License Laws (2026): IDP & Legal Rules
 
@@ -46,10 +46,10 @@ Vietnam acceded to the **1968 Vienna Convention on Road Traffic** on August 20, 
 | :--- | :--- | :--- | :--- |
 | **France, Germany, Italy, Switzerland, Austria, Poland, Czechia, Sweden, Norway, Finland, Denmark, Belgium** | **1968 Vienna Convention** | **Yes** (if holding a valid home **Category A1/A** motorcycle license) | Obtain your official **1968 IDP** (`€10–€25` / `$11–$27 USD`) before departure and carry your physical national plastic card. |
 | **United Kingdom** (`PayPoint / Post Office`) | Issues **both 1949 and 1968** IDPs | **Yes: ONLY with the 1968 version** + full UK motorcycle entitlement (`Category A1/A2/A`) | Request the **1968 Vienna IDP** (`£5.50` / `$7.00 USD`) at a participating UK PayPoint store. A UK CBT certificate alone is **invalid** abroad. |
-| **South Korea, Thailand, Philippines** | **1968 Vienna Convention** (or ASEAN Mutual Recognition) | **Yes** (with full domestic motorcycle license) | Carry both your physical home motorcycle card and your **1968 IDP** (or official ASEAN English-translated license). |
+| **South Korea, Thailand, Philippines** | **Bilateral IDP Pact (South Korea, eff. July 23, 2023)** / **1968 Vienna Convention & ASEAN Mutual Recognition (Thailand, Philippines)** | **Yes** (with full domestic motorcycle license) | Carry both your physical home motorcycle card and your Korean IDP (valid up to 1 year) or 1968 IDP / official ASEAN English-translated license. |
 | **United States (`AAA`), Canada (`CAA`), Australia (`AAA / NRMA / RACV`), New Zealand (`AA`), Ireland, Japan, Singapore** | **1949 Geneva Convention ONLY** | **NO** (1949 IDP is **invalid** at all Vietnamese police checkpoints) | Do **not** self-ride `110cc+` bikes. Rent a **49cc petrol scooter**, a **VinFast Evo200 Lite (`< 50 km/h`)**, or hire an **Easy Rider** (`1,200,000–1,600,000 VND/day`). |
 | **China (`PRC`)** | Non-signatory to both 1949 and 1968 Conventions | **NO** on a tourist visa | Use sub-`50cc` electric/petrol scooters, GrabBike, or chartered cars (`1,100,000–1,600,000 VND/day`). |
-| **Long-Term Expats & TRC Holders (`>= 3-Month Visa / TRC`)** | Eligible for local Vietnamese license conversion | **Yes** (once converted to a Vietnamese **PET A1/A** card) | Convert a valid foreign motorcycle license at the **Department of Transport / CSGT** for **135,000 VND** (`$5.30 USD`, takes `5–7 working days`). |
+| **Long-Term Expats & TRC Holders (`>= 3-Month Visa / TRC`)** | Eligible for local Vietnamese license conversion | **Yes** (once converted to a Vietnamese **PET A1/A** card) | Convert a valid foreign motorcycle license at the **Provincial Traffic Police (`Phòng CSGT`, Ministry of Public Security, replacing former `Sở GTVT` from March 1, 2025 under Circular 12/2025/TT-BCA)** for **135,000 VND** (`$5.30 USD`, max `5 working days`). |
 
 ### Beware of the $49 USD Online "International Driver's Document" Scam
 
@@ -126,4 +126,4 @@ No. That permit is not valid in Vietnam. The **United States, Australia, Canada,
 No license is required. Under Vietnam's **2024 Law on Road Traffic Order and Safety**, any two-wheeler with a petrol engine **under 50cc (`49 cm³`)** or an electric motor **under 4 kW** capped below **50 km/h** is classified as a moped (`Xe gắn máy`). Riders aged **16 or older** can legally rent one for **120,000 to 180,000 VND/day** nationwide without a license or IDP. Always wear a buckled helmet and obey the **0.00% BAC** alcohol limit.
 
 ### How can long-term expats or digital nomads obtain a legal Vietnamese motorbike license?
-Holders of a **Temporary Residence Card (`TRC`)** or visa valid for **at least 3 months (`90 days`)** have two legal paths. If you already hold a national motorcycle license from home, you can convert it directly into a Vietnamese **Category A1 or A** PET card at the **Department of Transport (`Sở GTVT`) or Traffic Police** for **135,000 VND** (`$5.30 USD`) with no riding test. If you only hold a foreign car license (`Category B`), you skip the written theory exam and only take the **15-minute figure-eight practical riding test (`Vòng số 8`)** at a local test center (`~1,200,000–1,800,000 VND` total).
+Holders of a **Temporary Residence Card (`TRC`)** or visa valid for **at least 3 months (`90 days`)** have two legal paths. If you already hold a national motorcycle license from home, you can convert it directly into a Vietnamese **Category A1 or A** PET card at the **Provincial Traffic Police Department (`Phòng CSGT`, Ministry of Public Security, which took over driver licensing from the former `Sở GTVT` on March 1, 2025 under Circular 12/2025/TT-BCA)** for **135,000 VND** (`$5.30 USD`, issued within 5 working days) with no riding test. If you only hold a foreign car license (`Category B`), you skip the written theory exam and only take the **15-minute figure-eight practical riding test (`Vòng số 8`)** at a local test center (`~1,200,000–1,800,000 VND` total).

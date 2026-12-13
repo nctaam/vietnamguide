@@ -671,8 +671,15 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         re.compile(rf'Line\s+3\s+Nhon[–-]Cau\s+Giay{_S}{{0,45}}9,000\s*VND{_S}{{0,25}}19,000\s*VND', re.IGNORECASE),
     ),
     (
-        'Abolished Vietnamese ministry cited as active 2026 authority (MOT merged into Ministry of Construction; MIC merged into Ministry of Science and Technology on Mar 1, 2025)',
-        re.compile(r'Ministry\s+of\s+Transport\s*\(MOT\)|required\s+by\s+Ministry\s+of\s+Transport\s+law|Ministry\s+of\s+Information\s+and\s+Communications\s*\(MIC\)', re.IGNORECASE),
+        'Abolished Vietnamese ministry or provincial department cited as active 2026 authority (MOT merged into Ministry of Construction; MIC merged into Ministry of Science and Technology; driver licensing transferred from So GTVT to Provincial Traffic Police Phong CSGT on Mar 1, 2025; Quang Nam merged into Da Nang)',
+        re.compile(
+            r'Ministry\s+of\s+Transport\s*\(MOT\)|required\s+by\s+Ministry\s+of\s+Transport\s+law|'
+            r'(?<!formerly\s)(?<!former\s)(?<!replaced\s)Ministry\s+of\s+Information\s+and\s+Communications(?:\s*\(MIC\))?(?!\s*(?:merged|was\s+merged|dissolved|abolished))|'
+            r'(?<!formerly\s)(?<!former\s)Quang\s+Nam\s+Department\s+of\s+Culture|'
+            r'(?<!formerly\s)(?<!former\s)Quang\s+Ninh\s+Department\s+of\s+Transport|'
+            r'(?<!formerly\s)(?<!former\s)Department\s+of\s+Transport\s*(?:/\s*CSGT|\(\s*So\s+GTVT\s*\)\s+or\s+Traffic\s+Police)',
+            re.IGNORECASE,
+        ),
     ),
     (
         'Closed Elephant Falls (Thac Voi) promoted with active 30,000 VND gate ticket (main site closed; free overlook via Linh An Pagoda)',
@@ -835,7 +842,7 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     (
         'Dismantled Kong: Skull Island Trang An film set presented as active (removed Sept 2019 per UNESCO)',
         re.compile(
-            r'(?:Kong(?::\s*Skull\s+Island)?\s+(?:film\s+set|movie\s+set|Skull\s+Island\s+set)|aboriginal\s+village\s+from\s+the\s+2017\s+film)(?![^\n]{0,100}(?:dismantled|removed|demolished|2019))',
+            r'(?:Kong(?::?\s*Skull\s+Island)?\s+(?:film\s+set|movie\s+set|Skull\s+Island\s+set)|aboriginal\s+village\s+from\s+the\s+2017\s+film)(?![^\n]{0,100}(?:dismantled|removed|demolished|2019))',
             re.IGNORECASE,
         ),
     ),
@@ -988,9 +995,9 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         ),
     ),
     (
-        'Stale Tra Su Cajuput Forest 190,000 VND or 100k+120k breakdown (official entry 120k + motorboat 80k = 200k VND; +70k optional sampan)',
+        'Stale Tra Su Cajuput Forest 190,000 VND or 100k entry breakdown (official entry 120k + motorboat 80k = 200k VND; +70k optional sampan)',
         re.compile(
-            r'Tr[aà]\s+S[uư][^\n]{0,95}(?:\b190,000\s*VND\b|100,000\s*VND\s+entrance\s*\+\s*120,000\s*VND|100,000\s*VND\s+entry\s*\+\s*100,000\s*VND\s+boats)',
+            r'Tr[aà]\s+S[uư][^\n]{0,160}(?:\b190,000\s*VND\b|100,000\s*VND\s+entrance\s*\+\s*120,000\s*VND|100,000\s*VND\s+entry\s*\+\s*100,000\s*VND\s+boats|Forest\s+entry\s+`?100,000\s*VND`?\s*\+\s*motorboat\s*&\s*paddle\s+sampan\s+`?100,000\s*VND`?)|Entrance\s+and\s+500\s+meters\s+Bamboo\s+Bridge\s+Walk\*?\*?:?\s*100,000\s*VND\s+to\s+120,000\s*VND',
             re.IGNORECASE,
         ),
     ),
@@ -1072,9 +1079,9 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         ),
     ),
     (
-        'Dead 404, plain-HTTP, timeout, or dissolved-province external outbound URLs (replace with verified HTTP 200 official portals)',
+        'Dead 404, 502, plain-HTTP, timeout, or dissolved-province external outbound URLs (replace with verified HTTP 200 official portals)',
         re.compile(
-            r'en\.baochinhphu\.vn/commercial-operation-begins-on-hcmcs-first-metro-line-111241222151030258\.htm|noibaiairport\.vn/en/public-transportations-nid1\.html|vietnam\.travel/things-to-do/day-tripping-in-the-mekong-delta(?!/)|https?://vr\.com\.vn/en\b|dulichquynhon\.binhdinh\.gov\.vn|diemden\.baria-vungtau\.gov\.vn|ticket\.sunworld\.vn/khu-vui-choi/hon-thom-nature-park|catbanationalpark\.vn|unesco\.org/en/mab/cu-lao-cham-hoi-an\b|quangngai\.gov\.vn/web/portal-qni/|https?://(?:www\.)?quangninh\.gov\.vn/?(?:["\'\s)]|$)|https?://(?:www\.)?vietnamairport\.vn/|phuquocexpress\.com/lich-tau-tuyen-ha-tien-phu-quoc-2024',
+            r'en\.baochinhphu\.vn/commercial-operation-begins-on-hcmcs-first-metro-line-111241222151030258\.htm|noibaiairport\.vn/en/public-transportations-nid1\.html|vietnam\.travel/things-to-do/day-tripping-in-the-mekong-delta(?!/)|https?://vr\.com\.vn/en\b|dulichquynhon\.binhdinh\.gov\.vn|diemden\.baria-vungtau\.gov\.vn|ticket\.sunworld\.vn/khu-vui-choi/hon-thom-nature-park|catbanationalpark\.vn|unesco\.org/en/mab/(?:cu-lao-cham-hoi-an|kien-giang|cat-ba)\b|https?://(?:www\.)?danangairport\.vn/en\b|https?://(?:www\.)?aboutads\.info/?(?:["\'\s)]|$)|quangngai\.gov\.vn/web/portal-qni/|https?://(?:www\.)?quangninh\.gov\.vn/?(?:["\'\s)]|$)|https?://(?:www\.)?vietnamairport\.vn/|phuquocexpress\.com/lich-tau-tuyen-ha-tien-phu-quoc-2024',
             re.IGNORECASE,
         ),
     ),
@@ -1381,35 +1388,35 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     (
         'Superseded Decree 49/2017/ND-CP cited standalone without Decree 163/2024/ND-CP (SIM subscriber registration is governed by Decree 163/2024/ND-CP effective Dec 24, 2024)',
         re.compile(
-            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)(?<!superseded\s)\bDecree\s+49(?:/2017)?(?:/ND-CP)?\b(?![^\n]{0,55}163/2024)',
+            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)(?<!superseded\s)\b(?:Decree|Nghi\s+dinh)\s+49(?:/2017)?(?:/ND-CP)?\b(?![^\n]{0,55}163/2024)',
             re.IGNORECASE,
         ),
     ),
     (
         'Repealed Circular 19/2016/TT-NHNN cited as active bank-card rule (replaced by SBV Circular 18/2024/TT-NHNN effective Jul 1, 2024)',
         re.compile(
-            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)\bCircular\s+19/2016/TT-NHNN\b',
+            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)\b(?:Circular|Thong\s+tu)\s+19/2016/TT-NHNN\b',
             re.IGNORECASE,
         ),
     ),
     (
         'Repealed Decree 13/2023/ND-CP cited as active privacy statute (replaced by Personal Data Protection Law No. 91/2025/QH15 & Decree 356/2025/ND-CP effective Jan 1, 2026)',
         re.compile(
-            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)\bDecree\s+13/2023/ND-CP\b',
+            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)\b(?:Decree|Nghi\s+dinh)\s+13/2023/ND-CP\b',
             re.IGNORECASE,
         ),
     ),
     (
         'Repealed Circular 35/2017/TT-BQP cited as active drone rule (replaced by Decree 288/2025/ND-CP effective Nov 5, 2025)',
         re.compile(
-            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)\bCircular\s+35/2017/TT-BQP\b',
+            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)\b(?:Circular|Thong\s+tu)\s+35/2017/TT-BQP\b',
             re.IGNORECASE,
         ),
     ),
     (
         'Repealed Decree 100/2019/ND-CP cited as active road/railway penalty statute (replaced by Decree 168/2024/ND-CP for road traffic and Decree 81/2026/ND-CP for railways)',
         re.compile(
-            r'(?<!replacing\s)(?<!replaced\s)(?<!old\s)(?<!formerly\s)\bDecree\s+100/2019/ND-CP\b',
+            r'(?<!replacing\s)(?<!replaced\s)(?<!older\s)(?<!old\s)(?<!formerly\s)\b(?:Decree|Nghi\s+dinh)\s+100(?:/2019(?:/ND-CP)?)?\b',
             re.IGNORECASE,
         ),
     ),
@@ -1423,7 +1430,7 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     (
         'Inaccurate Dien Bien Phu heritage tariff (Victory Museum with Panorama is 100,000 VND adult; A1 Hill & De Castries Bunker are 20,000 VND adult)',
         re.compile(
-            r'Dien\s+Bien\s+Phu\s+Victory\s+Museum[^\n]{0,140}\b30,000\s*VND\b|Doi\s+A1[^\n]{0,35}Bao\s+tang\s+30,000\s*VND\b|\bA1\s+Hill\b[^\n]{0,45}\b100,000\s*VND\b',
+            r'Dien\s+Bien\s+Phu\s+Victory\s+Museum[^\n]{0,140}\b(?:30,000|30k)\s*VND\b|\b(?:30,000|30k)\s*VND\b[^\n]{0,55}Dien\s+Bien\s+Phu\s+Victory\s+Museum|Doi\s+A1[^\n]{0,35}Bao\s+tang\s+30,000\s*VND\b|\bA1\s+Hill\b[^\n]{0,45}\b100,000\s*VND\b',
             re.IGNORECASE,
         ),
     ),
@@ -1459,6 +1466,60 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         'Inaccurate Circular 19/2023/TT-BGTVT ministry attribution (issued by Ministry of Transport and administered by CAAV)',
         re.compile(
             r'\bCivil\s+Aviation\s+Authority\s+of\s+Vietnam\s*\(CAAV\)\s*Circular\s+19/2023\b',
+            re.IGNORECASE,
+        ),
+    ),
+    # Round 18 adversarial deep-audit & live-DB parity guards (2026-12-13)
+    (
+        'Inaccurate, fax, hallucinated, or swapped Round 18 hospital, police, taxi, or bus phone number (use verified 2026 operator dispatch)',
+        re.compile(
+            r'\b0296[.\s-]?3866[.\s-]?451\b|\b0296[.\s-]?3866[.\s-]?211\b|\b0206[.\s-]?3870[.\s-]?244\b|'
+            r'\b0962[.\s-]?111[.\s-]?247\b|\b0291[.\s-]?392[.\s-]?9292\b|\b0260[.\s-]?3911[.\s-]?911\b|'
+            r'\b0296[.\s-]?386[.\s-]?8868\b|Quang\s+Nghi(?:(?!Cau\s+Me|0917)[^\n]){0,65}0915[.\s-]?448[.\s-]?933\b|'
+            r'Soc\s+Trang\s+Taxi[^\n]{0,30}0299[.\s-]?383[.\s-]?8383\b|'
+            r'Thinh\s+Phat[^\n]{0,55}1900[.\s-]?6681\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Outdated DSVN Dong Hoi to Hue train timetable (SE3 ~04:57-05:20, SE19 ~05:28, SE1 ~07:33, SE7 ~16:27, SE5 ~18:11)',
+        re.compile(
+            r'Train\s+SE5[^\n]{0,45}01:45\s*AM|Train\s+SE3[^\n]{0,35}06:10\s*AM|Train\s+SE19[^\n]{0,35}06:45\s*AM',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Outdated Tet DSVN peak rail ticket refund/return fee 20% (official DSVN Tet peak refund/exchange fee is 30%)',
+        re.compile(
+            r'peak\s+ticket\s+return\s+fee\s+is\s+20%',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Stale Trang An 250k/120k child rate, broken Ninh Binh/Hue arithmetic, or contradictory Bai Tu Long Route 4 250k day fee',
+        re.compile(
+            r'2\.5\s+to\s+3-hour\s+circuit\s*\(250,000\s*VND\)|Children\s+1\.0m[–-]1\.4m:\s*120,000\s*VND|'
+            r'400,000\s*VND\s*\(Trang\s+An\s*\+\s*Hang\s+Mua\)|420,000\s*VND\s*\(Trang\s+An\s*\+\s*Hang\s+Mua\s*\+\s*Hoa\s+Lu\)|'
+            r'420,000\s*VND\s*\(saves\s+60,000\s*VND|Route\s+4\s+Bai\s+Tu\s+Long\s+Sightseeing\s+Permit[^\n]{0,35}250,000\s*VND\s+day',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate South Korea 1949-only invalid IDP claim (Vietnam and South Korea enacted a bilateral IDP recognition agreement effective July 23, 2023)',
+        re.compile(
+            r'ONLY\s+1949\s+Geneva\s+IDPs\s*\(100%\s+Invalid\s+in\s+Vietnam\)[^\n]{0,160}South\s+Korea',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Leaked internal SEO, WordPress Admin, or pre-publication draft note in published copy',
+        re.compile(
+            r'Recent\s+Search\s+Console\s+data\s+for\s+vietnamguide\.net|Search\s+evidence\s+shaping\s+this\s+draft|'
+            r'Keep\s+the\s+final\s+recommendation\s+in\s+WordPress|inside\s+WordPress\s+Admin\s+review|'
+            r'after\s+WordPress\s+Admin\s+edits|Manual\s+check\s+before\s+publishing|checked\s+for\s+this\s+draft|'
+            r'Use\s+to\s+avoid\s+duplicate\s+December\s+articles|before\s+publishing\s+or\s+(?:booking|reserving)|'
+            r'before\s+booking\s+or\s+publishing|before\s+publishing\s+any\s+(?:train|service)|'
+            r'refreshed\s+before\s+publishing|close\s+to\s+publication|Treat\s+as\s+a\s+publish\s+gate',
             re.IGNORECASE,
         ),
     ),
@@ -1773,15 +1834,26 @@ def scan_theme_for_drifts(
 
 _HTML_TR_RE = re.compile(r'<tr\b[^>]*>(.*?)</tr>', re.IGNORECASE | re.DOTALL)
 _HTML_CELL_RE = re.compile(r'<t[dh]\b[^>]*>(.*?)</t[dh]>', re.IGNORECASE | re.DOTALL)
+_HTML_SCRIPT_STYLE_RE = re.compile(r'<(script|style)\b[^>]*>.*?</\1>', re.IGNORECASE | re.DOTALL)
 _HTML_BLOCK_TAG_RE = re.compile(
-    r'</?(?:p|div|li|ul|ol|tr|table|thead|tbody|h[1-6]|br|hr|section|article|aside|header|footer|nav|blockquote|figure|figcaption|pre|dl|dt|dd)\b[^>]*>',
+    r'</?(?:p|div|li|ul|ol|tr|table|thead|tbody|h[1-6]|br|hr|section|article|aside|header|footer|nav|blockquote|figure|figcaption|pre|dl|dt|dd)\b(?:"[^"]*"|\'[^\']*\'|[^>"\'])*>',
     re.IGNORECASE,
 )
-_HTML_ANY_TAG_RE = re.compile(r'<[^>]+>')
+_HTML_ANY_TAG_RE = re.compile(r'<(?:"[^"]*"|\'[^\']*\'|[^>"\'])+>')
 _PHP_TAG_RE = re.compile(r'<\?(?:php|=)?|\?>', re.IGNORECASE)
 _PHP_ESC_WRAPPER_RE = re.compile(r'\b(?:esc_html_e|esc_html__|esc_attr_e|esc_attr__|__|_e)\s*\(\s*[\'"]([^\'"]+)[\'"][^)]*\)')
 _INTERNAL_HREF_RE = re.compile(
     r'href=["\'](?:https?://(?:www\.)?vietnamguide\.net)?(/[^"\'#?]+)',
+    re.IGNORECASE,
+)
+_EXTERNAL_HREF_RE = re.compile(
+    r'href=["\'](https?://(?!(?:www\.)?vietnamguide\.net(?:/|$))[^"\']+)["\']',
+    re.IGNORECASE,
+)
+_DEAD_EXTERNAL_URL_DRIFT_LABEL = 'Dead 404, 502, plain-HTTP, timeout, or dissolved-province external outbound URLs (replace with verified HTTP 200 official portals)'
+_DEAD_EXTERNAL_URL_DRIFT_RE = re.compile(
+    next(pattern.pattern for label, pattern in STALE_THEME_DRIFT_PATTERNS if label == _DEAD_EXTERNAL_URL_DRIFT_LABEL)
+    + r'|unesco\.org/en/mab/cu-lao-cham-hoi(?:/|$)',
     re.IGNORECASE,
 )
 _EDITORIAL_IMG_RE = re.compile(r'editorial-2026/', re.IGNORECASE)
@@ -1820,10 +1892,11 @@ def html_to_sentinel_text(raw_html: str) -> str:
     """Convert WordPress/Gutenberg HTML into newline-delimited plaintext with single-line table rows for deterministic regex drift scanning."""
     if not raw_html:
         return ''
-    # Remove HTML comments (including Gutenberg block delimiters) so JSON attributes don't pollute copy lines.
+    # Remove HTML comments and inline <script>/<style> bodies so CSS/JS/Gutenberg JSON don't pollute copy lines.
     cleaned = re.sub(r'<!--.*?-->', '\n', raw_html, flags=re.DOTALL)
+    cleaned = _HTML_SCRIPT_STYLE_RE.sub('\n', cleaned)
     # Flatten HTML table rows WITHOUT unescaping entities yet, so '&lt;=1.2m' stays escaped
-    # and cannot be swallowed by _HTML_ANY_TAG_RE (<[^>]+>) across subsequent rows/blocks.
+    # and cannot be swallowed by _HTML_ANY_TAG_RE across subsequent rows/blocks.
     cleaned = _HTML_TR_RE.sub(lambda m: _flatten_html_tr_match(m, unescape=False), cleaned)
     cleaned = _HTML_BLOCK_TAG_RE.sub('\n', cleaned)
     cleaned = _HTML_ANY_TAG_RE.sub(' ', cleaned)
@@ -1882,6 +1955,16 @@ def audit_live_db_posts(
                 broken_internal_links.append({
                     'post': label,
                     'href': match.group(1),
+                })
+
+        for ext_match in _EXTERNAL_HREF_RE.finditer(raw_content):
+            ext_url = html_lib.unescape(ext_match.group(1))
+            dead_hit = _DEAD_EXTERNAL_URL_DRIFT_RE.search(ext_url)
+            if dead_hit:
+                drifts.append({
+                    'file': label,
+                    'issue': _DEAD_EXTERNAL_URL_DRIFT_LABEL,
+                    'match': ext_url[:160],
                 })
 
         post_title = str(post.get('post_title', '') or '').strip()
