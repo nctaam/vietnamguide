@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1648
+word_count: 1663
 ---
 # Where to Stay in Ha Long Bay (2026): Best Areas & Bases
 
@@ -59,7 +59,7 @@ Food and culture anchor a stay in Hon Gai. Visit Ha Long Market 1 in the morning
 
 Travelers seeking wellness or off-grid island routing head east of Hon Gai along coastal road QL18. Located 20 km east of Bai Chay (25 minutes by taxi, 250,000 VND) in a steep green valley in **Cam Pha (`Cẩm Phả`)**, **Yoko Onsen Quang Hanh** taps natural bromine-rich sodium chloride hot springs emerging at 55°C to 72°C. Public onsen day passes including a Japanese buffet meal cost 1,300,000 to 2,000,000 VND ($52 to $80 USD) per person, while private timber Washitsu villas with in-room stone soaking baths run 3,200,000 to 12,000,000 VND ($128 to $480 USD) per night.
 
-Continue 30 km northeast via the Ha Long–Van Don Expressway (`CT06`) to **Ao Tien International Port (`Cảng Quốc tế Ao Tiên`)** in **Van Don (`Vân Đồn`)**. Replacing old Cai Rong harbor, Ao Tien dispatches catamarans to outer **Bai Tu Long Bay** islands (Quan Lan and Minh Chau, 45 minutes, 200,000 VND) and **Co To Island** (60 minutes, 250,000 to 300,000 VND), with portside transit hotels (`600,000 to 1,500,000 VND`) steps from the ticket hall.
+Continue 30 km northeast via the Ha Long–Van Don Expressway (`CT06`) to **Ao Tien International Port (`Cảng Quốc tế Ao Tiên`)** in **Van Don (`Vân Đồn`)**. Replacing old Cai Rong harbor, Ao Tien dispatches catamarans to outer **Bai Tu Long Bay** islands (Quan Lan and Minh Chau, 45–60 minutes, 200,000–250,000 VND plus 50,000 VND port fee) and **Co To Island** (70–90 minutes, 330,000–350,000 VND plus 50,000 VND port fee), with portside transit hotels (`600,000 to 1,500,000 VND`) steps from the ticket hall.
 
 Review [Ha Long to Ninh Binh Transport (2026): Bus vs Limousine](/plan/ha-long-to-ninh-binh-transport/), [Bai Tu Long Bay Guide: Quieter Cruise or Skip?](/destinations/bai-tu-long-bay-guide/), and [Best Things to Do in Ha Long Bay: Caves & Cruises](/destinations/best-things-to-do-in-ha-long-bay/) to align departure windows and accommodation zones across connected stops.
 

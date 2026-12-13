@@ -593,6 +593,15 @@ function Convert-PublicHtmlForMshtml {
                         + $Token.Substring($NameGroup.Index + $NameGroup.Length)
                     [void]$Output.Append($Rewritten)
                 }
+            } elseif (-not $IsClosing -and $TagName -in @('img', 'source', 'video', 'audio')) {
+                # Neutralize media fetch attributes before loading into Windows MSHTML HTMLFile so legacy Trident
+                # does not fetch or decode remote WebP/JPEG images (preventing spurious libjpeg stderr errors).
+                $InertMediaToken = [regex]::Replace(
+                    $Token,
+                    '(?i)(\s)(srcset|src|poster)(\s*=)',
+                    '$1data-vg-inert-$2$3'
+                )
+                [void]$Output.Append($InertMediaToken)
             } else {
                 [void]$Output.Append($Token)
             }
@@ -920,6 +929,15 @@ $OpeningSelfCloseDelimiterAccepted = Test-PublicHtmlTagNameDelimiter `
 $OpeningSelfCloseConverted = Convert-PublicHtmlForMshtml -Html $OpeningSelfCloseProbe -NavMarker 'self-close-probe'
 if (-not $OpeningSelfCloseDelimiterAccepted -or $OpeningSelfCloseConverted -cne $OpeningSelfCloseProbe) {
     $Failures.Add('valid opening self-close slash delimiter was rejected')
+}
+$MediaInertProbeHtml = '<html><body><picture><source srcset="https://vietnamguide.net/hero.webp 1200w" type="image/webp"><img id="hero-img" src="https://vietnamguide.net/hero.jpg" srcset="https://vietnamguide.net/hero.jpg 1x" alt="Hero"></picture></body></html>'
+$MediaInertConverted = Convert-PublicHtmlForMshtml -Html $MediaInertProbeHtml -NavMarker 'media-inert-probe'
+if ($MediaInertConverted -match '(?i)<(?:img|source)\b[^>]*\s(?:src|srcset)\s*=' -or $MediaInertConverted -notmatch 'data-vg-inert-src=' -or $MediaInertConverted -notmatch 'data-vg-inert-srcset=') {
+    $Failures.Add('MSHTML media neutralization fixture failed to inert img/source src attributes')
+}
+$MediaInertSnapshot = Get-PublicDomSnapshot -Label 'MSHTML media neutralization fixture' -Html $MediaInertProbeHtml
+if ($null -eq $MediaInertSnapshot -or ($MediaInertSnapshot.Ids -join ',') -ne 'hero-img') {
+    $Failures.Add('MSHTML media neutralization fixture lost element id inventory')
 }
 
 $CssFixtureSpec = $ExpectedAssets.css

@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1452
+word_count: 1471
 ---
 # Where to Stay in Dien Bien Phu (2026): Valley Hotels
 
@@ -32,7 +32,7 @@ Accommodation in the valley falls into four distinct zones. The central urban co
 
 ## 1. Zone 1: Muong Thanh Battlefield Core (Đồi A1 & Hầm Đờ Cát)
 
-The historic core of Dien Bien Phu centers on the military siege positions of the 1954 campaign. Staying here places you within a **10 minutes** walk of **A1 Hill (Éliane 2)**, the **A1 Martyrs Cemetery (Nghĩa trang liệt sĩ Đồi A1)**, the underground command shelter of **General de Castries (Hầm Đờ Cát)**, and the modern **Dien Bien Phu Victory Museum (Bảo tàng Chiến thắng lịch sử Điện Biên Phủ)**. Entry tickets to the museum cost **30,000 VND** ($1.20 USD) per adult.
+The historic core of Dien Bien Phu centers on the military siege positions of the 1954 campaign. Staying here places you within a **10 minutes** walk of **A1 Hill (Éliane 2)**, the **A1 Martyrs Cemetery (Nghĩa trang liệt sĩ Đồi A1)**, the underground command shelter of **General de Castries (Hầm Đờ Cát)**, and the modern **Dien Bien Phu Victory Museum (Bảo tàng Chiến thắng lịch sử Điện Biên Phủ)**. Adult entry costs **100,000 VND** ($3.85 USD) for the Victory Museum (including the 360-degree battlefield panorama) and **20,000 VND** ($0.80 USD) each for A1 Hill and De Castries Bunker.
 
 ```
 [Dien Bien Phu Airport (DIN)] ──2 km (5 mins)──> [Vo Nguyen Giap Boulevard: Zone 2]
@@ -42,7 +42,7 @@ The historic core of Dien Bien Phu centers on the military siege positions of th
                  ┌────────────────────────────────────────┴────────────────────────────────────────┐
                  ▼                                                                                 ▼
    [Zone 1: Battlefield Core]                                                       [Zone 3: Muong Phang Thai Villages]
-   - Đồi A1, Hầm Đờ Cát, Bảo tàng 30,000 VND                                        - 32 km east via DT141 (60 mins)
+   - Đồi A1 & Hầm Đờ Cát 20k; Bảo tàng 100k VND                                     - 32 km east via DT141 (60 mins)
    - Mường Thanh Grand (1,2–2,8M VND)                                               - Đại tướng Võ Nguyên Giáp HQ (20,000 VND)
    - A1 Hotel, Ruby Hotel (350–550k VND)                                            - 200,000–600,000 VND stilt homestays
 ```

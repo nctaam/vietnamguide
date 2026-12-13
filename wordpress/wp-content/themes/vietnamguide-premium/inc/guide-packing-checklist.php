@@ -392,7 +392,7 @@ function vg_render_packing_checklist($attributes = []): string
                         </tr>
                         <tr>
                             <th scope="row"><?php esc_html_e('Drones / UAV Customs', 'vietnamguide-premium'); ?></th>
-                            <td><?php esc_html_e('Decree 288/2025/ND-CP &amp; Circular 35/2017/TT-BQP', 'vietnamguide-premium'); ?></td>
+                            <td><?php esc_html_e('Decree 288/2025/ND-CP (replacing Circular 35/2017/TT-BQP)', 'vietnamguide-premium'); ?></td>
                             <td><?php esc_html_e('Mandatory registration applies to all civilian UAVs (including sub-250g models) under Decree 288/2025/ND-CP; recreational sub-250g flights outside restricted zones are permit-exempt, while heavier or restricted-zone flights require a prior Ministry of National Defence license submitted 7–14 working days ahead. Unlicensed drones are routinely held at Da Nang (DAD) and Phu Quoc (PQC) customs X-ray.', 'vietnamguide-premium'); ?></td>
                         </tr>
                         <tr>
@@ -403,7 +403,7 @@ function vg_render_packing_checklist($attributes = []): string
                         <tr>
                             <th scope="row"><?php esc_html_e('SIM & eSIM Registration', 'vietnamguide-premium'); ?></th>
                             <td><?php esc_html_e('Decree 49/2017 &amp; 163/2024', 'vietnamguide-premium'); ?></td>
-                            <td><?php esc_html_e('All local SIMs/eSIMs at Viettel, Vinaphone, and Mobifone stores require scanning your original physical passport plus a live portrait photo. Street-side Viettel tourist data plans start at 60,000–200,000 VND.', 'vietnamguide-premium'); ?></td>
+                            <td><?php esc_html_e('Active subscriber registration under Decree 163/2024/ND-CP requires Viettel, Vinaphone, and Mobifone stores to scan your original physical passport plus a live portrait photo. Street-side Viettel tourist data plans start at 60,000–200,000 VND.', 'vietnamguide-premium'); ?></td>
                         </tr>
                     </tbody>
                 </table>

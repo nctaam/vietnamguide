@@ -132,7 +132,7 @@ Bến tàu Hà Tiên is the closest mainland departure point to Phu Quoc Island,
 |                                                                         |
 |  [Superdong Ferry Offices]                 [Phu Quoc Express Pier]      |
 |  Tran Hau Street, Binh San Ward            Kim Du Pier Terminal         |
-|  Hotline: 0297 3956 118                    Hotline: 0989 566 889        |
+|  Hotline: 0297 3955 933                    Hotline: 0989 566 889        |
 |                                                                         |
 |    --> Fast Ferries to Phu Quoc:             --> Red Catamarans to PQ:  |
 |        07:15 | 08:00 | 09:45 | 13:15             07:45 | 09:00 | 11:30  |

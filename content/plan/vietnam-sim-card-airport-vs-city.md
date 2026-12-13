@@ -6,20 +6,20 @@ description: "Vietnam SIM card guide: buying at Noi Bai or Tan Son Nhat airport 
 travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 9
-word_count: 1886
+reading_time_minutes: 10
+word_count: 1906
 ---
 # Vietnam SIM Card: Airport vs City Stores Guide (2026)
 
 Landing at Noi Bai (`HAN`) or Tan Son Nhat (`SGN`) without mobile data creates an immediate logistical bottleneck. Free airport Wi-Fi frequently drops connection outside the glass arrival doors, exactly where you need to summon a Grab car or verify a hotel pin `28 km` away. Yet walking up to the first illuminated telecom booth in the terminal often results in paying `350,000 VND` (`$14.00 USD`) for a card that stops working after five days.
 
-Since Vietnamese telecom regulators (now under the Ministry of Science and Technology, formerly MIC) tightened subscriber enforcement under Decree 49/ND-CP, Vietnam's mobile market has changed. Anonymous, pre-activated street SIM cards are aggressively purged from carrier networks. Whether you buy a physical nano-SIM at an airport counter, visit an official carrier store in town, or install a travel eSIM before departure, knowing how registration and pricing work will save you money and prevent mid-trip blackouts.
+Since Vietnamese telecom regulators (now under the Ministry of Science and Technology, formerly MIC) tightened subscriber enforcement under Decree 163/2024/ND-CP (effective Dec 24, 2024, replacing Decree 49/2017/ND-CP), Vietnam's mobile market has changed. Anonymous, pre-activated street SIM cards are aggressively purged from carrier networks. Whether you buy a physical nano-SIM at an airport counter, visit an official carrier store in town, or install a travel eSIM before departure, knowing how registration and pricing work will save you money and prevent mid-trip blackouts.
 
 ---
 
-## 1. The 2026 Legal Reality: Decree 49/ND-CP and Subscriber Purges
+## 1. The 2026 Legal Reality: Decree 163/2024/ND-CP and Subscriber Purges
 
-Every active mobile number in Vietnam must link to a verified identity record. Under national telecom regulations (Ministry of Science and Technology, formerly MIC) and Decree 49/ND-CP, telecom operators must collect a high-resolution scan of your original passport bio-page alongside a live biometric portrait photograph before activating a SIM or eSIM.
+Every active mobile number in Vietnam must link to a verified identity record. Under national telecom regulations (Ministry of Science and Technology, formerly MIC) and Decree 163/2024/ND-CP, telecom operators must collect a high-resolution scan of your original passport bio-page alongside a live biometric portrait photograph before activating a SIM or eSIM.
 
 Do not buy pre-registered SIM cards from convenience stores, backpacker hostels, or street hawkers around Bui Vien and Ta Hien. Those cards are registered under bulk proxy identities. Carrier algorithms audit new activations continuously, and unverified street SIMs get disconnected within `3–7 days`. When the line is cut, you lose your data balance and cannot receive SMS one-time passwords (OTPs) for banking or transport apps.
 
@@ -82,7 +82,7 @@ Prices range from `250,000 VND` to `450,000 VND` (`$10.00–$18.00 USD`) for pac
 
 ### The 3 Airport SIM Traps to Avoid
 
-1. **Unregistered Pre-Activated Cards:** During peak arrival waves when `300 passengers` exit customs simultaneously, third-party kiosk staff often hand out pre-activated SIMs without scanning your passport. Three to five days later, while you are `300 km` away in Ha Long Bay or Da Lat, the carrier suspends the number for Decree 49 non-compliance.
+1. **Unregistered Pre-Activated Cards:** During peak arrival waves when `300 passengers` exit customs simultaneously, third-party kiosk staff often hand out pre-activated SIMs without scanning your passport. Three to five days later, while you are `300 km` away in Ha Long Bay or Da Lat, the carrier suspends the number for Decree 163/2024/ND-CP non-compliance.
 2. **7-Day Packages Sold as 30-Day Plans:** A common reseller trick involves charging `350,000 VND` (`$14.00 USD`) for a 30-day tourist plan, but actually activating a `70,000 VND` (`$2.80 USD`) 7-day trial package (`ST70K`). By day eight, your data dies.
 3. **MVNO Sub-Brands Masquerading as Major Networks:** Some booths sell SIM cards from virtual operators like **Wintel** (which rides on Vinaphone towers) or **Local** (riding on MobiFone) while telling buyers it is a "Viettel-equivalent unlimited card." These budget MVNOs suffer severe deprioritization inside thick concrete buildings and drop connections entirely on rural highways.
 
@@ -135,7 +135,7 @@ Before buying a data-only eSIM, consider your app setup. Review our [Vietnam Tra
 Official city transaction centers charge **150,000 VND to 250,000 VND ($6.00–$10.00 USD)** total for a 30-day tourist setup. That price combines a **50,000 VND ($2.00 USD)** blank physical SIM (or **35,000 VND to 50,000 VND** / $1.40–$2.00 USD eSIM QR code) with a monthly data bundle: **Viettel SD120** (`2 GB/day`, **120,000 VND / $4.80 USD**), **Viettel SD135** (`5 GB/day`, **135,000 VND / $5.40 USD**), or comparable **Vinaphone** and **MobiFone** 30-day urban 5G plans (**120,000 VND to 160,000 VND / $4.80–$6.40 USD**). Airport arrival kiosks at `HAN`, `SGN`, and `DAD` mark up equivalent cards to **250,000 VND to 450,000 VND ($10.00–$18.00 USD)**, while online local eSIM resellers charge **$8.00 to $18.00 USD** (`200,000 VND to 450,000 VND`).
 
 ### Is passport registration mandatory for every Vietnam SIM card and local eSIM?
-Yes. Under **Decree 49/ND-CP**, every Vietnamese `+84` SIM card or local eSIM must link to your physical passport bio-page and a live biometric portrait taken at an official carrier counter—a process taking **10 minutes to 15 minutes**. Skip unregistered street cards around Bui Vien or Old Quarter kiosks, because automated carrier audits deactivate unverified numbers within **3 to 7 days**. Only international roaming eSIMs (Airalo, Nomad) bypass MIC registration by routing data through Singapore or Hong Kong gateways without issuing a `+84` number.
+Yes. Under **Decree 163/2024/ND-CP**, every Vietnamese `+84` SIM card or local eSIM must link to your physical passport bio-page and a live biometric portrait taken at an official carrier counter—a process taking **10 minutes to 15 minutes**. Skip unregistered street cards around Bui Vien or Old Quarter kiosks, because automated carrier audits deactivate unverified numbers within **3 to 7 days**. Only international roaming eSIMs (Airalo, Nomad) bypass Ministry of Science and Technology (formerly MIC) registration by routing data through Singapore or Hong Kong gateways without issuing a `+84` number.
 
 ### Do Vietnamese tourist SIM cards allow personal hotspot tethering without throttling?
 Official **Viettel**, **Vinaphone**, and **MobiFone** prepaid plans support full-speed 4G and 5G personal hotspot sharing with zero carrier throttling until you reach your daily allowance (`2 GB` on `SD120` or `5 GB` on `SD135`). Once the daily cap hits zero, data pauses cleanly until `00:00` rather than billing surprise overage charges. By contrast, many "unlimited" foreign roaming eSIMs cap tethering strictly at `500 MB/day` or drop speeds to unusable 2G rates after `3 GB`.

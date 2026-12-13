@@ -590,7 +590,7 @@ function vg_get_airport_navigator_dataset(): array
             'sim' => [
                 'title' => 'Airport SIM vs eSIM Strategy',
                 'rule' => 'Pre-purchase an eSIM online or buy only at official Viettel / Vinaphone airport kiosks.',
-                'detail' => 'Ensure the kiosk attendant registers the SIM card with your physical passport scan before you leave the counter. If the SIM is not registered under Decree 49/2017/ND-CP, the telecom provider will deactivate the data service within 48 to 72 hours.',
+                'detail' => 'Ensure the kiosk attendant registers the SIM card with your physical passport scan before you leave the counter. If the SIM is not registered under Decree 163/2024/ND-CP, the telecom provider will deactivate the data service within 48 to 72 hours.',
             ],
         ],
     ];

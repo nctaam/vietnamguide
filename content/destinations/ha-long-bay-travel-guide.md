@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1849
+word_count: 1856
 ---
 # Ha Long Bay Travel Guide: Cruise, Timing, and Route Fit (2026)
 
@@ -106,7 +106,7 @@ Located at `9 Ha Long Road, Bai Chay Ward`, directly beside the Sun World theme 
 
 Travelers booked on Lan Ha Bay vessels depart from **Dong Bai Ferry Terminal / Gia Luan** (replacing legacy Got Pier since March 2024) (`25 km` southwest in Cat Hai, Hai Phong), located `120 km` (`1 hour 45 minutes`) from Hanoi via the `5.44 km` Tan Vu–Lach Huyen sea bridge. Vessels operating here (**Mon Cheri**, **Orchid**, **Peony**, **Heritage Binh Chuan**) take guests kayaking through **Dark & Bright Cave** (*Hang Sáng Tối*, `70,000 VND` / `$2.75 USD` fee bundled) and cycling `5 km` into **Viet Hai Village** on Cat Ba Island.
 
-Meanwhile, **Ao Tien International Port** sits `55 km` northeast of Bai Chay in Van Don District (`50 minutes` drive along the `CT06` Ha Long–Van Don Expressway). Opened in `2023` with `5` modern finger piers, Ao Tien dispatches high-speed catamarans to Quan Lan and Co To islands (`200,000–300,000 VND` / `$7.85–$11.80 USD` one-way, `45–60 minutes`) alongside multi-day Bai Tu Long National Park expeditions.
+Meanwhile, **Ao Tien International Port** sits `55 km` northeast of Bai Chay in Van Don District (`50 minutes` drive along the `CT06` Ha Long–Van Don Expressway). Opened in `2023` with `5` modern finger piers, Ao Tien dispatches high-speed catamarans to Quan Lan (`200,000–250,000 VND`, `45–60 minutes`) and Co To Island (`330,000–350,000 VND`, `70–90 minutes`, plus a mandatory `50,000 VND` Ao Tien passenger port fee) alongside multi-day Bai Tu Long National Park expeditions.
 
 ---
 

@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1593
+word_count: 1598
 ---
 # Best Islands in Vietnam: Phu Quoc, Con Dao, Cat Ba, and More
 
@@ -30,7 +30,7 @@ This comparative island guide ranks Vietnam's seven best islands using verified 
 | **Cham Islands** (`Cù Lao Chàm`, `Đà Nẵng` / former `Quảng Nam`) | Cua Dai Pier (`Bến Cửa Đại`, Hoi An) | `15–20 min` speedboat (`350,000–450,000 VND` round-trip; `100,000 VND` statutory fees) | March to August | UNESCO Biosphere Reserve snorkeling, plastic-free fishing villages, easy day trip |
 | **Ly Son Island** (`Quảng Ngãi`) | Sa Ky Port (`Cảng Sa Kỳ`, `45 km` from `VCL`) | `35–40 min` fast boat (`Super Biển Đông` / `An Vĩnh` / `Phú Quốc Express`, `160,000–182,000 VND` + `22k` port) | April to August | Extinct volcanic craters, basalt lava cliffs, garlic terraces, Be Island reefs |
 | **Phu Quy Island** (`Lâm Đồng`, formerly `Bình Thuận`) | Phan Thiet Port (`Cảng Phan Thiết`) | `2h 15m–2h 30m` high-speed ferry (`350,000–370,000 VND` Eco one-way) | March to August | Raw volcanic coastal roads, Ganh Hang cliff coves, zero mass-market chains |
-| **Co To Island** (`Quảng Ninh`) | Ao Tien Port (`Cảng Ao Tiên`, Van Don) | `1h 15m` high-speed boat (`250,000–300,000 VND` one-way) | April to June; September to October | Wide northern sandbars, Mong Rong wave-cut rock terraces, quiet cycling paths |
+| **Co To Island** (`Quảng Ninh`) | Ao Tien Port (`Cảng Ao Tiên`, Van Don) | `70–90 min` high-speed boat (`330,000–350,000 VND` + `50,000 VND` port fee) | April to June; September to October | Wide northern sandbars, Mong Rong wave-cut rock terraces, quiet cycling paths |
 
 ---
 
@@ -56,7 +56,7 @@ Forming the southwestern wall of the Ha Long–Lan Ha karst complex, [Cat Ba Isl
 Unlike the heavily regulated cruise lanes of core Ha Long Bay, Cat Ba's Ben Beo Pier (`Bến Bèo`, `1.5 km` from town) launches full-day wooden boats into [Lan Ha Bay](/compare/ha-long-bay-vs-lan-ha-bay/) for `650,000–950,000 VND` per person, including kayaking through Dark and Bright Cave (`Hang Sáng Tối`), swimming at Ba Trai Dao coves, and cycling into Viet Hai Village. Hike inland as well. Cat Ba National Park (`120,000 VND` entrance fee) protects the steep limestone trail up Ngu Lam Peak (`Đỉnh Ngự Lâm`, `2.5 hours` round-trip) and the last wild population of the critically endangered Cat Ba langur (*Trachypithecus poliocephalus*).
 
 ### Co To Island: The Northeast Gulf Frontier
-Located `80 km` east of Ha Long in Quang Ninh Province, Co To Island (`Đảo Cô Tô`) draws far fewer international tourists than Cat Ba. High-speed catamarans depart Ao Tien International Port (`Cảng Ao Tiên` in Van Don, `2.5 hours` by expressway limousine from Hanoi for `260,000–320,000 VND`) and reach Co To Pier in `75 minutes` (`250,000–300,000 VND` one-way). Foreign visitors no longer require a pre-arranged provincial police permit for main Co To Island, though you must present your original passport and valid Vietnam e-Visa at Ao Tien Port check-in and hotel registration. Highlights on the island include the `3-kilometer` white sandbar of Hong Van Beach (`Bãi Hồng Vàn`), Van Chay Beach, and the wave-eroded sedimentary rock folds of Cau My / Mong Rong Cliff (`Bãi đá Móng Rồng`) at sunrise.
+Located `80 km` east of Ha Long in Quang Ninh Province, Co To Island (`Đảo Cô Tô`) draws far fewer international tourists than Cat Ba. High-speed catamarans depart Ao Tien International Port (`Cảng Ao Tiên` in Van Don, `2.5 hours` by expressway limousine from Hanoi for `260,000–320,000 VND`) and reach Co To Pier in `70–90 minutes` (`330,000–350,000 VND` one-way plus `50,000 VND` Ao Tien port fee). Foreign visitors no longer require a pre-arranged provincial police permit for main Co To Island, though you must present your original passport and valid Vietnam e-Visa at Ao Tien Port check-in and hotel registration. Highlights on the island include the `3-kilometer` white sandbar of Hong Van Beach (`Bãi Hồng Vàn`), Van Chay Beach, and the wave-eroded sedimentary rock folds of Cau My / Mong Rong Cliff (`Bãi đá Móng Rồng`) at sunrise.
 
 > [!TIP]
 > **Checking Northern Winter Sea Forecasts:** Between December and February, Northeast Monsoon cold fronts (`gió mùa Đông Bắc`) bring `14°C–18°C` air temperatures and rough swells to the Gulf of Tonkin. Keep Cat Ba or Co To visits focused on kayaking and trekking during winter, or visit in **April–June** and **September–November** for comfortable swimming.

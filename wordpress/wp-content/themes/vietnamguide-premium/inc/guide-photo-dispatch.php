@@ -99,7 +99,7 @@ function vg_get_visual_dispatches_data(): array
             'title' => 'Karst Pinnacles Above Tam Cốc',
             'location' => 'Hang Múa & Tràng An Valley',
             'province' => 'Ninh Bình',
-            'coordinates' => '20°14\'N 105°50\'E',
+            'coordinates' => '20°14\'N 105°56\'E',
             'lead' => 'Vertical limestone towers rise directly from flooded alluvial paddies along the Ngô Đồng river corridor.',
             'base_image_slug' => 'ninh-binh-mua-cave-hero',
             'image_fallback' => 'assets/images/ninh-binh-mua-cave-hero.jpg',

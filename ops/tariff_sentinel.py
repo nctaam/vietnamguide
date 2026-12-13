@@ -1378,6 +1378,90 @@ STALE_THEME_DRIFT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
             re.IGNORECASE,
         ),
     ),
+    (
+        'Superseded Decree 49/2017/ND-CP cited standalone without Decree 163/2024/ND-CP (SIM subscriber registration is governed by Decree 163/2024/ND-CP effective Dec 24, 2024)',
+        re.compile(
+            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)(?<!superseded\s)\bDecree\s+49(?:/2017)?(?:/ND-CP)?\b(?![^\n]{0,55}163/2024)',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Repealed Circular 19/2016/TT-NHNN cited as active bank-card rule (replaced by SBV Circular 18/2024/TT-NHNN effective Jul 1, 2024)',
+        re.compile(
+            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)\bCircular\s+19/2016/TT-NHNN\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Repealed Decree 13/2023/ND-CP cited as active privacy statute (replaced by Personal Data Protection Law No. 91/2025/QH15 & Decree 356/2025/ND-CP effective Jan 1, 2026)',
+        re.compile(
+            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)\bDecree\s+13/2023/ND-CP\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Repealed Circular 35/2017/TT-BQP cited as active drone rule (replaced by Decree 288/2025/ND-CP effective Nov 5, 2025)',
+        re.compile(
+            r'(?<!replacing\s)(?<!replaced\s)(?<!formerly\s)\bCircular\s+35/2017/TT-BQP\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Repealed Decree 100/2019/ND-CP cited as active road/railway penalty statute (replaced by Decree 168/2024/ND-CP for road traffic and Decree 81/2026/ND-CP for railways)',
+        re.compile(
+            r'(?<!replacing\s)(?<!replaced\s)(?<!old\s)(?<!formerly\s)\bDecree\s+100/2019/ND-CP\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Non-existent Decision 80/2020/QD-TTg cited for Phu Quoc visa exemption (official instruments are Decision 80/2013/QD-TTg & Resolution 80/NQ-CP)',
+        re.compile(
+            r'\bDecision\s+80/2020/QD-TTg\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate Dien Bien Phu heritage tariff (Victory Museum with Panorama is 100,000 VND adult; A1 Hill & De Castries Bunker are 20,000 VND adult)',
+        re.compile(
+            r'Dien\s+Bien\s+Phu\s+Victory\s+Museum[^\n]{0,140}\b30,000\s*VND\b|Doi\s+A1[^\n]{0,35}Bao\s+tang\s+30,000\s*VND\b|\bA1\s+Hill\b[^\n]{0,45}\b100,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Relocated Raffles Medical HCMC clinic address (moved from 167A Nam Ky Khoi Nghia to 285B Dien Bien Phu, District 3)',
+        re.compile(
+            r'167A\s+Nam\s+Ky\s+Khoi\s+Nghia',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate, fax, or unverified Round 17 immigration, maritime, ferry, bus, or taxi phone number (use verified 2026 dispatch numbers)',
+        re.compile(
+            r'\b028[.\s-]?3920[.\s-]?1701\b|\b028[.\s-]?3829[.\s-]?8424\b|\b0203[.\s-]?3825[.\s-]?293\b|\b0203[.\s-]?3846[.\s-]?594\b|\b0297[.\s-]?3956[.\s-]?118\b|\b0290[.\s-]?3575[.\s-]?757\b|\b0290[.\s-]?3888[.\s-]?888\b|Sun\s+Taxi[^\n]{0,35}0269[.\s-]?379[.\s-]?7979\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Outdated Ao Tien to Co To high-speed ferry fare (2026 adult fare is 330,000-350,000 VND plus 50,000 VND Ao Tien port fee)',
+        re.compile(
+            r'\bCo\s+To\b[^\n]{0,95}\b2[05]0,000\s*(?:[-–—]|to)\s*300,000\s*VND\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate SE3 Reunification Express duration or Da Nang departure time (Hanoi-HCMC takes 32-34h; SE3 reaches Da Nang ~11:35 and departs ~11:35-11:51)',
+        re.compile(
+            r'\bSE3\b[^\n]{0,30}\b31\s+hours\b|\bSE3\s+departs\s+11:25\b',
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        'Inaccurate Circular 19/2023/TT-BGTVT ministry attribution (issued by Ministry of Transport and administered by CAAV)',
+        re.compile(
+            r'\bCivil\s+Aviation\s+Authority\s+of\s+Vietnam\s*\(CAAV\)\s*Circular\s+19/2023\b',
+            re.IGNORECASE,
+        ),
+    ),
 ]
 
 RAW_TEXT_DRIFT_LABELS: frozenset[str] = frozenset({
@@ -1705,7 +1789,7 @@ _ASSET_PATH_PREFIXES = ('wp-content/', 'wp-admin/', 'wp-includes/', 'wp-json/')
 _ASSET_EXT_RE = re.compile(r'\.(?:xml|png|jpe?g|webp|gif|svg|pdf|ico|css|js)$', re.IGNORECASE)
 
 
-def _flatten_html_tr_match(match: re.Match[str]) -> str:
+def _flatten_html_tr_match(match: re.Match[str], *, unescape: bool = True) -> str:
     row_inner = match.group(1)
     cells = _HTML_CELL_RE.findall(row_inner)
     if not cells:
@@ -1715,7 +1799,8 @@ def _flatten_html_tr_match(match: re.Match[str]) -> str:
         c = _PHP_ESC_WRAPPER_RE.sub(r'\1', cell)
         c = _PHP_TAG_RE.sub(' ', c)
         c = _HTML_ANY_TAG_RE.sub(' ', c)
-        c = html_lib.unescape(c)
+        if unescape:
+            c = html_lib.unescape(c)
         c = re.sub(r'\s+', ' ', c).strip()
         if c:
             cleaned_cells.append(c)
@@ -1725,7 +1810,7 @@ def _flatten_html_tr_match(match: re.Match[str]) -> str:
 def _extract_flattened_html_table_rows(raw_text: str) -> str:
     rows: list[str] = []
     for m in _HTML_TR_RE.finditer(raw_text):
-        flat = _flatten_html_tr_match(m).strip()
+        flat = _flatten_html_tr_match(m, unescape=True).strip()
         if flat:
             rows.append(flat)
     return '\n'.join(rows)
@@ -1737,8 +1822,9 @@ def html_to_sentinel_text(raw_html: str) -> str:
         return ''
     # Remove HTML comments (including Gutenberg block delimiters) so JSON attributes don't pollute copy lines.
     cleaned = re.sub(r'<!--.*?-->', '\n', raw_html, flags=re.DOTALL)
-    # Flatten HTML table rows so <td>/<th> cells stay on one line separated by ' | ', matching Markdown tables.
-    cleaned = _HTML_TR_RE.sub(_flatten_html_tr_match, cleaned)
+    # Flatten HTML table rows WITHOUT unescaping entities yet, so '&lt;=1.2m' stays escaped
+    # and cannot be swallowed by _HTML_ANY_TAG_RE (<[^>]+>) across subsequent rows/blocks.
+    cleaned = _HTML_TR_RE.sub(lambda m: _flatten_html_tr_match(m, unescape=False), cleaned)
     cleaned = _HTML_BLOCK_TAG_RE.sub('\n', cleaned)
     cleaned = _HTML_ANY_TAG_RE.sub(' ', cleaned)
     cleaned = html_lib.unescape(cleaned)

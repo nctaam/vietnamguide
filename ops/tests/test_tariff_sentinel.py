@@ -1131,6 +1131,99 @@ class TariffSentinelTests(unittest.TestCase):
             clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
             self.assertTrue(clean_res['passed'], f"Valid Round 16 copy triggered false positive: {clean_res}")
 
+    def test_round17_html_lt_parser_fix_and_ground_truth_drifts(self):
+        """Regression test for Round 17: html_to_sentinel_text must NOT swallow rows after &lt; entities inside <td>, and Round 17 statutory, Dien Bien Phu, Raffles Medical, phone, Co To ferry, SE3, and Circular 19/2023 guards must catch stale data without false positives."""
+        from ops.tariff_sentinel import html_to_sentinel_text, audit_live_db_posts
+
+        # 1. Regression test for the &lt; entity swallowing bug in html_to_sentinel_text()
+        tricky_html = (
+            '<table><tbody>'
+            '<tr><td>Child height</td><td>&lt;=1.2m free (&lt;7 kg carry-on)</td></tr>'
+            '<tr><td>Dien Bien Phu Victory Museum</td><td>30,000 VND</td></tr>'
+            '</tbody></table>'
+            '<p>Under Decree 13/2023/ND-CP and Circular 19/2016/TT-NHNN, call 028.3920.1701.</p>'
+        )
+        flat = html_to_sentinel_text(tricky_html)
+        self.assertIn('<=1.2m free (<7 kg carry-on)', flat)
+        self.assertIn('Dien Bien Phu Victory Museum | 30,000 VND', flat)
+        self.assertIn('Decree 13/2023/ND-CP', flat)
+        self.assertIn('028.3920.1701', flat)
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_inc = Path(tmpdir) / 'inc'
+            tmp_content = Path(tmpdir) / 'content'
+            tmp_inc.mkdir()
+            tmp_content.mkdir()
+
+            (tmp_inc / 'guide-airport-navigator.php').write_text(
+                "<?php\n$sim = 'Registered under Decree 49/2017/ND-CP.';\n",
+                encoding='utf-8',
+            )
+            (tmp_inc / 'guide-packing-checklist.php').write_text(
+                "<?php\n$uav = 'Decree 288/2025/ND-CP &amp; Circular 35/2017/TT-BQP';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round17_drifts.md').write_text(
+                "Privacy governed by Decree 13/2023/ND-CP.\n"
+                "Bank card surcharges prohibited under Circular 19/2016/TT-NHNN.\n"
+                "Railway trespassing fined under Decree 100/2019/ND-CP.\n"
+                "Phu Quoc 30-day visa exemption (Decision 80/2020/QD-TTg).\n"
+                "Dien Bien Phu Victory Museum (Bao tang Chien thang) costs 30,000 VND and A1 Hill (entry 100,000 VND).\n"
+                "Raffles Medical HCMC: 167A Nam Ky Khoi Nghia.\n"
+                "Phones: 028.3920.1701, 028.3829.8424, 0203.3825.293, 0203.3846.594, 0297 3956 118, 0290 3575 757, 0290 3888 888, Sun Taxi Gia Lai (0269 379 7979).\n"
+                "Ao Tien to Co To Island high-speed ferry (250,000-300,000 VND one-way).\n"
+                "Train SE3 takes 31 hours from Hanoi to HCMC; SE3 departs 11:25 from Da Nang.\n"
+                "Under Civil Aviation Authority of Vietnam (CAAV) Circular 19/2023, cancellations mandate rebooking.\n",
+                encoding='utf-8',
+            )
+            res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertFalse(res['passed'])
+            self.assertGreaterEqual(len(res['drifts']), 12, f"Expected >= 12 Round 17 drifts, got: {res['drifts']}")
+
+            # Verify live DB audit catches drifts placed AFTER an &lt; table cell
+            mini_reg = Path(tmpdir) / 'route_registry.json'
+            mini_reg.write_text(json.dumps({'routes': []}), encoding='utf-8')
+            live_res = audit_live_db_posts(
+                [
+                    {
+                        'ID': '998',
+                        'uri': 'plan/lt-entity-test',
+                        'post_title': 'Table Entity Test',
+                        'post_content': tricky_html + '<img src="/wp-content/uploads/editorial-2026/b.jpg">',
+                    }
+                ],
+                registry_path=mini_reg,
+                min_editorial_images=1,
+            )
+            self.assertFalse(live_res['passed'])
+            self.assertGreaterEqual(len(live_res['drifts']), 4, f"Expected >= 4 drifts after &lt; cell, got: {live_res['drifts']}")
+
+            # Verify remediated Round 17 copy passes cleanly (including historical replacement phrasing)
+            (tmp_inc / 'guide-airport-navigator.php').write_text(
+                "<?php\n$sim = 'Registered under Decree 163/2024/ND-CP.';\n",
+                encoding='utf-8',
+            )
+            (tmp_inc / 'guide-packing-checklist.php').write_text(
+                "<?php\n$uav = 'Decree 288/2025/ND-CP (replacing Circular 35/2017/TT-BQP)';\n"
+                "$sim = 'Decree 49/2017 &amp; 163/2024';\n",
+                encoding='utf-8',
+            )
+            (tmp_content / 'round17_drifts.md').write_text(
+                "Privacy governed by Personal Data Protection Law No. 91/2025/QH15 and Decree 356/2025/ND-CP (replacing Decree 13/2023/ND-CP).\n"
+                "Bank card surcharges prohibited under SBV Circular 18/2024/TT-NHNN (replacing Circular 19/2016/TT-NHNN).\n"
+                "Road traffic is governed by Decree 168/2024/ND-CP (which replaced the old Decree 100/2019/ND-CP) and railway trespassing by Decree 81/2026/ND-CP (replacing Decree 100/2019/ND-CP).\n"
+                "Phu Quoc 30-day visa exemption (Decision 80/2013/QD-TTg & Resolution 80/NQ-CP).\n"
+                "Dien Bien Phu Victory Museum with Panorama costs 100,000 VND and A1 Hill costs 20,000 VND.\n"
+                "Raffles Medical HCMC: 285B Dien Bien Phu, District 3.\n"
+                "Phones: 028.3920.2300, 028.3829.8520, 0203.3821.711, 112, 0297 3955 933, 1900 7475, 0290 3816 816, Sun Taxi Gia Lai (0269 377 8899).\n"
+                "Ao Tien to Co To Island high-speed ferry (330,000-350,000 VND one-way plus 50,000 VND port fee).\n"
+                "Train SE3 takes 32-34 hours from Hanoi to HCMC; SE3 departs Da Nang around 11:35-11:51.\n"
+                "Under Ministry of Transport Circular 19/2023/TT-BGTVT (administered by CAAV), cancellations allow free rebooking or refund.\n",
+                encoding='utf-8',
+            )
+            clean_res = scan_theme_for_drifts(theme_inc_dir=tmp_inc, content_dir=tmp_content)
+            self.assertTrue(clean_res['passed'], f"Valid Round 17 copy triggered false positive: {clean_res}")
+
 
 if __name__ == '__main__':
     unittest.main()

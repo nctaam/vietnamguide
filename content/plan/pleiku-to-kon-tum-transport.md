@@ -62,7 +62,7 @@ Three primary licensed fleet operators stage directly outside the Pleiku Airport
 
 - **Xanh SM Electric Taxi (VinFast EV Fleet):** Operating quiet VinFast VF e34 and VF 5 electric crossovers. You can book directly via the Xanh SM mobile app upon landing (PXU has strong 5G coverage) or walk to the cyan-colored dispatch umbrella outside Arrivals. App fares to central Kon Tum (42 km) run 460,000 to 510,000 VND ($18.40 to $20.40 USD).
 - **Mai Linh Taxi Gia Lai (0269 3838 383):** Green 4-seat sedans and 7-seat Toyota Innovas. While the meter rate (14,500 VND/km for the first 30 km, dropping to 12,000 VND/km thereafter) calculates to roughly 580,000 VND ($23.20 USD), drivers readily offer an official fixed airport-to-Kon-Tum package rate of 480,000 VND ($19.20 USD) for a 4-seater or 550,000 VND ($22.00 USD) for a 7-seater.
-- **Sun Taxi Gia Lai (0269 379 7979):** White-and-orange budget sedans with slightly lower per-kilometer tariffs. Negotiated package transfers from PXU to any hotel in Kon Tum City average 450,000 VND ($18.00 USD).
+- **Sun Taxi Gia Lai (0269 377 8899):** White-and-orange budget sedans with slightly lower per-kilometer tariffs. Negotiated package transfers from PXU to any hotel in Kon Tum City average 450,000 VND ($18.00 USD).
 
 ### Continuing Directly from PXU Airport to Mang Den
 

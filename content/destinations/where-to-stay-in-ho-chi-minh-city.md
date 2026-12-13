@@ -6,8 +6,8 @@ description: "Where to stay in Ho Chi Minh City: choose District 1, District 3, 
 travel_cluster: "southern_delta"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1491
+reading_time_minutes: 8
+word_count: 1515
 ---
 # Where to Stay in Ho Chi Minh City: Best Areas & Hotels
 
@@ -22,7 +22,7 @@ Pick your neighborhood by its exact logistical role. First-time sightseers with 
 | **Pham Ngu Lao & Bui Vien Strip (District 1 West)** | Solo backpackers, night owls, sleeper bus departures | 180,000–400,000 VND dorms ($7–$16 USD); 550,000–950,000 VND rooms ($22–$38 USD) | 10 minutes walk to Ben Thanh Metro Station; 100 meters to FUTA & Sinh Tourist bus offices | Extreme 110dB bass until 04:00 AM on Bui Vien; quiet in Co Giang and Co Bac alleys |
 | **District 3 (Vo Van Tan, Tu Xuong & Turtle Lake)** | Cafe culture, boutique studios, authentic street food | 850,000–1,900,000 VND ($34–$76 USD) | 15 minutes walk or 35,000 VND GrabCar to District 1 core; 18 minutes from SGN airport (95,000 VND) | Leafy, shaded sidewalks; low late-night bar noise; residential calm after 22:00 |
 | **Thao Dien (Thu Duc City / Former District 2)** | Boutique river resorts, families, expat dining | 1,200,000–5,800,000 VND ($48–$232 USD) | Thao Dien & An Phu elevated Metro Line 1 stations (12 minutes to Ben Thanh for 12,000 VND) | Calm cul-de-sacs near the river; walkable village core along Xuan Thuy and Quoc Huong |
-| **Tan Son Nhat Airport (Truong Son & Bach Dang, Tan Binh)** | Overnight layovers, pre-07:00 flights, late arrivals | 600,000–1,300,000 VND ($24–$52 USD) | 5–10 minutes to Terminals 1, 2, and 3; Bus #109 & #152 (5,000–15,000 VND to center) | Heavy aircraft and boulevard traffic; poor sightseeing walkability; double-glazed windows essential |
+| **Tan Son Nhat Airport (Truong Son & Bach Dang, Tan Binh)** | Overnight layovers, pre-07:00 flights, late arrivals | 600,000–1,300,000 VND ($24–$52 USD) | 5–10 minutes to Terminals 1, 2, and 3; Bus #152 from T1/T2 (0 VND free through Dec 31, 2026 via card tap/QR; 5,000 VND baseline) & Bus #109 from T3 (15,000 VND) | Heavy aircraft and boulevard traffic; poor sightseeing walkability; double-glazed windows essential |
 
 > [!TIP]
 > **Windowless Room Warning in District 1:** Land parcels in central Saigon are narrow tube lots measuring 4 meters wide by 25 meters deep. Budget and mid-range hotels between 700,000 VND and 1,300,000 VND ($28 USD to $52 USD) frequently sell interior rooms with zero exterior windows. Always verify that your room category explicitly specifies a street-facing window or balcony before paying.
@@ -65,7 +65,7 @@ Inside the peninsula, Xuan Thuy and Quoc Huong streets host international bistro
 
 Located 7 km northwest of District 1, Tan Son Nhat International Airport (SGN) sits right inside the urban grid. Midday GrabCar rides from downtown take 22 minutes (110,000 VND to 150,000 VND / $4.40 USD to $6.00 USD), but rush-hour gridlock between 07:00 and 09:00 or 16:30 and 19:00 stretches that drive to 55 minutes.
 
-Book an airport room in Tan Binh District only for arrivals after 23:30 or flights before 07:30 AM. Soundproof transit hotels along Truong Son and Bach Dang streets stand 800 meters to 2.0 km (5 minutes to 10 minutes) from Terminals 1, 2, and 3, charging 600,000 VND to 1,300,000 VND ($24 USD to $52 USD) per night. Daytime flyers can catch Airport Bus #109 (15,000 VND) or Bus #152 (5,000 VND) straight to Ben Thanh Market in 35 minutes.
+Book an airport room in Tan Binh District only for arrivals after 23:30 or flights before 07:30 AM. Soundproof transit hotels along Truong Son and Bach Dang streets stand 800 meters to 2.0 km (5 minutes to 10 minutes) from Terminals 1, 2, and 3, charging 600,000 VND to 1,300,000 VND ($24 USD to $52 USD) per night. Daytime flyers can catch Airport Bus #152 from T1/T2 (0 VND free through Dec 31, 2026 via contactless card tap or MultiGO QR; 5,000 VND standard baseline) or Airport Bus #109 from Domestic Terminal T3 (15,000 VND) straight to Ben Thanh Market in 35 minutes.
 
 Consult [Ho Chi Minh City to Mui Ne: Express Bus, Train & Car](/plan/ho-chi-minh-city-to-mui-ne-transport/), [Ho Chi Minh City in 2 Days (2026): 48-Hour Itinerary](/itineraries/ho-chi-minh-city-in-2-days/), and [Best Things to Do in Ho Chi Minh City (2026 Guide)](/destinations/best-things-to-do-in-ho-chi-minh-city/) for neighboring fares, timetables, and neighborhood comparisons.
 

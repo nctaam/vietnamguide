@@ -338,7 +338,7 @@ function vg_render_itinerary_finder_html(): string
                 <div class="vg-finder-ledger-card">
                     <div role="heading" aria-level="3"><?php esc_html_e('Reunification Express Overnight (SE1/SE2 & SE3/SE4)', 'vietnamguide-premium'); ?></div>
                     <p><strong><?php esc_html_e('Hanoi ↔ Hue / Da Nang:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('SE3 departs Hanoi 19:20 (arrives Hue 08:48, Da Nang 11:36); SE1 departs Hanoi 22:20 (arrives Hue 10:25); SE19 departs Hanoi 19:40. 4-berth AC soft sleeper (Khoang 4 điều hòa): 950,000–1,350,000 VND ($37–$52 USD); private VIP 2-berth/Lotus cabin: 1,650,000–2,450,000 VND ($63–$94 USD).', 'vietnamguide-premium'); ?></p>
-                    <p><strong><?php esc_html_e('Full Hanoi ↔ Saigon (1,726 km):', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('SE2 departs Saigon 20:35 / SE4 departs 19:25 (32–34 hours total). 4-berth AC soft sleeper: 2,300,000–2,800,000 VND ($88–$108 USD). Book directly at dsvn.vn.', 'vietnamguide-premium'); ?></p>
+                    <p><strong><?php esc_html_e('Full Hanoi ↔ Saigon (1,726 km):', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('SE2 departs Saigon 20:35 / SE4 departs 19:25 (32–34 hours total). Standard 4-berth AC soft sleeper: 1,350,000–1,950,000 VND ($52–$75 USD), rising to 2,300,000–2,750,000 VND ($88–$106 USD) during peak season or in upgraded tourist cabins. Book directly at dsvn.vn.', 'vietnamguide-premium'); ?></p>
                 </div>
                 <div class="vg-finder-ledger-card">
                     <div role="heading" aria-level="3"><?php esc_html_e('Northern Highlands Sleeper (SP3/SP4: Hanoi ↔ Lao Cai / Sa Pa)', 'vietnamguide-premium'); ?></div>
