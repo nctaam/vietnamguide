@@ -884,7 +884,7 @@ function vg_render_season_matrix_html(): string
                     <div>
                         <span class="vg-sm-packing-badge"><?php esc_html_e('Interactive Checklist', 'vietnamguide-premium'); ?></span>
                         <div class="vg-sm-packing-title" role="heading" aria-level="3"><?php esc_html_e('Smart Packing List & Gear Advice', 'vietnamguide-premium'); ?></div>
-                        <p class="vg-sm-packing-subtitle"><?php esc_html_e('Tailored for your selected month. Check items as you pack (saved to your browser).', 'vietnamguide-premium'); ?></p>
+                        <p class="vg-sm-packing-subtitle"><?php esc_html_e('Updated for your selected month. Check items as you pack (saved to your browser).', 'vietnamguide-premium'); ?></p>
                     </div>
                     <div class="vg-sm-packing-metrics">
                         <div class="vg-sm-progress-wrap">

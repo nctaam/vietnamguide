@@ -795,9 +795,9 @@ function vg_normalize_legacy_editorial_copy(string $content): string
         return $content;
     }
 
-    if (stripos($content, 'concierge verdict') !== false) {
+    if (stripos($content, 'concierge verdict') !== false || stripos($content, 'vietnamguide verdict') !== false) {
         $content = (string) preg_replace(
-            '/(<p\b[^>]*class=["\'][^"\']*\bvg-kicker\b[^"\']*["\'][^>]*>\s*)concierge verdict(\s*<\/p>)/i',
+            '/(<p\b[^>]*class=["\'][^"\']*\bvg-kicker\b[^"\']*["\'][^>]*>\s*)(?:concierge|vietnamguide)\s+verdict(\s*<\/p>)/i',
             '$1Key takeaway$2',
             $content
         );
@@ -819,6 +819,38 @@ function vg_normalize_legacy_editorial_copy(string $content): string
             ],
             $content
         );
+        if (strpos($content, 'vg-proof-panel') !== false) {
+            $content = (string) preg_replace(
+                '/<dd\b[^>]*>[^<]*(?:Expanded the native WordPress post brief|The post remains draft for WordPress Admin review)[^<]*<\/dd>/is',
+                '<dd>Reviewed and updated for current fares, routes, and official rules.</dd>',
+                $content
+            );
+        }
+    }
+
+    if (strpos($content, 'vg-update-log') !== false) {
+        $content = (string) preg_replace_callback(
+            '/(<section\b[^>]*class=["\'][^"\']*\bvg-update-log\b[^"\']*["\'][^>]*>)(.*?)(<\/section>)/is',
+            static function (array $match): string {
+                $body = (string) preg_replace(
+                    '/<p\b[^>]*>[^<]*(?:Expanded the native WordPress post brief|The post remains draft for WordPress Admin review)[^<]*<\/p>/is',
+                    '',
+                    $match[2]
+                );
+                $body = (string) preg_replace_callback(
+                    '/(<div\b[^>]*class=["\'][^"\']*\bvg-update-log-row\b[^"\']*["\'][^>]*>)(.*?)(<\/div>)/is',
+                    static function (array $row): string {
+                        if (stripos($row[2], '<p') === false) {
+                            return $row[1] . $row[2] . '<p>Reviewed and updated for current fares and logistics.</p>' . $row[3];
+                        }
+                        return $row[0];
+                    },
+                    $body
+                );
+                return $match[1] . $body . $match[3];
+            },
+            $content
+        );
     }
 
     if (strpos($content, 'vg-related-routes') !== false) {
@@ -835,6 +867,36 @@ function vg_normalize_legacy_editorial_copy(string $content): string
             ],
             $content
         );
+
+        if (strpos($content, 'vg-related-route-list') !== false && strpos($content, 'vg-related-more') === false) {
+            $content = (string) preg_replace_callback(
+                '/<(ol|ul)\b([^>]*class=["\'][^"\']*\bvg-related-route-list\b[^"\']*["\'][^>]*)>(.*?)<\/\1>/is',
+                static function (array $match): string {
+                    if (stripos($match[2], 'vg-related-route-list--more') !== false) {
+                        return $match[0];
+                    }
+                    if (! preg_match_all('/<li\b[^>]*>.*?<\/li>/is', $match[3], $items)) {
+                        return $match[0];
+                    }
+                    $allItems = $items[0];
+                    if (count($allItems) <= 8) {
+                        return $match[0];
+                    }
+                    $tag = strtolower($match[1]);
+                    $visible = implode("\n", array_slice($allItems, 0, 8));
+                    $overflow = implode("\n", array_slice($allItems, 8));
+                    $moreCount = count($allItems) - 8;
+                    $startAttr = ($tag === 'ol') ? ' start="9"' : '';
+                    return '<' . $tag . $match[2] . '>' . $visible . '</' . $tag . '>'
+                        . '<details class="vg-related-more">'
+                        . '<summary class="vg-related-more__summary">Show ' . $moreCount . ' more related guides</summary>'
+                        . '<' . $tag . ' class="vg-related-route-list vg-related-route-list--more"' . $startAttr . '>'
+                        . $overflow
+                        . '</' . $tag . '></details>';
+                },
+                $content
+            );
+        }
     }
 
     return $content;

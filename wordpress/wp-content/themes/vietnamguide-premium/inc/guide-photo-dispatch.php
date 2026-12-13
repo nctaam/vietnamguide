@@ -17,6 +17,7 @@ function vg_get_visual_dispatches_data(): array
     return [
         'ha-long-dawn' => [
             'id' => 'ha-long-dawn',
+            'short_label' => 'Ha Long Bay',
             'title' => 'Ha Long Bay at Dawn',
             'location' => 'Bái Tử Long & Hạ Long Bay',
             'province' => 'Quảng Ninh',
@@ -35,6 +36,7 @@ function vg_get_visual_dispatches_data(): array
         ],
         'hoi-an-dusk' => [
             'id' => 'hoi-an-dusk',
+            'short_label' => 'Hoi An',
             'title' => 'Lanterns on the Hoài River, Hội An',
             'location' => 'Old Quarter Waterfront, Hội An',
             'province' => 'Đà Nẵng (formerly Quảng Nam)',
@@ -53,6 +55,7 @@ function vg_get_visual_dispatches_data(): array
         ],
         'sapa-terraces' => [
             'id' => 'sapa-terraces',
+            'short_label' => 'Sa Pa',
             'title' => 'Mường Hoa Valley Rice Terraces, Sa Pa',
             'location' => 'Mường Hoa Valley & Fansipan Ridge',
             'province' => 'Lào Cai',
@@ -71,6 +74,7 @@ function vg_get_visual_dispatches_data(): array
         ],
         'ninh-binh-karst' => [
             'id' => 'ninh-binh-karst',
+            'short_label' => 'Ninh Binh',
             'title' => 'Limestone Peaks Above Tam Cốc',
             'location' => 'Hang Múa & Tràng An Valley',
             'province' => 'Ninh Bình',
@@ -89,6 +93,7 @@ function vg_get_visual_dispatches_data(): array
         ],
         'da-lat-highlands' => [
             'id' => 'da-lat-highlands',
+            'short_label' => 'Da Lat',
             'title' => 'Xuân Hương Lake & Pine Hills, Đà Lạt',
             'location' => 'Xuân Hương Basin & Langbiang Plateau',
             'province' => 'Lâm Đồng',
@@ -107,6 +112,7 @@ function vg_get_visual_dispatches_data(): array
         ],
         'mekong-riverine' => [
             'id' => 'mekong-riverine',
+            'short_label' => 'Mekong Delta',
             'title' => 'Morning Boats in the Mekong Delta',
             'location' => 'Phong Điền & Cái Răng Waterways',
             'province' => 'Cần Thơ',
@@ -125,6 +131,7 @@ function vg_get_visual_dispatches_data(): array
         ],
         'phong-nha-caves' => [
             'id' => 'phong-nha-caves',
+            'short_label' => 'Phong Nha',
             'title' => 'Son River Caves, Phong Nha',
             'location' => 'Phong Nha-Kẻ Bàng Karst Basin',
             'province' => 'Quảng Trị (formerly Quảng Bình)',
@@ -143,6 +150,7 @@ function vg_get_visual_dispatches_data(): array
         ],
         'cao-bang-frontier' => [
             'id' => 'cao-bang-frontier',
+            'short_label' => 'Ha Giang',
             'title' => 'Tu Sản Canyon & Nho Quế River',
             'location' => 'Tu Sản Canyon & Nho Quế River',
             'province' => 'Tuyên Quang (formerly Hà Giang) & Cao Bằng',
@@ -161,6 +169,7 @@ function vg_get_visual_dispatches_data(): array
         ],
         'phu-quoc-archipelago' => [
             'id' => 'phu-quoc-archipelago',
+            'short_label' => 'Phu Quoc',
             'title' => 'Bãi Khem Beach, Phú Quốc',
             'location' => 'Bãi Khem & South-Central Coast',
             'province' => 'An Giang (formerly Kiên Giang) & Khánh Hòa',
@@ -179,6 +188,7 @@ function vg_get_visual_dispatches_data(): array
         ],
         'hanoi-old-quarter' => [
             'id' => 'hanoi-old-quarter',
+            'short_label' => 'Hanoi',
             'title' => 'Hoàn Kiếm Lake, Hanoi',
             'location' => 'Hoàn Kiếm Lake & Old Quarter',
             'province' => 'Hà Nội',
@@ -197,6 +207,7 @@ function vg_get_visual_dispatches_data(): array
         ],
         'hue-imperial-citadel' => [
             'id' => 'hue-imperial-citadel',
+            'short_label' => 'Hue',
             'title' => 'Ngọ Môn Gate, Huế Imperial Citadel',
             'location' => 'Imperial Citadel & Perfume River',
             'province' => 'Huế City',
@@ -215,6 +226,7 @@ function vg_get_visual_dispatches_data(): array
         ],
         'saigon-metropolis' => [
             'id' => 'saigon-metropolis',
+            'short_label' => 'Ho Chi Minh City',
             'title' => 'District 1 & Saigon River, Ho Chi Minh City',
             'location' => 'District 1 Civic Core, Saigon',
             'province' => 'Hồ Chí Minh City',
@@ -315,7 +327,7 @@ function vg_render_photo_dispatch(array $atts): string
                     data-dispatch-target="<?php echo esc_attr($d_slug); ?>"
                 >
                     <span class="vg-pill-bullet" aria-hidden="true"></span>
-                    <?php echo esc_html($d_item['location']); ?>
+                    <?php echo esc_html($d_item['short_label'] ?? $d_item['location']); ?>
                 </button>
             <?php endforeach; ?>
         </div>
@@ -527,7 +539,6 @@ function vg_inject_photo_dispatch_on_pillar_destinations(string $content): strin
     }
 
     $seriesMap = [
-        'destinations'                  => 'all',
         'ha-long-bay-travel-guide'      => 'halong',
         'lan-ha-bay-guide'              => 'halong',
         'bai-tu-long-bay-guide'         => 'halong',

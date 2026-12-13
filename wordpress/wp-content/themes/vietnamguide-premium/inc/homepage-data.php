@@ -19,16 +19,16 @@ function vg_homepage_data(): array
         ],
         'travel_styles' => [
             ['label' => 'First trip', 'url' => vg_home_url('plan/vietnam-travel-guide')],
-            ['label' => 'Food', 'url' => vg_home_url('destinations/best-things-to-do-in-hoi-an')],
+            ['label' => 'Food', 'url' => vg_home_url('plan/vietnam-food-safety-street-food-etiquette')],
             ['label' => 'Beach', 'url' => vg_home_url('destinations/best-beaches-in-vietnam')],
-            ['label' => 'Family', 'url' => vg_home_url('itineraries/14-days-in-vietnam')],
+            ['label' => 'Family', 'url' => vg_home_url('itineraries/vietnam-family-travel-guide')],
             ['label' => 'Upscale', 'url' => vg_home_url('destinations/con-dao-travel-guide')],
         ],
         'itineraries' => [
+            ['eyebrow' => 'One week', 'title' => '7 Days: Northern Vietnam Highlights', 'fit' => 'Hanoi, Ninh Binh, and Ha Long or Lan Ha Bay without wasting days on flights.', 'url' => vg_home_url('itineraries/7-days-in-vietnam')],
             ['eyebrow' => 'First trip', 'title' => '10 Days: North, Central, and South', 'fit' => 'A clear first-time route across the main highlights without rushing every day.', 'url' => vg_home_url('itineraries/10-days-in-vietnam')],
             ['eyebrow' => 'Slower pace', 'title' => '14 Days: Two Weeks Across Vietnam', 'fit' => 'Extra time in each stop, fewer flights, and room for day trips.', 'url' => vg_home_url('itineraries/14-days-in-vietnam')],
             ['eyebrow' => 'One region', 'title' => 'North, Central, or South Only', 'fit' => 'Ideal for shorter trips when you want to see one area well instead of crossing the whole country.', 'url' => vg_home_url('compare/north-central-south-vietnam')],
-            ['eyebrow' => 'Beach finish', 'title' => 'Con Dao Island', 'fit' => 'A quiet island stop with clear water, empty beaches, and easy snorkeling.', 'url' => vg_home_url('destinations/con-dao-travel-guide')],
         ],
         'destinations' => [
             ['title' => 'Hanoi', 'best_for' => 'Street food, historic lanes, and easy airport arrival via Bus 86 (45,000 VND).', 'skip_if' => 'Quiet beach resorts are your top priority.', 'url' => vg_home_url('destinations/hanoi-travel-guide')],

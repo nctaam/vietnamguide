@@ -216,7 +216,7 @@ function vg_get_travel_clusters_registry(): array
 
         'central_heritage' => [
             'id'                 => 'central_heritage',
-            'name'               => 'Central Heritage Corridor',
+            'name'               => 'Central Heritage Coast',
             'hub'                => 'Da Nang',
             'hub_url'            => '/destinations/da-nang-travel-guide/',
             'destination_schema' => [
@@ -235,7 +235,7 @@ function vg_get_travel_clusters_registry(): array
                 ],
             ],
             'trip_schema' => [
-                'name'         => 'Da Nang to Hoi An & Hue Central Heritage Corridor',
+                'name'         => 'Da Nang, Hoi An & Hue Central Coast Route',
                 'description'  => 'A scenic coastal and imperial cultural journey traversing the Hai Van Pass, UNESCO ancient merchant quarter of Hoi An, and royal Nguyen dynasty monuments in Hue.',
                 'tourist_type' => ['Heritage travelers', 'Scenic road trippers', 'Food & culture enthusiasts'],
                 'stops'        => [
@@ -245,7 +245,7 @@ function vg_get_travel_clusters_registry(): array
                 ],
             ],
             'action_schema' => [
-                'name'   => 'Explore Central Heritage Corridor (Da Nang -> Hoi An & Hue)',
+                'name'   => 'Explore Da Nang, Hoi An & Hue',
                 'method' => 'Coastal Scenic Highway & Hai Van Pass Route',
             ],
             'journey_links' => [
@@ -850,7 +850,7 @@ function vg_get_travel_clusters_registry(): array
                     'desc'    => 'Begin in Hanoi with Old Quarter food alleys before cruising Ha Long Bay and cycling Ninh Binh.',
                 ],
                 [
-                    'name'    => 'Central Heritage Corridor',
+                    'name'    => 'Da Nang, Hoi An & Hue',
                     'url'     => '/destinations/da-nang-travel-guide/',
                     'transit' => '1.2 hr flight from North/South',
                     'badge'   => 'Heritage & Beaches',
@@ -979,7 +979,7 @@ function vg_find_travel_cluster_by_path(string $path): array
         return $clusters['northern_highlands'];
     }
 
-    // 9. Central Heritage Corridor (Da Nang, Hoi An, Hue)
+    // 9. Central Heritage Coast (Da Nang, Hoi An, Hue)
     if (
         str_contains($normalized, 'da-nang')
         || str_contains($normalized, 'hoi-an')

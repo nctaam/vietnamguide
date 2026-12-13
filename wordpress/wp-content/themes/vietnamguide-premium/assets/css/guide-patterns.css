@@ -304,7 +304,7 @@
 
 .vg-pattern-at-a-glance__list span {
   color: var(--vg-jade);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: .1em;
   text-transform: uppercase;
@@ -374,7 +374,7 @@
 .vg-pattern-decision-table thead th {
   background: var(--vg-surface-tint);
   color: var(--vg-ink);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: .1em;
   text-transform: uppercase;
@@ -623,7 +623,7 @@
   margin: 0 0 8px;
   color: var(--vg-gold-text);
   font-family: var(--vg-body);
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: .12em;
   line-height: 1.2;
@@ -709,7 +709,7 @@
   background: color-mix(in srgb, var(--vg-jade) 8%, var(--vg-white));
   color: var(--vg-jade);
   font-family: var(--vg-body);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: .04em;
   text-transform: uppercase;

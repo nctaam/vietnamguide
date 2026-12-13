@@ -1,4 +1,4 @@
-# VietnamGuide Design System (v2.2)
+# VietnamGuide Design System (v2.3)
 
 ## 1. Design Direction
 
@@ -8,8 +8,8 @@ Every element on the page must help a traveler read, compare, or plan. Anything 
 
 - **Visual Rhythm:** Flat, document-style editorial layout with macro-whitespace and crisp 1px hairlines. No heavy drop shadows, no decorative gradients, no glowing badges, and no solid pitch-black or loud colored banner sections interrupting light pages.
 - **Single-Accent Discipline:** Warm paper monochrome (`#FAF9F6`, `#FFFFFF`, `#F3F1EC`, `#14181C`) paired with one primary brand accent (**Deep Jade `#0B5D4E`**) and muted semantic tones only where they carry meaning.
-- **Plain-English Copy Rule:** Write short, direct sentences in everyday English across all templates, toolkits, block patterns, MU-plugin shortcodes, forms, table captions, and runtime output. Never use marketing clichés, corporate buzzwords, software jargon, or fake technical labels (`curated`, `telemetry`, `field desk`, `scam shield`, `concierge verdict`, `strategic overview`, `tariff ledger`, `state persistence`, `statutory`, `journey archetype`, `flashpacker`, `decision dimension`, `pristine`, `sanctuary`, `immerse`, `next-step journey`). Legacy database and immutable shortcode kickers (`Concierge verdict`, `Editorial proof`, `Source trail`, `Related decisions`) are normalized at render time to plain English (`Key takeaway`, `Guide review`, `Sources checked`, `Related guides`).
-- **One Primary Interactive Tool Per Page:** Never stack multiple full interactive toolkits above the same article. Each route injects at most **one** primary interactive tool relevant to that page's main task, linking quietly to sibling tools via the compact "More planning tools" strip.
+- **Plain-English Copy Rule:** Write short, direct sentences in everyday English across all templates, toolkits, block patterns, MU-plugin shortcodes, forms, table captions, and runtime output. Never use marketing clichés, corporate buzzwords, software jargon, or fake technical labels (`curated`, `telemetry`, `field desk`, `scam shield`, `concierge verdict`, `strategic overview`, `tariff ledger`, `state persistence`, `statutory`, `journey archetype`, `flashpacker`, `decision dimension`, `pristine`, `sanctuary`, `immerse`, `next-step journey`). Legacy database and immutable shortcode kickers (`Concierge verdict`, `VietnamGuide Verdict`, `Editorial proof`, `Source trail`, `Related decisions`) are normalized at render time to plain English (`Key takeaway`, `Guide review`, `Sources checked`, `Related guides`). Never expose internal WordPress draft/pipeline changelog notes in public `.vg-update-log` blocks.
+- **One Primary Interactive Tool Per Page (Guides & Hubs):** Never stack multiple full interactive toolkits on the same page. Each route — including hub pages (`/destinations/` uses the regional map; `/itineraries/` uses the itinerary finder; `/` switches between map and photos inside a single 2-tab panel) — injects at most **one** visible primary interactive tool, linking quietly to sibling tools via the compact "More planning tools" strip.
 - **Content-First Visibility:** Never hide primary page sections at `opacity: 0` behind scroll-reveal observers, and never apply `content-visibility: auto` to interactive toolkits where it causes blank paint frames during scrolling or print/snapshot passes. Every section must be immediately readable on load, anchor jump, and print.
 
 ---
@@ -59,6 +59,7 @@ System-first editorial typography with zero third-party font blocking (`0ms` FOI
 2. **Body & Interface (`--vg-body`):**
    - Stack: `'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif`
    - Desktop reading size: `17px` (`1.0625rem`); mobile: `16px` (`1rem`, prevents iOS input zoom).
+   - **Strict 12px Floor:** Never render visible screen text, badges, kickers, metadata, or table headers smaller than `12px` (`0.75rem`).
    - Line height: `1.65–1.72`; reading measure capped at `68ch` (`700px`).
 
 3. **Data & Tabular Numbers (`--vg-mono`):**
@@ -105,10 +106,12 @@ System-first editorial typography with zero third-party font blocking (`0ms` FOI
 ### C. Canonical Guide Shell & Utility Page Purity
 - Breadcrumb trail -> Hero (photo cover with bottom-weighted dark scrim for AAA white-text legibility, or clean typographic header) -> Inline text metadata (`Destination · 21 min read`) -> Adaptive desktop reading spine:
   - Standard prose guides use the 3-column spine; guides containing comparison tables or interactive toolkits automatically promote to a clean **2-column editorial canvas** (`216px` sticky TOC | `860px` content canvas) on `>= 1101px`, keeping body prose capped at `700px` (`~68ch`) while giving tables and interactive toolkits +170px of horizontal breathing room with zero empty right-rail void and moving `.vg-guide-trust` into a compact horizontal summary bar beneath the article in natural DOM/Tab order.
-- Natural bottom-of-guide reading order: Article Body -> FAQ -> Share & Review Meta -> Compact 2-Column Related Guides -> Nearby Stops. Never inject FAQ sections after `Nearby stops`.
+- Natural bottom-of-guide reading order: Article Body -> FAQ -> Share & Review Meta -> Compact 2-Column Related Guides (showing top 8 visibly with remaining links inside an accessible `>= 44px` native `<details>` expander so internal link equity stays 100% crawlable without multi-thousand-pixel link walls) -> Nearby Stops. Never inject FAQ sections after `Nearby stops`.
+- Photo grids (`.vg-guide-photo-grid`, `.vg-guide-photo-feature`) and hero cover scrims work identically across both guide-shell pages and flagship subpages (such as `/plan/vietnam-travel-cost/`) — never collapsing to single-column full-bleed photo stacks.
+- **Travel-Focused Site Search:** General travel queries automatically exclude utility/legal pages (`terms-of-service`, `privacy-policy`, `affiliate-disclosure`, `newsletter`, `contact`, `about`, `editorial-policy`, `source-update-policy`) unless the query explicitly searches for legal/policy terms.
 - Single top reading progress hairline (`2px` warm bronze/jade). No progress bar on non-guide pages.
 - Callout blocks use plain labels (`Key takeaway`, `Practical tip`), and CSS suppresses generated `::before` labels whenever an explicit `.vg-kicker`, `<h2>`, or `<h3>` is already present (zero duplicated `KEY TAKEAWAY / KEY TAKEAWAY` headers).
-- Compact floating dock (`Top`, `Sections`, `Tools`) appears after scrolling `280px`, clears any visible cookie notice dynamically, and suppresses the separate global `Back to top` button on guide pages.
+- Compact floating dock (`Top`, `Sections`, `Tools`) uses a clean opaque surface (`rgba(255, 255, 255, 0.97)`) with zero text bleed-through, appears after scrolling `280px`, clears any visible cookie notice dynamically, and suppresses the separate global `Back to top` button on guide pages.
 - **Utility & Legal Page Purity:** `/newsletter/`, `/contact/`, `/about/`, `/privacy-policy/`, `/terms-of-service/`, `/affiliate-disclosure/`, `/editorial-policy/`, and `/source-update-policy/` never inject travel-cluster `Nearby stops` cards or redundant `Share / Print` bars.
 - **Cookie Consent Notice:** Restrained floating Warm Editorial card (`#FFFFFF` surface, `1px solid var(--vg-limestone)`, `--vg-shadow-md`, Deep Jade `Accept all`, flat outline `Essential only`, `max-width: 440px` anchored bottom-left on desktop) — never a full-width pitch-black bar slicing across light parchment pages.
 

@@ -710,6 +710,32 @@ function vg_include_pages_in_search_results($query): void
             if (empty($current_types) || $current_types === 'post' || $current_types === 'any') {
                 $query->set('post_type', ['page', 'post']);
             }
+            if (function_exists('get_page_by_path')) {
+                $search_term = strtolower(trim((string) (method_exists($query, 'get') ? $query->get('s') : '')));
+                $wants_legal = (bool) preg_match('/\b(privacy|terms|affiliate|disclosure|editorial|policy|contact|about|newsletter|source|update)\b/i', $search_term);
+                if (! $wants_legal) {
+                    $utility_slugs = [
+                        'about',
+                        'editorial-policy',
+                        'privacy-policy',
+                        'terms-of-service',
+                        'source-update-policy',
+                        'affiliate-disclosure',
+                        'contact',
+                        'newsletter',
+                    ];
+                    $exclude_ids = method_exists($query, 'get') ? (array) $query->get('post__not_in') : [];
+                    foreach ($utility_slugs as $u_slug) {
+                        $u_page = get_page_by_path($u_slug, 'OBJECT', 'page');
+                        if (is_object($u_page) && ! empty($u_page->ID)) {
+                            $exclude_ids[] = (int) $u_page->ID;
+                        }
+                    }
+                    if (! empty($exclude_ids)) {
+                        $query->set('post__not_in', array_values(array_unique(array_map('intval', $exclude_ids))));
+                    }
+                }
+            }
         }
     }
 }

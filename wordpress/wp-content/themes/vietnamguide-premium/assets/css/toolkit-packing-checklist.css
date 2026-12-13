@@ -27,7 +27,7 @@
   display: inline-block;
   background: color-mix(in srgb, var(--vg-gold) 12%, var(--vg-white));
   color: var(--vg-gold-text);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -363,7 +363,7 @@
 }
 
 .vg-checklist-specs-badge {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;

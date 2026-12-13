@@ -27,7 +27,7 @@
 
 .vg-sm-badge {
   display: inline-block;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -176,7 +176,7 @@
 }
 
 .vg-sm-m-season {
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 500;
   color: var(--vg-muted);
   margin-top: 2px;
@@ -199,7 +199,7 @@
 
 .vg-sm-verdict-tag {
   display: inline-block;
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -255,7 +255,7 @@
 }
 
 .vg-sm-region-kicker {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -264,7 +264,7 @@
 
 /* Weather Condition Badges */
 .vg-sm-risk-badge {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   padding: 3px 8px;
   border-radius: var(--vg-radius-sm);
@@ -375,7 +375,7 @@
 }
 
 .vg-sm-radar-tag {
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -429,7 +429,7 @@
 }
 
 .vg-sm-packing-badge {
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -485,7 +485,7 @@
 }
 
 .vg-sm-baggage-note {
-  font-size: 11.5px;
+  font-size: 12px;
   line-height: 1.45;
   color: var(--vg-muted);
   display: flex;
@@ -566,7 +566,7 @@
 }
 
 .vg-sm-item-tag {
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 700;
   padding: 2px 6px;
   border-radius: var(--vg-radius-sm);
@@ -574,7 +574,7 @@
 }
 
 .vg-sm-item-note {
-  font-size: 11.5px;
+  font-size: 12px;
   color: var(--vg-muted);
   line-height: 1.4;
 }
@@ -703,7 +703,7 @@
 }
 
 .vg-sm-route-chip span {
-  font-size: 11.5px;
+  font-size: 12px;
   color: var(--vg-muted);
   line-height: 1.35;
 }
@@ -780,14 +780,14 @@
 
 .vg-sm-heatmap-table th[scope="row"] span {
   display: block;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: normal;
   color: var(--vg-muted);
 }
 
 .vg-heat-cell {
   display: inline-block;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   padding: 3px 6px;
   border-radius: var(--vg-radius-sm);

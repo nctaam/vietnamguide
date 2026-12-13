@@ -53,7 +53,7 @@
 .vg-404-card__badge {
   display: inline-block;
   font-family: var(--vg-mono, "JetBrains Mono", monospace);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -232,7 +232,7 @@
   align-items: center;
   padding: 3px 9px;
   border-radius: var(--vg-radius-sm);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -306,7 +306,7 @@
 .vg-search-tool-banner__badge {
   display: inline-flex;
   align-items: center;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -436,7 +436,7 @@
 
 .vg-search-toolkit-card__badge {
   display: inline-block;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;

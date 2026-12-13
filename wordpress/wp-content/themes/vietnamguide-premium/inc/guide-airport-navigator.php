@@ -96,7 +96,7 @@ function vg_get_airport_navigator_dataset(): array
                 'badge' => 'South Gateway',
                 'terminals' => 'T1 (Vietjet Air domestic) + T3 (Vietnam Airlines Group, Pacific Airlines, VASCO, Vietravel Airlines & Sun PhuQuoc Airways 9G domestic, opened April 19, 2025) + T2 (International) — 5-minute walkway connects T1/T2; free airport shuttle links Terminal T3. Note: Long Thanh International Airport commercial launch has been delayed beyond December 2026 into 2027, so SGN remains Ho Chi Minh City\'s active hub.',
                 'distance_city' => '7–9 km to District 1 (Ben Thanh / Opera House / Bui Vien)',
-                'travel_time' => '30–55 mins (Congestion-heavy corridor on Truong Son / Nam Ky Khoi Nghia)',
+                'travel_time' => '30–55 mins (Heavy traffic on Truong Son / Nam Ky Khoi Nghia)',
                 'toll_fee' => '10,000 VND (~$0.40 USD) official airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Vinasun Taxi & Mai Linh Taxi',
@@ -177,7 +177,7 @@ function vg_get_airport_navigator_dataset(): array
                 ],
                 'public_bus' => [
                     'name' => 'FUTA Public Bus (Route 02 to Hoi An / Route 03 Direct to Ba Na Hills) & Hoi An Express Shuttle',
-                    'fare' => 'FUTA Bus 02 (city corridor to Hoi An): 8,000–30,000 VND ($0.30–$1.15 USD) | FUTA Bus 03 (DAD Airport → Ba Na Hills): 30,000 VND ($1.15 USD) | Hoi An Express Shared Shuttle: 130,000–150,000 VND ($5–$6 USD)',
+                    'fare' => 'FUTA Bus 02 (direct bus to Hoi An): 8,000–30,000 VND ($0.30–$1.15 USD) | FUTA Bus 03 (DAD Airport → Ba Na Hills): 30,000 VND ($1.15 USD) | Hoi An Express Shared Shuttle: 130,000–150,000 VND ($5–$6 USD)',
                     'route' => 'Hoi An Express departs DAD direct to Hoi An hotels; FUTA Bus 03 runs direct from DAD to Ba Na Hills; unified FUTA Route 02 links Da Nang city stops (500m outside airport gate) to Hoi An / Cua Dai.',
                     'frequency' => 'Hoi An Express every 60 mins (07:00–21:00); FUTA Bus 02 every 15–30 mins (05:45–18:00); FUTA Bus 03 daily 07:00–19:00.',
                 ],
@@ -734,7 +734,7 @@ function vg_render_airport_navigator_html(): string
                 <!-- Card 2: Official Metered Taxi -->
                 <div class="vg-an-fare-card vg-an-card-taxi">
                     <div class="vg-an-card-header">
-                        <span class="vg-an-card-badge">Metered / Dispatch</span>
+                        <span class="vg-an-card-badge">Metered Taxi</span>
                         <span class="vg-an-card-title" id="vg-an-brand-taxi">Mai Linh / Vinasun</span>
                     </div>
                     <div class="vg-an-card-price" id="vg-an-price-taxi">320,000 – 380,000 VND</div>

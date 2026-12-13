@@ -397,10 +397,10 @@ function vg_interactive_map_shortcode(array $atts = []): string
                 </p>
                 <div class="vg-map-ledger-table-wrap vg-ref-table-wrap">
                     <table class="vg-guide-table vg-ref-table">
-                        <caption class="vg-table-caption screen-reader-text"><?php esc_html_e('2025–2026 Vietnam Urban Metro Lines and National Expressway Corridors', 'vietnamguide-premium'); ?></caption>
+                        <caption class="vg-table-caption screen-reader-text"><?php esc_html_e('2025–2026 Vietnam Urban Metro Lines and National Expressways', 'vietnamguide-premium'); ?></caption>
                         <thead>
                             <tr>
-                                <th scope="col"><?php esc_html_e('Metro / Expressway Corridor', 'vietnamguide-premium'); ?></th>
+                                <th scope="col"><?php esc_html_e('Metro & Expressway Route', 'vietnamguide-premium'); ?></th>
                                 <th scope="col"><?php esc_html_e('Route & Key Stations / Nodes', 'vietnamguide-premium'); ?></th>
                                 <th scope="col"><?php esc_html_e('Verified Fare / Travel Time & Operating Window', 'vietnamguide-premium'); ?></th>
                             </tr>
@@ -413,7 +413,7 @@ function vg_interactive_map_shortcode(array $atts = []): string
                             </tr>
                             <tr>
                                 <th scope="row"><strong>Hanoi Metro Line 2A (Cát Linh – Hà Đông)</strong></th>
-                                <td><strong>13.05 km</strong> elevated corridor linking <strong>Cát Linh</strong> (Ba Đình / Old Quarter west edge) with <strong>Yên Nghĩa</strong> (Hà Đông southwest bus hub) across 12 stations.</td>
+                                <td><strong>13.05 km</strong> elevated line linking <strong>Cát Linh</strong> (Ba Đình / Old Quarter west edge) with <strong>Yên Nghĩa</strong> (Hà Đông southwest bus hub) across 12 stations.</td>
                                 <td><strong>9,000–19,000 VND</strong> single ride (<strong>8,595–18,625 VND</strong> cashless); <strong>40,000 VND</strong> unlimited 1-day pass; <strong>160,000 VND</strong> 7-day pass; <strong>05:30–22:00</strong> daily (6–10 min headway).</td>
                             </tr>
                             <tr>
@@ -423,7 +423,7 @@ function vg_interactive_map_shortcode(array $atts = []): string
                             </tr>
                             <tr>
                                 <th scope="row"><strong>CT04 / CT06 Northern Maritime Expressway</strong></th>
-                                <td><strong>Hà Nội – Hải Phòng – Hạ Long – Vân Đồn – Móng Cái</strong> high-speed toll corridor linking Red River Delta to Tuần Châu &amp; Đồng Bài (Cát Bà) piers.</td>
+                                <td><strong>Hà Nội – Hải Phòng – Hạ Long – Vân Đồn – Móng Cái</strong> toll expressway linking Red River Delta to Tuần Châu &amp; Đồng Bài (Cát Bà) piers.</td>
                                 <td>Hanoi to <strong>Hạ Long Bay in 2.0–2.5 hours</strong> (down from 4h); Hanoi to <strong>Đồng Bài Ferry (Cát Bà) in 1.5–2.0 hours</strong>; Dcar limousine fare <strong>250,000–450,000 VND</strong>.</td>
                             </tr>
                             <tr>
@@ -487,7 +487,6 @@ function vg_inject_interactive_map_on_hub_and_itineraries(string $content): stri
 
     $mapTargetSlugs = [
         'destinations',
-        'itineraries',
         '7-days-in-vietnam',
         '10-days-in-vietnam',
         '14-days-in-vietnam',
@@ -513,7 +512,7 @@ function vg_inject_interactive_map_on_hub_and_itineraries(string $content): stri
 
     $isTarget = in_array($slug, $mapTargetSlugs, true)
         || str_starts_with($pageUri, 'itineraries/')
-        || (function_exists('is_page') && (is_page('destinations') || is_page('itineraries')));
+        || (function_exists('is_page') && is_page('destinations'));
 
     if (! $isTarget) {
         return $content;

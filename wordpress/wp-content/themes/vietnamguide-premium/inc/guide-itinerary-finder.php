@@ -91,7 +91,7 @@ function vg_get_itinerary_finder_catalog(): array
             'gateway_label'   => 'Hanoi',
             'gateway_value'   => 'hanoi',
             'route_summary'   => 'Hanoi &rarr; Sa Pa &rarr; Ha Long &rarr; Central Coast &rarr; Highlands &rarr; Mekong',
-            'description'     => 'The comprehensive 3-week expedition spanning 1,726 km from northern highland terraces (Sapa SP3/SP4 sleeper or Ha Giang Loop) and Phong Nha caves down to Central Heritage cities and Mekong Delta floating waterways.',
+            'description'     => 'A full 3-week route spanning 1,726 km from northern mountain terraces (Sapa SP3/SP4 sleeper or Ha Giang Loop) and Phong Nha caves down to Central Heritage cities and Mekong Delta waterways.',
             'highlights'      => [
                 'Trekking 12–15 km through Muong Hoa Valley and ethnic homestays in Sapa',
                 'Hai Van Pass coastal railway (HĐ1/HĐ2, 207,000–234,000 VND) between Hue and Da Nang',

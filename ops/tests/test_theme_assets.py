@@ -1159,6 +1159,66 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         map_php = (inc_dir / 'guide-interactive-map.php').read_text(encoding='utf-8')
         self.assertNotIn('Explore Da Nang & Hoi An Decisions', map_php)
 
+    def test_design_v23_round4_12px_floor_single_toolkit_hubs_cost_photo_grid_and_clean_search(self):
+        """Design v2.3 Round 4: Strict >=12px screen typography floor across all 14 CSS files, 2-col photo grids & AAA hero scrim on subpages (/plan/vietnam-travel-cost/), single primary toolkit on /destinations/ & /itineraries/, sanitized .vg-update-log, progressive-disclosure .vg-related-more, crisp short photo tabs, opaque floating dock, travel-focused site search, and zero remaining UI jargon."""
+        theme_root = THEME_ASSETS.parent
+        css_dir = THEME_ASSETS / 'css'
+        inc_dir = theme_root / 'inc'
+
+        # 1. Strict >= 12px floor across all 14 source CSS files (outside @media print)
+        for css_path in sorted(p for p in css_dir.glob('*.css') if not p.name.endswith('.min.css')):
+            screen_css = re.split(r'@media\s+print\b', css_path.read_text(encoding='utf-8'), maxsplit=1)[0]
+            for m in re.finditer(r'font-size:\s*([0-9.]+)(px|rem)', screen_css):
+                val = float(m.group(1))
+                px = val * 16.0 if m.group(2) == 'rem' else val
+                self.assertGreaterEqual(
+                    px,
+                    11.9,
+                    f"{css_path.name} contains sub-12px screen typography: {m.group(0)}",
+                )
+
+        # 2. Subpage photo grids & hero scrim (fixes /plan/vietnam-travel-cost/ single-column photo bloat)
+        subpages_css = (css_dir / 'subpages.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-entry-content .vg-guide-photo-grid', subpages_css)
+        self.assertIn('.vg-entry-content .vg-guide-hero-cover .wp-block-cover__background', subpages_css)
+
+        # 3. Guide experience: opaque dock, update-log row alignment, and 44px related-more expander
+        ge_css = (css_dir / 'guide-experience.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-guide-article .vg-related-more__summary', ge_css)
+        self.assertIn('.vg-guide-article .vg-update-log-row > :not(:first-child)', ge_css)
+        self.assertRegex(ge_css, r'\.vg-guide-experience \.vg-dock-inner\s*\{[^}]*background:\s*var\(--vg-white\);')
+
+        # 4. Single primary interactive tool on /destinations/ and /itineraries/ + compact short_label tabs
+        photo_php = (inc_dir / 'guide-photo-dispatch.php').read_text(encoding='utf-8')
+        self.assertNotIn("'destinations'                  => 'all'", photo_php)
+        self.assertIn("'short_label' => 'Ha Long Bay'", photo_php)
+
+        map_php = (inc_dir / 'guide-interactive-map.php').read_text(encoding='utf-8')
+        self.assertNotIn("'itineraries',", map_php)
+        self.assertNotIn("is_page('itineraries')", map_php)
+        self.assertNotIn('Metro / Expressway Corridor', map_php)
+
+        # 5. Update log draft-note sanitizer, VietnamGuide Verdict normalization, and related-more expander
+        content_php = (inc_dir / 'guide-content.php').read_text(encoding='utf-8')
+        self.assertIn('The post remains draft for WordPress Admin review', content_php)
+        self.assertIn('vg-related-more__summary', content_php)
+        self.assertIn('vietnamguide verdict', content_php)
+
+        # 6. Travel-focused search excluding legal/utility pages unless queried
+        routing_php = (inc_dir / 'guide-routing.php').read_text(encoding='utf-8')
+        self.assertIn("'terms-of-service'", routing_php)
+        self.assertIn("post__not_in", routing_php)
+
+        # 7. Plain-English UI copy hygiene
+        clusters_php = (inc_dir / 'seo-clusters.php').read_text(encoding='utf-8')
+        self.assertNotIn('Central Heritage Corridor', clusters_php)
+        an_php = (inc_dir / 'guide-airport-navigator.php').read_text(encoding='utf-8')
+        self.assertNotIn('Metered / Dispatch', an_php)
+        sm_php = (inc_dir / 'guide-season-matrix.php').read_text(encoding='utf-8')
+        self.assertNotIn('Tailored for your selected month', sm_php)
+        if_php = (inc_dir / 'guide-itinerary-finder.php').read_text(encoding='utf-8')
+        self.assertNotIn('The comprehensive 3-week expedition', if_php)
+
 
 if __name__ == '__main__':
     unittest.main()

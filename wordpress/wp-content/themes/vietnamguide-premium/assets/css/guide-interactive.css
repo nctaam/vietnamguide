@@ -24,7 +24,7 @@
   border: 1px solid var(--vg-limestone, #e4e0d8);
   border-radius: var(--vg-radius-sm);
   font-family: var(--vg-mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.06em;
   color: var(--vg-blue, #122b3e);
@@ -132,7 +132,7 @@
 
 .vg-map-pin-label {
   font-family: var(--vg-mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   fill: var(--vg-ink, #14181c);
   paint-order: stroke;
@@ -223,7 +223,7 @@
 
 .vg-dossier-badge {
   font-family: var(--vg-mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   color: var(--vg-gold-text, #74500b);
@@ -234,7 +234,7 @@
 
 .vg-dossier-telemetry {
   font-family: var(--vg-mono);
-  font-size: 11.5px;
+  font-size: 12px;
   color: var(--vg-muted, #525860);
 }
 
@@ -301,7 +301,7 @@
 
 .vg-stat-label {
   font-family: var(--vg-mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -414,7 +414,7 @@
 .vg-dispatch-badge {
   display: inline-block;
   font-family: var(--vg-mono, monospace);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.06em;
   color: var(--vg-jade, #0b5d4e);
@@ -425,7 +425,7 @@
 
 .vg-dispatch-coords {
   font-family: var(--vg-mono, monospace);
-  font-size: 11px;
+  font-size: 12px;
   color: var(--vg-muted, #525860);
   letter-spacing: 0.04em;
 }
@@ -821,7 +821,7 @@
 .vg-dispatch-monument-badge {
   display: inline-block;
   font-family: var(--vg-mono, monospace);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
