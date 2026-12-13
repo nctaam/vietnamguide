@@ -795,6 +795,36 @@ function vg_normalize_legacy_editorial_copy(string $content): string
         return $content;
     }
 
+    if (function_exists('get_the_title') && stripos($content, 'vg-kicker') !== false) {
+        $rawTitle = (string) get_the_title();
+        $pageTitle = trim((string) (function_exists('wp_strip_all_tags') ? wp_strip_all_tags($rawTitle) : strip_tags($rawTitle)));
+        if ($pageTitle !== '') {
+            $content = (string) preg_replace_callback(
+                '/^((?:\s|<!--[\s\S]*?-->)*)<p\b[^>]*class=["\'][^"\']*\bvg-kicker\b[^"\']*["\'][^>]*>(.*?)<\/p>\s*/is',
+                static function (array $m) use ($pageTitle): string {
+                    $kickerText = trim((string) (function_exists('wp_strip_all_tags') ? wp_strip_all_tags($m[2]) : strip_tags($m[2])));
+                    return strcasecmp($kickerText, $pageTitle) === 0 ? $m[1] : $m[0];
+                },
+                $content,
+                1
+            );
+        }
+    }
+
+    if (stripos($content, 'Factsheet:') !== false || stripos($content, 'Authoritative Cross-Country Climate Benchmarks') !== false) {
+        $content = str_replace(
+            [
+                '2026 Ground Truth Daily Price Realities Factsheet:',
+                '2026 Authoritative Cross-Country Climate Benchmarks:',
+            ],
+            [
+                '2026 Vietnam Daily Prices at a Glance',
+                '2026 Vietnam Weather at a Glance',
+            ],
+            $content
+        );
+    }
+
     if (stripos($content, 'concierge verdict') !== false || stripos($content, 'vietnamguide verdict') !== false) {
         $content = (string) preg_replace(
             '/(<p\b[^>]*class=["\'][^"\']*\bvg-kicker\b[^"\']*["\'][^>]*>\s*)(?:concierge|vietnamguide)\s+verdict(\s*<\/p>)/i',

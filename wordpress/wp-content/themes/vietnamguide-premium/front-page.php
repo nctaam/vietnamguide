@@ -273,7 +273,7 @@ $data = vg_homepage_data();
         <div class="vg-shell">
             <div class="vg-section-heading">
                 <p class="vg-kicker"><?php esc_html_e('Practical guides', 'vietnamguide-premium'); ?></p>
-                <h2 id="vg-essentials-title"><?php esc_html_e('Visa, money, transport, and safety.', 'vietnamguide-premium'); ?></h2>
+                <h2 id="vg-essentials-title"><?php esc_html_e('Arrivals, money, transport, and safety.', 'vietnamguide-premium'); ?></h2>
             </div>
             <ul class="vg-essential-grid">
                 <?php foreach ($data['essentials'] as $item) : ?>

@@ -614,6 +614,11 @@
   margin-bottom: 0;
 }
 
+.vg-guide-article .vg-factsheet-evidence-callout > * {
+  max-width: none;
+  margin-inline: 0;
+}
+
 .vg-guide-article .vg-proof-panel dl,
 .vg-guide-article .vg-update-log {
   display: grid;

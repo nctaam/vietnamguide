@@ -726,3 +726,25 @@
     gap: 8px;
   }
 }
+
+@media (max-width: 520px) {
+  .vg-an-chips-wrapper {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    padding-bottom: 4px;
+  }
+
+  .vg-an-chip {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    scroll-snap-align: start;
+  }
+
+  .vg-an-pickup-callout {
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px;
+  }
+}

@@ -44,9 +44,9 @@ function vg_homepage_data(): array
             ['title' => 'North vs Central vs South', 'verdict' => 'Pick the best region for your travel dates before planning a cross-country route.', 'url' => vg_home_url('compare/north-central-south-vietnam')],
         ],
         'essentials' => [
-            ['title' => 'Vietnam e-visa', 'meta' => '90-day e-visa fees ($25 single / $50 multiple across 83 entry ports) and 45-day visa-free rules for 24 countries.', 'url' => vg_home_url('plan/vietnam-evisa')],
-            ['title' => 'Best time to visit', 'meta' => 'Month-by-month rain and temperature guide for North, Central, and South Vietnam.', 'url' => vg_home_url('plan/best-time-to-visit-vietnam')],
-            ['title' => 'Travel costs', 'meta' => 'Current 2026 daily budgets in VND and USD for budget, mid-range, and upscale trips.', 'url' => vg_home_url('plan/vietnam-travel-cost')],
+            ['title' => 'Airport arrivals', 'meta' => 'Official taxi ranks, GrabCar pickup lanes, Bus 86/109 fares, and arrival steps at 9 airports.', 'url' => vg_home_url('plan/vietnam-airport-arrival-checklist')],
+            ['title' => 'Money, cash & ATMs', 'meta' => 'Zero-fee ATM banks, card acceptance, cash tips, and avoiding poor airport exchange counters.', 'url' => vg_home_url('plan/money-cash-cards-atms')],
+            ['title' => 'Where to stay', 'meta' => 'Choose the right neighborhood in Hanoi, Hoi An, Da Nang, and Ho Chi Minh City before booking.', 'url' => vg_home_url('plan/where-to-stay-in-vietnam-base-decisions')],
             ['title' => 'SIM cards & eSIMs', 'meta' => 'Viettel and Vinaphone 4G/5G tourist data plans (150,000–350,000 VND) and where to buy them.', 'url' => vg_home_url('plan/sim-esim-vietnam')],
             ['title' => 'Getting around', 'meta' => 'Domestic flights, North–South sleeper trains (SE1–SE4), and expressway buses.', 'url' => vg_home_url('plan/transport-within-vietnam')],
             ['title' => 'Safety & scams', 'meta' => 'How to check airport taxis, avoid ATM fee traps, and stay safe day to day.', 'url' => vg_home_url('plan/safety-scams-vietnam')],

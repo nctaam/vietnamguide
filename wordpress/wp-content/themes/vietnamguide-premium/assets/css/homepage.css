@@ -1790,7 +1790,6 @@ body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top
 /* Responsive Breakpoints */
 @media (max-width: 960px) {
   .vg-toolkits-showcase-grid {
-    grid-template-columns: 1fr;
     gap: 16px;
   }
 
@@ -1902,12 +1901,8 @@ body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top
     height: min(62vw, 420px);
   }
 
-  .vg-newsletter__inner,
-  .vg-site-footer__inner {
-    grid-template-columns: 1fr;
-  }
-
   .vg-newsletter__inner {
+    grid-template-columns: 1fr;
     align-items: start;
   }
 
@@ -1916,7 +1911,14 @@ body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top
   }
 
   .vg-site-footer__inner {
-    gap: 32px;
+    grid-template-columns: minmax(200px, 1.2fr) minmax(130px, 0.85fr) minmax(150px, 0.95fr);
+    gap: 28px;
+  }
+}
+
+@media (max-width: 720px) {
+  .vg-toolkits-showcase-grid {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -2073,6 +2075,11 @@ body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top
     padding: 22px 20px;
   }
 
+  .vg-site-footer__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
   .vg-back-to-top {
     bottom: 20px;
     right: 20px;
@@ -2148,6 +2155,7 @@ body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top
   }
 
   .vg-site-header,
+  .vg-site-footer,
   .vg-menu-toggle,
   .vg-skip-link,
   .vg-back-to-top,
@@ -2155,6 +2163,8 @@ body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top
   .vg-guide-jump,
   .vg-newsletter,
   .vg-site-footer nav,
+  .vg-contextual-journey,
+  .vg-related-more__summary,
   .vg-empty-state__actions,
   .vg-actions,
   .vg-share-bar,
@@ -2185,7 +2195,7 @@ body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top
     text-decoration: underline;
   }
 
-  a[href^="http"]::after {
+  a[href^="http"]:not([href*="vietnamguide.net"])::after {
     content: " (" attr(href) ")";
     font-size: 9pt;
     color: #555555;

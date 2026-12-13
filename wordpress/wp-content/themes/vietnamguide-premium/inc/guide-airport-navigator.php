@@ -652,15 +652,23 @@ function vg_render_airport_navigator_html(): string
             <span class="vg-an-bar-label" id="vg-an-airport-selector-label"><?php esc_html_e('Select Airport:', 'vietnamguide-premium'); ?></span>
             <div class="vg-an-chips-wrapper" role="tablist" aria-labelledby="vg-an-airport-selector-label">
                 <?php
+                $chipLabels = [
+                    'PQC' => 'Phu Quoc',
+                    'HUI' => 'Hue',
+                    'DLI' => 'Da Lat',
+                    'VDH' => 'Phong Nha',
+                    'HPH' => 'Hai Phong & Cat Ba',
+                ];
                 $first = true;
                 foreach ($data['airports'] as $code => $airport) :
                     $activeClass = $first ? ' active' : '';
                     $ariaSelected = $first ? 'true' : 'false';
                     $first = false;
+                    $chipCity = $chipLabels[$code] ?? $airport['city'];
                 ?>
                     <button type="button" class="vg-an-chip<?php echo $activeClass; ?>" role="tab" aria-selected="<?php echo $ariaSelected; ?>" aria-controls="vg-an-airport-banner" data-airport="<?php echo esc_attr($code); ?>" id="vg-an-chip-<?php echo esc_attr($code); ?>">
                         <span class="vg-an-chip-code"><?php echo esc_html($code); ?></span>
-                        <span class="vg-an-chip-city"><?php echo esc_html($airport['city']); ?></span>
+                        <span class="vg-an-chip-city"><?php echo esc_html($chipCity); ?></span>
                     </button>
                 <?php endforeach; ?>
             </div>

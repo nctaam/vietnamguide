@@ -1219,6 +1219,53 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         if_php = (inc_dir / 'guide-itinerary-finder.php').read_text(encoding='utf-8')
         self.assertNotIn('The comprehensive 3-week expedition', if_php)
 
+    def test_design_v24_round5_320px_map_pins_factsheet_print_tablet_and_home_dedup(self):
+        """Design v2.4 Round 5: >=24px SVG map pin hit circles at 320px, compact mobile airport chips/callouts, un-centered factsheet callouts, deduplicated echoing H1 kickers, zero duplicate Homepage Section 2 vs Section 8 links, 768px tablet 3-col grids, and clean external-only print URLs."""
+        theme_root = THEME_ASSETS.parent
+        css_dir = THEME_ASSETS / 'css'
+        inc_dir = theme_root / 'inc'
+
+        # 1. Interactive SVG map pins must include r="22" transparent hit circles for >=24px WCAG targets at 320px
+        map_php = (inc_dir / 'guide-interactive-map.php').read_text(encoding='utf-8')
+        self.assertIn('class="vg-map-pin-hit"', map_php)
+        self.assertIn('r="22" fill="transparent"', map_php)
+
+        # 2. Airport navigator short chip labels & mobile scroll-snap / stacked callout
+        an_php = (inc_dir / 'guide-airport-navigator.php').read_text(encoding='utf-8')
+        self.assertIn("'VDH' => 'Phong Nha'", an_php)
+        an_css = (css_dir / 'toolkit-airport-navigator.css').read_text(encoding='utf-8')
+        self.assertIn('scroll-snap-type: x proximity;', an_css)
+        self.assertIn('.vg-an-pickup-callout', an_css.split('@media (max-width: 520px)')[1])
+
+        # 3. Factsheet callout width/margin normalization on subpages & guides
+        subpages_css = (css_dir / 'subpages.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-entry-content .vg-factsheet-evidence-callout > *', subpages_css)
+        ge_css = (css_dir / 'guide-experience.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-guide-article .vg-factsheet-evidence-callout > *', ge_css)
+
+        # 4. Echoing kicker dedup & factsheet heading plain-English normalization
+        content_php = (inc_dir / 'guide-content.php').read_text(encoding='utf-8')
+        self.assertIn('2026 Vietnam Daily Prices at a Glance', content_php)
+        self.assertIn('strcasecmp($kickerText, $pageTitle) === 0', content_php)
+
+        # 5. Homepage Practical Guides must not duplicate Planning Tools links (e-visa / best-time / travel-cost)
+        home_data = (inc_dir / 'homepage-data.php').read_text(encoding='utf-8')
+        essentials_block = home_data.split("'essentials' => [", 1)[1]
+        self.assertNotIn("vg_home_url('plan/vietnam-evisa')", essentials_block)
+        self.assertNotIn("vg_home_url('plan/best-time-to-visit-vietnam')", essentials_block)
+        self.assertNotIn("vg_home_url('plan/vietnam-travel-cost')", essentials_block)
+        self.assertIn("vg_home_url('plan/vietnam-airport-arrival-checklist')", essentials_block)
+        self.assertIn("vg_home_url('plan/money-cash-cards-atms')", essentials_block)
+
+        # 6. Clean @media print: hides footer & Nearby stops, expands external URLs only
+        hp_css = (css_dir / 'homepage.css').read_text(encoding='utf-8')
+        print_css = hp_css.split('@media print', 1)[1]
+        self.assertIn('.vg-site-footer,', print_css)
+        self.assertIn('.vg-contextual-journey,', print_css)
+        self.assertIn('a[href^="http"]:not([href*="vietnamguide.net"])::after', print_css)
+        self.assertIn('@media (max-width: 720px)', hp_css)
+        self.assertIn('@media (max-width: 640px)', hp_css)
+
 
 if __name__ == '__main__':
     unittest.main()

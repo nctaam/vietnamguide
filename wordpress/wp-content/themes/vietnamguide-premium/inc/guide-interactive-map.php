@@ -295,6 +295,7 @@ function vg_interactive_map_shortcode(array $atts = []): string
                             $label_anchor = $is_left_label ? 'end' : 'start';
                         ?>
                             <g class="vg-map-pin-group <?php echo $is_active ? 'is-active' : ''; ?>" data-corridor-pin="<?php echo esc_attr($corridor['id']); ?>" tabindex="0" role="button" aria-label="<?php echo esc_attr($corridor['name'] . ' — ' . $corridor['focal_nodes'][0]); ?>">
+                                <circle class="vg-map-pin-hit" cx="<?php echo $cx; ?>" cy="<?php echo $cy; ?>" r="22" fill="transparent" />
                                 <circle class="vg-map-pin-pulse" cx="<?php echo $cx; ?>" cy="<?php echo $cy; ?>" r="16" fill="#9E7028" opacity="0.22" />
                                 <circle class="vg-map-pin" cx="<?php echo $cx; ?>" cy="<?php echo $cy; ?>" r="6.5" fill="<?php echo $is_active ? '#9E7028' : '#122B3E'; ?>" stroke="#FFFFFF" stroke-width="2.2" />
                                 <text class="vg-map-pin-label" x="<?php echo $label_x; ?>" y="<?php echo $cy + 3.5; ?>" text-anchor="<?php echo esc_attr($label_anchor); ?>" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="700" fill="#122B3E"><?php echo esc_html($corridor['focal_nodes'][0]); ?></text>
