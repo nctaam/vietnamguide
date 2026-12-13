@@ -673,7 +673,7 @@ function vg_get_season_matrix_dataset(): array
                 ['name' => 'DEET insect spray', 'category' => 'health', 'source' => 'bring', 'note' => 'For southern island beach evenings'],
             ],
             'routes' => [
-                ['title' => '14-Day Slow & Balanced Route', 'url' => '/itineraries/14-days-in-vietnam/', 'fit' => 'Classic winter escape with dual mountain & beach modules'],
+                ['title' => '14-Day Slow & Balanced Route', 'url' => '/itineraries/14-days-in-vietnam/', 'fit' => 'Classic winter escape combining mountains and beaches'],
                 ['title' => 'Phu Quoc Travel Guide', 'url' => '/destinations/phu-quoc-travel-guide/', 'fit' => 'Peak winter sun beach destination'],
                 ['title' => 'Where to Stay in Hanoi', 'url' => '/destinations/where-to-stay-in-hanoi/', 'fit' => 'Choose central Old Quarter hotel with heating'],
             ],
@@ -691,22 +691,22 @@ function vg_render_season_matrix_html(): string
     $months = vg_get_season_matrix_dataset();
     ob_start();
     ?>
-    <section class="vg-season-matrix" id="vg-season-matrix" data-vg-qr-title="<?php echo esc_attr__('Vietnam Season & Climate Guide', 'vietnamguide-premium'); ?>" aria-label="<?php echo esc_attr__('Vietnam Regional Weather & Packing Matrix', 'vietnamguide-premium'); ?>">
+    <section class="vg-season-matrix" id="vg-season-matrix" data-vg-qr-title="<?php echo esc_attr__('Vietnam Weather & Seasons Guide', 'vietnamguide-premium'); ?>" aria-label="<?php echo esc_attr__('Vietnam Weather & Best Time to Visit', 'vietnamguide-premium'); ?>">
         <!-- Header -->
         <div class="vg-sm-header">
             <div class="vg-sm-heading-group">
-                <span class="vg-sm-badge"><?php esc_html_e('Climate & Season Guide', 'vietnamguide-premium'); ?></span>
-                <div class="vg-sm-title" role="heading" aria-level="2"><?php esc_html_e('Vietnam Regional Weather & Packing Matrix', 'vietnamguide-premium'); ?></div>
-                <p class="vg-sm-subtitle"><?php esc_html_e('Vietnam has three distinct climate zones with opposite monsoons. Select your travel month to see real-world conditions across North, Central, and South Vietnam, route recommendations, and a smart packing checklist.', 'vietnamguide-premium'); ?></p>
+                <span class="vg-sm-badge"><?php esc_html_e('Weather & Seasons', 'vietnamguide-premium'); ?></span>
+                <div class="vg-sm-title" role="heading" aria-level="2"><?php esc_html_e('Vietnam Weather & Best Time to Visit', 'vietnamguide-premium'); ?></div>
+                <p class="vg-sm-subtitle"><?php esc_html_e('Vietnam spans three weather zones with different rain seasons. Pick your travel month to compare North, Central, and South conditions plus a monthly packing list.', 'vietnamguide-premium'); ?></p>
             </div>
             <div class="vg-sm-header-controls">
                 <!-- Dual Perspective Mode Switcher -->
-                <div class="vg-sm-mode-toggle" role="tablist" aria-label="<?php echo esc_attr__('Matrix View Mode', 'vietnamguide-premium'); ?>">
+                <div class="vg-sm-mode-toggle" role="tablist" aria-label="<?php echo esc_attr__('Weather View Mode', 'vietnamguide-premium'); ?>">
                     <button type="button" class="vg-sm-mode-btn is-active" data-mode="month" role="tab" aria-selected="true" id="vg-tab-month" aria-controls="vg-sm-month-panel">
                         <?php esc_html_e('By Travel Month', 'vietnamguide-premium'); ?>
                     </button>
                     <button type="button" class="vg-sm-mode-btn" data-mode="route" role="tab" aria-selected="false" id="vg-tab-route" aria-controls="vg-sm-route-panel">
-                        <?php esc_html_e('Route Heatmap', 'vietnamguide-premium'); ?>
+                        <?php esc_html_e('12-Month Chart', 'vietnamguide-premium'); ?>
                     </button>
                 </div>
                 <!-- Temp Unit Switcher -->
@@ -719,8 +719,8 @@ function vg_render_season_matrix_html(): string
 
         <noscript>
             <div class="vg-season-noscript-card">
-                <p>2026 Vietnam Regional Seasons &amp; Climate Guide (No-JavaScript Reference):</p>
-                <p>Interactive season matrix requires JavaScript. Authoritative regional weather windows:</p>
+                <p>2026 Vietnam Regional Seasons &amp; Weather Guide (No-JavaScript Reference):</p>
+                <p>Interactive season chart requires JavaScript. Regional weather windows:</p>
                 <ul>
                     <li><strong>Northern Vietnam (Hanoi, Sa Pa, Ha Long Bay):</strong> Cool, dry autumn/winter (Oct–Apr); hot, humid summer with rains (May–Sep); winter cold dips to 10–14°C.</li>
                     <li><strong>Central Vietnam (Hue, Da Nang, Hoi An):</strong> Dry and sunny beach weather (Feb–Aug); monsoon rains and typhoon flood risk (Sep–Nov).</li>
@@ -743,7 +743,7 @@ function vg_render_season_matrix_html(): string
 
             <!-- Strategic Monthly Verdict Banner -->
             <div class="vg-sm-verdict-banner" id="vg-sm-verdict-box" role="tabpanel">
-                <div class="vg-sm-verdict-tag"><?php esc_html_e('Strategic Route Verdict', 'vietnamguide-premium'); ?></div>
+                <div class="vg-sm-verdict-tag"><?php esc_html_e('Monthly Summary', 'vietnamguide-premium'); ?></div>
                 <div class="vg-sm-verdict-title" id="vg-sm-verdict-title" role="heading" aria-level="3">November Overview</div>
                 <p class="vg-sm-verdict-text" id="vg-sm-verdict-text"><?php echo esc_html($months['nov']['verdict']); ?></p>
             </div>
@@ -832,14 +832,14 @@ function vg_render_season_matrix_html(): string
                 <article class="vg-sm-region-card vg-card-south" aria-labelledby="vg-title-south">
                     <div class="vg-sm-card-top">
                         <span class="vg-sm-region-kicker"><?php esc_html_e('Southern Sun & Islands', 'vietnamguide-premium'); ?></span>
-                        <span class="vg-sm-risk-badge vg-risk-low" id="vg-risk-south">Prime (Gold)</span>
+                        <span class="vg-sm-risk-badge vg-risk-low" id="vg-risk-south">Best</span>
                     </div>
                     <div class="vg-sm-region-name" id="vg-title-south" role="heading" aria-level="3">South Vietnam</div>
                     <p class="vg-sm-region-cities">Ho Chi Minh City, Mekong Delta, Phu Quoc, Con Dao</p>
                     
                     <div class="vg-sm-temp-box">
                         <span class="vg-sm-temp-val" id="vg-temp-south">23–31°C</span>
-                        <span class="vg-sm-weather-status" id="vg-status-south">Dry Season Commences</span>
+                        <span class="vg-sm-weather-status" id="vg-status-south">Dry Season Begins</span>
                     </div>
 
                     <div class="vg-sm-metrics-list">
@@ -872,7 +872,7 @@ function vg_render_season_matrix_html(): string
             <div class="vg-sm-radar-card" id="vg-sm-radar-box">
                 <div class="vg-sm-radar-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
                 <div class="vg-sm-radar-content">
-                    <span class="vg-sm-radar-tag"><?php esc_html_e('Cultural & Festival Radar', 'vietnamguide-premium'); ?></span>
+                    <span class="vg-sm-radar-tag"><?php esc_html_e('Holidays & Events', 'vietnamguide-premium'); ?></span>
                     <div class="vg-sm-radar-title" id="vg-radar-event" role="heading" aria-level="4">Vietnam Culture Day (Nov 24), Ok Om Bok &amp; Buckwheat Blooms</div>
                     <p class="vg-sm-radar-note" id="vg-radar-note">Vietnam Culture Day (Nov 24, statutory public holiday under Resolution 80-NQ/TW) brings nationwide museum programs and heightened domestic travel; Khmer Ok Om Bok ghe ngo boat races light up the Mekong Delta and buckwheat blooms peak in Ha Giang.</p>
                 </div>
@@ -909,7 +909,7 @@ function vg_render_season_matrix_html(): string
                 <div class="vg-sm-actions-bar">
                     <button type="button" class="vg-sm-btn vg-sm-btn-copy" id="vg-sm-copy-btn">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                        <span><?php esc_html_e('Copy Month Briefing & Checklist', 'vietnamguide-premium'); ?></span>
+                        <span><?php esc_html_e('Copy Monthly Summary & List', 'vietnamguide-premium'); ?></span>
                     </button>
                     <button type="button" class="vg-sm-btn vg-sm-btn-print" id="vg-sm-print-btn">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
@@ -945,7 +945,7 @@ function vg_render_season_matrix_html(): string
                                 <tr>
                                     <th scope="col"><?php esc_html_e('Holiday / Weather Rule', 'vietnamguide-premium'); ?></th>
                                     <th scope="col"><?php esc_html_e('Verified 2026–2027 Window', 'vietnamguide-premium'); ?></th>
-                                    <th scope="col"><?php esc_html_e('Transit, Pricing & Operational Impact', 'vietnamguide-premium'); ?></th>
+                                    <th scope="col"><?php esc_html_e('Travel & Crowd Impact', 'vietnamguide-premium'); ?></th>
                                 </tr>
                             </thead>
                             <tbody>
@@ -994,15 +994,15 @@ function vg_render_season_matrix_html(): string
         <!-- Mode B: Route Heatmap Panel -->
         <div id="vg-sm-route-panel" class="vg-sm-panel" role="tabpanel" aria-labelledby="vg-tab-route" hidden>
             <div class="vg-sm-heatmap-intro">
-                <div class="vg-sm-heatmap-title" role="heading" aria-level="3"><?php esc_html_e('12-Month Route & Season Heatmap', 'vietnamguide-premium'); ?></div>
-                <p><?php esc_html_e('Already know where you want to travel? See the optimal months of the year for each core Vietnam journey archetype.', 'vietnamguide-premium'); ?></p>
+                <div class="vg-sm-heatmap-title" role="heading" aria-level="3"><?php esc_html_e('12-Month Weather Chart', 'vietnamguide-premium'); ?></div>
+                <p><?php esc_html_e('Already know where you want to go? Check the best months for each main Vietnam route.', 'vietnamguide-premium'); ?></p>
             </div>
             
             <div class="vg-sm-heatmap-table-wrap">
                 <table class="vg-sm-heatmap-table">
                     <thead>
                         <tr>
-                            <th scope="col"><?php esc_html_e('Journey Archetype', 'vietnamguide-premium'); ?></th>
+                            <th scope="col"><?php esc_html_e('Route', 'vietnamguide-premium'); ?></th>
                             <th scope="col">Jan</th><th scope="col">Feb</th><th scope="col">Mar</th>
                             <th scope="col">Apr</th><th scope="col">May</th><th scope="col">Jun</th>
                             <th scope="col">Jul</th><th scope="col">Aug</th><th scope="col">Sep</th>
@@ -1087,10 +1087,10 @@ function vg_render_season_matrix_html(): string
             </div>
 
             <div class="vg-sm-heatmap-legend">
-                <span class="vg-legend-item"><span class="vg-heat-cell vg-heat-prime">Prime</span> Gold Standard (Calm weather, best visibility)</span>
-                <span class="vg-legend-item"><span class="vg-heat-cell vg-heat-good">Good</span> Pleasant & Reliable (Occasional light rain)</span>
-                <span class="vg-legend-item"><span class="vg-heat-cell vg-heat-mod">Mod</span> Moderate Friction (Chilly high peaks or brief afternoon rain)</span>
-                <span class="vg-legend-item"><span class="vg-heat-cell vg-heat-high">Flood</span> High Risk / Pivot (Heavy monsoon flooding / rough seas)</span>
+                <span class="vg-legend-item"><span class="vg-heat-cell vg-heat-prime">Prime</span> Best (Calm weather, clear skies)</span>
+                <span class="vg-legend-item"><span class="vg-heat-cell vg-heat-good">Good</span> Pleasant (Occasional light rain)</span>
+                <span class="vg-legend-item"><span class="vg-heat-cell vg-heat-mod">Mod</span> Mixed (Cool mountains or brief afternoon rain)</span>
+                <span class="vg-legend-item"><span class="vg-heat-cell vg-heat-high">Flood</span> Heavy Rain / Flood Risk (Monsoon rain or rough seas)</span>
             </div>
         </div>
 
@@ -1114,33 +1114,33 @@ function vg_render_season_matrix_html(): string
         <div class="vg-sm-bridge vg-tool-synergy-bar">
             <div class="vg-sm-bridge-head">
                 <span class="vg-sm-bridge-icon">&rarr;</span>
-                <div class="vg-sm-bridge-title"><?php esc_html_e('Continue Planning Your Vietnam Journey', 'vietnamguide-premium'); ?></div>
+                <div class="vg-sm-bridge-title"><?php esc_html_e('More Planning Tools', 'vietnamguide-premium'); ?></div>
             </div>
             <div class="vg-sm-bridge-grid">
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-evisa/')); ?>" class="vg-sm-bridge-card vg-synergy-bridge">
                     <span class="vg-sm-bridge-tag"><?php esc_html_e('Visa & Entry', 'vietnamguide-premium'); ?></span>
-                    <strong><?php esc_html_e('Visa Exemption & E-Visa Checker', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Verify 45-day exemption vs $25 e-visa rules &rarr;', 'vietnamguide-premium'); ?></span>
+                    <strong><?php esc_html_e('Visa & E-Visa Checker', 'vietnamguide-premium'); ?></strong>
+                    <span><?php esc_html_e('Check 45-day exemption vs $25 e-visa rules &rarr;', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-travel-cost/')); ?>" class="vg-sm-bridge-card vg-synergy-bridge">
                     <span class="vg-sm-bridge-tag"><?php esc_html_e('Budgeting', 'vietnamguide-premium'); ?></span>
-                    <strong><?php esc_html_e('Trip Cost Calculator', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Estimate 3–30 day spending by comfort tier &rarr;', 'vietnamguide-premium'); ?></span>
+                    <strong><?php esc_html_e('Travel Cost Calculator', 'vietnamguide-premium'); ?></strong>
+                    <span><?php esc_html_e('Estimate 3–30 day spending by travel style &rarr;', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-airport-arrival-checklist/')); ?>" class="vg-sm-bridge-card vg-synergy-bridge">
                     <span class="vg-sm-bridge-tag"><?php esc_html_e('Airport Transit', 'vietnamguide-premium'); ?></span>
-                    <strong><?php esc_html_e('Airport Transit Navigator', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Grab bays & scam shields for HAN, SGN & DAD &rarr;', 'vietnamguide-premium'); ?></span>
+                    <strong><?php esc_html_e('Airport Arrivals Guide', 'vietnamguide-premium'); ?></strong>
+                    <span><?php esc_html_e('Grab pickup zones & taxi fares for HAN, SGN & DAD &rarr;', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/itineraries/')); ?>" class="vg-sm-bridge-card vg-synergy-bridge">
                     <span class="vg-sm-bridge-tag"><?php esc_html_e('Routes', 'vietnamguide-premium'); ?></span>
-                    <strong><?php esc_html_e('Smart Route & Itinerary Finder', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Filter 7, 10, 14, 21-day routes &rarr;', 'vietnamguide-premium'); ?></span>
+                    <strong><?php esc_html_e('Itinerary Finder', 'vietnamguide-premium'); ?></strong>
+                    <span><?php esc_html_e('Filter 7, 10, 14, and 21-day routes &rarr;', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-first-trip-planning-checklist/')); ?>" class="vg-sm-bridge-card vg-synergy-bridge">
                     <span class="vg-sm-bridge-tag"><?php esc_html_e('Gear & Packing', 'vietnamguide-premium'); ?></span>
-                    <strong><?php esc_html_e('Route Packing Checklist', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('24-item seasonal gear list & rain gear prep &rarr;', 'vietnamguide-premium'); ?></span>
+                    <strong><?php esc_html_e('Packing Checklist', 'vietnamguide-premium'); ?></strong>
+                    <span><?php esc_html_e('24-item gear & rain prep list &rarr;', 'vietnamguide-premium'); ?></span>
                 </a>
             </div>
         </div>

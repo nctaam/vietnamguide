@@ -4,21 +4,23 @@
   "settings": {
     "appearanceTools": true,
     "layout": {
-      "contentSize": "760px",
-      "wideSize": "1280px"
+      "contentSize": "720px",
+      "wideSize": "1200px"
     },
     "color": {
       "defaultPalette": false,
       "palette": [
-        { "slug": "ink", "color": "#101417", "name": "Ink" },
-        { "slug": "soft-paper", "color": "#F7F4ED", "name": "Soft Paper" },
-        { "slug": "limestone", "color": "#E5DED1", "name": "Limestone" },
-        { "slug": "river-jade", "color": "#0E6F5C", "name": "River Jade" },
-        { "slug": "deep-river-blue", "color": "#173B56", "name": "Deep River Blue" },
-        { "slug": "quiet-gold", "color": "#B98739", "name": "Quiet Gold" },
-        { "slug": "clay-coral", "color": "#C95F4A", "name": "Clay Coral" },
-        { "slug": "clay-coral-text", "color": "#A43B27", "name": "Clay Coral Text" },
-        { "slug": "muted-slate", "color": "#555E65", "name": "Muted Slate" },
+        { "slug": "ink", "color": "#14181C", "name": "Ink" },
+        { "slug": "soft-paper", "color": "#FAF9F6", "name": "Warm Paper" },
+        { "slug": "surface-tint", "color": "#F3F1EC", "name": "Quiet Tint" },
+        { "slug": "limestone", "color": "#E4E0D8", "name": "Hairline Stone" },
+        { "slug": "river-jade", "color": "#0B5D4E", "name": "Deep Jade" },
+        { "slug": "deep-river-blue", "color": "#122B3E", "name": "Deep Slate" },
+        { "slug": "quiet-gold", "color": "#9E7028", "name": "Warm Bronze" },
+        { "slug": "quiet-gold-text", "color": "#74500B", "name": "Warm Bronze Text" },
+        { "slug": "clay-coral", "color": "#B84A37", "name": "Terracotta Border" },
+        { "slug": "clay-coral-text", "color": "#9E3321", "name": "Alert Terracotta" },
+        { "slug": "muted-slate", "color": "#525860", "name": "Muted Slate" },
         { "slug": "white", "color": "#FFFFFF", "name": "White" }
       ]
     },
@@ -28,25 +30,25 @@
         { "slug": "xs", "size": "8px", "name": "XS" },
         { "slug": "sm", "size": "16px", "name": "SM" },
         { "slug": "md", "size": "24px", "name": "MD" },
-        { "slug": "lg", "size": "40px", "name": "LG" },
-        { "slug": "xl", "size": "72px", "name": "XL" },
-        { "slug": "xxl", "size": "112px", "name": "XXL" }
+        { "slug": "lg", "size": "32px", "name": "LG" },
+        { "slug": "xl", "size": "48px", "name": "XL" },
+        { "slug": "xxl", "size": "72px", "name": "XXL" }
       ]
     },
     "typography": {
       "fontFamilies": [
         {
-          "fontFamily": "'Playfair Display', 'Source Serif 4', Georgia, serif",
+          "fontFamily": "'Newsreader', 'Playfair Display', 'Iowan Old Style', Georgia, serif",
           "slug": "display",
-          "name": "Playfair Display"
+          "name": "Editorial Serif"
         },
         {
-          "fontFamily": "'Be Vietnam Pro', 'Hanken Grotesk', 'Segoe UI', sans-serif",
+          "fontFamily": "'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif",
           "slug": "body",
           "name": "Be Vietnam Pro"
         },
         {
-          "fontFamily": "'JetBrains Mono', monospace",
+          "fontFamily": "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
           "slug": "mono",
           "name": "JetBrains Mono"
         }
@@ -56,13 +58,13 @@
   },
   "styles": {
     "color": {
-      "background": "#F7F4ED",
-      "text": "#101417"
+      "background": "#FAF9F6",
+      "text": "#14181C"
     },
     "typography": {
-      "fontFamily": "'Be Vietnam Pro', 'Hanken Grotesk', 'Segoe UI', sans-serif",
-      "fontSize": "18px",
-      "lineHeight": "1.65"
+      "fontFamily": "'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif",
+      "fontSize": "17px",
+      "lineHeight": "1.68"
     }
   }
 }

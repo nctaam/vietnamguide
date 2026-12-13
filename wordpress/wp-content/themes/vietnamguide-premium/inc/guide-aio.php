@@ -451,7 +451,7 @@ function vg_handle_llms_txt_request(): void
         echo "- [Vietnam Travel Cost Calculator]({$site_url}/plan/vietnam-travel-cost/): Real-time interactive daily budget planner with 5-currency support (USD, VND, EUR, GBP, AUD) across 10+ destinations with itemized cost models.\n";
         echo "- [Vietnam Visa Requirement Checker]({$site_url}/plan/vietnam-evisa/): Interactive nationality-based visa requirements, 45-day exemption eligibility, and 90-day e-visa official portal guidelines.\n";
         echo "- [Vietnam Weather & Regional Season Matrix]({$site_url}/plan/best-time-to-visit-vietnam/): Month-by-month regional weather navigator across North, Central, and South Vietnam with seasonal pivot recommendations.\n";
-        echo "- [Vietnam Route Packing & Preparation Checklist]({$site_url}/plan/vietnam-first-trip-planning-checklist/): Interactive 24-item travel preparation checklist covering official documents, electronics, modest clothing, medical essentials, and motorbike gear with browser state persistence.\n";
+        echo "- [Vietnam Route Packing & Preparation Checklist]({$site_url}/plan/vietnam-first-trip-planning-checklist/): Interactive 24-item travel preparation checklist covering official documents, electronics, modest clothing, medical essentials, and motorbike gear saved in your browser.\n";
         echo "- [Vietnam Gateway Airport Navigator & Scam Shield]({$site_url}/plan/vietnam-airport-arrival-checklist/): Terminal-to-curb arrival guide, verified Grab pickup bay locators, and metered taxi fare estimators for all 9 gateway airports: Noi Bai (HAN), Tan Son Nhat (SGN), Da Nang (DAD), Cam Ranh (CXR), Phu Quoc (PQC), Phu Bai Hue (HUI), Lien Khuong Da Lat (DLI), Dong Hoi (VDH), and Cat Bi Hai Phong (HPH).\n";
         echo "- [Vietnam Interactive Itinerary Finder & Route Matcher]({$site_url}/itineraries/): Filterable route catalog matching traveler styles, duration (7d, 10d, 14d, 21d), and arrival gateways with zero backtrack transit days.\n\n";
 
@@ -588,7 +588,7 @@ function vg_handle_llms_txt_request(): void
     echo "  - Feature: Month-by-month temperature, rainfall, 2026–2027 Tet holiday ledger, and route suitability matrix for North, Central, and South Vietnam.\n\n";
     echo "- **Vietnam Route Packing & Preparation Checklist**\n";
     echo "  - Canonical URL: {$site_url}/plan/vietnam-first-trip-planning-checklist/\n";
-    echo "  - Feature: Interactive 24-item gear and logistics checklist categorized by Documents, Electronics (220V/50Hz & CAAV 100Wh battery rules), Clothing, Medical, and Mountain/Motorbike travel with browser state persistence.\n\n";
+    echo "  - Feature: Interactive 24-item gear and logistics checklist categorized by Documents, Electronics (220V/50Hz & CAAV 100Wh battery rules), Clothing, Medical, and Mountain/Motorbike travel saved in your browser.\n\n";
     echo "- **Vietnam Gateway Airport Navigator & Scam Shield**\n";
     echo "  - Canonical URL: {$site_url}/plan/vietnam-airport-arrival-checklist/\n";
     echo "  - Feature: Terminal-to-curb arrival navigation, verified Grab pickup bay island lanes, and metered taxi fare estimators for HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, and HPH.\n\n";
@@ -643,7 +643,7 @@ function vg_handle_llms_txt_request(): void
 
     echo "## 4. Editorial Integrity & Methodology\n\n";
     echo "- VietnamGuide maintains 100% independent editorial standards.\n";
-    echo "- Field notes, concierge verdicts, and proof panels are verified on-site by resident editors.\n";
+    echo "- Practical tips, key takeaways, and source checks are verified by resident editors.\n";
     echo "- No sponsored placements dictate route verdicts or base recommendations.\n";
     echo "- For live route questions, search or navigate directly via https://vietnamguide.net\n";
 

@@ -17,7 +17,7 @@ var rootEl = document.getElementById('vg-cost-calculator');
 
         var RATES = {
             backpacker: { stay: 12, food: 12, transit: 5, activities: 6, label: 'Backpacker / Budget' },
-            midrange:   { stay: 35, food: 24, transit: 10, activities: 11, label: 'Flashpacker / Mid-Range' },
+            midrange:   { stay: 35, food: 24, transit: 10, activities: 11, label: 'Mid-Range' },
             luxury:     { stay: 100, food: 45, transit: 25, activities: 25, label: 'Luxury Boutique' }
         };
 
@@ -208,7 +208,7 @@ var rootEl = document.getElementById('vg-cost-calculator');
             }
             if (partyDisplay) {
                 var partyDesc = state.party === 1 ? '1 solo traveler' : state.party + ' travelers';
-                var roomDesc = state.party > 1 ? 'double-occupancy room' : 'single room';
+                var roomDesc = state.party === 1 ? 'single room' : (state.party === 2 ? 'shared double room' : 'shared rooms');
                 partyDisplay.textContent = 'Total for ' + partyDesc + ' (' + state.days + ' days, ' + roomDesc + ')';
             }
 
@@ -258,10 +258,10 @@ var rootEl = document.getElementById('vg-cost-calculator');
                     itinLabel.textContent = 'Explore 10-Day Classic Route';
                 } else if (state.days <= 18) {
                     itinCard.href = (tkCfg.itin14 || '/itineraries/14-days-in-vietnam/');
-                    itinLabel.textContent = 'Explore 14-Day Grand Tour';
+                    itinLabel.textContent = 'Explore 14-Day Balanced Route';
                 } else {
                     itinCard.href = (tkCfg.itin21 || '/itineraries/21-days-in-vietnam/');
-                    itinLabel.textContent = 'Explore 21-Day Deep Route';
+                    itinLabel.textContent = 'Explore 21-Day In-Depth Route';
                 }
             }
 
@@ -319,7 +319,7 @@ var rootEl = document.getElementById('vg-cost-calculator');
                 }
             } else {
                 if (routeProfile) routeProfile.style.display = 'none';
-                if (routeHint) routeHint.textContent = 'Click to load itinerary pacing';
+                if (routeHint) routeHint.textContent = 'Choose a preset to fill in typical days';
                 if (root) {
                     root.querySelectorAll('.vg-calc-route-chip').forEach(function(chip) {
                         chip.classList.remove('is-active');
@@ -690,7 +690,7 @@ var rootEl = document.getElementById('vg-cost-calculator');
                     ta.select();
                     document.execCommand('copy');
                     document.body.removeChild(ta);
-                    showToast('Copied to clipboard!');
+                    showToast('Copied to clipboard.');
                 } catch (e) {}
             }
 
@@ -746,7 +746,7 @@ var rootEl = document.getElementById('vg-cost-calculator');
                     var url = window.location.href;
                     if (navigator.clipboard && navigator.clipboard.writeText) {
                         navigator.clipboard.writeText(url).then(function () {
-                            showToast('Link copied to clipboard - Share with your travel companion!');
+                            showToast('Link copied to clipboard.');
                             if (typeof window.vgTrack === 'function') {
                                 window.vgTrack('vg_share_plan', { tool: 'cost_calculator', channel: 'copy_link' });
                             }

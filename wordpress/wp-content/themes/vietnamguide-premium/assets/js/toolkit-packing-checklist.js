@@ -210,7 +210,7 @@ var widget = document.getElementById('vg-packing-checklist');
                 ta.select();
                 try {
                     document.execCommand('copy');
-                    showToast('Link copied to clipboard — Share with your travel companion!');
+                    showToast('Link copied to clipboard.');
                 } catch (e) {}
                 document.body.removeChild(ta);
             }
@@ -221,7 +221,7 @@ var widget = document.getElementById('vg-packing-checklist');
                     var url = window.location.href;
                     if (navigator.clipboard && navigator.clipboard.writeText) {
                         navigator.clipboard.writeText(url).then(function () {
-                            showToast('Link copied to clipboard — Share with your travel companion!');
+                            showToast('Link copied to clipboard.');
                             if (typeof window.vgTrack === 'function') {
                                 window.vgTrack('vg_share_plan', { tool: 'packing_checklist', channel: 'copy_link' });
                             }

@@ -43,14 +43,14 @@
           pin.classList.toggle('is-active', isActive);
           var circle = pin.querySelector('.vg-map-pin');
           if (circle) {
-            circle.setAttribute('fill', isActive ? '#B98739' : '#173B56');
+            circle.setAttribute('fill', isActive ? '#9E7028' : '#122B3E');
           }
         });
         var statusEl = mapDesk.querySelector('[role="status"]');
         if (statusEl) {
           var activeBtn = mapDesk.querySelector('[data-corridor-target="' + id + '"]');
           var corridorName = activeBtn ? activeBtn.textContent.trim() : id;
-          statusEl.textContent = 'Active transit corridor: ' + corridorName;
+          statusEl.textContent = 'Selected region: ' + corridorName;
         }
       }
 
@@ -142,7 +142,7 @@
         if (statusEl) {
           var activeBtn = suite.querySelector('[data-dispatch-target="' + targetId + '"]');
           var locName = activeBtn ? activeBtn.textContent.trim() : targetId;
-          statusEl.textContent = 'Active visual dispatch: ' + locName;
+          statusEl.textContent = 'Showing photo: ' + locName;
         }
       }
 

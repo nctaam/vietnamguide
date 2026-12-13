@@ -1,10 +1,9 @@
 <?php
 /**
- * VietnamGuide Visual Dispatch & Photo Storytelling Component
+ * VietnamGuide Regional Photo Gallery Component
  *
- * Implements an accessible, FT Weekend-grade photo essay shortcode
- * with responsive srcset, EXIF field notes, editorial captions,
- * zero-H2 TOC protection, and lightweight vanilla JS lightbox modal.
+ * Implements an accessible regional photo gallery with verified destination
+ * notes, zero-H2 TOC protection, and a lightweight vanilla JS lightbox modal.
  *
  * Shortcode: [vg_photo_dispatch slug="..."]
  */
@@ -18,315 +17,219 @@ function vg_get_visual_dispatches_data(): array
     return [
         'ha-long-dawn' => [
             'id' => 'ha-long-dawn',
-            'title' => 'Dawn Over the Karst Labyrinth',
+            'title' => 'Ha Long Bay at Dawn',
             'location' => 'Bái Tử Long & Hạ Long Bay',
             'province' => 'Quảng Ninh',
             'coordinates' => '20°54\'N 107°12\'E',
-            'lead' => 'First light cuts through maritime mist, outlining limestone pillars formed over 500 million years of tropical karst evolution.',
+            'lead' => 'Morning mist surrounds limestone islands rising across the sheltered waters of Ha Long and Bai Tu Long bays.',
             'base_image_slug' => 'ha-long-bay-vietnam-hero',
             'image_fallback' => 'assets/images/ha-long-bay-vietnam-hero.jpg',
             'wikimedia_commons_url' => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/ha-long-bay-aerial.jpg',
             'aspect_ratio' => '16/9',
             'alt_text' => 'Misty limestone karsts rising from calm waters in Ha Long Bay at dawn',
-            'exif' => [
-                'focal_length' => '24mm',
-                'aperture' => 'f/8.0',
-                'shutter' => '1/250s',
-                'iso' => '100',
-                'elevation' => '142m ASL',
-                'time_of_day' => '05:48 ICT',
-            ],
             'field_notes' => 'Day-trip Route 1/2 entry costs 310,000 VND (250,000 VND bay fee + 60,000 VND port fee); overnight cruises include 550,000–750,000 VND permits. Adjacent Cát Bà Island connects via the Đồng Bài – Cái Viềng ferry (12,000 VND foot passenger) and Cát Bà National Park (120,000 VND central route; 160,000 VND full-park route).',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/ha-long-bay-travel-guide/',
-            'related_label' => 'Read Ha Long Bay Field Guide',
+            'related_label' => 'Read Ha Long Bay Guide',
         ],
         'hoi-an-dusk' => [
             'id' => 'hoi-an-dusk',
-            'title' => 'Nocturnal Currents on the Hoài River',
+            'title' => 'Lanterns on the Hoài River, Hội An',
             'location' => 'Old Quarter Waterfront, Hội An',
             'province' => 'Đà Nẵng (formerly Quảng Nam)',
             'coordinates' => '15°52\'N 108°19\'E',
-            'lead' => 'Silk lanterns illuminate timber shophouses preserved since the 16th-century international trading port era.',
+            'lead' => 'Silk lanterns light up the riverfront shophouses of Hoi An Old Town after sunset.',
             'base_image_slug' => 'home-editorial',
             'image_fallback' => 'assets/images/home-editorial.jpg',
             'wikimedia_commons_url' => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/hoi-an-night-lanterns.jpg',
             'aspect_ratio' => '16/9',
-            'alt_text' => 'Lantern reflections dancing across the calm surface of the Hoai River in Hoi An at night',
-            'exif' => [
-                'focal_length' => '35mm',
-                'aperture' => 'f/2.8',
-                'shutter' => '1/60s',
-                'iso' => '800',
-                'elevation' => '4m ASL',
-                'time_of_day' => '19:15 ICT',
-            ],
+            'alt_text' => 'Lantern reflections across the calm surface of the Hoai River in Hoi An at night',
             'field_notes' => 'Old Town heritage tickets cost 120,000 VND (5 sight coupons) and Hoài River wooden sampans charge 150,000–200,000 VND per 20-minute loop. Nearby Mỹ Sơn UNESCO Sanctuary costs 150,000 VND (including electric buggy), and Cù Lao Chàm Biosphere Reserve costs 70,000 VND sightseeing entry + 30,000 VND eco conservation fee (100,000 VND total).',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/best-things-to-do-in-hoi-an/',
-            'related_label' => 'Read Hoi An Field Guide',
+            'related_label' => 'Read Hoi An Guide',
         ],
         'sapa-terraces' => [
             'id' => 'sapa-terraces',
-            'title' => 'Terraced Amphitheaters of Mường Hoa',
+            'title' => 'Mường Hoa Valley Rice Terraces, Sa Pa',
             'location' => 'Mường Hoa Valley & Fansipan Ridge',
             'province' => 'Lào Cai',
             'coordinates' => '22°20\'N 103°50\'E',
-            'lead' => 'Steep mountain contours sculpted into hydraulic rice staircases descending through morning alpine cloud banks.',
+            'lead' => 'Steep terraced rice fields wrap down the mountain slopes below Sa Pa and Fansipan ridge.',
             'base_image_slug' => 'sapa-rice-terraces-hero',
             'image_fallback' => 'assets/images/sapa-rice-terraces-hero.jpg',
             'wikimedia_commons_url' => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/sapa-rice-terraces.jpg',
             'aspect_ratio' => '16/9',
             'alt_text' => 'Stepped mountain rice terraces in Muong Hoa Valley, Sa Pa, Northern Vietnam',
-            'exif' => [
-                'focal_length' => '50mm',
-                'aperture' => 'f/5.6',
-                'shutter' => '1/500s',
-                'iso' => '200',
-                'elevation' => '1,480m ASL',
-                'time_of_day' => '06:30 ICT',
-            ],
             'field_notes' => 'Sun World Fansipan Legend cable car costs 850,000 VND adult round-trip flat daily (550,000 VND child 1.0–1.4m) plus 200,000 VND round-trip Mường Hoa funicular and 170,000 VND upward / 150,000 VND downward peak funicular. Cát Cát Village entry is 150,000 VND and Tả Van – Lao Chải valley tickets cost 75,000 VND.',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/sapa-travel-guide/',
-            'related_label' => 'Read Sa Pa Field Guide',
+            'related_label' => 'Read Sa Pa Guide',
         ],
         'ninh-binh-karst' => [
             'id' => 'ninh-binh-karst',
-            'title' => 'Karst Pinnacles Above Tam Cốc',
+            'title' => 'Limestone Peaks Above Tam Cốc',
             'location' => 'Hang Múa & Tràng An Valley',
             'province' => 'Ninh Bình',
             'coordinates' => '20°14\'N 105°56\'E',
-            'lead' => 'Vertical limestone towers rise directly from flooded alluvial paddies along the Ngô Đồng river corridor.',
+            'lead' => 'Steep limestone peaks rise straight out of the flooded rice paddies along the Ngo Dong River.',
             'base_image_slug' => 'ninh-binh-mua-cave-hero',
             'image_fallback' => 'assets/images/ninh-binh-mua-cave-hero.jpg',
             'wikimedia_commons_url' => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/ninh-binh-mua-cave.jpg',
             'aspect_ratio' => '16/9',
             'alt_text' => 'Limestone karst peaks and river valley from Mua Cave viewpoint in Ninh Binh, Vietnam',
-            'exif' => [
-                'focal_length' => '28mm',
-                'aperture' => 'f/7.1',
-                'shutter' => '1/320s',
-                'iso' => '125',
-                'elevation' => '145m ASL',
-                'time_of_day' => '09:26 ICT',
-            ],
             'field_notes' => 'Climbing the 486 stone steps to Hang Múa Lying Dragon ridge (150,000 VND entry, revised 2026) before 08:30 avoids midday tour coaches. Official Tràng An sampan boat tickets cost 300,000 VND per adult (effective Jan 1, 2026), and Tam Cốc tickets cost 250,000 VND standard (sightseeing + boat) or 350,000 VND with electric buggy shuttle.',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/ninh-binh-travel-guide/',
-            'related_label' => 'Read Ninh Bình Field Guide',
+            'related_label' => 'Read Ninh Bình Guide',
         ],
         'da-lat-highlands' => [
             'id' => 'da-lat-highlands',
-            'title' => 'Pine-Framed Waters of Xuân Hương',
+            'title' => 'Xuân Hương Lake & Pine Hills, Đà Lạt',
             'location' => 'Xuân Hương Basin & Langbiang Plateau',
             'province' => 'Lâm Đồng',
             'coordinates' => '11°56\'N 108°26\'E',
-            'lead' => 'Temperate highland air and Khasi pine ridges ring the 5-kilometer crescent lake at the center of Đà Lạt.',
+            'lead' => 'Cool mountain air and pine-covered hills surround the 5-kilometer lake at the center of Da Lat.',
             'base_image_slug' => 'da-lat-xuan-huong-hero',
             'image_fallback' => 'assets/images/da-lat-xuan-huong-hero.jpg',
             'wikimedia_commons_url' => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/da-lat-xuan-huong-lake.jpg',
             'aspect_ratio' => '16/9',
             'alt_text' => 'Crescent waters of Xuan Huong Lake and pine-forested hills on the Langbiang Plateau in Da Lat, Vietnam',
-            'exif' => [
-                'focal_length' => '35mm',
-                'aperture' => 'f/8.0',
-                'shutter' => '1/400s',
-                'iso' => '100',
-                'elevation' => '1,500m ASL',
-                'time_of_day' => '07:10 ICT',
-            ],
             'field_notes' => 'At 1,500m elevation, night temperatures drop to 14°C–16°C. Datanla Waterfall costs 80,000 VND adult entry (50,000 VND child; 250,000 VND round-trip New Alpine Coaster Line 3), Langbiang Mountain costs 50,000 VND + 120,000 VND Jeep to Radar Peak, and northern Măng Đen Pa Sỹ Waterfall costs 20,000 VND.',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/da-lat-travel-guide/',
-            'related_label' => 'Read Đà Lạt Field Guide',
+            'related_label' => 'Read Đà Lạt Guide',
         ],
         'mekong-riverine' => [
             'id' => 'mekong-riverine',
-            'title' => 'Tidal Commerce on the Phong Điền Reach',
+            'title' => 'Morning Boats in the Mekong Delta',
             'location' => 'Phong Điền & Cái Răng Waterways',
             'province' => 'Cần Thơ',
             'coordinates' => '10°00\'N 105°40\'E',
-            'lead' => 'Timber sampans and orchard barges navigate distributor canals off the Hậu River shortly after dawn.',
+            'lead' => 'Wooden boats and fruit barges move through the canals off the Hau River just after sunrise.',
             'base_image_slug' => 'mekong-delta-phong-dien-hero',
             'image_fallback' => 'assets/images/mekong-delta-phong-dien-hero.jpg',
             'wikimedia_commons_url' => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/mekong-delta-can-tho.jpg',
             'aspect_ratio' => '16/9',
             'alt_text' => 'Riverine canal network and wooden sampan boats in Phong Dien, Mekong Delta, Vietnam',
-            'exif' => [
-                'focal_length' => '40mm',
-                'aperture' => 'f/5.6',
-                'shutter' => '1/500s',
-                'iso' => '200',
-                'elevation' => '3m ASL',
-                'time_of_day' => '06:15 ICT',
-            ],
             'field_notes' => 'Wholesale fruit barges at Cái Răng and Phong Điền peak between 05:30 and 07:00 ICT. Private wooden sampan charters from Ninh Kiều Pier average 350,000–500,000 VND (1–4 passengers); private cars from HCMC take 2–2.5 hours via the CT01 Trung Lương–Mỹ Thuận–Cần Thơ expressway (FUTA sleeper coaches take 2.5–3.5 hours terminal-to-terminal, 165,000–250,000 VND).',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/mekong-delta-travel-guide/',
-            'related_label' => 'Read Mekong Delta Field Guide',
+            'related_label' => 'Read Mekong Delta Guide',
         ],
         'phong-nha-caves' => [
             'id' => 'phong-nha-caves',
-            'title' => 'Subterranean Portals of the Son River',
+            'title' => 'Son River Caves, Phong Nha',
             'location' => 'Phong Nha-Kẻ Bàng Karst Basin',
             'province' => 'Quảng Trị (formerly Quảng Bình)',
             'coordinates' => '17°35\'N 106°17\'E',
-            'lead' => 'Emerald waters of the Son River flow directly into Paleozoic limestone cave mouths carved over 400 million years.',
+            'lead' => 'Wooden river boats carry visitors up the clear Son River directly into the limestone caves of Phong Nha.',
             'base_image_slug' => 'phong-nha-son-river-hero',
             'image_fallback' => 'assets/images/phong-nha-son-river-hero.jpg',
             'wikimedia_commons_url' => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/phong-nha-son-river.jpg',
             'aspect_ratio' => '16/9',
             'alt_text' => 'Boats on the emerald Son River framed by limestone karst mountains in Phong Nha, Quang Tri (formerly Quang Binh), Vietnam',
-            'exif' => [
-                'focal_length' => '28mm',
-                'aperture' => 'f/8.0',
-                'shutter' => '1/320s',
-                'iso' => '100',
-                'elevation' => '25m ASL',
-                'time_of_day' => '08:15 ICT',
-            ],
             'field_notes' => 'Phong Nha Cave entrance tickets cost 150,000 VND per adult plus 700,000 VND per round-trip dragon boat shared across up to 12 passengers (revised Oct 1, 2025). Paradise Cave admission is 270,000 VND per adult, and Dark Cave zip-line/kayak/mud-bath packages cost 450,000 VND.',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/phong-nha-travel-guide/',
-            'related_label' => 'Read Phong Nha Field Guide',
+            'related_label' => 'Read Phong Nha Guide',
         ],
         'cao-bang-frontier' => [
             'id' => 'cao-bang-frontier',
-            'title' => 'Emerald Gorge Below Mã Pí Lèng',
+            'title' => 'Tu Sản Canyon & Nho Quế River',
             'location' => 'Tu Sản Canyon & Nho Quế River',
             'province' => 'Tuyên Quang (formerly Hà Giang) & Cao Bằng',
             'coordinates' => '23°14\'N 105°25\'E',
-            'lead' => 'Vertical limestone walls rise 700 to 800 meters above the jade Nho Quế River channel along the northern frontier.',
+            'lead' => 'Sheer limestone canyon walls rise 700 to 800 meters above the green Nho Que River below Ma Pi Leng Pass.',
             'base_image_slug' => 'cao-bang-tu-san-canyon-hero',
             'image_fallback' => 'assets/images/cao-bang-tu-san-canyon-hero.jpg',
             'wikimedia_commons_url' => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/ha-giang-tu-san-canyon.jpg',
             'aspect_ratio' => '16/9',
             'alt_text' => 'Steep limestone cliffs of Tu San Canyon rising above the emerald Nho Que River in northern Vietnam',
-            'exif' => [
-                'focal_length' => '24mm',
-                'aperture' => 'f/7.1',
-                'shutter' => '1/400s',
-                'iso' => '125',
-                'elevation' => '1,180m ASL',
-                'time_of_day' => '09:40 ICT',
-            ],
             'field_notes' => 'Motorboat and kayak passages through Tu Sản Canyon from Ta Lang or Xín Cái pier cost 150,000 VND per person (including mandatory pier shuttle). Further east in Cao Bằng, Bản Giốc Waterfall entrance is 40,000 VND (Cao Bằng Res 12/2026 eff. Jul 4, 2026; 50,000 VND bamboo raft) and Ngườm Ngao Cave costs 40,000 VND.',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/cao-bang-travel-guide/',
-            'related_label' => 'Read Northern Frontier Field Guide',
+            'related_label' => 'Read Northern Mountains Guide',
         ],
         'phu-quoc-archipelago' => [
             'id' => 'phu-quoc-archipelago',
-            'title' => 'Crescent Bays of the Southern Gulf',
+            'title' => 'Bãi Khem Beach, Phú Quốc',
             'location' => 'Bãi Khem & South-Central Coast',
             'province' => 'An Giang (formerly Kiên Giang) & Khánh Hòa',
             'coordinates' => '10°02\'N 104°01\'E',
-            'lead' => 'Sheltered white-sand arcs and granite headlands face calm turquoise waters during the dry coastal window.',
+            'lead' => 'Sheltered white-sand beaches and clear shallow water make Phu Quoc calmest from November to April.',
             'base_image_slug' => 'phu-quoc-kem-beach-hero',
             'image_fallback' => 'assets/images/phu-quoc-kem-beach-hero.jpg',
             'wikimedia_commons_url' => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/phu-quoc-kem-beach.jpg',
             'aspect_ratio' => '16/9',
             'alt_text' => 'Aerial view of white sand and turquoise water at Kem Beach on Phu Quoc Island, Vietnam',
-            'exif' => [
-                'focal_length' => '24mm',
-                'aperture' => 'f/5.6',
-                'shutter' => '1/800s',
-                'iso' => '100',
-                'elevation' => '120m ASL',
-                'time_of_day' => '10:20 ICT',
-            ],
             'field_notes' => 'Rạch Giá – Phú Quốc high-speed ferries cost 315,000–340,000 VND and the 7.9km Hòn Thơm sea cable car costs 850,000 VND adult round-trip (includes Aquatopia Water Park). Along the South-Central coast, Nha Trang Po Nagar Cham Towers cost 30,000 VND, Quy Nhơn Eo Gió costs 25,000 VND, and Kỳ Co Beach overland access costs 100,000–120,000 VND entry plus 90,000–100,000 VND mandatory round-trip headland shuttle.',
             'photographer' => 'Tuoi Tre (tuoitre.vn)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/phu-quoc-travel-guide/',
-            'related_label' => 'Read Phú Quốc Field Guide',
+            'related_label' => 'Read Phú Quốc Guide',
         ],
         'hanoi-old-quarter' => [
             'id' => 'hanoi-old-quarter',
-            'title' => 'Morning Mist Across Hoàn Kiếm',
+            'title' => 'Hoàn Kiếm Lake, Hanoi',
             'location' => 'Hoàn Kiếm Lake & Old Quarter',
             'province' => 'Hà Nội',
             'coordinates' => '21°01\'N 105°51\'E',
-            'lead' => 'Banyan canopies frame the 19th-century Turtle Tower at the historic civic core of Vietnam\'s capital.',
+            'lead' => 'Tree-lined paths ring Hoan Kiem Lake and Turtle Tower in the historic center of Hanoi.',
             'base_image_slug' => 'hanoi-hoan-kiem-hero',
             'image_fallback' => 'assets/images/hanoi-hoan-kiem-hero.jpg',
             'wikimedia_commons_url' => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/hanoi-hoan-kiem-lake.jpg',
             'aspect_ratio' => '16/9',
             'alt_text' => 'Aerial view of Hoan Kiem Lake, Ngoc Son Temple, and The Huc Bridge in Hanoi, Vietnam',
-            'exif' => [
-                'focal_length' => '50mm',
-                'aperture' => 'f/5.6',
-                'shutter' => '1/250s',
-                'iso' => '200',
-                'elevation' => '12m ASL',
-                'time_of_day' => '06:45 ICT',
-            ],
             'field_notes' => 'Đinh Tiên Hoàng Boulevard closes to motor traffic from Friday 19:00 through Sunday 24:00. Verified monument admissions: Temple of Literature 70,000 VND, Thăng Long Imperial Citadel 100,000 VND, Hỏa Lò Prison 50,000 VND, and Ngọc Sơn Temple 50,000 VND.',
             'photographer' => 'VietNamNet (vietnamnet.vn)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/hanoi-travel-guide/',
-            'related_label' => 'Read Hanoi Field Guide',
+            'related_label' => 'Read Hanoi Guide',
         ],
         'hue-imperial-citadel' => [
             'id' => 'hue-imperial-citadel',
-            'title' => 'Meridian Gate of the Nguyễn Dynasty',
+            'title' => 'Ngọ Môn Gate, Huế Imperial Citadel',
             'location' => 'Imperial Citadel & Perfume River',
             'province' => 'Huế City',
             'coordinates' => '16°28\'N 107°34\'E',
-            'lead' => 'Five-phoenix watchtowers crown the stone ramparts of Ngọ Môn Gate inside the 1804 UNESCO Imperial Enclosure.',
+            'lead' => 'Ngo Mon Gate forms the main southern entrance to the 1804 Nguyen Dynasty Imperial Citadel in Hue.',
             'base_image_slug' => 'hue-imperial-citadel-hero',
             'image_fallback' => 'assets/images/hue-imperial-citadel-hero.jpg',
             'wikimedia_commons_url' => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/hue-imperial-citadel.jpg',
             'aspect_ratio' => '16/9',
             'alt_text' => 'Ngo Mon Meridian Gate and lotus moat at the UNESCO Imperial Citadel in Hue, Vietnam',
-            'exif' => [
-                'focal_length' => '35mm',
-                'aperture' => 'f/8.0',
-                'shutter' => '1/320s',
-                'iso' => '100',
-                'elevation' => '8m ASL',
-                'time_of_day' => '08:30 ICT',
-            ],
             'field_notes' => 'Hue Monuments Conservation Centre tickets cost 200,000 VND for the Imperial City and 150,000 VND per Royal Tomb (Minh Mạng, Tự Đức, Khải Định), or 420,000 VND for the 2-day 3-site combo pass. Scenic Heritage Trains HĐ1/HĐ2 link Huế to Đà Nẵng over Hải Vân Pass for 207,000–234,000 VND standard seat (395,000–407,000 VND VIP).',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/hue-imperial-city-guide/',
-            'related_label' => 'Read Huế Field Guide',
+            'related_label' => 'Read Huế Guide',
         ],
         'saigon-metropolis' => [
             'id' => 'saigon-metropolis',
-            'title' => 'Colonial Axis on Nguyễn Huệ Boulevard',
+            'title' => 'District 1 & Saigon River, Ho Chi Minh City',
             'location' => 'District 1 Civic Core, Saigon',
             'province' => 'Hồ Chí Minh City',
             'coordinates' => '10°46\'N 106°42\'E',
-            'lead' => '1898 French Third Republic façades anchor the pedestrian promenade linking City Hall to the Saigon River.',
+            'lead' => 'Nguyen Hue walking street links City Hall to the Saigon River waterfront through the heart of District 1.',
             'base_image_slug' => 'saigon-city-hall-hero',
             'image_fallback' => 'assets/images/saigon-city-hall-hero.jpg',
             'wikimedia_commons_url' => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/hcmc-district-1.jpg',
             'aspect_ratio' => '16/9',
             'alt_text' => 'Twilight skyline of District 1 civic core and Saigon River in Ho Chi Minh City, Vietnam',
-            'exif' => [
-                'focal_length' => '28mm',
-                'aperture' => 'f/7.1',
-                'shutter' => '1/400s',
-                'iso' => '100',
-                'elevation' => '9m ASL',
-                'time_of_day' => '09:05 ICT',
-            ],
             'field_notes' => 'HCMC Metro Line 1 connects Bến Thành Market to Suối Tiên for 6,000–20,000 VND per single ride. Domestic flights at Tan Son Nhat (SGN) operate across Terminal T3 (Vietnam Airlines Group, Vietravel Airlines, Sun PhuQuoc Airways) and Terminal T1 (Vietjet Air); civic monuments charge 60,000 VND (War Remnants Museum, effective Oct 1, 2026) and 40,000–80,000 VND (Independence Palace; 80,000 VND includes Exhibit Building).',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
             'related_route' => '/destinations/ho-chi-minh-city-travel-guide/',
-            'related_label' => 'Read Ho Chi Minh City Field Guide',
+            'related_label' => 'Read Ho Chi Minh City Guide',
         ],
     ];
 }
@@ -435,7 +338,7 @@ function vg_render_photo_dispatch(array $atts): string
             <div class="vg-dispatch-container">
                 <header class="vg-dispatch-header">
                     <div class="vg-dispatch-kicker">
-                        <span class="vg-dispatch-badge">VISUAL DISPATCH</span>
+                        <span class="vg-dispatch-badge">REGIONAL PHOTO</span>
                         <span class="vg-dispatch-coords" aria-label="GPS Coordinates"><?php echo esc_html($item['coordinates']); ?> &bull; <?php echo esc_html($item['province']); ?></span>
                     </div>
                     <div class="vg-dispatch-title" role="heading" aria-level="3"><?php echo esc_html($item['title']); ?></div>
@@ -457,59 +360,25 @@ function vg_render_photo_dispatch(array $atts): string
                              role="button"
                              aria-haspopup="dialog"
                              aria-label="Enlarge photograph: <?php echo esc_attr($item['title']); ?>" />
-                        <button type="button" class="vg-dispatch-expand-btn" aria-label="Open fullscreen photo inspection">
+                        <button type="button" class="vg-dispatch-expand-btn" aria-label="Open full screen photo">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <polyline points="15 3 21 3 21 9"></polyline>
                                 <polyline points="9 21 3 21 3 15"></polyline>
                                 <line x1="21" y1="3" x2="14" y2="10"></line>
                                 <line x1="3" y1="21" x2="10" y2="14"></line>
                             </svg>
-                            <span>Expand View</span>
+                            <span>Full screen</span>
                         </button>
                     </div>
 
                     <figcaption class="vg-dispatch-meta-strip">
                         <div class="vg-dispatch-field-context">
-                            <p class="vg-dispatch-field-notes"><strong>Field Context:</strong> <?php echo esc_html($item['field_notes']); ?></p>
+                            <p class="vg-dispatch-field-notes"><strong>Travel notes:</strong> <?php echo esc_html($item['field_notes']); ?></p>
                             <div class="vg-dispatch-credits">
                                 <span class="vg-dispatch-attribution">Photo: <?php echo esc_html($item['photographer']); ?> (<?php echo esc_html($item['license']); ?>)</span>
                                 <a href="<?php echo $related_url; ?>" class="vg-dispatch-link"><?php echo esc_html($item['related_label']); ?> &rarr;</a>
                             </div>
                         </div>
-
-                        <details class="vg-dispatch-telemetry-toggle">
-                            <summary class="vg-dispatch-telemetry-summary">
-                                <span class="vg-telemetry-toggle-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></span>
-                                <span><?php echo esc_html__('Camera & Elevation Details (EXIF)', 'vietnamguide-premium'); ?></span>
-                                <span class="vg-telemetry-toggle-hint" aria-hidden="true">&dtrif;</span>
-                            </summary>
-                            <div class="vg-dispatch-exif-grid">
-                                <div class="vg-exif-pill">
-                                    <span class="vg-exif-label">FOCAL</span>
-                                    <span class="vg-exif-val"><?php echo esc_html($item['exif']['focal_length']); ?></span>
-                                </div>
-                                <div class="vg-exif-pill">
-                                    <span class="vg-exif-label">APERTURE</span>
-                                    <span class="vg-exif-val"><?php echo esc_html($item['exif']['aperture']); ?></span>
-                                </div>
-                                <div class="vg-exif-pill">
-                                    <span class="vg-exif-label">SHUTTER</span>
-                                    <span class="vg-exif-val"><?php echo esc_html($item['exif']['shutter']); ?></span>
-                                </div>
-                                <div class="vg-exif-pill">
-                                    <span class="vg-exif-label">ISO</span>
-                                    <span class="vg-exif-val"><?php echo esc_html($item['exif']['iso']); ?></span>
-                                </div>
-                                <div class="vg-exif-pill">
-                                    <span class="vg-exif-label">ELEVATION</span>
-                                    <span class="vg-exif-val"><?php echo esc_html($item['exif']['elevation']); ?></span>
-                                </div>
-                                <div class="vg-exif-pill">
-                                    <span class="vg-exif-label">LOCAL TIME</span>
-                                    <span class="vg-exif-val"><?php echo esc_html($item['exif']['time_of_day']); ?></span>
-                                </div>
-                            </div>
-                        </details>
                     </figcaption>
                 </figure>
             </div>
@@ -518,19 +387,19 @@ function vg_render_photo_dispatch(array $atts): string
 
         <details class="vg-dispatch-monument-ledger vg-ref-ledger" id="vg-dispatch-monument-ledger">
             <summary class="vg-dispatch-monument-summary vg-ref-summary">
-                <span class="vg-dispatch-monument-badge">VERIFIED MONUMENT &amp; BIOSPHERE TARIFFS</span>
-                <span class="vg-dispatch-monument-title">2025–2026 UNESCO Heritage, National Park &amp; Island Ferry Reference Ledger</span>
+                <span class="vg-dispatch-monument-badge">ENTRANCE &amp; FERRY FEES</span>
+                <span class="vg-dispatch-monument-title">2025–2026 Heritage Sites, National Parks &amp; Ferry Prices</span>
             </summary>
             <div class="vg-dispatch-monument-body vg-ref-body">
-                <div class="vg-table-scroll-wrapper vg-ref-table-wrap" role="region" aria-label="2025-2026 Verified Monument, Biosphere and Island Ferry Tariff Reference Ledger" tabindex="0">
+                <div class="vg-table-scroll-wrapper vg-ref-table-wrap" role="region" aria-label="2025-2026 Entrance and Ferry Fees" tabindex="0">
                     <table class="vg-dispatch-monument-table vg-ref-table">
-                        <caption>Verified 2025–2026 UNESCO monument admissions, biosphere conservation fees, and island ferry tariffs across Vietnam</caption>
+                        <caption>2025–2026 entrance tickets, park fees, and island ferry prices across Vietnam</caption>
                         <thead>
                             <tr>
-                                <th scope="col">Heritage Site / Island Corridor</th>
-                                <th scope="col">Province / Cluster</th>
-                                <th scope="col">Official 2026 Tariff (VND)</th>
-                                <th scope="col">Field Operational Notes</th>
+                                <th scope="col">Site or Ferry Route</th>
+                                <th scope="col">Region</th>
+                                <th scope="col">2026 Ticket Price (VND)</th>
+                                <th scope="col">Notes</th>
                             </tr>
                         </thead>
                         <tbody>

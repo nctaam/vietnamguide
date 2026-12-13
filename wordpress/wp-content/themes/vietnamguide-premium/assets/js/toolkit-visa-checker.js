@@ -78,7 +78,7 @@ const vcRootEl = document.getElementById('vg-visa-checker');
                 verdictTitle.textContent = `No Visa Required for your ${currentDuration}-day trip!`;
                 verdictDesc.textContent = currentCountry === 'BY'
                     ? `As a citizen of Belarus, you are eligible for bilateral visa-free entry for up to 30 days per entry (maximum 90 cumulative days per calendar year under the agreement effective January 30, 2025). You do not need an E-visa for stays within this limit, provided you hold a confirmed outbound ticket.`
-                    : `As a citizen of ${countryInfo.name}, you are eligible for unilateral or bilateral visa-free entry for up to ${exemptionDays} days. You do not need to apply for an E-visa or pay statutory fees, provided you have a confirmed outbound ticket.`;
+                    : `As a citizen of ${countryInfo.name}, you are eligible for unilateral or bilateral visa-free entry for up to ${exemptionDays} days. You do not need to apply for an E-visa or pay visa fees, provided you have a confirmed outbound ticket.`;
                 costAmount.textContent = '$0 USD';
                 costSub.textContent = `Save $25–$50 USD. Enter with your passport and onward ticket.`;
                 if (maxDaysRule) maxDaysRule.textContent = exemptionDays;
@@ -89,7 +89,7 @@ const vcRootEl = document.getElementById('vg-visa-checker');
                 verdictTitle.textContent = `Apply for a 90-Day E-Visa Before Departure`;
                 verdictDesc.textContent = `While ${countryInfo.name} citizens enjoy a ${exemptionDays}-day visa exemption, your planned stay of ${currentDuration} days exceeds this limit. You must apply for an official 90-day Vietnam E-visa online before your flight.`;
                 costAmount.textContent = currentEntry === 'multiple' ? '$50 USD' : '$25 USD';
-                costSub.textContent = `Statutory government fee on official portal (${currentEntry === 'multiple' ? 'Multiple Entry' : 'Single Entry'}).`;
+                costSub.textContent = `Official government fee on the official portal (${currentEntry === 'multiple' ? 'Multiple Entry' : 'Single Entry'}).`;
                 if (maxDaysRule) maxDaysRule.textContent = '90';
             } else if (cat.startsWith('exemption_') && currentEntry === 'multiple') {
                 // EXEMPT NATIONALITY BUT MULTIPLE ENTRY -> RECOMMEND E-VISA
@@ -107,7 +107,7 @@ const vcRootEl = document.getElementById('vg-visa-checker');
                 verdictTitle.textContent = '90-Day E-Visa Eligible';
                 verdictDesc.textContent = `Chinese citizens holding ordinary electronic passports (with 'E' prefix) can apply for 90-day single/multiple entry E-visas online. Note that immigration officers at border control will issue a separate loose-leaf visa sticker upon arrival.`;
                 costAmount.textContent = currentEntry === 'multiple' ? '$50 USD' : '$25 USD';
-                costSub.textContent = 'Official statutory fee on evisa.gov.vn';
+                costSub.textContent = 'Official government fee on evisa.gov.vn';
                 if (maxDaysRule) maxDaysRule.textContent = '90';
             } else if (cat === 'evisa_90_timor') {
                 // TIMOR-LESTE ASEAN 11TH MEMBER — BILATERAL AGREEMENT SIGNED JUNE 9, 2026 PENDING ENTRY INTO FORCE
@@ -116,7 +116,7 @@ const vcRootEl = document.getElementById('vg-visa-checker');
                 verdictTitle.textContent = 'Apply for a 90-Day Vietnam E-Visa Until Bilateral Activation';
                 verdictDesc.textContent = `Timor-Leste became ASEAN's 11th member in October 2025 and signed a bilateral ordinary-passport visa exemption agreement with Vietnam on June 9, 2026. Because formal domestic ratification and an official entry-into-force notice are still pending, Timor-Leste ordinary passport holders currently require a 90-day E-visa via evisa.gov.vn (diplomatic/official passports are separately exempt).`;
                 costAmount.textContent = currentEntry === 'multiple' ? '$50 USD' : '$25 USD';
-                costSub.textContent = 'Official statutory fee on evisa.gov.vn until bilateral implementation notice takes effect.';
+                costSub.textContent = 'Official government fee on evisa.gov.vn until the bilateral agreement takes effect.';
                 if (maxDaysRule) maxDaysRule.textContent = '90';
             } else {
                 // UNIVERSAL E-VISA
@@ -145,7 +145,7 @@ const vcRootEl = document.getElementById('vg-visa-checker');
                     itinTitle.textContent = '14-Day Balanced Cross-Country Route';
                 } else {
                     itinLink.href = (vcCfg.itin21 || '/itineraries/21-days-in-vietnam/');
-                    itinTitle.textContent = '21-Day Deep Discovery Journey';
+                    itinTitle.textContent = '21-Day In-Depth Route';
                 }
             }
             if (costLink) {
@@ -340,7 +340,7 @@ const vcRootEl = document.getElementById('vg-visa-checker');
             shareLinkBtn.addEventListener('click', function () {
                 const url = window.location.href;
                 function onShareLinkSuccess() {
-                    showToast('Link copied to clipboard - Share with your travel companion!');
+                    showToast('Link copied to clipboard.');
                     if (typeof window.vgTrack === 'function') {
                         window.vgTrack('vg_share_plan', { tool: 'visa_checker', channel: 'copy_link' });
                     }

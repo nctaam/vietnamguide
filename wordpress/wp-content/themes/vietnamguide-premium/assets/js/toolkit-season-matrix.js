@@ -98,7 +98,7 @@ var rawDataEl = document.getElementById('vg-season-matrix-raw-data');
             // Verdict
             var verdictTitle = document.getElementById('vg-sm-verdict-title');
             var verdictText = document.getElementById('vg-sm-verdict-text');
-            if (verdictTitle) verdictTitle.textContent = m.name + ' Strategic Overview';
+            if (verdictTitle) verdictTitle.textContent = m.name + ' Overview';
             if (verdictText) verdictText.textContent = m.verdict;
 
             // Update North
@@ -450,7 +450,7 @@ var rawDataEl = document.getElementById('vg-season-matrix-raw-data');
                     var url = window.location.href;
                     if (navigator.clipboard && navigator.clipboard.writeText) {
                         navigator.clipboard.writeText(url).then(function () {
-                            showToast('Link copied to clipboard - Share with your travel companion!');
+                            showToast('Link copied to clipboard.');
                             if (typeof window.vgTrack === 'function') {
                                 window.vgTrack('vg_share_plan', { tool: 'season_matrix', channel: 'copy_link' });
                             }
@@ -503,7 +503,7 @@ var rawDataEl = document.getElementById('vg-season-matrix-raw-data');
                 textArea.select();
                 try {
                     document.execCommand('copy');
-                    showToast('Link copied to clipboard!');
+                    showToast('Link copied to clipboard.');
                 } catch (err) {}
                 document.body.removeChild(textArea);
             }

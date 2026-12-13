@@ -571,8 +571,7 @@ class TestInteractiveShortcodes(unittest.TestCase):
 
         field_desk_section = re.search(r'<section[^>]*vg-field-desk-showcase[^>]*>(.*?)</section>', fp_content, re.DOTALL)
         self.assertIsNotNone(field_desk_section, "Field Desk section not found in front-page.php")
-        self.assertIn('<h3', field_desk_section.group(1), "Field Desk section heading must use <h3>")
-        self.assertNotIn('<h2', field_desk_section.group(1), "Field Desk section heading must NOT use <h2>")
+        self.assertIn('<h2', field_desk_section.group(1), "Field Desk section heading on front-page must use <h2> for WCAG 1.3.1 sequential headings")
 
     def test_expanded_toolkit_and_visual_auto_injection_coverage(self):
         """Interactive map, photo dispatch, and all 6 toolkits must auto-inject across expanded canonical routes."""
@@ -991,12 +990,12 @@ class TestInteractiveShortcodes(unittest.TestCase):
             pd_code = f.read()
         self.assertNotIn("' &mdash; '", pd_code)
 
-        # 8. homepage.js: no early return inside reducedMotion block
+        # 8. homepage.js: marks [data-vg-reveal] visible immediately without scroll-hide opacity traps
         hp_js_path = os.path.join(THEME_DIR, 'assets', 'js', 'homepage.js')
         with open(hp_js_path, 'r', encoding='utf-8') as f:
             hp_js = f.read()
-        self.assertIn("if (reducedMotion || !('IntersectionObserver' in window))", hp_js)
-        self.assertIn('} else {\n    var revealObserver = new IntersectionObserver', hp_js.replace('\r\n', '\n'))
+        self.assertIn("item.classList.add('is-visible');", hp_js)
+        self.assertNotIn('IntersectionObserver', hp_js)
 
         # 9. sw.js: precaches guide-patterns.css and homepage.js, uses ignoreSearch fallback
         sw_path = os.path.join(REPO_ROOT, 'wordpress', 'sw.js')
@@ -1045,7 +1044,7 @@ class TestInteractiveShortcodes(unittest.TestCase):
         with open(hp_css_path, 'r', encoding='utf-8') as f:
             hp_css = f.read()
         self.assertIn('--vg-sans: var(--vg-body);', hp_css)
-        self.assertIn('--vg-forest: #1E6B52;', hp_css)
+        self.assertIn('--vg-forest: #0b5d4e;', hp_css)
 
     def test_stage212_p0_p1_p2_remediation_contracts(self):
         """Stage 212: Verify P0/P1/P2 remediation across routing, AIO, analytics QR modal, SW precache, interactive toolkits, SEO Wikidata/tariffs, and CSS tokens."""
@@ -1114,9 +1113,9 @@ class TestInteractiveShortcodes(unittest.TestCase):
         hp_css_path = os.path.join(THEME_DIR, 'assets', 'css', 'homepage.css')
         with open(hp_css_path, 'r', encoding='utf-8') as f:
             hp_css = f.read()
-        self.assertIn('--vg-muted: #555e65;', hp_css)
-        self.assertIn('--vg-guide-muted: #4c504c;', hp_css)
-        self.assertIn('--vg-guide-forest: #012d1d;', hp_css)
+        self.assertIn('--vg-muted: #525860;', hp_css)
+        self.assertIn('--vg-guide-muted: #525860;', hp_css)
+        self.assertIn('--vg-guide-forest: #122b3e;', hp_css)
 
     def test_stage213_p0_p1_p2_remediation_contracts(self):
         """Stage 213: Verify P0/P1/P2 fixes across runtime Markdown parser, alias redirects, Wikidata Q-IDs, route budget math, JSON_HEX_TAG, WAI-ARIA aria-controls, reading progress deduplication, and print CSS."""
@@ -1162,11 +1161,13 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertIn('aria-controls="vg-sm-verdict-box"', self.contents['season_matrix'])
         self.assertIn('aria-controls="vg-checklist-items-panel"', self.contents['packing_checklist'])
 
-        # 5. Reading progress deduplication & CSS print / reduced-motion rules
+        # 5. Zero duplicate reading progress bar injected by homepage.js (guide-experience.js owns guide progress) + print/reduced-motion rules
         hp_js_path = os.path.join(THEME_DIR, 'assets', 'js', 'homepage.js')
         with open(hp_js_path, 'r', encoding='utf-8') as f:
             hp_js = f.read()
-        self.assertIn("var existingProgress = document.getElementById('vg-reading-progress');", hp_js)
+        self.assertNotIn('vg-reading-progress', hp_js)
+        self.assertIn("vg_inject_cost_calculator_on_page", self.contents['cost_calculator'])
+        self.assertIn("strrpos($beforeVerdict, '<')", self.contents['cost_calculator'])
 
         gi_css_path = os.path.join(THEME_DIR, 'assets', 'css', 'guide-interactive.css')
         with open(gi_css_path, 'r', encoding='utf-8') as f:
@@ -1333,6 +1334,50 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertNotIn("'Ben Tre Province'", mu_code)
         self.assertNotIn("'Mai Chau District'", mu_code)
         self.assertNotIn("'Bac Ha District'", mu_code)
+
+    def test_cost_calculator_injects_below_rendered_guide_hero_and_above_verdict(self):
+        """Cost Calculator must inject AFTER rendered <div class="vg-guide-hero"><h1>...</h1></div> and BEFORE .vg-concierge-verdict even after do_blocks strips <!-- wp:group comments."""
+        cc_file = os.path.join(THEME_INC, 'guide-cost-calculator.php').replace('\\', '/')
+        php_code = f"""
+        define('ABSPATH', 1);
+        class WP_Post {{ public $ID = 42; public $post_name = 'vietnam-travel-cost'; }}
+        $post = new WP_Post();
+        function is_admin() {{ return false; }}
+        function get_post() {{ global $post; return $post; }}
+        function get_page_uri($p) {{ return 'plan/vietnam-travel-cost'; }}
+        function is_page($s = '') {{ return $s === 'vietnam-travel-cost'; }}
+        function is_singular($t = '') {{ return true; }}
+        function has_shortcode($c, $s) {{ return false; }}
+        function add_shortcode($t, $cb) {{}}
+        function add_filter($t, $cb, $p = 10) {{}}
+        function home_url($p = '') {{ return 'https://vietnamguide.net' . $p; }}
+        function esc_url($u) {{ return htmlspecialchars($u, ENT_QUOTES, 'UTF-8'); }}
+        function esc_attr($a) {{ return htmlspecialchars($a, ENT_QUOTES, 'UTF-8'); }}
+        function esc_attr__($a, $d = '') {{ return htmlspecialchars($a, ENT_QUOTES, 'UTF-8'); }}
+        function esc_attr_e($a, $d = '') {{ echo htmlspecialchars($a, ENT_QUOTES, 'UTF-8'); }}
+        function esc_html($h) {{ return htmlspecialchars($h, ENT_QUOTES, 'UTF-8'); }}
+        function esc_html_e($h, $d = '') {{ echo htmlspecialchars($h, ENT_QUOTES, 'UTF-8'); }}
+        function __($h, $d = '') {{ return $h; }}
+        function wp_json_encode($v, $f = 0) {{ return json_encode($v, $f); }}
+        require_once '{cc_file}';
+        $rendered = '<div class="wp-block-group vg-guide-hero"><h1>Vietnam Travel Cost</h1></div><div class="wp-block-group vg-concierge-verdict"><p>Summary</p></div>';
+        $out = vg_inject_cost_calculator_on_page($rendered);
+        $heroPos = strpos($out, '<h1>Vietnam Travel Cost</h1>');
+        $calcPos = strpos($out, 'id="vg-cost-calculator"');
+        $verdictPos = strpos($out, 'vg-concierge-verdict');
+        if ($heroPos === false || $calcPos === false || $verdictPos === false) {{
+            fwrite(STDERR, "Missing expected sections\\n");
+            exit(1);
+        }}
+        if (!($heroPos < $calcPos && $calcPos < $verdictPos)) {{
+            fwrite(STDERR, "Wrong order: hero=$heroPos calc=$calcPos verdict=$verdictPos\\n");
+            exit(2);
+        }}
+        echo "OK:$heroPos:$calcPos:$verdictPos";
+        """
+        res = subprocess.run(['php', '-r', php_code], capture_output=True, text=True, encoding='utf-8', errors='replace')
+        self.assertEqual(res.returncode, 0, f"Cost calculator injection test failed:\n{res.stdout}\n{res.stderr}")
+        self.assertTrue(res.stdout.startswith('OK:'), res.stdout)
 
 
 if __name__ == '__main__':

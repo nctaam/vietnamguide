@@ -21,56 +21,56 @@ if ($q_clean !== '') {
     if (str_contains($q_clean, 'visa') || str_contains($q_clean, 'evisa') || str_contains($q_clean, 'passport') || str_contains($q_clean, 'entry')) {
         $matched_toolkit = [
             'type'        => 'visa',
-            'badge'       => __('Interactive Planning Tool', 'vietnamguide-premium'),
-            'title'       => __('Vietnam Visa Eligibility Checker', 'vietnamguide-premium'),
-            'description' => __('Check your passport nationality for 45-day unilateral visa exemptions (24 countries under Resolutions 44/NQ-CP & 229/NQ-CP), 14–90 day bilateral exemptions, official 90-day E-visa requirements ($25/$50), and 83 official entry border gates (Resolutions 127/NQ-CP & 389/NQ-CP) instantly.', 'vietnamguide-premium'),
+            'badge'       => __('Planning tool', 'vietnamguide-premium'),
+            'title'       => __('Vietnam Visa Checker', 'vietnamguide-premium'),
+            'description' => __('Check if your passport qualifies for 45-day visa-free entry or needs a 90-day e-visa ($25 single / $50 multiple across 83 entry ports).', 'vietnamguide-premium'),
             'url'         => home_url('/plan/vietnam-evisa/'),
-            'cta'         => __('Launch Visa Checker', 'vietnamguide-premium'),
+            'cta'         => __('Check visa rules', 'vietnamguide-premium'),
         ];
     } elseif (str_contains($q_clean, 'cost') || str_contains($q_clean, 'budget') || str_contains($q_clean, 'price') || str_contains($q_clean, 'money') || str_contains($q_clean, 'expensive') || str_contains($q_clean, 'dong') || str_contains($q_clean, 'vnd')) {
         $matched_toolkit = [
             'type'        => 'cost',
-            'badge'       => __('Interactive Budget Tool', 'vietnamguide-premium'),
+            'badge'       => __('Budget tool', 'vietnamguide-premium'),
             'title'       => __('Vietnam Travel Cost Calculator', 'vietnamguide-premium'),
-            'description' => __('Calculate realistic daily travel expenses across accommodation, transport, meals, and activities tailored to your trip style and group size.', 'vietnamguide-premium'),
+            'description' => __('Estimate daily and total trip costs for hotels, food, local transport, and tickets by travel style and group size.', 'vietnamguide-premium'),
             'url'         => home_url('/plan/vietnam-travel-cost/'),
-            'cta'         => __('Calculate Your Budget', 'vietnamguide-premium'),
+            'cta'         => __('Calculate budget', 'vietnamguide-premium'),
         ];
     } elseif (str_contains($q_clean, 'weather') || str_contains($q_clean, 'rain') || str_contains($q_clean, 'season') || str_contains($q_clean, 'climate') || str_contains($q_clean, 'monsoon') || str_contains($q_clean, 'typhoon') || str_contains($q_clean, 'when to')) {
         $matched_toolkit = [
             'type'        => 'weather',
-            'badge'       => __('Interactive Weather Guide', 'vietnamguide-premium'),
+            'badge'       => __('Weather guide', 'vietnamguide-premium'),
             'title'       => __('Vietnam Season & Weather Guide', 'vietnamguide-premium'),
-            'description' => __('Compare regional climate patterns month-by-month across North, Central, and South Vietnam to choose your optimal travel window.', 'vietnamguide-premium'),
+            'description' => __('Compare rain, temperatures, and storm months across North, Central, and South Vietnam.', 'vietnamguide-premium'),
             'url'         => home_url('/plan/best-time-to-visit-vietnam/'),
-            'cta'         => __('Explore Weather Guide', 'vietnamguide-premium'),
+            'cta'         => __('Compare months', 'vietnamguide-premium'),
         ];
     } elseif (str_contains($q_clean, 'pack') || str_contains($q_clean, 'luggage') || str_contains($q_clean, 'bag') || str_contains($q_clean, 'checklist') || str_contains($q_clean, 'cloth') || str_contains($q_clean, 'gear') || str_contains($q_clean, 'jacket') || str_contains($q_clean, 'prep')) {
         $matched_toolkit = [
             'type'        => 'packing',
-            'badge'       => __('Interactive Packing Tool', 'vietnamguide-premium'),
-            'title'       => __('Vietnam Route Packing & Preparation Checklist', 'vietnamguide-premium'),
-            'description' => __('Interactive 24-item travel preparation checklist covering official documents, electronics, clothing, medical essentials, and motorbike gear with browser state persistence.', 'vietnamguide-premium'),
+            'badge'       => __('Packing tool', 'vietnamguide-premium'),
+            'title'       => __('Vietnam Packing & Prep Checklist', 'vietnamguide-premium'),
+            'description' => __('24-item checklist covering documents, electronics, clothes, medicines, and motorbike gear — saved in your browser.', 'vietnamguide-premium'),
             'url'         => home_url('/plan/vietnam-first-trip-planning-checklist/'),
-            'cta'         => __('Open Packing Checklist', 'vietnamguide-premium'),
+            'cta'         => __('Open checklist', 'vietnamguide-premium'),
         ];
     } elseif (str_contains($q_clean, 'airport') || str_contains($q_clean, 'flight') || str_contains($q_clean, 'arrival') || str_contains($q_clean, 'noi bai') || str_contains($q_clean, 'tan son nhat') || str_contains($q_clean, 'terminal') || str_contains($q_clean, 'taxi') || str_contains($q_clean, 'grab') || str_contains($q_clean, 'transfer') || str_contains($q_clean, 'transit')) {
         $matched_toolkit = [
             'type'        => 'transit',
-            'badge'       => __('Interactive Transit & Scam Shield', 'vietnamguide-premium'),
-            'title'       => __('Vietnam Gateway Airport Navigator & Scam Shield', 'vietnamguide-premium'),
-            'description' => __('Terminal-to-curb arrival navigation, verified Grab pickup bay island lanes, and metered taxi/bus/metro fare estimators across 9 gateway airports (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, and HPH).', 'vietnamguide-premium'),
+            'badge'       => __('Airport guide', 'vietnamguide-premium'),
+            'title'       => __('Vietnam Airport Arrival Guide', 'vietnamguide-premium'),
+            'description' => __('Grab pickup points, taxi fares, bus routes, and common arrival scams across 9 airports in Vietnam (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH).', 'vietnamguide-premium'),
             'url'         => home_url('/plan/vietnam-airport-arrival-checklist/'),
-            'cta'         => __('Open Airport Navigator', 'vietnamguide-premium'),
+            'cta'         => __('Open airport guide', 'vietnamguide-premium'),
         ];
     } elseif (str_contains($q_clean, 'itinerary') || str_contains($q_clean, 'itineraries') || str_contains($q_clean, 'days') || str_contains($q_clean, 'schedule') || str_contains($q_clean, '7 days') || str_contains($q_clean, '10 days') || str_contains($q_clean, '14 days') || str_contains($q_clean, '21 days') || str_contains($q_clean, 'tour') || str_contains($q_clean, 'trip plan') || str_contains($q_clean, 'route planner')) {
         $matched_toolkit = [
             'type'        => 'itinerary',
-            'badge'       => __('Interactive Route Finder', 'vietnamguide-premium'),
-            'title'       => __('Vietnam Interactive Itinerary Finder & Route Matcher', 'vietnamguide-premium'),
-            'description' => __('Filter curated routes matching your travel style, trip duration (7d, 10d, 14d, 21d), and arrival gateway with zero wasted transit days.', 'vietnamguide-premium'),
+            'badge'       => __('Route finder', 'vietnamguide-premium'),
+            'title'       => __('Vietnam Itinerary Finder', 'vietnamguide-premium'),
+            'description' => __('Filter Vietnam itineraries by trip length (7, 10, 14, or 21 days), travel style, and starting city.', 'vietnamguide-premium'),
             'url'         => home_url('/itineraries/'),
-            'cta'         => __('Find Your Route', 'vietnamguide-premium'),
+            'cta'         => __('Find a route', 'vietnamguide-premium'),
         ];
     }
 }
@@ -92,14 +92,14 @@ if ($q_clean !== '') {
                         <span class="vg-search-count">
                             <?php
                             printf(
-                                esc_html(_n('Found %d curated travel guide', 'Found %d curated travel guides', $found_count, 'vietnamguide-premium')),
+                                esc_html(_n('%d guide found', '%d guides found', $found_count, 'vietnamguide-premium')),
                                 $found_count
                             );
                             ?>
                         </span>
                     <?php else : ?>
                         <span class="vg-search-count vg-search-count--empty">
-                            <?php esc_html_e('No travel guides matched your query', 'vietnamguide-premium'); ?>
+                            <?php esc_html_e('No guides matched your search', 'vietnamguide-premium'); ?>
                         </span>
                     <?php endif; ?>
                 </div>
@@ -108,23 +108,23 @@ if ($q_clean !== '') {
                     <?php get_search_form(); ?>
                 </div>
 
-                <div class="vg-search-chips" aria-label="<?php esc_attr_e('Popular travel searches', 'vietnamguide-premium'); ?>">
-                    <span class="vg-search-chips__title"><?php esc_html_e('Popular searches:', 'vietnamguide-premium'); ?></span>
+                <div class="vg-search-chips" aria-label="<?php esc_attr_e('Popular searches', 'vietnamguide-premium'); ?>">
+                    <span class="vg-search-chips__title"><?php esc_html_e('Popular:', 'vietnamguide-premium'); ?></span>
                     <div class="vg-search-chips__list">
                         <a href="<?php echo esc_url(add_query_arg('s', 'Hanoi', home_url('/'))); ?>" class="vg-search-chip">Hanoi</a>
                         <a href="<?php echo esc_url(add_query_arg('s', 'Ha Long Bay', home_url('/'))); ?>" class="vg-search-chip">Ha Long Bay</a>
                         <a href="<?php echo esc_url(add_query_arg('s', 'Hoi An', home_url('/'))); ?>" class="vg-search-chip">Hoi An</a>
                         <a href="<?php echo esc_url(add_query_arg('s', 'Ho Chi Minh City', home_url('/'))); ?>" class="vg-search-chip">Ho Chi Minh City</a>
                         <a href="<?php echo esc_url(add_query_arg('s', 'Visa', home_url('/'))); ?>" class="vg-search-chip">Visa</a>
-                        <a href="<?php echo esc_url(add_query_arg('s', 'Budget', home_url('/'))); ?>" class="vg-search-chip">Budget &amp; Cost</a>
+                        <a href="<?php echo esc_url(add_query_arg('s', 'Budget', home_url('/'))); ?>" class="vg-search-chip">Costs</a>
                         <a href="<?php echo esc_url(add_query_arg('s', 'Weather', home_url('/'))); ?>" class="vg-search-chip">Weather</a>
-                        <a href="<?php echo esc_url(add_query_arg('s', '10-Day Route', home_url('/'))); ?>" class="vg-search-chip">10-Day Route</a>
+                        <a href="<?php echo esc_url(add_query_arg('s', '10-Day Route', home_url('/'))); ?>" class="vg-search-chip">10-day route</a>
                     </div>
                 </div>
             </header>
 
             <?php if ($matched_toolkit !== null) : ?>
-                <aside class="vg-search-tool-banner vg-search-tool-banner--<?php echo esc_attr($matched_toolkit['type']); ?>" aria-label="<?php esc_attr_e('Featured Travel Planning Tool', 'vietnamguide-premium'); ?>">
+                <aside class="vg-search-tool-banner vg-search-tool-banner--<?php echo esc_attr($matched_toolkit['type']); ?>" aria-label="<?php esc_attr_e('Related planning tool', 'vietnamguide-premium'); ?>">
                     <div class="vg-search-tool-banner__body">
                         <span class="vg-search-tool-banner__badge">
                             <?php echo esc_html($matched_toolkit['badge']); ?>
@@ -137,7 +137,7 @@ if ($q_clean !== '') {
                         </p>
                     </div>
                     <div class="vg-search-tool-banner__action">
-                        <a href="<?php echo esc_url($matched_toolkit['url']); ?>" class="vg-button vg-button--primary">
+                        <a href="<?php echo esc_url($matched_toolkit['url']); ?>" class="vg-button">
                             <?php echo esc_html($matched_toolkit['cta']); ?> &rarr;
                         </a>
                     </div>
@@ -149,10 +149,10 @@ if ($q_clean !== '') {
                     <?php
                     $rendered_paths = [];
                     $type_labels = [
-                        'destination' => __('Destination Guide', 'vietnamguide-premium'),
+                        'destination' => __('Destination', 'vietnamguide-premium'),
                         'itinerary'   => __('Itinerary', 'vietnamguide-premium'),
-                        'comparison'  => __('Route Comparison', 'vietnamguide-premium'),
-                        'practical'   => __('Planning Guide', 'vietnamguide-premium'),
+                        'comparison'  => __('Comparison', 'vietnamguide-premium'),
+                        'practical'   => __('Planning', 'vietnamguide-premium'),
                     ];
                     ?>
                     <?php while (have_posts()) : ?>
@@ -168,7 +168,7 @@ if ($q_clean !== '') {
                             $guide_type = vg_classify_guide_path($uri);
                         }
 
-                        $badge_label = $type_labels[$guide_type] ?? __('Travel Guide', 'vietnamguide-premium');
+                        $badge_label = $type_labels[$guide_type] ?? __('Guide', 'vietnamguide-premium');
                         $badge_class = 'vg-search-badge--' . ($guide_type ?: 'general');
                         ?>
                         <article id="post-<?php the_ID(); ?>" <?php post_class('vg-search-item'); ?>>
@@ -201,7 +201,7 @@ if ($q_clean !== '') {
                         }
                         $rendered_paths[$reg_path] = true;
                         $reg_type = (string) ($reg_match['type'] ?? 'practical');
-                        $reg_badge_label = $type_labels[$reg_type] ?? __('Travel Guide', 'vietnamguide-premium');
+                        $reg_badge_label = $type_labels[$reg_type] ?? __('Guide', 'vietnamguide-premium');
                         $reg_badge_class = 'vg-search-badge--' . ($reg_type ?: 'general');
                         ?>
                         <article id="registry-match-<?php echo (int) $reg_idx; ?>" class="vg-search-item vg-search-item--registry">
@@ -234,61 +234,61 @@ if ($q_clean !== '') {
             <?php else : ?>
                 <div class="vg-empty-state vg-search-empty-state">
                     <p class="vg-search-empty-lead">
-                        <?php esc_html_e('No guides matched your query. Refine your search terms above, consult our interactive planning tools, or select a route below.', 'vietnamguide-premium'); ?>
+                        <?php esc_html_e('Try a shorter search term above, or open one of our planning tools and main routes below.', 'vietnamguide-premium'); ?>
                     </p>
 
                     <div class="vg-search-empty-block">
                         <h2 class="vg-search-empty-block__title">
-                            <?php esc_html_e('Interactive Planning Tools', 'vietnamguide-premium'); ?>
+                            <?php esc_html_e('Planning tools', 'vietnamguide-premium'); ?>
                         </h2>
                         <div class="vg-search-toolkit-grid">
                             <a href="<?php echo esc_url(home_url('/plan/vietnam-evisa/')); ?>" class="vg-search-toolkit-card">
-                                <span class="vg-search-toolkit-card__badge"><?php esc_html_e('Decision Tool', 'vietnamguide-premium'); ?></span>
-                                <h3 class="vg-search-toolkit-card__title"><?php esc_html_e('Visa Eligibility Checker', 'vietnamguide-premium'); ?></h3>
-                                <p class="vg-search-toolkit-card__desc"><?php esc_html_e('Verify visa exemption rules and 90-day E-visa entry requirements for your passport nationality.', 'vietnamguide-premium'); ?></p>
-                                <span class="vg-search-toolkit-card__cta"><?php esc_html_e('Check Visa Rules', 'vietnamguide-premium'); ?> &rarr;</span>
+                                <span class="vg-search-toolkit-card__badge"><?php esc_html_e('Entry', 'vietnamguide-premium'); ?></span>
+                                <h3 class="vg-search-toolkit-card__title"><?php esc_html_e('Visa Checker', 'vietnamguide-premium'); ?></h3>
+                                <p class="vg-search-toolkit-card__desc"><?php esc_html_e('Check visa-free entry rules and 90-day e-visa fees for your passport.', 'vietnamguide-premium'); ?></p>
+                                <span class="vg-search-toolkit-card__cta"><?php esc_html_e('Check visa rules', 'vietnamguide-premium'); ?> &rarr;</span>
                             </a>
                             <a href="<?php echo esc_url(home_url('/plan/vietnam-travel-cost/')); ?>" class="vg-search-toolkit-card">
-                                <span class="vg-search-toolkit-card__badge"><?php esc_html_e('Budget Tool', 'vietnamguide-premium'); ?></span>
+                                <span class="vg-search-toolkit-card__badge"><?php esc_html_e('Budget', 'vietnamguide-premium'); ?></span>
                                 <h3 class="vg-search-toolkit-card__title"><?php esc_html_e('Travel Cost Calculator', 'vietnamguide-premium'); ?></h3>
-                                <p class="vg-search-toolkit-card__desc"><?php esc_html_e('Estimate realistic daily costs across budget, mid-range, and luxury tiers with itemized breakdowns.', 'vietnamguide-premium'); ?></p>
-                                <span class="vg-search-toolkit-card__cta"><?php esc_html_e('Calculate Budget', 'vietnamguide-premium'); ?> &rarr;</span>
+                                <p class="vg-search-toolkit-card__desc"><?php esc_html_e('Estimate daily costs for budget, mid-range, and upscale travel.', 'vietnamguide-premium'); ?></p>
+                                <span class="vg-search-toolkit-card__cta"><?php esc_html_e('Calculate budget', 'vietnamguide-premium'); ?> &rarr;</span>
                             </a>
                             <a href="<?php echo esc_url(home_url('/plan/best-time-to-visit-vietnam/')); ?>" class="vg-search-toolkit-card">
-                                <span class="vg-search-toolkit-card__badge"><?php esc_html_e('Seasonal Tool', 'vietnamguide-premium'); ?></span>
+                                <span class="vg-search-toolkit-card__badge"><?php esc_html_e('Weather', 'vietnamguide-premium'); ?></span>
                                 <h3 class="vg-search-toolkit-card__title"><?php esc_html_e('Season & Weather Guide', 'vietnamguide-premium'); ?></h3>
-                                <p class="vg-search-toolkit-card__desc"><?php esc_html_e('Compare month-by-month temperature, rainfall, and typhoon patterns across North, Central, and South Vietnam.', 'vietnamguide-premium'); ?></p>
-                                <span class="vg-search-toolkit-card__cta"><?php esc_html_e('View Weather Guide', 'vietnamguide-premium'); ?> &rarr;</span>
+                                <p class="vg-search-toolkit-card__desc"><?php esc_html_e('Compare monthly rain, temperatures, and storm risk across North, Central, and South Vietnam.', 'vietnamguide-premium'); ?></p>
+                                <span class="vg-search-toolkit-card__cta"><?php esc_html_e('Compare months', 'vietnamguide-premium'); ?> &rarr;</span>
                             </a>
                         </div>
                     </div>
 
                     <div class="vg-search-empty-block">
                         <h2 class="vg-search-empty-block__title">
-                            <?php esc_html_e('Essential Route Itineraries', 'vietnamguide-premium'); ?>
+                            <?php esc_html_e('Popular itineraries', 'vietnamguide-premium'); ?>
                         </h2>
                         <div class="vg-search-itinerary-pills">
                             <a href="<?php echo esc_url(home_url('/itineraries/10-days-in-vietnam/')); ?>" class="vg-search-itinerary-pill">
                                 <span class="vg-search-itinerary-pill__days">10 Days</span>
-                                <span class="vg-search-itinerary-pill__route"><?php esc_html_e('Classic Route: Hanoi, Ha Long Bay, Hoi An, and Ho Chi Minh City', 'vietnamguide-premium'); ?></span>
+                                <span class="vg-search-itinerary-pill__route"><?php esc_html_e('Hanoi, Ha Long Bay, Hoi An, and Ho Chi Minh City', 'vietnamguide-premium'); ?></span>
                             </a>
                             <a href="<?php echo esc_url(home_url('/itineraries/14-days-in-vietnam/')); ?>" class="vg-search-itinerary-pill">
                                 <span class="vg-search-itinerary-pill__days">14 Days</span>
-                                <span class="vg-search-itinerary-pill__route"><?php esc_html_e('Comprehensive Circuit: Adding Ninh Binh, Hue, and Mekong Delta', 'vietnamguide-premium'); ?></span>
+                                <span class="vg-search-itinerary-pill__route"><?php esc_html_e('Adds Ninh Binh, Hue, and the Mekong Delta at a slower pace', 'vietnamguide-premium'); ?></span>
                             </a>
                             <a href="<?php echo esc_url(home_url('/itineraries/21-days-in-vietnam/')); ?>" class="vg-search-itinerary-pill">
                                 <span class="vg-search-itinerary-pill__days">21 Days</span>
-                                <span class="vg-search-itinerary-pill__route"><?php esc_html_e('Grand Expedition: Including Sa Pa terraces, Ha Giang Loop, and tropical islands', 'vietnamguide-premium'); ?></span>
+                                <span class="vg-search-itinerary-pill__route"><?php esc_html_e('Full North-to-South trip with Sa Pa, Ha Giang, and an island stay', 'vietnamguide-premium'); ?></span>
                             </a>
                         </div>
                     </div>
 
                     <div class="vg-empty-state__actions">
                         <a href="<?php echo esc_url(home_url('/')); ?>" class="vg-button">
-                            <?php esc_html_e('Back to Homepage', 'vietnamguide-premium'); ?>
+                            <?php esc_html_e('Back to home', 'vietnamguide-premium'); ?>
                         </a>
                         <a href="<?php echo esc_url(home_url('/destinations/')); ?>" class="vg-button vg-button--secondary">
-                            <?php esc_html_e('Browse All Destinations', 'vietnamguide-premium'); ?>
+                            <?php esc_html_e('Browse destinations', 'vietnamguide-premium'); ?>
                         </a>
                     </div>
                 </div>

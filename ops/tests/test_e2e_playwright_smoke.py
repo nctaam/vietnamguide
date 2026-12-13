@@ -168,7 +168,7 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
             self.assertFalse(page.locator('#vg-dossier-central-heritage').is_visible())
             self.assertEqual(
                 page.locator('[data-corridor-pin="northern-highlands"] .vg-map-pin').get_attribute('fill'),
-                '#B98739',
+                '#9E7028',
             )
 
             # Keyboard navigation on SVG pin for southern-metropolis
@@ -926,7 +926,7 @@ class TestPlaywrightE2ESmoke(unittest.TestCase):
             page.locator('#vg-calc-copy-btn').click()
             page.locator('#vg-calc-share-link').click()
             self.assertEqual(page_errors, [])
-            self.assertIn('Copied to clipboard!', page.locator('#vg-global-toast').inner_text())
+            self.assertIn('Copied to clipboard.', page.locator('#vg-global-toast').inner_text())
 
             # F04: Click Ha Giang route preset (4 days, $140), then override duration to 7 days ($245)
             page.locator('.vg-calc-route-chip[data-route="ha-giang"]').click()

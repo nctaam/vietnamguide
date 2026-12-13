@@ -24,22 +24,22 @@ $data = vg_homepage_data();
             >
         </picture>
         <div class="vg-hero__shade" aria-hidden="true"></div>
-        <div class="vg-shell vg-hero__content" data-vg-reveal>
+        <div class="vg-shell vg-hero__content">
             <h1>Vietnam for travelers who choose well.</h1>
-            <p class="vg-hero__copy">Paced itineraries, street-verified logistics, and decisive regional choices for independent travelers.</p>
+            <p class="vg-hero__copy"><?php esc_html_e('Clear itineraries, current prices, and practical advice for planning your trip.', 'vietnamguide-premium'); ?></p>
 
             <form class="vg-hero__search-barometer" role="search" method="get" action="<?php echo esc_url(home_url('/')); ?>">
                 <div class="vg-hero__search-wrap">
                     <span class="vg-hero__search-icon" aria-hidden="true">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
                     </span>
                     <input
                         type="search"
                         name="s"
                         class="vg-hero__search-field"
-                        placeholder="<?php esc_attr_e('Search Hanoi, Hoi An, visa, routes...', 'vietnamguide-premium'); ?>"
+                        placeholder="<?php esc_attr_e('Search Hanoi, Hoi An, visa, costs...', 'vietnamguide-premium'); ?>"
                         value="<?php echo esc_attr(get_search_query(false)); ?>"
-                        aria-label="<?php esc_attr_e('Search travel guides and routes', 'vietnamguide-premium'); ?>"
+                        aria-label="<?php esc_attr_e('Search Vietnam travel guides', 'vietnamguide-premium'); ?>"
                         autocomplete="off"
                     />
                     <button type="submit" class="vg-hero__search-button" data-vg-event="hero_search_submit">
@@ -49,102 +49,64 @@ $data = vg_homepage_data();
                 </div>
             </form>
 
-            <div class="vg-hero__quick-chips" aria-label="<?php esc_attr_e('Direct Access Topics', 'vietnamguide-premium'); ?>">
-                <span class="vg-hero__quick-chips-title"><?php esc_html_e('Direct Access:', 'vietnamguide-premium'); ?></span>
-                <a href="<?php echo esc_url(vg_home_url('itineraries/10-days-in-vietnam')); ?>" class="vg-hero__chip" data-vg-event="hero_chip_click"><?php esc_html_e('10-Day Classic Route', 'vietnamguide-premium'); ?></a>
+            <div class="vg-hero__quick-chips" aria-label="<?php esc_attr_e('Popular guides', 'vietnamguide-premium'); ?>">
+                <span class="vg-hero__quick-chips-title"><?php esc_html_e('Popular:', 'vietnamguide-premium'); ?></span>
+                <a href="<?php echo esc_url(vg_home_url('itineraries/10-days-in-vietnam')); ?>" class="vg-hero__chip" data-vg-event="hero_chip_click"><?php esc_html_e('10-day route', 'vietnamguide-premium'); ?></a>
                 <a href="<?php echo esc_url(vg_home_url('compare/ha-long-bay-vs-lan-ha-bay')); ?>" class="vg-hero__chip" data-vg-event="hero_chip_click"><?php esc_html_e('Ha Long vs Lan Ha', 'vietnamguide-premium'); ?></a>
-                <a href="<?php echo esc_url(vg_home_url('destinations/best-things-to-do-in-hoi-an')); ?>" class="vg-hero__chip" data-vg-event="hero_chip_click"><?php esc_html_e('Hoi An Base', 'vietnamguide-premium'); ?></a>
-                <a href="<?php echo esc_url(vg_home_url('plan/vietnam-evisa')); ?>" class="vg-hero__chip" data-vg-event="hero_chip_click"><?php esc_html_e('E-Visa 90-Day Rules', 'vietnamguide-premium'); ?></a>
-            </div>
-
-            <div class="vg-actions">
-                <a class="vg-button" href="<?php echo esc_url(vg_home_url('plan')); ?>" data-vg-event="hero_start_planning"><?php esc_html_e('Explore Planning Guide', 'vietnamguide-premium'); ?></a>
-                <a class="vg-button vg-button--ghost" href="<?php echo esc_url(vg_home_url('itineraries')); ?>" data-vg-event="hero_see_itineraries"><?php esc_html_e('Browse Itineraries', 'vietnamguide-premium'); ?></a>
+                <a href="<?php echo esc_url(vg_home_url('destinations/best-things-to-do-in-hoi-an')); ?>" class="vg-hero__chip" data-vg-event="hero_chip_click"><?php esc_html_e('Hoi An', 'vietnamguide-premium'); ?></a>
+                <a href="<?php echo esc_url(vg_home_url('plan/vietnam-evisa')); ?>" class="vg-hero__chip" data-vg-event="hero_chip_click"><?php esc_html_e('Vietnam e-visa', 'vietnamguide-premium'); ?></a>
             </div>
         </div>
     </section>
 
-    <section class="vg-section vg-toolkits-showcase" id="decision-engines" aria-labelledby="vg-decision-engines-title">
+    <section class="vg-section vg-toolkits-showcase" id="planning-tools" aria-labelledby="vg-decision-engines-title">
         <div class="vg-shell">
-            <div class="vg-section-heading" data-vg-reveal>
-                <p class="vg-kicker"><?php esc_html_e('Before You Go', 'vietnamguide-premium'); ?></p>
-                <h2 id="vg-decision-engines-title"><?php esc_html_e('Interactive Planning Tools', 'vietnamguide-premium'); ?></h2>
-                <p class="vg-toolkits-showcase__lead"><?php esc_html_e('Ground-tested calculators, visa verification, and seasonal matrices calibrated to official decrees and verified street tariffs.', 'vietnamguide-premium'); ?></p>
+            <div class="vg-section-heading">
+                <p class="vg-kicker"><?php esc_html_e('Before you go', 'vietnamguide-premium'); ?></p>
+                <h2 id="vg-decision-engines-title"><?php esc_html_e('Planning tools', 'vietnamguide-premium'); ?></h2>
+                <p class="vg-toolkits-showcase__lead"><?php esc_html_e('Check visa rules, estimate daily costs, and compare weather by month before booking flights.', 'vietnamguide-premium'); ?></p>
             </div>
             <div class="vg-toolkits-showcase-grid">
-                <!-- Card 1: Visa Eligibility Checker -->
-                <article class="vg-toolkit-card" data-vg-reveal>
+                <article class="vg-toolkit-card">
                     <div class="vg-toolkit-card__top">
-                        <span class="vg-toolkit-card__index"><?php esc_html_e('IMMIGRATION CHECKER', 'vietnamguide-premium'); ?></span>
-                        <span class="vg-toolkit-card__tag vg-toolkit-card__tag--gold">Official 90-Day</span>
+                        <span class="vg-toolkit-card__index"><?php esc_html_e('Entry & visas', 'vietnamguide-premium'); ?></span>
                     </div>
-                    <h3 class="vg-toolkit-card__heading"><?php esc_html_e('Visa Eligibility Checker', 'vietnamguide-premium'); ?></h3>
-                    <p class="vg-toolkit-card__text"><?php esc_html_e('Verify unilateral (45-day) and bilateral (14–90 day) visa exemptions, e-visa protocols across 83 border gates, and official tariffs ($25–$50 USD) without commercial broker markups.', 'vietnamguide-premium'); ?></p>
-                    <div class="vg-toolkit-card__stats">
-                        <div class="vg-toolkit-card__stat">
-                            <span class="vg-toolkit-card__stat-label"><?php esc_html_e('Official Fee', 'vietnamguide-premium'); ?></span>
-                            <span class="vg-toolkit-card__stat-value">$25 / $50 USD</span>
-                        </div>
-                        <div class="vg-toolkit-card__stat">
-                            <span class="vg-toolkit-card__stat-label"><?php esc_html_e('Standard SLA', 'vietnamguide-premium'); ?></span>
-                            <span class="vg-toolkit-card__stat-value">3 Business Days</span>
-                        </div>
-                    </div>
+                    <h3 class="vg-toolkit-card__heading"><?php esc_html_e('Visa Checker', 'vietnamguide-premium'); ?></h3>
+                    <p class="vg-toolkit-card__text"><?php esc_html_e('See whether your passport gets 45-day visa-free entry or needs a 90-day e-visa ($25 single / $50 multiple across 83 entry ports).', 'vietnamguide-premium'); ?></p>
+                    <p class="vg-toolkit-card__meta"><?php esc_html_e('Processing: 3 business days', 'vietnamguide-premium'); ?></p>
                     <div class="vg-toolkit-card__cta-wrap">
-                        <a href="<?php echo esc_url(vg_home_url('plan/vietnam-evisa')); ?>" class="vg-button vg-button--secondary vg-toolkit-card__btn" data-vg-event="toolkit_visa_click">
-                            <span><?php esc_html_e('Launch Visa Guide', 'vietnamguide-premium'); ?></span>
+                        <a href="<?php echo esc_url(vg_home_url('plan/vietnam-evisa')); ?>" class="vg-toolkit-card__link" data-vg-event="toolkit_visa_click">
+                            <span><?php esc_html_e('Check visa rules', 'vietnamguide-premium'); ?></span>
                             <span aria-hidden="true">&rarr;</span>
                         </a>
                     </div>
                 </article>
 
-                <!-- Card 2: Daily Travel Cost Calculator -->
-                <article class="vg-toolkit-card" data-vg-reveal>
+                <article class="vg-toolkit-card">
                     <div class="vg-toolkit-card__top">
-                        <span class="vg-toolkit-card__index"><?php esc_html_e('BUDGET CALCULATOR', 'vietnamguide-premium'); ?></span>
-                        <span class="vg-toolkit-card__tag vg-toolkit-card__tag--emerald">2026 Tariffs</span>
+                        <span class="vg-toolkit-card__index"><?php esc_html_e('Daily budget', 'vietnamguide-premium'); ?></span>
                     </div>
-                    <h3 class="vg-toolkit-card__heading"><?php esc_html_e('Daily Travel Cost Calculator', 'vietnamguide-premium'); ?></h3>
-                    <p class="vg-toolkit-card__text"><?php esc_html_e('Model accurate daily budgets across Backpack, Smart Comfort, and Boutique Heritage tiers using field-checked prices and transit metrics.', 'vietnamguide-premium'); ?></p>
-                    <div class="vg-toolkit-card__stats">
-                        <div class="vg-toolkit-card__stat">
-                            <span class="vg-toolkit-card__stat-label"><?php esc_html_e('Comfort Benchmark', 'vietnamguide-premium'); ?></span>
-                            <span class="vg-toolkit-card__stat-value">~$65 – $95 / day</span>
-                        </div>
-                        <div class="vg-toolkit-card__stat">
-                            <span class="vg-toolkit-card__stat-label"><?php esc_html_e('FX Benchmark', 'vietnamguide-premium'); ?></span>
-                            <span class="vg-toolkit-card__stat-value"><?php esc_html_e('5 Currencies (VND–USD)', 'vietnamguide-premium'); ?></span>
-                        </div>
-                    </div>
+                    <h3 class="vg-toolkit-card__heading"><?php esc_html_e('Trip Cost Calculator', 'vietnamguide-premium'); ?></h3>
+                    <p class="vg-toolkit-card__text"><?php esc_html_e('Estimate daily and total costs for budget, mid-range, or upscale travel in VND, USD, EUR, GBP, or AUD.', 'vietnamguide-premium'); ?></p>
+                    <p class="vg-toolkit-card__meta"><?php esc_html_e('Mid-range: ~$65–$95 / day', 'vietnamguide-premium'); ?></p>
                     <div class="vg-toolkit-card__cta-wrap">
-                        <a href="<?php echo esc_url(vg_home_url('plan/vietnam-travel-cost')); ?>" class="vg-button vg-button--secondary vg-toolkit-card__btn" data-vg-event="toolkit_cost_click">
-                            <span><?php esc_html_e('Open Cost Calculator', 'vietnamguide-premium'); ?></span>
+                        <a href="<?php echo esc_url(vg_home_url('plan/vietnam-travel-cost')); ?>" class="vg-toolkit-card__link" data-vg-event="toolkit_cost_click">
+                            <span><?php esc_html_e('Calculate budget', 'vietnamguide-premium'); ?></span>
                             <span aria-hidden="true">&rarr;</span>
                         </a>
                     </div>
                 </article>
 
-                <!-- Card 3: Regional Weather & Climate Matrix -->
-                <article class="vg-toolkit-card" data-vg-reveal>
+                <article class="vg-toolkit-card">
                     <div class="vg-toolkit-card__top">
-                        <span class="vg-toolkit-card__index"><?php esc_html_e('CLIMATE & SEASONS', 'vietnamguide-premium'); ?></span>
-                        <span class="vg-toolkit-card__tag vg-toolkit-card__tag--navy">3 Microclimates</span>
+                        <span class="vg-toolkit-card__index"><?php esc_html_e('Weather by month', 'vietnamguide-premium'); ?></span>
                     </div>
-                    <h3 class="vg-toolkit-card__heading"><?php esc_html_e('Regional Weather & Season Matrix', 'vietnamguide-premium'); ?></h3>
-                    <p class="vg-toolkit-card__text"><?php esc_html_e('Vietnam spans three distinct climate systems simultaneously. Calibrate your timing against rainfall curves, typhoon windows, and sea visibility.', 'vietnamguide-premium'); ?></p>
-                    <div class="vg-toolkit-card__stats">
-                        <div class="vg-toolkit-card__stat">
-                            <span class="vg-toolkit-card__stat-label"><?php esc_html_e('Optimal General', 'vietnamguide-premium'); ?></span>
-                            <span class="vg-toolkit-card__stat-value">Nov – Apr</span>
-                        </div>
-                        <div class="vg-toolkit-card__stat">
-                            <span class="vg-toolkit-card__stat-label"><?php esc_html_e('Spatial Corridors', 'vietnamguide-premium'); ?></span>
-                            <span class="vg-toolkit-card__stat-value">North / Central / South</span>
-                        </div>
-                    </div>
+                    <h3 class="vg-toolkit-card__heading"><?php esc_html_e('Season & Weather Guide', 'vietnamguide-premium'); ?></h3>
+                    <p class="vg-toolkit-card__text"><?php esc_html_e('Compare dry and rainy months across North, Central, and South Vietnam to choose the right dates.', 'vietnamguide-premium'); ?></p>
+                    <p class="vg-toolkit-card__meta"><?php esc_html_e('Best overall: Nov – Apr', 'vietnamguide-premium'); ?></p>
                     <div class="vg-toolkit-card__cta-wrap">
-                        <a href="<?php echo esc_url(vg_home_url('plan/best-time-to-visit-vietnam')); ?>" class="vg-button vg-button--secondary vg-toolkit-card__btn" data-vg-event="toolkit_weather_click">
-                            <span><?php esc_html_e('Explore Season Matrix', 'vietnamguide-premium'); ?></span>
+                        <a href="<?php echo esc_url(vg_home_url('plan/best-time-to-visit-vietnam')); ?>" class="vg-toolkit-card__link" data-vg-event="toolkit_weather_click">
+                            <span><?php esc_html_e('Compare months', 'vietnamguide-premium'); ?></span>
                             <span aria-hidden="true">&rarr;</span>
                         </a>
                     </div>
@@ -153,15 +115,14 @@ $data = vg_homepage_data();
         </div>
     </section>
 
-    <section class="vg-section vg-field-desk-showcase" id="field-desk" aria-labelledby="vg-field-desk-heading">
+    <section class="vg-section vg-field-desk-showcase" id="regions" aria-labelledby="vg-field-desk-heading">
         <div class="vg-shell">
-            <div class="vg-section-heading" data-vg-reveal>
-                <p class="vg-kicker"><?php esc_html_e('Regional Reference', 'vietnamguide-premium'); ?></p>
-                <h3 id="vg-field-desk-heading" class="heading"><?php esc_html_e('Vietnam Field Desk: Corridors & Photography', 'vietnamguide-premium'); ?></h3>
-                <p class="vg-toolkits-showcase__lead"><?php esc_html_e('Compare corridor distances, transit options, and verified field photography across Vietnam\'s main travel routes.', 'vietnamguide-premium'); ?></p>
+            <div class="vg-section-heading">
+                <p class="vg-kicker"><?php esc_html_e('Regions', 'vietnamguide-premium'); ?></p>
+                <h2 id="vg-field-desk-heading" class="heading"><?php esc_html_e('Explore Vietnam by region', 'vietnamguide-premium'); ?></h2>
+                <p class="vg-toolkits-showcase__lead"><?php esc_html_e('Compare travel times, typical daily costs, weather windows, and current ticket prices across the country.', 'vietnamguide-premium'); ?></p>
 
-                <!-- Field Desk View Switcher -->
-                <div class="vg-field-desk-switcher" role="tablist" aria-label="<?php esc_attr_e('Field desk perspective switcher', 'vietnamguide-premium'); ?>">
+                <div class="vg-field-desk-switcher" role="tablist" aria-label="<?php esc_attr_e('Regional view switcher', 'vietnamguide-premium'); ?>">
                     <button
                         type="button"
                         class="vg-field-desk-switch-btn is-active"
@@ -171,8 +132,7 @@ $data = vg_homepage_data();
                         id="vg-field-tab-cartography"
                         data-vg-field-switch="cartography"
                     >
-                        <span class="vg-pill-bullet" aria-hidden="true"></span>
-                        <span><?php esc_html_e('Regional Transit Corridors', 'vietnamguide-premium'); ?></span>
+                        <span><?php esc_html_e('Map & regions', 'vietnamguide-premium'); ?></span>
                     </button>
                     <button
                         type="button"
@@ -183,13 +143,11 @@ $data = vg_homepage_data();
                         id="vg-field-tab-dispatches"
                         data-vg-field-switch="dispatches"
                     >
-                        <span class="vg-pill-bullet" aria-hidden="true"></span>
-                        <span><?php esc_html_e('Field Photography', 'vietnamguide-premium'); ?></span>
+                        <span><?php esc_html_e('Photos & ticket prices', 'vietnamguide-premium'); ?></span>
                     </button>
                 </div>
             </div>
 
-            <!-- Panel 1: Regional Cartography & Transit Corridors -->
             <div
                 class="vg-field-desk-panel is-active"
                 id="vg-field-view-cartography"
@@ -200,7 +158,6 @@ $data = vg_homepage_data();
                 <?php echo do_shortcode('[vg_interactive_map]'); ?>
             </div>
 
-            <!-- Panel 2: Visual Dispatches & Optical Telemetry -->
             <div
                 class="vg-field-desk-panel"
                 id="vg-field-view-dispatches"
@@ -215,12 +172,14 @@ $data = vg_homepage_data();
     </section>
 
     <section class="vg-section vg-planning-paths" aria-labelledby="vg-planning-title">
-        <div class="vg-shell" data-vg-reveal>
-            <p class="vg-kicker">Build the right trip</p>
-            <h2 id="vg-planning-title">Start with time. Then choose how you want Vietnam to feel.</h2>
+        <div class="vg-shell">
+            <div class="vg-section-heading">
+                <p class="vg-kicker"><?php esc_html_e('Start here', 'vietnamguide-premium'); ?></p>
+                <h2 id="vg-planning-title"><?php esc_html_e('Pick your trip length or focus.', 'vietnamguide-premium'); ?></h2>
+            </div>
             <div class="vg-planning-grid">
                 <div>
-                    <h3>Choose your trip length</h3>
+                    <h3><?php esc_html_e('By trip length', 'vietnamguide-premium'); ?></h3>
                     <ul class="vg-link-list">
                         <?php foreach ($data['trip_lengths'] as $item) : ?>
                             <li><a href="<?php echo esc_url($item['url']); ?>" data-vg-event="route_selector_click"><?php echo esc_html($item['label']); ?><span aria-hidden="true">&rarr;</span></a></li>
@@ -228,7 +187,7 @@ $data = vg_homepage_data();
                     </ul>
                 </div>
                 <div>
-                    <h3>Choose your travel style</h3>
+                    <h3><?php esc_html_e('By travel style', 'vietnamguide-premium'); ?></h3>
                     <ul class="vg-link-list">
                         <?php foreach ($data['travel_styles'] as $item) : ?>
                             <li><a href="<?php echo esc_url($item['url']); ?>" data-vg-event="route_selector_click"><?php echo esc_html($item['label']); ?><span aria-hidden="true">&rarr;</span></a></li>
@@ -241,13 +200,13 @@ $data = vg_homepage_data();
 
     <section id="itineraries" class="vg-section vg-itineraries" aria-labelledby="vg-itineraries-title">
         <div class="vg-shell">
-            <div class="vg-section-heading" data-vg-reveal>
-                <p class="vg-kicker">Signature itineraries</p>
-                <h2 id="vg-itineraries-title">Routes built around pace, not a checklist.</h2>
+            <div class="vg-section-heading">
+                <p class="vg-kicker"><?php esc_html_e('Itineraries', 'vietnamguide-premium'); ?></p>
+                <h2 id="vg-itineraries-title"><?php esc_html_e('Popular Vietnam routes.', 'vietnamguide-premium'); ?></h2>
             </div>
             <ol class="vg-editorial-rows">
                 <?php foreach ($data['itineraries'] as $index => $item) : ?>
-                    <li data-vg-reveal>
+                    <li>
                         <a href="<?php echo esc_url($item['url']); ?>" data-vg-event="itinerary_click">
                             <span class="vg-editorial-rows__number" aria-hidden="true"><?php echo esc_html(sprintf('%02d', $index + 1)); ?></span>
                             <span><small><?php echo esc_html($item['eyebrow']); ?></small><strong><?php echo esc_html($item['title']); ?></strong></span>
@@ -262,7 +221,7 @@ $data = vg_homepage_data();
 
     <section class="vg-section vg-destinations" aria-labelledby="vg-destinations-title">
         <div class="vg-shell vg-destinations__layout">
-            <picture class="vg-destinations__media" data-vg-reveal>
+            <picture class="vg-destinations__media">
                 <source
                     type="image/webp"
                     srcset="<?php echo esc_url(get_theme_file_uri('/assets/images/home-editorial-720.webp')); ?> 720w, <?php echo esc_url(get_theme_file_uri('/assets/images/home-editorial.webp')); ?> 1408w"
@@ -279,15 +238,15 @@ $data = vg_homepage_data();
                 >
             </picture>
             <div>
-                <p class="vg-kicker">Destination edit</p>
-                <h2 id="vg-destinations-title">Choose places for the trip you actually want.</h2>
+                <p class="vg-kicker"><?php esc_html_e('Destinations', 'vietnamguide-premium'); ?></p>
+                <h2 id="vg-destinations-title"><?php esc_html_e('Where to stay and what to skip.', 'vietnamguide-premium'); ?></h2>
                 <ul class="vg-destination-list">
                     <?php foreach ($data['destinations'] as $item) : ?>
-                        <li data-vg-reveal>
+                        <li>
                             <a href="<?php echo esc_url($item['url']); ?>">
                                 <strong><?php echo esc_html($item['title']); ?></strong>
-                                <span><b>Best for:</b> <?php echo esc_html($item['best_for']); ?></span>
-                                <span><b>Skip if:</b> <?php echo esc_html($item['skip_if']); ?></span>
+                                <span><b><?php esc_html_e('Best for:', 'vietnamguide-premium'); ?></b> <?php echo esc_html($item['best_for']); ?></span>
+                                <span><b><?php esc_html_e('Skip if:', 'vietnamguide-premium'); ?></b> <?php echo esc_html($item['skip_if']); ?></span>
                             </a>
                         </li>
                     <?php endforeach; ?>
@@ -298,11 +257,13 @@ $data = vg_homepage_data();
 
     <section class="vg-section vg-comparisons" aria-labelledby="vg-comparisons-title">
         <div class="vg-shell">
-            <p class="vg-kicker">Decision guides</p>
-            <h2 id="vg-comparisons-title">Make the difficult choices quickly.</h2>
+            <div class="vg-section-heading">
+                <p class="vg-kicker"><?php esc_html_e('Comparisons', 'vietnamguide-premium'); ?></p>
+                <h2 id="vg-comparisons-title"><?php esc_html_e('Side-by-side choices.', 'vietnamguide-premium'); ?></h2>
+            </div>
             <ul class="vg-comparison-list">
                 <?php foreach ($data['comparisons'] as $item) : ?>
-                    <li data-vg-reveal><a href="<?php echo esc_url($item['url']); ?>" data-vg-event="decision_guide_click"><strong><?php echo esc_html($item['title']); ?></strong><span><?php echo esc_html($item['verdict']); ?></span><span aria-hidden="true">&rarr;</span></a></li>
+                    <li><a href="<?php echo esc_url($item['url']); ?>" data-vg-event="decision_guide_click"><strong><?php echo esc_html($item['title']); ?></strong><span><?php echo esc_html($item['verdict']); ?></span><span aria-hidden="true">&rarr;</span></a></li>
                 <?php endforeach; ?>
             </ul>
         </div>
@@ -310,21 +271,26 @@ $data = vg_homepage_data();
 
     <section class="vg-section vg-essentials" aria-labelledby="vg-essentials-title">
         <div class="vg-shell">
-            <p class="vg-kicker">Practical essentials</p>
-            <h2 id="vg-essentials-title">Handle the details before they become problems.</h2>
+            <div class="vg-section-heading">
+                <p class="vg-kicker"><?php esc_html_e('Practical guides', 'vietnamguide-premium'); ?></p>
+                <h2 id="vg-essentials-title"><?php esc_html_e('Visa, money, transport, and safety.', 'vietnamguide-premium'); ?></h2>
+            </div>
             <ul class="vg-essential-grid">
                 <?php foreach ($data['essentials'] as $item) : ?>
-                    <li data-vg-reveal><a href="<?php echo esc_url($item['url']); ?>"><strong><?php echo esc_html($item['title']); ?></strong><span><?php echo esc_html($item['meta']); ?></span><span aria-hidden="true">&rarr;</span></a></li>
+                    <li><a href="<?php echo esc_url($item['url']); ?>"><strong><?php echo esc_html($item['title']); ?></strong><span><?php echo esc_html($item['meta']); ?></span><span aria-hidden="true">&rarr;</span></a></li>
                 <?php endforeach; ?>
             </ul>
         </div>
     </section>
 
     <section class="vg-section vg-newsletter" aria-labelledby="vg-newsletter-title">
-        <div class="vg-shell vg-newsletter__inner" data-vg-reveal>
-            <div><p class="vg-kicker">First-trip checklist</p><h2 id="vg-newsletter-title">Plan the trip once. Travel it with confidence.</h2></div>
-            <p>Interactive 24-item travel preparation checklist covering entry documents, electronics, clothing, regional money, and transit rules.</p>
-            <a class="vg-button vg-button--light" href="<?php echo esc_url(vg_home_url('plan/vietnam-first-trip-planning-checklist')); ?>" data-vg-event="checklist_cta_click"><?php esc_html_e('Open 24-Item Checklist', 'vietnamguide-premium'); ?></a>
+        <div class="vg-shell vg-newsletter__inner">
+            <div>
+                <p class="vg-kicker"><?php esc_html_e('Trip checklist', 'vietnamguide-premium'); ?></p>
+                <h2 id="vg-newsletter-title"><?php esc_html_e('Prepare for your first trip to Vietnam.', 'vietnamguide-premium'); ?></h2>
+            </div>
+            <p><?php esc_html_e('A 24-item checklist for documents, electronics, clothes, money, and local transport — saved in your browser.', 'vietnamguide-premium'); ?></p>
+            <a class="vg-button" href="<?php echo esc_url(vg_home_url('plan/vietnam-first-trip-planning-checklist')); ?>" data-vg-event="checklist_cta_click"><?php esc_html_e('Open packing checklist', 'vietnamguide-premium'); ?></a>
         </div>
     </section>
 </main>

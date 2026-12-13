@@ -146,7 +146,7 @@
                 }
 
                 if (ariaStatus) {
-                    ariaStatus.textContent = 'Showing ' + visibleCount + ' curated itineraries matching selected filters.';
+                    ariaStatus.textContent = 'Showing ' + visibleCount + (visibleCount === 1 ? ' itinerary matching your filters.' : ' itineraries matching your filters.');
                 }
 
                 // Sync URL query parameters on user interaction
@@ -156,7 +156,7 @@
 
                 // Update WhatsApp and Telegram share links dynamically
                 var shareUrl = window.location.href;
-                var shareMsg = 'Vietnam Curated Travel Itinerary (' + (visibleCount > 0 ? visibleCount + ' route matches' : 'Curated routes') + '): ' + shareUrl;
+                var shareMsg = 'Vietnam Travel Itineraries (' + (visibleCount > 0 ? visibleCount + (visibleCount === 1 ? ' route match' : ' route matches') : 'All routes') + '): ' + shareUrl;
                 var waBtn = document.getElementById('vg-finder-share-wa');
                 var tgBtn = document.getElementById('vg-finder-share-tg');
                 if (waBtn) waBtn.href = 'https://api.whatsapp.com/send?text=' + encodeURIComponent(shareMsg);
@@ -256,7 +256,7 @@
                     var url = window.location.href;
                     if (navigator.clipboard && navigator.clipboard.writeText) {
                         navigator.clipboard.writeText(url).then(function () {
-                            showToast('Link copied to clipboard - Share with your travel companion!');
+                            showToast('Link copied to clipboard.');
                             if (typeof window.vgTrack === 'function') {
                                 window.vgTrack('vg_share_plan', { tool: 'itinerary_finder', channel: 'copy_link' });
                             }
@@ -309,7 +309,7 @@
                 textArea.select();
                 try {
                     document.execCommand('copy');
-                    showToast('Link copied to clipboard!');
+                    showToast('Link copied to clipboard.');
                 } catch (err) {}
                 document.body.removeChild(textArea);
             }

@@ -1,6 +1,4 @@
-/* VietnamGuide Shared Interactive Toolkit Infrastructure, Synergy Bridges, Share Bar & Print Rules */
-
-/* Cross-Tool Contextual Bridges & Synergy Toolkit */
+/* VietnamGuide Shared Interactive Toolkit Infrastructure, Related Tools, Share Bar & Print Rules */
 
 .vg-vc-next-steps,
 .vg-calc-next-steps,
@@ -9,10 +7,9 @@
 .vg-tool-synergy-bar {
   margin-top: 28px;
   padding: 22px clamp(16px, 2.5vw, 24px);
-  background: var(--vg-paper, #f7f4ed);
-  border: 1px solid var(--vg-limestone, #e5ded1);
-  border-radius: var(--vg-radius-lg, 12px);
-  box-shadow: var(--vg-shadow-sm);
+  background: var(--vg-paper);
+  border: 1px solid var(--vg-limestone);
+  border-radius: var(--vg-radius-md);
   box-sizing: border-box;
   container-type: inline-size;
 }
@@ -24,19 +21,19 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 13px;
-  font-weight: 800;
+  font-size: 12px;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--vg-blue, #173b56);
+  color: var(--vg-ink);
   margin-bottom: 16px;
   padding-bottom: 10px;
-  border-bottom: 1px dashed var(--vg-limestone, #e5ded1);
+  border-bottom: 1px solid var(--vg-limestone);
 }
 
 .vg-vc-ns-icon,
 .vg-sm-bridge-icon {
-  font-size: 16px;
+  font-size: 15px;
 }
 
 .vg-vc-ns-grid,
@@ -46,7 +43,7 @@
 .vg-checklist-synergy-links {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 14px;
+  gap: 12px;
 }
 
 .vg-vc-ns-card,
@@ -55,14 +52,14 @@
 .vg-sm-bridge-card {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 16px;
-  background: var(--vg-paper, #f7f4ed);
-  border: 1px solid var(--vg-limestone, #e5ded1);
-  border-radius: 10px;
+  gap: 5px;
+  padding: 15px;
+  background: var(--vg-white);
+  border: 1px solid var(--vg-limestone);
+  border-radius: var(--vg-radius-md);
   text-decoration: none;
-  color: var(--vg-ink, #101417);
-  transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  color: var(--vg-ink);
+  transition: background-color 160ms ease, border-color 160ms ease;
   box-sizing: border-box;
   min-width: 0;
   overflow-wrap: break-word;
@@ -72,17 +69,14 @@
 .vg-calc-ns-card:hover,
 .vg-finder-tk-card:hover,
 .vg-sm-bridge-card:hover {
-  background: var(--vg-white, #ffffff);
-  border-color: var(--vg-gold, #b98739);
-  transform: translateY(-2px);
-  box-shadow: var(--vg-shadow-sm);
+  border-color: var(--vg-jade);
 }
 
 .vg-vc-ns-card:active,
 .vg-calc-ns-card:active,
 .vg-finder-tk-card:active,
 .vg-sm-bridge-card:active {
-  transform: scale(0.98);
+  transform: scale(0.99);
 }
 
 .vg-vc-ns-card:focus-visible,
@@ -90,7 +84,7 @@
 .vg-finder-tk-card:focus-visible,
 .vg-sm-bridge-card:focus-visible,
 .vg-synergy-bridge:focus-visible {
-  outline: 2px solid var(--vg-gold, #b98739);
+  outline: 2px solid var(--vg-gold);
   outline-offset: 2px;
 }
 
@@ -100,10 +94,10 @@
 .vg-sm-bridge-tag {
   display: inline-block;
   font-size: 11px;
-  font-weight: 800;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--vg-gold-text, #7e5802);
+  color: var(--vg-gold-text);
   margin-bottom: 2px;
 }
 
@@ -112,21 +106,21 @@
 .vg-finder-tk-card strong,
 .vg-sm-bridge-card strong {
   font-size: 14px;
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.35;
-  color: var(--vg-blue, #173b56);
+  color: var(--vg-ink);
 }
 
 .vg-vc-ns-desc,
 .vg-calc-ns-sub,
 .vg-finder-tk-card span:last-child,
 .vg-sm-bridge-card span:last-child {
-  font-size: 12px;
+  font-size: 12.5px;
   line-height: 1.45;
-  color: rgba(16, 20, 23, 0.65);
+  color: var(--vg-muted);
 }
 
-/* Viral Social & Deep-Link Sharing Bar */
+/* Share Bar */
 .vg-tool-share-bar {
   display: flex;
   align-items: center;
@@ -134,63 +128,64 @@
   gap: 8px;
   margin-top: 18px;
   padding-top: 14px;
-  border-top: 1px dashed var(--vg-limestone, #e5ded1);
+  border-top: 1px solid var(--vg-limestone);
 }
 
 .vg-btn-share {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 14px;
-  font-size: 0.8rem;
+  min-height: 36px;
+  padding: 6px 13px;
+  font-size: 0.82rem;
   font-weight: 600;
-  border-radius: 9999px;
+  border-radius: var(--vg-radius-sm);
   text-decoration: none;
   cursor: pointer;
-  border: 1px solid var(--vg-limestone, #e5ded1);
-  background: var(--vg-white, #ffffff);
-  color: var(--vg-ink, #101417);
-  transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-  box-shadow: none;
+  border: 1px solid var(--vg-limestone);
+  background: var(--vg-paper);
+  color: var(--vg-ink);
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
 }
 
-.vg-btn-share:hover {
-  background: var(--vg-paper, #f7f4ed);
-  border-color: var(--vg-blue, #173b56);
-  color: var(--vg-blue, #173b56);
-  transform: translateY(-1px);
-  box-shadow: 0 3px 8px rgba(16, 20, 23, 0.08);
+.vg-btn-share:hover,
+.vg-btn-share:focus-visible {
+  background: var(--vg-white);
+  border-color: var(--vg-jade);
+  color: var(--vg-jade);
 }
 
-.vg-btn-share--wa:hover {
-  background: var(--vg-jade, #0e6f5c);
-  border-color: var(--vg-jade, #0e6f5c);
-  color: var(--vg-white, #ffffff);
+.vg-btn-share--wa:hover,
+.vg-btn-share--wa:focus-visible {
+  background: var(--vg-jade);
+  border-color: var(--vg-jade);
+  color: var(--vg-white);
 }
 
-.vg-btn-share--tg:hover {
-  background: var(--vg-blue, #173b56);
-  border-color: var(--vg-blue, #173b56);
-  color: var(--vg-white, #ffffff);
-}
-
-.vg-btn-share--qr:hover {
+.vg-btn-share--tg:hover,
+.vg-btn-share--tg:focus-visible {
   background: var(--vg-blue);
   border-color: var(--vg-blue);
   color: var(--vg-white);
 }
 
-/* Shared Minimalist Reference Ledger & Technical Specification Tables */
+.vg-btn-share--qr:hover,
+.vg-btn-share--qr:focus-visible {
+  background: var(--vg-blue);
+  border-color: var(--vg-blue);
+  color: var(--vg-white);
+}
+
+/* Reference & Technical Specification Tables */
 .vg-ref-ledger,
 .vg-checklist-field-specs,
 details[class$="-ledger"],
 details[class$="-specs"] {
-  margin-top: 1.35rem;
-  background: var(--vg-paper, #f7f4ed);
-  border: 1px solid var(--vg-limestone, #e5ded1);
-  border-radius: 10px;
-  padding: 0.95rem 1.15rem;
-  box-shadow: none;
+  margin-top: 1.25rem;
+  background: var(--vg-paper);
+  border: 1px solid var(--vg-limestone);
+  border-radius: var(--vg-radius-md);
+  padding: 0.9rem 1.1rem;
   content-visibility: auto;
   contain-intrinsic-size: auto 72px;
 }
@@ -201,7 +196,7 @@ details[class$="-ledger"] > summary,
 details[class$="-specs"] > summary {
   cursor: pointer;
   font-weight: 700;
-  color: var(--vg-blue, #173b56);
+  color: var(--vg-ink);
   font-size: 0.94rem;
   line-height: 1.4;
   display: flex;
@@ -224,14 +219,14 @@ details[class$="-ledger"] > div,
 details[class$="-specs"] > div {
   margin-top: 0.85rem;
   padding-top: 0.75rem;
-  border-top: 1px solid var(--vg-limestone, #e5ded1);
+  border-top: 1px solid var(--vg-limestone);
 }
 
 .vg-ref-lead,
 details[class$="-ledger"] > div > p {
   margin: 0 0 0.75rem;
   font-size: 0.86rem;
-  color: var(--vg-muted, #555e65);
+  color: var(--vg-muted);
   line-height: 1.55;
 }
 
@@ -253,8 +248,8 @@ details[class$="-specs"] table {
   font-size: 0.84rem;
   text-align: left;
   font-variant-numeric: tabular-nums;
-  background: var(--vg-white, #FFFFFF);
-  border: 1px solid var(--vg-limestone, #e5ded1);
+  background: var(--vg-white);
+  border: 1px solid var(--vg-limestone);
 }
 
 .vg-ref-table caption,
@@ -263,7 +258,7 @@ details[class$="-ledger"] table caption,
 details[class$="-specs"] table caption {
   text-align: left;
   font-size: 0.78rem;
-  color: var(--vg-muted, #555e65);
+  color: var(--vg-muted);
   margin-bottom: 0.5rem;
 }
 
@@ -271,9 +266,9 @@ details[class$="-specs"] table caption {
 .vg-checklist-specs-table thead tr,
 details[class$="-ledger"] table thead tr,
 details[class$="-specs"] table thead tr {
-  border-bottom: 1px solid var(--vg-limestone, #e5ded1);
-  background: var(--vg-paper, #f7f4ed);
-  color: var(--vg-blue, #173b56);
+  border-bottom: 1px solid var(--vg-limestone);
+  background: var(--vg-surface-tint);
+  color: var(--vg-ink);
 }
 
 .vg-ref-table thead th,
@@ -285,14 +280,14 @@ details[class$="-specs"] table thead th {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: var(--vg-blue, #173b56);
+  color: var(--vg-ink);
 }
 
 .vg-ref-table tbody tr,
 .vg-checklist-specs-table tbody tr,
 details[class$="-ledger"] table tbody tr,
 details[class$="-specs"] table tbody tr {
-  border-bottom: 1px solid var(--vg-limestone, #e5ded1);
+  border-bottom: 1px solid var(--vg-limestone);
 }
 
 .vg-ref-table tbody tr:last-child,
@@ -319,11 +314,11 @@ details[class$="-specs"] table td {
 .vg-checklist-specs-table tbody th,
 details[class$="-ledger"] table tbody th,
 details[class$="-specs"] table tbody th {
-  font-weight: 700;
-  color: var(--vg-blue, #173b56);
+  font-weight: 600;
+  color: var(--vg-ink);
 }
 
-/* Mobile Bridge QR Code Modal */
+/* Mobile QR Code Modal */
 .vg-qr-modal {
   position: fixed;
   inset: 0;
@@ -337,7 +332,7 @@ details[class$="-specs"] table tbody th {
 .vg-qr-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(16, 20, 23, 0.6);
+  background: rgba(20, 24, 28, 0.6);
   -webkit-backdrop-filter: blur(4px);
   backdrop-filter: blur(4px);
   animation: vgQrFadeIn 0.2s ease;
@@ -358,12 +353,12 @@ details[class$="-specs"] table tbody th {
   box-shadow: var(--vg-shadow-md);
   padding: 24px;
   text-align: center;
-  animation: vgCardPop 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  animation: vgCardPop 0.25s var(--vg-ease-spring);
   z-index: 1;
 }
 
 @keyframes vgCardPop {
-  from { opacity: 0; transform: scale(0.92); }
+  from { opacity: 0; transform: scale(0.95); }
   to { opacity: 1; transform: scale(1); }
 }
 
@@ -375,29 +370,29 @@ details[class$="-specs"] table tbody th {
 }
 
 .vg-qr-title {
-  font-size: 1.05rem;
+  font-size: 1rem;
   font-weight: 700;
-  color: var(--vg-ink, #101417);
+  color: var(--vg-ink);
 }
 
 .vg-qr-close {
-  background: var(--vg-surface-tint, #f1ece0);
+  background: var(--vg-surface-tint);
   border: none;
   width: 32px;
   height: 32px;
-  border-radius: 9999px;
+  border-radius: var(--vg-radius-sm);
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 1.2rem;
-  color: var(--vg-muted, #555e65);
+  color: var(--vg-muted);
   cursor: pointer;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 .vg-qr-close:hover {
-  background: var(--vg-limestone, #e5ded1);
-  color: var(--vg-ink, #101417);
+  background: var(--vg-limestone);
+  color: var(--vg-ink);
 }
 
 .vg-qr-body {
@@ -412,9 +407,8 @@ details[class$="-specs"] table tbody th {
   height: 200px;
   background: var(--vg-white);
   padding: 10px;
-  border-radius: var(--vg-radius-lg);
+  border-radius: var(--vg-radius-md);
   border: 1px solid var(--vg-limestone);
-  box-shadow: var(--vg-shadow-sm);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -427,9 +421,9 @@ details[class$="-specs"] table tbody th {
 }
 
 .vg-qr-desc {
-  font-size: 0.82rem;
-  color: var(--vg-muted, #555e65);
-  line-height: 1.4;
+  font-size: 0.84rem;
+  color: var(--vg-muted);
+  line-height: 1.45;
   margin: 0;
 }
 
@@ -442,19 +436,20 @@ details[class$="-specs"] table tbody th {
 
 .vg-qr-copy-btn {
   flex: 1;
+  min-height: 44px;
   padding: 10px 16px;
   background: var(--vg-jade);
   color: var(--vg-white);
   border: none;
-  border-radius: var(--vg-radius-md);
+  border-radius: var(--vg-radius-sm);
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
-  transition: background 0.15s ease;
+  transition: background-color 0.15s ease;
 }
 
 .vg-qr-copy-btn:hover {
-  background: var(--vg-guide-forest, #012d1d);
+  background: var(--vg-blue);
 }
 
 @container (min-width: 500px) {
@@ -564,8 +559,8 @@ details[class$="-specs"] table tbody th {
   .vg-calc-summary-card,
   .vg-an-airport-banner {
     border: 1pt solid #bbb !important;
-    background: var(--vg-paper, #f7f4ed) !important;
-    color: var(--vg-ink, #101417) !important;
+    background: #ffffff !important;
+    color: #111111 !important;
     padding: 10pt !important;
   }
 }

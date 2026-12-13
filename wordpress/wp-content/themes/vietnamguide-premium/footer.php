@@ -11,7 +11,7 @@ $footer_data = vg_homepage_data();
             <p><?php esc_html_e('Independent travel guides for Vietnam.', 'vietnamguide-premium'); ?></p>
         </div>
         <nav class="vg-site-footer__col" aria-label="<?php esc_attr_e('Footer navigation', 'vietnamguide-premium'); ?>">
-            <span class="vg-footer-heading"><?php esc_html_e('Quick Access', 'vietnamguide-premium'); ?></span>
+            <span class="vg-footer-heading"><?php esc_html_e('Explore', 'vietnamguide-premium'); ?></span>
             <?php
             wp_nav_menu([
                 'theme_location' => 'footer',
@@ -32,14 +32,14 @@ $footer_data = vg_homepage_data();
             ?>
         </nav>
         <nav class="vg-site-footer__col" aria-label="<?php esc_attr_e('Editorial standards and legal', 'vietnamguide-premium'); ?>">
-            <span class="vg-footer-heading"><?php esc_html_e('Standards & Legal', 'vietnamguide-premium'); ?></span>
+            <span class="vg-footer-heading"><?php esc_html_e('About & Policies', 'vietnamguide-premium'); ?></span>
             <ul class="vg-footer-links vg-footer-links--legal">
                 <li><a href="<?php echo esc_url(vg_home_url('about')); ?>"><?php esc_html_e('About', 'vietnamguide-premium'); ?></a></li>
                 <li><a href="<?php echo esc_url(vg_home_url('contact')); ?>"><?php esc_html_e('Contact', 'vietnamguide-premium'); ?></a></li>
                 <li><a href="<?php echo esc_url(vg_home_url('privacy-policy')); ?>"><?php esc_html_e('Privacy policy', 'vietnamguide-premium'); ?></a></li>
                 <li><a href="<?php echo esc_url(vg_home_url('terms-of-service')); ?>"><?php esc_html_e('Terms of service', 'vietnamguide-premium'); ?></a></li>
                 <li><a href="<?php echo esc_url(vg_home_url('affiliate-disclosure')); ?>"><?php esc_html_e('Affiliate disclosure', 'vietnamguide-premium'); ?></a></li>
-                <li><a href="<?php echo esc_url(vg_home_url('source-update-policy')); ?>"><?php esc_html_e('Source & Update Policy', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('source-update-policy')); ?>"><?php esc_html_e('Source & update policy', 'vietnamguide-premium'); ?></a></li>
             </ul>
         </nav>
     </div>
@@ -53,7 +53,7 @@ $footer_data = vg_homepage_data();
 <div id="vg-cookie-consent" class="vg-cookie-banner" role="dialog" aria-label="<?php esc_attr_e('Cookie and privacy notice', 'vietnamguide-premium'); ?>" aria-describedby="vg-cookie-desc" hidden>
     <div class="vg-cookie-banner__inner">
         <p id="vg-cookie-desc" class="vg-cookie-banner__text">
-            <?php esc_html_e('We use essential cookies and advertising cookies to support independent travel research and measure site usage in accordance with our', 'vietnamguide-premium'); ?>
+            <?php esc_html_e('We use cookies for basic site features, analytics, and ads. See our', 'vietnamguide-premium'); ?>
             <a href="<?php echo esc_url(vg_home_url('privacy-policy')); ?>" class="vg-cookie-banner__link"><?php esc_html_e('Privacy Policy', 'vietnamguide-premium'); ?></a>.
         </p>
         <div class="vg-cookie-banner__actions">

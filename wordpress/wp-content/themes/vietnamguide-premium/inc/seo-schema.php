@@ -932,7 +932,7 @@ function vg_get_page_webapplication_schema(string $uri_path, string $current_url
                 'Itemized expense breakdown for accommodation, transport, meals, and activities',
                 '3 traveler spending tiers (Backpacker, Mid-Range, Luxury)',
                 '1-click formatted clipboard summary export',
-                'URL state persistence and local storage synchronization',
+                'Shareable URL links and browser-saved inputs',
             ],
         ],
         'vietnam-evisa' => [
@@ -960,13 +960,13 @@ function vg_get_page_webapplication_schema(string $uri_path, string $current_url
         ],
         'vietnam-first-trip-planning-checklist' => [
             'name'                => 'Vietnam Route Packing & Preparation Checklist',
-            'description'         => 'Interactive 24-item travel preparation checklist covering official documents, electronics, clothing, medical essentials, and motorbike gear with browser state persistence.',
+            'description'         => 'Interactive 24-item travel preparation checklist covering official documents, electronics, clothing, medical essentials, and motorbike gear saved in your browser.',
             'applicationCategory' => 'TravelApplication',
             'featureList'         => [
                 '24 curated logistics and packing items with contextual explanations',
                 'Category filters for Documents, Electronics, Clothing, Medical, and Motorbike gear',
                 'Progress counter with completion status badge',
-                'Browser localStorage state persistence across sessions',
+                'Checklist progress saved automatically in your browser',
                 'Reset and completion management controls',
             ],
         ],

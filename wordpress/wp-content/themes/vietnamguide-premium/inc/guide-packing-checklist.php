@@ -302,7 +302,7 @@ function vg_render_packing_checklist($attributes = []): string
                     <li><strong><?php esc_html_e('Documents:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('Valid passport (6+ months), printed physical E-Visa copies, uncreased USD/EUR notes, travel medical insurance.', 'vietnamguide-premium'); ?></li>
                     <li><strong><?php esc_html_e('Electronics:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('Unlocked phone for eSIM/SIM, universal power adapter, 10,000+ mAh power bank, pre-downloaded offline maps.', 'vietnamguide-premium'); ?></li>
                     <li><strong><?php esc_html_e('Clothing & Modesty:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('Linen/breathable fabrics, temple shoulder/knee cover, slip-on footwear, packable monsoon rain layer.', 'vietnamguide-premium'); ?></li>
-                    <li><strong><?php esc_html_e('Health & Medical:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('DEET mosquito repellent (dengue defense), oral hydration salts, digestive medication, SPF 50+ sunscreen.', 'vietnamguide-premium'); ?></li>
+                    <li><strong><?php esc_html_e('Health & Medical:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('DEET mosquito repellent (mosquito protection), oral hydration salts, digestive medication, SPF 50+ sunscreen.', 'vietnamguide-premium'); ?></li>
                     <li><strong><?php esc_html_e('Motorbike & Mountain:', 'vietnamguide-premium'); ?></strong> <?php esc_html_e('1968 Vienna Convention IDP, certified 3/4 helmet, 20L-30L waterproof dry bag for rear rack luggage.', 'vietnamguide-premium'); ?></li>
                 </ul>
             </div>
@@ -366,22 +366,22 @@ function vg_render_packing_checklist($attributes = []): string
 
         <details class="vg-checklist-field-specs vg-ref-ledger" id="vg-checklist-field-specs">
             <summary class="vg-checklist-specs-summary vg-ref-summary">
-                <span><?php esc_html_e('2025–2026 Vietnam Electrical Grid (220V/50Hz), Aviation Battery & Pharmacy Reference', 'vietnamguide-premium'); ?></span>
-                <span class="vg-checklist-specs-badge"><?php esc_html_e('Verified Technical Specs', 'vietnamguide-premium'); ?></span>
+                <span><?php esc_html_e('2025–2026 Power Plugs (220V/50Hz), Airline Battery Limits & Pharmacy Guide', 'vietnamguide-premium'); ?></span>
+                <span class="vg-checklist-specs-badge"><?php esc_html_e('2025–2026 Rules', 'vietnamguide-premium'); ?></span>
             </summary>
             <div class="vg-checklist-specs-table-wrap vg-ref-body vg-ref-table-wrap">
                 <table class="vg-checklist-specs-table vg-ref-table">
-                    <caption><?php esc_html_e('Verified electrical socket standards, CAAV cabin battery limits, drone customs rules, and emergency pharmacy contacts in Vietnam', 'vietnamguide-premium'); ?></caption>
+                    <caption><?php esc_html_e('Power sockets, airline battery limits, drone customs rules, and pharmacy contacts in Vietnam', 'vietnamguide-premium'); ?></caption>
                     <thead>
                         <tr>
                             <th scope="col"><?php esc_html_e('Category', 'vietnamguide-premium'); ?></th>
-                            <th scope="col"><?php esc_html_e('Standard / Regulation', 'vietnamguide-premium'); ?></th>
-                            <th scope="col"><?php esc_html_e('Field Specification & Actionable Rule', 'vietnamguide-premium'); ?></th>
+                            <th scope="col"><?php esc_html_e('Standard / Rule', 'vietnamguide-premium'); ?></th>
+                            <th scope="col"><?php esc_html_e('What to Know', 'vietnamguide-premium'); ?></th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <th scope="row"><?php esc_html_e('Electrical Grid & Outlets', 'vietnamguide-premium'); ?></th>
+                            <th scope="row"><?php esc_html_e('Power & Wall Sockets', 'vietnamguide-premium'); ?></th>
                             <td>220V / 50Hz (Type A, C &amp; F)</td>
                             <td><?php esc_html_e('Hybrid wall sockets accept 2 flat pins (Type A) and 2 round Europlug pins (Type C/F). UK/Singapore 3-pin Type G and Australian Type I plugs require an adapter; check for 100V–240V on hair straighteners.', 'vietnamguide-premium'); ?></td>
                         </tr>
@@ -432,8 +432,8 @@ function vg_render_packing_checklist($attributes = []): string
                 <a href="<?php echo esc_url(home_url('/plan/best-time-to-visit-vietnam/')); ?>" class="vg-checklist-synergy-card vg-synergy-bridge">
                     <span class="vg-checklist-synergy-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/></svg></span>
                     <div>
-                        <strong><?php esc_html_e('Regional Season & Weather Matrix', 'vietnamguide-premium'); ?></strong>
-                        <p><?php esc_html_e('12-month regional climate patterns and rainfall data across North, Central, and South.', 'vietnamguide-premium'); ?></p>
+                        <strong><?php esc_html_e('Weather & Best Time to Visit', 'vietnamguide-premium'); ?></strong>
+                        <p><?php esc_html_e('12-month regional weather and rainfall guide across North, Central, and South Vietnam.', 'vietnamguide-premium'); ?></p>
                     </div>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-airport-arrival-checklist/')); ?>" class="vg-checklist-synergy-card vg-synergy-bridge">
@@ -446,8 +446,8 @@ function vg_render_packing_checklist($attributes = []): string
                 <a href="<?php echo esc_url(home_url('/itineraries/')); ?>" class="vg-checklist-synergy-card vg-synergy-bridge" data-flagship="<?php echo esc_url(home_url('/itineraries/10-days-in-vietnam/')); ?>">
                     <span class="vg-checklist-synergy-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg></span>
                     <div>
-                        <strong><?php esc_html_e('Interactive Itinerary Finder', 'vietnamguide-premium'); ?></strong>
-                        <p><?php esc_html_e('Compare 7, 10, 14, and 21-day itineraries or review the signature 10-day classic route.', 'vietnamguide-premium'); ?></p>
+                        <strong><?php esc_html_e('Itinerary Finder', 'vietnamguide-premium'); ?></strong>
+                        <p><?php esc_html_e('Compare 7, 10, 14, and 21-day itineraries or read the classic 10-day route.', 'vietnamguide-premium'); ?></p>
                     </div>
                 </a>
             </div>

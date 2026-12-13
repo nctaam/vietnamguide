@@ -1,13 +1,13 @@
 {
-  "name": "VietnamGuide - Practical Vietnam Travel Handbook",
+  "name": "VietnamGuide - Independent Vietnam Travel Guides",
   "short_name": "VietnamGuide",
-  "description": "Essential, ground-truth travel planning guide for Vietnam with interactive route calculators, seasonal weather matrix, and visa verification.",
+  "description": "Independent Vietnam travel guides, trip cost calculator, weather guide, and visa checker.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#0a1f1a",
-  "theme_color": "#0e6f5c",
+  "background_color": "#faf9f6",
+  "theme_color": "#0b5d4e",
   "icons": [
     {
       "src": "/wp-content/themes/vietnamguide-premium/assets/images/vg-icon.svg",
@@ -46,14 +46,14 @@
     {
       "name": "Cost Calculator",
       "short_name": "Cost",
-      "description": "Calculate daily budget across 4 traveler tiers",
+      "description": "Estimate daily and total Vietnam trip budgets",
       "url": "/plan/vietnam-travel-cost/",
       "icons": [{ "src": "/wp-content/themes/vietnamguide-premium/assets/images/vg-icon.svg", "sizes": "any" }]
     },
     {
-      "name": "Season & Weather",
+      "name": "Weather & Seasons",
       "short_name": "Weather",
-      "description": "Interactive regional weather and monsoon matrix",
+      "description": "12-month regional weather and rain season guide",
       "url": "/plan/best-time-to-visit-vietnam/",
       "icons": [{ "src": "/wp-content/themes/vietnamguide-premium/assets/images/vg-icon.svg", "sizes": "any" }]
     },

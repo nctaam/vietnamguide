@@ -40,20 +40,19 @@ class TestPhotoDispatchComponent(unittest.TestCase):
         )
 
     def test_dispatches_data_structure(self):
-        """Visual dispatches data array must have required editorial and EXIF fields."""
+        """Regional photo dispatches data array must have required editorial and attribution fields."""
         required_fields = [
             'id', 'title', 'location', 'province', 'coordinates', 'lead',
-            'base_image_slug', 'image_fallback', 'alt_text', 'exif',
+            'base_image_slug', 'image_fallback', 'alt_text',
             'field_notes', 'photographer', 'license', 'related_route'
         ]
         for field in required_fields:
             self.assertIn(f"'{field}'", self.content, f"Field '{field}' missing from dispatch configuration")
 
-    def test_exif_telemetry_density(self):
-        """EXIF pills must include essential optical parameters."""
-        exif_keys = ['focal_length', 'aperture', 'shutter', 'iso', 'elevation', 'time_of_day']
-        for key in exif_keys:
-            self.assertIn(f"'{key}'", self.content, f"EXIF telemetry key '{key}' missing")
+    def test_zero_fabricated_exif_telemetry(self):
+        """Regional photo dispatches must not fabricate camera EXIF telemetry for editorial photos."""
+        for forbidden in ["'exif'", 'Camera & Elevation Details (EXIF)', 'FOCAL', 'APERTURE', 'SHUTTER']:
+            self.assertNotIn(forbidden, self.content, f"Fabricated EXIF field '{forbidden}' must be removed")
 
     def test_lightbox_accessibility_contracts(self):
         """Lightbox modal must have dialog role, aria-modal, and escape key listener."""

@@ -3,43 +3,45 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Offline Travel Assistance &mdash; VietnamGuide.net</title>
-    <meta name="description" content="Offline travel resources, emergency contacts, and cached guide access for Vietnam.">
-    <meta name="theme-color" content="#0e6f5c">
+    <title>Offline Mode &mdash; VietnamGuide.net</title>
+    <meta name="description" content="Saved Vietnam travel guides and local emergency numbers when you are offline.">
+    <meta name="theme-color" content="#0b5d4e">
     <link rel="icon" href="/wp-content/themes/vietnamguide-premium/assets/images/vg-icon.svg" type="image/svg+xml">
     <style>
         :root {
             color-scheme: light;
-            --vg-ink: #101417;
-            --vg-paper: #f7f4ed;
+            --vg-ink: #14181c;
+            --vg-paper: #faf9f6;
             --vg-surface: #ffffff;
-            --vg-surface-tint: #f1ece0;
-            --vg-limestone: #e5ded1;
-            --vg-jade: #0e6f5c;
-            --vg-blue: #173b56;
-            --vg-gold: #b98739;
-            --vg-gold-text: #7e5802;
-            --vg-danger: #a43b27;
-            --vg-muted: #555e65;
-            --vg-display: 'Playfair Display', 'Source Serif 4', Georgia, serif;
-            --vg-body: 'Be Vietnam Pro', 'Hanken Grotesk', 'Segoe UI', system-ui, sans-serif;
-            --vg-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            --vg-surface-tint: #f3f1ec;
+            --vg-limestone: #e4e0d8;
+            --vg-jade: #0b5d4e;
+            --vg-blue: #122b3e;
+            --vg-gold: #9e7028;
+            --vg-gold-text: #74500b;
+            --vg-danger: #9e3321;
+            --vg-muted: #525860;
+            --vg-radius-sm: 6px;
+            --vg-radius-md: 10px;
+            --vg-display: 'Newsreader', 'Playfair Display', 'Iowan Old Style', Georgia, serif;
+            --vg-body: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+            --vg-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
             font-family: var(--vg-body);
             background: var(--vg-paper);
             color: var(--vg-ink);
-            line-height: 1.6;
+            line-height: 1.65;
             padding: 0 16px 48px;
             -webkit-font-smoothing: antialiased;
         }
         a:focus-visible, button:focus-visible {
-            outline: 2px solid var(--vg-gold);
+            outline: 2px solid var(--vg-jade);
             outline-offset: 2px;
         }
         .vg-offline-header {
-            max-width: 800px;
+            max-width: 780px;
             margin: 32px auto 24px;
             display: flex;
             align-items: center;
@@ -51,7 +53,7 @@
         .vg-brand {
             font-family: var(--vg-display);
             font-size: 22px;
-            font-weight: 700;
+            font-weight: 600;
             color: var(--vg-ink);
             text-decoration: none;
             letter-spacing: -0.02em;
@@ -62,34 +64,33 @@
             gap: 6px;
             font-family: var(--vg-mono);
             font-size: 11px;
-            font-weight: 700;
+            font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 0.06em;
             background: var(--vg-surface-tint);
             color: var(--vg-gold-text);
-            padding: 5px 12px;
-            border-radius: 4px;
+            padding: 5px 10px;
+            border-radius: var(--vg-radius-sm);
             border: 1px solid var(--vg-limestone);
         }
         .vg-offline-card {
-            max-width: 800px;
+            max-width: 780px;
             margin: 0 auto 24px;
             background: var(--vg-surface);
             border: 1px solid var(--vg-limestone);
-            border-radius: 8px;
+            border-radius: var(--vg-radius-md);
             padding: 36px 32px;
-            box-shadow: 0 4px 20px rgba(16, 20, 23, 0.05);
         }
         h1 {
             font-family: var(--vg-display);
-            font-size: clamp(24px, 4vw, 32px);
+            font-size: clamp(26px, 4vw, 34px);
             font-weight: 600;
             color: var(--vg-ink);
-            line-height: 1.2;
-            margin-bottom: 14px;
-            letter-spacing: -0.02em;
+            line-height: 1.18;
+            margin-bottom: 12px;
+            letter-spacing: -0.025em;
         }
-        p { margin-bottom: 16px; color: var(--vg-ink); font-size: 16px; line-height: 1.6; }
+        p { margin-bottom: 16px; color: var(--vg-muted); font-size: 16px; line-height: 1.65; }
         .vg-offline-actions {
             display: flex;
             flex-wrap: wrap;
@@ -101,14 +102,14 @@
             align-items: center;
             justify-content: center;
             min-height: 44px;
-            padding: 12px 22px;
+            padding: 10px 20px;
             font-family: inherit;
             font-size: 14px;
-            font-weight: 700;
-            border-radius: 4px;
+            font-weight: 600;
+            border-radius: var(--vg-radius-sm);
             cursor: pointer;
             text-decoration: none;
-            transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease;
+            transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
             border: 1px solid transparent;
         }
         .vg-btn--primary {
@@ -117,7 +118,6 @@
         }
         .vg-btn--primary:hover {
             background: var(--vg-blue);
-            transform: translateY(-1px);
         }
         .vg-btn--secondary {
             background: var(--vg-surface);
@@ -126,22 +126,22 @@
         }
         .vg-btn--secondary:hover {
             border-color: var(--vg-ink);
-            transform: translateY(-1px);
+            background: var(--vg-paper);
         }
         .vg-section-title {
             font-family: var(--vg-display);
             font-size: 20px;
             font-weight: 600;
-            color: var(--vg-blue);
+            color: var(--vg-ink);
             margin: 32px 0 16px;
             padding-bottom: 8px;
             border-bottom: 1px solid var(--vg-limestone);
-            letter-spacing: -0.01em;
+            letter-spacing: -0.015em;
         }
         .vg-cached-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 12px;
+            gap: 10px;
             margin-bottom: 28px;
         }
         .vg-cached-item {
@@ -151,16 +151,15 @@
             min-height: 56px;
             background: var(--vg-paper);
             border: 1px solid var(--vg-limestone);
-            border-radius: 6px;
-            padding: 12px 16px;
+            border-radius: var(--vg-radius-sm);
+            padding: 12px 14px;
             text-decoration: none;
             color: var(--vg-ink);
-            transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+            transition: background-color 160ms ease, border-color 160ms ease;
         }
         .vg-cached-item:hover {
             background: var(--vg-surface);
             border-color: var(--vg-jade);
-            transform: translateY(-1px);
         }
         .vg-cached-item__icon {
             display: inline-flex;
@@ -168,7 +167,7 @@
             justify-content: center;
             width: 32px;
             height: 32px;
-            border-radius: 4px;
+            border-radius: var(--vg-radius-sm);
             background: var(--vg-surface);
             border: 1px solid var(--vg-limestone);
             color: var(--vg-jade);
@@ -180,17 +179,17 @@
         }
         .vg-cached-item__title {
             font-size: 14px;
-            font-weight: 700;
-            color: var(--vg-blue);
+            font-weight: 600;
+            color: var(--vg-ink);
         }
         .vg-cached-item__sub {
-            font-size: 12px;
+            font-size: 12.5px;
             color: var(--vg-muted);
         }
         .vg-emergency-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 12px;
+            gap: 10px;
             margin: 16px 0 28px;
         }
         .vg-emergency-item {
@@ -198,33 +197,32 @@
             text-decoration: none;
             background: var(--vg-paper);
             border: 1px solid var(--vg-limestone);
-            border-radius: 6px;
+            border-radius: var(--vg-radius-sm);
             padding: 14px 16px;
             color: inherit;
-            transition: background-color 180ms ease, border-color 180ms ease;
+            transition: background-color 160ms ease, border-color 160ms ease;
         }
         .vg-emergency-item:hover {
             background: var(--vg-surface);
-            border-color: var(--vg-blue);
+            border-color: var(--vg-jade);
         }
-        .vg-emergency-item--police { border-left: 4px solid var(--vg-danger); }
-        .vg-emergency-item--medical { border-left: 4px solid var(--vg-jade); }
-        .vg-emergency-item--tourist { border-left: 4px solid var(--vg-blue); }
+        .vg-emergency-item--police { border-left: 3px solid var(--vg-danger); }
+        .vg-emergency-item--medical { border-left: 3px solid var(--vg-jade); }
+        .vg-emergency-item--tourist { border-left: 3px solid var(--vg-blue); }
         .vg-emergency-item strong {
             display: block;
-            font-size: 18px;
+            font-size: 17px;
             font-family: var(--vg-mono);
             font-variant-numeric: tabular-nums;
             color: var(--vg-ink);
             margin-bottom: 4px;
-            letter-spacing: -0.01em;
         }
         .vg-emergency-item span { font-size: 13px; color: var(--vg-muted); display: block; }
         .vg-tips-list { margin: 16px 0 0 20px; color: var(--vg-muted); font-size: 15px; }
         .vg-tips-list li { margin-bottom: 10px; }
         .vg-tips-list strong { color: var(--vg-ink); }
         .vg-footer-note {
-            max-width: 800px;
+            max-width: 780px;
             margin: 24px auto 0;
             text-align: center;
             font-size: 13px;
@@ -248,30 +246,27 @@
         <a href="/" class="vg-brand">VietnamGuide.net</a>
         <span class="vg-badge-offline">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="1" y1="1" x2="23" y2="23"/><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"/><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"/><path d="M10.71 5.05A16 16 0 0 1 22.58 9"/><path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-            Offline Travel Mode
+            Offline
         </span>
     </header>
 
     <main id="main" class="vg-offline-card">
-        <h1>You are currently exploring offline</h1>
+        <h1>You are offline</h1>
         <p>
-            No internet connection detected. You may be riding a northern pass in Ha Giang, trekking near the border, or cruising Lan Ha Bay outside cellular coverage.
-        </p>
-        <p>
-            Your device has cached key itineraries, route guides, arrival checklists, and transit fare tables. Use the shortcuts below to keep moving without data.
+            No internet connection right now. You can still open saved Vietnam guides, planning tools, and emergency phone numbers below.
         </p>
 
         <div class="vg-offline-actions">
             <button type="button" class="vg-btn vg-btn--primary" data-vg-offline-action="reload">
-                Try Reconnecting
+                Try again
             </button>
             <button type="button" class="vg-btn vg-btn--secondary" data-vg-offline-action="back">
-                &larr; Back to Previous Page
+                &larr; Go back
             </button>
         </div>
 
         <h2 class="vg-section-title">
-            Pre-Cached Offline Travel Guides &amp; Toolkits
+            Saved guides &amp; tools
         </h2>
         <div class="vg-cached-grid">
             <a href="/plan/vietnam-travel-guide/" class="vg-cached-item">
@@ -279,8 +274,8 @@
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
                 </span>
                 <span class="vg-cached-item__text">
-                    <span class="vg-cached-item__title">Master Travel Guide</span>
-                    <span class="vg-cached-item__sub">Core planning overview</span>
+                    <span class="vg-cached-item__title">Vietnam Travel Guide</span>
+                    <span class="vg-cached-item__sub">Main planning overview</span>
                 </span>
             </a>
             <a href="/plan/vietnam-evisa/" class="vg-cached-item">
@@ -288,8 +283,8 @@
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
                 </span>
                 <span class="vg-cached-item__text">
-                    <span class="vg-cached-item__title">Official E-Visa Guide</span>
-                    <span class="vg-cached-item__sub">83 gates &amp; 45-day exemption rules</span>
+                    <span class="vg-cached-item__title">Vietnam E-Visa Guide</span>
+                    <span class="vg-cached-item__sub">83 gates &amp; 45-day rules</span>
                 </span>
             </a>
             <a href="/plan/vietnam-travel-cost/" class="vg-cached-item">
@@ -298,7 +293,7 @@
                 </span>
                 <span class="vg-cached-item__text">
                     <span class="vg-cached-item__title">Travel Cost Calculator</span>
-                    <span class="vg-cached-item__sub">Daily budget benchmarks</span>
+                    <span class="vg-cached-item__sub">Daily trip budgets</span>
                 </span>
             </a>
             <a href="/plan/best-time-to-visit-vietnam/" class="vg-cached-item">
@@ -306,8 +301,8 @@
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M2 12h2"/><path d="M20 12h2"/></svg>
                 </span>
                 <span class="vg-cached-item__text">
-                    <span class="vg-cached-item__title">Season &amp; Weather Matrix</span>
-                    <span class="vg-cached-item__sub">Regional climate breakdown</span>
+                    <span class="vg-cached-item__title">Weather &amp; Seasons</span>
+                    <span class="vg-cached-item__sub">Monthly climate guide</span>
                 </span>
             </a>
             <a href="/plan/vietnam-airport-arrival-checklist/" class="vg-cached-item">
@@ -315,8 +310,8 @@
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
                 </span>
                 <span class="vg-cached-item__text">
-                    <span class="vg-cached-item__title">Airport Transit &amp; Scams</span>
-                    <span class="vg-cached-item__sub">9 gateways (HAN, SGN, DAD, CXR...)</span>
+                    <span class="vg-cached-item__title">Airport Arrivals</span>
+                    <span class="vg-cached-item__sub">9 airports (HAN, SGN, DAD...)</span>
                 </span>
             </a>
             <a href="/plan/vietnam-first-trip-planning-checklist/" class="vg-cached-item">
@@ -324,8 +319,8 @@
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
                 </span>
                 <span class="vg-cached-item__text">
-                    <span class="vg-cached-item__title">Packing &amp; Gear Checklist</span>
-                    <span class="vg-cached-item__sub">Interactive route packing</span>
+                    <span class="vg-cached-item__title">Packing Checklist</span>
+                    <span class="vg-cached-item__sub">24-item trip prep list</span>
                 </span>
             </a>
             <a href="/itineraries/10-days-in-vietnam/" class="vg-cached-item">
@@ -334,7 +329,7 @@
                 </span>
                 <span class="vg-cached-item__text">
                     <span class="vg-cached-item__title">10 Days in Vietnam</span>
-                    <span class="vg-cached-item__sub">Classic North-to-South route</span>
+                    <span class="vg-cached-item__sub">North-to-South route</span>
                 </span>
             </a>
             <a href="/itineraries/" class="vg-cached-item">
@@ -342,23 +337,23 @@
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
                 </span>
                 <span class="vg-cached-item__text">
-                    <span class="vg-cached-item__title">All Itineraries Hub</span>
-                    <span class="vg-cached-item__sub">Browse route plans</span>
+                    <span class="vg-cached-item__title">All Itineraries</span>
+                    <span class="vg-cached-item__sub">7, 10, 14, and 21-day plans</span>
                 </span>
             </a>
         </div>
 
         <h2 class="vg-section-title">
-            Essential Vietnam Emergency Contacts
+            Emergency numbers in Vietnam
         </h2>
         <div class="vg-emergency-grid">
             <a href="tel:113" class="vg-emergency-item vg-emergency-item--police">
                 <strong>113</strong>
-                <span>Police Assistance (National)</span>
+                <span>Police (National)</span>
             </a>
             <a href="tel:115" class="vg-emergency-item vg-emergency-item--medical">
                 <strong>115</strong>
-                <span>Ambulance &amp; Medical Emergency</span>
+                <span>Ambulance &amp; Medical</span>
             </a>
             <a href="tel:+84941336677" class="vg-emergency-item vg-emergency-item--tourist">
                 <strong>+84 941 336 677</strong>
@@ -366,11 +361,11 @@
             </a>
             <a href="tel:+842439261565" class="vg-emergency-item vg-emergency-item--tourist">
                 <strong>+84 24 3926 1565</strong>
-                <span>Hanoi Tourist Support Desk</span>
+                <span>Hanoi Tourist Support</span>
             </a>
             <a href="tel:+842363550111" class="vg-emergency-item vg-emergency-item--tourist">
                 <strong>+84 236 3550 111</strong>
-                <span>Da Nang Tourist Assistance</span>
+                <span>Da Nang Tourist Support</span>
             </a>
             <a href="tel:1022" class="vg-emergency-item vg-emergency-item--tourist">
                 <strong>1022 (ext. 8)</strong>
@@ -378,28 +373,28 @@
             </a>
             <a href="tel:114" class="vg-emergency-item">
                 <strong>114</strong>
-                <span>Fire &amp; Search / Rescue</span>
+                <span>Fire &amp; Rescue</span>
             </a>
         </div>
 
         <h2 class="vg-section-title">
-            Practical Advice When Offline in Vietnam
+            Tips while offline
         </h2>
         <ul class="vg-tips-list">
             <li>
-                <strong>Offline Navigation:</strong> GPS works without cellular data. If you pre-downloaded offline maps in Google Maps or Organic Maps, track your position along national highways (QL1A, QL4D) instead of unpaved trails.
+                <strong>Offline maps:</strong> GPS works without mobile data. Stick to main national roads (QL1A, QL4D) if using downloaded Google Maps or Organic Maps.
             </li>
             <li>
-                <strong>Lodging Confirmation:</strong> When communicating with taxi or xe ôm drivers, show your accommodation confirmation containing the full Vietnamese street name and diacritical marks.
+                <strong>Hotel address:</strong> Show drivers your booking screen with the full Vietnamese street address and accent marks.
             </li>
             <li>
-                <strong>Free Wi-Fi:</strong> Wi-Fi is widely available in Vietnam. Roadside cafes and family homestays throughout rural provinces offer free connection. Look for signs reading <em>&ldquo;Wi-Fi Miễn Phí&rdquo;</em>.
+                <strong>Free Wi-Fi:</strong> Most cafes and homestays across Vietnam offer free Wi-Fi &mdash; look for <em>&ldquo;Wi-Fi Miễn Phí&rdquo;</em>.
             </li>
         </ul>
     </main>
 
     <footer class="vg-footer-note">
-        VietnamGuide.net &mdash; Independent, field-verified travel guides for Vietnam.
+        VietnamGuide.net &mdash; Independent travel guides for Vietnam.
     </footer>
 
     <script>

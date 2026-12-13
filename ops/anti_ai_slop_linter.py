@@ -241,6 +241,7 @@ TIER13_PATTERNS = [
     (r"(?:^|[.!?;,]\s*)whether\s+you(?:'re|\s+are)\b", "formulaic 'whether you are/you're' framing (Stage 230)"),
     (r"\b(?:serves\s+as|stands\s+as|boasts\s+a|offers\s+a\s+blend\s+of)\b", "formulaic linking verb 'serves as / stands as / boasts a' (Stage 230)"),
     (r"\brewards\s+travelers\s+who\b", "formulaic 'rewards travelers who' cliché (Stage 230)"),
+    (r"\b(?:high-leverage\s+friction|state\s+persistence|practical\s+concierge|journey\s+archetype|strategic\s+route\s+verdict)\b", "robotic UI/marketing jargon (Design v2.0)"),
 ]
 
 

@@ -159,7 +159,7 @@ var root = document.getElementById('airport-navigator');
 
             // Update WhatsApp and Telegram share links dynamically
             var shareUrl = window.location.href;
-            var shareMsg = 'Vietnam Airport Arrival Guide for ' + safeStr(data.name) + ' (' + safeStr(data.code) + '): Verified Grab bays, official taxis & scam shields. Check here: ' + shareUrl;
+            var shareMsg = 'Vietnam Airport Arrival Guide for ' + safeStr(data.name) + ' (' + safeStr(data.code) + '): Grab pickup zones, official taxis, and fare guides. Check here: ' + shareUrl;
             var waBtn = document.getElementById('vg-an-share-wa');
             var tgBtn = document.getElementById('vg-an-share-tg');
             if (waBtn) waBtn.href = 'https://api.whatsapp.com/send?text=' + encodeURIComponent(shareMsg);
@@ -307,18 +307,18 @@ var root = document.getElementById('airport-navigator');
                 var resolvedBusFare = resolveZoneBusFare(d, activeZone);
 
                 var lines = [
-                    'Vietnam Airport Arrival Cheat Sheet — ' + safeStr(d.code) + ' (' + safeStr(d.city) + ')',
+                    'Vietnam Airport Arrival Summary — ' + safeStr(d.code) + ' (' + safeStr(d.city) + ')',
                     '• Terminal: ' + safeStr(d.terminals),
                     '• Grab Pickup: ' + safeStr(grabInfo.t2_international),
                     '• Warning: ' + safeStr(grabInfo.warning),
                     '• Official Taxi: ' + safeStr(taxiInfo.brand) + ' (' + safeStr(taxiInfo.phones) + ')',
-                    '• Statutory Airport Exit Toll: ' + safeStr(d.toll_fee)
+                    '• Airport Exit Fee: ' + safeStr(d.toll_fee)
                 ];
                 if (activeZone) {
                     lines.push('• Selected Zone: ' + safeStr(activeZone.name) + ' (Grab: ' + safeStr(activeZone.grab_fare) + ' | Taxi: ' + safeStr(activeZone.taxi_fare) + ')');
                 }
                 lines.push('• Public Bus / Shuttle: ' + safeStr(busInfo.name) + (resolvedBusFare ? (' — ' + resolvedBusFare) : ''));
-                lines.push('• Source: VietnamGuide.net Practical Concierge');
+                lines.push('• Source: VietnamGuide.net');
                 var text = lines.join('\n');
 
                 function onCopySheetDone() {
@@ -355,7 +355,7 @@ var root = document.getElementById('airport-navigator');
             shareLinkBtn.addEventListener('click', function () {
                 var url = window.location.href;
                 function onShareDone() {
-                    showToast('Link copied to clipboard — Share with your travel companion!');
+                    showToast('Link copied to clipboard.');
                     if (typeof window.vgTrack === 'function') {
                         window.vgTrack('vg_share_plan', { tool: 'airport_navigator', channel: 'copy_link' });
                     }

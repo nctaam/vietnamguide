@@ -260,7 +260,7 @@ add_action('wp_head', static function (): void {
     }
 
     $headTags = array_merge($headTags, [
-        '<meta name="theme-color" content="#0e6f5c">',
+        '<meta name="theme-color" content="#0b5d4e">',
         '<meta name="apple-mobile-web-app-capable" content="yes">',
         '<meta name="apple-mobile-web-app-status-bar-style" content="default">',
         '<meta name="apple-mobile-web-app-title" content="VietnamGuide">',
@@ -269,7 +269,7 @@ add_action('wp_head', static function (): void {
         '<link rel="icon" type="image/svg+xml" href="' . esc_url($themeUrl . '/assets/images/vg-icon.svg') . '">',
         '<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>',
         '<link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">',
-        '<link rel="alternate" type="application/rss+xml" title="' . esc_attr__('VietnamGuide - Travel Planning Advisory Feed', 'vietnamguide-premium') . '" href="' . esc_url(home_url('/feed/')) . '">',
+        '<link rel="alternate" type="application/rss+xml" title="' . esc_attr__('VietnamGuide - Vietnam Travel Guides', 'vietnamguide-premium') . '" href="' . esc_url(home_url('/feed/')) . '">',
     ]);
 
     if (is_front_page() || is_home()) {

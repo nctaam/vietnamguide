@@ -68,25 +68,9 @@
   window.addEventListener('scroll', updateHeader, { passive: true });
 
   var revealItems = document.querySelectorAll('[data-vg-reveal]');
-
-  if (reducedMotion || !('IntersectionObserver' in window)) {
-    revealItems.forEach(function (item) {
-      item.classList.add('is-visible');
-    });
-  } else {
-    var revealObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.16 });
-
-    revealItems.forEach(function (item) {
-      revealObserver.observe(item);
-    });
-  }
+  revealItems.forEach(function (item) {
+    item.classList.add('is-visible');
+  });
 
   var backToTop = document.querySelector('[data-vg-back-to-top]');
   if (backToTop) {
@@ -102,32 +86,6 @@
         main.focus({ preventScroll: true });
       }
     });
-  }
-
-  var siteHeader = document.querySelector('.vg-site-header');
-  var existingProgress = document.getElementById('vg-reading-progress');
-  if (siteHeader && !existingProgress && !reducedMotion) {
-    var progressBar = document.createElement('div');
-    progressBar.className = 'vg-reading-progress';
-    progressBar.setAttribute('aria-hidden', 'true');
-    siteHeader.appendChild(progressBar);
-
-    var progressTicking = false;
-    function updateReadingProgress() {
-      var docElem = document.documentElement;
-      var maxScroll = docElem.scrollHeight - window.innerHeight;
-      var percent = maxScroll > 0 ? (window.scrollY / maxScroll) * 100 : 0;
-      progressBar.style.width = Math.min(100, Math.max(0, percent)) + '%';
-      progressTicking = false;
-    }
-
-    window.addEventListener('scroll', function () {
-      if (!progressTicking) {
-        window.requestAnimationFrame(updateReadingProgress);
-        progressTicking = true;
-      }
-    }, { passive: true });
-    updateReadingProgress();
   }
 
   function announceA11y(message) {
@@ -191,7 +149,7 @@
       var textSpan = copyBtn.querySelector('.vg-copy-link__text');
       if (textSpan) {
         var originalText = textSpan.textContent;
-        textSpan.textContent = 'Link copied!';
+        textSpan.textContent = 'Link copied';
         copyBtn.classList.add('is-copied');
         announceA11y('Link copied to clipboard');
         setTimeout(function () {

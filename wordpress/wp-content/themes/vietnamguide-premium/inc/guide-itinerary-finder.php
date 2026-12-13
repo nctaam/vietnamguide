@@ -31,7 +31,7 @@ function vg_get_itinerary_finder_catalog(): array
             'gateway_label'   => 'Hanoi or HCMC',
             'gateway_value'   => 'both',
             'route_summary'   => 'Hanoi &rarr; Ha Long Bay &rarr; Hoi An &rarr; Ho Chi Minh City',
-            'description'     => 'The signature 3-hub introductory route connecting northern limestone karsts (2.5h via CT04 expressway), lantern-lit heritage alleys in Hoi An, and southern commercial energy via two 80-minute domestic flights (HAN–DAD and DAD–SGN).',
+            'description'     => 'The classic 3-region route connecting Hanoi and Ha Long Bay (2.5h via CT04 expressway), Hoi An Old Town, and Ho Chi Minh City via two 80-minute domestic flights (HAN–DAD and DAD–SGN).',
             'highlights'      => [
                 'Overnight 2D1N karst cruise on Ha Long or Lan Ha Bay ($135–$185 USD)',
                 'Walking tour and 48-hour custom tailoring in Hoi An Ancient Town (120,000 VND heritage ticket)',
@@ -198,9 +198,9 @@ function vg_render_itinerary_finder_html(): string
     ?>
     <section class="vg-itinerary-finder" id="itinerary-finder" data-vg-qr-title="<?php echo esc_attr__('Vietnam Curated Route Itinerary', 'vietnamguide-premium'); ?>" aria-label="<?php esc_attr_e('Interactive Vietnam Itinerary Finder', 'vietnamguide-premium'); ?>">
         <div class="vg-finder-intro">
-            <span class="vg-finder-kicker"><?php esc_html_e('Interactive Route Selector', 'vietnamguide-premium'); ?></span>
-            <div class="vg-finder-title" role="heading" aria-level="2"><?php esc_html_e('Find Your Perfect Vietnam Route', 'vietnamguide-premium'); ?></div>
-            <p class="vg-finder-subtitle"><?php esc_html_e('Filter Vietnam itineraries by trip duration, travel style, and starting airport to match your travel rhythm.', 'vietnamguide-premium'); ?></p>
+            <span class="vg-finder-kicker"><?php esc_html_e('Route Finder', 'vietnamguide-premium'); ?></span>
+            <div class="vg-finder-title" role="heading" aria-level="2"><?php esc_html_e('Find a Vietnam Itinerary', 'vietnamguide-premium'); ?></div>
+            <p class="vg-finder-subtitle"><?php esc_html_e('Filter day-by-day itineraries by trip length, travel style, and starting city.', 'vietnamguide-premium'); ?></p>
         </div>
 
         <noscript>
@@ -256,7 +256,7 @@ function vg_render_itinerary_finder_html(): string
                 <?php
                 /* translators: %d: number of itineraries matching */
                 printf(
-                    esc_html__('Showing %s curated itineraries', 'vietnamguide-premium'),
+                    esc_html__('Showing %s itineraries', 'vietnamguide-premium'),
                     '<strong class="vg-finder-count">' . (int) $totalCount . '</strong>'
                 );
                 ?>
@@ -316,7 +316,7 @@ function vg_render_itinerary_finder_html(): string
             <div class="vg-finder-empty-inner">
                 <span class="vg-finder-empty-icon" aria-hidden="true">&mdash;</span>
                 <div class="vg-finder-empty-title" role="heading" aria-level="3"><?php esc_html_e('No itineraries match all selected filters', 'vietnamguide-premium'); ?></div>
-                <p class="vg-finder-empty-desc"><?php esc_html_e('Try expanding your duration window or choosing "All Styles" to explore complementary routes.', 'vietnamguide-premium'); ?></p>
+                <p class="vg-finder-empty-desc"><?php esc_html_e('Try choosing a different trip length or selecting "All Styles" to see more routes.', 'vietnamguide-premium'); ?></p>
                 <button type="button" class="vg-finder-empty-reset">
                     <?php esc_html_e('Reset All Filters', 'vietnamguide-premium'); ?>
                 </button>
@@ -326,8 +326,8 @@ function vg_render_itinerary_finder_html(): string
         <!-- 2025–2026 Verified Vietnam Railways (dsvn.vn) & Domestic Aviation Reference Ledger -->
         <details class="vg-finder-rail-air-ledger" id="vg-finder-rail-air-ledger">
             <summary>
-                <span><?php esc_html_e('2025–2026 Verified Intercity Rail (dsvn.vn) & Domestic Flight Logistics Reference', 'vietnamguide-premium'); ?></span>
-                <span><?php esc_html_e('Field-Audited Schedules & Tariffs', 'vietnamguide-premium'); ?></span>
+                <span><?php esc_html_e('2025–2026 Train (dsvn.vn) & Domestic Flight Schedules', 'vietnamguide-premium'); ?></span>
+                <span><?php esc_html_e('2025–2026 Schedules & Fares', 'vietnamguide-premium'); ?></span>
             </summary>
             <div class="vg-finder-ledger-body">
                 <div class="vg-finder-ledger-card">
@@ -371,12 +371,12 @@ function vg_render_itinerary_finder_html(): string
         </div>
 
         <div class="vg-finder-toolkit vg-tool-synergy-bar">
-            <div class="vg-finder-tk-title"><?php esc_html_e('Connected Travel Planning Toolkits', 'vietnamguide-premium'); ?></div>
+            <div class="vg-finder-tk-title"><?php esc_html_e('More Planning Tools', 'vietnamguide-premium'); ?></div>
             <div class="vg-finder-tk-grid">
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-travel-cost/')); ?>" class="vg-finder-tk-card vg-synergy-bridge">
                     <span class="vg-finder-tk-badge"><?php esc_html_e('Budget', 'vietnamguide-premium'); ?></span>
-                    <strong><?php esc_html_e('Trip Cost Calculator', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Estimate 3–30 day spending by comfort tier &rarr;', 'vietnamguide-premium'); ?></span>
+                    <strong><?php esc_html_e('Travel Cost Calculator', 'vietnamguide-premium'); ?></strong>
+                    <span><?php esc_html_e('Estimate 3–30 day spending by travel style &rarr;', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-evisa/')); ?>" class="vg-finder-tk-card vg-synergy-bridge">
                     <span class="vg-finder-tk-badge"><?php esc_html_e('Visa', 'vietnamguide-premium'); ?></span>
@@ -385,18 +385,18 @@ function vg_render_itinerary_finder_html(): string
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-airport-arrival-checklist/')); ?>" class="vg-finder-tk-card vg-synergy-bridge">
                     <span class="vg-finder-tk-badge"><?php esc_html_e('Transit', 'vietnamguide-premium'); ?></span>
-                    <strong><?php esc_html_e('Airport Transit & Arrival Guide', 'vietnamguide-premium'); ?></strong>
+                    <strong><?php esc_html_e('Airport Arrivals Guide', 'vietnamguide-premium'); ?></strong>
                     <span><?php esc_html_e('Grab pick-up zones, bus routes, and taxi fares across 9 gateway airports (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH) &rarr;', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/best-time-to-visit-vietnam/')); ?>" class="vg-finder-tk-card vg-synergy-bridge">
                     <span class="vg-finder-tk-badge"><?php esc_html_e('Climate', 'vietnamguide-premium'); ?></span>
-                    <strong><?php esc_html_e('Seasonality & Weather Matrix', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('12-month regional weather & climate patterns &rarr;', 'vietnamguide-premium'); ?></span>
+                    <strong><?php esc_html_e('Weather & Best Time to Visit', 'vietnamguide-premium'); ?></strong>
+                    <span><?php esc_html_e('12-month regional weather & rainfall guide &rarr;', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-first-trip-planning-checklist/')); ?>" class="vg-finder-tk-card vg-synergy-bridge">
                     <span class="vg-finder-tk-badge"><?php esc_html_e('Packing', 'vietnamguide-premium'); ?></span>
-                    <strong><?php esc_html_e('Route Packing Checklist', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Interactive 24-item packing checklist with browser progress saving &rarr;', 'vietnamguide-premium'); ?></span>
+                    <strong><?php esc_html_e('Packing Checklist', 'vietnamguide-premium'); ?></strong>
+                    <span><?php esc_html_e('Interactive 24-item packing checklist saved in your browser &rarr;', 'vietnamguide-premium'); ?></span>
                 </a>
             </div>
         </div>

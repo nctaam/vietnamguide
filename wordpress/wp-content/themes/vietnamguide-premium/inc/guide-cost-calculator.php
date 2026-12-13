@@ -37,9 +37,9 @@ function vg_render_cost_calculator_html(): string
     <section class="vg-cost-calculator" id="vg-cost-calculator" data-vg-config="<?php echo esc_attr((string) $calcConfig); ?>" aria-label="<?php echo esc_attr__('Vietnam Travel Cost Calculator', 'vietnamguide-premium'); ?>">
         <div class="vg-calc-header">
             <div class="vg-calc-heading-group">
-                <span class="vg-calc-badge"><?php esc_html_e('Interactive Planning Tool', 'vietnamguide-premium'); ?></span>
+                <span class="vg-calc-badge"><?php esc_html_e('Budget Estimator', 'vietnamguide-premium'); ?></span>
                 <div class="vg-calc-title" role="heading" aria-level="3"><?php esc_html_e('Vietnam Travel Cost Calculator', 'vietnamguide-premium'); ?></div>
-                <p class="vg-calc-subtitle"><?php esc_html_e('Estimate realistic on-the-ground spending based on your trip length, travel style, party size, and domestic flight hops.', 'vietnamguide-premium'); ?></p>
+                <p class="vg-calc-subtitle"><?php esc_html_e('Estimate daily and total spending in Vietnam by trip length, travel style, group size, and domestic flights.', 'vietnamguide-premium'); ?></p>
             </div>
             <div class="vg-calc-currency-toggle" role="group" aria-label="<?php echo esc_attr__('Currency Selection', 'vietnamguide-premium'); ?>">
                 <button type="button" class="vg-calc-currency-btn is-active" data-currency="USD" aria-pressed="true">USD ($)</button>
@@ -53,7 +53,7 @@ function vg_render_cost_calculator_html(): string
         <noscript>
             <div class="vg-calc-noscript-card">
                 <p>2026 Vietnam Travel Daily Budget Benchmarks (No-JavaScript Reference):</p>
-                <p>Interactive calculator features require JavaScript. Here is the authoritative daily cost breakdown across travel tiers:</p>
+                <p>Interactive calculator features require JavaScript. Typical daily costs by travel style:</p>
                 <ul>
                     <li><strong>Backpacker / Budget:</strong> $32/day ($35 USD solo / ~910,000 VND / €32 / £27 / A$54) / person / day (hostel dorm or shared homestay, street food, bus transit).</li>
                     <li><strong>Mid-Range Comfort:</strong> $78/day ($80 USD solo / ~2,080,000 VND / €74 / £62 / A$122) / person / day (3-star boutique hotel, casual restaurants, Grab rides).</li>
@@ -69,7 +69,7 @@ function vg_render_cost_calculator_html(): string
                 <div class="vg-calc-field vg-calc-route-presets-field">
                     <div class="vg-calc-field-header">
                         <span class="vg-calc-field-label"><strong><?php esc_html_e('Popular Route Presets:', 'vietnamguide-premium'); ?></strong></span>
-                        <span class="vg-calc-route-hint" id="vg-calc-route-active-hint"><?php esc_html_e('Click to load itinerary pacing', 'vietnamguide-premium'); ?></span>
+                        <span class="vg-calc-route-hint" id="vg-calc-route-active-hint"><?php esc_html_e('Choose a preset to fill in typical days', 'vietnamguide-premium'); ?></span>
                     </div>
                     <div class="vg-calc-route-chips" role="group" aria-label="<?php echo esc_attr__('Popular route presets', 'vietnamguide-premium'); ?>">
                         <button type="button" class="vg-calc-route-chip" data-route="ha-giang" title="<?php echo esc_attr__('Ha Giang Loop 4 Days', 'vietnamguide-premium'); ?>" aria-pressed="false">Ha Giang Loop (4d)</button>
@@ -100,7 +100,7 @@ function vg_render_cost_calculator_html(): string
 
                 <!-- Travel Style / Tier -->
                 <div class="vg-calc-field">
-                    <span class="vg-calc-field-label"><strong><?php esc_html_e('Travel Style & Comfort Tier:', 'vietnamguide-premium'); ?></strong></span>
+                    <span class="vg-calc-field-label"><strong><?php esc_html_e('Travel Style:', 'vietnamguide-premium'); ?></strong></span>
                     <div class="vg-calc-style-options" role="radiogroup" aria-label="<?php echo esc_attr__('Travel comfort tier', 'vietnamguide-premium'); ?>">
                         <label class="vg-calc-style-card">
                             <input type="radio" name="vg_travel_style" value="backpacker" class="vg-calc-radio" />
@@ -278,18 +278,18 @@ function vg_render_cost_calculator_html(): string
 
                     <details class="vg-calc-official-tariffs">
                         <summary class="vg-calc-tariffs-summary">
-                            <span><?php esc_html_e('2025–2026 Official Monument, UNESCO, Ferry & Cable Car Tariff Ledger', 'vietnamguide-premium'); ?></span>
-                            <span class="vg-calc-tariffs-badge"><?php esc_html_e('Verified Statutory Rates', 'vietnamguide-premium'); ?></span>
+                            <span><?php esc_html_e('2025–2026 Entrance Tickets, Ferries & Cable Car Prices', 'vietnamguide-premium'); ?></span>
+                            <span class="vg-calc-tariffs-badge"><?php esc_html_e('2025–2026 Rates', 'vietnamguide-premium'); ?></span>
                         </summary>
                         <div class="vg-calc-tariffs-table-wrap">
                             <table class="vg-calc-tariffs-table">
-                                <caption><?php esc_html_e('Official 2025–2026 entrance fees, boat charters, cable cars, and island ferry tariffs across Vietnam (in VND)', 'vietnamguide-premium'); ?></caption>
+                                <caption><?php esc_html_e('Official 2025–2026 entrance fees, boat charters, cable cars, and island ferry prices across Vietnam (in VND)', 'vietnamguide-premium'); ?></caption>
                                 <thead>
                                     <tr>
-                                        <th scope="col"><?php esc_html_e('Region / Cluster', 'vietnamguide-premium'); ?></th>
-                                        <th scope="col"><?php esc_html_e('Monument / Transport Service', 'vietnamguide-premium'); ?></th>
-                                        <th scope="col"><?php esc_html_e('Adult Tariff (VND)', 'vietnamguide-premium'); ?></th>
-                                        <th scope="col"><?php esc_html_e('Official Ticket Conditions', 'vietnamguide-premium'); ?></th>
+                                        <th scope="col"><?php esc_html_e('Region', 'vietnamguide-premium'); ?></th>
+                                        <th scope="col"><?php esc_html_e('Site or Transport', 'vietnamguide-premium'); ?></th>
+                                        <th scope="col"><?php esc_html_e('Adult Price (VND)', 'vietnamguide-premium'); ?></th>
+                                        <th scope="col"><?php esc_html_e('Ticket Notes', 'vietnamguide-premium'); ?></th>
                                     </tr>
                                 </thead>
                                 <tbody>
@@ -365,7 +365,7 @@ function vg_render_cost_calculator_html(): string
                     </details>
 
                     <div class="vg-calc-next-steps vg-tool-synergy-bar">
-                        <div class="vg-calc-ns-title"><?php esc_html_e('Next Steps for Your Vietnam Journey', 'vietnamguide-premium'); ?></div>
+                        <div class="vg-calc-ns-title"><?php esc_html_e('More Planning Tools', 'vietnamguide-premium'); ?></div>
                         <div class="vg-calc-ns-grid">
                             <a href="<?php echo esc_url(home_url('/itineraries/')); ?>" class="vg-calc-ns-card vg-synergy-bridge" id="vg-calc-ns-itin-card">
                                 <span class="vg-calc-ns-badge"><?php esc_html_e('Matched Route', 'vietnamguide-premium'); ?></span>
@@ -379,18 +379,18 @@ function vg_render_cost_calculator_html(): string
                             </a>
                             <a href="<?php echo esc_url(home_url('/plan/vietnam-airport-arrival-checklist/')); ?>" class="vg-calc-ns-card vg-synergy-bridge">
                                 <span class="vg-calc-ns-badge"><?php esc_html_e('Airport Transit', 'vietnamguide-premium'); ?></span>
-                                <strong><?php esc_html_e('Airport Navigator & Fares', 'vietnamguide-premium'); ?></strong>
+                                <strong><?php esc_html_e('Airport Arrivals & Fares', 'vietnamguide-premium'); ?></strong>
                                 <span class="vg-calc-ns-sub"><?php esc_html_e('Grab bays & fares for 9 airports (HAN, SGN, DAD...)', 'vietnamguide-premium'); ?> &rarr;</span>
                             </a>
                             <a href="<?php echo esc_url(home_url('/plan/best-time-to-visit-vietnam/')); ?>" class="vg-calc-ns-card vg-synergy-bridge">
                                 <span class="vg-calc-ns-badge"><?php esc_html_e('Weather & Seasons', 'vietnamguide-premium'); ?></span>
-                                <strong><?php esc_html_e('Regional Climate Matrix', 'vietnamguide-premium'); ?></strong>
-                                <span class="vg-calc-ns-sub"><?php esc_html_e('Packing checklist & rainfall radar', 'vietnamguide-premium'); ?> &rarr;</span>
+                                <strong><?php esc_html_e('Weather & Best Time to Visit', 'vietnamguide-premium'); ?></strong>
+                                <span class="vg-calc-ns-sub"><?php esc_html_e('Monthly rainfall & regional temperatures', 'vietnamguide-premium'); ?> &rarr;</span>
                             </a>
                             <a href="<?php echo esc_url(home_url('/plan/vietnam-first-trip-planning-checklist/')); ?>" class="vg-calc-ns-card vg-synergy-bridge">
                                 <span class="vg-calc-ns-badge"><?php esc_html_e('Packing & Gear', 'vietnamguide-premium'); ?></span>
-                                <strong><?php esc_html_e('Route Packing Checklist', 'vietnamguide-premium'); ?></strong>
-                                <span class="vg-calc-ns-sub"><?php esc_html_e('24-item gear checklist with progress tracker', 'vietnamguide-premium'); ?> &rarr;</span>
+                                <strong><?php esc_html_e('Packing Checklist', 'vietnamguide-premium'); ?></strong>
+                                <span class="vg-calc-ns-sub"><?php esc_html_e('24-item trip prep checklist saved in your browser', 'vietnamguide-premium'); ?> &rarr;</span>
                             </a>
                         </div>
                     </div>
@@ -514,7 +514,7 @@ function vg_render_route_budget_widget(array $args = []): string
                 ],
                 'mode_b' => [
                     'key'        => 'midrange',
-                    'label'      => __('Flashpacker / Mid-Range Comfort', 'vietnamguide-premium'),
+                    'label'      => __('Mid-Range Comfort', 'vietnamguide-premium'),
                     'tag'        => __('Most Popular', 'vietnamguide-premium'),
                     'total_usd'  => 410,
                     'total_vnd'  => 10660000,
@@ -542,7 +542,7 @@ function vg_render_route_budget_widget(array $args = []): string
                 'mode_a' => [
                     'key'        => 'day_cruise',
                     'label'      => __('Day Cruise + Countryside', 'vietnamguide-premium'),
-                    'tag'        => __('Active Value', 'vietnamguide-premium'),
+                    'tag'        => __('Lower Cost', 'vietnamguide-premium'),
                     'total_usd'  => 210,
                     'total_vnd'  => 5460000,
                     'stay_usd'   => 68,
@@ -561,7 +561,7 @@ function vg_render_route_budget_widget(array $args = []): string
                 'mode_b' => [
                     'key'        => 'overnight_cruise',
                     'label'      => __('2D1N Boutique Overnight Cruise', 'vietnamguide-premium'),
-                    'tag'        => __('Signature Experience', 'vietnamguide-premium'),
+                    'tag'        => __('Overnight Cruise', 'vietnamguide-premium'),
                     'total_usd'  => 395,
                     'total_vnd'  => 10270000,
                     'stay_usd'   => 195,
@@ -588,7 +588,7 @@ function vg_render_route_budget_widget(array $args = []): string
                 'mode_a' => [
                     'key'        => 'backpacker',
                     'label'      => __('Backpacker / Sleeper Train & Hostels', 'vietnamguide-premium'),
-                    'tag'        => __('Smart Value', 'vietnamguide-premium'),
+                    'tag'        => __('Budget Option', 'vietnamguide-premium'),
                     'total_usd'  => 420,
                     'total_vnd'  => 10920000,
                     'stay_usd'   => 125,
@@ -607,7 +607,7 @@ function vg_render_route_budget_widget(array $args = []): string
                 'mode_b' => [
                     'key'        => 'midrange',
                     'label'      => __('Mid-Range Comfort / Boutique & 2 Flights', 'vietnamguide-premium'),
-                    'tag'        => __('Most Popular 10D Pace', 'vietnamguide-premium'),
+                    'tag'        => __('Most Popular', 'vietnamguide-premium'),
                     'total_usd'  => 940,
                     'total_vnd'  => 24440000,
                     'stay_usd'   => 380,
@@ -872,7 +872,11 @@ function vg_inject_cost_calculator_on_page(string $content): string
     if (strpos($content, 'vg-guide-hero') !== false) {
         $verdictPos = strpos($content, 'vg-concierge-verdict');
         if ($verdictPos !== false) {
-            $insertAt = strrpos(substr($content, 0, $verdictPos), '<!-- wp:group');
+            $beforeVerdict = substr($content, 0, $verdictPos);
+            $insertAt = strrpos($beforeVerdict, '<!-- wp:group');
+            if ($insertAt === false) {
+                $insertAt = strrpos($beforeVerdict, '<');
+            }
             if ($insertAt !== false) {
                 return substr($content, 0, $insertAt) . "\n\n" . $calculatorHtml . "\n\n" . substr($content, $insertAt);
             }

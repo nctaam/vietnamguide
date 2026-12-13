@@ -516,7 +516,7 @@ class TestThemeAssetsPipeline(unittest.TestCase):
 
         ge_css = (THEME_ASSETS / 'css' / 'guide-experience.css').read_text(encoding='utf-8')
         self.assertIn('.vg-guide-experience .vg-guide-hero-cover .vg-kicker', ge_css)
-        self.assertIn('color: var(--vg-gold-light, #f3d484);', ge_css)
+        self.assertIn('color: var(--vg-gold-light, #f2d58a);', ge_css)
 
         sub_css = (THEME_ASSETS / 'css' / 'subpages.css').read_text(encoding='utf-8')
         self.assertIn('.vg-entry-content:has(.vg-cost-calculator', sub_css)
@@ -829,9 +829,11 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         interactive_js = (THEME_ASSETS / 'js' / 'guide-interactive.js').read_text(encoding='utf-8')
         self.assertNotIn('#C99446', map_php)
         self.assertNotIn('#C99446', interactive_js)
+        self.assertNotIn('#B98739', map_php)
+        self.assertNotIn('#B98739', interactive_js)
         self.assertNotIn('Fraunces', map_php)
-        self.assertIn('#B98739', map_php)
-        self.assertIn('#B98739', interactive_js)
+        self.assertIn('#9E7028', map_php)
+        self.assertIn('#9E7028', interactive_js)
 
         # compile_route_registry --check must also fail closed when ops/route_registry.json has CRLF
         with tempfile.TemporaryDirectory() as tmpdir:
@@ -886,8 +888,8 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         homepage_css = (css_dir / 'homepage.css').read_text(encoding='utf-8')
         self.assertNotRegex(
             homepage_css,
-            r'\.vg-hero__search-button:hover,\s*\.vg-hero__search-button:focus-visible\s*\{\s*background:\s*var\(--vg-blue\)',
-            ".vg-hero__search-button:hover must visually change background from resting var(--vg-blue)",
+            r'\.vg-hero__search-button:hover,\s*\.vg-hero__search-button:focus-visible\s*\{\s*background:\s*var\(--vg-jade\)',
+            ".vg-hero__search-button:hover must visually change background from resting var(--vg-jade)",
         )
 
         # Stage 234: WCAG 2.2 AA hover contrast on share buttons (no #25d366 1.86:1 / #0088cc 3.83:1),
@@ -998,6 +1000,58 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         self.assertIn('.vg-guide-lede', ge_css)
         self.assertIn('.vg-guide-experience::before', ge_css.split('@media print')[1])
         self.assertIn('min-height: 0 !important;', ge_css.split('@media print')[1])
+
+    def test_design_v2_minimalist_plain_english_searchform_and_no_scroll_hide_traps(self):
+        """Design v2.0: Dedicated HTML5 searchform.php, html5 search-form theme support, zero opacity:0 scroll-hide traps on [data-vg-reveal], and zero AI-slop / concierge jargon across theme templates, CSS, and JS."""
+        theme_root = THEME_ASSETS.parent
+        searchform_php = theme_root / 'searchform.php'
+        self.assertTrue(searchform_php.is_file(), "Dedicated HTML5 searchform.php must exist")
+        searchform_txt = searchform_php.read_text(encoding='utf-8')
+        self.assertIn('class="search-form"', searchform_txt)
+        self.assertIn('class="search-field"', searchform_txt)
+        self.assertIn('class="search-submit"', searchform_txt)
+
+        functions_txt = (theme_root / 'functions.php').read_text(encoding='utf-8')
+        self.assertIn("add_theme_support('html5'", functions_txt)
+
+        hp_css = (THEME_ASSETS / 'css' / 'homepage.css').read_text(encoding='utf-8')
+        self.assertNotRegex(
+            hp_css,
+            r'\[data-vg-reveal\]\s*\{[^}]*opacity\s*:\s*0\b',
+            "homepage.css must not hide [data-vg-reveal] sections with opacity: 0",
+        )
+
+        ge_css = (THEME_ASSETS / 'css' / 'guide-experience.css').read_text(encoding='utf-8')
+        self.assertNotIn('Concierge Verdict', ge_css)
+        self.assertIn('content: "Key takeaway";', ge_css)
+        self.assertIn('content: "Practical tip";', ge_css)
+        self.assertIn('.vg-guide-article .vg-related-route-list li > :not(.vg-related-route-step)', ge_css)
+
+        rb_css = (THEME_ASSETS / 'css' / 'toolkit-route-budget.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-guide-article .vg-rb-btn-cta', rb_css)
+        gi_css = (THEME_ASSETS / 'css' / 'guide-interactive.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-entry-content .vg-dossier-btn', gi_css)
+
+        banned_ui_jargon = [
+            'Flashpacker',
+            'high-leverage friction',
+            'state persistence',
+            'Practical Concierge',
+            'Journey Archetype',
+            'Strategic Route Verdict',
+            'Camera & Elevation Details (EXIF)',
+        ]
+        scan_files = list(theme_root.rglob('*.php')) + list((THEME_ASSETS / 'js').glob('*.js')) + list((THEME_ASSETS / 'css').glob('*.css'))
+        for path in sorted(scan_files):
+            if path.name.endswith('.min.js') or path.name.endswith('.min.css'):
+                continue
+            txt = path.read_text(encoding='utf-8')
+            for phrase in banned_ui_jargon:
+                self.assertNotIn(
+                    phrase,
+                    txt,
+                    f"{path.relative_to(theme_root)} still contains banned UI jargon '{phrase}'",
+                )
 
 
 if __name__ == '__main__':

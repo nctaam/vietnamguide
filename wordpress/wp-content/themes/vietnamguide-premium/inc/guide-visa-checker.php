@@ -237,17 +237,17 @@ function vg_render_visa_checker_html(): string
     <section class="vg-visa-checker" id="vg-visa-checker" data-vg-config="<?php echo esc_attr((string) $vcConfig); ?>" aria-labelledby="vg-visa-checker-title">
         <div class="vg-vc-header">
             <div class="vg-vc-eyebrow">
-                <span class="vg-vc-badge-live"><?php esc_html_e('Official Visa & Entry Guide', 'vietnamguide-premium'); ?></span>
+                <span class="vg-vc-badge-live"><?php esc_html_e('2025–2028 Visa Rules', 'vietnamguide-premium'); ?></span>
                 <span class="vg-vc-meta">Updated: 2025–2028 Resolutions 44/NQ-CP, 229/NQ-CP, 127/NQ-CP &amp; 389/NQ-CP</span>
             </div>
-            <div id="vg-visa-checker-title" class="vg-vc-title" role="heading" aria-level="3">Interactive Vietnam Visa &amp; E-Visa Requirements Checker</div>
-            <p class="vg-vc-subtitle"><?php esc_html_e('Select your nationality and planned stay duration to verify entry rules, statutory visa fees, passport expiration requirements, and official immigration checkpoints.', 'vietnamguide-premium'); ?></p>
+            <div id="vg-visa-checker-title" class="vg-vc-title" role="heading" aria-level="3">Vietnam Visa &amp; E-Visa Checker</div>
+            <p class="vg-vc-subtitle"><?php esc_html_e('Select your passport and trip length to check visa-free limits, official e-visa fees, passport validity rules, and approved border gates.', 'vietnamguide-premium'); ?></p>
         </div>
 
         <noscript>
             <div class="vg-visa-noscript-card">
                 <p>2025–2028 Vietnam Visa Policy Summary (No-JavaScript Reference):</p>
-                <p>Interactive checker requires JavaScript. Authoritative statutory visa rules under Resolutions 44/NQ-CP, 229/NQ-CP, 127/NQ-CP &amp; 389/NQ-CP:</p>
+                <p>Interactive checker requires JavaScript. Current visa rules under Resolutions 44/NQ-CP, 229/NQ-CP, 127/NQ-CP &amp; 389/NQ-CP:</p>
                 <ul>
                     <li><strong>45-Day Unilateral Visa Exemption — 12 Core Countries (Res 44/NQ-CP, Mar 2025–Mar 2028):</strong> UK, Germany, France, Italy, Spain, Japan, South Korea, Russia, Sweden, Norway, Denmark, Finland.</li>
                     <li><strong>45-Day Tourism Visa Exemption — 12 European Countries (Res 229/NQ-CP, Aug 2025–Aug 2028):</strong> Switzerland, Netherlands, Belgium, Poland, Czech Republic, Hungary, Luxembourg, Romania, Slovakia, Slovenia, Bulgaria, Croatia (24 unilateral countries total).</li>
@@ -348,7 +348,7 @@ function vg_render_visa_checker_html(): string
                     <div class="vg-vc-cost-card">
                         <div class="vg-vc-cost-label">Official Visa Fee</div>
                         <div class="vg-vc-cost-amount" id="vg-vc-cost-amount">$0 USD</div>
-                        <div class="vg-vc-cost-sub" id="vg-vc-cost-sub">Statutory entry is fee-free. Commercial agencies charge $25–$80 USD for unnecessary processing.</div>
+                        <div class="vg-vc-cost-sub" id="vg-vc-cost-sub">Visa-free entry has no fee. Commercial agencies charge $25–$80 USD for unnecessary processing.</div>
                     </div>
                 </div>
             </div>
@@ -445,7 +445,7 @@ function vg_render_visa_checker_html(): string
                             <div class="vg-vc-spec-title">Portrait Photo (4x6 cm)</div>
                             <ul class="vg-vc-bullet-list">
                                 <li>Plain white background, no shadows</li>
-                                <li>Direct camera gaze, neutral expression</li>
+                                <li>Look straight at the camera with a neutral expression</li>
                                 <li>No eyeglasses, tinted lenses, or glare</li>
                                 <li>No hats or headwear (except religious)</li>
                             </ul>
@@ -537,33 +537,33 @@ function vg_render_visa_checker_html(): string
             <div class="vg-vc-next-steps vg-tool-synergy-bar" id="vg-vc-next-steps">
                 <div class="vg-vc-ns-head">
                     <span class="vg-vc-ns-icon">&rarr;</span>
-                    <div class="vg-vc-ns-title"><?php esc_html_e('Next Steps for Your Vietnam Journey', 'vietnamguide-premium'); ?></div>
+                    <div class="vg-vc-ns-title"><?php esc_html_e('More Planning Tools', 'vietnamguide-premium'); ?></div>
                 </div>
                 <div class="vg-vc-ns-grid">
                     <a href="<?php echo esc_url(home_url('/itineraries/')); ?>" class="vg-vc-ns-card vg-synergy-bridge" id="vg-vc-ns-itinerary">
                         <span class="vg-vc-ns-tag"><?php esc_html_e('Recommended Route', 'vietnamguide-premium'); ?></span>
                         <strong class="vg-vc-ns-name" id="vg-vc-ns-itinerary-title"><?php esc_html_e('Explore Itineraries', 'vietnamguide-premium'); ?></strong>
-                        <span class="vg-vc-ns-desc"><?php esc_html_e('Day-by-day routes matching your stay duration', 'vietnamguide-premium'); ?> &rarr;</span>
+                        <span class="vg-vc-ns-desc"><?php esc_html_e('Day-by-day routes matching your trip length', 'vietnamguide-premium'); ?> &rarr;</span>
                     </a>
                     <a href="<?php echo esc_url(home_url('/plan/vietnam-airport-arrival-checklist/')); ?>" class="vg-vc-ns-card vg-synergy-bridge" id="vg-vc-ns-airport">
                         <span class="vg-vc-ns-tag"><?php esc_html_e('Arrival Transit', 'vietnamguide-premium'); ?></span>
-                        <strong class="vg-vc-ns-name"><?php esc_html_e('Airport Transit Navigator', 'vietnamguide-premium'); ?></strong>
-                        <span class="vg-vc-ns-desc"><?php esc_html_e('Grab bays, metered taxi numbers & scam shields for HAN/SGN/DAD', 'vietnamguide-premium'); ?> &rarr;</span>
+                        <strong class="vg-vc-ns-name"><?php esc_html_e('Airport Arrivals Guide', 'vietnamguide-premium'); ?></strong>
+                        <span class="vg-vc-ns-desc"><?php esc_html_e('Grab pickup zones, official taxi numbers & fares for HAN, SGN & DAD', 'vietnamguide-premium'); ?> &rarr;</span>
                     </a>
                     <a href="<?php echo esc_url(home_url('/plan/vietnam-travel-cost/')); ?>" class="vg-vc-ns-card vg-synergy-bridge" id="vg-vc-ns-cost">
                         <span class="vg-vc-ns-tag"><?php esc_html_e('Budget Calculator', 'vietnamguide-premium'); ?></span>
                         <strong class="vg-vc-ns-name"><?php esc_html_e('Calculate Travel Budget', 'vietnamguide-premium'); ?></strong>
-                        <span class="vg-vc-ns-desc"><?php esc_html_e('Estimate hotel, food, and domestic transit', 'vietnamguide-premium'); ?> &rarr;</span>
+                        <span class="vg-vc-ns-desc"><?php esc_html_e('Estimate hotels, food, and domestic travel', 'vietnamguide-premium'); ?> &rarr;</span>
                     </a>
                     <a href="<?php echo esc_url(home_url('/plan/best-time-to-visit-vietnam/')); ?>" class="vg-vc-ns-card vg-synergy-bridge" id="vg-vc-ns-weather">
                         <span class="vg-vc-ns-tag"><?php esc_html_e('Weather & Seasons', 'vietnamguide-premium'); ?></span>
-                        <strong class="vg-vc-ns-name"><?php esc_html_e('Regional Climate Matrix', 'vietnamguide-premium'); ?></strong>
-                        <span class="vg-vc-ns-desc"><?php esc_html_e('12-month climate guide & rainfall patterns', 'vietnamguide-premium'); ?> &rarr;</span>
+                        <strong class="vg-vc-ns-name"><?php esc_html_e('Weather & Best Time to Visit', 'vietnamguide-premium'); ?></strong>
+                        <span class="vg-vc-ns-desc"><?php esc_html_e('12-month weather guide & monthly rainfall', 'vietnamguide-premium'); ?> &rarr;</span>
                     </a>
                     <a href="<?php echo esc_url(home_url('/plan/vietnam-first-trip-planning-checklist/')); ?>" class="vg-vc-ns-card vg-synergy-bridge" id="vg-vc-ns-packing">
                         <span class="vg-vc-ns-tag"><?php esc_html_e('Packing Checklist', 'vietnamguide-premium'); ?></span>
-                        <strong class="vg-vc-ns-name"><?php esc_html_e('Route Packing Checklist', 'vietnamguide-premium'); ?></strong>
-                        <span class="vg-vc-ns-desc"><?php esc_html_e('24-item interactive gear, documents & medical prep', 'vietnamguide-premium'); ?> &rarr;</span>
+                        <strong class="vg-vc-ns-name"><?php esc_html_e('Packing Checklist', 'vietnamguide-premium'); ?></strong>
+                        <span class="vg-vc-ns-desc"><?php esc_html_e('24-item gear, documents & medical prep list', 'vietnamguide-premium'); ?> &rarr;</span>
                     </a>
                 </div>
             </div>

@@ -237,7 +237,7 @@ class TestProductionStrictness(unittest.TestCase):
             self.assertIn(num, offline_html)
         self.assertIn("@media (prefers-reduced-motion: reduce)", offline_html)
         self.assertIn(":focus-visible", offline_html)
-        self.assertIn('content="#0e6f5c"', offline_html)
+        self.assertIn('content="#0b5d4e"', offline_html)
 
         # Web manifest shortcuts must use canonical /plan/vietnam-travel-cost/
         shortcut_urls = [s.get("url") for s in manifest.get("shortcuts", [])]
@@ -325,7 +325,7 @@ class TestProductionStrictness(unittest.TestCase):
         guide_content_php = (THEME_DIR / "inc" / "guide-content.php").read_text(encoding="utf-8")
 
         # 1. WCAG 2.2 AA light-surface text contrast tokens (zero low-contrast saffron/coral on light backgrounds)
-        self.assertIn("--vg-coral-text: #a43b27;", homepage_css)
+        self.assertIn("--vg-coral-text: #9e3321;", homepage_css)
         combined_ui_css = "\n".join([
             homepage_css,
             (THEME_DIR / "assets" / "css" / "search-404.css").read_text(encoding="utf-8"),
@@ -341,7 +341,7 @@ class TestProductionStrictness(unittest.TestCase):
             ".vg-search-badge--practical {\n  background: rgba(201, 95, 74, 0.12);\n  color: var(--vg-coral);",
         ):
             self.assertNotIn(bad_rule, combined_ui_css)
-        self.assertIn("color: var(--vg-gold-text, #7e5802);", guide_exp_css)
+        self.assertIn("color: var(--vg-gold-text, #74500b);", guide_exp_css)
 
         # 2. WAI-ARIA APG Tabs roving tabindex + Home/End across Map, Photo Dispatch & Field Desk
         self.assertGreaterEqual(interactive_js.count("e.key === 'Home'"), 3)

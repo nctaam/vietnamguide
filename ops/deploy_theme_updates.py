@@ -42,6 +42,8 @@ DEPLOY_FILES = [
      'wp-content/themes/vietnamguide-premium/inc/seo-runtime.php'),
     ('wordpress/wp-content/themes/vietnamguide-premium/search.php',
      'wp-content/themes/vietnamguide-premium/search.php'),
+    ('wordpress/wp-content/themes/vietnamguide-premium/searchform.php',
+     'wp-content/themes/vietnamguide-premium/searchform.php'),
     ('wordpress/wp-content/themes/vietnamguide-premium/front-page.php',
      'wp-content/themes/vietnamguide-premium/front-page.php'),
     ('wordpress/wp-content/themes/vietnamguide-premium/404.php',

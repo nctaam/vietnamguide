@@ -1,98 +1,123 @@
-# VietnamGuide Design System — Editorial Field Intelligence
+# VietnamGuide Design System (v2.0)
 
-## 1. Visual Theme & Atmosphere
-VietnamGuide is a premier travel intelligence platform delivering high-fidelity field guides, canonical route registries, and real-time interactive travel toolkits for explorers across Vietnam. 
+## 1. Design Direction
 
-The aesthetic philosophy is **"Editorial Field Intelligence"** — a fusion of high-end architectural monograph layout, National Geographic investigative field notes, and tactile Indochine warmth. The visual atmosphere is calm, authoritative, deeply legible, and free of generic AI-slop tropes.
+VietnamGuide is an independent travel guide for people planning a trip to Vietnam. The interface follows **Warm Editorial Minimalism**: calm paper surfaces, clear typography, generous spacing, flat 1px borders, and plain everyday English.
 
-- **Density:** Balanced to Focused Editorial (6/10) — generous breathing room for long-form narrative interspersed with high-density data matrices (cost estimates, transport timetables, visa requirements).
-- **Variance:** Asymmetric Editorial Rhythm (7/10) — offset columns, structured sticky reading spines, callout sidebars, and dual-axis comparison tables.
-- **Motion:** Weighted Spring Physics (5/10) — subtle, tactile micro-transitions (`cubic-bezier(0.16, 1, 0.3, 1)`) with zero layout thrashing and full respect for `prefers-reduced-motion`.
+Every element on the page must help a traveler read, compare, or plan. Anything decorative, repetitive, or vague is removed.
 
----
-
-## 2. Color Calibration & Palette Roles
-
-The color system draws from Vietnam's natural and architectural heritage: the deep navy of Ha Long Bay waters, the warm golden glow of Hoi An silk lanterns, the organic tone of handmade dó / rice paper, and the deep charcoal ink of classical woodblock prints.
-
-| Color Name | Hex Code | Role & Functional Usage |
-| :--- | :--- | :--- |
-| **Indochine Navy (Primary)** | `#0F2537` | Primary brand ink, display headlines, dark badge backgrounds, high-contrast borders |
-| **Saffron Gold (Accent)** | `#C99446` | Key action CTAs, focus indicators, highlight borders, active navigation pills |
-| **Rice Paper Canvas (Base)** | `#FAF8F5` | Primary background canvas, evoking organic handmade paper texture |
-| **Pure Alabaster (Surface)** | `#FFFFFF` | Card fills, elevated interactive toolkit surfaces, popover containers |
-| **Charcoal Ink (Text)** | `#1A202C` | Primary editorial body text, offering high contrast without pure black harshness |
-| **Muted Slate (Secondary)** | `#64748B` | Secondary descriptions, timestamps, author credits, and metadata tags |
-| **Whisper Border** | `rgba(15, 37, 55, 0.08)` | 1px hairline card borders, table dividers, and structural spines |
-| **Verified Emerald** | `#1E6B52` | Trust badges, visa-exempt indicators, live status indicators |
-| **Alert Amber** | `#B45309` | Caution callouts, monsoon season notices, advisory notes |
-
-### Banned Color Patterns
-- **No AI Purple / Neon Blue glows** — strictly no box-shadow glows or holographic gradients.
-- **No pure pitch black (`#000000`)** — always use Charcoal Ink (`#1A202C`).
-- **No oversaturated buttons** — gold saturation capped at 75%.
-- **Single accent discipline** — Saffron Gold (`#C99446`) is the only vibrant accent.
+- **Visual Rhythm:** Flat, document-style editorial layout with macro-whitespace and crisp 1px hairlines. No heavy drop shadows, no decorative gradients, no glowing badges, and no solid pitch-black or loud colored banner sections interrupting light pages.
+- **Single-Accent Discipline:** Warm paper monochrome (`#FAF9F6`, `#FFFFFF`, `#F3F1EC`, `#14181C`) paired with one primary brand accent (**Deep Jade `#0B5D4E`**) and muted semantic tones only where they carry meaning.
+- **Plain-English Copy Rule:** Write short, direct sentences in everyday English. Never use marketing clichés, corporate buzzwords, software jargon, or fake technical labels (`curated`, `telemetry`, `field desk`, `scam shield`, `concierge verdict`, `strategic overview`, `tariff ledger`, `state persistence`, `statutory`, `journey archetype`, `flashpacker`).
+- **Content-First Visibility:** Never hide primary page sections at `opacity: 0` behind scroll-reveal observers. Every section must be immediately readable on load, anchor jump, and print.
 
 ---
 
-## 3. Typographic Architecture
+## 2. Color System (WCAG 2.2 AA/AAA Verified)
 
-A calibrated tri-stack typography system designed specifically for bilingual and Vietnamese diacritic excellence:
+Every text foreground/background pair meets or exceeds WCAG 2.2 AA (`4.5:1` normal text, `3.0:1` UI controls), with primary reading surfaces exceeding WCAG AAA (`7.0:1`).
 
-1. **Display & Editorial Headlines:**
-   - **Font:** `Playfair Display`, serif with fallback to `Lora`, `Georgia`.
-   - **Characteristics:** Track-tight (`-0.02em` to `-0.01em`), optical sizing enabled, high stroke contrast.
-   - **Scale:** Fluid `clamp(1.75rem, 4vw, 2.75rem)` for H1 Hero; `clamp(1.35rem, 2.5vw, 1.85rem)` for H2 Sections.
+| Role | CSS Token | Hex / Value | Contrast Proof | Usage |
+| :--- | :--- | :--- | :--- | :--- |
+| **Canvas (Warm Paper)** | `--vg-paper` | `#FAF9F6` | Base | Primary page background |
+| **Card Surface** | `--vg-surface`, `--vg-white` | `#FFFFFF` | Base | Cards, toolkits, form inputs, tables |
+| **Quiet Tint** | `--vg-surface-tint` | `#F3F1EC` | Base | Subtle section alternation, table striping, callout fills |
+| **Hairline Border** | `--vg-limestone` | `#E4E0D8` | Structural | `1px` borders for cards, inputs, tables, dividers |
+| **Soft Divider** | `--vg-line` | `rgba(20, 24, 28, 0.11)` | Structural | Row dividers and header/footer hairlines |
+| **Primary Ink** | `--vg-ink` | `#14181C` | `16.9:1` on Paper, `17.8:1` on White | Headlines, body text, primary labels (never `#000000`) |
+| **Secondary Text** | `--vg-muted`, `--vg-guide-muted` | `#525860` | `7.18:1` on White, `6.82:1` on Paper | Metadata, captions, helper text, secondary copy |
+| **Primary Accent (Deep Jade)** | `--vg-jade` | `#0B5D4E` | `7.81:1` with White, `7.41:1` on Paper | Primary buttons, active states, links, positive verdicts |
+| **Deep Slate (Hover / Contrast)** | `--vg-blue`, `--vg-guide-forest` | `#122B3E` | `14.57:1` with White, `13.84:1` on Paper | Primary hover state, dark table headers, emphasis |
+| **Warm Bronze (UI Accent)** | `--vg-gold` | `#9E7028` | `4.15:1` on Paper (UI) | Focus outlines, subtle left callout hairlines, progress bar |
+| **Warm Bronze (Text)** | `--vg-gold-text` | `#74500B` | `7.25:1` on White, `6.89:1` on Paper | Small uppercase labels, warnings, amber badges |
+| **Light Gold (On Dark)** | `--vg-gold-light` | `#F2D58A` | `12.45:1` on Ink | Kickers and highlights over dark hero photography or footer |
+| **Alert Terracotta (Text)** | `--vg-coral-text`, `--vg-danger` | `#9E3321` | `7.12:1` on White, `6.76:1` on Paper | Errors, caution notes, high-risk storm/scam warnings |
+| **Alert Border** | `--vg-coral` | `#B84A37` | Decorative border only | Left-border accents for alert callouts |
 
-2. **Body & Reading Narrative:**
-   - **Font:** `Be Vietnam Pro`, sans-serif (system fallbacks: system-ui, -apple-system, sans-serif).
-   - **Characteristics:** Designed expressly for Vietnamese tone marks and Latin readability. Relaxed line-height (`1.65` to `1.75`), max line length 68 characters (`68ch`).
-   - **Size:** Base `1.0625rem` (17px) for desktop long-form reading, `1rem` (16px) for mobile.
-
-3. **Data, Costs & Metadata (Mono):**
-   - **Font:** `JetBrains Mono`, monospace (fallbacks: `SFMono-Regular`, `Consolas`, monospace).
-   - **Characteristics:** Tabular figures (`font-variant-numeric: tabular-nums`), slightly reduced size (`0.875rem` / 14px), uppercase tracking (`+0.05em`).
-   - **Usage:** VND/USD prices, route duration badges, weather temperature metrics, GPS coordinates, timestamps.
-
----
-
-## 4. Component Stylings & Behaviors
-
-### A. Canonical Guide Shell Hero
-- **Structure:** Clean asymmetric layout. Breadcrumb navigation -> Editorial metadata pill row (Author, Verified Date, Reading Time, Region Badge) -> Large serif title -> Executive summary lead paragraph.
-- **Micro-detail:** Subtle gold hairline accent on the left or top border of the lead callout box.
-
-### B. Sticky Reading Spine (TOC)
-- **Structure:** Left sidebar on desktop (min-width: 240px). Vertical subtle hairline (`rgba(15, 37, 55, 0.1)`).
-- **Active State:** Indochine Navy text with a solid 2px Saffron Gold left indicator, font weight 600.
-- **Reading Progress:** Smooth vertical track indicating scroll percentage through the article.
-
-### C. Interactive Toolkits (Shortcodes)
-- **Cost Calculator:** Segmented duration pills (3 days / 7 days / 14 days), travel style slider (Backpacker / Flashpacker / Luxury), instant breakdown cards with tabular currency figures.
-- **Visa Checker:** Passport nationality searchable dropdown, instantaneous exemption verdict badge (Emerald green "Visa-Free 45 Days" or Amber "E-Visa Required 90 Days"), official portal links.
-- **Season & Weather Matrix:** Month-by-month grid with dry/wet/shoulder season tonal tags, temperature spans, and storm warnings.
-- **Packing Checklist:** Interactive checkboxes with persistent local storage, categorized into Essentials, Electronics, Tropical Health, and Cultural Attire.
-
-### D. Tactile Interaction & Buttons
-- **Primary Button:** Indochine Navy background (`#0F2537`), white text, rounded corners (`8px`), 1px subtle gold outline on hover, micro-translation `translateY(-1px)`.
-- **Secondary / Ghost Button:** Transparent background, 1px whisper border, Charcoal Ink text, subtle slate background tint on hover.
-- **Minimum Tap Target:** `44px x 44px` on all mobile interactive elements.
+### Banned Color & Visual Patterns
+- No `#000000` body text or backgrounds.
+- No neon colors, AI purple/indigo glows, rainbow palettes, or decorative background gradients.
+- No raw hex literals inside component CSS outside `:root`, `var()` fallbacks, and `@media print`.
+- Never convey meaning by color alone; always pair status colors with explicit text labels or clear SVG icons.
 
 ---
 
-## 5. Mobile Field Experience (< 768px)
-- **Sticky Quick-Action Bottom Bar:** Floating dock with 4 primary touch points:
-  1. Jump to TOC / Quick Navigation.
-  2. Currency / Cost toggle.
-  3. Offline Save / Reading state.
-  4. Quick Share / Bookmark.
-- **Single-Column Collapse:** Sidebar TOC folds into a collapsible sheet / bottom drawer with high-contrast close button.
-- **Zero Horizontal Scroll:** All tables and matrices wrapped in responsive swipe containers with subtle fade-edge indicators.
+## 3. Typography & Scale
+
+System-first editorial typography with zero third-party font blocking (`0ms` FOIT, `0` layout shift) and clean Vietnamese diacritic rendering:
+
+1. **Display & Headings (`--vg-display`):**
+   - Stack: `'Newsreader', 'Playfair Display', 'Iowan Old Style', Georgia, serif`
+   - Optical sizing enabled, `text-wrap: balance`, tight negative tracking (`-0.025em` to `-0.03em`).
+   - Homepage Hero H1: `clamp(2.5rem, 5.2vw, 4.375rem)` (`40px–70px`), `line-height: 1.04`.
+   - Guide Cover H1: `clamp(2.125rem, 4.5vw, 3.625rem)` (`34px–58px`), `line-height: 1.08`.
+   - Section H2: `clamp(1.625rem, 2.6vw, 2.375rem)` (`26px–38px`), `line-height: 1.15`.
+   - Subsection H3 & Toolkit Titles: `clamp(1.25rem, 1.8vw, 1.5rem)` (`20px–24px`), `line-height: 1.25`.
+   - Sequential heading order is mandatory (`h1 -> h2 -> h3`). Toolkits injected inside guide pages never emit `<h2>` so they never pollute the article table of contents (`role="heading" aria-level="3"`).
+
+2. **Body & Interface (`--vg-body`):**
+   - Stack: `'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif`
+   - Desktop reading size: `17px` (`1.0625rem`); mobile: `16px` (`1rem`, prevents iOS input zoom).
+   - Line height: `1.65–1.72`; reading measure capped at `68ch` (`700px`).
+
+3. **Data & Tabular Numbers (`--vg-mono`):**
+   - Stack: `'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`
+   - Always enable `font-variant-numeric: tabular-nums` for prices (VND/USD), dates, durations, airport codes, and tables.
 
 ---
 
-## 6. Accessibility & Performance Guardrails (WCAG AAA)
-- **Contrast Ratios:** Charcoal `#1A202C` on Rice Paper `#FAF8F5` achieves **13.8:1** (exceeds WCAG AAA 7:1).
-- **Focus Rings:** High-visibility outline `2px solid var(--vg-gold)` with `2px` offset on all keyboard focus states (`:focus-visible`).
-- **Motion Restraint:** Full `@media (prefers-reduced-motion: reduce)` resets removing all transforms and transitions.
-- **Clean Semantic Markup:** Native `<article>`, `<aside>`, `<nav>`, `<section>`, `<header>`, `<table>` elements with descriptive ARIA attributes.
+## 4. Geometry, Spacing & Elevation
+
+### Consistent Border Radius (3 Tiers Only)
+- `--vg-radius-sm: 6px` — buttons, form inputs, selects, tabs, filter chips, small tags.
+- `--vg-radius-md: 10px` — cards, inner toolkit panels, callouts, dropdown menus, floating dock.
+- `--vg-radius-lg: 14px` — outer interactive toolkit containers and large media frames.
+- Avoid `0px` sharp buttons next to `9999px` pill buttons. Keep controls cohesive on the `6px`–`10px` scale.
+
+### Spacing Scale (4px / 8px Grid)
+- `--vg-space-1: 4px`, `--vg-space-2: 8px`, `--vg-space-3: 12px`, `--vg-space-4: 16px`, `--vg-space-5: 24px`, `--vg-space-6: 32px`, `--vg-space-7: 48px`, `--vg-space-8: 72px`.
+- Wide shell: `max-width: 1200px` (`--vg-wide`). Reading column: `max-width: 720px` (`--vg-reading`). Header height: `72px` (`--vg-header-height`).
+
+### Flat Elevation
+- Resting cards and toolkits use `border: 1px solid var(--vg-limestone)` on `#FFFFFF` with minimal or zero shadow (`--vg-shadow-sm: 0 1px 2px rgba(20, 24, 28, 0.04)`).
+- `--vg-shadow-md: 0 8px 24px rgba(20, 24, 28, 0.08)` is reserved strictly for floating overlays (megamenu, lightbox, QR dialog, floating dock, toast).
+
+---
+
+## 5. Layout Architecture & Components
+
+### A. Site Header & Navigation
+- Sticky `72px` top bar (`rgba(250, 249, 246, 0.94)` with subtle `12px` blur and `1px solid var(--vg-line)` border).
+- On the homepage hero, starts transparent with crisp white text over a dark top scrim, transitioning cleanly to paper on scroll.
+- Wordmark (`VietnamGuide.net`) + 5 top-level links (`Plan`, `Destinations`, `Itineraries`, `Compare`, `Costs`) + 1 primary button (`Plan your trip`, `6px` radius).
+- Search uses native HTML5 `<form class="search-form">` via `searchform.php` so the input and submit button always sit cleanly on one line.
+
+### B. Homepage Composition
+1. **Above-the-Fold Hero:** Full-bleed Ha Long Bay photo with dark readability scrim, H1, 1-sentence plain-English subtitle, inline search bar, and 4 quiet quick-topic links. Fits cleanly above the fold on both desktop (`1440x900`) and mobile (`390x844`).
+2. **Planning Tools:** 3 flat cards (Visa Checker, Trip Cost Calculator, Weather & Seasons) with plain descriptions and one clear fact per card.
+3. **Explore by Region:** Single `<h2>` section switching cleanly between the Vietnam regional map and regional photos/ticket prices (no duplicate nested headings, no fabricated EXIF specs).
+4. **Trip Length & Travel Style:** Compact 2-column hairline directory.
+5. **Popular Itineraries:** Numbered editorial rows (`01`–`04`).
+6. **Where to Go:** Sticky Hoi An photo beside 6 scannable destination summaries (`Best for` / `Skip if`).
+7. **Comparisons & Practical Guides:** Calm light sections (`#F3F1EC` and `#FFFFFF`) followed by a quiet, flat first-trip checklist banner above the charcoal footer.
+
+### C. Canonical Guide Shell
+- Breadcrumb trail -> Hero (photo cover with bottom-left gradient scrim, or clean typographic header) -> Inline text metadata (`Destination · 21 min read`) -> 3-column desktop reading spine (`176px` sticky TOC | `690px` article | `224px` right context card).
+- Single top reading progress hairline (`2px` warm bronze/jade). No progress bar on non-guide pages.
+- Callout blocks use plain labels (`Key takeaway`, `Practical tip`).
+- Compact floating dock (`Top`, `Sections`, `Tools`) appears after scrolling `280px` and clears any visible cookie banner dynamically.
+
+### D. Interactive Toolkits
+- All 6 toolkits (`Visa Checker`, `Cost Calculator`, `Season & Weather`, `Airport Arrivals`, `Itinerary Finder`, `Packing Checklist`) plus `Route Budget` share one flat visual grammar: `#FFFFFF` outer card (`1px solid var(--vg-limestone)`, `14px` radius), `#FAF9F6` inner panels (`10px` radius), serif `var(--vg-display)` titles, `6px` controls with `--vg-jade` active fills, `@container` responsive grids, `aria-live="polite"` announcements, URL query sync, and `<noscript>` fallbacks.
+- Auto-injected toolkits always insert **after** the rendered page hero/`<h1>`, never above the page headline.
+
+---
+
+## 6. Motion, Accessibility & Performance Guardrails
+
+- **Purposeful Motion Only:** Explicit property transitions (`150ms–200ms`, `cubic-bezier(0.23, 1, 0.32, 1)`). Zero `transition: all`, zero layout-triggering animations (`width`/`height`/`top`/`left`), hover transforms gated with `@media (hover: hover) and (pointer: fine)`.
+- **Reduced Motion:** `@media (prefers-reduced-motion: reduce)` disables non-essential motion and smooth scrolling globally.
+- **Touch Targets (WCAG 2.2 SC 2.5.8):** Primary actions and mobile controls `>= 44x44px`; compact inline utility links `>= 28px` height with spacing.
+- **Keyboard & Focus:** High-contrast `:focus-visible` ring (`2px solid var(--vg-jade)` + `2px` offset, or `--vg-gold-light` on dark surfaces); `scroll-margin-top` clears the sticky header so focused targets are never obscured.
+- **Icons:** Clean inline stroke SVGs (`1.75–2px` stroke, `aria-hidden="true"` when decorative). Zero emojis anywhere in UI templates, CSS, JS, or offline HTML.
+- **Performance & Print:** `CLS = 0.000`, `0px` horizontal overflow from `320px` to `1440px+`, `homepage.css <= 52 KB` raw, conditional per-toolkit CSS/JS enqueuing, clean monochrome `@media print` with all navigation/chrome suppressed.
