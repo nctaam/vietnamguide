@@ -5,7 +5,7 @@
   font-size: 18px;
   line-height: 1.72;
   color: var(--vg-ink);
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
 .vg-entry-content:has(.vg-cost-calculator),
@@ -125,6 +125,8 @@
   border-collapse: collapse;
   font-size: 15px;
   font-variant-numeric: tabular-nums;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 .vg-entry-content .wp-block-table table,
@@ -138,6 +140,17 @@
   border-bottom: 1px solid var(--vg-limestone);
   text-align: left;
   vertical-align: top;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.vg-entry-content th:first-child,
+.vg-entry-content td:first-child {
+  min-width: 124px;
+}
+
+.vg-entry-content td a {
+  overflow-wrap: break-word;
 }
 
 .vg-entry-content thead th,
@@ -249,6 +262,11 @@
 
 .vg-entry-content figure {
   margin: 32px 0;
+}
+
+.vg-entry-content > .wp-block-image,
+.vg-entry-content > figure:not(.wp-block-table) {
+  max-width: 820px;
 }
 
 .vg-entry-content figcaption,

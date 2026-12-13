@@ -1112,6 +1112,53 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         self.assertNotIn('Subscribe to VietnamGuide Field Notes', routing_php)
         self.assertNotIn('Submit to Editorial Desk', routing_php)
 
+    def test_design_v22_round3_table_wrap_verdict_dedup_2col_canvas_and_utility_purity(self):
+        """Design v2.2 Round 3: Prevent mid-word table column collapse, kill double Key takeaway headers, promote adaptive 2-column desktop canvas, compact 2-column related guides, floating warm cookie card, FAQ before Nearby stops, and clean utility/legal pages."""
+        theme_root = THEME_ASSETS.parent
+        css_dir = THEME_ASSETS / 'css'
+        inc_dir = theme_root / 'inc'
+
+        subpages_css = (css_dir / 'subpages.css').read_text(encoding='utf-8')
+        self.assertNotIn('overflow-wrap: anywhere;', subpages_css)
+        self.assertIn('overflow-wrap: normal;', subpages_css)
+        self.assertIn('min-width: 124px;', subpages_css)
+
+        ge_css = (css_dir / 'guide-experience.css').read_text(encoding='utf-8')
+        self.assertNotIn('overflow-wrap: anywhere;', ge_css)
+        self.assertIn('.vg-concierge-verdict:has(.vg-kicker)::before', ge_css)
+        self.assertIn('grid-template-columns: minmax(180px, 216px) minmax(0, 860px);', ge_css)
+        self.assertIn('grid-template-columns: repeat(2, minmax(0, 1fr));', ge_css)
+
+        hp_css = (css_dir / 'homepage.css').read_text(encoding='utf-8')
+        self.assertIn('width: min(calc(100% - 40px), 440px);', hp_css)
+        self.assertIn('box-shadow: var(--vg-shadow-md);', hp_css)
+
+        gi_css = (css_dir / 'guide-interactive.css').read_text(encoding='utf-8')
+        self.assertIn('scroll-snap-type: x proximity;', gi_css)
+
+        core_css = (css_dir / 'toolkit-core.css').read_text(encoding='utf-8')
+        self.assertRegex(
+            core_css,
+            r'\.vg-ref-summary,\s*\.vg-checklist-specs-summary,\s*details\[class\$="-ledger"\]\s*>\s*summary,\s*details\[class\$="-specs"\]\s*>\s*summary\s*\{[^}]*min-height:\s*44px;',
+        )
+
+        clusters_php = (inc_dir / 'seo-clusters.php').read_text(encoding='utf-8')
+        self.assertIn("'newsletter'", clusters_php)
+        self.assertIn('}, 35);', clusters_php)
+
+        guide_page_php = (theme_root / 'template-parts' / 'guide-page.php').read_text(encoding='utf-8')
+        self.assertIn("stripos($renderedBodyHtml, '<section class=\"vg-contextual-journey\"')", guide_page_php)
+
+        content_page_php = (theme_root / 'template-parts' / 'content-page.php').read_text(encoding='utf-8')
+        self.assertIn('$utilitySlugs', content_page_php)
+
+        content_php = (inc_dir / 'guide-content.php').read_text(encoding='utf-8')
+        self.assertIn('<p class="vg-kicker">Guide review</p>', content_php)
+        self.assertIn('<p class="vg-kicker">Sources checked</p>', content_php)
+
+        map_php = (inc_dir / 'guide-interactive-map.php').read_text(encoding='utf-8')
+        self.assertNotIn('Explore Da Nang & Hoi An Decisions', map_php)
+
 
 if __name__ == '__main__':
     unittest.main()

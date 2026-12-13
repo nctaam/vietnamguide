@@ -1,4 +1,4 @@
-# VietnamGuide Design System (v2.1)
+# VietnamGuide Design System (v2.2)
 
 ## 1. Design Direction
 
@@ -8,7 +8,7 @@ Every element on the page must help a traveler read, compare, or plan. Anything 
 
 - **Visual Rhythm:** Flat, document-style editorial layout with macro-whitespace and crisp 1px hairlines. No heavy drop shadows, no decorative gradients, no glowing badges, and no solid pitch-black or loud colored banner sections interrupting light pages.
 - **Single-Accent Discipline:** Warm paper monochrome (`#FAF9F6`, `#FFFFFF`, `#F3F1EC`, `#14181C`) paired with one primary brand accent (**Deep Jade `#0B5D4E`**) and muted semantic tones only where they carry meaning.
-- **Plain-English Copy Rule:** Write short, direct sentences in everyday English across all templates, toolkits, block patterns, MU-plugin shortcodes, forms, table captions, and runtime output. Never use marketing clichés, corporate buzzwords, software jargon, or fake technical labels (`curated`, `telemetry`, `field desk`, `scam shield`, `concierge verdict`, `strategic overview`, `tariff ledger`, `state persistence`, `statutory`, `journey archetype`, `flashpacker`, `decision dimension`, `pristine`, `sanctuary`, `immerse`, `next-step journey`). Legacy database kickers (such as `Concierge verdict`) are normalized at render time to plain English (`Key takeaway`).
+- **Plain-English Copy Rule:** Write short, direct sentences in everyday English across all templates, toolkits, block patterns, MU-plugin shortcodes, forms, table captions, and runtime output. Never use marketing clichés, corporate buzzwords, software jargon, or fake technical labels (`curated`, `telemetry`, `field desk`, `scam shield`, `concierge verdict`, `strategic overview`, `tariff ledger`, `state persistence`, `statutory`, `journey archetype`, `flashpacker`, `decision dimension`, `pristine`, `sanctuary`, `immerse`, `next-step journey`). Legacy database and immutable shortcode kickers (`Concierge verdict`, `Editorial proof`, `Source trail`, `Related decisions`) are normalized at render time to plain English (`Key takeaway`, `Guide review`, `Sources checked`, `Related guides`).
 - **One Primary Interactive Tool Per Page:** Never stack multiple full interactive toolkits above the same article. Each route injects at most **one** primary interactive tool relevant to that page's main task, linking quietly to sibling tools via the compact "More planning tools" strip.
 - **Content-First Visibility:** Never hide primary page sections at `opacity: 0` behind scroll-reveal observers, and never apply `content-visibility: auto` to interactive toolkits where it causes blank paint frames during scrolling or print/snapshot passes. Every section must be immediately readable on load, anchor jump, and print.
 
@@ -102,11 +102,15 @@ System-first editorial typography with zero third-party font blocking (`0ms` FOI
 6. **Where to Go:** Sticky Hoi An photo beside 6 scannable destination summaries (`Best for` / `Skip if`).
 7. **Comparisons & Practical Guides:** Calm light sections (`#F3F1EC` and `#FFFFFF`) followed by a quiet, flat first-trip checklist banner above the charcoal footer.
 
-### C. Canonical Guide Shell
-- Breadcrumb trail -> Hero (photo cover with bottom-left gradient scrim, or clean typographic header) -> Inline text metadata (`Destination · 21 min read`) -> 3-column desktop reading spine (`176px` sticky TOC | `690px` article | `224px` right context card).
+### C. Canonical Guide Shell & Utility Page Purity
+- Breadcrumb trail -> Hero (photo cover with bottom-weighted dark scrim for AAA white-text legibility, or clean typographic header) -> Inline text metadata (`Destination · 21 min read`) -> Adaptive desktop reading spine:
+  - Standard prose guides use the 3-column spine; guides containing comparison tables or interactive toolkits automatically promote to a clean **2-column editorial canvas** (`216px` sticky TOC | `860px` content canvas) on `>= 1101px`, keeping body prose capped at `700px` (`~68ch`) while giving tables and interactive toolkits +170px of horizontal breathing room with zero empty right-rail void and moving `.vg-guide-trust` into a compact horizontal summary bar beneath the article in natural DOM/Tab order.
+- Natural bottom-of-guide reading order: Article Body -> FAQ -> Share & Review Meta -> Compact 2-Column Related Guides -> Nearby Stops. Never inject FAQ sections after `Nearby stops`.
 - Single top reading progress hairline (`2px` warm bronze/jade). No progress bar on non-guide pages.
-- Callout blocks use plain labels (`Key takeaway`, `Practical tip`).
-- Compact floating dock (`Top`, `Sections`, `Tools`) appears after scrolling `280px` and clears any visible cookie banner dynamically.
+- Callout blocks use plain labels (`Key takeaway`, `Practical tip`), and CSS suppresses generated `::before` labels whenever an explicit `.vg-kicker`, `<h2>`, or `<h3>` is already present (zero duplicated `KEY TAKEAWAY / KEY TAKEAWAY` headers).
+- Compact floating dock (`Top`, `Sections`, `Tools`) appears after scrolling `280px`, clears any visible cookie notice dynamically, and suppresses the separate global `Back to top` button on guide pages.
+- **Utility & Legal Page Purity:** `/newsletter/`, `/contact/`, `/about/`, `/privacy-policy/`, `/terms-of-service/`, `/affiliate-disclosure/`, `/editorial-policy/`, and `/source-update-policy/` never inject travel-cluster `Nearby stops` cards or redundant `Share / Print` bars.
+- **Cookie Consent Notice:** Restrained floating Warm Editorial card (`#FFFFFF` surface, `1px solid var(--vg-limestone)`, `--vg-shadow-md`, Deep Jade `Accept all`, flat outline `Essential only`, `max-width: 440px` anchored bottom-left on desktop) — never a full-width pitch-black bar slicing across light parchment pages.
 
 ### D. Interactive Toolkits, Forms & Callouts
 - All 6 toolkits (`Visa Checker`, `Cost Calculator`, `Season & Weather`, `Airport Arrivals`, `Itinerary Finder`, `Packing Checklist`) plus `Route Budget` share one flat visual grammar: `#FFFFFF` outer card (`1px solid var(--vg-limestone)`, `14px` radius), `#FAF9F6` inner panels (`10px` radius), serif `var(--vg-display)` titles (`role="heading" aria-level="3"` — zero `<h2>` inside widgets), `6px` controls with `--vg-jade` active fills, `@container` responsive grids, dedicated `aria-live="polite"` status regions (never putting `aria-live` on entire result containers), URL query sync, and `<noscript>` fallbacks.
@@ -127,5 +131,5 @@ System-first editorial typography with zero third-party font blocking (`0ms` FOI
   - Visually hidden radios/checkboxes (such as Cost Calculator travel-style cards) surface `:focus-within` / `:focus-visible` on their visible container.
   - All dialogs, mobile drawers, popovers, lightboxes, and desktop megamenus support `Escape` dismissal, proper `aria-expanded` / `hidden` state, and focus trapping/restoration.
 - **Icons & Semantics:** Clean inline stroke SVGs (`1.75–2px` stroke) with `aria-hidden="true"` on every decorative icon/glyph. Zero emojis anywhere in UI templates, `<select>` options, CSS, JS, or offline HTML.
-- **Typography & Overflow Resilience:** Use `overflow-wrap: anywhere` on long URLs/codes, `font-variant-numeric: tabular-nums` on all price/data tables and counters, and `dvh` (with `vh` fallback) for modal max-heights.
+- **Typography, Data Tables & Overflow Resilience:** Never apply `overflow-wrap: anywhere` inside `<table>`, `<th>`, or `<td>` (which causes mid-word single-character column collapse). Use `overflow-wrap: break-word` on reading containers, `overflow-wrap: normal; word-break: normal;` on table cells (`break-word` on `td a` URLs only), `min-width: 120px` on first columns, `font-variant-numeric: tabular-nums` on all price/data tables and counters, horizontal scroll rails on mobile photo-switcher pills, and `dvh` (with `vh` fallback) for modal max-heights.
 - **Performance & Print:** `CLS = 0.000`, `0px` horizontal overflow from `320px` to `1440px+`, `homepage.css <= 52 KB` raw, conditional per-toolkit CSS/JS enqueuing, clean monochrome `@media print` with all navigation/chrome/filters suppressed.

@@ -803,6 +803,24 @@ function vg_normalize_legacy_editorial_copy(string $content): string
         );
     }
 
+    if (strpos($content, 'vg-proof-panel') !== false || strpos($content, 'vg-source-trail') !== false) {
+        $content = str_replace(
+            [
+                'aria-label="Editorial proof"',
+                '<p class="vg-kicker">Editorial proof</p>',
+                'aria-label="Source trail"',
+                '<p class="vg-kicker">Source trail</p>',
+            ],
+            [
+                'aria-label="Guide review"',
+                '<p class="vg-kicker">Guide review</p>',
+                'aria-label="Sources checked"',
+                '<p class="vg-kicker">Sources checked</p>',
+            ],
+            $content
+        );
+    }
+
     if (strpos($content, 'vg-related-routes') !== false) {
         $content = str_replace(
             [

@@ -120,6 +120,17 @@
   min-height: clamp(520px, 70svh, 780px);
 }
 
+.vg-guide-experience .vg-guide-hero-cover .wp-block-cover__background {
+  background: linear-gradient(180deg, rgba(20, 24, 28, 0.30) 0%, rgba(20, 24, 28, 0.56) 46%, rgba(20, 24, 28, 0.88) 100%) !important;
+  opacity: 1 !important;
+}
+
+.vg-guide-experience .vg-guide-hero-cover h1,
+.vg-guide-experience .vg-guide-hero-cover .vg-guide-title,
+.vg-guide-experience .vg-guide-hero-cover p {
+  text-shadow: 0 2px 16px rgba(20, 24, 28, 0.45);
+}
+
 .vg-guide-experience .vg-guide-hero-inner {
   width: min(calc(100% - 96px), var(--vg-wide));
   margin-inline: auto;
@@ -209,6 +220,35 @@
   width: min(calc(100% - 96px), var(--vg-spine-max, 1186px));
   margin-inline: auto;
   padding-block: clamp(56px, 7vw, 96px);
+}
+
+@media (min-width: 1101px) {
+  .vg-guide-spine:has(.vg-guide-article) {
+    grid-template-columns: minmax(180px, 216px) minmax(0, 860px);
+    gap: clamp(32px, 4vw, 52px);
+  }
+
+  .vg-guide-spine:has(.vg-guide-article) .vg-guide-trust {
+    position: static;
+    grid-column: 2;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+
+  .vg-guide-spine:has(.vg-guide-article) .vg-guide-trust > div {
+    border-bottom: 0;
+    border-right: 1px solid var(--vg-limestone);
+  }
+
+  .vg-guide-spine:has(.vg-guide-article) .vg-guide-trust > div:last-child {
+    border-right: 0;
+  }
+
+  .vg-guide-spine:has(.vg-guide-article) .vg-guide-article > p,
+  .vg-guide-spine:has(.vg-guide-article) .vg-guide-article > ul,
+  .vg-guide-spine:has(.vg-guide-article) .vg-guide-article > ol,
+  .vg-guide-spine:has(.vg-guide-article) .vg-guide-article > blockquote {
+    max-width: 700px;
+  }
 }
 
 .vg-guide-spine__toc {
@@ -334,7 +374,7 @@
 }
 
 .vg-guide-article {
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
 .vg-guide-article p {
@@ -547,7 +587,8 @@
 
 .vg-guide-article .vg-concierge-verdict:has(h2)::before,
 .vg-guide-article .vg-concierge-verdict:has(h3)::before,
-.vg-guide-article .vg-concierge-verdict:has(.wp-block-heading)::before {
+.vg-guide-article .vg-concierge-verdict:has(.wp-block-heading)::before,
+.vg-guide-article .vg-concierge-verdict:has(.vg-kicker)::before {
   content: none;
   display: none;
 }
@@ -617,7 +658,10 @@
 }
 
 .vg-guide-article .vg-related-route-list {
-  margin: clamp(24px, 3.5vw, 38px) 0 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+  margin: clamp(20px, 3vw, 28px) 0 0;
   padding: 0;
   border-top: 1px solid var(--vg-limestone);
   list-style: none;
@@ -625,10 +669,11 @@
 
 .vg-guide-article .vg-related-route-list li {
   display: grid;
-  grid-template-columns: 44px minmax(0, 1fr);
-  gap: 4px 16px;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 3px 10px;
   align-items: baseline;
-  padding-block: 16px;
+  align-content: start;
+  padding-block: 12px;
   border-bottom: 1px solid var(--vg-limestone);
 }
 
@@ -638,22 +683,23 @@
 
 .vg-guide-article .vg-related-route-note {
   color: var(--vg-guide-muted);
-  font-size: 15px;
-  line-height: 1.55;
+  font-size: 13.5px;
+  line-height: 1.48;
 }
 
 .vg-guide-article .vg-related-route-step {
   color: var(--vg-gold-text);
-  font-size: 12px;
+  font-family: var(--vg-mono, ui-monospace, monospace);
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: .08em;
+  letter-spacing: .04em;
 }
 
 .vg-guide-article .vg-related-route-list a {
-  font-family: var(--vg-display);
-  font-size: clamp(21px, 2.3vw, 28px);
+  font-family: var(--vg-body);
+  font-size: 16px;
   font-weight: 600;
-  line-height: 1.2;
+  line-height: 1.35;
   text-decoration: none;
   transition: color 160ms ease, transform 120ms cubic-bezier(0.23, 1, 0.32, 1);
 }
@@ -713,6 +759,8 @@
   margin: 0;
   border-collapse: collapse;
   font-variant-numeric: tabular-nums;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 .vg-guide-article .vg-decision-table__scroll > table,
@@ -722,6 +770,8 @@
   margin: 0;
   border-collapse: collapse;
   font-variant-numeric: tabular-nums;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 .vg-guide-article .vg-decision-table th,
@@ -734,6 +784,23 @@
   border-bottom: 1px solid var(--vg-limestone);
   text-align: left;
   vertical-align: top;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.vg-guide-article .vg-decision-table th:first-child,
+.vg-guide-article .vg-decision-table td:first-child,
+.vg-guide-article .vg-decision-table__scroll th:first-child,
+.vg-guide-article .vg-decision-table__scroll td:first-child,
+.vg-guide-article .wp-block-table th:first-child,
+.vg-guide-article .wp-block-table td:first-child {
+  min-width: 124px;
+}
+
+.vg-guide-article .vg-decision-table td a,
+.vg-guide-article .vg-decision-table__scroll td a,
+.vg-guide-article .wp-block-table td a {
+  overflow-wrap: break-word;
 }
 
 .vg-guide-article caption.vg-table-caption {
@@ -1207,7 +1274,8 @@
   .vg-guide-article .vg-guide-photo-grid,
   .vg-guide-article .vg-related-cards,
   .vg-guide-article .vg-route-family-grid,
-  .vg-guide-article .vg-travel-route-family {
+  .vg-guide-article .vg-travel-route-family,
+  .vg-guide-article .vg-related-route-list {
     grid-template-columns: 1fr;
   }
 

@@ -421,6 +421,8 @@ function vg_humanize_table_class(string $classAttr): string
         'vg-da-nang-hoi-an-matrix'                  => 'Da Nang vs Hoi An Beach, Heritage & Dining Comparison',
         'vg-sapa-transport-modes'                   => 'Hanoi to Sapa Transport Modes: Speed, Cost & Comfort Comparison',
         'vg-ha-giang-easy-rider-matrix'             => 'Ha Giang Loop Tour Modes: Easy Rider vs Self-Drive vs Private Car',
+        'vg-destinations-corridors'                 => 'Major Vietnam Routes & Travel Times',
+        'vg-plan-benchmarks'                        => 'Key Vietnam Planning Benchmarks',
     ];
 
     $classes = preg_split('/\s+/', trim($classAttr));

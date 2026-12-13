@@ -105,15 +105,26 @@ $pageTitle = (string) ($args['title'] ?? get_the_title());
         </div>
 
         <div class="vg-guide-article">
-            <?php echo $args['body_html']; ?>
             <?php
+            $renderedBodyHtml = (string) $args['body_html'];
             if (function_exists('vg_render_curated_faq_accordion')) {
                 $guideFaqUri = (string) wp_parse_url((string) ($args['permalink'] ?? ''), PHP_URL_PATH);
                 if ($guideFaqUri === '' && function_exists('vg_get_guide_path')) {
                     $guideFaqUri = vg_get_guide_path(get_post((int) ($args['post_id'] ?? 0)));
                 }
-                echo vg_render_curated_faq_accordion($guideFaqUri, (string) $args['body_html']);
+                $faqAccordionHtml = vg_render_curated_faq_accordion($guideFaqUri, $renderedBodyHtml);
+                if ($faqAccordionHtml !== '') {
+                    $journeyPos = stripos($renderedBodyHtml, '<section class="vg-contextual-journey"');
+                    if ($journeyPos !== false) {
+                        $renderedBodyHtml = substr($renderedBodyHtml, 0, $journeyPos)
+                            . $faqAccordionHtml . "\n"
+                            . substr($renderedBodyHtml, $journeyPos);
+                    } else {
+                        $renderedBodyHtml .= "\n" . $faqAccordionHtml;
+                    }
+                }
             }
+            echo $renderedBodyHtml;
             ?>
             <?php
             wp_link_pages([

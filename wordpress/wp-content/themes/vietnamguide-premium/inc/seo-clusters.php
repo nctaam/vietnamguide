@@ -1215,11 +1215,25 @@ add_filter('the_content', static function (string $content): string {
         $uri_path = strtolower(trim((string) parse_url($uri, PHP_URL_PATH), '/'));
     }
 
+    $non_travel_paths = [
+        'about',
+        'editorial-policy',
+        'privacy-policy',
+        'terms-of-service',
+        'source-update-policy',
+        'affiliate-disclosure',
+        'contact',
+        'newsletter',
+    ];
+    if ($uri_path !== '' && in_array($uri_path, $non_travel_paths, true)) {
+        return $content;
+    }
+
     $journeyHtml = vg_render_contextual_journey_html(null, $uri_path);
     if ($journeyHtml === '') {
         return $content;
     }
 
     return $content . "\n" . $journeyHtml;
-}, 30);
+}, 35);
 

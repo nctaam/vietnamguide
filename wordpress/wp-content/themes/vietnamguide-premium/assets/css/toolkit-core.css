@@ -196,7 +196,7 @@ details[class$="-specs"] {
   background: var(--vg-paper);
   border: 1px solid var(--vg-limestone);
   border-radius: var(--vg-radius-md);
-  padding: 0.9rem 1.1rem;
+  padding: 0.25rem 1.1rem;
 }
 
 .vg-ref-summary,
@@ -208,6 +208,8 @@ details[class$="-specs"] > summary {
   color: var(--vg-ink);
   font-size: 0.94rem;
   line-height: 1.4;
+  min-height: 44px;
+  padding: 0.65rem 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -226,8 +228,8 @@ details[class$="-specs"] > summary::-webkit-details-marker {
 .vg-ref-body,
 details[class$="-ledger"] > div,
 details[class$="-specs"] > div {
-  margin-top: 0.85rem;
-  padding-top: 0.75rem;
+  margin-top: 0.2rem;
+  padding: 0.75rem 0 0.85rem;
   border-top: 1px solid var(--vg-limestone);
 }
 

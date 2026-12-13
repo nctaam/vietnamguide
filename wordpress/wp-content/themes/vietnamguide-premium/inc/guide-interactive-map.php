@@ -64,7 +64,7 @@ function vg_get_regional_corridors_data(): array
             'microclimate_verdict' => 'Consistent sunshine and calm seas spring through mid-summer; heavy seasonal rainfall and high tides (triều cường) from October through late November.',
             'field_caution' => 'Low-lying quarters in Hội An Ancient Town face localized river flooding during late autumn monsoons. Confirm hotel elevations when booking October–November.',
             'primary_route_slug' => '/compare/da-nang-vs-hoi-an/',
-            'primary_route_label' => 'Explore Da Nang & Hoi An Decisions',
+            'primary_route_label' => 'Compare Da Nang & Hoi An',
             'coordinates' => ['x' => 192, 'y' => 249],
         ],
         'south-central-highlands' => [

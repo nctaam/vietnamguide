@@ -41,6 +41,20 @@ if (class_exists('WP_HTML_Tag_Processor')) {
                 ]);
                 ?>
             </div>
+            <?php
+            $currentSlug = strtolower((string) get_post_field('post_name'));
+            $utilitySlugs = [
+                'about',
+                'contact',
+                'newsletter',
+                'privacy-policy',
+                'terms-of-service',
+                'affiliate-disclosure',
+                'editorial-policy',
+                'source-update-policy',
+            ];
+            if (! in_array($currentSlug, $utilitySlugs, true)) :
+            ?>
             <div class="vg-share-bar">
                 <span class="vg-share-label"><?php esc_html_e('Share:', 'vietnamguide-premium'); ?></span>
                 <button type="button" class="vg-copy-link" data-vg-copy-link aria-label="<?php esc_attr_e('Copy page link to clipboard', 'vietnamguide-premium'); ?>">
@@ -52,6 +66,7 @@ if (class_exists('WP_HTML_Tag_Processor')) {
                     <span class="vg-print-guide__text"><?php esc_html_e('Print / Save PDF', 'vietnamguide-premium'); ?></span>
                 </button>
             </div>
+            <?php endif; ?>
         </article>
     </div>
 </section>

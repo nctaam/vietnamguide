@@ -287,7 +287,6 @@ img {
 .home .vg-site-header:not(.is-scrolled) :focus-visible,
 .vg-site-footer :focus-visible,
 .vg-site-footer .vg-wordmark:focus-visible,
-.vg-cookie-banner :focus-visible,
 .vg-hero__chip:focus-visible {
   outline: 2px solid var(--vg-gold-light);
   outline-offset: 2px;
@@ -1681,96 +1680,101 @@ body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top
   opacity: 1;
 }
 
-/* Cookie Consent Bar */
+/* Cookie Consent Card (Warm Editorial Floating Notice) */
 .vg-cookie-banner {
   display: none;
   position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
+  bottom: 20px;
+  left: 20px;
+  right: auto;
+  width: min(calc(100% - 40px), 440px);
   z-index: 99990;
-  background: var(--vg-ink);
-  color: var(--vg-white);
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
-  padding: 12px 24px;
+  background: var(--vg-white);
+  color: var(--vg-ink);
+  border: 1px solid var(--vg-limestone);
+  border-radius: var(--vg-radius-md);
+  box-shadow: var(--vg-shadow-md);
+  padding: 16px 18px;
   font-family: inherit;
   font-size: 13.5px;
-  line-height: 1.45;
+  line-height: 1.5;
   transition: opacity 200ms ease, transform 200ms var(--vg-ease-spring);
 }
 
 .vg-cookie-banner__inner {
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  max-width: var(--vg-wide);
-  margin: 0 auto;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
 }
 
 .vg-cookie-banner__text {
   margin: 0;
-  color: rgba(255, 255, 255, 0.86);
+  color: var(--vg-muted);
   font-size: 13.5px;
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
 .vg-cookie-banner__link {
-  color: var(--vg-gold-light);
+  color: var(--vg-jade);
   text-decoration: underline;
-  font-weight: 500;
+  text-underline-offset: 2px;
+  font-weight: 600;
 }
 
 .vg-cookie-banner__link:hover,
 .vg-cookie-banner__link:focus-visible {
-  color: var(--vg-white);
+  color: var(--vg-blue);
 }
 
 .vg-cookie-banner__actions {
   display: flex;
   align-items: center;
+  justify-content: flex-start;
   flex-shrink: 0;
   gap: 8px;
 }
 
 .vg-cookie-banner__btn--accept {
   min-height: 44px;
-  background: var(--vg-white);
-  color: var(--vg-ink);
+  background: var(--vg-jade);
+  color: var(--vg-white);
   font-weight: 600;
   font-size: 13.5px;
-  border: 1px solid var(--vg-white);
+  border: 1px solid var(--vg-jade);
   border-radius: var(--vg-radius-sm);
   padding: 8px 16px;
   cursor: pointer;
   white-space: nowrap;
-  transition: background-color 150ms ease;
+  transition: background-color 150ms ease, border-color 150ms ease;
 }
 
 .vg-cookie-banner__btn--accept:hover,
 .vg-cookie-banner__btn--accept:focus-visible {
-  background: var(--vg-paper);
+  background: var(--vg-blue);
+  border-color: var(--vg-blue);
+  color: var(--vg-white);
 }
 
 .vg-cookie-banner__btn--decline {
   min-height: 44px;
-  background: transparent;
-  color: rgba(255, 255, 255, 0.88);
-  font-weight: 500;
+  background: var(--vg-paper);
+  color: var(--vg-ink);
+  font-weight: 600;
   font-size: 13.5px;
-  border: 1px solid rgba(255, 255, 255, 0.34);
+  border: 1px solid var(--vg-limestone);
   border-radius: var(--vg-radius-sm);
   padding: 8px 14px;
   cursor: pointer;
   white-space: nowrap;
-  transition: color 150ms ease, border-color 150ms ease;
+  transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
 }
 
 .vg-cookie-banner__btn--decline:hover,
 .vg-cookie-banner__btn--decline:focus-visible {
-  color: var(--vg-white);
-  border-color: var(--vg-white);
+  background: var(--vg-white);
+  color: var(--vg-ink);
+  border-color: var(--vg-ink);
 }
 
 /* Honeypot Field Protection */
@@ -2077,7 +2081,11 @@ body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top
   }
 
   .vg-cookie-banner {
-    padding: 12px 16px max(12px, env(safe-area-inset-bottom, 12px));
+    left: 12px;
+    right: 12px;
+    bottom: max(12px, env(safe-area-inset-bottom, 12px));
+    width: auto;
+    padding: 14px 16px;
   }
 
   .vg-cookie-banner__inner {
@@ -2087,7 +2095,7 @@ body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top
   }
 
   .vg-cookie-banner__actions {
-    justify-content: flex-end;
+    justify-content: flex-start;
   }
 
   .vg-cookie-banner__btn--accept,
