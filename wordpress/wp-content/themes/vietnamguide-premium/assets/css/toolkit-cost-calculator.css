@@ -10,8 +10,6 @@
   min-height: 540px;
   box-sizing: border-box;
   container-type: inline-size;
-  contain-intrinsic-size: 1000px 680px;
-  content-visibility: auto;
 }
 
 .vg-calc-header {
@@ -167,7 +165,7 @@
   width: 100%;
   margin: 0;
   box-sizing: border-box;
-  height: 28px;
+  height: 44px;
   background: transparent;
   cursor: pointer;
 }
@@ -334,6 +332,12 @@
   border-color: var(--vg-jade);
   background: color-mix(in srgb, var(--vg-jade) 6%, var(--vg-white));
   box-shadow: 0 0 0 1px var(--vg-jade);
+}
+
+.vg-calc-style-card:focus-within {
+  outline: 2px solid var(--vg-jade);
+  outline-offset: 2px;
+  border-color: var(--vg-jade);
 }
 
 .vg-calc-radio {
@@ -673,6 +677,8 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
+  min-height: 44px;
+  padding-block: 6px;
   font-size: 12.5px;
   font-weight: 600;
   color: var(--vg-jade);
@@ -805,6 +811,7 @@
   width: 100%;
   border-collapse: collapse;
   font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
   line-height: 1.45;
   text-align: left;
 }
@@ -833,8 +840,8 @@
 .vg-calc-preset-chip:focus-visible,
 .vg-calc-currency-btn:focus-visible,
 .vg-calc-slider:focus-visible {
-  outline: 2px solid var(--vg-gold) !important;
-  outline-offset: 3px !important;
+  outline: 2px solid var(--vg-jade) !important;
+  outline-offset: 2px !important;
 }
 
 @media (max-width: 768px) {

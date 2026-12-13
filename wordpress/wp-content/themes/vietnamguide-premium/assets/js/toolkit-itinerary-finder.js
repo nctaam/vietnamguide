@@ -243,6 +243,8 @@
                     toast = document.createElement('div');
                     toast.id = 'vg-global-toast';
                     toast.className = 'vg-toast';
+                    toast.setAttribute('role', 'status');
+                    toast.setAttribute('aria-live', 'polite');
                     document.body.appendChild(toast);
                 }
                 toast.textContent = msg;
@@ -291,7 +293,7 @@
             if (qrBtnEl) {
                 qrBtnEl.addEventListener('click', function () {
                     if (typeof window.vgOpenQrModal === 'function') {
-                        window.vgOpenQrModal(window.location.href, ((document.getElementById('itinerary-finder') && document.getElementById('itinerary-finder').getAttribute('data-vg-qr-title')) || 'Vietnam Curated Route Itinerary'));
+                        window.vgOpenQrModal(window.location.href, ((document.getElementById('itinerary-finder') && document.getElementById('itinerary-finder').getAttribute('data-vg-qr-title')) || 'Vietnam Route Itinerary'));
                     }
                     if (typeof window.vgTrack === 'function') {
                         window.vgTrack('vg_share_plan', { tool: 'itinerary_finder', channel: 'qr_code' });

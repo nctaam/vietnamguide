@@ -238,7 +238,21 @@
 
   if (tocBtn) {
     tocBtn.addEventListener('click', function () {
-      var toc = typeof document.querySelector === 'function' ? document.querySelector('.vg-guide-spine__toc, .vg-guide-jump') : null;
+      var candidates = typeof document.querySelectorAll === 'function'
+        ? document.querySelectorAll('.vg-guide-spine__toc, .vg-guide-jump')
+        : [];
+      var toc = null;
+      for (var i = 0; i < candidates.length; i++) {
+        var el = candidates[i];
+        var cs = typeof window.getComputedStyle === 'function' ? window.getComputedStyle(el) : null;
+        if (!cs || (cs.display !== 'none' && cs.visibility !== 'hidden')) {
+          toc = el;
+          break;
+        }
+      }
+      if (!toc && typeof document.querySelector === 'function') {
+        toc = document.querySelector('.vg-guide-spine__toc, .vg-guide-jump');
+      }
       if (toc && typeof toc.scrollIntoView === 'function') {
         toc.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
       }
@@ -251,10 +265,13 @@
     toolsBtn.setAttribute('aria-expanded', String(isOpen));
     popover.style.display = isOpen ? 'block' : 'none';
     if (isOpen) {
+      popover.removeAttribute('hidden');
       var firstLink = popover.querySelector('.vg-dock-tool-link, .vg-dock-close');
       if (firstLink && typeof firstLink.focus === 'function') {
         firstLink.focus();
       }
+    } else {
+      popover.setAttribute('hidden', '');
     }
   }
 
@@ -283,9 +300,20 @@
     });
 
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && popover && popover.style && popover.style.display === 'block') {
+      if (!popover || !popover.style || popover.style.display !== 'block') {
+        return;
+      }
+      if (e.key === 'Escape') {
         toggleTools(false);
         if (toolsBtn && typeof toolsBtn.focus === 'function') toolsBtn.focus();
+      }
+    });
+
+    document.addEventListener('focusin', function (e) {
+      if (popover && popover.style && popover.style.display === 'block') {
+        if (!popover.contains(e.target) && (!toolsBtn || !toolsBtn.contains(e.target))) {
+          toggleTools(false);
+        }
       }
     });
   }

@@ -115,11 +115,10 @@ class TestInteractiveShortcodes(unittest.TestCase):
             )
 
     def test_target_slugs_in_auto_injection(self):
-        """Auto-injection functions must cover strategic high-intent routes."""
+        """Auto-injection functions must cover strategic high-intent routes with one primary tool per page."""
         # Visa checker targets
-        self.assertIn('vietnam-airport-arrival-checklist', self.contents['visa_checker'])
-        self.assertIn('vietnam-first-trip-planning-checklist', self.contents['visa_checker'])
         self.assertIn('vietnam-evisa', self.contents['visa_checker'])
+        self.assertIn('phu-quoc-visa-exemption-guide', self.contents['visa_checker'])
 
         # Season matrix targets
         self.assertIn('best-time-to-visit-vietnam', self.contents['season_matrix'])
@@ -138,11 +137,40 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertIn('vietnam-airport-arrival-checklist', self.contents['airport_navigator'])
         self.assertIn('transport-within-vietnam', self.contents['airport_navigator'])
         self.assertIn('safety-and-scams-in-vietnam', self.contents['airport_navigator'])
-        self.assertIn('vietnam-first-trip-planning-checklist', self.contents['airport_navigator'])
 
         # Packing checklist targets
         self.assertIn('vietnam-first-trip-planning-checklist', self.contents['packing_checklist'])
-        self.assertIn('vietnam-airport-arrival-checklist', self.contents['packing_checklist'])
+        self.assertIn('what-to-pack-for-vietnam-region-season', self.contents['packing_checklist'])
+
+    def test_zero_multi_toolkit_auto_injection_collisions(self):
+        """Design v2.1: Each route slug may auto-inject at most one primary interactive toolkit."""
+        slug_sets = {}
+        for key in [
+            'visa_checker',
+            'cost_calculator',
+            'airport_navigator',
+            'season_matrix',
+            'packing_checklist',
+            'itinerary_finder',
+        ]:
+            m = re.search(
+                r'function\s+vg_get_[a-z_]+_slugs\(\):\s*array\s*\{\s*return\s*\[(.*?)\];',
+                self.contents[key],
+                re.S,
+            )
+            self.assertIsNotNone(m, f"Could not find vg_get_*_slugs() in {key}")
+            slug_sets[key] = set(re.findall(r"'([a-z0-9-]+)'", m.group(1)))
+            self.assertGreater(len(slug_sets[key]), 0, f"Empty slug list in {key}")
+
+        keys = list(slug_sets.keys())
+        for i in range(len(keys)):
+            for j in range(i + 1, len(keys)):
+                overlap = sorted(slug_sets[keys[i]] & slug_sets[keys[j]])
+                self.assertEqual(
+                    overlap,
+                    [],
+                    f"Multi-toolkit auto-injection collision between {keys[i]} and {keys[j]}: {overlap}",
+                )
 
     def test_php_syntax_linter(self):
         """All modified PHP files must pass php -l syntax check."""
@@ -594,7 +622,8 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertIn("'vietnam-in-january'", self.contents['season_matrix'])
         self.assertIn("'vietnam-in-october'", self.contents['season_matrix'])
         self.assertIn("'hanoi-airport-to-old-quarter'", self.contents['airport_navigator'])
-        self.assertIn("'14-days-in-vietnam'", self.contents['itinerary_finder'])
+        self.assertIn("'north-to-south-vietnam-route'", self.contents['itinerary_finder'])
+        self.assertIn("'14-days-in-vietnam'", self.contents['cost_calculator'])
         self.assertIn("'money-cash-cards-atms'", self.contents['cost_calculator'])
         self.assertIn('vg_render_route_budget_widget', self.contents['cost_calculator'])
 
@@ -687,7 +716,7 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertIn('FPT Long Châu / Pharmacity / 113–115', pc_code)
         for slug in [
             'vietnam-plug-adapter-electricity-guide',
-            'vietnam-sim-card-airport-vs-city',
+            'vietnam-first-trip-planning-checklist',
             'vietnam-scooter-rental-checklist',
         ]:
             self.assertIn(f"'{slug}'", pc_code)
@@ -705,7 +734,6 @@ class TestInteractiveShortcodes(unittest.TestCase):
             'best-beaches-in-vietnam',
             'best-islands-in-vietnam',
             'vietnam-rice-terraces-guide',
-            'ha-long-bay-cruise-questions-before-booking',
             'cham-islands-day-trip-guide',
         ]:
             self.assertIn(f"'{slug}'", sm_code)
@@ -782,6 +810,7 @@ class TestInteractiveShortcodes(unittest.TestCase):
             'apps-for-vietnam-travel',
             'sim-esim-vietnam',
             'grab-taxi-scams-vietnam',
+            'safety-scams-vietnam',
         ]:
             self.assertIn(f"'{slug}'", self.contents['airport_navigator'])
 
@@ -809,11 +838,11 @@ class TestInteractiveShortcodes(unittest.TestCase):
 
         for slug in [
             'solo-female-travel-in-vietnam',
-            'safety-scams-vietnam',
             'scams-safety-vietnam',
             'vaccines-water-food-safety-vietnam',
             'vietnam-with-kids',
             'accessible-travel-vietnam',
+            'motorbike-rental-laws-vietnam',
         ]:
             self.assertIn(f"'{slug}'", self.contents['packing_checklist'])
 
@@ -823,10 +852,6 @@ class TestInteractiveShortcodes(unittest.TestCase):
             'south-to-north-vietnam-route',
             'how-many-days-in-vietnam',
             'sleeper-buses-in-vietnam',
-            'motorbike-rental-laws-vietnam',
-            'da-nang-to-hue-train-vs-car',
-            'ha-long-bay-day-trip-vs-overnight-cruise',
-            'vietnam-family-travel-guide',
         ]:
             self.assertIn(f"'{slug}'", self.contents['itinerary_finder'])
 
@@ -852,11 +877,16 @@ class TestInteractiveShortcodes(unittest.TestCase):
         self.assertIn('$validatedFingerprints', context_code)
         self.assertIn('$validatedFingerprints[$fingerprint] = true;', context_code)
 
-        # 4. Print button on standard pages
+        # 4. Print button on standard pages (CSP-clean delegated [data-vg-print], no inline onclick)
         content_page_path = os.path.join(THEME_DIR, 'template-parts', 'content-page.php')
         with open(content_page_path, 'r', encoding='utf-8') as f:
             content_page_code = f.read()
-        self.assertIn('data-vg-print onclick="window.print()"', content_page_code)
+        self.assertIn('data-vg-print', content_page_code)
+        self.assertNotIn('onclick="window.print()"', content_page_code)
+        footer_path = os.path.join(THEME_DIR, 'footer.php')
+        with open(footer_path, 'r', encoding='utf-8') as f:
+            footer_code = f.read()
+        self.assertIn('[data-vg-print]', footer_code)
 
         js_path = os.path.join(THEME_DIR, 'assets', 'js', 'guide-experience.js')
         with open(js_path, 'r', encoding='utf-8') as f:
@@ -1023,7 +1053,7 @@ class TestInteractiveShortcodes(unittest.TestCase):
         aio_path = os.path.join(THEME_DIR, 'inc', 'guide-aio.php')
         with open(aio_path, 'r', encoding='utf-8') as f:
             aio_code = f.read()
-        self.assertIn("'costs'        => 'Travel Cost & Budget Breakdowns'", aio_code)
+        self.assertIn("'costs'        => 'Travel Cost & Budget Guides'", aio_code)
 
         # 4. guide-interactive.js: initFieldDesk supports ArrowRight/ArrowLeft/Home/End and roving tabindex
         gi_path = os.path.join(THEME_DIR, 'assets', 'js', 'guide-interactive.js')
@@ -1063,8 +1093,8 @@ class TestInteractiveShortcodes(unittest.TestCase):
         aio_path = os.path.join(THEME_DIR, 'inc', 'guide-aio.php')
         with open(aio_path, 'r', encoding='utf-8') as f:
             aio_code = f.read()
-        self.assertEqual(aio_code.count("'costs'        => 'Travel Cost & Budget Breakdowns'"), 2)
-        self.assertIn("Strategic overview of Vietnam's top regions", aio_code)
+        self.assertEqual(aio_code.count("'costs'        => 'Travel Cost & Budget Guides'"), 2)
+        self.assertIn("Overview of Vietnam's main regions", aio_code)
 
         # 3. guide-analytics.php: QR modal focus restoration and fallback copy
         analytics_path = os.path.join(THEME_DIR, 'inc', 'guide-analytics.php')

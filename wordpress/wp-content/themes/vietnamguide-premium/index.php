@@ -37,24 +37,24 @@ get_header();
                             <?php if (is_single()) : ?>
                                 <aside class="vg-editorial-card" aria-label="<?php esc_attr_e('Editorial standards', 'vietnamguide-premium'); ?>">
                                     <div class="vg-editorial-card__badge">
-                                        <span class="vg-badge-icon" aria-hidden="true">&#10003;</span>
+                                        <span class="vg-badge-icon" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
                                         <?php esc_html_e('Independent & Regularly Updated', 'vietnamguide-premium'); ?>
                                     </div>
                                     <p class="vg-editorial-card__copy">
                                         <?php esc_html_e('Written and updated by the VietnamGuide team without sponsored listings. Prices, transport schedules, and entry rules are checked against official sources.', 'vietnamguide-premium'); ?>
                                     </p>
                                     <a href="<?php echo esc_url(vg_home_url('source-update-policy')); ?>" class="vg-editorial-card__link">
-                                        <?php esc_html_e('Read our source and update policy', 'vietnamguide-premium'); ?> &rarr;
+                                        <?php esc_html_e('Read our source and update policy', 'vietnamguide-premium'); ?> <span aria-hidden="true">&rarr;</span>
                                     </a>
                                 </aside>
                                 <div class="vg-share-bar">
                                     <span class="vg-share-label"><?php esc_html_e('Share:', 'vietnamguide-premium'); ?></span>
                                     <button type="button" class="vg-copy-link" data-vg-copy-link aria-label="<?php esc_attr_e('Copy link to clipboard', 'vietnamguide-premium'); ?>">
-                                        <span class="vg-copy-link__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span>
+                                        <span class="vg-copy-link__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span>
                                         <span class="vg-copy-link__text"><?php esc_html_e('Copy link', 'vietnamguide-premium'); ?></span>
                                     </button>
-                                    <button type="button" class="vg-print-guide" data-vg-print onclick="window.print()" aria-label="<?php esc_attr_e('Print or save this page as PDF', 'vietnamguide-premium'); ?>">
-                                        <span class="vg-print-guide__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span>
+                                    <button type="button" class="vg-print-guide" data-vg-print aria-label="<?php esc_attr_e('Print or save this page as PDF', 'vietnamguide-premium'); ?>">
+                                        <span class="vg-print-guide__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span>
                                         <span class="vg-print-guide__text"><?php esc_html_e('Print / Save PDF', 'vietnamguide-premium'); ?></span>
                                     </button>
                                 </div>

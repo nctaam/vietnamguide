@@ -904,7 +904,7 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         self.assertIn('min-height: 44px;', homepage_css)
         ge_css = (css_dir / 'guide-experience.css').read_text(encoding='utf-8')
         self.assertRegex(ge_css, r'\.vg-breadcrumb-item a\s*\{[^}]*min-height:\s*28px;')
-        self.assertRegex(gi_css, r'\.vg-dispatch-link\s*\{[^}]*min-height:\s*32px;')
+        self.assertRegex(gi_css, r'\.vg-dispatch-link\s*\{[^}]*min-height:\s*44px;')
 
     def test_stage235_wcag22_targets_overlay_clearance_and_minimalist_polish(self):
         """Stage 235: WCAG 2.2 SC 2.5.8 target sizes, desktop/mobile dock & back-to-top clearance above cookie banner, verdict double-heading suppression, front-page H2 hierarchy, and anti-AI-slop 404 copy."""
@@ -927,8 +927,8 @@ class TestThemeAssetsPipeline(unittest.TestCase):
         self.assertNotIn('.vg-guide-trust > div:active', ge_css)
         self.assertRegex(subpages_css, r'\.vg-copy-link,\s*\.vg-print-guide\s*\{[^}]*min-height:\s*44px;')
         self.assertRegex(rb_css, r'\.vg-rb-btn-guide\s*\{[^}]*min-height:\s*28px;')
-        self.assertRegex(calc_css, r'\.vg-calc-slider\s*\{[^}]*height:\s*28px;')
-        self.assertRegex(vc_css, r'\.vg-vc-slider\s*\{[^}]*height:\s*28px;')
+        self.assertRegex(calc_css, r'\.vg-calc-slider\s*\{[^}]*height:\s*44px;')
+        self.assertRegex(vc_css, r'\.vg-vc-slider\s*\{[^}]*height:\s*44px;')
         self.assertNotIn('border-radius: 20px;', core_css)
 
         php_404 = (theme_root / '404.php').read_text(encoding='utf-8')
@@ -1052,6 +1052,65 @@ class TestThemeAssetsPipeline(unittest.TestCase):
                     txt,
                     f"{path.relative_to(theme_root)} still contains banned UI jargon '{phrase}'",
                 )
+
+    def test_design_v21_round2_wcag22_forms_zero_emojis_and_antislop(self):
+        """Design v2.1 Round 2: WCAG 2.2 focus-not-obscured scroll padding, dark focus rings, styled live forms & callouts, zero flag emojis, no content-visibility paint traps in toolkits, and clean PHP renderers."""
+        theme_root = THEME_ASSETS.parent
+        css_dir = THEME_ASSETS / 'css'
+        js_dir = THEME_ASSETS / 'js'
+        inc_dir = theme_root / 'inc'
+
+        hp_css = (css_dir / 'homepage.css').read_text(encoding='utf-8')
+        self.assertIn('scroll-padding-top: calc(var(--vg-header-height) + 20px);', hp_css)
+        self.assertIn('scroll-padding-bottom: 84px;', hp_css)
+        self.assertIn('touch-action: manipulation;', hp_css)
+
+        subpages_css = (css_dir / 'subpages.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-entry-content:has(.vg-interactive-map-desk)', subpages_css)
+        self.assertIn('.vg-entry-content:has(.vg-photo-dispatch)', subpages_css)
+        self.assertIn('.vg-conversion-desk', subpages_css)
+        self.assertIn('.vg-callout', subpages_css)
+        self.assertIn('font-variant-numeric: tabular-nums;', subpages_css)
+
+        calc_css = (css_dir / 'toolkit-cost-calculator.css').read_text(encoding='utf-8')
+        self.assertIn('.vg-calc-style-card:focus-within', calc_css)
+
+        for tk_css in sorted(css_dir.glob('toolkit-*.css')):
+            if tk_css.name.endswith('.min.css'):
+                continue
+            self.assertNotIn(
+                'content-visibility: auto',
+                tk_css.read_text(encoding='utf-8'),
+                f"{tk_css.name} must not use content-visibility: auto (causes blank viewport gaps)",
+            )
+
+        gi_js = (js_dir / 'guide-interactive.js').read_text(encoding='utf-8')
+        self.assertIn("getElementById('regions')", gi_js)
+
+        visa_php = (inc_dir / 'guide-visa-checker.php').read_text(encoding='utf-8')
+        self.assertIsNone(
+            re.search(r'[\U0001F1E6-\U0001F1FF]', visa_php),
+            "guide-visa-checker.php must not contain flag emojis",
+        )
+
+        for php_file in sorted(inc_dir.glob('*.php')):
+            txt = php_file.read_text(encoding='utf-8')
+            self.assertIsNone(
+                re.search(r"esc_html_e\([^)]*&rarr;", txt),
+                f"{php_file.name} double-escapes &rarr; inside esc_html_e()",
+            )
+
+        content_php = (inc_dir / 'guide-content.php').read_text(encoding='utf-8')
+        self.assertIn('function vg_normalize_legacy_editorial_copy', content_php)
+
+        runtime_php = (inc_dir / 'seo-runtime.php').read_text(encoding='utf-8')
+        self.assertNotIn('Decision Dimension', runtime_php)
+        self.assertNotIn('Authoritative Guidance', runtime_php)
+
+        routing_php = (inc_dir / 'guide-routing.php').read_text(encoding='utf-8')
+        self.assertNotIn('QUARTERLY DISPATCH', routing_php)
+        self.assertNotIn('Subscribe to VietnamGuide Field Notes', routing_php)
+        self.assertNotIn('Submit to Editorial Desk', routing_php)
 
 
 if __name__ == '__main__':

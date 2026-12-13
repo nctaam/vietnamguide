@@ -9,8 +9,6 @@
   max-width: 1200px;
   min-height: 540px;
   box-sizing: border-box;
-  contain-intrinsic-size: 1000px 680px;
-  content-visibility: auto;
 }
 
 .vg-an-header {
@@ -696,8 +694,15 @@
   color: var(--vg-muted);
 }
 
+.vg-guide-article a.vg-an-step-link,
+.vg-entry-content a.vg-an-step-link {
+  text-decoration: none;
+  font-weight: 400;
+  color: var(--vg-ink);
+}
+
 .vg-an-chip:focus-visible {
-  outline: 2px solid var(--vg-gold) !important;
+  outline: 2px solid var(--vg-jade) !important;
   outline-offset: 2px !important;
 }
 

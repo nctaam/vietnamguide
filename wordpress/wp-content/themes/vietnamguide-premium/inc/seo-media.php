@@ -290,7 +290,7 @@ function vg_resolve_discover_image_object(?string $uriPath = null): array
                                 $alt = $processor->get_attribute('alt');
                                 $caption = (is_string($alt) && trim($alt) !== '')
                                     ? trim($alt)
-                                    : ($post->post_title !== '' ? (string) $post->post_title : 'Vietnam Travel Field Guide');
+                                    : ($post->post_title !== '' ? (string) $post->post_title : 'VietnamGuide');
                                 return [
                                     'url'     => $src,
                                     'width'   => $w,
@@ -512,8 +512,8 @@ function vg_enhance_content_images(string $content): string
             $basename = $path !== null && $path !== '' ? pathinfo($path, PATHINFO_FILENAME) : '';
             $cleanAlt = trim(preg_replace('/[_-]+/', ' ', preg_replace('/^\d+px-/', '', $basename)));
             $generatedAlt = $cleanAlt !== ''
-                ? ucwords($cleanAlt) . ' - Vietnam Travel Field Guide'
-                : 'Vietnam Travel Logistics & Advisory Overview';
+                ? ucwords($cleanAlt) . ' - VietnamGuide'
+                : 'Vietnam travel planning overview';
             $processor->set_attribute('alt', esc_attr($generatedAlt));
         }
     }

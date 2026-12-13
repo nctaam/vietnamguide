@@ -122,7 +122,7 @@ var rawDataEl = document.getElementById('vg-season-matrix-raw-data');
 
             // Update WhatsApp and Telegram share links dynamically
             var shareUrl = window.location.href;
-            var shareMsg = 'Vietnam Weather & Climate Briefing for ' + m.name + ' (' + m.season_label + '): ' + m.verdict + ' Full matrix: ' + shareUrl;
+            var shareMsg = 'Vietnam weather in ' + m.name + ' (' + m.season_label + '): ' + m.verdict + ' Full guide: ' + shareUrl;
             var waBtn = document.getElementById('vg-sm-share-wa');
             var tgBtn = document.getElementById('vg-sm-share-tg');
             if (waBtn) waBtn.href = 'https://api.whatsapp.com/send?text=' + encodeURIComponent(shareMsg);
@@ -258,6 +258,7 @@ var rawDataEl = document.getElementById('vg-season-matrix-raw-data');
 
                 var arrow = document.createElement('span');
                 arrow.className = 'vg-sm-route-arrow';
+                arrow.setAttribute('aria-hidden', 'true');
                 arrow.innerHTML = '&rarr;';
 
                 card.appendChild(title);
@@ -337,11 +338,17 @@ var rawDataEl = document.getElementById('vg-season-matrix-raw-data');
             var routePanel = document.getElementById('vg-sm-route-panel');
 
             modeBtns.forEach(function (btn, idx) {
+                btn.setAttribute('tabindex', btn.getAttribute('aria-selected') === 'true' ? '0' : '-1');
                 btn.addEventListener('click', function () {
                     var m = btn.getAttribute('data-mode');
-                    modeBtns.forEach(function (b) { b.classList.remove('is-active'); b.setAttribute('aria-selected', 'false'); });
+                    modeBtns.forEach(function (b) {
+                        b.classList.remove('is-active');
+                        b.setAttribute('aria-selected', 'false');
+                        b.setAttribute('tabindex', '-1');
+                    });
                     btn.classList.add('is-active');
                     btn.setAttribute('aria-selected', 'true');
+                    btn.setAttribute('tabindex', '0');
 
                     if (m === 'route') {
                         if (monthPanel) monthPanel.hidden = true;
@@ -358,6 +365,10 @@ var rawDataEl = document.getElementById('vg-season-matrix-raw-data');
                         targetIdx = (idx + 1) % modeBtns.length;
                     } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
                         targetIdx = (idx - 1 + modeBtns.length) % modeBtns.length;
+                    } else if (e.key === 'Home') {
+                        targetIdx = 0;
+                    } else if (e.key === 'End') {
+                        targetIdx = modeBtns.length - 1;
                     }
                     if (targetIdx !== -1) {
                         e.preventDefault();
@@ -380,17 +391,17 @@ var rawDataEl = document.getElementById('vg-season-matrix-raw-data');
                     var southTemp = isFahrenheit ? m.south.temp_f : m.south.temp_c;
 
                     var text = [
-                        'Vietnam Travel Climate & Packing Briefing (VietnamGuide.net)',
-                        '==========================================================',
+                        'Vietnam Weather & Packing Summary (VietnamGuide.net)',
+                        '====================================================',
                         'Month: ' + m.name + ' (' + m.season_label + ')',
-                        'Verdict: ' + m.verdict,
+                        'Summary: ' + m.verdict,
                         '',
-                        'REGIONAL BREAKDOWN:',
+                        'REGIONAL WEATHER:',
                         '- North Vietnam: ' + northTemp + ' (' + m.north.status + ') - Swimming: ' + m.north.swimming,
                         '- Central Vietnam: ' + centralTemp + ' (' + m.central.status + ') - Sea: ' + m.central.swimming,
                         '- South Vietnam: ' + southTemp + ' (' + m.south.status + ') - Islands: ' + m.south.swimming,
                         '',
-                        'FESTIVAL RADAR:',
+                        'HOLIDAYS & EVENTS:',
                         '- ' + m.radar.event + ': ' + m.radar.note,
                         '',
                         'PACKING CHECKLIST FOR ' + m.name.toUpperCase() + ':',
@@ -407,11 +418,16 @@ var rawDataEl = document.getElementById('vg-season-matrix-raw-data');
                     var summaryStr = text.join('\n');
                     if (navigator.clipboard && navigator.clipboard.writeText) {
                         navigator.clipboard.writeText(summaryStr).then(function () {
-                            var originalHtml = copyBtn.innerHTML;
+                            if (!copyBtn.dataset.vgOrigHtml) {
+                                copyBtn.dataset.vgOrigHtml = copyBtn.innerHTML;
+                            }
+                            if (copyBtn._vgCopyTimer) {
+                                clearTimeout(copyBtn._vgCopyTimer);
+                            }
                             copyBtn.classList.add('is-copied');
                             copyBtn.innerHTML = '<span>Copied to Clipboard!</span>';
-                            setTimeout(function () {
-                                copyBtn.innerHTML = originalHtml;
+                            copyBtn._vgCopyTimer = setTimeout(function () {
+                                copyBtn.innerHTML = copyBtn.dataset.vgOrigHtml;
                                 copyBtn.classList.remove('is-copied');
                             }, 2200);
                         }).catch(function () {
@@ -437,6 +453,8 @@ var rawDataEl = document.getElementById('vg-season-matrix-raw-data');
                     toast = document.createElement('div');
                     toast.id = 'vg-global-toast';
                     toast.className = 'vg-toast';
+                    toast.setAttribute('role', 'status');
+                    toast.setAttribute('aria-live', 'polite');
                     document.body.appendChild(toast);
                 }
                 toast.textContent = msg;

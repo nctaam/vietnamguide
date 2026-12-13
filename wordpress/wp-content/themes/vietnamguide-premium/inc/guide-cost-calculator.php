@@ -120,7 +120,7 @@ function vg_render_cost_calculator_html(): string
                                     <span class="vg-calc-style-name"><?php esc_html_e('Mid-Range Comfort', 'vietnamguide-premium'); ?> <span class="vg-calc-tag-rec"><?php esc_html_e('Popular', 'vietnamguide-premium'); ?></span></span>
                                     <span class="vg-calc-style-rate">~$80 / day</span>
                                 </div>
-                                <span class="vg-calc-style-desc"><?php esc_html_e('3-4 Star boutique hotels, mix of local bistros & street eats, Grab cars, curated small group day tours.', 'vietnamguide-premium'); ?></span>
+                                <span class="vg-calc-style-desc"><?php esc_html_e('3–4 star boutique hotels, local restaurants and street food, Grab rides, and small-group day tours.', 'vietnamguide-premium'); ?></span>
                             </div>
                         </label>
 
@@ -164,7 +164,7 @@ function vg_render_cost_calculator_html(): string
             </div>
 
             <!-- Right Column: Live Results & Visual Breakdown -->
-            <div class="vg-calc-results" role="status" aria-live="polite">
+            <div class="vg-calc-results">
                 <div class="vg-calc-summary-card">
                     <div class="vg-calc-summary-header">
                         <span class="vg-calc-summary-badge"><?php esc_html_e('Estimated Budget', 'vietnamguide-premium'); ?></span>
@@ -186,7 +186,7 @@ function vg_render_cost_calculator_html(): string
                             <span class="vg-bar-label-item"><span class="vg-bar-dot vg-dot-transit"></span> <?php esc_html_e('Transit', 'vietnamguide-premium'); ?></span>
                             <span class="vg-bar-label-item"><span class="vg-bar-dot vg-dot-tours"></span> <?php esc_html_e('Activities', 'vietnamguide-premium'); ?></span>
                         </div>
-                        <div class="vg-calc-bar" role="progressbar" aria-label="<?php echo esc_attr__('Cost breakdown by category', 'vietnamguide-premium'); ?>" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                        <div class="vg-calc-bar" role="img" aria-label="<?php echo esc_attr__('Cost breakdown by category', 'vietnamguide-premium'); ?>">
                             <div class="vg-bar-segment vg-seg-stay" id="vg-bar-stay" style="width: 30%;"></div>
                             <div class="vg-bar-segment vg-seg-food" id="vg-bar-food" style="width: 31%;"></div>
                             <div class="vg-bar-segment vg-seg-transit" id="vg-bar-transit" style="width: 25%;"></div>
@@ -701,7 +701,7 @@ function vg_render_route_budget_widget(array $args = []): string
                         <span class="vg-bar-label-item"><span class="vg-bar-dot vg-dot-transit"></span> <?php esc_html_e('Transit', 'vietnamguide-premium'); ?></span>
                         <span class="vg-bar-label-item"><span class="vg-bar-dot vg-dot-tours"></span> <?php esc_html_e('Passes', 'vietnamguide-premium'); ?></span>
                     </div>
-                    <div class="vg-rb-bar" role="progressbar" aria-label="<?php echo esc_attr__('Route cost distribution', 'vietnamguide-premium'); ?>" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                    <div class="vg-rb-bar" role="img" aria-label="<?php echo esc_attr__('Route cost distribution', 'vietnamguide-premium'); ?>">
                         <div class="vg-bar-segment vg-seg-stay" id="<?php echo esc_attr($uid); ?>-bar-stay" style="width: <?php echo esc_attr((string) $initStayPct); ?>%;"></div>
                         <div class="vg-bar-segment vg-seg-food" id="<?php echo esc_attr($uid); ?>-bar-food" style="width: <?php echo esc_attr((string) $initFoodPct); ?>%;"></div>
                         <div class="vg-bar-segment vg-seg-transit" id="<?php echo esc_attr($uid); ?>-bar-transit" style="width: <?php echo esc_attr((string) $initTransPct); ?>%;"></div>
@@ -709,7 +709,14 @@ function vg_render_route_budget_widget(array $args = []): string
                     </div>
                 </div>
 
-                <ul class="vg-rb-items-list" id="<?php echo esc_attr($uid); ?>-items-list"></ul>
+                <ul class="vg-rb-items-list" id="<?php echo esc_attr($uid); ?>-items-list">
+                    <?php foreach (($initMode['items'] ?? []) as $item) : ?>
+                        <li class="vg-rb-item">
+                            <span class="vg-rb-item-name"><?php echo esc_html((string) ($item['name'] ?? '')); ?></span>
+                            <span class="vg-rb-item-amount">$<?php echo esc_html(number_format_i18n((int) round((float) ($item['usd'] ?? 0)))); ?></span>
+                        </li>
+                    <?php endforeach; ?>
+                </ul>
             </div>
         </div>
 

@@ -49,7 +49,15 @@
 .vg-vc-ns-card,
 .vg-calc-ns-card,
 .vg-finder-tk-card,
-.vg-sm-bridge-card {
+.vg-sm-bridge-card,
+.vg-guide-article a.vg-vc-ns-card,
+.vg-guide-article a.vg-calc-ns-card,
+.vg-guide-article a.vg-finder-tk-card,
+.vg-guide-article a.vg-sm-bridge-card,
+.vg-entry-content a.vg-vc-ns-card,
+.vg-entry-content a.vg-calc-ns-card,
+.vg-entry-content a.vg-finder-tk-card,
+.vg-entry-content a.vg-sm-bridge-card {
   display: flex;
   flex-direction: column;
   gap: 5px;
@@ -58,6 +66,7 @@
   border: 1px solid var(--vg-limestone);
   border-radius: var(--vg-radius-md);
   text-decoration: none;
+  font-weight: 400;
   color: var(--vg-ink);
   transition: background-color 160ms ease, border-color 160ms ease;
   box-sizing: border-box;
@@ -84,7 +93,7 @@
 .vg-finder-tk-card:focus-visible,
 .vg-sm-bridge-card:focus-visible,
 .vg-synergy-bridge:focus-visible {
-  outline: 2px solid var(--vg-gold);
+  outline: 2px solid var(--vg-jade);
   outline-offset: 2px;
 }
 
@@ -131,13 +140,15 @@
   border-top: 1px solid var(--vg-limestone);
 }
 
-.vg-btn-share {
+.vg-btn-share,
+.vg-guide-article a.vg-btn-share,
+.vg-entry-content a.vg-btn-share {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  min-height: 36px;
-  padding: 6px 13px;
-  font-size: 0.82rem;
+  min-height: 44px;
+  padding: 8px 14px;
+  font-size: 0.84rem;
   font-weight: 600;
   border-radius: var(--vg-radius-sm);
   text-decoration: none;
@@ -186,8 +197,6 @@ details[class$="-specs"] {
   border: 1px solid var(--vg-limestone);
   border-radius: var(--vg-radius-md);
   padding: 0.9rem 1.1rem;
-  content-visibility: auto;
-  contain-intrinsic-size: auto 72px;
 }
 
 .vg-ref-summary,
@@ -378,13 +387,13 @@ details[class$="-specs"] table tbody th {
 .vg-qr-close {
   background: var(--vg-surface-tint);
   border: none;
-  width: 32px;
-  height: 32px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--vg-radius-sm);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.2rem;
+  font-size: 1.3rem;
   color: var(--vg-muted);
   cursor: pointer;
   transition: background-color 0.15s ease, color 0.15s ease;

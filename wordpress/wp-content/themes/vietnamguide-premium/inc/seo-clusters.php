@@ -63,7 +63,7 @@ function vg_get_travel_clusters_registry(): array
                     'url'     => '/destinations/ha-long-bay-travel-guide/',
                     'transit' => '2.5 hrs via Expressway',
                     'badge'   => 'Limestone Karst Cruise',
-                    'desc'    => 'Overnight luxury cruising, sea kayaking among karst towers, and emerald waters.',
+                    'desc'    => 'Overnight bay cruises, sea kayaking among limestone islands, and sheltered coves.',
                 ],
                 [
                     'name'    => 'Ninh Binh (Trang An & Tam Coc)',
@@ -77,7 +77,7 @@ function vg_get_travel_clusters_registry(): array
                     'url'     => '/destinations/sapa-travel-guide/',
                     'transit' => '5.5 hrs via Express Highway',
                     'badge'   => 'Highland Rice Terraces',
-                    'desc'    => 'Spectacular Fansipan peaks, ethnic hill-tribe villages, and high-altitude trekking.',
+                    'desc'    => 'Fansipan cable car views, highland ethnic villages, and valley trekking.',
                 ],
             ],
         ],
@@ -139,11 +139,11 @@ function vg_get_travel_clusters_registry(): array
                     'desc'    => 'Hiking coastal rainforest trails, rock climbing limestone crags, and Cat Co cliff sunsets.',
                 ],
                 [
-                    'name'    => 'Bai Tu Long Bay Pristine Karsts',
+                    'name'    => 'Bai Tu Long Bay',
                     'url'     => '/destinations/bai-tu-long-bay-guide/',
-                    'transit' => '1.5 hrs luxury cruise transfer',
-                    'badge'   => 'Pristine Karst Bay',
-                    'desc'    => 'Serene uncrowded waters, Thien Canh Son cave, and tranquil kayaking.',
+                    'transit' => '1.5 hrs cruise transfer',
+                    'badge'   => 'Quieter Bay',
+                    'desc'    => 'Uncrowded limestone channels, Thien Canh Son cave, and calm kayaking routes.',
                 ],
             ],
         ],
@@ -188,7 +188,7 @@ function vg_get_travel_clusters_registry(): array
                     'url'     => '/destinations/ha-long-bay-travel-guide/',
                     'transit' => '3 hrs via Highway 10',
                     'badge'   => 'Marine Karsts',
-                    'desc'    => 'Direct highway transit from rice valleys to overnight luxury karst cruising.',
+                    'desc'    => 'Direct highway transfer from rice valleys to overnight bay cruises.',
                 ],
                 [
                     'name'    => 'Phong Nha Cave Kingdom',
@@ -209,7 +209,7 @@ function vg_get_travel_clusters_registry(): array
                     'url'     => '/destinations/pu-luong-travel-guide/',
                     'transit' => '3 hrs via scenic highway',
                     'badge'   => 'Terraced Eco Valley',
-                    'desc'    => 'Escape crowds into lush terraced rice valleys, traditional stilt houses, and natural bamboo waterwheels.',
+                    'desc'    => 'Quiet terraced rice valleys, stilt-house lodges, and bamboo waterwheels.',
                 ],
             ],
         ],
@@ -274,15 +274,15 @@ function vg_get_travel_clusters_registry(): array
                     'name'    => 'Cham Islands Marine Biosphere',
                     'url'     => '/destinations/cham-islands-travel-guide/',
                     'transit' => '30 min speedboat from Cua Dai',
-                    'badge'   => 'Marine Sanctuary',
-                    'desc'    => 'Coral reef snorkeling, quiet sandy coves, and fresh island seafood on an offshore retreat.',
+                    'badge'   => 'Marine Reserve',
+                    'desc'    => 'Coral reef snorkeling, quiet sandy coves, and fresh island seafood on an offshore day trip.',
                 ],
                 [
                     'name'    => 'Phong Nha Caves & Karsts',
                     'url'     => '/destinations/phong-nha-travel-guide/',
                     'transit' => '4 hrs north of Hue via Rail/Bus',
-                    'badge'   => 'Cave Kingdom',
-                    'desc'    => 'Venture underground into cavernous river grottos, Paradise Cave, and Son Doong expedition territory.',
+                    'badge'   => 'Cave National Park',
+                    'desc'    => 'River caves, Paradise Cave boardwalks, and guided jungle caving routes.',
                 ],
             ],
         ],
@@ -340,8 +340,8 @@ function vg_get_travel_clusters_registry(): array
                     'name'    => 'Phu Quoc Tropical Island',
                     'url'     => '/destinations/phu-quoc-travel-guide/',
                     'transit' => '55 min flight from SGN',
-                    'badge'   => 'Island Sanctuary',
-                    'desc'    => 'Powder-white beaches, sunset cocktails, night market seafood, and seaside luxury.',
+                    'badge'   => 'Island Beaches',
+                    'desc'    => 'Sandy beaches, coastal resorts, night market seafood, and a 30-day direct-flight visa exemption.',
                 ],
                 [
                     'name'    => 'Ho Chi Minh City Gateway',
@@ -393,7 +393,7 @@ function vg_get_travel_clusters_registry(): array
                     'name'    => 'Ha Giang Extreme Loop',
                     'url'     => '/destinations/ha-giang-loop-planning-guide/',
                     'transit' => '6 hrs via QL279 Mountain Road',
-                    'badge'   => 'Highland Frontier',
+                    'badge'   => 'Mountain Loop',
                     'desc'    => 'Ride through Ma Pi Leng pass, Dong Van Karst Plateau, and rugged ethnic frontiers.',
                 ],
                 [
@@ -429,7 +429,7 @@ function vg_get_travel_clusters_registry(): array
 
         'coastal_islands' => [
             'id'                 => 'coastal_islands',
-            'name'               => 'Coastal & Island Sanctuaries',
+            'name'               => 'Coastal & Island Destinations',
             'hub'                => 'Phu Quoc & Con Dao',
             'hub_url'            => '/destinations/phu-quoc-travel-guide/',
             'destination_schema' => [
@@ -448,9 +448,9 @@ function vg_get_travel_clusters_registry(): array
                 ],
             ],
             'trip_schema' => [
-                'name'         => 'Vietnam Coastal & Island Sanctuary Hop',
-                'description'  => 'A relaxing journey linking tranquil coastal bays in Quy Nhon with the turquoise waters and marine national parks of Phu Quoc and Con Dao.',
-                'tourist_type' => ['Beach lovers', 'Honeymooners', 'Marine life enthusiasts'],
+                'name'         => 'Vietnam Coastal & Island Route',
+                'description'  => 'A coastal route linking quiet bays in Quy Nhon with the beaches and marine national parks of Phu Quoc and Con Dao.',
+                'tourist_type' => ['Beach lovers', 'Couples', 'Marine life enthusiasts'],
                 'stops'        => [
                     ['name' => 'Phu Quoc Island', 'url' => '/destinations/phu-quoc-travel-guide/'],
                     ['name' => 'Con Dao Archipelago', 'url' => '/destinations/con-dao-travel-guide/'],
@@ -458,30 +458,30 @@ function vg_get_travel_clusters_registry(): array
                 ],
             ],
             'action_schema' => [
-                'name'   => 'Explore Island & Coastal Sanctuaries',
+                'name'   => 'Explore Island & Coastal Routes',
                 'method' => 'Coastal Domestic Flights & Speed Ferry Transfers',
             ],
             'journey_links' => [
                 [
-                    'name'    => 'Phu Quoc Tropical Island',
+                    'name'    => 'Phu Quoc Island',
                     'url'     => '/destinations/phu-quoc-travel-guide/',
                     'transit' => '55 min flight from SGN',
-                    'badge'   => 'Tropical Sanctuary',
-                    'desc'    => 'Powder-white beaches, sunset cocktails, night market seafood, and seaside luxury.',
+                    'badge'   => 'Island Beaches',
+                    'desc'    => 'Sandy beaches, coastal resorts, night market seafood, and a 30-day direct-flight visa exemption.',
                 ],
                 [
-                    'name'    => 'Con Dao Protected Archipelago',
+                    'name'    => 'Con Dao Archipelago',
                     'url'     => '/destinations/con-dao-travel-guide/',
                     'transit' => 'Flight via SGN or Tran De ferry (Can Tho)',
-                    'badge'   => 'Eco Sanctuary',
-                    'desc'    => 'Pristine marine national park, green sea turtle nesting grounds, and secluded serenity.',
+                    'badge'   => 'National Park',
+                    'desc'    => 'Protected marine national park, seasonal sea turtle nesting beaches, and quiet bays.',
                 ],
                 [
-                    'name'    => 'Quy Nhon Turquoise Coast',
+                    'name'    => 'Quy Nhon Coast',
                     'url'     => '/destinations/quy-nhon-travel-guide/',
                     'transit' => '1 hr flight or coastal train',
-                    'badge'   => 'Untouched Coast',
-                    'desc'    => 'Uncrowded sandy bays, fresh seaside fishing shacks, and ancient Cham cliff towers.',
+                    'badge'   => 'Quieter Coast',
+                    'desc'    => 'Uncrowded sandy bays, seaside fishing villages, and Cham cliff towers.',
                 ],
                 [
                     'name'    => 'Ly Son Volcanic Island',
@@ -542,8 +542,8 @@ function vg_get_travel_clusters_registry(): array
                     'name'    => 'Mang Den Pine Plateau',
                     'url'     => '/destinations/mang-den-travel-guide/',
                     'transit' => '2.5 hrs northeast of Pleiku via QL14 & QL24',
-                    'badge'   => 'Pristine Eco Plateau',
-                    'desc'    => 'Misty pine forests, cool year-round climate, untouched waterfalls, and serene mountain homestays.',
+                    'badge'   => 'Pine Plateau',
+                    'desc'    => 'Cool-climate pine forests, local waterfalls, and quiet mountain stays.',
                 ],
                 [
                     'name'    => 'Buon Ma Thuot Coffee Capital',
@@ -618,8 +618,8 @@ function vg_get_travel_clusters_registry(): array
                     'name'    => 'Paradise Cave & Dark Cave',
                     'url'     => '/destinations/phong-nha-travel-guide/',
                     'transit' => '30 mins via National Park Loop Road',
-                    'badge'   => 'Karst Wonder',
-                    'desc'    => 'Walk through 1km of soaring cathedral stalactites in Paradise Cave, then zipline and kayak at Dark Cave.',
+                    'badge'   => 'National Park',
+                    'desc'    => 'Walk the 1 km illuminated boardwalk in Paradise Cave, then zipline and kayak at Dark Cave.',
                 ],
                 [
                     'name'    => 'Dong Hoi Coastal Gateway',
@@ -769,10 +769,10 @@ function vg_get_travel_clusters_registry(): array
                     'desc'    => 'Southeast Asia\'s largest border waterfall, boat on the Quay Son river, and explore stalactite caverns.',
                 ],
                 [
-                    'name'    => 'Ba Be Lake Pristine Waters',
+                    'name'    => 'Ba Be Lake',
                     'url'     => '/destinations/ba-be-lake-travel-guide/',
                     'transit' => '3.5 hrs southwest of Cao Bang via scenic mountain pass',
-                    'badge'   => 'Alpine Lake Sanctuary',
+                    'badge'   => 'Freshwater Lake',
                     'desc'    => 'Kayak through limestone gorges, stay with Tay families in Pac Ngoi stilt houses, and swim in clear freshwater.',
                 ],
                 [
@@ -786,7 +786,7 @@ function vg_get_travel_clusters_registry(): array
                     'name'    => 'Mai Chau & Pu Luong Terraces',
                     'url'     => '/destinations/where-to-stay-in-mai-chau/',
                     'transit' => '3.5 hrs southwest of Hanoi via QL6',
-                    'badge'   => 'Valley Sanctuary',
+                    'badge'   => 'Rural Valley',
                     'desc'    => 'Cycle through White Thai villages, emerald rice paddies, and connect south into Pu Luong Nature Reserve.',
                 ],
                 [
@@ -808,7 +808,7 @@ function vg_get_travel_clusters_registry(): array
                 'addressRegion' => 'Vietnam',
                 'geo'          => ['latitude' => 16.0544, 'longitude' => 108.2022],
                 'name'         => 'Vietnam',
-                'description'  => 'An extraordinary Southeast Asian destination blending 3,200 km of coastline, UNESCO World Heritage treasures, limestone karst bays, and globally renowned culinary culture.',
+                'description'  => 'A Southeast Asian destination with 3,200 km of coastline, UNESCO heritage towns, limestone karst bays, and regional street food.',
                 'wikidata'     => 'https://www.wikidata.org/wiki/Q881',
                 'wikipedia'    => 'https://en.wikipedia.org/wiki/Vietnam',
                 'tourist_type' => ['Cultural tourism', 'Nature & adventure', 'Culinary exploration', 'Heritage tourism'],
@@ -854,7 +854,7 @@ function vg_get_travel_clusters_registry(): array
                     'url'     => '/destinations/da-nang-travel-guide/',
                     'transit' => '1.2 hr flight from North/South',
                     'badge'   => 'Heritage & Beaches',
-                    'desc'    => 'Immerse in lantern-lit Hoi An, imperial palaces in Hue, and sandy beaches in Da Nang.',
+                    'desc'    => 'Lantern-lit streets in Hoi An, imperial palaces in Hue, and sandy beaches in Da Nang.',
                 ],
                 [
                     'name'    => 'Southern Riverine Route',
@@ -1114,12 +1114,12 @@ function vg_render_contextual_journey_html(?array $cluster = null, string $curre
 
     ob_start();
     ?>
-    <section class="vg-contextual-journey" aria-label="<?php esc_attr_e('Next-step journey destinations', 'vietnamguide-premium'); ?>">
+    <section class="vg-contextual-journey" aria-label="<?php esc_attr_e('Related destinations', 'vietnamguide-premium'); ?>">
         <div class="vg-contextual-journey__inner">
             <header class="vg-contextual-journey__header">
-                <span class="vg-contextual-journey__kicker"><?php esc_html_e('Next-Step Journey', 'vietnamguide-premium'); ?></span>
-                <h3 class="vg-contextual-journey__title"><?php echo sprintf(esc_html__('Connected Destinations along the %s', 'vietnamguide-premium'), $cluster_name); ?></h3>
-                <p class="vg-contextual-journey__subtitle"><?php esc_html_e('Continue your Vietnam route directly with verified transit times and regional connections.', 'vietnamguide-premium'); ?></p>
+                <span class="vg-contextual-journey__kicker"><?php esc_html_e('Continue your trip', 'vietnamguide-premium'); ?></span>
+                <h3 class="vg-contextual-journey__title"><?php echo sprintf(esc_html__('Nearby stops: %s', 'vietnamguide-premium'), $cluster_name); ?></h3>
+                <p class="vg-contextual-journey__subtitle"><?php esc_html_e('Nearby places you can connect directly with current travel times.', 'vietnamguide-premium'); ?></p>
             </header>
             <div class="vg-contextual-journey__grid">
                 <?php foreach ($links as $link) : ?>
@@ -1135,7 +1135,7 @@ function vg_render_contextual_journey_html(?array $cluster = null, string $curre
                             <?php echo esc_html($link['desc']); ?>
                         </p>
                         <div class="vg-contextual-journey__card-footer">
-                            <span class="vg-contextual-journey__action-text"><?php esc_html_e('Explore route guide', 'vietnamguide-premium'); ?></span>
+                            <span class="vg-contextual-journey__action-text"><?php esc_html_e('Read guide', 'vietnamguide-premium'); ?></span>
                             <span class="vg-contextual-journey__arrow" aria-hidden="true">&rarr;</span>
                         </div>
                     </a>

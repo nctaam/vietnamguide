@@ -609,7 +609,7 @@ function vg_get_season_matrix_dataset(): array
             'radar' => [
                 'event' => 'Vietnam Culture Day (Nov 24), Ok Om Bok & Buckwheat Blooms',
                 'type' => 'highlight',
-                'note' => 'Vietnam Culture Day (Nov 24, statutory public holiday under Resolution 80-NQ/TW) brings nationwide museum programs and heightened domestic travel; Khmer Ok Om Bok ghe ngo boat races light up the Mekong Delta and buckwheat blooms peak in Ha Giang.',
+                'note' => 'Vietnam Culture Day (Nov 24, official public holiday under Resolution 80-NQ/TW) brings nationwide museum programs and heightened domestic travel; Khmer Ok Om Bok ghe ngo boat races light up the Mekong Delta and buckwheat blooms peak in Ha Giang.',
             ],
             'checklist' => [
                 ['name' => 'Medium-weight fleece or warm pullover', 'category' => 'clothing', 'source' => 'bring', 'note' => 'For cool Hanoi evenings and overnight trains'],
@@ -696,7 +696,7 @@ function vg_render_season_matrix_html(): string
         <div class="vg-sm-header">
             <div class="vg-sm-heading-group">
                 <span class="vg-sm-badge"><?php esc_html_e('Weather & Seasons', 'vietnamguide-premium'); ?></span>
-                <div class="vg-sm-title" role="heading" aria-level="2"><?php esc_html_e('Vietnam Weather & Best Time to Visit', 'vietnamguide-premium'); ?></div>
+                <div class="vg-sm-title" role="heading" aria-level="3"><?php esc_html_e('Vietnam Weather & Best Time to Visit', 'vietnamguide-premium'); ?></div>
                 <p class="vg-sm-subtitle"><?php esc_html_e('Vietnam spans three weather zones with different rain seasons. Pick your travel month to compare North, Central, and South conditions plus a monthly packing list.', 'vietnamguide-premium'); ?></p>
             </div>
             <div class="vg-sm-header-controls">
@@ -742,7 +742,7 @@ function vg_render_season_matrix_html(): string
             </div>
 
             <!-- Strategic Monthly Verdict Banner -->
-            <div class="vg-sm-verdict-banner" id="vg-sm-verdict-box" role="tabpanel">
+            <div class="vg-sm-verdict-banner" id="vg-sm-verdict-box" role="region" aria-label="<?php esc_attr_e('Monthly weather summary', 'vietnamguide-premium'); ?>">
                 <div class="vg-sm-verdict-tag"><?php esc_html_e('Monthly Summary', 'vietnamguide-premium'); ?></div>
                 <div class="vg-sm-verdict-title" id="vg-sm-verdict-title" role="heading" aria-level="3">November Overview</div>
                 <p class="vg-sm-verdict-text" id="vg-sm-verdict-text"><?php echo esc_html($months['nov']['verdict']); ?></p>
@@ -766,21 +766,21 @@ function vg_render_season_matrix_html(): string
 
                     <div class="vg-sm-metrics-list">
                         <div class="vg-sm-metric-item">
-                            <span class="vg-sm-m-icon">&bull;</span>
+                            <span class="vg-sm-m-icon" aria-hidden="true">&bull;</span>
                             <div class="vg-sm-m-desc">
                                 <strong><?php esc_html_e('Ha Long Bay Swimming:', 'vietnamguide-premium'); ?></strong>
                                 <span id="vg-swim-north">Cool (21°C); swimming bracing</span>
                             </div>
                         </div>
                         <div class="vg-sm-metric-item">
-                            <span class="vg-sm-m-icon">&bull;</span>
+                            <span class="vg-sm-m-icon" aria-hidden="true">&bull;</span>
                             <div class="vg-sm-m-desc">
                                 <strong><?php esc_html_e('Elevation Offset:', 'vietnamguide-premium'); ?></strong>
                                 <span id="vg-elev-north">Sa Pa drops to 8–12°C at night.</span>
                             </div>
                         </div>
                         <div class="vg-sm-metric-item">
-                            <span class="vg-sm-m-icon">&bull;</span>
+                            <span class="vg-sm-m-icon" aria-hidden="true">&bull;</span>
                             <div class="vg-sm-m-desc">
                                 <strong><?php esc_html_e('Route Highlights:', 'vietnamguide-premium'); ?></strong>
                                 <span id="vg-high-north">Superb trekking conditions with minimal mud.</span>
@@ -805,21 +805,21 @@ function vg_render_season_matrix_html(): string
 
                     <div class="vg-sm-metrics-list">
                         <div class="vg-sm-metric-item">
-                            <span class="vg-sm-m-icon">&bull;</span>
+                            <span class="vg-sm-m-icon" aria-hidden="true">&bull;</span>
                             <div class="vg-sm-m-desc">
                                 <strong><?php esc_html_e('Sea & Beach State:', 'vietnamguide-premium'); ?></strong>
                                 <span id="vg-swim-central">Rough seas early month; clears late Nov</span>
                             </div>
                         </div>
                         <div class="vg-sm-metric-item">
-                            <span class="vg-sm-m-icon">&bull;</span>
+                            <span class="vg-sm-m-icon" aria-hidden="true">&bull;</span>
                             <div class="vg-sm-m-desc">
                                 <strong><?php esc_html_e('Microclimate Divide:', 'vietnamguide-premium'); ?></strong>
                                 <span id="vg-elev-central">Hue remains wetter than Da Nang/Hoi An.</span>
                             </div>
                         </div>
                         <div class="vg-sm-metric-item">
-                            <span class="vg-sm-m-icon">&bull;</span>
+                            <span class="vg-sm-m-icon" aria-hidden="true">&bull;</span>
                             <div class="vg-sm-m-desc">
                                 <strong><?php esc_html_e('Route Highlights:', 'vietnamguide-premium'); ?></strong>
                                 <span id="vg-high-central">Hoi An recovers into cooler pleasant weather.</span>
@@ -844,21 +844,21 @@ function vg_render_season_matrix_html(): string
 
                     <div class="vg-sm-metrics-list">
                         <div class="vg-sm-metric-item">
-                            <span class="vg-sm-m-icon">&bull;</span>
+                            <span class="vg-sm-m-icon" aria-hidden="true">&bull;</span>
                             <div class="vg-sm-m-desc">
                                 <strong><?php esc_html_e('Island Sea State:', 'vietnamguide-premium'); ?></strong>
                                 <span id="vg-swim-south">Warm, flat & transparent (28°C)</span>
                             </div>
                         </div>
                         <div class="vg-sm-metric-item">
-                            <span class="vg-sm-m-icon">&bull;</span>
+                            <span class="vg-sm-m-icon" aria-hidden="true">&bull;</span>
                             <div class="vg-sm-m-desc">
                                 <strong><?php esc_html_e('Island Sheltering:', 'vietnamguide-premium'); ?></strong>
                                 <span id="vg-elev-south">Phu Quoc west coast beaches mirror-calm.</span>
                             </div>
                         </div>
                         <div class="vg-sm-metric-item">
-                            <span class="vg-sm-m-icon">&bull;</span>
+                            <span class="vg-sm-m-icon" aria-hidden="true">&bull;</span>
                             <div class="vg-sm-m-desc">
                                 <strong><?php esc_html_e('Route Highlights:', 'vietnamguide-premium'); ?></strong>
                                 <span id="vg-high-south">Best island resort weather of the year begins.</span>
@@ -870,11 +870,11 @@ function vg_render_season_matrix_html(): string
 
             <!-- Festival & Cultural Radar -->
             <div class="vg-sm-radar-card" id="vg-sm-radar-box">
-                <div class="vg-sm-radar-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+                <div class="vg-sm-radar-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
                 <div class="vg-sm-radar-content">
                     <span class="vg-sm-radar-tag"><?php esc_html_e('Holidays & Events', 'vietnamguide-premium'); ?></span>
                     <div class="vg-sm-radar-title" id="vg-radar-event" role="heading" aria-level="4">Vietnam Culture Day (Nov 24), Ok Om Bok &amp; Buckwheat Blooms</div>
-                    <p class="vg-sm-radar-note" id="vg-radar-note">Vietnam Culture Day (Nov 24, statutory public holiday under Resolution 80-NQ/TW) brings nationwide museum programs and heightened domestic travel; Khmer Ok Om Bok ghe ngo boat races light up the Mekong Delta and buckwheat blooms peak in Ha Giang.</p>
+                    <p class="vg-sm-radar-note" id="vg-radar-note">Vietnam Culture Day (Nov 24, official public holiday under Resolution 80-NQ/TW) brings nationwide museum programs and heightened domestic travel; Khmer Ok Om Bok ghe ngo boat races light up the Mekong Delta and buckwheat blooms peak in Ha Giang.</p>
                 </div>
             </div>
 
@@ -894,7 +894,7 @@ function vg_render_season_matrix_html(): string
                             </div>
                         </div>
                         <div class="vg-sm-baggage-note">
-                            <span class="vg-sm-bag-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+                            <span class="vg-sm-bag-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
                             <span><strong><?php esc_html_e('Estimated Carry-on Weight:', 'vietnamguide-premium'); ?></strong> ~5.2 kg / 11.5 lbs (Safe for 7kg domestic airline limits)</span>
                         </div>
                     </div>
@@ -932,11 +932,11 @@ function vg_render_season_matrix_html(): string
             <!-- 2026-2027 Statutory Public Holidays, Lunar Festival Calendar & Maritime Port Suspension Ledger -->
             <details class="vg-sm-holiday-ledger" id="vg-sm-holiday-ledger">
                 <summary class="vg-sm-holiday-summary">
-                    <?php esc_html_e('2026–2027 Statutory Public Holidays, Lunar Festival Dates & Maritime Port Suspension Rules', 'vietnamguide-premium'); ?>
+                    <?php esc_html_e('2026–2027 Public Holidays, Lunar Festival Dates & Maritime Port Suspension Rules', 'vietnamguide-premium'); ?>
                 </summary>
                 <div class="vg-sm-holiday-body">
                     <p>
-                        <?php esc_html_e('Verified against the Vietnam Labor Code (Article 112), Ministry of Home Affairs (MOHA) holiday schedules, and Maritime Administration port clearance protocols:', 'vietnamguide-premium'); ?>
+                        <?php esc_html_e('Verified against the Vietnam Labor Code (Article 112), Ministry of Home Affairs (MOHA) holiday schedules, and Maritime Administration port clearance rules:', 'vietnamguide-premium'); ?>
                     </p>
                     <div class="vg-sm-holiday-table-wrap">
                         <table class="vg-sm-holiday-table">
@@ -951,12 +951,12 @@ function vg_render_season_matrix_html(): string
                             <tbody>
                                 <tr>
                                     <th scope="row"><strong>Tết Nguyên Đán Bính Ngọ 2026 (Year of the Horse)</strong></th>
-                                    <td><strong>Feb 14–22, 2026</strong> (9-day statutory holiday; Mùng 1 Tết on <strong>Feb 17, 2026</strong>)</td>
+                                    <td><strong>Feb 14–22, 2026</strong> (9-day public holiday; Mùng 1 Tết on <strong>Feb 17, 2026</strong>)</td>
                                     <td>Northbound rail (SE1–SE8) &amp; domestic flights sell out 30–45 days ahead; 20–30% holiday service surcharge on Feb 16–20; family shops close 3–4 days.</td>
                                 </tr>
                                 <tr>
                                     <th scope="row"><strong>Tết Nguyên Đán Đinh Mùi 2027 (Year of the Goat)</strong></th>
-                                    <td><strong>Feb 4–10, 2027</strong> (7-day statutory holiday; Mùng 1 Tết on <strong>Feb 6, 2027</strong>)</td>
+                                    <td><strong>Feb 4–10, 2027</strong> (7-day public holiday; Mùng 1 Tết on <strong>Feb 6, 2027</strong>)</td>
                                     <td>Peak domestic migration window; pre-book sleeper trains, airport transfers, and island resorts at least 4–6 weeks in advance.</td>
                                 </tr>
                                 <tr>
@@ -971,18 +971,18 @@ function vg_render_season_matrix_html(): string
                                 </tr>
                                 <tr>
                                     <th scope="row"><strong>National Day (Quốc Khánh 02/09)</strong></th>
-                                    <td><strong>Aug 29 – Sep 2, 2026</strong> (5-day statutory holiday via working-day swap)</td>
+                                    <td><strong>Aug 29 – Sep 2, 2026</strong> (5-day public holiday via working-day swap)</td>
                                     <td>State ceremonies around Ba Đình Square (Hanoi) with temporary street closures; heavy domestic demand for autumn rice-terrace routes in Sa Pa &amp; Mù Cang Chải.</td>
                                 </tr>
                                 <tr>
                                     <th scope="row"><strong>Vietnam Culture Day (Ngày Văn hóa Việt Nam 24/11)</strong></th>
-                                    <td><strong>Nov 24, 2026</strong> (1-day statutory public holiday under Resolution 80-NQ/TW)</td>
+                                    <td><strong>Nov 24, 2026</strong> (1-day official public holiday under Resolution 80-NQ/TW)</td>
                                     <td>New nationwide paid public holiday starting 2026; expect elevated domestic attendance at major national museums, heritage citadels, and cultural venues.</td>
                                 </tr>
                                 <tr>
                                     <th scope="row"><strong>Maritime Port Weather Suspensions (Beaufort 6+)</strong></th>
                                     <td>Wind Force <strong>Beaufort Scale ≥ 6</strong> (<strong>≥ 39 km/h</strong> / 22 knots) or tropical depression alert</td>
-                                    <td>Port authorities at Tuần Châu / Hạ Long / Bến Bèo (Cát Bà), Rạch Giá / Hà Tiên (Phú Quốc), Trần Đề / Vũng Tàu (Côn Đảo) &amp; Phan Thiết (Phú Quý) suspend overnight cruise and fast-ferry departures with full statutory refund or date rebooking.</td>
+                                    <td>Port authorities at Tuần Châu / Hạ Long / Bến Bèo (Cát Bà), Rạch Giá / Hà Tiên (Phú Quốc), Trần Đề / Vũng Tàu (Côn Đảo) &amp; Phan Thiết (Phú Quý) suspend overnight cruise and fast-ferry departures with full official refund or date rebooking.</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -1113,34 +1113,34 @@ function vg_render_season_matrix_html(): string
 
         <div class="vg-sm-bridge vg-tool-synergy-bar">
             <div class="vg-sm-bridge-head">
-                <span class="vg-sm-bridge-icon">&rarr;</span>
+                <span class="vg-sm-bridge-icon" aria-hidden="true">&rarr;</span>
                 <div class="vg-sm-bridge-title"><?php esc_html_e('More Planning Tools', 'vietnamguide-premium'); ?></div>
             </div>
             <div class="vg-sm-bridge-grid">
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-evisa/')); ?>" class="vg-sm-bridge-card vg-synergy-bridge">
                     <span class="vg-sm-bridge-tag"><?php esc_html_e('Visa & Entry', 'vietnamguide-premium'); ?></span>
                     <strong><?php esc_html_e('Visa & E-Visa Checker', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Check 45-day exemption vs $25 e-visa rules &rarr;', 'vietnamguide-premium'); ?></span>
+                    <span><?php esc_html_e('Check 45-day exemption vs $25 e-visa rules', 'vietnamguide-premium'); ?> <span aria-hidden="true">&rarr;</span></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-travel-cost/')); ?>" class="vg-sm-bridge-card vg-synergy-bridge">
                     <span class="vg-sm-bridge-tag"><?php esc_html_e('Budgeting', 'vietnamguide-premium'); ?></span>
                     <strong><?php esc_html_e('Travel Cost Calculator', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Estimate 3–30 day spending by travel style &rarr;', 'vietnamguide-premium'); ?></span>
+                    <span><?php esc_html_e('Estimate 3–30 day spending by travel style', 'vietnamguide-premium'); ?> <span aria-hidden="true">&rarr;</span></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-airport-arrival-checklist/')); ?>" class="vg-sm-bridge-card vg-synergy-bridge">
                     <span class="vg-sm-bridge-tag"><?php esc_html_e('Airport Transit', 'vietnamguide-premium'); ?></span>
                     <strong><?php esc_html_e('Airport Arrivals Guide', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Grab pickup zones & taxi fares for HAN, SGN & DAD &rarr;', 'vietnamguide-premium'); ?></span>
+                    <span><?php esc_html_e('Grab pickup zones & taxi fares for HAN, SGN & DAD', 'vietnamguide-premium'); ?> <span aria-hidden="true">&rarr;</span></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/itineraries/')); ?>" class="vg-sm-bridge-card vg-synergy-bridge">
                     <span class="vg-sm-bridge-tag"><?php esc_html_e('Routes', 'vietnamguide-premium'); ?></span>
                     <strong><?php esc_html_e('Itinerary Finder', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Filter 7, 10, 14, and 21-day routes &rarr;', 'vietnamguide-premium'); ?></span>
+                    <span><?php esc_html_e('Filter 7, 10, 14, and 21-day routes', 'vietnamguide-premium'); ?> <span aria-hidden="true">&rarr;</span></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-first-trip-planning-checklist/')); ?>" class="vg-sm-bridge-card vg-synergy-bridge">
                     <span class="vg-sm-bridge-tag"><?php esc_html_e('Gear & Packing', 'vietnamguide-premium'); ?></span>
                     <strong><?php esc_html_e('Packing Checklist', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('24-item gear & rain prep list &rarr;', 'vietnamguide-premium'); ?></span>
+                    <span><?php esc_html_e('24-item gear & rain prep list', 'vietnamguide-premium'); ?> <span aria-hidden="true">&rarr;</span></span>
                 </a>
             </div>
         </div>
@@ -1161,7 +1161,6 @@ function vg_get_season_matrix_slugs(): array
 {
     return [
         'best-time-to-visit-vietnam',
-        'what-to-pack-for-vietnam-region-season',
         'best-time-for-northern-vietnam',
         'best-time-for-central-vietnam',
         'best-time-for-southern-vietnam',
@@ -1184,7 +1183,6 @@ function vg_get_season_matrix_slugs(): array
         'best-beaches-in-vietnam',
         'best-islands-in-vietnam',
         'vietnam-rice-terraces-guide',
-        'ha-long-bay-cruise-questions-before-booking',
         'cham-islands-day-trip-guide',
     ];
 }
@@ -1232,8 +1230,6 @@ function vg_inject_season_matrix_on_page(string $content): string
     $isTargetPage = in_array($currentSlug, $seasonSlugs, true)
         || is_page('best-time-to-visit-vietnam')
         || (is_singular('page') && get_post_field('post_name') === 'best-time-to-visit-vietnam')
-        || is_page('what-to-pack-for-vietnam-region-season')
-        || (is_singular('page') && get_post_field('post_name') === 'what-to-pack-for-vietnam-region-season')
         || is_page('best-time-for-northern-vietnam')
         || (is_singular('page') && get_post_field('post_name') === 'best-time-for-northern-vietnam')
         || is_page('vietnam-rainy-season-flexible-route')

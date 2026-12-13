@@ -40,6 +40,12 @@
       menuToggle.setAttribute('aria-expanded', String(!isOpen));
       navigation.classList.toggle('is-open', !isOpen);
       document.body.classList.toggle('vg-menu-open', !isOpen);
+      if (!isOpen) {
+        var firstNavLink = navigation.querySelector('a[href], button:not([disabled])');
+        if (firstNavLink && typeof firstNavLink.focus === 'function') {
+          firstNavLink.focus();
+        }
+      }
     });
 
     navigation.querySelectorAll('a').forEach(function (anchor) {
@@ -47,14 +53,82 @@
     });
   }
 
+  var megaParents = document.querySelectorAll('.vg-has-megamenu');
+  megaParents.forEach(function (parent) {
+    var trigger = parent.querySelector(':scope > a');
+    if (trigger) {
+      trigger.setAttribute('aria-haspopup', 'true');
+      trigger.setAttribute('aria-expanded', 'false');
+    }
+    parent.addEventListener('mouseenter', function () {
+      parent.classList.remove('is-dismissed');
+      if (trigger) trigger.setAttribute('aria-expanded', 'true');
+    });
+    parent.addEventListener('mouseleave', function () {
+      parent.classList.remove('is-dismissed');
+      if (trigger) trigger.setAttribute('aria-expanded', 'false');
+    });
+    parent.addEventListener('focusin', function () {
+      parent.classList.remove('is-dismissed');
+      if (trigger) trigger.setAttribute('aria-expanded', 'true');
+    });
+    parent.addEventListener('focusout', function (ev) {
+      if (!parent.contains(ev.relatedTarget)) {
+        parent.classList.remove('is-dismissed');
+        if (trigger) trigger.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+
   document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') {
+      if (menuToggle && menuToggle.getAttribute('aria-expanded') === 'true') {
+        event.preventDefault();
+        closeMenu();
+        menuToggle.focus();
+        return;
+      }
+      var activeMega = document.activeElement && document.activeElement.closest
+        ? document.activeElement.closest('.vg-has-megamenu')
+        : null;
+      var hoveredMega = document.querySelector('.vg-has-megamenu:hover');
+      var targetMega = activeMega || hoveredMega;
+      if (targetMega) {
+        event.preventDefault();
+        targetMega.classList.add('is-dismissed');
+        var megaTrigger = targetMega.querySelector(':scope > a');
+        if (megaTrigger) {
+          megaTrigger.setAttribute('aria-expanded', 'false');
+          if (activeMega) {
+            megaTrigger.focus();
+          }
+        }
+        return;
+      }
+    }
+
     if (
-      event.key === 'Escape' &&
+      event.key === 'Tab' &&
       menuToggle &&
+      navigation &&
       menuToggle.getAttribute('aria-expanded') === 'true'
     ) {
-      closeMenu();
-      menuToggle.focus();
+      var navFocusables = Array.prototype.slice.call(
+        navigation.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')
+      ).filter(function (el) {
+        return el.offsetParent !== null;
+      });
+      if (navFocusables.length > 0) {
+        var firstEl = menuToggle;
+        var lastEl = navFocusables[navFocusables.length - 1];
+        if (event.shiftKey && document.activeElement === firstEl) {
+          event.preventDefault();
+          lastEl.focus();
+        } else if (!event.shiftKey && document.activeElement === lastEl) {
+          event.preventDefault();
+          firstEl.focus();
+        }
+      }
     }
   });
 
@@ -148,12 +222,17 @@
     copyCurrentUrl(function () {
       var textSpan = copyBtn.querySelector('.vg-copy-link__text');
       if (textSpan) {
-        var originalText = textSpan.textContent;
+        if (!copyBtn.dataset.vgOrigLabel) {
+          copyBtn.dataset.vgOrigLabel = textSpan.textContent;
+        }
+        if (copyBtn._vgCopyTimer) {
+          clearTimeout(copyBtn._vgCopyTimer);
+        }
         textSpan.textContent = 'Link copied';
         copyBtn.classList.add('is-copied');
         announceA11y('Link copied to clipboard');
-        setTimeout(function () {
-          textSpan.textContent = originalText;
+        copyBtn._vgCopyTimer = setTimeout(function () {
+          textSpan.textContent = copyBtn.dataset.vgOrigLabel || 'Copy link';
           copyBtn.classList.remove('is-copied');
         }, 2400);
       }
@@ -161,7 +240,10 @@
   });
 
   document.addEventListener('keydown', function (e) {
-    if (e.key === '/' && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) {
+    var active = document.activeElement;
+    var activeTag = active ? active.tagName : '';
+    var isEditable = Boolean(active && (active.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].indexOf(activeTag) !== -1));
+    if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !isEditable) {
       var searchInput = document.querySelector('.search-field, .wp-block-search__input, input[type="search"]');
       if (searchInput) {
         e.preventDefault();

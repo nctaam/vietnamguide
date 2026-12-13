@@ -1,7 +1,7 @@
 .vg-guide-experience {
   --vg-guide-progress: 0;
-  --vg-guide-muted: #525860;
-  --vg-guide-forest: #122b3e;
+  --vg-guide-muted: var(--vg-muted, #525860);
+  --vg-guide-forest: var(--vg-blue, #122b3e);
   --vg-spine-max: 1186px;
   overflow-x: clip;
   background: var(--vg-paper);
@@ -333,6 +333,10 @@
   line-height: 1.75;
 }
 
+.vg-guide-article {
+  overflow-wrap: anywhere;
+}
+
 .vg-guide-article p {
   text-wrap: pretty;
 }
@@ -345,9 +349,11 @@
 }
 
 .vg-guide-experience a:focus-visible,
+.vg-guide-experience button:focus-visible,
+.vg-guide-experience summary:focus-visible,
 .vg-guide-experience [tabindex]:focus-visible {
   outline: 3px solid var(--vg-gold);
-  outline-offset: 4px;
+  outline-offset: 2px;
 }
 
 .vg-guide-article img {
@@ -698,7 +704,7 @@
 .vg-guide-article .vg-decision-table__scroll:focus-visible,
 .vg-guide-article .wp-block-table:focus-visible {
   outline: 3px solid var(--vg-gold);
-  outline-offset: 4px;
+  outline-offset: 2px;
 }
 
 .vg-guide-article table.vg-decision-table {
@@ -706,6 +712,7 @@
   max-width: 100%;
   margin: 0;
   border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
 }
 
 .vg-guide-article .vg-decision-table__scroll > table,
@@ -714,6 +721,7 @@
   min-width: 680px;
   margin: 0;
   border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
 }
 
 .vg-guide-article .vg-decision-table th,
@@ -871,11 +879,75 @@
 }
 
 .vg-guide-article .vg-faq-list details > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding-block: 6px;
   cursor: pointer;
   color: var(--vg-ink);
   font-family: var(--vg-display);
   font-size: clamp(19px, 2.2vw, 24px);
   font-weight: 600;
+}
+
+.vg-faq-kicker {
+  display: inline-block;
+  margin: 0 0 8px;
+  color: var(--vg-jade);
+  font-family: var(--vg-body);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.vg-callout {
+  margin: 28px 0;
+  padding: 18px 22px;
+  border: 1px solid var(--vg-limestone);
+  border-left: 3px solid var(--vg-jade);
+  border-radius: var(--vg-radius-md);
+  background: var(--vg-surface-tint);
+  color: var(--vg-ink);
+  font-family: var(--vg-body);
+  font-size: 15.5px;
+  font-style: normal;
+  line-height: 1.62;
+}
+
+.vg-callout__title {
+  margin: 0 0 6px;
+  color: var(--vg-jade);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.vg-callout p:last-child {
+  margin-bottom: 0;
+}
+
+.vg-callout-important,
+.vg-callout-tip {
+  border-left-color: var(--vg-jade);
+}
+
+.vg-callout-warning {
+  border-left-color: var(--vg-gold);
+}
+
+.vg-callout-warning .vg-callout__title {
+  color: var(--vg-gold-text);
+}
+
+.vg-callout-caution {
+  border-left-color: var(--vg-coral);
+}
+
+.vg-callout-caution .vg-callout__title {
+  color: var(--vg-coral-text);
 }
 
 .vg-guide-article .vg-travel-guide-flow,
@@ -1276,9 +1348,14 @@
 }
 
 .vg-guide-experience .vg-dock-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
   background: transparent;
   border: none;
-  font-size: 1.25rem;
+  font-size: 1.35rem;
   line-height: 1;
   color: var(--vg-guide-muted, #525860);
   cursor: pointer;
@@ -1340,6 +1417,7 @@
 }
 
 @media (max-width: 640px) {
+  .vg-guide-experience::before,
   .vg-guide-experience .vg-reading-progress {
     display: none !important;
   }
@@ -1386,6 +1464,7 @@
   .vg-guide-experience .vg-dock-tool-link {
     flex-direction: row;
     align-items: center;
+    min-height: 44px;
     text-align: left;
     gap: 10px;
     padding: 10px 12px;
@@ -1401,6 +1480,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .vg-guide-experience::before,
   .vg-guide-experience .vg-reading-progress {
     display: none !important;
   }

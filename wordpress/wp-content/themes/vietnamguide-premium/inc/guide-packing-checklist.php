@@ -260,8 +260,8 @@ function vg_render_packing_checklist($attributes = []): string
         <div class="vg-checklist-header">
             <div class="vg-checklist-title-row">
                 <span class="vg-checklist-badge"><?php esc_html_e('Planning Toolkit', 'vietnamguide-premium'); ?></span>
-                <div class="vg-checklist-title" role="heading" aria-level="2">
-                    <span class="vg-checklist-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"></polyline></svg></span>
+                <div class="vg-checklist-title" role="heading" aria-level="3">
+                    <span class="vg-checklist-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"></polyline></svg></span>
                     <?php esc_html_e('Vietnam Travel Packing & Preparation Checklist', 'vietnamguide-premium'); ?>
                 </div>
             </div>
@@ -309,13 +309,17 @@ function vg_render_packing_checklist($attributes = []): string
         </noscript>
 
         <div class="vg-checklist-filters" role="tablist" aria-label="<?php esc_attr_e('Filter checklist items', 'vietnamguide-premium'); ?>">
-            <?php foreach ($categories as $catKey => $catLabel) : ?>
+            <?php foreach ($categories as $catKey => $catLabel) :
+                $isDefaultCat = ($catKey === $defaultCategory);
+            ?>
                 <button
                     type="button"
                     role="tab"
-                    class="vg-checklist-tab vg-checklist-filter-btn<?php echo $catKey === $defaultCategory ? ' is-active' : ''; ?>"
+                    id="vg-checklist-tab-<?php echo esc_attr($catKey); ?>"
+                    class="vg-checklist-tab vg-checklist-filter-btn<?php echo $isDefaultCat ? ' is-active' : ''; ?>"
                     data-vg-checklist-filter="<?php echo esc_attr($catKey); ?>"
-                    aria-selected="<?php echo $catKey === $defaultCategory ? 'true' : 'false'; ?>"
+                    aria-selected="<?php echo $isDefaultCat ? 'true' : 'false'; ?>"
+                    tabindex="<?php echo $isDefaultCat ? '0' : '-1'; ?>"
                     aria-controls="vg-checklist-items-panel"
                 >
                     <?php echo esc_html($catLabel); ?>
@@ -323,7 +327,8 @@ function vg_render_packing_checklist($attributes = []): string
             <?php endforeach; ?>
         </div>
 
-        <ul class="vg-checklist-items" id="vg-checklist-items-panel" role="tabpanel" data-vg-checklist-items>
+        <div id="vg-checklist-items-panel" role="tabpanel" aria-labelledby="vg-checklist-tab-<?php echo esc_attr($defaultCategory); ?>">
+        <ul class="vg-checklist-items" data-vg-checklist-items>
             <?php foreach ($catalog as $item) : ?>
                 <li
                     class="vg-checklist-item"
@@ -346,6 +351,7 @@ function vg_render_packing_checklist($attributes = []): string
                 </li>
             <?php endforeach; ?>
         </ul>
+        </div>
 
         <!-- Viral Social & Deep-Link Sharing Bar -->
         <div class="vg-tool-share-bar">
@@ -416,35 +422,35 @@ function vg_render_packing_checklist($attributes = []): string
             </div>
             <div class="vg-checklist-synergy-links">
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-evisa/')); ?>" class="vg-checklist-synergy-card vg-synergy-bridge">
-                    <span class="vg-checklist-synergy-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
+                    <span class="vg-checklist-synergy-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
                     <div>
                         <strong><?php esc_html_e('Visa Exemption & E-Visa Checker', 'vietnamguide-premium'); ?></strong>
                         <p><?php esc_html_e('45-day exemption rules (24 countries), 83 port entry gates, and official $25/$50 90-day E-Visa guidelines.', 'vietnamguide-premium'); ?></p>
                     </div>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-travel-cost/')); ?>" class="vg-checklist-synergy-card vg-synergy-bridge">
-                    <span class="vg-checklist-synergy-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="16" x2="10" y2="16"/><line x1="14" y1="16" x2="16" y2="16"/></svg></span>
+                    <span class="vg-checklist-synergy-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="16" x2="10" y2="16"/><line x1="14" y1="16" x2="16" y2="16"/></svg></span>
                     <div>
                         <strong><?php esc_html_e('Vietnam Travel Cost Calculator', 'vietnamguide-premium'); ?></strong>
                         <p><?php esc_html_e('Calculate realistic cash, boutique stays, and daily budgets in 5 currencies.', 'vietnamguide-premium'); ?></p>
                     </div>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/best-time-to-visit-vietnam/')); ?>" class="vg-checklist-synergy-card vg-synergy-bridge">
-                    <span class="vg-checklist-synergy-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/></svg></span>
+                    <span class="vg-checklist-synergy-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/></svg></span>
                     <div>
                         <strong><?php esc_html_e('Weather & Best Time to Visit', 'vietnamguide-premium'); ?></strong>
                         <p><?php esc_html_e('12-month regional weather and rainfall guide across North, Central, and South Vietnam.', 'vietnamguide-premium'); ?></p>
                     </div>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-airport-arrival-checklist/')); ?>" class="vg-checklist-synergy-card vg-synergy-bridge">
-                    <span class="vg-checklist-synergy-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></span>
+                    <span class="vg-checklist-synergy-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></span>
                     <div>
                         <strong><?php esc_html_e('Airport Transit & Arrival Guide', 'vietnamguide-premium'); ?></strong>
                         <p><?php esc_html_e('Grab pick-up zones, metered taxi fares, and arrival procedures across 9 gateway airports (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH).', 'vietnamguide-premium'); ?></p>
                     </div>
                 </a>
                 <a href="<?php echo esc_url(home_url('/itineraries/')); ?>" class="vg-checklist-synergy-card vg-synergy-bridge" data-flagship="<?php echo esc_url(home_url('/itineraries/10-days-in-vietnam/')); ?>">
-                    <span class="vg-checklist-synergy-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg></span>
+                    <span class="vg-checklist-synergy-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg></span>
                     <div>
                         <strong><?php esc_html_e('Itinerary Finder', 'vietnamguide-premium'); ?></strong>
                         <p><?php esc_html_e('Compare 7, 10, 14, and 21-day itineraries or read the classic 10-day route.', 'vietnamguide-premium'); ?></p>
@@ -462,10 +468,8 @@ function vg_get_packing_checklist_slugs(): array
 {
     return [
         'vietnam-first-trip-planning-checklist',
-        'vietnam-airport-arrival-checklist',
         'what-to-pack-for-vietnam-region-season',
         'what-to-pack-vietnam',
-        'safety-scams-vietnam',
         'scams-safety-vietnam',
         'health-travel-insurance-vietnam',
         'vaccines-water-food-safety-vietnam',
@@ -474,13 +478,10 @@ function vg_get_packing_checklist_slugs(): array
         'vietnam-plug-adapter-electricity-guide',
         'solo-female-travel-in-vietnam',
         'vietnam-with-kids',
-        'vietnam-family-travel-guide',
         'accessible-travel-vietnam',
-        'sim-esim-vietnam',
-        'vietnam-sim-card-airport-vs-city',
         'ha-giang-safety-guide',
-        'vietnam-motorbike-license-laws',
         'vietnam-scooter-rental-checklist',
+        'motorbike-rental-laws-vietnam',
         'sapa-trekking-guided-vs-self-guided',
         'sapa-trekking-routes-guide',
         'pu-luong-trekking-routes-guide',
@@ -522,9 +523,7 @@ function vg_inject_packing_checklist_on_page(string $content): string
 
     $isTarget = in_array($currentSlug, $packingSlugs, true)
         || is_page('vietnam-first-trip-planning-checklist')
-        || (is_singular('page') && get_post_field('post_name') === 'vietnam-first-trip-planning-checklist')
-        || is_page('vietnam-airport-arrival-checklist')
-        || (is_singular('page') && get_post_field('post_name') === 'vietnam-airport-arrival-checklist');
+        || (is_singular('page') && get_post_field('post_name') === 'vietnam-first-trip-planning-checklist');
 
     if (! $isTarget) {
         return $content;

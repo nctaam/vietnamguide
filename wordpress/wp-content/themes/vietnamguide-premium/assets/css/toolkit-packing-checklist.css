@@ -6,10 +6,9 @@
   border-radius: var(--vg-radius-lg);
   padding: clamp(20px, 3vw, 32px);
   margin: 32px 0;
-  min-height: 520px;
+  min-height: 420px;
   font-family: inherit;
-  contain-intrinsic-size: 1000px 680px;
-  content-visibility: auto;
+  container-type: inline-size;
 }
 
 .vg-checklist-header {
@@ -216,7 +215,15 @@
   margin: 0;
   padding: 0;
   display: grid;
+  grid-template-columns: 1fr;
   gap: 8px;
+}
+
+@container (min-width: 640px) {
+  .vg-checklist-items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
 }
 
 .vg-checklist-item {
@@ -275,8 +282,8 @@
   transition: background-color 160ms ease, border-color 160ms ease;
 }
 
-.vg-checklist-checkbox:focus + .vg-checklist-box-custom {
-  outline: 2px solid var(--vg-gold);
+.vg-checklist-checkbox:focus-visible + .vg-checklist-box-custom {
+  outline: 2px solid var(--vg-jade);
   outline-offset: 2px;
 }
 
@@ -332,6 +339,13 @@
   color: var(--vg-jade);
   flex-shrink: 0;
   margin-top: 2px;
+}
+
+.vg-guide-article a.vg-checklist-synergy-card,
+.vg-entry-content a.vg-checklist-synergy-card {
+  text-decoration: none;
+  font-weight: 400;
+  color: var(--vg-ink);
 }
 
 .vg-checklist-synergy-card strong {

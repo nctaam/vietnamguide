@@ -297,10 +297,10 @@ function vg_render_photo_dispatch(array $atts): string
 
     ob_start();
     ?>
-    <section class="vg-photo-dispatch vg-photo-dispatch--<?php echo esc_attr($atts['layout']); ?>" data-vg-photo-dispatch-suite aria-label="Regional Field Photography">
+    <section class="vg-photo-dispatch vg-photo-dispatch--<?php echo esc_attr($atts['layout']); ?>" data-vg-photo-dispatch-suite aria-label="Regional photos and ticket prices">
         <div id="vg-dispatch-aria-status" class="screen-reader-text" role="status" aria-live="polite"></div>
-        <!-- Visual Dispatch Switcher Tabs -->
-        <div class="vg-dispatch-pill-selector" role="tablist" aria-label="<?php echo esc_attr('Visual dispatch locations'); ?>">
+        <!-- Destination Photo Tabs -->
+        <div class="vg-dispatch-pill-selector" role="tablist" aria-label="<?php echo esc_attr('Destination photo locations'); ?>">
             <?php foreach ($dispatches as $d_slug => $d_item):
                 $is_tab_active = ($d_slug === $active_slug);
             ?>
@@ -458,7 +458,7 @@ function vg_enqueue_photo_dispatch_assets_once(): void
 function vg_render_photo_dispatch_lightbox_template(): void
 {
     ?>
-    <div id="vg-dispatch-modal" class="vg-dispatch-lightbox" role="dialog" aria-modal="true" aria-label="Photograph Inspection Modal" hidden>
+    <div id="vg-dispatch-modal" class="vg-dispatch-lightbox" role="dialog" aria-modal="true" aria-label="Full-size photo viewer" hidden>
         <div class="vg-lightbox-backdrop" data-vg-close-modal></div>
         <div class="vg-lightbox-dialog">
             <button type="button" class="vg-lightbox-close" aria-label="Close dialog" data-vg-close-modal>&times;</button>

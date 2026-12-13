@@ -1,4 +1,4 @@
-# VietnamGuide Design System (v2.0)
+# VietnamGuide Design System (v2.1)
 
 ## 1. Design Direction
 
@@ -8,8 +8,9 @@ Every element on the page must help a traveler read, compare, or plan. Anything 
 
 - **Visual Rhythm:** Flat, document-style editorial layout with macro-whitespace and crisp 1px hairlines. No heavy drop shadows, no decorative gradients, no glowing badges, and no solid pitch-black or loud colored banner sections interrupting light pages.
 - **Single-Accent Discipline:** Warm paper monochrome (`#FAF9F6`, `#FFFFFF`, `#F3F1EC`, `#14181C`) paired with one primary brand accent (**Deep Jade `#0B5D4E`**) and muted semantic tones only where they carry meaning.
-- **Plain-English Copy Rule:** Write short, direct sentences in everyday English. Never use marketing clichés, corporate buzzwords, software jargon, or fake technical labels (`curated`, `telemetry`, `field desk`, `scam shield`, `concierge verdict`, `strategic overview`, `tariff ledger`, `state persistence`, `statutory`, `journey archetype`, `flashpacker`).
-- **Content-First Visibility:** Never hide primary page sections at `opacity: 0` behind scroll-reveal observers. Every section must be immediately readable on load, anchor jump, and print.
+- **Plain-English Copy Rule:** Write short, direct sentences in everyday English across all templates, toolkits, block patterns, MU-plugin shortcodes, forms, table captions, and runtime output. Never use marketing clichés, corporate buzzwords, software jargon, or fake technical labels (`curated`, `telemetry`, `field desk`, `scam shield`, `concierge verdict`, `strategic overview`, `tariff ledger`, `state persistence`, `statutory`, `journey archetype`, `flashpacker`, `decision dimension`, `pristine`, `sanctuary`, `immerse`, `next-step journey`). Legacy database kickers (such as `Concierge verdict`) are normalized at render time to plain English (`Key takeaway`).
+- **One Primary Interactive Tool Per Page:** Never stack multiple full interactive toolkits above the same article. Each route injects at most **one** primary interactive tool relevant to that page's main task, linking quietly to sibling tools via the compact "More planning tools" strip.
+- **Content-First Visibility:** Never hide primary page sections at `opacity: 0` behind scroll-reveal observers, and never apply `content-visibility: auto` to interactive toolkits where it causes blank paint frames during scrolling or print/snapshot passes. Every section must be immediately readable on load, anchor jump, and print.
 
 ---
 
@@ -107,17 +108,24 @@ System-first editorial typography with zero third-party font blocking (`0ms` FOI
 - Callout blocks use plain labels (`Key takeaway`, `Practical tip`).
 - Compact floating dock (`Top`, `Sections`, `Tools`) appears after scrolling `280px` and clears any visible cookie banner dynamically.
 
-### D. Interactive Toolkits
-- All 6 toolkits (`Visa Checker`, `Cost Calculator`, `Season & Weather`, `Airport Arrivals`, `Itinerary Finder`, `Packing Checklist`) plus `Route Budget` share one flat visual grammar: `#FFFFFF` outer card (`1px solid var(--vg-limestone)`, `14px` radius), `#FAF9F6` inner panels (`10px` radius), serif `var(--vg-display)` titles, `6px` controls with `--vg-jade` active fills, `@container` responsive grids, `aria-live="polite"` announcements, URL query sync, and `<noscript>` fallbacks.
-- Auto-injected toolkits always insert **after** the rendered page hero/`<h1>`, never above the page headline.
+### D. Interactive Toolkits, Forms & Callouts
+- All 6 toolkits (`Visa Checker`, `Cost Calculator`, `Season & Weather`, `Airport Arrivals`, `Itinerary Finder`, `Packing Checklist`) plus `Route Budget` share one flat visual grammar: `#FFFFFF` outer card (`1px solid var(--vg-limestone)`, `14px` radius), `#FAF9F6` inner panels (`10px` radius), serif `var(--vg-display)` titles (`role="heading" aria-level="3"` — zero `<h2>` inside widgets), `6px` controls with `--vg-jade` active fills, `@container` responsive grids, dedicated `aria-live="polite"` status regions (never putting `aria-live` on entire result containers), URL query sync, and `<noscript>` fallbacks.
+- Auto-injected toolkits always insert **after** the rendered page hero/`<h1>`, never above the page headline, and follow the **One Primary Interactive Tool Per Page** rule so readers never scroll past stacked multi-toolkit walls.
+- Linked cards (`.vg-contextual-journey__card`, toolkit "More planning tools" cards) never inherit article underline rules (`text-decoration: none` with high-specificity selectors).
+- Forms (`/newsletter/`, `/contact/` via `.vg-conversion-desk`) and Markdown alerts (`.vg-callout` / `.vg-callout-{note|tip|important|warning|caution}`) follow the exact flat `#FFFFFF` / `#F3F1EC` surface and `1px solid var(--vg-limestone)` token grammar.
 
 ---
 
 ## 6. Motion, Accessibility & Performance Guardrails
 
 - **Purposeful Motion Only:** Explicit property transitions (`150ms–200ms`, `cubic-bezier(0.23, 1, 0.32, 1)`). Zero `transition: all`, zero layout-triggering animations (`width`/`height`/`top`/`left`), hover transforms gated with `@media (hover: hover) and (pointer: fine)`.
-- **Reduced Motion:** `@media (prefers-reduced-motion: reduce)` disables non-essential motion and smooth scrolling globally.
-- **Touch Targets (WCAG 2.2 SC 2.5.8):** Primary actions and mobile controls `>= 44x44px`; compact inline utility links `>= 28px` height with spacing.
-- **Keyboard & Focus:** High-contrast `:focus-visible` ring (`2px solid var(--vg-jade)` + `2px` offset, or `--vg-gold-light` on dark surfaces); `scroll-margin-top` clears the sticky header so focused targets are never obscured.
-- **Icons:** Clean inline stroke SVGs (`1.75–2px` stroke, `aria-hidden="true"` when decorative). Zero emojis anywhere in UI templates, CSS, JS, or offline HTML.
-- **Performance & Print:** `CLS = 0.000`, `0px` horizontal overflow from `320px` to `1440px+`, `homepage.css <= 52 KB` raw, conditional per-toolkit CSS/JS enqueuing, clean monochrome `@media print` with all navigation/chrome suppressed.
+- **Reduced Motion:** `@media (prefers-reduced-motion: reduce)` disables non-essential motion, smooth scrolling, and both reading-progress layers (`.vg-guide-experience::before` and `#vg-reading-progress`) globally.
+- **Touch Targets & Tap Latency (WCAG 2.2 SC 2.5.8 / HIG):** Primary actions, mobile controls, modal close buttons, tabs, filter chips, and accordion summaries `>= 44x44px` on mobile with `>= 8px` spacing and `touch-action: manipulation` on interactive controls.
+- **Keyboard, Focus Not Obscured & Focus Appearance (WCAG 2.2 AA/AAA):**
+  - Root `html` declares `scroll-padding-top: calc(var(--vg-header-height) + 20px)` and `scroll-padding-bottom: 84px` so keyboard focus and hash anchors are never hidden behind the sticky header or floating dock.
+  - Light-surface `:focus-visible` uses canonical `2px solid var(--vg-jade)` (`7.41:1` on paper) with `2px` offset; dark-surface `:focus-visible` (hero chips, dark buttons, cookie banner, footer, lightbox) uses `2px solid var(--vg-gold-light)` (`#F2D58A`, `12.45:1` on ink).
+  - Visually hidden radios/checkboxes (such as Cost Calculator travel-style cards) surface `:focus-within` / `:focus-visible` on their visible container.
+  - All dialogs, mobile drawers, popovers, lightboxes, and desktop megamenus support `Escape` dismissal, proper `aria-expanded` / `hidden` state, and focus trapping/restoration.
+- **Icons & Semantics:** Clean inline stroke SVGs (`1.75–2px` stroke) with `aria-hidden="true"` on every decorative icon/glyph. Zero emojis anywhere in UI templates, `<select>` options, CSS, JS, or offline HTML.
+- **Typography & Overflow Resilience:** Use `overflow-wrap: anywhere` on long URLs/codes, `font-variant-numeric: tabular-nums` on all price/data tables and counters, and `dvh` (with `vh` fallback) for modal max-heights.
+- **Performance & Print:** `CLS = 0.000`, `0px` horizontal overflow from `320px` to `1440px+`, `homepage.css <= 52 KB` raw, conditional per-toolkit CSS/JS enqueuing, clean monochrome `@media print` with all navigation/chrome/filters suppressed.

@@ -196,10 +196,10 @@ function vg_render_itinerary_finder_html(): string
 
     ob_start();
     ?>
-    <section class="vg-itinerary-finder" id="itinerary-finder" data-vg-qr-title="<?php echo esc_attr__('Vietnam Curated Route Itinerary', 'vietnamguide-premium'); ?>" aria-label="<?php esc_attr_e('Interactive Vietnam Itinerary Finder', 'vietnamguide-premium'); ?>">
+    <section class="vg-itinerary-finder" id="itinerary-finder" data-vg-qr-title="<?php echo esc_attr__('Vietnam Route Itinerary', 'vietnamguide-premium'); ?>" aria-label="<?php esc_attr_e('Interactive Vietnam Itinerary Finder', 'vietnamguide-premium'); ?>">
         <div class="vg-finder-intro">
             <span class="vg-finder-kicker"><?php esc_html_e('Route Finder', 'vietnamguide-premium'); ?></span>
-            <div class="vg-finder-title" role="heading" aria-level="2"><?php esc_html_e('Find a Vietnam Itinerary', 'vietnamguide-premium'); ?></div>
+            <div class="vg-finder-title" role="heading" aria-level="3"><?php esc_html_e('Find a Vietnam Itinerary', 'vietnamguide-premium'); ?></div>
             <p class="vg-finder-subtitle"><?php esc_html_e('Filter day-by-day itineraries by trip length, travel style, and starting city.', 'vietnamguide-premium'); ?></p>
         </div>
 
@@ -286,7 +286,7 @@ function vg_render_itinerary_finder_html(): string
                         </a>
                     </div>
                     <div class="vg-finder-route">
-                        <span class="vg-finder-route-icon" aria-hidden="true">&#9678;</span>
+                        <span class="vg-finder-route-icon" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg></span>
                         <span><?php echo wp_kses($item['route_summary'], []); ?></span>
                     </div>
                     <p class="vg-finder-card-desc"><?php echo esc_html($item['description']); ?></p>
@@ -376,27 +376,27 @@ function vg_render_itinerary_finder_html(): string
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-travel-cost/')); ?>" class="vg-finder-tk-card vg-synergy-bridge">
                     <span class="vg-finder-tk-badge"><?php esc_html_e('Budget', 'vietnamguide-premium'); ?></span>
                     <strong><?php esc_html_e('Travel Cost Calculator', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Estimate 3–30 day spending by travel style &rarr;', 'vietnamguide-premium'); ?></span>
+                    <span><?php esc_html_e('Estimate 3–30 day spending by travel style', 'vietnamguide-premium'); ?> <span aria-hidden="true">&rarr;</span></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-evisa/')); ?>" class="vg-finder-tk-card vg-synergy-bridge">
                     <span class="vg-finder-tk-badge"><?php esc_html_e('Visa', 'vietnamguide-premium'); ?></span>
                     <strong><?php esc_html_e('Visa & E-Visa Checker', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Verify 45-day exemption (24 countries) vs $25/$50 90-day E-Visa across 83 checkpoints &rarr;', 'vietnamguide-premium'); ?></span>
+                    <span><?php esc_html_e('Verify 45-day exemption (24 countries) vs $25/$50 90-day E-Visa across 83 checkpoints', 'vietnamguide-premium'); ?> <span aria-hidden="true">&rarr;</span></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-airport-arrival-checklist/')); ?>" class="vg-finder-tk-card vg-synergy-bridge">
                     <span class="vg-finder-tk-badge"><?php esc_html_e('Transit', 'vietnamguide-premium'); ?></span>
                     <strong><?php esc_html_e('Airport Arrivals Guide', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Grab pick-up zones, bus routes, and taxi fares across 9 gateway airports (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH) &rarr;', 'vietnamguide-premium'); ?></span>
+                    <span><?php esc_html_e('Grab pick-up zones, bus routes, and taxi fares across 9 gateway airports (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH)', 'vietnamguide-premium'); ?> <span aria-hidden="true">&rarr;</span></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/best-time-to-visit-vietnam/')); ?>" class="vg-finder-tk-card vg-synergy-bridge">
                     <span class="vg-finder-tk-badge"><?php esc_html_e('Climate', 'vietnamguide-premium'); ?></span>
                     <strong><?php esc_html_e('Weather & Best Time to Visit', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('12-month regional weather & rainfall guide &rarr;', 'vietnamguide-premium'); ?></span>
+                    <span><?php esc_html_e('12-month regional weather & rainfall guide', 'vietnamguide-premium'); ?> <span aria-hidden="true">&rarr;</span></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-first-trip-planning-checklist/')); ?>" class="vg-finder-tk-card vg-synergy-bridge">
                     <span class="vg-finder-tk-badge"><?php esc_html_e('Packing', 'vietnamguide-premium'); ?></span>
                     <strong><?php esc_html_e('Packing Checklist', 'vietnamguide-premium'); ?></strong>
-                    <span><?php esc_html_e('Interactive 24-item packing checklist saved in your browser &rarr;', 'vietnamguide-premium'); ?></span>
+                    <span><?php esc_html_e('Interactive 24-item packing checklist saved in your browser', 'vietnamguide-premium'); ?> <span aria-hidden="true">&rarr;</span></span>
                 </a>
             </div>
         </div>
@@ -416,26 +416,12 @@ function vg_get_itinerary_finder_slugs(): array
         'best-vietnam-cities-for-first-time-visitors',
         'how-many-days-in-vietnam',
         '5-days-in-vietnam',
-        '7-days-in-vietnam',
-        '10-days-in-vietnam',
-        '14-days-in-vietnam',
-        '21-days-in-vietnam',
         '3-weeks-in-vietnam-route',
-        'hanoi-in-2-days',
-        'ho-chi-minh-city-in-2-days',
         'north-to-south-vietnam-route',
         'north-to-south-vietnam-itinerary',
         'south-to-north-vietnam-route',
         'south-to-north-vietnam-itinerary',
         'northern-vietnam-itinerary',
-        'northeast-vietnam-itinerary',
-        'northwest-vietnam-itinerary',
-        'central-vietnam-itinerary',
-        'central-highlands-vietnam-itinerary',
-        'southern-vietnam-itinerary',
-        'da-nang-to-hue-train-vs-car',
-        'ha-long-bay-day-trip-vs-overnight-cruise',
-        'vietnam-family-travel-guide',
         'vietnam-train-travel',
         'vietnam-train-travel-guide',
         'reunification-express-train-guide',
@@ -445,8 +431,6 @@ function vg_get_itinerary_finder_slugs(): array
         'sleeper-buses-in-vietnam',
         'vietnam-sleeper-bus-guide',
         'vietnam-sleeper-bus-survival-guide',
-        'motorbike-rental-laws-vietnam',
-        'vietnam-motorbike-license-laws',
     ];
 }
 

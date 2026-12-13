@@ -10,8 +10,6 @@
   min-height: 520px;
   box-sizing: border-box;
   container-type: inline-size;
-  contain-intrinsic-size: 1000px 680px;
-  content-visibility: auto;
 }
 
 .vg-vc-header {
@@ -133,7 +131,7 @@
 
 .vg-vc-select:focus-visible {
   border-color: var(--vg-jade);
-  outline: 2px solid var(--vg-gold);
+  outline: 2px solid var(--vg-jade);
   outline-offset: 2px;
 }
 
@@ -204,7 +202,7 @@
   -webkit-appearance: none;
   display: block;
   width: 100%;
-  height: 28px;
+  height: 44px;
   margin: 0;
   background: transparent;
   cursor: pointer;
@@ -578,7 +576,7 @@
 
 .vg-vc-date-input {
   width: 100%;
-  min-height: 40px;
+  min-height: 44px;
   padding: 8px 12px;
   border: 1px solid var(--vg-limestone);
   border-radius: var(--vg-radius-sm);
@@ -905,9 +903,13 @@
   text-align: center;
 }
 
+.vg-vc-gov-url {
+  overflow-wrap: anywhere;
+}
+
 .vg-vc-chip:focus-visible,
 .vg-vc-slider:focus-visible {
-  outline: 2px solid var(--vg-gold) !important;
+  outline: 2px solid var(--vg-jade) !important;
   outline-offset: 2px !important;
 }
 

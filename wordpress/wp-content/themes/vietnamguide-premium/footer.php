@@ -146,8 +146,11 @@ $footer_data = vg_homepage_data();
                 });
             }
             document.addEventListener('keydown', function(e) {
-                if (e.key === 'Escape' && b && !b.hasAttribute('hidden') && !b.hasAttribute('data-vg-closing')) {
-                    closeBanner();
+                if (e.key === 'Escape' && !e.defaultPrevented && b && !b.hasAttribute('hidden') && !b.hasAttribute('data-vg-closing')) {
+                    var openOverlay = document.querySelector('#vg-qr-modal:not([hidden]), #vg-dispatch-lightbox:not([hidden]), #vg-dock-popover:not([hidden]), .vg-primary-navigation.is-open');
+                    if (!openOverlay) {
+                        closeBanner();
+                    }
                 }
             });
         }

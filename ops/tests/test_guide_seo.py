@@ -725,10 +725,10 @@ class TestGuideSEO(unittest.TestCase):
 
         # The image without alt must now have an alt derived contextually
         self.assertNotIn('<img src="/assets/images/halong-bay.jpg">', out_html)
-        self.assertIn('alt="Halong Bay - Vietnam Travel Field Guide"', out_html)
+        self.assertIn('alt="Halong Bay - VietnamGuide"', out_html)
         # The image with empty alt="" must also be populated
         self.assertNotIn('alt=""', out_html)
-        self.assertIn('alt="Titov Island - Vietnam Travel Field Guide"', out_html)
+        self.assertIn('alt="Titov Island - VietnamGuide"', out_html)
         # The image with existing non-empty alt must be preserved verbatim
         self.assertIn('alt="Interior stalactites of Sung Sot Cave"', out_html)
 
@@ -826,8 +826,8 @@ class TestGuideSEO(unittest.TestCase):
         with open(COST_CALC_PHP, 'r', encoding='utf-8') as f:
             calc_code = f.read()
         self.assertIn('role="heading" aria-level="3"', calc_code, "Cost calculator title must use aria-level=3")
-        self.assertIn('class="vg-calc-results" role="status" aria-live="polite"', calc_code)
-        self.assertIn('id="vg-calc-aria-status"', calc_code)
+        self.assertIn('id="vg-calc-aria-status" class="screen-reader-text" role="status" aria-live="polite"', calc_code)
+        self.assertIn('class="vg-calc-results"', calc_code)
         self.assertIn('aria-pressed=', calc_code, "Cost calculator buttons/pills must declare aria-pressed")
 
         # Invariant: 0 <h2> tags across all interactive components

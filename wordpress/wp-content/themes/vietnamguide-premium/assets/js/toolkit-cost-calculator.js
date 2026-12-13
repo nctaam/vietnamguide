@@ -672,6 +672,8 @@ var rootEl = document.getElementById('vg-cost-calculator');
                     toast = document.createElement('div');
                     toast.id = 'vg-global-toast';
                     toast.className = 'vg-toast';
+                    toast.setAttribute('role', 'status');
+                    toast.setAttribute('aria-live', 'polite');
                     document.body.appendChild(toast);
                 }
                 toast.textContent = msg;
@@ -724,11 +726,16 @@ var rootEl = document.getElementById('vg-cost-calculator');
 
                     if (navigator.clipboard && navigator.clipboard.writeText) {
                         navigator.clipboard.writeText(summaryText).then(function () {
-                            var originalHtml = copyBtn.innerHTML;
+                            if (!copyBtn.dataset.vgOrigHtml) {
+                                copyBtn.dataset.vgOrigHtml = copyBtn.innerHTML;
+                            }
+                            if (copyBtn._vgCopyTimer) {
+                                clearTimeout(copyBtn._vgCopyTimer);
+                            }
                             copyBtn.classList.add('is-copied');
                             copyBtn.innerHTML = '<span>Copied to Clipboard!</span>';
-                            setTimeout(function () {
-                                copyBtn.innerHTML = originalHtml;
+                            copyBtn._vgCopyTimer = setTimeout(function () {
+                                copyBtn.innerHTML = copyBtn.dataset.vgOrigHtml;
                                 copyBtn.classList.remove('is-copied');
                             }, 2200);
                         }).catch(function () {

@@ -436,7 +436,7 @@ class RouteContractTests(unittest.TestCase):
             """
         )
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertIn('## 3. Comprehensive Directory of Curated Routes (282 Guides)', result.stdout)
+        self.assertIn('## 3. Complete Directory of Guides (282 Guides)', result.stdout)
         self.assertNotIn('(87 Guides)', result.stdout)
         self.assertEqual(result.stdout.count('Route Segment:'), 282)
 

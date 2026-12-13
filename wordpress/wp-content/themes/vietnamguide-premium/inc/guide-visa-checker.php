@@ -24,77 +24,77 @@ function vg_get_visa_checker_dataset(): array
     return [
         'countries' => [
             // 45-day Unilateral Exemption: 12 Core Countries (Resolution 44/NQ-CP: 15/03/2025 – 14/03/2028)
-            'GB' => ['name' => 'United Kingdom', 'flag' => '🇬🇧', 'cat' => 'exemption_45', 'days' => 45],
-            'DE' => ['name' => 'Germany', 'flag' => '🇩🇪', 'cat' => 'exemption_45', 'days' => 45],
-            'FR' => ['name' => 'France', 'flag' => '🇫🇷', 'cat' => 'exemption_45', 'days' => 45],
-            'IT' => ['name' => 'Italy', 'flag' => '🇮🇹', 'cat' => 'exemption_45', 'days' => 45],
-            'ES' => ['name' => 'Spain', 'flag' => '🇪🇸', 'cat' => 'exemption_45', 'days' => 45],
-            'JP' => ['name' => 'Japan', 'flag' => '🇯🇵', 'cat' => 'exemption_45', 'days' => 45],
-            'KR' => ['name' => 'South Korea', 'flag' => '🇰🇷', 'cat' => 'exemption_45', 'days' => 45],
-            'RU' => ['name' => 'Russia', 'flag' => '🇷🇺', 'cat' => 'exemption_45', 'days' => 45],
-            'DK' => ['name' => 'Denmark', 'flag' => '🇩🇰', 'cat' => 'exemption_45', 'days' => 45],
-            'SE' => ['name' => 'Sweden', 'flag' => '🇸🇪', 'cat' => 'exemption_45', 'days' => 45],
-            'NO' => ['name' => 'Norway', 'flag' => '🇳🇴', 'cat' => 'exemption_45', 'days' => 45],
-            'FI' => ['name' => 'Finland', 'flag' => '🇫🇮', 'cat' => 'exemption_45', 'days' => 45],
+            'GB' => ['name' => 'United Kingdom', 'flag' => 'GB', 'cat' => 'exemption_45', 'days' => 45],
+            'DE' => ['name' => 'Germany', 'flag' => 'DE', 'cat' => 'exemption_45', 'days' => 45],
+            'FR' => ['name' => 'France', 'flag' => 'FR', 'cat' => 'exemption_45', 'days' => 45],
+            'IT' => ['name' => 'Italy', 'flag' => 'IT', 'cat' => 'exemption_45', 'days' => 45],
+            'ES' => ['name' => 'Spain', 'flag' => 'ES', 'cat' => 'exemption_45', 'days' => 45],
+            'JP' => ['name' => 'Japan', 'flag' => 'JP', 'cat' => 'exemption_45', 'days' => 45],
+            'KR' => ['name' => 'South Korea', 'flag' => 'KR', 'cat' => 'exemption_45', 'days' => 45],
+            'RU' => ['name' => 'Russia', 'flag' => 'RU', 'cat' => 'exemption_45', 'days' => 45],
+            'DK' => ['name' => 'Denmark', 'flag' => 'DK', 'cat' => 'exemption_45', 'days' => 45],
+            'SE' => ['name' => 'Sweden', 'flag' => 'SE', 'cat' => 'exemption_45', 'days' => 45],
+            'NO' => ['name' => 'Norway', 'flag' => 'NO', 'cat' => 'exemption_45', 'days' => 45],
+            'FI' => ['name' => 'Finland', 'flag' => 'FI', 'cat' => 'exemption_45', 'days' => 45],
 
             // 45-day Tourism Exemption for 12 European States (Resolution 229/NQ-CP: 15/08/2025 – 14/08/2028)
-            'CH' => ['name' => 'Switzerland', 'flag' => '🇨🇭', 'cat' => 'exemption_45', 'days' => 45],
-            'NL' => ['name' => 'Netherlands', 'flag' => '🇳🇱', 'cat' => 'exemption_45', 'days' => 45],
-            'BE' => ['name' => 'Belgium', 'flag' => '🇧🇪', 'cat' => 'exemption_45', 'days' => 45],
-            'PL' => ['name' => 'Poland', 'flag' => '🇵🇱', 'cat' => 'exemption_45', 'days' => 45],
-            'CZ' => ['name' => 'Czech Republic', 'flag' => '🇨🇿', 'cat' => 'exemption_45', 'days' => 45],
-            'HU' => ['name' => 'Hungary', 'flag' => '🇭🇺', 'cat' => 'exemption_45', 'days' => 45],
-            'LU' => ['name' => 'Luxembourg', 'flag' => '🇱🇺', 'cat' => 'exemption_45', 'days' => 45],
-            'RO' => ['name' => 'Romania', 'flag' => '🇷🇴', 'cat' => 'exemption_45', 'days' => 45],
-            'SK' => ['name' => 'Slovakia', 'flag' => '🇸🇰', 'cat' => 'exemption_45', 'days' => 45],
-            'SI' => ['name' => 'Slovenia', 'flag' => '🇸🇮', 'cat' => 'exemption_45', 'days' => 45],
-            'BG' => ['name' => 'Bulgaria', 'flag' => '🇧🇬', 'cat' => 'exemption_45', 'days' => 45],
-            'HR' => ['name' => 'Croatia', 'flag' => '🇭🇷', 'cat' => 'exemption_45', 'days' => 45],
+            'CH' => ['name' => 'Switzerland', 'flag' => 'CH', 'cat' => 'exemption_45', 'days' => 45],
+            'NL' => ['name' => 'Netherlands', 'flag' => 'NL', 'cat' => 'exemption_45', 'days' => 45],
+            'BE' => ['name' => 'Belgium', 'flag' => 'BE', 'cat' => 'exemption_45', 'days' => 45],
+            'PL' => ['name' => 'Poland', 'flag' => 'PL', 'cat' => 'exemption_45', 'days' => 45],
+            'CZ' => ['name' => 'Czech Republic', 'flag' => 'CZ', 'cat' => 'exemption_45', 'days' => 45],
+            'HU' => ['name' => 'Hungary', 'flag' => 'HU', 'cat' => 'exemption_45', 'days' => 45],
+            'LU' => ['name' => 'Luxembourg', 'flag' => 'LU', 'cat' => 'exemption_45', 'days' => 45],
+            'RO' => ['name' => 'Romania', 'flag' => 'RO', 'cat' => 'exemption_45', 'days' => 45],
+            'SK' => ['name' => 'Slovakia', 'flag' => 'SK', 'cat' => 'exemption_45', 'days' => 45],
+            'SI' => ['name' => 'Slovenia', 'flag' => 'SI', 'cat' => 'exemption_45', 'days' => 45],
+            'BG' => ['name' => 'Bulgaria', 'flag' => 'BG', 'cat' => 'exemption_45', 'days' => 45],
+            'HR' => ['name' => 'Croatia', 'flag' => 'HR', 'cat' => 'exemption_45', 'days' => 45],
 
             // Bilateral Exemption (ASEAN & Partners)
-            'TH' => ['name' => 'Thailand', 'flag' => '🇹🇭', 'cat' => 'exemption_30', 'days' => 30],
-            'SG' => ['name' => 'Singapore', 'flag' => '🇸🇬', 'cat' => 'exemption_30', 'days' => 30],
-            'MY' => ['name' => 'Malaysia', 'flag' => '🇲🇾', 'cat' => 'exemption_30', 'days' => 30],
-            'ID' => ['name' => 'Indonesia', 'flag' => '🇮🇩', 'cat' => 'exemption_30', 'days' => 30],
-            'KH' => ['name' => 'Cambodia', 'flag' => '🇰🇭', 'cat' => 'exemption_30', 'days' => 30],
-            'LA' => ['name' => 'Laos', 'flag' => '🇱🇦', 'cat' => 'exemption_30', 'days' => 30],
-            'PH' => ['name' => 'Philippines', 'flag' => '🇵🇭', 'cat' => 'exemption_21', 'days' => 21],
-            'BN' => ['name' => 'Brunei', 'flag' => '🇧🇳', 'cat' => 'exemption_14', 'days' => 14],
-            'MM' => ['name' => 'Myanmar', 'flag' => '🇲🇲', 'cat' => 'exemption_30', 'days' => 30],
-            'BY' => ['name' => 'Belarus', 'flag' => '🇧🇾', 'cat' => 'exemption_30', 'days' => 30],
-            'KG' => ['name' => 'Kyrgyzstan', 'flag' => '🇰🇬', 'cat' => 'exemption_30', 'days' => 30],
+            'TH' => ['name' => 'Thailand', 'flag' => 'TH', 'cat' => 'exemption_30', 'days' => 30],
+            'SG' => ['name' => 'Singapore', 'flag' => 'SG', 'cat' => 'exemption_30', 'days' => 30],
+            'MY' => ['name' => 'Malaysia', 'flag' => 'MY', 'cat' => 'exemption_30', 'days' => 30],
+            'ID' => ['name' => 'Indonesia', 'flag' => 'ID', 'cat' => 'exemption_30', 'days' => 30],
+            'KH' => ['name' => 'Cambodia', 'flag' => 'KH', 'cat' => 'exemption_30', 'days' => 30],
+            'LA' => ['name' => 'Laos', 'flag' => 'LA', 'cat' => 'exemption_30', 'days' => 30],
+            'PH' => ['name' => 'Philippines', 'flag' => 'PH', 'cat' => 'exemption_21', 'days' => 21],
+            'BN' => ['name' => 'Brunei', 'flag' => 'BN', 'cat' => 'exemption_14', 'days' => 14],
+            'MM' => ['name' => 'Myanmar', 'flag' => 'MM', 'cat' => 'exemption_30', 'days' => 30],
+            'BY' => ['name' => 'Belarus', 'flag' => 'BY', 'cat' => 'exemption_30', 'days' => 30],
+            'KG' => ['name' => 'Kyrgyzstan', 'flag' => 'KG', 'cat' => 'exemption_30', 'days' => 30],
 
             // 90-day Universal E-Visa Nationalities (Selection of Major Markets)
-            'US' => ['name' => 'United States', 'flag' => '🇺🇸', 'cat' => 'evisa_90', 'days' => 90],
-            'AU' => ['name' => 'Australia', 'flag' => '🇦🇺', 'cat' => 'evisa_90', 'days' => 90],
-            'CA' => ['name' => 'Canada', 'flag' => '🇨🇦', 'cat' => 'evisa_90', 'days' => 90],
-            'NZ' => ['name' => 'New Zealand', 'flag' => '🇳🇿', 'cat' => 'evisa_90', 'days' => 90],
-            'IN' => ['name' => 'India', 'flag' => '🇮🇳', 'cat' => 'evisa_90', 'days' => 90],
-            'IE' => ['name' => 'Ireland', 'flag' => '🇮🇪', 'cat' => 'evisa_90', 'days' => 90],
-            'AT' => ['name' => 'Austria', 'flag' => '🇦🇹', 'cat' => 'evisa_90', 'days' => 90],
-            'PT' => ['name' => 'Portugal', 'flag' => '🇵🇹', 'cat' => 'evisa_90', 'days' => 90],
-            'GR' => ['name' => 'Greece', 'flag' => '🇬🇷', 'cat' => 'evisa_90', 'days' => 90],
-            'IL' => ['name' => 'Israel', 'flag' => '🇮🇱', 'cat' => 'evisa_90', 'days' => 90],
-            'ZA' => ['name' => 'South Africa', 'flag' => '🇿🇦', 'cat' => 'evisa_90', 'days' => 90],
-            'BR' => ['name' => 'Brazil', 'flag' => '🇧🇷', 'cat' => 'evisa_90', 'days' => 90],
-            'MX' => ['name' => 'Mexico', 'flag' => '🇲🇽', 'cat' => 'evisa_90', 'days' => 90],
-            'AR' => ['name' => 'Argentina', 'flag' => '🇦🇷', 'cat' => 'evisa_90', 'days' => 90],
-            'CL' => ['name' => 'Chile', 'flag' => '🇨🇱', 'cat' => 'exemption_90_chile', 'days' => 90],
-            'PA' => ['name' => 'Panama', 'flag' => '🇵🇦', 'cat' => 'exemption_90_panama', 'days' => 90],
-            'CN' => ['name' => 'China', 'flag' => '🇨🇳', 'cat' => 'evisa_90_china', 'days' => 90],
-            'HK' => ['name' => 'Hong Kong (SAR)', 'flag' => '🇭🇰', 'cat' => 'evisa_90', 'days' => 90],
-            'TW' => ['name' => 'Taiwan', 'flag' => '🇹🇼', 'cat' => 'evisa_90', 'days' => 90],
-            'AE' => ['name' => 'United Arab Emirates', 'flag' => '🇦🇪', 'cat' => 'evisa_90', 'days' => 90],
-            'SA' => ['name' => 'Saudi Arabia', 'flag' => '🇸🇦', 'cat' => 'evisa_90', 'days' => 90],
-            'QA' => ['name' => 'Qatar', 'flag' => '🇶🇦', 'cat' => 'evisa_90', 'days' => 90],
-            'TR' => ['name' => 'Turkey', 'flag' => '🇹🇷', 'cat' => 'evisa_90', 'days' => 90],
-            'EG' => ['name' => 'Egypt', 'flag' => '🇪🇬', 'cat' => 'evisa_90', 'days' => 90],
-            'CO' => ['name' => 'Colombia', 'flag' => '🇨🇴', 'cat' => 'evisa_90', 'days' => 90],
-            'PE' => ['name' => 'Peru', 'flag' => '🇵🇪', 'cat' => 'evisa_90', 'days' => 90],
-            'UA' => ['name' => 'Ukraine', 'flag' => '🇺🇦', 'cat' => 'evisa_90', 'days' => 90],
-            'KZ' => ['name' => 'Kazakhstan', 'flag' => '🇰🇿', 'cat' => 'exemption_30', 'days' => 30],
-            'MN' => ['name' => 'Mongolia', 'flag' => '🇲🇳', 'cat' => 'exemption_30', 'days' => 30],
-            'TL' => ['name' => 'Timor-Leste', 'flag' => '🇹🇱', 'cat' => 'evisa_90_timor', 'days' => 90],
+            'US' => ['name' => 'United States', 'flag' => 'US', 'cat' => 'evisa_90', 'days' => 90],
+            'AU' => ['name' => 'Australia', 'flag' => 'AU', 'cat' => 'evisa_90', 'days' => 90],
+            'CA' => ['name' => 'Canada', 'flag' => 'CA', 'cat' => 'evisa_90', 'days' => 90],
+            'NZ' => ['name' => 'New Zealand', 'flag' => 'NZ', 'cat' => 'evisa_90', 'days' => 90],
+            'IN' => ['name' => 'India', 'flag' => 'IN', 'cat' => 'evisa_90', 'days' => 90],
+            'IE' => ['name' => 'Ireland', 'flag' => 'IE', 'cat' => 'evisa_90', 'days' => 90],
+            'AT' => ['name' => 'Austria', 'flag' => 'AT', 'cat' => 'evisa_90', 'days' => 90],
+            'PT' => ['name' => 'Portugal', 'flag' => 'PT', 'cat' => 'evisa_90', 'days' => 90],
+            'GR' => ['name' => 'Greece', 'flag' => 'GR', 'cat' => 'evisa_90', 'days' => 90],
+            'IL' => ['name' => 'Israel', 'flag' => 'IL', 'cat' => 'evisa_90', 'days' => 90],
+            'ZA' => ['name' => 'South Africa', 'flag' => 'ZA', 'cat' => 'evisa_90', 'days' => 90],
+            'BR' => ['name' => 'Brazil', 'flag' => 'BR', 'cat' => 'evisa_90', 'days' => 90],
+            'MX' => ['name' => 'Mexico', 'flag' => 'MX', 'cat' => 'evisa_90', 'days' => 90],
+            'AR' => ['name' => 'Argentina', 'flag' => 'AR', 'cat' => 'evisa_90', 'days' => 90],
+            'CL' => ['name' => 'Chile', 'flag' => 'CL', 'cat' => 'exemption_90_chile', 'days' => 90],
+            'PA' => ['name' => 'Panama', 'flag' => 'PA', 'cat' => 'exemption_90_panama', 'days' => 90],
+            'CN' => ['name' => 'China', 'flag' => 'CN', 'cat' => 'evisa_90_china', 'days' => 90],
+            'HK' => ['name' => 'Hong Kong (SAR)', 'flag' => 'HK', 'cat' => 'evisa_90', 'days' => 90],
+            'TW' => ['name' => 'Taiwan', 'flag' => 'TW', 'cat' => 'evisa_90', 'days' => 90],
+            'AE' => ['name' => 'United Arab Emirates', 'flag' => 'AE', 'cat' => 'evisa_90', 'days' => 90],
+            'SA' => ['name' => 'Saudi Arabia', 'flag' => 'SA', 'cat' => 'evisa_90', 'days' => 90],
+            'QA' => ['name' => 'Qatar', 'flag' => 'QA', 'cat' => 'evisa_90', 'days' => 90],
+            'TR' => ['name' => 'Turkey', 'flag' => 'TR', 'cat' => 'evisa_90', 'days' => 90],
+            'EG' => ['name' => 'Egypt', 'flag' => 'EG', 'cat' => 'evisa_90', 'days' => 90],
+            'CO' => ['name' => 'Colombia', 'flag' => 'CO', 'cat' => 'evisa_90', 'days' => 90],
+            'PE' => ['name' => 'Peru', 'flag' => 'PE', 'cat' => 'evisa_90', 'days' => 90],
+            'UA' => ['name' => 'Ukraine', 'flag' => 'UA', 'cat' => 'evisa_90', 'days' => 90],
+            'KZ' => ['name' => 'Kazakhstan', 'flag' => 'KZ', 'cat' => 'exemption_30', 'days' => 30],
+            'MN' => ['name' => 'Mongolia', 'flag' => 'MN', 'cat' => 'exemption_30', 'days' => 30],
+            'TL' => ['name' => 'Timor-Leste', 'flag' => 'TL', 'cat' => 'evisa_90_timor', 'days' => 90],
         ],
 
         'checkpoints' => [
@@ -263,14 +263,14 @@ function vg_render_visa_checker_html(): string
             <!-- Nationality Input & Quick Chips -->
             <div class="vg-vc-control-group">
                 <label for="vg-vc-country-select" class="vg-vc-label">
-                    <span class="vg-vc-label-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+                    <span class="vg-vc-label-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
                     <span>Your Passport Nationality:</span>
                 </label>
                 <div class="vg-vc-search-wrapper">
                     <select id="vg-vc-country-select" class="vg-vc-select" aria-label="Select your passport nationality">
                         <?php foreach ($countries as $code => $info): ?>
                             <option value="<?php echo esc_attr($code); ?>" <?php selected($code, 'GB'); ?>>
-                                <?php echo esc_html($info['flag'] . ' ' . $info['name']); ?>
+                                <?php echo esc_html($info['name'] . ' (' . $code . ')'); ?>
                             </option>
                         <?php endforeach; ?>
                     </select>
@@ -296,7 +296,7 @@ function vg_render_visa_checker_html(): string
             <div class="vg-vc-grid-two">
                 <div class="vg-vc-control-group">
                     <label for="vg-vc-duration-slider" class="vg-vc-label">
-                        <span class="vg-vc-label-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+                        <span class="vg-vc-label-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
                         <span>Planned Trip Duration: <strong id="vg-vc-duration-val" class="vg-vc-highlight">14 days</strong></span>
                     </label>
                     <div class="vg-vc-slider-wrap">
@@ -312,11 +312,11 @@ function vg_render_visa_checker_html(): string
                 </div>
 
                 <div class="vg-vc-control-group">
-                    <label class="vg-vc-label">
-                        <span class="vg-vc-label-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
+                    <span class="vg-vc-label" id="vg-vc-entry-label">
+                        <span class="vg-vc-label-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
                         <span>Border Entry Type:</span>
-                    </label>
-                    <div class="vg-vc-toggle-group" role="radiogroup" aria-label="Border Entry Type">
+                    </span>
+                    <div class="vg-vc-toggle-group" role="radiogroup" aria-labelledby="vg-vc-entry-label">
                         <button type="button" class="vg-vc-toggle-btn active" data-entry="single" role="radio" aria-checked="true">
                             <span class="vg-vc-tb-title">Single Entry</span>
                             <span class="vg-vc-tb-sub">One stay in Vietnam</span>
@@ -331,7 +331,7 @@ function vg_render_visa_checker_html(): string
         </div>
 
         <!-- Dynamic Output Display Panel -->
-        <div class="vg-vc-results" id="vg-vc-results" role="status" aria-live="polite">
+        <div class="vg-vc-results" id="vg-vc-results">
             <!-- Verdict Hero Banner -->
             <div class="vg-vc-verdict-banner" id="vg-vc-verdict-card">
                 <div class="vg-vc-verdict-left">
@@ -375,33 +375,33 @@ function vg_render_visa_checker_html(): string
                 <!-- Card 1: Statutory Entry Requirements -->
                 <div class="vg-vc-card">
                     <div class="vg-vc-card-head">
-                        <span class="vg-vc-card-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
+                        <span class="vg-vc-card-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
                         <div class="vg-vc-card-title">Mandatory Entry Rules</div>
                     </div>
                     <ul class="vg-vc-rule-list" id="vg-vc-rule-list">
                         <li class="vg-vc-rule-item passed">
-                            <span class="vg-vc-rule-icon">+</span>
+                            <span class="vg-vc-rule-icon" aria-hidden="true">+</span>
                             <div class="vg-vc-rule-content">
                                 <strong>6-Month Passport Validity:</strong>
                                 <span>Must remain valid for at least 6 months past your entry date.</span>
                             </div>
                         </li>
                         <li class="vg-vc-rule-item passed">
-                            <span class="vg-vc-rule-icon">+</span>
+                            <span class="vg-vc-rule-icon" aria-hidden="true">+</span>
                             <div class="vg-vc-rule-content">
                                 <strong>2 Blank Visa Pages:</strong>
                                 <span>Required for entry and exit immigration stamps.</span>
                             </div>
                         </li>
                         <li class="vg-vc-rule-item passed">
-                            <span class="vg-vc-rule-icon">+</span>
+                            <span class="vg-vc-rule-icon" aria-hidden="true">+</span>
                             <div class="vg-vc-rule-content">
                                 <strong>Outbound Flight Ticket:</strong>
                                 <span>Must prove departure from Vietnam within <span id="vg-vc-max-days-rule">45</span> days (mandated by airline boarding check).</span>
                             </div>
                         </li>
                         <li class="vg-vc-rule-item info">
-                            <span class="vg-vc-rule-icon">ℹ</span>
+                            <span class="vg-vc-rule-icon" aria-hidden="true">i</span>
                             <div class="vg-vc-rule-content">
                                 <strong>No Gap Requirement:</strong>
                                 <span>The old 30-day waiting gap between visa-free visits was abolished in 2020. You can re-enter freely.</span>
@@ -413,7 +413,7 @@ function vg_render_visa_checker_html(): string
                 <!-- Card 2: Interactive Passport Expiration Validator -->
                 <div class="vg-vc-card">
                     <div class="vg-vc-card-head">
-                        <span class="vg-vc-card-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+                        <span class="vg-vc-card-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
                         <div class="vg-vc-card-title">Passport Expiry Calculator</div>
                     </div>
                     <p class="vg-vc-card-sub">Test if your actual passport meets the 6-month rule based on your intended arrival date:</p>
@@ -437,7 +437,7 @@ function vg_render_visa_checker_html(): string
                 <!-- Card 3: E-Visa Photo & Document Specifications -->
                 <div class="vg-vc-card" id="vg-vc-photo-card">
                     <div class="vg-vc-card-head">
-                        <span class="vg-vc-card-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+                        <span class="vg-vc-card-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
                         <div class="vg-vc-card-title">Document &amp; Photo Standards</div>
                     </div>
                     <div class="vg-vc-specs-row">
@@ -462,14 +462,14 @@ function vg_render_visa_checker_html(): string
                     </div>
                 </div>
 
-                <!-- Card 4: Official Link & Anti-Scam Shield -->
+                <!-- Card 4: Official Link & Anti-Scam Advisory -->
                 <div class="vg-vc-card vg-vc-scam-shield">
                     <div class="vg-vc-card-head">
-                        <span class="vg-vc-card-icon">!</span>
-                        <div class="vg-vc-card-title">Anti-Scam Advisory &amp; Official Portal</div>
+                        <span class="vg-vc-card-icon" aria-hidden="true">!</span>
+                        <div class="vg-vc-card-title">Warning on Unofficial Websites</div>
                     </div>
                     <p class="vg-vc-scam-text">
-                        <strong>Warning on Unofficial Intermediaries:</strong> Hundreds of commercial .com, .org, and .co websites mimic the official government portal and charge $80 to $150 USD for a simple e-visa that costs only <strong>$25 USD</strong>.
+                        <strong>Avoid third-party visa agencies:</strong> Commercial .com, .org, and .co sites imitate the government portal and charge $80 to $150 USD for an e-visa that costs <strong>$25 USD</strong> directly.
                     </p>
                     <div class="vg-vc-official-box">
                         <div class="vg-vc-official-meta">
@@ -478,7 +478,7 @@ function vg_render_visa_checker_html(): string
                         </div>
                         <a href="<?php echo esc_url($official['portal_url']); ?>" target="_blank" rel="noopener noreferrer" class="vg-vc-btn-official">
                             <span>Open Official E-Visa Portal</span>
-                            <span class="vg-vc-external-arrow">↗</span>
+                            <span class="vg-vc-external-arrow" aria-hidden="true">&#8599;</span>
                         </a>
                     </div>
                     <div class="vg-vc-scam-tips">
@@ -491,7 +491,7 @@ function vg_render_visa_checker_html(): string
             <div class="vg-vc-checkpoints-section">
                 <details class="vg-vc-details">
                     <summary class="vg-vc-details-summary">
-                        <span class="vg-vc-summary-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+                        <span class="vg-vc-summary-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
                         <span class="vg-vc-summary-text">View All 83 Approved E-Visa Entry &amp; Exit Border Gates</span>
                         <span class="vg-vc-summary-pill">83 Ports Total</span>
                     </summary>
@@ -536,7 +536,7 @@ function vg_render_visa_checker_html(): string
             <!-- Cross-Tool Contextual Bridge: Next Steps -->
             <div class="vg-vc-next-steps vg-tool-synergy-bar" id="vg-vc-next-steps">
                 <div class="vg-vc-ns-head">
-                    <span class="vg-vc-ns-icon">&rarr;</span>
+                    <span class="vg-vc-ns-icon" aria-hidden="true">&rarr;</span>
                     <div class="vg-vc-ns-title"><?php esc_html_e('More Planning Tools', 'vietnamguide-premium'); ?></div>
                 </div>
                 <div class="vg-vc-ns-grid">
@@ -571,7 +571,7 @@ function vg_render_visa_checker_html(): string
             <!-- Copy Action Bar -->
             <div class="vg-vc-action-bar">
                 <button type="button" id="vg-vc-copy-summary" class="vg-vc-btn-copy">
-                    <span class="vg-vc-copy-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></span>
+                    <span class="vg-vc-copy-icon" aria-hidden="true"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></span>
                     <span id="vg-vc-copy-label">Copy Visa Requirements Summary</span>
                 </button>
                 <span class="vg-vc-copy-hint">Copy formatted requirements checklist to clipboard for your travel notes.</span>
@@ -595,8 +595,6 @@ function vg_get_visa_checker_slugs(): array
     return [
         'vietnam-evisa',
         'vietnam-visa-guide',
-        'vietnam-airport-arrival-checklist',
-        'vietnam-first-trip-planning-checklist',
         'phu-quoc-visa-exemption-guide',
         'vietnam-visa-extension-overstay-rules',
         'vietnam-land-border-crossings-guide',
@@ -653,13 +651,7 @@ function vg_inject_visa_checker_on_page(string $content): string
         || (is_singular('page') && get_post_field('post_name') === 'vietnam-evisa')
         || is_page('vietnam-visa-guide')
         || is_page('plan/vietnam-visa-guide')
-        || (is_singular('page') && get_post_field('post_name') === 'vietnam-visa-guide')
-        || is_page('vietnam-airport-arrival-checklist')
-        || is_page('plan/vietnam-airport-arrival-checklist')
-        || (is_singular('page') && get_post_field('post_name') === 'vietnam-airport-arrival-checklist')
-        || is_page('vietnam-first-trip-planning-checklist')
-        || is_page('plan/vietnam-first-trip-planning-checklist')
-        || (is_singular('page') && get_post_field('post_name') === 'vietnam-first-trip-planning-checklist');
+        || (is_singular('page') && get_post_field('post_name') === 'vietnam-visa-guide');
 
     if (! $isTargetPage) {
         return $content;

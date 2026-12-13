@@ -472,8 +472,8 @@ function vg_rich_travel_schema_filter($data, $context = null): array
                     ? vg_public_editorial_author_name()
                     : 'VietnamGuide editorial team';
             }
-            $node['jobTitle'] = 'Editorial Desk and Field Research Team';
-            $node['description'] = 'Independent travel editors and on-the-ground researchers producing verified route logistics, safety checks, and practical travel guides for Vietnam.';
+            $node['jobTitle'] = 'Editorial Team';
+            $node['description'] = 'Independent travel editors and local researchers checking transport schedules, entry rules, and prices across Vietnam.';
             $node['url'] = "{$canonical_base}/editorial-policy/#team";
             $node['worksFor'] = [
                 '@type' => 'Organization',
@@ -785,7 +785,7 @@ function vg_render_curated_faq_accordion(string $uri_path, string $existing_html
     return sprintf(
         '<section class="vg-faq-section vg-curated-faq" id="vg-curated-faq" aria-label="Frequently Asked Questions">'
         . '<div class="vg-faq-header">'
-        . '<span class="vg-faq-kicker">Verified Field Answers</span>'
+        . '<span class="vg-faq-kicker">Common questions</span>'
         . '<h3 class="vg-faq-heading">Frequently Asked Questions</h3>'
         . '</div>'
         . '<div class="vg-faq-list">%s</div>'
@@ -949,13 +949,13 @@ function vg_get_page_webapplication_schema(string $uri_path, string $current_url
         ],
         'best-time-to-visit-vietnam' => [
             'name'                => 'Vietnam Weather & Regional Season Matrix',
-            'description'         => 'Interactive month-by-month regional climate matrix across North, Central, and South Vietnam with monsoon, Beaufort Force 6 maritime suspension, and 2026–2027 Tet holiday indicators.',
+            'description'         => 'Interactive month-by-month regional weather guide across North, Central, and South Vietnam with monsoon windows, Beaufort Force 6 sea suspension rules, and 2026–2027 Tet holiday dates.',
             'applicationCategory' => 'TravelApplication',
             'featureList'         => [
-                '12-month climate navigator across Northern, Central, and Southern Vietnam',
+                '12-month weather guide across Northern, Central, and Southern Vietnam',
                 'Regional rainfall, temperature, and sea swimming conditions',
                 'Mountain elevation temperature drop calculator',
-                'Seasonal weather risk radar, Beaufort Force 6 maritime cruise rules, and 2026–2027 Tet holiday ledger',
+                'Seasonal weather warnings, Beaufort Force 6 boat suspension rules, and 2026–2027 Tet holiday dates',
             ],
         ],
         'vietnam-first-trip-planning-checklist' => [
@@ -963,7 +963,7 @@ function vg_get_page_webapplication_schema(string $uri_path, string $current_url
             'description'         => 'Interactive 24-item travel preparation checklist covering official documents, electronics, clothing, medical essentials, and motorbike gear saved in your browser.',
             'applicationCategory' => 'TravelApplication',
             'featureList'         => [
-                '24 curated logistics and packing items with contextual explanations',
+                '24 practical travel and packing items with short notes',
                 'Category filters for Documents, Electronics, Clothing, Medical, and Motorbike gear',
                 'Progress counter with completion status badge',
                 'Checklist progress saved automatically in your browser',
@@ -971,15 +971,15 @@ function vg_get_page_webapplication_schema(string $uri_path, string $current_url
             ],
         ],
         'vietnam-airport-arrival-checklist' => [
-            'name'                => 'Vietnam Gateway Airport Navigator & Scam Shield',
+            'name'                => 'Vietnam Airport Arrival Guide',
             'description'         => 'Interactive terminal transit guide, verified Grab pickup bay locators, and metered taxi/bus/metro fare estimators across 9 gateway airports (HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, HPH).',
             'applicationCategory' => 'TravelApplication',
             'featureList'         => [
                 'Terminal-to-curb arrival navigation for 9 gateway airports (HAN, SGN including Terminal T3, DAD, CXR, PQC, HUI, DLI, VDH, HPH)',
-                'Verified Grab pickup island lanes and driver verification protocols',
-                'Official metered taxi fleet brands and dispatch queue locations',
+                'Verified Grab pickup island lanes and driver verification steps',
+                'Official metered taxi brands and pickup queue locations',
                 'Zone-based transit cost and duration estimator to central city districts',
-                'Common airport scam shields and arrival cash ATM guide',
+                'Common airport scam warnings and arrival cash ATM guide',
             ],
         ],
         'itineraries' => [

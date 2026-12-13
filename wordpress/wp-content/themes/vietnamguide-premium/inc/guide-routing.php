@@ -898,13 +898,13 @@ function vg_process_newsletter_subscription_payload(string $email, string $honey
         $admin_email = function_exists('get_option') ? (string) get_option('admin_email', '') : '';
         @wp_mail(
             $normalized_email,
-            'VietnamGuide Field Notes — Subscription Confirmed',
-            "Thank you for subscribing to VietnamGuide Field Notes.\n\nYou will receive verified dispatches when Vietnam e-visa rules, rail timetables, or regional weather corridors shift."
+            'VietnamGuide Newsletter — Subscription Confirmed',
+            "Thank you for subscribing to VietnamGuide updates.\n\nYou will receive practical updates when Vietnam e-visa rules, train timetables, or regional weather conditions change."
         );
         if ($admin_email !== '' && $admin_email !== $normalized_email) {
             @wp_mail(
                 $admin_email,
-                '[VietnamGuide] New Field Notes Subscriber',
+                '[VietnamGuide] New Newsletter Subscriber',
                 sprintf("Subscriber: %s\nSource: %s\nTime: %s", $normalized_email, $clean_source, gmdate('c'))
             );
         }
@@ -1009,7 +1009,7 @@ function vg_process_contact_submission_payload(string $name, string $email, stri
         $recipient = $admin_email !== '' ? $admin_email : 'editorial@vietnamguide.net';
         @wp_mail(
             $recipient,
-            sprintf('[VietnamGuide Dispatch] %s from %s', $clean_topic, $clean_name),
+            sprintf('[VietnamGuide Contact] %s from %s', $clean_topic, $clean_name),
             sprintf("Name: %s\nEmail: %s\nTopic: %s\nSubmitted: %s\n\nMessage:\n%s", $clean_name, $normalized_email, $clean_topic, gmdate('c'), $clean_message)
         );
     }
@@ -1096,15 +1096,15 @@ function vg_render_newsletter_subscription_form(string $source_path = 'newslette
 
     ob_start();
     ?>
-    <section class="vg-conversion-desk vg-newsletter-desk" aria-label="VietnamGuide Field Notes Subscription">
+    <section class="vg-conversion-desk vg-newsletter-desk" aria-label="VietnamGuide Newsletter Signup">
         <div class="vg-conversion-desk__inner">
-            <span class="vg-conversion-desk__kicker">QUARTERLY DISPATCH · ZERO SPONSORED PLACEMENTS</span>
-            <h3 class="vg-conversion-desk__title">Subscribe to VietnamGuide Field Notes</h3>
-            <p class="vg-conversion-desk__lede">Receive verified updates when Vietnam e-visa checkpoints change, Reunification Express rail timetables shift, or seasonal typhoon warnings affect central and northern transit corridors.</p>
+            <span class="vg-conversion-desk__kicker">Monthly updates &middot; No sponsored links</span>
+            <h3 class="vg-conversion-desk__title">Get Vietnam travel updates by email</h3>
+            <p class="vg-conversion-desk__lede">Receive practical updates when Vietnam e-visa rules change, train timetables shift, or seasonal storm warnings affect popular routes.</p>
 
             <?php if ($status === '1') : ?>
                 <div class="vg-conversion-alert vg-conversion-alert--success" role="status" aria-live="polite">
-                    <strong>Subscription confirmed.</strong> Your email is registered for the next quarterly VietnamGuide Field Notes dispatch.
+                    <strong>Subscribed.</strong> Your email is on the list for our next monthly update.
                 </div>
             <?php elseif ($status !== '') : ?>
                 <div class="vg-conversion-alert vg-conversion-alert--error" role="alert">
@@ -1131,7 +1131,7 @@ function vg_render_newsletter_subscription_form(string $source_path = 'newslette
                         required
                         autocomplete="email"
                     >
-                    <button type="submit" class="vg-button vg-newsletter-form__submit">Subscribe to Field Notes</button>
+                    <button type="submit" class="vg-button vg-newsletter-form__submit">Subscribe</button>
                 </div>
                 <p class="vg-newsletter-form__privacy">Sent at most once per month. Unsubscribe in one click. Read our <a href="<?php echo esc_url(home_url('/privacy-policy/')); ?>">Privacy Policy</a>.</p>
             </form>
@@ -1152,15 +1152,15 @@ function vg_render_contact_dispatch_form(): string
 
     ob_start();
     ?>
-    <section class="vg-conversion-desk vg-contact-desk" aria-label="Editorial Desk and Route Correction Form">
+    <section class="vg-conversion-desk vg-contact-desk" aria-label="Contact VietnamGuide">
         <div class="vg-conversion-desk__inner">
-            <span class="vg-conversion-desk__kicker">EDITORIAL DESK · FIELD CORRECTIONS &amp; INQUIRIES</span>
-            <h3 class="vg-conversion-desk__title">Send a Field Update or Editorial Inquiry</h3>
-            <p class="vg-conversion-desk__lede">Report an updated station fare, border checkpoint change, or factual correction directly to our research desk. Every verified submission is logged against the route registry.</p>
+            <span class="vg-conversion-desk__kicker">Corrections &amp; reader questions</span>
+            <h3 class="vg-conversion-desk__title">Send a correction or question</h3>
+            <p class="vg-conversion-desk__lede">Let us know about a changed fare, border rule, or error in a guide. We check reader reports and update the relevant page.</p>
 
             <?php if ($status === '1') : ?>
                 <div class="vg-conversion-alert vg-conversion-alert--success" role="status" aria-live="polite">
-                    <strong>Dispatch received.</strong> Thank you—our editorial team has logged your note for verification.
+                    <strong>Message sent.</strong> Thank you &mdash; our team will review your note.
                 </div>
             <?php elseif ($status !== '') : ?>
                 <div class="vg-conversion-alert vg-conversion-alert--error" role="alert">
@@ -1177,28 +1177,28 @@ function vg_render_contact_dispatch_form(): string
                 </div>
                 <div class="vg-contact-form__grid">
                     <div class="vg-contact-form__field">
-                        <label for="vg-contact-name">Your Name</label>
+                        <label for="vg-contact-name">Your name</label>
                         <input type="text" id="vg-contact-name" name="vg_contact_name" required autocomplete="name" placeholder="Alex Nguyen">
                     </div>
                     <div class="vg-contact-form__field">
-                        <label for="vg-contact-email">Email Address</label>
+                        <label for="vg-contact-email">Email address</label>
                         <input type="email" id="vg-contact-email" name="vg_contact_email" required autocomplete="email" placeholder="alex@example.com">
                     </div>
                 </div>
                 <div class="vg-contact-form__field">
-                    <label for="vg-contact-topic">Inquiry Topic</label>
+                    <label for="vg-contact-topic">Topic</label>
                     <select id="vg-contact-topic" name="vg_contact_topic">
-                        <option value="route_correction">Route Fare / Timetable Correction</option>
-                        <option value="visa_update">Visa or Border Entry Checkpoint Update</option>
-                        <option value="editorial_question">General Travel Planning Question</option>
-                        <option value="press_media">Press &amp; Editorial Licensing</option>
+                        <option value="route_correction">Price or timetable update</option>
+                        <option value="visa_update">Visa or border entry update</option>
+                        <option value="editorial_question">Travel planning question</option>
+                        <option value="press_media">Press or licensing</option>
                     </select>
                 </div>
                 <div class="vg-contact-form__field">
-                    <label for="vg-contact-message">Field Details &amp; Route URL</label>
-                    <textarea id="vg-contact-message" name="vg_contact_message" rows="4" required placeholder="Include the route URL, date observed, and updated VND fare or transit schedule..."></textarea>
+                    <label for="vg-contact-message">Details and page link</label>
+                    <textarea id="vg-contact-message" name="vg_contact_message" rows="4" required placeholder="Include the page URL, date you traveled, and the updated price or schedule..."></textarea>
                 </div>
-                <button type="submit" class="vg-button vg-contact-form__submit">Submit to Editorial Desk</button>
+                <button type="submit" class="vg-button vg-contact-form__submit">Send message</button>
             </form>
         </div>
     </section>

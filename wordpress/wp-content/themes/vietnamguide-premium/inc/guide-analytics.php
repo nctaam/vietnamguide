@@ -102,16 +102,16 @@ add_action('wp_footer', static function (): void {
         <div class="vg-qr-backdrop" data-vg-qr-close></div>
         <div class="vg-qr-card">
             <div class="vg-qr-header">
-                <h3 class="vg-qr-title" id="vg-qr-modal-title"><?php esc_html_e('Open on Mobile', 'vietnamguide-premium'); ?></h3>
+                <h3 class="vg-qr-title" id="vg-qr-modal-title"><?php esc_html_e('Open on your phone', 'vietnamguide-premium'); ?></h3>
                 <button type="button" class="vg-qr-close" data-vg-qr-close aria-label="<?php esc_attr_e('Close QR dialog', 'vietnamguide-premium'); ?>">&times;</button>
             </div>
             <div class="vg-qr-body">
                 <div class="vg-qr-img-wrap">
-                    <img class="vg-qr-img" id="vg-qr-code-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'/%3E" alt="<?php esc_attr_e('QR Code to open plan on mobile', 'vietnamguide-premium'); ?>" width="180" height="180" decoding="async" />
+                    <img class="vg-qr-img" id="vg-qr-code-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'/%3E" alt="<?php esc_attr_e('QR code to open this plan on your phone', 'vietnamguide-premium'); ?>" width="180" height="180" decoding="async" />
                 </div>
-                <p class="vg-qr-desc"><?php esc_html_e('Scan with your mobile camera to access this plan on your journey.', 'vietnamguide-premium'); ?></p>
+                <p class="vg-qr-desc"><?php esc_html_e('Scan with your phone camera to open this plan.', 'vietnamguide-premium'); ?></p>
                 <div class="vg-qr-actions">
-                    <button type="button" class="vg-qr-copy-btn" id="vg-qr-copy-btn"><?php esc_html_e('Copy Link to Clipboard', 'vietnamguide-premium'); ?></button>
+                    <button type="button" class="vg-qr-copy-btn" id="vg-qr-copy-btn"><?php esc_html_e('Copy link', 'vietnamguide-premium'); ?></button>
                 </div>
             </div>
         </div>
@@ -203,12 +203,14 @@ add_action('wp_footer', static function (): void {
 
         var copyBtn = document.getElementById('vg-qr-copy-btn');
         if (copyBtn) {
+            var qrCopyTimer = null;
             copyBtn.addEventListener('click', function () {
                 var modal = document.getElementById('vg-qr-modal');
                 var targetUrl = (modal && modal.getAttribute('data-target-url')) || window.location.href;
                 var showCopied = function () {
-                    copyBtn.textContent = 'Link Copied!';
-                    setTimeout(function () { copyBtn.textContent = 'Copy Link to Clipboard'; }, 2200);
+                    copyBtn.textContent = 'Link copied';
+                    if (qrCopyTimer) clearTimeout(qrCopyTimer);
+                    qrCopyTimer = setTimeout(function () { copyBtn.textContent = 'Copy link'; qrCopyTimer = null; }, 2200);
                 };
                 if (navigator.clipboard && navigator.clipboard.writeText) {
                     navigator.clipboard.writeText(targetUrl).then(showCopied).catch(function () {

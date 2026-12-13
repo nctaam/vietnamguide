@@ -253,6 +253,11 @@ var root = document.getElementById('airport-navigator');
                 panels.forEach(function(p) {
                     var match = p.id === 'vg-panel-' + tabId;
                     p.classList.toggle('active', match);
+                    if (match) {
+                        p.removeAttribute('hidden');
+                    } else {
+                        p.setAttribute('hidden', '');
+                    }
                 });
 
                 syncUrlParams({ airport: currentAirport, tab: tabId, zone: String(currentZoneIdx) });
@@ -322,9 +327,14 @@ var root = document.getElementById('airport-navigator');
                 var text = lines.join('\n');
 
                 function onCopySheetDone() {
-                    var originalHtml = copyBtn.innerHTML;
+                    if (!copyBtn.dataset.vgOrigHtml) {
+                        copyBtn.dataset.vgOrigHtml = copyBtn.innerHTML;
+                    }
+                    if (copyBtn._vgCopyTimer) {
+                        clearTimeout(copyBtn._vgCopyTimer);
+                    }
                     copyBtn.innerHTML = '<span>Copied!</span>';
-                    setTimeout(function() { copyBtn.innerHTML = originalHtml; }, 2000);
+                    copyBtn._vgCopyTimer = setTimeout(function() { copyBtn.innerHTML = copyBtn.dataset.vgOrigHtml; }, 2000);
                 }
 
                 if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -343,6 +353,8 @@ var root = document.getElementById('airport-navigator');
                 toast = document.createElement('div');
                 toast.id = 'vg-global-toast';
                 toast.className = 'vg-toast';
+                toast.setAttribute('role', 'status');
+                toast.setAttribute('aria-live', 'polite');
                 document.body.appendChild(toast);
             }
             toast.textContent = msg;

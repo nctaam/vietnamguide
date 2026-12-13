@@ -10,8 +10,6 @@
   min-height: 560px;
   box-sizing: border-box;
   container-type: inline-size;
-  contain-intrinsic-size: 1000px 680px;
-  content-visibility: auto;
 }
 
 .vg-sm-header {
@@ -469,6 +467,7 @@
 .vg-sm-progress-text {
   font-size: 12px;
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
   color: var(--vg-jade);
 }
 
@@ -752,6 +751,7 @@
   width: 100%;
   border-collapse: collapse;
   font-size: 12px;
+  font-variant-numeric: tabular-nums;
   text-align: center;
 }
 
@@ -820,7 +820,7 @@
 }
 
 .vg-sm-month-pill:focus-visible {
-  outline: 2px solid var(--vg-gold) !important;
+  outline: 2px solid var(--vg-jade) !important;
   outline-offset: 2px !important;
 }
 

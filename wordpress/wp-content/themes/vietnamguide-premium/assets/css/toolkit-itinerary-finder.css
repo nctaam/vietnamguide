@@ -8,8 +8,6 @@
   margin: 32px auto;
   max-width: 1200px;
   min-height: 520px;
-  contain-intrinsic-size: 1000px 680px;
-  content-visibility: auto;
 }
 
 .vg-finder-intro {
@@ -109,7 +107,7 @@
 }
 
 .vg-finder-pill:focus-visible {
-  outline: 2px solid var(--vg-gold) !important;
+  outline: 2px solid var(--vg-jade) !important;
   outline-offset: 2px !important;
 }
 
@@ -133,13 +131,16 @@
 }
 
 .vg-finder-reset-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   background: transparent;
   border: none;
   color: var(--vg-jade);
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
-  padding: 4px 8px;
+  padding: 6px 10px;
   border-radius: var(--vg-radius-sm);
   text-decoration: underline;
   transition: color 150ms ease;
@@ -319,19 +320,27 @@
 }
 
 .vg-finder-weather-link:focus-visible {
-  outline: 2px solid var(--vg-gold);
+  outline: 2px solid var(--vg-jade);
   outline-offset: 2px;
 }
 
-.vg-finder-cta {
+.vg-finder-cta,
+.vg-guide-article a.vg-finder-cta,
+.vg-entry-content a.vg-finder-cta {
   display: inline-flex;
   align-items: center;
+  min-height: 44px;
   gap: 6px;
   font-size: 13px;
   font-weight: 600;
   color: var(--vg-jade);
   text-decoration: none;
   transition: color 150ms ease;
+}
+
+.vg-guide-article a.vg-finder-weather-link,
+.vg-entry-content a.vg-finder-weather-link {
+  text-decoration: none;
 }
 
 .vg-finder-cta:hover {
@@ -379,6 +388,7 @@
 
 .vg-finder-empty-reset {
   appearance: none;
+  min-height: 44px;
   background: var(--vg-jade);
   color: var(--vg-white);
   border: none;

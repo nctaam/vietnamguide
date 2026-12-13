@@ -277,7 +277,9 @@
     if (window.__vgFieldDeskInit) {
       return;
     }
-    var showcase = document.getElementById('field-desk');
+    var showcase = document.getElementById('regions')
+      || document.getElementById('field-desk')
+      || document.querySelector('.vg-field-desk-showcase');
     if (!showcase) {
       return;
     }

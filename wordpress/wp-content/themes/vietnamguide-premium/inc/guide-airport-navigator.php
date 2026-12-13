@@ -31,7 +31,7 @@ function vg_get_airport_navigator_dataset(): array
                 'terminals' => 'T1 (Domestic) & T2 (International) — Free shuttle bus runs between T1 & T2 every 15–20 mins.',
                 'distance_city' => '28–32 km to Hanoi Old Quarter (Hoan Kiem)',
                 'travel_time' => '40–55 mins (Expressway Vo Nguyen Giap)',
-                'toll_fee' => '9,000–10,000 VND (~$0.40 USD) statutory airport gate exit toll (cars under 9 seats; 14,000–15,000 VND for 10–29 seat vans)',
+                'toll_fee' => '9,000–10,000 VND (~$0.40 USD) official airport gate exit toll (cars under 9 seats; 14,000–15,000 VND for 10–29 seat vans)',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi & G7 Taxi',
                     'phones' => 'Mai Linh: 1055 / 024.38.333.333 | G7 Taxi: 024.32.32.32.32',
@@ -97,7 +97,7 @@ function vg_get_airport_navigator_dataset(): array
                 'terminals' => 'T1 (Vietjet Air domestic) + T3 (Vietnam Airlines Group, Pacific Airlines, VASCO, Vietravel Airlines & Sun PhuQuoc Airways 9G domestic, opened April 19, 2025) + T2 (International) — 5-minute walkway connects T1/T2; free airport shuttle links Terminal T3. Note: Long Thanh International Airport commercial launch has been delayed beyond December 2026 into 2027, so SGN remains Ho Chi Minh City\'s active hub.',
                 'distance_city' => '7–9 km to District 1 (Ben Thanh / Opera House / Bui Vien)',
                 'travel_time' => '30–55 mins (Congestion-heavy corridor on Truong Son / Nam Ky Khoi Nghia)',
-                'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
+                'toll_fee' => '10,000 VND (~$0.40 USD) official airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Vinasun Taxi & Mai Linh Taxi',
                     'phones' => 'Vinasun: 028.38.27.27.27 | Mai Linh: 1055 / 028.38.38.38.38',
@@ -163,7 +163,7 @@ function vg_get_airport_navigator_dataset(): array
                 'terminals' => 'T1 (Domestic) & T2 (International) — Adjacent terminals connected by a 2-minute outdoor walkway.',
                 'distance_city' => '3 km to Da Nang City Center / Dragon Bridge; 29 km to Hoi An Ancient Town',
                 'travel_time' => '10 mins to Da Nang center; 40–50 mins to Hoi An',
-                'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
+                'toll_fee' => '10,000 VND (~$0.40 USD) official airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi & Tien Sa Taxi',
                     'phones' => 'Mai Linh: 1055 / 0236.3.56.56.56 | Tien Sa: 0236.3.79.79.79',
@@ -229,7 +229,7 @@ function vg_get_airport_navigator_dataset(): array
                 'terminals' => 'T1 (Domestic) & T2 (International) — Modern terminal complex on the Cam Ranh peninsula.',
                 'distance_city' => '35 km north to Nha Trang Beach / Tran Phu boulevard',
                 'travel_time' => '40–50 mins (Scenic coastal highway Nguyen Tat Thanh)',
-                'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
+                'toll_fee' => '10,000 VND (~$0.40 USD) official airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi & Asia Taxi (Yellow)',
                     'phones' => 'Mai Linh: 1055 / 0258.3.838.383 | Asia Taxi: 0258.3.53.53.53',
@@ -277,7 +277,7 @@ function vg_get_airport_navigator_dataset(): array
                 'terminals' => 'Single unified terminal for both international and domestic flights.',
                 'distance_city' => '10 km to Duong Dong town center; 18 km to Sunset Town (An Thoi); 32 km to Grand World',
                 'travel_time' => '15 mins to Duong Dong; 25 mins to An Thoi; 45 mins to North Island',
-                'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport exit toll',
+                'toll_fee' => '10,000 VND (~$0.40 USD) official airport exit toll',
                 'official_taxi' => [
                     'brand' => 'Phu Quoc Taxi & Mai Linh Taxi & Vinasun',
                     'phones' => 'Mai Linh: 1055 / 0297.3.97.97.97 | Vinasun: 0297.3.827.272',
@@ -334,7 +334,7 @@ function vg_get_airport_navigator_dataset(): array
                 'terminals' => 'Terminal T2 (opened June 2023, Imperial architecture design) handles both domestic and international flights under one modern two-level structure.',
                 'distance_city' => '14–15 km south of Hue Imperial Citadel & Perfume River hotel quarter',
                 'travel_time' => '20–30 mins via National Highway 1A (Nguyen Tat Thanh — Ha Noi Boulevard)',
-                'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
+                'toll_fee' => '10,000 VND (~$0.40 USD) official airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi, Thanh Cong Taxi & Xanh SM Electric',
                     'phones' => 'Mai Linh: 1055 / 0234.3.89.89.89 | Thanh Cong: 0234.3.57.57.57',
@@ -439,7 +439,7 @@ function vg_get_airport_navigator_dataset(): array
                 'terminals' => 'Compact single-terminal domestic facility in Loc Ninh commune, 6 km north of Dong Hoi center.',
                 'distance_city' => '6 km to Dong Hoi city & Nhat Le Beach; 43–45 km to Phong Nha-Ke Bang National Park town (Son Trach)',
                 'travel_time' => '12 mins to Dong Hoi / Nhat Le Beach; 45–55 mins to Phong Nha town',
-                'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
+                'toll_fee' => '10,000 VND (~$0.40 USD) official airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi, Xanh SM & Sun Taxi Quang Binh',
                     'phones' => 'Mai Linh: 1055 / 0232.3.85.85.85 | Sun Taxi: 0232.3.53.53.53',
@@ -487,7 +487,7 @@ function vg_get_airport_navigator_dataset(): array
                 'terminals' => 'Modern unified passenger terminal in Hai An District serving domestic routes and regional Asian flights.',
                 'distance_city' => '8 km to Hai Phong center; 28–30 km to Dong Bai Ferry Terminal (Cat Ba Gateway); 45 km to Ha Long (Tuan Chau)',
                 'travel_time' => '15 mins to Hai Phong center; 35–40 mins via Tan Vu – Lach Huyen Sea Bridge to Dong Bai Ferry Terminal',
-                'toll_fee' => '10,000 VND (~$0.40 USD) statutory airport gate exit toll',
+                'toll_fee' => '10,000 VND (~$0.40 USD) official airport gate exit toll',
                 'official_taxi' => [
                     'brand' => 'Mai Linh Taxi, Xanh SM & Hoang Anh Taxi (Pink)',
                     'phones' => 'Mai Linh: 1055 / 0225.3.833.833 | Hoang Anh: 0225.3.222.222',
@@ -614,16 +614,16 @@ function vg_render_airport_navigator_html(): string
         <div class="vg-an-header">
             <div class="vg-an-heading-group">
                 <span class="vg-an-kicker"><?php esc_html_e('Airport Arrival Guide', 'vietnamguide-premium'); ?></span>
-                <div class="vg-an-title" role="heading" aria-level="2"><?php esc_html_e('Vietnam Airport Arrivals Guide', 'vietnamguide-premium'); ?></div>
+                <div class="vg-an-title" role="heading" aria-level="3"><?php esc_html_e('Vietnam Airport Arrivals Guide', 'vietnamguide-premium'); ?></div>
                 <p class="vg-an-subtitle"><?php esc_html_e('Verified taxi fares, Grab pickup zones, airport buses, and arrival tips for Vietnam’s major airports.', 'vietnamguide-premium'); ?></p>
             </div>
             <div class="vg-an-header-actions">
                 <button type="button" class="vg-an-btn vg-an-btn-secondary vg-an-copy-btn" id="vg-an-copy-cheat-sheet" aria-label="<?php esc_attr_e('Copy arrival summary to clipboard', 'vietnamguide-premium'); ?>">
-                    <span class="vg-an-btn-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></span>
+                    <span class="vg-an-btn-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></span>
                     <span class="vg-an-btn-text"><?php esc_html_e('Copy Summary', 'vietnamguide-premium'); ?></span>
                 </button>
                 <button type="button" class="vg-an-btn vg-an-btn-secondary vg-an-print-btn" data-vg-print aria-label="<?php esc_attr_e('Print arrival guide', 'vietnamguide-premium'); ?>">
-                    <span class="vg-an-btn-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span>
+                    <span class="vg-an-btn-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span>
                     <span class="vg-an-btn-text"><?php esc_html_e('Print', 'vietnamguide-premium'); ?></span>
                 </button>
             </div>
@@ -648,9 +648,9 @@ function vg_render_airport_navigator_html(): string
         </noscript>
 
         <!-- Airport Selector Chips -->
-        <div class="vg-an-airports-bar" role="tablist" aria-label="<?php esc_attr_e('Select Arrival Airport', 'vietnamguide-premium'); ?>">
-            <span class="vg-an-bar-label"><?php esc_html_e('Select Airport:', 'vietnamguide-premium'); ?></span>
-            <div class="vg-an-chips-wrapper">
+        <div class="vg-an-airports-bar">
+            <span class="vg-an-bar-label" id="vg-an-airport-selector-label"><?php esc_html_e('Select Airport:', 'vietnamguide-premium'); ?></span>
+            <div class="vg-an-chips-wrapper" role="tablist" aria-labelledby="vg-an-airport-selector-label">
                 <?php
                 $first = true;
                 foreach ($data['airports'] as $code => $airport) :
@@ -688,19 +688,19 @@ function vg_render_airport_navigator_html(): string
         <!-- Module Navigation Tabs -->
         <div class="vg-an-tabs" role="tablist" aria-label="<?php esc_attr_e('Navigator Sections', 'vietnamguide-premium'); ?>">
             <button type="button" class="vg-an-tab active" role="tab" aria-selected="true" aria-controls="vg-panel-fare-calc" data-tab="fare-calc" id="vg-tab-fare-calc">
-                <span class="vg-tab-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+                <span class="vg-tab-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
                 <span class="vg-tab-text"><?php esc_html_e('Fair Fares & Options', 'vietnamguide-premium'); ?></span>
             </button>
             <button type="button" class="vg-an-tab" role="tab" aria-selected="false" aria-controls="vg-panel-gate-nav" data-tab="gate-nav" id="vg-tab-gate-nav">
-                <span class="vg-tab-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg></span>
+                <span class="vg-tab-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg></span>
                 <span class="vg-tab-text"><?php esc_html_e('Gate-to-Curb Navigator', 'vietnamguide-premium'); ?></span>
             </button>
             <button type="button" class="vg-an-tab" role="tab" aria-selected="false" aria-controls="vg-panel-scam-shield" data-tab="scam-shield" id="vg-tab-scam-shield">
-                <span class="vg-tab-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+                <span class="vg-tab-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
                 <span class="vg-tab-text"><?php esc_html_e('Common Scams to Avoid', 'vietnamguide-premium'); ?></span>
             </button>
             <button type="button" class="vg-an-tab" role="tab" aria-selected="false" aria-controls="vg-panel-money-sim" data-tab="money-sim" id="vg-tab-money-sim">
-                <span class="vg-tab-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
+                <span class="vg-tab-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
                 <span class="vg-tab-text"><?php esc_html_e('Money & SIM Cards', 'vietnamguide-premium'); ?></span>
             </button>
         </div>
@@ -766,7 +766,7 @@ function vg_render_airport_navigator_html(): string
 
             <!-- Grab Pickup Location Callout -->
             <div class="vg-an-pickup-callout" id="vg-an-pickup-callout">
-                <div class="vg-an-callout-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                <div class="vg-an-callout-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
                 <div class="vg-an-callout-content">
                     <strong class="vg-an-callout-title"><?php esc_html_e('Exact Grab Pickup Point:', 'vietnamguide-premium'); ?></strong>
                     <p id="vg-an-pickup-text"><?php esc_html_e('Exit T2 ground floor arrivals, cross pedestrian crosswalk to Outer Island Lane 2 / Lane 3 (between Columns 10 and 14).', 'vietnamguide-premium'); ?></p>
@@ -778,7 +778,7 @@ function vg_render_airport_navigator_html(): string
         </div>
 
         <!-- Tab 2: Gate-to-Curb Step Navigator -->
-        <div class="vg-an-panel" id="vg-panel-gate-nav" role="tabpanel" aria-labelledby="vg-tab-gate-nav">
+        <div class="vg-an-panel" id="vg-panel-gate-nav" role="tabpanel" aria-labelledby="vg-tab-gate-nav" hidden>
             <div class="vg-an-steps-container">
                 <div class="vg-an-step-item">
                     <div class="vg-an-step-marker">1</div>
@@ -814,8 +814,8 @@ function vg_render_airport_navigator_html(): string
             </div>
         </div>
 
-        <!-- Tab 3: Scam Shield & Red Flags -->
-        <div class="vg-an-panel" id="vg-panel-scam-shield" role="tabpanel" aria-labelledby="vg-tab-scam-shield">
+        <!-- Tab 3: Common Scams & Red Flags -->
+        <div class="vg-an-panel" id="vg-panel-scam-shield" role="tabpanel" aria-labelledby="vg-tab-scam-shield" hidden>
             <div class="vg-an-scam-intro">
                 <p><?php esc_html_e('Vietnam is generally safe, but tired arrivals at airports are a common target for overcharging. Here are the 5 most common airport taxi scams and how to avoid them.', 'vietnamguide-premium'); ?></p>
             </div>
@@ -824,7 +824,7 @@ function vg_render_airport_navigator_html(): string
                 <?php foreach ($data['scams'] as $index => $scam) : ?>
                     <details class="vg-an-scam-item" id="vg-an-scam-<?php echo esc_attr($scam['id']); ?>" <?php echo $index === 0 ? 'open' : ''; ?>>
                         <summary class="vg-an-scam-summary">
-                            <span class="vg-an-scam-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+                            <span class="vg-an-scam-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
                             <span class="vg-an-scam-title-text"><?php echo esc_html($scam['title']); ?></span>
                             <span class="vg-an-scam-badge-sev"><?php echo esc_html($scam['severity']); ?></span>
                         </summary>
@@ -844,11 +844,11 @@ function vg_render_airport_navigator_html(): string
         </div>
 
         <!-- Tab 4: Money & SIM Cards -->
-        <div class="vg-an-panel" id="vg-panel-money-sim" role="tabpanel" aria-labelledby="vg-tab-money-sim">
+        <div class="vg-an-panel" id="vg-panel-money-sim" role="tabpanel" aria-labelledby="vg-tab-money-sim" hidden>
             <div class="vg-an-essentials-grid">
                 <div class="vg-an-essential-box">
                     <div class="vg-an-essential-head">
-                        <span class="vg-an-essential-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
+                        <span class="vg-an-essential-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></span>
                         <div class="vg-an-essential-title" role="heading" aria-level="3"><?php echo esc_html($data['essentials']['currency']['title']); ?></div>
                     </div>
                     <div class="vg-an-essential-rule">
@@ -862,7 +862,7 @@ function vg_render_airport_navigator_html(): string
 
                 <div class="vg-an-essential-box">
                     <div class="vg-an-essential-head">
-                        <span class="vg-an-essential-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span>
+                        <span class="vg-an-essential-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span>
                         <div class="vg-an-essential-title" role="heading" aria-level="3"><?php echo esc_html($data['essentials']['sim']['title']); ?></div>
                     </div>
                     <div class="vg-an-essential-rule">
@@ -898,27 +898,27 @@ function vg_render_airport_navigator_html(): string
             <span class="vg-an-steps-kicker"><?php esc_html_e('More Planning Tools', 'vietnamguide-premium'); ?></span>
             <div class="vg-an-steps-grid">
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-evisa/')); ?>" class="vg-an-step-link vg-synergy-bridge">
-                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
+                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
                     <span class="vg-an-step-title"><?php esc_html_e('Visa & E-Visa Checker', 'vietnamguide-premium'); ?></span>
                     <span class="vg-an-step-desc"><?php esc_html_e('Check entry rules & avoid agency markups', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-travel-cost/')); ?>" class="vg-an-step-link vg-synergy-bridge">
-                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="16" x2="10" y2="16"/><line x1="14" y1="16" x2="16" y2="16"/></svg></span>
+                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="16" x2="10" y2="16"/><line x1="14" y1="16" x2="16" y2="16"/></svg></span>
                     <span class="vg-an-step-title"><?php esc_html_e('Travel Cost Calculator', 'vietnamguide-premium'); ?></span>
                     <span class="vg-an-step-desc"><?php esc_html_e('Estimate daily and total trip budgets', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/best-time-to-visit-vietnam/')); ?>" class="vg-an-step-link vg-synergy-bridge">
-                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/></svg></span>
+                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/></svg></span>
                     <span class="vg-an-step-title"><?php esc_html_e('Weather & Best Time to Visit', 'vietnamguide-premium'); ?></span>
                     <span class="vg-an-step-desc"><?php esc_html_e('Compare North, Central, and South rain seasons', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/itineraries/')); ?>" class="vg-an-step-link vg-synergy-bridge">
-                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg></span>
+                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg></span>
                     <span class="vg-an-step-title"><?php esc_html_e('Itinerary Finder', 'vietnamguide-premium'); ?></span>
                     <span class="vg-an-step-desc"><?php esc_html_e('Filter routes from 7 to 21 days', 'vietnamguide-premium'); ?></span>
                 </a>
                 <a href="<?php echo esc_url(home_url('/plan/vietnam-first-trip-planning-checklist/')); ?>" class="vg-an-step-link vg-synergy-bridge">
-                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+                    <span class="vg-an-step-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
                     <span class="vg-an-step-title"><?php esc_html_e('Packing Checklist', 'vietnamguide-premium'); ?></span>
                     <span class="vg-an-step-desc"><?php esc_html_e('24-item gear & document checklist saved in your browser', 'vietnamguide-premium'); ?></span>
                 </a>
@@ -941,7 +941,6 @@ function vg_get_airport_navigator_slugs(): array
         'transport-within-vietnam',
         'safety-and-scams-in-vietnam',
         'safety-scams-vietnam',
-        'vietnam-first-trip-planning-checklist',
         'hanoi-airport-to-old-quarter',
         'saigon-airport-to-district-1',
         'ho-chi-minh-city-airport-to-district-1',
@@ -1012,10 +1011,7 @@ function vg_inject_airport_navigator_on_page(string $content): string
         || (is_singular('page') && get_post_field('post_name') === 'transport-within-vietnam')
         || is_page('safety-and-scams-in-vietnam')
         || is_page('plan/safety-and-scams-in-vietnam')
-        || (is_singular('page') && get_post_field('post_name') === 'safety-and-scams-in-vietnam')
-        || is_page('vietnam-first-trip-planning-checklist')
-        || is_page('plan/vietnam-first-trip-planning-checklist')
-        || (is_singular('page') && get_post_field('post_name') === 'vietnam-first-trip-planning-checklist');
+        || (is_singular('page') && get_post_field('post_name') === 'safety-and-scams-in-vietnam');
 
     if (! $isTargetPage) {
         return $content;

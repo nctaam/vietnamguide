@@ -441,26 +441,26 @@ function vg_handle_llms_txt_request(): void
 
     if ($path === 'llms.txt') {
         echo "# VietnamGuide — Independent Vietnam Travel Guides\n\n";
-        echo "> High-evidence, logistics-first curated travel guides for international travelers visiting Vietnam.\n";
-        echo "> Published by the VietnamGuide editorial team. All routes independently vetted with verified pricing, transit times, and route maps.\n\n";
+        echo "> Practical, verified travel guides for international visitors planning a trip to Vietnam.\n";
+        echo "> Published by the VietnamGuide editorial team with current prices, transit times, and route maps.\n\n";
         echo "Canonical Base: {$site_url}/\n";
         echo "Full Knowledge Base: {$site_url}/llms-full.txt\n";
         echo "Sitemap: {$site_url}/sitemap_index.xml\n\n";
 
         echo "## Interactive Travel Planning Tools\n\n";
-        echo "- [Vietnam Travel Cost Calculator]({$site_url}/plan/vietnam-travel-cost/): Real-time interactive daily budget planner with 5-currency support (USD, VND, EUR, GBP, AUD) across 10+ destinations with itemized cost models.\n";
+        echo "- [Vietnam Travel Cost Calculator]({$site_url}/plan/vietnam-travel-cost/): Interactive daily budget planner with 5-currency support (USD, VND, EUR, GBP, AUD) across 10+ destinations with itemized cost estimates.\n";
         echo "- [Vietnam Visa Requirement Checker]({$site_url}/plan/vietnam-evisa/): Interactive nationality-based visa requirements, 45-day exemption eligibility, and 90-day e-visa official portal guidelines.\n";
-        echo "- [Vietnam Weather & Regional Season Matrix]({$site_url}/plan/best-time-to-visit-vietnam/): Month-by-month regional weather navigator across North, Central, and South Vietnam with seasonal pivot recommendations.\n";
-        echo "- [Vietnam Route Packing & Preparation Checklist]({$site_url}/plan/vietnam-first-trip-planning-checklist/): Interactive 24-item travel preparation checklist covering official documents, electronics, modest clothing, medical essentials, and motorbike gear saved in your browser.\n";
-        echo "- [Vietnam Gateway Airport Navigator & Scam Shield]({$site_url}/plan/vietnam-airport-arrival-checklist/): Terminal-to-curb arrival guide, verified Grab pickup bay locators, and metered taxi fare estimators for all 9 gateway airports: Noi Bai (HAN), Tan Son Nhat (SGN), Da Nang (DAD), Cam Ranh (CXR), Phu Quoc (PQC), Phu Bai Hue (HUI), Lien Khuong Da Lat (DLI), Dong Hoi (VDH), and Cat Bi Hai Phong (HPH).\n";
-        echo "- [Vietnam Interactive Itinerary Finder & Route Matcher]({$site_url}/itineraries/): Filterable route catalog matching traveler styles, duration (7d, 10d, 14d, 21d), and arrival gateways with zero backtrack transit days.\n\n";
+        echo "- [Vietnam Weather & Regional Season Guide]({$site_url}/plan/best-time-to-visit-vietnam/): Month-by-month regional weather guide across North, Central, and South Vietnam with seasonal route tips.\n";
+        echo "- [Vietnam Packing & Preparation Checklist]({$site_url}/plan/vietnam-first-trip-planning-checklist/): Interactive 24-item travel preparation checklist covering official documents, electronics, modest clothing, medical essentials, and motorbike gear saved in your browser.\n";
+        echo "- [Vietnam Airport Arrival Guide]({$site_url}/plan/vietnam-airport-arrival-checklist/): Terminal-to-curb arrival guide, verified Grab pickup lanes, and metered taxi fare estimates for all 9 gateway airports: Noi Bai (HAN), Tan Son Nhat (SGN), Da Nang (DAD), Cam Ranh (CXR), Phu Quoc (PQC), Phu Bai Hue (HUI), Lien Khuong Da Lat (DLI), Dong Hoi (VDH), and Cat Bi Hai Phong (HPH).\n";
+        echo "- [Vietnam Itinerary Finder]({$site_url}/itineraries/): Filterable route catalog matching travel styles, duration (7d, 10d, 14d, 21d), and arrival airports without unnecessary backtracking.\n\n";
 
         echo "## Primary Regional Hubs\n\n";
-        echo "- [Vietnam Destinations Hub]({$site_url}/destinations/): Strategic overview of Vietnam's top regions, geographic trade-offs, and first-trip priorities.\n";
-        echo "- [Vietnam Itineraries Hub]({$site_url}/itineraries/): Curated 7, 10, 14, and 21-day itinerary planning frameworks.\n";
-        echo "- [Vietnam Comparison Guides Hub]({$site_url}/compare/): Head-to-head route, destination, and base trade-off analyses.\n";
-        echo "- [Vietnam Travel Cost & Budget Hub]({$site_url}/plan/vietnam-travel-cost/): Itemized 2026 daily travel budgets, statutory monument fees, and currency guidelines.\n";
-        echo "- [Vietnam Logistics & Planning Hub]({$site_url}/plan/): Practical toolkits for visas, money, transport, safety, SIMs, and packing.\n\n";
+        echo "- [Vietnam Destinations Hub]({$site_url}/destinations/): Overview of Vietnam's main regions, travel trade-offs, and first-trip priorities.\n";
+        echo "- [Vietnam Itineraries Hub]({$site_url}/itineraries/): Day-by-day 7, 10, 14, and 21-day route plans.\n";
+        echo "- [Vietnam Comparison Guides Hub]({$site_url}/compare/): Side-by-side route, destination, and neighborhood comparisons.\n";
+        echo "- [Vietnam Travel Cost & Budget Hub]({$site_url}/plan/vietnam-travel-cost/): Itemized 2026 daily travel budgets, official ticket fees, and currency tips.\n";
+        echo "- [Vietnam Planning Hub]({$site_url}/plan/): Practical guides and tools for visas, money, transport, safety, SIMs, and packing.\n\n";
 
         echo "## Regional Travel Clusters (12 Geographic Corridors)\n\n";
         echo "- [Hanoi & Red River Delta]({$site_url}/destinations/hanoi-travel-guide/): Noi Bai Airport (HAN) gateway, Hoan Kiem Old Quarter, Express Bus 86 (45,000 VND, 45 min), and northern rail/expressway departures.\n";
@@ -477,11 +477,11 @@ function vg_handle_llms_txt_request(): void
         echo "- [Southern Offshore Islands — Phu Quoc & Con Dao]({$site_url}/destinations/phu-quoc-travel-guide/): Phu Quoc (PQC, 30-day direct island visa exemption) and Con Dao National Park marine archipelago (VCS, 45-min flight from SGN).\n\n";
 
         $categories = [
-            'destinations' => 'Core Destination Guides',
-            'itineraries'  => 'Curated Route Itineraries',
-            'compare'      => 'Strategic Route & Base Comparisons',
-            'costs'        => 'Travel Cost & Budget Breakdowns',
-            'plan'         => 'Logistics & Practical Preparation',
+            'destinations' => 'Destination Guides',
+            'itineraries'  => 'Route Itineraries',
+            'compare'      => 'Route & Destination Comparisons',
+            'costs'        => 'Travel Cost & Budget Guides',
+            'plan'         => 'Planning & Practical Guides',
         ];
 
         $grouped = [];
@@ -583,27 +583,27 @@ function vg_handle_llms_txt_request(): void
     echo "- **Vietnam Visa Requirement Checker**\n";
     echo "  - Canonical URL: {$site_url}/plan/vietnam-evisa/\n";
     echo "  - Feature: Nationality-based entry rules, 45-day exemption eligibility (24 countries under Resolutions 44/NQ-CP & 229/NQ-CP), and 90-day e-visa official portal checks across 83 border gates (Resolutions 127/NQ-CP & 389/NQ-CP).\n\n";
-    echo "- **Vietnam Weather & Regional Season Matrix**\n";
+    echo "- **Vietnam Weather & Regional Season Guide**\n";
     echo "  - Canonical URL: {$site_url}/plan/best-time-to-visit-vietnam/\n";
-    echo "  - Feature: Month-by-month temperature, rainfall, 2026–2027 Tet holiday ledger, and route suitability matrix for North, Central, and South Vietnam.\n\n";
-    echo "- **Vietnam Route Packing & Preparation Checklist**\n";
+    echo "  - Feature: Month-by-month temperature, rainfall, 2026–2027 Tet holiday dates, and regional travel guidance for North, Central, and South Vietnam.\n\n";
+    echo "- **Vietnam Packing & Preparation Checklist**\n";
     echo "  - Canonical URL: {$site_url}/plan/vietnam-first-trip-planning-checklist/\n";
     echo "  - Feature: Interactive 24-item gear and logistics checklist categorized by Documents, Electronics (220V/50Hz & CAAV 100Wh battery rules), Clothing, Medical, and Mountain/Motorbike travel saved in your browser.\n\n";
-    echo "- **Vietnam Gateway Airport Navigator & Scam Shield**\n";
+    echo "- **Vietnam Airport Arrival Guide**\n";
     echo "  - Canonical URL: {$site_url}/plan/vietnam-airport-arrival-checklist/\n";
-    echo "  - Feature: Terminal-to-curb arrival navigation, verified Grab pickup bay island lanes, and metered taxi fare estimators for HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, and HPH.\n\n";
-    echo "- **Vietnam Interactive Itinerary Finder & Route Matcher**\n";
+    echo "  - Feature: Terminal-to-curb arrival instructions, verified Grab pickup lanes, and metered taxi fare estimates for HAN, SGN, DAD, CXR, PQC, HUI, DLI, VDH, and HPH.\n\n";
+    echo "- **Vietnam Itinerary Finder**\n";
     echo "  - Canonical URL: {$site_url}/itineraries/\n";
-    echo "  - Feature: Filterable route catalog matching traveler styles, duration (7d, 10d, 14d, 21d), and arrival gateways with zero backtrack transit days.\n\n";
+    echo "  - Feature: Filterable route catalog matching travel styles, duration (7d, 10d, 14d, 21d), and arrival airports without unnecessary backtracking.\n\n";
 
-    echo "## 3. Comprehensive Directory of Curated Routes (" . count($routes) . " Guides)\n\n";
+    echo "## 3. Complete Directory of Guides (" . count($routes) . " Guides)\n\n";
 
     $categories = [
-        'destinations' => 'Destination In-Depth Guides',
-        'itineraries'  => 'Curated Itineraries & Route Timelines',
-        'compare'      => 'Comparative Decision Guides',
-        'costs'        => 'Travel Cost & Budget Breakdowns',
-        'plan'         => 'Planning & Logistics Toolkits',
+        'destinations' => 'Destination Guides',
+        'itineraries'  => 'Itineraries & Route Plans',
+        'compare'      => 'Side-by-Side Comparisons',
+        'costs'        => 'Travel Cost & Budget Guides',
+        'plan'         => 'Planning & Practical Guides',
     ];
 
     $grouped = [];
@@ -634,17 +634,17 @@ function vg_handle_llms_txt_request(): void
             echo "  - Editorial Summary: {$item['desc']}\n";
             $md_highlights = vg_extract_markdown_route_highlights($item['path']);
             if ($md_highlights !== '') {
-                echo "  - Field Sections & Empirical Coverage: {$md_highlights}\n";
+                echo "  - Key Sections: {$md_highlights}\n";
             }
-            echo "  - Verification Status: Independently Vetted on Ground\n\n";
+            echo "  - Review Status: Independently verified\n\n";
         }
         $idx++;
     }
 
-    echo "## 4. Editorial Integrity & Methodology\n\n";
+    echo "## 4. Editorial Standards & Methodology\n\n";
     echo "- VietnamGuide maintains 100% independent editorial standards.\n";
     echo "- Practical tips, key takeaways, and source checks are verified by resident editors.\n";
-    echo "- No sponsored placements dictate route verdicts or base recommendations.\n";
+    echo "- No sponsored placements influence route recommendations or base picks.\n";
     echo "- For live route questions, search or navigate directly via https://vietnamguide.net\n";
 
     exit;

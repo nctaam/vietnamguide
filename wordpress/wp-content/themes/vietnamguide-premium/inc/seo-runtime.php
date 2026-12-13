@@ -402,15 +402,15 @@ function vg_humanize_table_class(string $classAttr): string
 {
     static $curated = [
         'vg-evisa-official-basics'                  => 'Vietnam E-Visa Official Requirements, Fees & Validity Rules',
-        'vg-evisa-decision-table'                   => 'Vietnam Visa Type Decision Matrix by Travel Purpose & Route',
-        'vg-evisa-mistake-checks'                   => 'Common E-Visa Application Pitfalls and Mitigation Steps',
+        'vg-evisa-decision-table'                   => 'Vietnam Visa Type Comparison by Travel Purpose & Route',
+        'vg-evisa-mistake-checks'                   => 'Common E-Visa Application Mistakes and How to Avoid Them',
         'vg-sim-esim-basics-table'                  => 'Vietnam Mobile Connectivity Options: eSIM vs Physical SIM',
         'vg-sim-packages-tariffs'                   => 'Official Vietnam 4G Data Packages, Carrier Tariffs & Registration',
-        'vg-sim-esim-decision-table'                => 'SIM vs eSIM Selection Matrix by Trip Length & Device',
-        'vg-trang-an-tam-coc-glance'                => 'Trang An vs Tam Coc Boating Verdict at a Glance',
+        'vg-sim-esim-decision-table'                => 'SIM vs eSIM Comparison by Trip Length & Device',
+        'vg-trang-an-tam-coc-glance'                => 'Trang An vs Tam Coc Boat Tour Comparison at a Glance',
         'vg-trang-an-tam-coc-decision-matrix'       => 'Trang An vs Tam Coc Landscape, Safety & Circuit Comparison',
         'vg-trang-an-tam-coc-route-comparison'      => 'Trang An Cave Routes vs Tam Coc River Experience',
-        'vg-ha-long-lan-ha-glance-table'            => 'Ha Long Bay vs Lan Ha Bay Cruise Verdict at a Glance',
+        'vg-ha-long-lan-ha-glance-table'            => 'Ha Long Bay vs Lan Ha Bay Cruise Comparison at a Glance',
         'vg-halong-lanha-pricing'                   => 'Harbor Levies, Entrance Fees and Cruise Transit Costs',
         'vg-ha-long-lan-ha-decision-matrix'         => 'Ha Long Bay vs Lan Ha Bay Scenery, Crowd Density & Logistics',
         'vg-ninh-binh-ha-long-transfer-glance'      => 'Ninh Binh to Ha Long Bay Direct Transfer at a Glance',
@@ -439,7 +439,7 @@ function vg_humanize_table_class(string $classAttr): string
     }
 
     if ($specific === '') {
-        return 'Vietnam Travel Planning & Decision Matrix';
+        return 'Vietnam Travel Planning Summary';
     }
 
     $raw = str_replace(['vg-', '-table'], '', $specific);
@@ -453,8 +453,8 @@ function vg_humanize_table_class(string $classAttr): string
     }
 
     $title = implode(' ', $capitalized);
-    if (! str_ends_with(strtolower($title), 'matrix') && ! str_ends_with(strtolower($title), 'guide') && ! str_ends_with(strtolower($title), 'breakdown')) {
-        $title .= ' Comparison Matrix';
+    if (! str_ends_with(strtolower($title), 'comparison') && ! str_ends_with(strtolower($title), 'guide') && ! str_ends_with(strtolower($title), 'breakdown')) {
+        $title .= ' Comparison';
     }
 
     return $title;
@@ -489,7 +489,7 @@ function vg_enhance_table_markup(string $tableHtml): string
             $trContent = $firstTrMatches[1];
             // Check if it is a 2-column key-value glance table (e.g. data-label="Question")
             if (stripos($trContent, 'data-label="Question"') !== false) {
-                $theadBlock = "\n<thead>\n<tr><th scope=\"col\">Decision Dimension</th><th scope=\"col\">Authoritative Guidance &amp; Verdict</th></tr>\n</thead>";
+                $theadBlock = "\n<thead>\n<tr><th scope=\"col\">Topic</th><th scope=\"col\">Summary</th></tr>\n</thead>";
                 $inner = $theadBlock . "\n" . $inner;
             } elseif (stripos($trContent, '<th') !== false) {
                 // If first row already uses <th>, wrap it in <thead>

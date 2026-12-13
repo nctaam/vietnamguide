@@ -133,15 +133,15 @@ function vg_interactive_map_shortcode(array $atts = []): string
 
     ob_start();
     ?>
-    <section class="vg-interactive-map-desk" data-vg-interactive-map aria-label="<?php esc_attr_e('Vietnam Interactive Cartography & Regional Corridors', 'vietnamguide-premium'); ?>">
+    <section class="vg-interactive-map-desk" data-vg-interactive-map aria-label="<?php esc_attr_e('Vietnam regional travel map', 'vietnamguide-premium'); ?>">
         <div id="vg-map-aria-status" class="screen-reader-text" role="status" aria-live="polite"></div>
         <div class="vg-interactive-map-header">
             <span class="vg-interactive-map-tag">
                 <?php esc_html_e('VIETNAM REGIONS · 6 AREAS', 'vietnamguide-premium'); ?>
             </span>
-            <h3 class="vg-interactive-map-title" role="heading" aria-level="3">
+            <div class="vg-interactive-map-title" role="heading" aria-level="3">
                 <?php esc_html_e('Explore Vietnam by Region', 'vietnamguide-premium'); ?>
-            </h3>
+            </div>
             <p class="vg-interactive-map-lede">
                 <?php esc_html_e('Choose a region to compare travel times, typical daily costs, best months, and main connections across Vietnam.', 'vietnamguide-premium'); ?>
             </p>
@@ -181,8 +181,8 @@ function vg_interactive_map_shortcode(array $atts = []): string
         <div class="vg-interactive-map-layout">
             <!-- Left: Vector Cartography Column -->
             <div class="vg-interactive-map-canvas-col">
-                <div class="vg-map-canvas-wrapper" role="region" aria-label="<?php esc_attr_e('Interactive Vietnam corridor map', 'vietnamguide-premium'); ?>">
-                    <svg class="vg-map-svg" viewBox="0 0 320 540" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="<?php esc_attr_e('Vietnam regional transit corridors map', 'vietnamguide-premium'); ?>">
+                <div class="vg-map-canvas-wrapper" role="region" aria-label="<?php esc_attr_e('Interactive Vietnam regional map', 'vietnamguide-premium'); ?>">
+                    <svg class="vg-map-svg" viewBox="0 0 320 540" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="<?php esc_attr_e('Vietnam regions map', 'vietnamguide-premium'); ?>">
                         <defs>
                             <linearGradient id="vgSeaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
                                 <stop offset="0%" stop-color="#EEF4F8" />
@@ -295,15 +295,15 @@ function vg_interactive_map_shortcode(array $atts = []): string
                             $label_anchor = $is_left_label ? 'end' : 'start';
                         ?>
                             <g class="vg-map-pin-group <?php echo $is_active ? 'is-active' : ''; ?>" data-corridor-pin="<?php echo esc_attr($corridor['id']); ?>" tabindex="0" role="button" aria-label="<?php echo esc_attr($corridor['name'] . ' — ' . $corridor['focal_nodes'][0]); ?>">
-                                <circle class="vg-map-pin-pulse" cx="<?php echo $cx; ?>" cy="<?php echo $cy; ?>" r="13" fill="#9E7028" opacity="0.22" />
+                                <circle class="vg-map-pin-pulse" cx="<?php echo $cx; ?>" cy="<?php echo $cy; ?>" r="16" fill="#9E7028" opacity="0.22" />
                                 <circle class="vg-map-pin" cx="<?php echo $cx; ?>" cy="<?php echo $cy; ?>" r="6.5" fill="<?php echo $is_active ? '#9E7028' : '#122B3E'; ?>" stroke="#FFFFFF" stroke-width="2.2" />
                                 <text class="vg-map-pin-label" x="<?php echo $label_x; ?>" y="<?php echo $cy + 3.5; ?>" text-anchor="<?php echo esc_attr($label_anchor); ?>" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="700" fill="#122B3E"><?php echo esc_html($corridor['focal_nodes'][0]); ?></text>
                             </g>
                         <?php endforeach; ?>
                     </svg>
 
-                    <!-- Corridor Selector Tab Strip -->
-                    <div class="vg-map-pill-selector" role="tablist" aria-label="<?php esc_attr_e('Regional corridor tabs', 'vietnamguide-premium'); ?>">
+                    <!-- Region Selector Tab Strip -->
+                    <div class="vg-map-pill-selector" role="tablist" aria-label="<?php esc_attr_e('Vietnam regions', 'vietnamguide-premium'); ?>">
                         <?php foreach ($corridors as $corridor):
                             $is_active = ($corridor['id'] === $default_id);
                         ?>
@@ -345,7 +345,7 @@ function vg_interactive_map_shortcode(array $atts = []): string
                                     <span class="vg-dossier-k">From Hanoi:</span> <?php echo esc_html($corridor['distance_from_hanoi']); ?>
                                 </span>
                             </div>
-                            <h4 class="vg-dossier-title"><?php echo esc_html($corridor['name']); ?></h4>
+                            <h3 class="vg-dossier-title"><?php echo esc_html($corridor['name']); ?></h3>
                             <div class="vg-dossier-nodes">
                                 <?php foreach ($corridor['focal_nodes'] as $node): ?>
                                     <span class="vg-node-tag"><?php echo esc_html($node); ?></span>

@@ -328,6 +328,8 @@ const vcRootEl = document.getElementById('vg-visa-checker');
                 toast = document.createElement('div');
                 toast.id = 'vg-global-toast';
                 toast.className = 'vg-toast';
+                toast.setAttribute('role', 'status');
+                toast.setAttribute('aria-live', 'polite');
                 document.body.appendChild(toast);
             }
             toast.textContent = msg;

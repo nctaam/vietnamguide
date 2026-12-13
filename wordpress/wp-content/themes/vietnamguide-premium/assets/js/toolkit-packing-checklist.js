@@ -105,12 +105,17 @@ var widget = document.getElementById('vg-packing-checklist');
             });
 
             // Filter functionality
+            var itemsPanel = document.getElementById('vg-checklist-items-panel');
             function applyFilter(category, updateUrl) {
                 filterTabs.forEach(function(tab) {
                     var tabCat = tab.getAttribute('data-vg-checklist-filter');
                     var isActive = tabCat === category;
                     tab.classList.toggle('is-active', isActive);
                     tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
+                    tab.setAttribute('tabindex', isActive ? '0' : '-1');
+                    if (isActive && itemsPanel && tab.id) {
+                        itemsPanel.setAttribute('aria-labelledby', tab.id);
+                    }
                 });
 
                 items.forEach(function(item) {
@@ -149,11 +154,13 @@ var widget = document.getElementById('vg-packing-checklist');
                         e.preventDefault();
                         var category = tab.getAttribute('data-vg-checklist-filter');
                         applyFilter(category, true);
-                    } else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                    } else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft' || e.key === 'Home' || e.key === 'End') {
                         e.preventDefault();
-                        var nextIdx = e.key === 'ArrowRight'
-                            ? (idx + 1) % filterTabs.length
-                            : (idx - 1 + filterTabs.length) % filterTabs.length;
+                        var nextIdx = idx;
+                        if (e.key === 'ArrowRight') nextIdx = (idx + 1) % filterTabs.length;
+                        else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + filterTabs.length) % filterTabs.length;
+                        else if (e.key === 'Home') nextIdx = 0;
+                        else if (e.key === 'End') nextIdx = filterTabs.length - 1;
                         var nextTab = filterTabs[nextIdx];
                         if (nextTab) {
                             nextTab.focus();
@@ -194,6 +201,8 @@ var widget = document.getElementById('vg-packing-checklist');
                     toast = document.createElement('div');
                     toast.id = 'vg-cl-share-toast';
                     toast.className = 'vg-toast';
+                    toast.setAttribute('role', 'status');
+                    toast.setAttribute('aria-live', 'polite');
                     document.body.appendChild(toast);
                 }
                 toast.textContent = msg;

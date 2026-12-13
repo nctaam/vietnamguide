@@ -626,7 +626,7 @@ function vg_try_load_repository_markdown_guide(WP_Post $post): string
             if (preg_match('/^\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]\s*(.*)$/i', $firstLine, $alertMatch)) {
                 $calloutType = strtolower((string) $alertMatch[1]);
                 $remainder = trim((string) $alertMatch[2]);
-                $inner = '<p class="vg-callout__title"><strong>' . esc_html(strtoupper($calloutType)) . '</strong></p>';
+                $inner = '<p class="vg-callout__title"><strong>' . esc_html(ucfirst($calloutType)) . '</strong></p>';
                 if ($remainder !== '') {
                     $inner .= '<p>' . vg_render_inline_markdown_fallback($remainder) . '</p>';
                 }
@@ -783,4 +783,44 @@ function vg_prepare_guide_content(WP_Post $post): ?array
         'headings' => $prepared['headings'],
         'toc_html' => vg_render_guide_toc($prepared['headings']),
     ];
+}
+
+/**
+ * Normalizes legacy editorial wording from existing database entries and immutable shortcodes
+ * at render time without mutating stored WordPress post content or mu-plugins.
+ */
+function vg_normalize_legacy_editorial_copy(string $content): string
+{
+    if ($content === '') {
+        return $content;
+    }
+
+    if (stripos($content, 'concierge verdict') !== false) {
+        $content = (string) preg_replace(
+            '/(<p\b[^>]*class=["\'][^"\']*\bvg-kicker\b[^"\']*["\'][^>]*>\s*)concierge verdict(\s*<\/p>)/i',
+            '$1Key takeaway$2',
+            $content
+        );
+    }
+
+    if (strpos($content, 'vg-related-routes') !== false) {
+        $content = str_replace(
+            [
+                'Use these related decisions to move from reading to booking with fewer blind spots.',
+                '<p class="vg-kicker">Related decisions</p>',
+                '<strong>Main decision:</strong>',
+            ],
+            [
+                'Continue planning with these related guides.',
+                '<p class="vg-kicker">Related guides</p>',
+                '<strong>Focus:</strong>',
+            ],
+            $content
+        );
+    }
+
+    return $content;
+}
+if (function_exists('add_filter')) {
+    add_filter('the_content', 'vg_normalize_legacy_editorial_copy', 28);
 }

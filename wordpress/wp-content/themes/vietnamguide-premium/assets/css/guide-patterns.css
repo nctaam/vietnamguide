@@ -97,6 +97,13 @@
   background: var(--vg-white);
 }
 
+.vg-pattern-hero :focus-visible,
+.vg-pattern-recommendation-row :focus-visible,
+.vg-pattern-newsletter-capture :focus-visible {
+  outline: 2px solid var(--vg-gold-light);
+  outline-offset: 2px;
+}
+
 .vg-pattern-hero {
   position: relative;
   display: flex;
@@ -337,8 +344,8 @@
 }
 
 .vg-pattern-decision-table__scroll:focus-visible {
-  outline: 3px solid var(--vg-gold);
-  outline-offset: 5px;
+  outline: 2px solid var(--vg-jade);
+  outline-offset: 2px;
 }
 
 .vg-pattern-decision-table table {
@@ -648,7 +655,9 @@
   gap: clamp(16px, 2vw, 20px);
 }
 
-.vg-contextual-journey__card {
+.vg-contextual-journey__card,
+.vg-entry-content a.vg-contextual-journey__card,
+.vg-guide-article a.vg-contextual-journey__card {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -657,22 +666,29 @@
   border-radius: var(--vg-radius-md);
   background: var(--vg-white);
   color: var(--vg-ink);
+  font-weight: 400;
   text-decoration: none;
   transition: border-color 180ms ease;
 }
 
-.vg-contextual-journey__card:hover {
+.vg-contextual-journey__card:hover,
+.vg-entry-content a.vg-contextual-journey__card:hover,
+.vg-guide-article a.vg-contextual-journey__card:hover {
   border-color: var(--vg-jade);
+  color: var(--vg-ink);
+  text-decoration: none;
 }
 
 .vg-contextual-journey__card:active {
   transform: scale(0.99);
 }
 
-.vg-contextual-journey__card:focus-visible {
-  outline: 2px solid var(--vg-gold);
-  outline-offset: 3px;
-  border-color: var(--vg-gold);
+.vg-contextual-journey__card:focus-visible,
+.vg-entry-content a.vg-contextual-journey__card:focus-visible,
+.vg-guide-article a.vg-contextual-journey__card:focus-visible {
+  outline: 2px solid var(--vg-jade);
+  outline-offset: 2px;
+  border-color: var(--vg-jade);
 }
 
 .vg-contextual-journey__card-top {
@@ -792,7 +808,14 @@
     width: min(calc(100% - 32px), var(--vg-reading));
   }
 
-  .vg-pattern-hero {
+  .vg-pattern-hero :focus-visible,
+.vg-pattern-recommendation-row :focus-visible,
+.vg-pattern-newsletter-capture :focus-visible {
+  outline: 2px solid var(--vg-gold-light);
+  outline-offset: 2px;
+}
+
+.vg-pattern-hero {
     min-height: min(580px, 85svh);
   }
 
