@@ -956,17 +956,19 @@ class TestRouteRegistryClassificationsCoverage(unittest.TestCase):
             reg_data = json.load(f)
 
         routes = reg_data.get('routes', [])
-        self.assertEqual(len(routes), 282, f'Expected 282 routes, found {len(routes)}')
+        self.assertGreaterEqual(len(routes), 282, f'Expected >= 282 routes, found {len(routes)}')
+        self.assertEqual(len(routes), reg_data.get('route_count'))
 
         counts_by_type = {}
         for r in routes:
             t = r.get('type')
             counts_by_type[t] = counts_by_type.get(t, 0) + 1
 
-        self.assertEqual(counts_by_type.get('destination'), 117)
-        self.assertEqual(counts_by_type.get('comparison'), 19)
-        self.assertEqual(counts_by_type.get('itinerary'), 14)
-        self.assertEqual(counts_by_type.get('practical'), 132)
+        self.assertGreaterEqual(counts_by_type.get('destination', 0), 117)
+        self.assertGreaterEqual(counts_by_type.get('comparison', 0), 19)
+        self.assertGreaterEqual(counts_by_type.get('itinerary', 0), 14)
+        self.assertGreaterEqual(counts_by_type.get('practical', 0), 132)
+        self.assertEqual(sum(counts_by_type.values()), len(routes))
 
     def test_sampled_routes_from_each_classification_pass_schema_generation(self):
         """Sampled routes from each classification must execute cleanly through the schema pipeline."""

@@ -339,7 +339,7 @@ def compile_php_registry(
         "    exit;",
         "}",
         "",
-        "// VietnamGuide Rollout: 100% Sitewide Conversion (All 282 Routes)",
+        f"// VietnamGuide Rollout: 100% Sitewide Conversion (All {len(records)} Routes)",
         "// Enables Guide Shell across all canonical destinations, itineraries, comparisons, and plan guides.",
         "if (! defined('VG_GUIDE_REGISTRY_ROLLOUT')) {",
         "    define('VG_GUIDE_REGISTRY_ROLLOUT', true);",

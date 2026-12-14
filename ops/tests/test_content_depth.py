@@ -184,7 +184,7 @@ class TestContentDepthAuditor(unittest.TestCase):
             dir_report["passed"],
             f"Directory audit failed: failed_files={dir_report['failed_files']}, duplicates={dir_report.get('duplicate_route_paths')}",
         )
-        self.assertEqual(dir_report["scanned_files"], 282)
+        self.assertGreaterEqual(dir_report["scanned_files"], 282)
         self.assertEqual(dir_report["scanned_files"], len(registry_routes))
         self.assertEqual(dir_report["passed_files"], dir_report["scanned_files"])
         self.assertEqual(dir_report.get("duplicate_route_paths"), [])
@@ -219,7 +219,7 @@ class TestContentDepthAuditor(unittest.TestCase):
 
         content_root = OPS_DIR.parent / "content"
         md_files = sorted(content_root.rglob("*.md"))
-        self.assertEqual(len(md_files), 282)
+        self.assertGreaterEqual(len(md_files), 282)
 
         for md_path in md_files:
             compiled = compiler.compile_markdown_file(md_path)
@@ -309,6 +309,61 @@ class TestContentDepthAuditor(unittest.TestCase):
             self.assertIn("Excessive em-dash count", err_text)
             self.assertIn("Anti-AI Slop Tier 13", err_text)
             self.assertIn("Insufficient canonical internal links", err_text)
+
+    def test_wave0_expansion_readiness_images_hub_links_aio_and_provisioner(self):
+        import tempfile
+        from ops.provision_guides_db import build_provision_payload
+
+        # 1. guide-aio.php must check wp-content/content/ (dirname(__DIR__, 3)) for Production /llms-full.txt
+        aio_src = (
+            OPS_DIR.parent
+            / "wordpress"
+            / "wp-content"
+            / "themes"
+            / "vietnamguide-premium"
+            / "inc"
+            / "guide-aio.php"
+        ).read_text(encoding="utf-8")
+        self.assertIn("dirname(__DIR__, 3) . '/content/'", aio_src)
+        self.assertIn("'/wp-content/content/'", aio_src)
+
+        # 2. Auditor allows local editorial images & canonical non-registry hub/cost/disclosure links
+        with tempfile.TemporaryDirectory() as tmpdir:
+            plan_dir = Path(tmpdir) / "plan"
+            plan_dir.mkdir(parents=True, exist_ok=True)
+            md_file = plan_dir / "vietnam-evisa.md"
+            md_file.write_text(
+                "---\n"
+                'title: "Vietnam E-Visa Test"\n'
+                'slug: "vietnam-evisa"\n'
+                'route_path: "plan/vietnam-evisa"\n'
+                'description: "Valid description"\n'
+                'travel_cluster: "national_circuit"\n'
+                'last_verified: "2026-12-14"\n'
+                'author: "VietnamGuide Editorial Team"\n'
+                "reading_time_minutes: 1\n"
+                "word_count: 35\n"
+                "---\n"
+                "![Editorial](/wp-content/uploads/editorial-2026/hanoi-hoan-kiem-lake.jpg)\n\n"
+                "See [Plan Hub](/plan/), [Travel Cost](/plan/vietnam-travel-cost/), "
+                "[Affiliate Disclosure](/affiliate-disclosure/), and [Hanoi](/destinations/hanoi-travel-guide/).\n\n"
+                "## Section One\nText 100,000 VND.\n## Section Two\nText.\n## Section Three\nText.\n## Section Four\nText.\n"
+                "| A | B |\n| :--- | :--- |\n| 1 | 2 |\n\n"
+                "> **Tip:** Note.\n",
+                encoding="utf-8",
+            )
+            dir_rep = auditor.audit_content_directory(Path(tmpdir), min_words=5, min_hls=0.0)
+            link_errs = [
+                e for r in dir_rep["results"] for e in r["errors"] if "Broken or non-canonical" in e
+            ]
+            self.assertEqual(link_errs, [], f"Allowed hubs/images were falsely rejected: {link_errs}")
+
+        # 3. Provisioner compiles canonical route payload cleanly without network
+        payload = build_provision_payload(routes=["plan/vietnam-evisa"])
+        self.assertEqual(len(payload), 1)
+        self.assertEqual(payload[0]["parent"], "plan")
+        self.assertEqual(payload[0]["slug"], "vietnam-evisa")
+        self.assertIn("vg-guide-hero", payload[0]["post_content"])
 
 
 if __name__ == "__main__":

@@ -891,11 +891,14 @@ function vg_find_travel_cluster_by_path(string $path): array
         return $clusters['central_highlands'] ?? $clusters['national_circuit'];
     }
 
-    // 2. Phong Nha & Quang Binh Cave Kingdom
+    // 2. Phong Nha & Quang Tri Cave / DMZ Kingdom (formerly Quang Binh & Quang Tri)
     if (
         str_contains($normalized, 'phong-nha')
         || str_contains($normalized, 'dong-hoi')
         || str_contains($normalized, 'quang-binh')
+        || str_contains($normalized, 'quang-tri')
+        || str_contains($normalized, 'vinh-moc')
+        || str_contains($normalized, 'dmz')
     ) {
         return $clusters['phong_nha_caves'] ?? $clusters['central_heritage'];
     }
@@ -921,6 +924,7 @@ function vg_find_travel_cluster_by_path(string $path): array
     // 4. North-Central & Far North Frontier
     if (
         str_contains($normalized, 'cao-bang')
+        || str_contains($normalized, 'ban-gioc')
         || str_contains($normalized, 'ba-be')
         || str_contains($normalized, 'bac-ha')
         || str_contains($normalized, 'bao-lac')
@@ -944,13 +948,15 @@ function vg_find_travel_cluster_by_path(string $path): array
         return $clusters['northern_triangle'];
     }
 
-    // 6. Gulf of Tonkin Karst Archipelago (Ha Long Bay)
+    // 6. Gulf of Tonkin Karst Archipelago & Yen Tu Heritage (Ha Long Bay)
     if (
         str_contains($normalized, 'ha-long')
         || str_contains($normalized, 'lan-ha')
         || str_contains($normalized, 'cat-ba')
         || str_contains($normalized, 'bai-tu-long')
         || str_contains($normalized, 'hai-phong')
+        || str_contains($normalized, 'yen-tu')
+        || str_contains($normalized, 'vinh-nghiem')
     ) {
         return $clusters['ha_long_bay'];
     }
@@ -964,9 +970,10 @@ function vg_find_travel_cluster_by_path(string $path): array
         return $clusters['ninh_binh'];
     }
 
-    // 8. Northern Highlands (Sa Pa, Ha Giang, Mu Cang Chai, Pu Luong)
+    // 8. Northern Highlands (Sa Pa, Fansipan, Ha Giang, Mu Cang Chai, Pu Luong)
     if (
         str_contains($normalized, 'sapa')
+        || str_contains($normalized, 'fansipan')
         || str_contains($normalized, 'ha-giang')
         || str_contains($normalized, 'mu-cang-chai')
         || str_contains($normalized, 'pu-luong')
@@ -979,11 +986,15 @@ function vg_find_travel_cluster_by_path(string $path): array
         return $clusters['northern_highlands'];
     }
 
-    // 9. Central Heritage Coast (Da Nang, Hoi An, Hue)
+    // 9. Central Heritage Coast (Da Nang, Hoi An, Hue, My Son, Hai Van)
     if (
         str_contains($normalized, 'da-nang')
         || str_contains($normalized, 'hoi-an')
         || str_contains($normalized, 'hue')
+        || str_contains($normalized, 'my-son')
+        || str_contains($normalized, 'hai-van')
+        || str_contains($normalized, 'marble-mountains')
+        || str_contains($normalized, 'son-tra')
         || str_contains($normalized, 'cham-islands')
         || str_contains($normalized, 'ba-na')
         || str_contains($normalized, 'lang-co')
@@ -995,8 +1006,11 @@ function vg_find_travel_cluster_by_path(string $path): array
     // 10. Southern Delta / Saigon Urban Hub
     if (
         str_contains($normalized, 'ho-chi-minh')
+        || str_contains($normalized, 'hcmc')
         || str_contains($normalized, 'cu-chi')
         || str_contains($normalized, 'saigon')
+        || str_contains($normalized, 'tan-son-nhat')
+        || str_contains($normalized, 'long-thanh')
         || str_contains($normalized, 'vung-tau')
         || str_contains($normalized, 'southern-vietnam')
     ) {
@@ -1006,6 +1020,7 @@ function vg_find_travel_cluster_by_path(string $path): array
     // 11. Coastal & Island Sanctuaries
     if (
         str_contains($normalized, 'phu-quoc')
+        || str_contains($normalized, 'phu-quy')
         || str_contains($normalized, 'con-dao')
         || str_contains($normalized, 'nha-trang')
         || str_contains($normalized, 'quy-nhon')

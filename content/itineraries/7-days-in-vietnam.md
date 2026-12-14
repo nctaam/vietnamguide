@@ -7,11 +7,11 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2228
+word_count: 2248
 ---
 # 7 Days in Vietnam: The Strategic One-Week Route Guide
 
-Attempting to traverse Vietnam from Hanoi to Ho Chi Minh City in seven calendar days is the single most common planning error made by first-time international visitors. Vietnam stretches over 1,650 kilometers from north to south. Connecting three distinct geographical regions within a single seven-day window forces travelers to spend up to 40 percent of their waking vacation hours navigating domestic airport terminals, boarding gate delays, baggage claims, and highway transfers.
+Attempting to traverse Vietnam from Hanoi to Ho Chi Minh City in [seven calendar days](/plan/how-many-days-in-vietnam/) is the single most common planning error made by first-time international visitors. Vietnam stretches over 1,650 kilometers from north to south. Connecting three distinct geographical regions within a single seven-day window forces travelers to spend up to 40 percent of their waking vacation hours navigating domestic airport terminals, boarding gate delays, baggage claims, and highway transfers. Travelers with an extra half-day after their cruise can also stop at [Yen Tu Mountain](/destinations/yen-tu-vinh-nghiem-con-son-guide/) along the Ha Long highway.
 
 The secret to an exceptional one-week holiday in Vietnam lies in geographic containment. By restricting your journey to a tightly clustered triangle of destinations connected by modern expressways, you eliminate domestic flight fatigue while exploring the country's most dramatic karst topography, culinary capitals, and imperial heritage.
 

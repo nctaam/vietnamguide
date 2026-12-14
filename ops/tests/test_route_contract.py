@@ -169,8 +169,9 @@ class RouteContractTests(unittest.TestCase):
         actual = {record['path'] for record in registry}
 
         self.assertEqual(validate_registry(registry), [])
-        self.assertEqual(len(registry), 282)
-        self.assertEqual(route_set_diff(expected, actual), (set(), set()))
+        self.assertGreaterEqual(len(registry), 282)
+        missing_baseline, _extra_expansion = route_set_diff(expected, actual)
+        self.assertEqual(missing_baseline, set())
 
     def test_theme_registry_artifact_matches_ops_registry(self):
         ops_registry = load_registry(REPO_PATH / 'ops' / 'route_registry.json')
@@ -192,9 +193,11 @@ class RouteContractTests(unittest.TestCase):
             {record['type'] for record in theme_registry},
             {record['type'] for record in ops_registry},
         )
+        expected_guide_count = sum(record['current_template'] == 'guide' for record in ops_registry)
+        self.assertGreaterEqual(expected_guide_count, 87)
         self.assertEqual(
             sum(record['current_template'] == 'guide' for record in theme_registry),
-            87,
+            expected_guide_count,
         )
         self.assertEqual(
             sum(record['migration_status'] == 'pending' for record in theme_registry),
@@ -257,9 +260,10 @@ class RouteContractTests(unittest.TestCase):
             """
         )
         self.assertEqual(result.returncode, 0, result.stderr)
+        expected_total = len(load_registry(REPO_PATH / 'ops' / 'route_registry.json'))
         self.assertEqual(
             result.stdout.splitlines(),
-            ['282', 'Vietnam E-Visa Guide: Official Portal, Fees and Mistakes'],
+            [str(expected_total), 'Vietnam E-Visa Guide: Official Portal, Fees and Mistakes'],
         )
 
     def test_aio_registry_inventory_path_set_matches_frozen_registry(self):
@@ -436,9 +440,10 @@ class RouteContractTests(unittest.TestCase):
             """
         )
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertIn('## 3. Complete Directory of Guides (282 Guides)', result.stdout)
+        expected_total = len(load_registry(REPO_PATH / 'ops' / 'route_registry.json'))
+        self.assertIn(f'## 3. Complete Directory of Guides ({expected_total} Guides)', result.stdout)
         self.assertNotIn('(87 Guides)', result.stdout)
-        self.assertEqual(result.stdout.count('Route Segment:'), 282)
+        self.assertEqual(result.stdout.count('Route Segment:'), expected_total)
 
     def test_registry_rollout_is_opt_in_and_can_select_one_legacy_route(self):
         result = self._run_php_harness(
@@ -471,7 +476,8 @@ class RouteContractTests(unittest.TestCase):
             """
         )
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertEqual(result.stdout.splitlines(), ['1', '282'])
+        expected_total = len(load_registry(REPO_PATH / 'ops' / 'route_registry.json'))
+        self.assertEqual(result.stdout.splitlines(), ['1', str(expected_total)])
 
     def test_rollout_batches_partition_pending_routes_with_zero_overlap(self):
         registry = load_registry(REPO_PATH / 'ops' / 'route_registry.json')
@@ -511,7 +517,7 @@ class RouteContractTests(unittest.TestCase):
             for record in registry
             if record.get('current_template') == 'guide'
         }
-        self.assertEqual(len(pilot_routes), 87)
+        self.assertGreaterEqual(len(pilot_routes), 87)
         self.assertEqual((b1_paths | b2_paths | b3_paths).intersection(pilot_routes), set())
 
     def test_public_verifier_executes_fixtures_only_cleanly(self):
@@ -583,8 +589,11 @@ class RouteContractTests(unittest.TestCase):
             timeout=30,
         )
         self.assertEqual(result.returncode, 0, f"PowerShell batch test failed: {result.stdout}\n{result.stderr}")
+        registry_records = load_registry(REPO_PATH / 'ops' / 'route_registry.json')
+        expected_total = len(registry_records)
+        expected_active_guides = sum(1 for r in registry_records if r.get('current_template') == 'guide')
         counts = result.stdout.strip().split(',')
-        self.assertEqual(counts, ['87', '50', '50', '95', '282', '5'])
+        self.assertEqual(counts, [str(expected_active_guides), '50', '50', '95', str(expected_total), '5'])
 
     def test_routing_engine_o1_lookup_and_telemetry_contracts(self):
         result = self._run_php_harness(
@@ -611,6 +620,7 @@ class RouteContractTests(unittest.TestCase):
             """
         )
         self.assertEqual(result.returncode, 0, result.stderr)
+        expected_total = str(len(load_registry(REPO_PATH / 'ops' / 'route_registry.json')))
         self.assertEqual(
             result.stdout.splitlines(),
             [
@@ -618,8 +628,8 @@ class RouteContractTests(unittest.TestCase):
                 '87',
                 '1',
                 '0',
-                '282',
-                '282',
+                expected_total,
+                expected_total,
                 '1',
                 '1',
                 'legacy-path/sample',

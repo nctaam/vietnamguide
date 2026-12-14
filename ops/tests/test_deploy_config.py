@@ -765,11 +765,13 @@ class DeployConfigTests(unittest.TestCase):
         from ops.deploy_theme_updates import get_content_deploy_files, get_deploy_manifest
 
         content_pairs = get_content_deploy_files()
-        self.assertEqual(len(content_pairs), 282)
+        expected_content_count = len(list((REPO_ROOT / 'content').rglob('*.md')))
+        self.assertGreaterEqual(expected_content_count, 282)
+        self.assertEqual(len(content_pairs), expected_content_count)
         self.assertTrue(all(local_rel.startswith('content/') and remote_rel.startswith('wp-content/content/') for local_rel, remote_rel in content_pairs))
         validated_with_content = validate_local_files(include_content=True)
-        self.assertEqual(len(validated_with_content), len(DEPLOY_FILES) + 282)
-        self.assertEqual(len(get_deploy_manifest(include_content=True)), len(DEPLOY_FILES) + 282)
+        self.assertEqual(len(validated_with_content), len(DEPLOY_FILES) + expected_content_count)
+        self.assertEqual(len(get_deploy_manifest(include_content=True)), len(DEPLOY_FILES) + expected_content_count)
 
         class MockChannel:
             def recv_exit_status(self):
@@ -813,7 +815,7 @@ class DeployConfigTests(unittest.TestCase):
         mock_ssh = MockSSH()
         success = deploy_tarball_batch(mock_ssh, mock_sftp, config, validated_with_content)
         self.assertTrue(success)
-        self.assertEqual(len(mock_sftp.tar_members), len(DEPLOY_FILES) + 282)
+        self.assertEqual(len(mock_sftp.tar_members), len(DEPLOY_FILES) + expected_content_count)
         self.assertTrue(any(m.startswith('wp-content/content/') for m in mock_sftp.tar_members))
 
         # Every SSH exec command for 364-file batch deploy must stay well below Linux MAX_ARG_STRLEN (128 KiB)

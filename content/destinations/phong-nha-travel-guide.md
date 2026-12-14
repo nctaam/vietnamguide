@@ -11,7 +11,7 @@ word_count: 1832
 ---
 # Phong Nha Travel Guide: Caves, Seasons and Route Fit
 
-Set along the limestone spine of the Annamite Range in Quang Tri Province (formerly Quang Binh), **Phong Nha - Ke Bang National Park** protects 85,754 hectares of core karst plateau and 195,400 hectares of buffer rainforest dating back 400 million years—making it the oldest major karst massif in Asia. Inscribed as a UNESCO World Heritage Site in 2003 for its geological evolution and expanded in 2015 for terrestrial biodiversity, the park contains more than 400 surveyed caverns spanning 220 km of underground passages, including **Hang Son Doong** (the planet's largest cave chamber by volume) and **Hang En** (the third largest).
+Set along the limestone spine of the Annamite Range in [Quang Tri Province (formerly Quang Binh)](/plan/vietnam-province-mergers-travel-guide/), **Phong Nha - Ke Bang National Park** protects 85,754 hectares of core karst plateau and 195,400 hectares of buffer rainforest dating back 400 million years—making it the oldest major karst massif in Asia. Inscribed as a UNESCO World Heritage Site in 2003 for its geological evolution and expanded in 2015 for terrestrial biodiversity, the park contains more than 400 surveyed caverns spanning 220 km of underground passages, including **Hang Son Doong** (the planet's largest cave chamber by volume) and **Hang En** (the third largest).
 
 Because Phong Nha town (Sơn Trạch) sits 45 km inland west of the coastal QL1A highway and railway junction at **Dong Hoi**, adding it to a Vietnam itinerary requires a deliberate 2-day to 3-day detour. This guide evaluates whether Phong Nha fits your route, compares accessible boardwalk caves against multi-day jungle expeditions, and details the October–November flood window that regularly submerges river cave entrances.
 
@@ -94,7 +94,7 @@ Stay in **Sơn Trạch town (Phong Nha village)** along the Son River if you wan
 The prime window runs from **March through August**. March to May brings comfortable **22°C to 29°C** trekking weather, while June to August reaches **34°C to 38°C** outside, making subterranean river swims inside 20°C caves refreshing. Avoid **late September to mid-November** due to monsoon flooding, and pack a thermal layer in **December to February** when temperatures dip to **14°C to 19°C** (Oxalis provides 3mm wetsuits for winter swims).
 
 ### How do I travel onward from Phong Nha to Hue or Ninh Binh?
-For **Hue** (210 km south), take a direct 4-hour tourist bus (**200,000 VND** to **250,000 VND**), a 3-hour train from Ga Đồng Hới (**110,000 VND** to **170,000 VND**), or a private car (**1,900,000 VND** to **2,300,000 VND**) stopping at the **Vĩnh Mốc Tunnels** (**50,000 VND** ticket) and **Hiền Lương Bridge** (**50,000 VND**) in the former DMZ. For **Ninh Binh** (400 km north), take an overnight sleeper train (**SE2**, **SE4**, or **SE20**) from Ga Đồng Hới (7.5 hours, **550,000 VND** to **850,000 VND**).
+For **Hue** (210 km south), take a direct 4-hour tourist bus (**200,000 VND** to **250,000 VND**), a 3-hour train from Ga Đồng Hới (**110,000 VND** to **170,000 VND**), or a private car (**1,900,000 VND** to **2,300,000 VND**) stopping at the [**Vĩnh Mốc Tunnels**](/destinations/vietnam-dmz-quang-tri-guide/) (**50,000 VND** ticket) and **Hiền Lương Bridge** (**50,000 VND**) in the former DMZ. For **Ninh Binh** (400 km north), take an overnight sleeper train (**SE2**, **SE4**, or **SE20**) from Ga Đồng Hới (7.5 hours, **550,000 VND** to **850,000 VND**).
 
 ## Internal Next Steps: Lock In Your Phong Nha Logistics
 

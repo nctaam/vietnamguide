@@ -664,7 +664,11 @@ function vg_extract_markdown_route_highlights(string $guide_path): string
     $candidates = [
         dirname(__DIR__, 5) . '/content/' . $clean_path . '.md',
         dirname(__DIR__, 4) . '/content/' . $clean_path . '.md',
+        dirname(__DIR__, 3) . '/content/' . $clean_path . '.md',
     ];
+    if (defined('ABSPATH')) {
+        $candidates[] = rtrim((string) ABSPATH, '/\\') . '/wp-content/content/' . $clean_path . '.md';
+    }
     $md_file = '';
     foreach ($candidates as $candidate) {
         if (is_file($candidate) && is_readable($candidate)) {

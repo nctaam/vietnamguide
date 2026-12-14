@@ -13,7 +13,7 @@ word_count: 1987
 
 Geography dictates everything here. Vietnam stretches **1,650 km** from the Chinese border down to the Gulf of Thailand, tracing an S-shaped coastal corridor that crosses three distinct climate zones and two major river deltas. Most first-time trips fail for one reason: overpacking the schedule. Travelers glance at a map, underestimate mountain highway speeds of 45 km/h, and cram eight cities into ten days.
 
-Plan in reverse. Start with your total nights on the ground, match that window to regional weather, lock in your open-jaw flights, and only then book hotels or sleeper trains. Following this six-step sequence keeps transit fatigue low and protects your budget from costly backtracking.
+Plan in reverse. [Start with your total nights on the ground](/plan/how-many-days-in-vietnam/), match that window to regional weather, lock in your open-jaw flights, and only then book hotels or sleeper trains. Following this six-step sequence keeps transit fatigue low and protects your budget from costly backtracking.
 
 > **The Golden Open-Jaw Rule for 2026**: Never book a round-trip international ticket into and out of the same city if your route spans more than one region. Fly into **Hanoi (`HAN`)** and depart from **Ho Chi Minh City (`SGN`)**—or run the exact reverse south-to-north line. Open-jaw routing saves **$65 to $110 USD** (`1,650,000 to 2,800,000 VND`) per person in backtracking domestic airfare and recovers a full 6-hour travel day.
 

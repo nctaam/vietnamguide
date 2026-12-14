@@ -44,11 +44,16 @@ def get_rollout_status(
     manifest = load_manifest(manifest_path)
     registry = load_registry(registry_path)
 
-    total_routes = registry.get("route_count", len(registry.get("routes", [])))
+    routes = registry.get("routes", [])
+    total_routes = registry.get("route_count", len(routes))
     batches = manifest.get("batches", [])
 
-    pilot_count = manifest.get("summary", {}).get("pilot_route_count", 87)
-    pending_count = manifest.get("summary", {}).get("pending_route_count", 195)
+    if routes:
+        pilot_count = sum(1 for r in routes if r.get("current_template") == "guide")
+        pending_count = sum(1 for r in routes if r.get("current_template") == "legacy")
+    else:
+        pilot_count = manifest.get("summary", {}).get("pilot_route_count", 87)
+        pending_count = manifest.get("summary", {}).get("pending_route_count", 195)
 
     batch_stats = []
     cumulative = pilot_count
@@ -128,7 +133,7 @@ def generate_php_config(
 
     if normalized_stage in ("all", "batch_3", "full"):
         return php_header + (
-            "// VietnamGuide Rollout: 100% Sitewide Conversion (All 282 Routes)\n"
+            "// VietnamGuide Rollout: 100% Sitewide Conversion (All Canonical Routes)\n"
             "// Enables Guide Shell across all canonical destinations, itineraries, comparisons, and plan guides.\n"
             "define('VG_GUIDE_REGISTRY_ROLLOUT', true);\n"
         )

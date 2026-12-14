@@ -389,7 +389,8 @@ function vg_primary_menu_fallback(): void
             echo '</div>';
             echo '</div>';
             echo '<div class="vg-megamenu-footer">';
-            echo '<span class="vg-megamenu-meta">282 Vietnam travel guides</span>';
+            $vgGuideTotal = function_exists('vg_guide_route_registry') ? count(vg_guide_route_registry()) : 282;
+            echo '<span class="vg-megamenu-meta">' . esc_html((string) $vgGuideTotal) . ' Vietnam travel guides</span>';
             echo '<a href="' . esc_url(vg_home_url('destinations')) . '" class="vg-megamenu-action">All destinations &rarr;</a>';
             echo '</div>';
             echo '</div>';

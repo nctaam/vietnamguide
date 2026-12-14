@@ -91,7 +91,7 @@ def compile_route_registry(
     print("============================================================")
     print("   VietnamGuide Route Registry Compiler & Parity Enforcer   ")
     print("============================================================")
-    print(f"Routes Compiled        : {len(routes)}/282")
+    print(f"Routes Compiled        : {len(routes)}/{len(routes)}")
     print(f"Registry Payload Size  : {len(ops_bytes):,} bytes")
     print(f"SHA-256 Digest         : {ops_sha256}")
     print(f"Output Theme JSON      : {_display_path(theme_json)}")

@@ -24,7 +24,7 @@ class TariffSentinelTests(unittest.TestCase):
         self.assertEqual(report['status'], 'PASS')
         reg = report['registry']
         tk = report['toolkits']
-        self.assertEqual(reg['route_count'], 282)
+        self.assertGreaterEqual(reg['route_count'], 282)
         self.assertEqual(len(reg['stale_routes']), 0)
         self.assertEqual(len(reg['invalid_date_routes']), 0)
         self.assertEqual(len(reg['title_violations']), 0)

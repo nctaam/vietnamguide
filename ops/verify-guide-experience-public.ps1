@@ -1285,8 +1285,9 @@ if (@($Batch3FixtureRoutes).Count -ne 95) {
 }
 
 $AllFixtureRoutes = Get-PublicVerificationRoutes -Batch 'all'
-if (@($AllFixtureRoutes).Count -ne 282) {
-    $Failures.Add("all verification route fixture expected 282 routes, found $(@($AllFixtureRoutes).Count)")
+$ExpectedAllRegistryCount = (Get-Content -Raw -Encoding UTF8 (Join-Path $PSScriptRoot 'route_registry.json') | ConvertFrom-Json).route_count
+if (@($AllFixtureRoutes).Count -ne $ExpectedAllRegistryCount -or $ExpectedAllRegistryCount -lt 282) {
+    $Failures.Add("all verification route fixture expected $ExpectedAllRegistryCount routes (>= 282), found $(@($AllFixtureRoutes).Count)")
 }
 
 $PilotFixtureFallback = @('pilot/fallback-1', 'pilot/fallback-2')

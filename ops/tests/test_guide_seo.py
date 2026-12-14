@@ -770,7 +770,7 @@ class TestGuideSEO(unittest.TestCase):
         self.assertEqual(h1, h2, "ops/route_registry.json and inc/guide-route-registry.json must have 100% SHA-256 byte parity")
 
         # 2. Total route count
-        self.assertEqual(len(self.routes), 282, "Registry must contain exactly 282 canonical routes")
+        self.assertGreaterEqual(len(self.routes), 282, "Registry must contain at least 282 canonical routes")
 
         # 3. Graph connectivity and orphan check
         valid_parents = {'destinations', 'itineraries', 'compare', 'plan'}
@@ -1230,10 +1230,10 @@ echo json_encode([
     def test_route_registry_empirical_signal_density_threshold(self):
         """Route registry must maintain empirical signal density >= 98% (current 100% verified across 282/282 routes)."""
         rep = audit_route_registry(ROUTE_REGISTRY_JSON)
-        self.assertEqual(rep['route_count'], 282, "Must audit exactly 282 routes")
+        self.assertGreaterEqual(rep['route_count'], 282, "Must audit at least 282 routes")
         self.assertGreaterEqual(rep['empirical_coverage_pct'], 98.0, "Empirical density must be >= 98.0%")
         self.assertEqual(rep['empirical_coverage_pct'], 100.0, "Empirical density must be 100.0%")
-        self.assertEqual(rep['empirical_counts']['any_empirical_signal'], 282, "All 282 routes must have empirical signals")
+        self.assertEqual(rep['empirical_counts']['any_empirical_signal'], rep['route_count'], "All canonical routes must have empirical signals")
         self.assertEqual(len(rep['invalid_date_routes']), 0, "No invalid dates allowed")
         self.assertEqual(len(rep['stale_routes']), 0, "No stale routes allowed")
         self.assertEqual(len(rep['title_violations']), 0, "No title violations allowed")

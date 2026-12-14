@@ -11,7 +11,7 @@ word_count: 2314
 ---
 # 10 Days in Vietnam: The Strategic First-Timer Itinerary
 
-Ten days represents the golden threshold for international travel in Vietnam. Unlike a rushed seven-day journey, a ten-day window provides sufficient breathing room to connect Vietnam's three distinct geographic regions (the dynastic North, the lantern-lit Central heritage coast, and the tropical Southern delta) without reducing your vacation to an endurance trial.
+Ten days represents the golden threshold for international travel in Vietnam. Unlike a rushed [seven-day journey](/plan/how-many-days-in-vietnam/), a ten-day window provides sufficient breathing room to connect Vietnam's three distinct geographic regions (the dynastic North, the lantern-lit Central heritage coast, and the tropical Southern delta) without reducing your vacation to an endurance trial.
 
 To succeed across ten days, you must maintain ruthless discipline regarding domestic transfers. Trying to include more than three geographic base camps will compromise your trip. By basing yourself in Hanoi, Hoi An, and Ho Chi Minh City, linked by two efficient internal flights, you experience Vietnam’s complete cultural spectrum while keeping your transit footprint below 12 percent of total waking hours.
 

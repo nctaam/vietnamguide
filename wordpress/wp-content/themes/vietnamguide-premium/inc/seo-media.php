@@ -211,6 +211,30 @@ function vg_get_subdestination_discover_image(string $resolvedPath): ?array
             'caption' => 'Ancient Hindu red-brick temple towers at My Son Sanctuary UNESCO World Heritage Site, Da Nang (formerly Quang Nam), Vietnam',
         ];
     }
+    if (str_contains($p, 'quang-tri') || str_contains($p, 'vinh-moc') || str_contains($p, 'dmz')) {
+        return [
+            'url'     => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/quang-tri-vinh-moc-dmz.jpg',
+            'width'   => 1600,
+            'height'  => 941,
+            'caption' => 'Historic coastal tunnel entrance at Vinh Moc in the former Demilitarized Zone, Quang Tri Province, Central Vietnam',
+        ];
+    }
+    if (str_contains($p, 'ho-chi-minh-city-metro') || str_contains($p, 'hcmc-metro')) {
+        return [
+            'url'     => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/hcmc-metro-line-1.jpg',
+            'width'   => 1600,
+            'height'  => 1000,
+            'caption' => 'Ben Thanh - Suoi Tien Urban Railway Metro Line 1 elevated train in Ho Chi Minh City, Southern Vietnam',
+        ];
+    }
+    if (str_contains($p, 'phu-quoc-visa') || str_contains($p, 'phu-quoc-airport')) {
+        return [
+            'url'     => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/phu-quoc-airport.jpg',
+            'width'   => 1600,
+            'height'  => 1067,
+            'caption' => 'Phu Quoc International Airport terminal gateway for 30-day visa-exempt island arrivals in An Giang (formerly Kien Giang), Vietnam',
+        ];
+    }
     if (str_contains($p, 'cat-ba') || str_contains($p, 'lan-ha')) {
         return [
             'url'     => 'https://vietnamguide.net/wp-content/uploads/editorial-2026/lan-ha-bay-cat-ba.jpg',

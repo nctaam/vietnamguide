@@ -7,13 +7,13 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1856
+word_count: 1874
 ---
 # Ha Long Bay Travel Guide: Cruise, Timing, and Route Fit (2026)
 
 Rising from the shallow continental shelf of the Gulf of Tonkin in northeastern Vietnam, **Ha Long Bay** spans `1,553 square kilometers` and contains `1,969` monolithic limestone karst islets, sea arches, and phreatic caves formed over `500 million years`. First inscribed as a UNESCO World Heritage Site in 1994 for natural aesthetics and expanded in 2000 for karst geomorphology, the boundary was formally enlarged in September 2023 to incorporate the neighboring [Cat Ba Archipelago](/destinations/cat-ba-travel-guide/) (`Lan Ha Bay`) in Hai Phong Province.
 
-Attracting over `7.5 million` annual visitors, Ha Long Bay is also one of Southeast Asia's most heavily regulated maritime corridors. Over `500` licensed day boats and overnight steel cruise ships operate along `5` numbered government sightseeing routes, governed by strict port check-in windows, mandatory Quang Ninh Provincial People's Council environmental tariffs, and real-time weather sailing clearances.
+Attracting over `7.5 million` annual visitors, Ha Long Bay is also one of Southeast Asia's most heavily regulated maritime corridors. Over `500` licensed day boats and overnight steel cruise ships operate along `5` numbered government sightseeing routes, governed by strict port check-in windows, mandatory Quang Ninh Provincial People's Council environmental tariffs, and real-time weather sailing clearances. Many cruisers also pair disembarkation with a 55-minute detour to [Yen Tu Mountain](/destinations/yen-tu-vinh-nghiem-con-son-guide/) en route back to Hanoi.
 
 For travelers planning a voyage in 2026, matching your schedule to the right bay sector, departure port (**Tuan Chau International Marina** vs. **Ha Long International Cruise Port** at Bai Chay, `12 km` apart), and cruise duration (`4-hour` Route 1, `6-hour` Route 2, or `2D1N` / `3D2N` overnight routes) prevents port terminal confusion and peak-hour cave bottlenecks.
 

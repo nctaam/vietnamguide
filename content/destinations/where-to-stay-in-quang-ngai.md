@@ -3,7 +3,7 @@ title: "Where to Stay in Quang Ngai (2026): City vs Sa Ky Port"
 slug: "where-to-stay-in-quang-ngai"
 route_path: "destinations/where-to-stay-in-quang-ngai"
 description: "Quang Ngai hotels near the station vs Sa Ky Port transit guesthouses 20 km away for 07:30 Ly Son speedboats. 2026 room rates, amenities, and transit advice."
-travel_cluster: "far_north_frontier"
+travel_cluster: "coastal_islands"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7

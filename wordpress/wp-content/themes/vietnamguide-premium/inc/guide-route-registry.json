@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "route_count": 282,
+  "route_count": 288,
   "generated_at": "2026-09-28",
   "source": {
     "sitemap": "https://vietnamguide.net/page-sitemap.xml",
@@ -1143,6 +1143,20 @@
       "parent": "destinations"
     },
     {
+      "path": "destinations/vietnam-dmz-quang-tri-guide",
+      "type": "destination",
+      "title": "Vietnam DMZ & Quang Tri Guide (2026-2027): Vinh Moc & Routes",
+      "description": "Visit Vietnam's 17th Parallel DMZ in Quang Tri (Visit Vietnam Year 2027): Vinh Moc Tunnels 50,000 VND, Hien Luong 40,000 VND, Khe Sanh, and Phong Nha links.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "destinations"
+    },
+    {
       "path": "destinations/where-to-stay-in-an-giang",
       "type": "destination",
       "title": "Where to Stay in An Giang (2026): Chau Doc vs Long Xuyen",
@@ -1910,6 +1924,20 @@
       "content_owner": "VietnamGuide editorial team",
       "current_template": "legacy",
       "migration_status": "pending",
+      "parent": "destinations"
+    },
+    {
+      "path": "destinations/yen-tu-vinh-nghiem-con-son-guide",
+      "type": "destination",
+      "title": "Yen Tu UNESCO Heritage Guide (2026-2027): Cable Car & Hike",
+      "description": "Plan Vietnam's 9th UNESCO site: Yen Tu Mountain (0 VND entry through 2028, 390,000 VND cable car), Dong Pagoda at 1,068m, Vinh Nghiem, and Con Son routes.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
       "parent": "destinations"
     },
     {
@@ -2837,6 +2865,20 @@
       "parent": "plan"
     },
     {
+      "path": "plan/ho-chi-minh-city-metro-guide",
+      "type": "practical",
+      "title": "Ho Chi Minh City Metro Line 1 Guide (2026-2027): Map & Fares",
+      "description": "Ho Chi Minh City Metro Line 1 (Ben Thanh to Suoi Tien): 14 stations, 6,000-20,000 VND cashless fares, 40,000 VND day pass, hours, and tourist stop guide.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "plan"
+    },
+    {
       "path": "plan/ho-chi-minh-city-to-ben-tre-transport",
       "type": "practical",
       "title": "Ho Chi Minh City to Ben Tre Transport (2026): Van & Bus",
@@ -2932,6 +2974,20 @@
       "content_owner": "VietnamGuide editorial team",
       "current_template": "legacy",
       "migration_status": "pending",
+      "parent": "plan"
+    },
+    {
+      "path": "plan/how-many-days-in-vietnam",
+      "type": "practical",
+      "title": "How Many Days in Vietnam? (2026-2027): 5 to 30-Day Guide",
+      "description": "Decide how many days you need in Vietnam: compare 5, 7, 10, 14, 21, and 30-day trip paces, internal flights, visa limits, and 2026-2027 regional budgets.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
       "parent": "plan"
     },
     {
@@ -3142,6 +3198,20 @@
       "content_owner": "VietnamGuide editorial team",
       "current_template": "legacy",
       "migration_status": "pending",
+      "parent": "plan"
+    },
+    {
+      "path": "plan/phu-quoc-visa-exemption-guide",
+      "type": "practical",
+      "title": "Phu Quoc 30-Day Visa Exemption Guide (2026-2027): Rules",
+      "description": "Phu Quoc 30-day visa-free entry (Decision 80/2013): 0 VND for all nationalities flying direct to PQC, airside transit rules, mainland limits, 2026-2027.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
       "parent": "plan"
     },
     {
@@ -3744,6 +3814,20 @@
       "content_owner": "VietnamGuide editorial team",
       "current_template": "legacy",
       "migration_status": "pending",
+      "parent": "plan"
+    },
+    {
+      "path": "plan/vietnam-province-mergers-travel-guide",
+      "type": "practical",
+      "title": "Vietnam Province Mergers Guide (2026-2027): 34 Provinces",
+      "description": "Vietnam reorganized into 34 provincial units in July 2025. Check new names for Hoi An, Phu Quoc, Ha Giang, Phong Nha, and Da Lat on 2026-2027 bookings.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
       "parent": "plan"
     },
     {

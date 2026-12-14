@@ -49,7 +49,7 @@ Selecting the right base neighborhood determines your walking convenience and ev
 | **Binh Thanh & Thao Dien (East)** | Riverfront skyscrapers, expat garden bistros | Connected via Metro Line 1 (12 mins to D1) | Landmark 81 (461m), artisan coffee roasters | Serviced Apartments & River Suites |
 
 > [!TIP]
-> With the full commercial operation of **HCMC Metro Line 1 (Ben Thanh – Suoi Tien)**, traveling between central District 1 (Ben Thanh or Opera House underground stations) and Binh Thanh / Thao Dien takes just 8 to 12 minutes for **7,000–20,000 VND** ($0.30–$0.80 USD), completely bypassing surface bridge congestion.
+> With the full commercial operation of [**HCMC Metro Line 1 (Ben Thanh – Suoi Tien)**](/plan/ho-chi-minh-city-metro-guide/), traveling between central District 1 (Ben Thanh or Opera House underground stations) and Binh Thanh / Thao Dien takes just 8 to 12 minutes for **7,000–20,000 VND** ($0.30–$0.80 USD), completely bypassing surface bridge congestion.
 
 ---
 

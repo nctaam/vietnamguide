@@ -563,12 +563,30 @@ def audit_content_directory(
                 r["errors"].append(
                     f"Frontmatter description does not match ops/route_registry.json description for '{rp}'"
                 )
+        canonical_non_registry_routes = {
+            "plan",
+            "destinations",
+            "itineraries",
+            "compare",
+            "plan/vietnam-travel-cost",
+            "about",
+            "contact",
+            "editorial-policy",
+            "affiliate-disclosure",
+            "source-update-policy",
+            "privacy-policy",
+            "terms-of-service",
+        }
         if registry_routes:
             try:
                 _, raw_body = parse_frontmatter(p.read_text(encoding="utf-8"))
-                for m_link in re.finditer(r"\]\((/[^)#\s]+)", raw_body):
+                for m_link in re.finditer(r"(?<!!)\[[^\]]+\]\((/[^)#\s]+)", raw_body):
                     target_route = m_link.group(1).strip("/")
-                    if target_route and target_route not in registry_routes:
+                    if (
+                        target_route
+                        and target_route not in registry_routes
+                        and target_route not in canonical_non_registry_routes
+                    ):
                         r["errors"].append(
                             f"Broken or non-canonical internal link '{m_link.group(1)}' (not in ops/route_registry.json)"
                         )

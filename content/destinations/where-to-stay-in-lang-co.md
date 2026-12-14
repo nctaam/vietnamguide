@@ -3,7 +3,7 @@ title: "Where to Stay in Lang Co (2026): Beach & Lagoon Resorts"
 slug: "where-to-stay-in-lang-co"
 route_path: "destinations/where-to-stay-in-lang-co"
 description: "Canh Duong beach villas at Banyan Tree and Angsana vs Lap An oyster lagoon homestays 30 km north of Da Nang. 2026 room rates and coastal road tips."
-travel_cluster: "far_north_frontier"
+travel_cluster: "central_heritage"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8

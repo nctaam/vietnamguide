@@ -11,7 +11,7 @@ word_count: 2575
 ---
 # 14 Days in Vietnam: The Definitive Two-Week Route Guide
 
-A two-week holiday represents the ultimate canvas for exploring Vietnam. Fourteen days provides the necessary operational margin to experience four distinct UNESCO World Heritage sites, both historic capitals, northern mountain karst formations, central coastal trading ports, and southern riverine networks without frantic daily checkouts.
+[A two-week holiday](/plan/how-many-days-in-vietnam/) represents the ultimate canvas for exploring Vietnam. Fourteen days provides the necessary operational margin to experience four distinct UNESCO World Heritage sites, both historic capitals, northern mountain karst formations, central coastal trading ports, and southern riverine networks without frantic daily checkouts.
 
 The primary risk of a 14-day holiday is overambition. Travel forums frequently suggest shoehorning seven or eight stopovers into two weeks—adding Sapa, Phong Nha, Dalat, and Phu Quoc onto an already dense schedule. This turns a vacation into an exhausting baggage-handling drill. 
 
