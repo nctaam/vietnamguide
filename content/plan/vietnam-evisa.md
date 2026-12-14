@@ -121,7 +121,7 @@ When crossing overland by bus, international train, or Mekong River boat, select
 
 ## 6. Overstay Fines & Extension Rules (Decree 282/2025/ND-CP)
 
-Tourist e-Visas (90 days) and unilateral visa exemptions (45 days) **cannot be extended inside Vietnam**. Travelers wishing to stay longer must exit the country before 23:59 on their permitted expiration date, either via a 2-hour flight to Bangkok or Kuala Lumpur (**1,800,000 to 3,200,000 VND / $72.00 to $128.00 USD** round-trip) or a same-day border run to Moc Bai (70 km from Saigon) or Lao Bao (80 km from Dong Ha). Overstaying even by 24 hours triggers mandatory administrative fines under **Article 21 of Decree 282/2025/ND-CP** (effective December 15, 2025, replacing Decree 144/2021/ND-CP):
+Tourist e-Visas (90 days) and unilateral visa exemptions (45 days) [**cannot be extended inside Vietnam**](/plan/vietnam-visa-extension-overstay-rules/). Travelers wishing to stay longer must exit the country before 23:59 on their permitted expiration date, either via a 2-hour flight to Bangkok or Kuala Lumpur (**1,800,000 to 3,200,000 VND / $72.00 to $128.00 USD** round-trip) or a same-day border run to Moc Bai (70 km from Saigon) or Lao Bao (80 km from Dong Ha). Overstaying even by 24 hours triggers mandatory administrative fines under **Article 21 of Decree 282/2025/ND-CP** (effective December 15, 2025, replacing Decree 144/2021/ND-CP):
 
 | Overstay Duration | Statutory Fine Range (VND) | Equivalent Fine (USD) | Immigration Consequence at Exit Gate |
 | :--- | :--- | :--- | :--- |

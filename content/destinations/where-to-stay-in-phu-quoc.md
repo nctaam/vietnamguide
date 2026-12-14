@@ -7,13 +7,13 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1520
+word_count: 1526
 ---
 # Where to Stay in Phu Quoc: Best Beaches & Areas
 
 Stretching 50 km from the Cambodian maritime border in the north to the An Thoi archipelago in the south, Phu Quoc covers 574 km²—roughly the land area of Singapore. Picking the wrong coastline on an island this large costs 45 minutes and 450,000 VND ($18 USD) each way in daily taxi fares, or leaves you staring at red rip-current flags while calm turquoise water sits 20 minutes away on the opposite shore.
 
-Seasonality and wind direction govern every hotel booking here. From **November through April** (the Northeast Monsoon dry season), the entire **West Coast** (running through Central Long Beach, South Long Beach, Ong Lang Beach, and Northern Bai Dai) enjoys glassy seas, 28°C to 31°C sunshine, and direct Gulf of Thailand sunsets. From **May through October** (the Southwest Monsoon wet season), westerly winds whip up 1.5-meter waves and undertows along Long Beach and Ong Lang, while the sheltered **East Coast** at **Bai Khem (Kem Beach)** and **Bai Sao** stays flat and swimmable. Pair this wind calendar with your transport budget before locking in your room.
+Seasonality and wind direction govern every hotel booking here. From **November through April** (the Northeast Monsoon dry season), the entire **West Coast** (running through Central Long Beach, South Long Beach, Ong Lang Beach, and Northern Bai Dai) enjoys glassy seas, 28°C to 31°C sunshine, and direct Gulf of Thailand sunsets. From **May through October** (the Southwest Monsoon wet season), westerly winds whip up 1.5-meter waves and undertows along Long Beach and Ong Lang, while the sheltered **East Coast** at **Bai Khem (Kem Beach)** and **Bai Sao** stays flat and swimmable. Pair this wind calendar with your transport budget and our [APEC 2027 travel schedule](/plan/phu-quoc-apec-2027-travel-guide/) before locking in your room.
 
 | Island Zone | Best For | 2026 Nightly Rate (VND / USD) | Airport (PQC) Transfer & Transit | Season & Walkability |
 | :--- | :--- | :--- | :--- | :--- |

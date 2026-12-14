@@ -11,7 +11,7 @@ word_count: 1754
 ---
 # Ben Duoc vs Ben Dinh: Which Cu Chi Tunnels Site to Visit?
 
-Burrowed beneath the rubber plantations and iron-rich laterite soils of Ho Chi Minh City's northwestern periphery lies one of the most sophisticated subterranean guerrilla redoubts in modern military history: the Cu Chi Tunnels (*Địa đạo Củ Chi*). Spanning more than 250 kilometers of interconnected passages across three subterranean levels, the network functioned as a living fortress, logistics corridor, and operational staging base for the National Liberation Front (NLF) throughout the Second Indochina War.
+Burrowed beneath the rubber plantations and iron-rich laterite soils of Ho Chi Minh City's northwestern periphery lies one of the most sophisticated subterranean guerrilla redoubts in modern military history: the [Cu Chi Tunnels](/destinations/cu-chi-tunnels-guide/) (*Địa đạo Củ Chi*). Spanning more than 250 kilometers of interconnected passages across three subterranean levels, the network functioned as a living fortress, logistics corridor, and operational staging base for the National Liberation Front (NLF) throughout the Second Indochina War.
 
 Today, international travelers planning a day trip from central Saigon face a pivotal decision between two distinct public sites: **Ben Dinh** and **Ben Duoc**. Located roughly 20 kilometers apart along the Saigon River basin, these dual sectors deliver vastly disparate visitor experiences, crowd densities, physical challenges, and historical framing.
 

@@ -73,7 +73,7 @@ Travelers booking northern mountain hotels between December 1 and February 28 sh
 
 ### 2. Central Coast (Phong Nha, Hue, Da Nang, Hoi An, Quy Nhon, Nha Trang)
 
-Protected from the summer Southwest Monsoon by the 1,100 km Truong Son mountain chain, Central Vietnam follows a dry season that runs from February through August. During these 7 months, Hue, Da Nang, and Hoi An record 25–34°C daytime highs and low monthly precipitation of 25–65 mm.
+Protected from the summer Southwest Monsoon by the 1,100 km Truong Son mountain chain, [Central Vietnam](/plan/best-time-for-central-vietnam/) follows a dry season that runs from February through August. During these 7 months, Hue, Da Nang, and Hoi An record 25–34°C daytime highs and low monthly precipitation of 25–65 mm.
 
 Ocean swells along My Khe Beach in Da Nang and An Bang Beach in Hoi An stay below 0.5 meters, opening the 18 km, 20-minute speedboat corridor from Cua Dai Pier to the Cham Islands (`Cù Lao Chàm`) at 650,000–850,000 VND ($25.50–$33.30 USD) round-trip. Further north in Quang Tri Province (formerly Quang Binh), Phong Nha-Ke Bang National Park offers complete access to underground river caves from February to August, including the 31 km Paradise Cave (`270,000 VND` / `$10.40 USD` entry including shared electric buggy) and Phong Nha Cave (`150,000 VND` / `$5.80 USD` ticket plus `700,000 VND` / `$27.00 USD` dragon boat shared among 12 passengers).
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "route_count": 288,
+  "route_count": 296,
   "generated_at": "2026-09-28",
   "source": {
     "sitemap": "https://vietnamguide.net/page-sitemap.xml",
@@ -569,6 +569,20 @@
       "parent": "destinations"
     },
     {
+      "path": "destinations/can-tho-travel-guide",
+      "type": "destination",
+      "title": "Can Tho Travel Guide (2026-2027): Cai Rang & Mekong Hub",
+      "description": "Can Tho Mekong Delta guide: 3h expressway bus from HCMC, 05:30 Cai Rang Floating Market boat rates (350k-500k VND), Binh Thuy House, and Con Dao ferry.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "destinations"
+    },
+    {
       "path": "destinations/cao-bang-travel-guide",
       "type": "destination",
       "title": "Cao Bang Travel Guide: Ban Gioc Waterfall & Loop Routes",
@@ -619,6 +633,20 @@
       "template": "guide",
       "last_reviewed": "2026-09-28",
       "source": "public-sitemap",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "destinations"
+    },
+    {
+      "path": "destinations/cu-chi-tunnels-guide",
+      "type": "destination",
+      "title": "Cu Chi Tunnels Guide (2026-2027): Tickets, Sites & Access",
+      "description": "Visit Cu Chi Tunnels from HCMC: 135,000 VND tickets (effective Feb 2026), Ben Duoc vs Ben Dinh choice, DIY Bus 13 (10,000 VND), speedboat tours, and safety.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
       "content_owner": "VietnamGuide editorial team",
       "current_template": "guide",
       "migration_status": "verified",
@@ -941,6 +969,34 @@
       "template": "guide",
       "last_reviewed": "2026-09-28",
       "source": "public-sitemap",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "destinations"
+    },
+    {
+      "path": "destinations/mui-ne-travel-guide",
+      "type": "destination",
+      "title": "Mui Ne Travel Guide (2026-2027): Dunes, Wind & Resorts",
+      "description": "Mui Ne travel guide (Lam Dong, formerly Binh Thuan): 2h45 expressway bus from HCMC, White Sand Dunes, Fairy Stream, Nov-Apr kitesurfing, and beach truth.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "destinations"
+    },
+    {
+      "path": "destinations/my-son-sanctuary-guide",
+      "type": "destination",
+      "title": "My Son Sanctuary Guide (2026-2027): Tickets & Sunrise Tips",
+      "description": "Visit My Son Sanctuary UNESCO Champa temples (150,000 VND, 42 km from Hoi An): sunrise timing, Groups A-G guide, private car vs tours, and Da Nang links.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
       "content_owner": "VietnamGuide editorial team",
       "current_template": "guide",
       "migration_status": "verified",
@@ -2137,6 +2193,20 @@
       "parent": "itineraries"
     },
     {
+      "path": "plan/best-time-for-central-vietnam",
+      "type": "practical",
+      "title": "Best Time to Visit Central Vietnam (2026-2027): Weather",
+      "description": "Best time to visit Da Nang, Hoi An, Hue, Phong Nha, and Quy Nhon: dry beach months (Feb-Aug), typhoon flood risks (Sep-Nov), and 2026-2027 planning tips.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "plan"
+    },
+    {
       "path": "plan/best-time-for-northern-vietnam",
       "type": "practical",
       "title": "Best Time for Northern Vietnam: Weather & Route Timing",
@@ -2145,6 +2215,20 @@
       "template": "guide",
       "last_reviewed": "2026-09-28",
       "source": "public-sitemap",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "plan"
+    },
+    {
+      "path": "plan/best-time-for-southern-vietnam",
+      "type": "practical",
+      "title": "Best Time to Visit Southern Vietnam (2026-2027): Seasons",
+      "description": "Best time to visit Ho Chi Minh City, Mekong Delta, Phu Quoc, Con Dao, and Mui Ne: dry season (Dec-Apr), monsoon rain reality (May-Oct), and sea conditions.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
       "content_owner": "VietnamGuide editorial team",
       "current_template": "guide",
       "migration_status": "verified",
@@ -3187,6 +3271,20 @@
       "parent": "plan"
     },
     {
+      "path": "plan/phu-quoc-apec-2027-travel-guide",
+      "type": "practical",
+      "title": "Phu Quoc APEC 2027 Guide: Dates, Construction & Travel Tips",
+      "description": "Phu Quoc hosts APEC 2027 Leaders' Week Nov 5-11, 2027. Check PQC Terminal T2 opening (Apr 2027), road works, room surges, and quiet island alternatives.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "plan"
+    },
+    {
       "path": "plan/phu-quoc-ferry-guide",
       "type": "practical",
       "title": "Phu Quoc Ferry Guide (2026): Fast Boats & Schedules",
@@ -3996,6 +4094,20 @@
       "content_owner": "VietnamGuide editorial team",
       "current_template": "legacy",
       "migration_status": "pending",
+      "parent": "plan"
+    },
+    {
+      "path": "plan/vietnam-visa-extension-overstay-rules",
+      "type": "practical",
+      "title": "Vietnam Visa Extension & Overstay Rules (2026-2027): Fines",
+      "description": "Can you extend a Vietnam e-Visa inside the country? Check 2026-2027 border run rules, Decree 282/2025 overstay fines (500k-40M VND), and exit procedures.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-14",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
       "parent": "plan"
     },
     {

@@ -96,7 +96,7 @@ Positioned near the mouth of the Thu Bon River `30 kilometers` south of Da Nang,
 - **Crowd-Avoidance Protocol**: Between `16:30 and 20:30`, day-trip tour buses from Da Nang swell pedestrian density along Tran Phu and Bach Dang streets. Walk the architectural streets between **`06:30 and 08:30 AM`** when golden morning light hits the yellow ochre walls and shopkeepers burn morning incense in silence.
 
 ### 9. My Son Sanctuary, Da Nang City (formerly Quang Nam; Cultural Heritage, Inscribed 1999)
-Located `42 kilometers` (`60 minutes` by road) southwest of Hoi An in a lush green mountain ring dominated by Cat's Tooth Mountain (`Núi Răng Mèo`), **My Son (`Thánh địa Mỹ Sơn`)** was the religious heartland of the Hindu Champa Kingdom between the 4th and 13th centuries.
+Located `42 kilometers` (`60 minutes` by road) southwest of Hoi An in a lush green mountain ring dominated by Cat's Tooth Mountain (`Núi Răng Mèo`), [**My Son** (`Thánh địa Mỹ Sơn`)](/destinations/my-son-sanctuary-guide/) was the religious heartland of the Hindu Champa Kingdom between the 4th and 13th centuries.
 - **Admission & Inclusion**: **`150,000 VND` (`~$6.00 USD`) per foreign adult**. This single ticket includes the **`2-kilometer` electric shuttle buggy** from the visitor center through the forest valley to the temple core, access to eight surviving red-brick temple groups (`Groups B, C, D, G, and H`), and the **traditional Cham Apsara & Shiva folk dance performance** held at the open-air stage (`09:15`, `10:45`, `14:00`, and `15:30`).
 - **Best Time to Visit**: Depart Hoi An by private car (`650,000–800,000 VND` round-trip with waiting time) or sunrise shuttle bus at **`06:30 AM`** to enter the sanctuary at `07:30 AM` before tropical valley heat exceeds `34°C` (`93°F`).
 

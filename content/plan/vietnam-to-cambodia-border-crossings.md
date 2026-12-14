@@ -15,7 +15,7 @@ Vietnam and Cambodia share a `1,158 km` land and river frontier stretching from 
 
 Overland buses between Ho Chi Minh City and Phnom Penh funnel through Moc Bai – Bavet (`230 km`, `6 to 6.5 hours`, `$24 to $32 USD`). Travelers already exploring the Mekong Delta save hours of backtracking by boarding a morning speedboat from Chau Doc via Song Tien – Kaam Samnor (`135 km`, `5 hours`, `$35 to $65 USD`) or crossing the coastal Ha Tien – Prek Chak gate (`9 km` from Ha Tien town) straight into Kep and Kampot.
 
-> **2026 Cross-Border Visa Alert:** Vietnam does not issue Visa on Arrival at any land or river border gate—you must hold a printed Vietnam 90-day e-Visa (`evisa.gov.vn`, `$25 USD` single / `$50 USD` multiple) or qualify for a visa exemption before approaching Vietnamese immigration. Entering Cambodia, both the Cambodia e-Visa (`evisa.gov.kh`, `$36 USD`) and Visa on Arrival (`$30 USD` cash) are accepted at six major gates, with the sole exception of Oyadav (Ratanakiri), which accepts Cambodian Visa on Arrival only.
+> **2026 Cross-Border Visa Alert:** Vietnam does not issue Visa on Arrival at any land or river border gate—you must hold a printed Vietnam 90-day e-Visa (`evisa.gov.vn`, `$25 USD` single / `$50 USD` multiple, checked under our [visa extension and overstay rules](/plan/vietnam-visa-extension-overstay-rules/)) or qualify for a visa exemption before approaching Vietnamese immigration. Entering Cambodia, both the Cambodia e-Visa (`evisa.gov.kh`, `$36 USD`) and Visa on Arrival (`$30 USD` cash) are accepted at six major gates, with the sole exception of Oyadav (Ratanakiri), which accepts Cambodian Visa on Arrival only.
 
 ## 2026 Vietnam–Cambodia International Border Gate Matrix
 
