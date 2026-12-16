@@ -951,6 +951,7 @@ function vg_get_airport_navigator_slugs(): array
         'safety-scams-vietnam',
         'hanoi-airport-to-old-quarter',
         'saigon-airport-to-district-1',
+        'long-thanh-vs-tan-son-nhat-airport-guide',
         'ho-chi-minh-city-airport-to-district-1',
         'da-nang-airport-to-hoi-an',
         'da-nang-airport-to-hoi-an-transfer',

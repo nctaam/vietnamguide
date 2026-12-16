@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "route_count": 296,
+  "route_count": 304,
   "generated_at": "2026-09-28",
   "source": {
     "sitemap": "https://vietnamguide.net/page-sitemap.xml",
@@ -107,6 +107,20 @@
       "parent": "compare"
     },
     {
+      "path": "compare/hcmc-district-1-vs-district-3-vs-thao-dien",
+      "type": "comparison",
+      "title": "HCMC District 1 vs District 3 vs Thao Dien: Best Area",
+      "description": "Compare Ho Chi Minh City's top 3 bases: District 1, District 3, and Thao Dien by hotel rates, Metro Line 1 access, sleep noise, food, and SGN rides.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "compare"
+    },
+    {
       "path": "compare/hoi-an-vs-hue",
       "type": "comparison",
       "title": "Hoi An vs Hue: Which Central Vietnam Stop Is Better?",
@@ -177,6 +191,20 @@
       "parent": "compare"
     },
     {
+      "path": "compare/ninh-binh-vs-ha-long-bay",
+      "type": "comparison",
+      "title": "Ninh Binh vs Ha Long Bay: Which Karst Trip Is Better?",
+      "description": "Ninh Binh vs Ha Long Bay (2026-2027): compare real costs ($45 vs $180+), cruise vs sampan logistics, crowds, weather risk, and how to combine both.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "compare"
+    },
+    {
       "path": "compare/north-central-south-vietnam",
       "type": "comparison",
       "title": "North vs Central vs South Vietnam: Where to Go First",
@@ -185,6 +213,20 @@
       "template": "guide",
       "last_reviewed": "2026-09-28",
       "source": "public-sitemap",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "compare"
+    },
+    {
+      "path": "compare/north-to-south-vs-south-to-north-vietnam",
+      "type": "comparison",
+      "title": "North to South vs South to North Vietnam: Best Direction",
+      "description": "North-to-South vs South-to-North Vietnam: compare monsoon weather by month, open-jaw flights (HAN vs SGN), train timing, jet lag, and 2027 holidays.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
       "content_owner": "VietnamGuide editorial team",
       "current_template": "guide",
       "migration_status": "verified",
@@ -255,6 +297,20 @@
       "template": "guide",
       "last_reviewed": "2026-09-28",
       "source": "public-sitemap",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "compare"
+    },
+    {
+      "path": "compare/vietnam-evisa-vs-45-day-exemption",
+      "type": "comparison",
+      "title": "Vietnam E-Visa vs 45-Day Exemption (2026-2027): Rules",
+      "description": "Vietnam 90-day e-Visa ($25-$50) vs 45-day visa-free entry (24 nations): compare costs, re-entry rules, border runs, 83 ports, and overstay penalties.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
       "content_owner": "VietnamGuide editorial team",
       "current_template": "guide",
       "migration_status": "verified",
@@ -1165,6 +1221,20 @@
       "template": "guide",
       "last_reviewed": "2026-09-28",
       "source": "public-sitemap",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "destinations"
+    },
+    {
+      "path": "destinations/trang-an-landscape-complex-guide",
+      "type": "destination",
+      "title": "Trang An Landscape Complex Guide: Routes 1-3 & 2026 Fees",
+      "description": "Trang An UNESCO Landscape Complex in Ninh Binh: 300,000 VND boat tickets, Routes 1, 2 and 3 caves, 1,000m Hang Dot, kayaking, and crowd-free timings.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
       "content_owner": "VietnamGuide editorial team",
       "current_template": "guide",
       "migration_status": "verified",
@@ -2697,6 +2767,20 @@
       "parent": "plan"
     },
     {
+      "path": "plan/hanoi-metro-guide",
+      "type": "practical",
+      "title": "Hanoi Metro Guide (2026-2027): Line 2A, Line 3 & Fares",
+      "description": "Hanoi Metro Line 2A (Cat Linh-Ha Dong) and Line 3 (Nhon-Cau Giay): 20 stations, 9,000-19,000 VND fares, 40,000 VND day pass, maps, and tourist stops.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "plan"
+    },
+    {
       "path": "plan/hanoi-to-ba-be-transport",
       "type": "practical",
       "title": "Hanoi to Ba Be Lake Transport (2026): Bus & Transfers",
@@ -3142,6 +3226,20 @@
       "content_owner": "VietnamGuide editorial team",
       "current_template": "legacy",
       "migration_status": "pending",
+      "parent": "plan"
+    },
+    {
+      "path": "plan/long-thanh-vs-tan-son-nhat-airport-guide",
+      "type": "practical",
+      "title": "Long Thanh vs Tan Son Nhat Airport (2026-2027): SGN Guide",
+      "description": "Long Thanh (LTH) vs Tan Son Nhat (SGN) 2026-2027: check commercial launch dates, T1/T2/T3 airline splits, 45 km Dong Nai transfers, and booking tips.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
       "parent": "plan"
     },
     {
@@ -3870,6 +3968,20 @@
       "content_owner": "VietnamGuide editorial team",
       "current_template": "legacy",
       "migration_status": "pending",
+      "parent": "plan"
+    },
+    {
+      "path": "plan/vietnam-luxury-trains-sjourney-vietage-guide",
+      "type": "practical",
+      "title": "Vietnam Luxury Trains (2026-2027): SJourney & The Vietage",
+      "description": "Compare Vietnam's luxury trains in 2026-2027: SJourney 8-day sleeper ($8,610+), The Vietage by Anantara ($420+), boutique cabins, routes, and booking.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
       "parent": "plan"
     },
     {

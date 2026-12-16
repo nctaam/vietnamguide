@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 18
-word_count: 3580
+word_count: 3589
 ---
 # Ho Chi Minh City Travel Guide: Districts, Food & Routes (2026)
 
@@ -188,7 +188,7 @@ HO CHI MINH CITY SOUTHERN TRAVEL NETWORK
 
 ---
 
-Check [Best Things to Do in Ho Chi Minh City (2026)](/destinations/best-things-to-do-in-ho-chi-minh-city/), [Where to Stay in Ho Chi Minh City: District 1 vs District 3 vs Thao Dien](/destinations/where-to-stay-in-ho-chi-minh-city/), and [Best Day Trips from Ho Chi Minh City: Cu Chi Tunnels & Mekong Delta](/destinations/best-day-trips-from-ho-chi-minh-city/) before booking overnight rooms or intercity tickets along this corridor.
+Check [Best Things to Do in Ho Chi Minh City (2026)](/destinations/best-things-to-do-in-ho-chi-minh-city/), [Where to Stay in Ho Chi Minh City](/destinations/where-to-stay-in-ho-chi-minh-city/), [District 1 vs District 3 vs Thao Dien Comparison](/compare/hcmc-district-1-vs-district-3-vs-thao-dien/), [Long Thanh vs Tan Son Nhat Airport Guide](/plan/long-thanh-vs-tan-son-nhat-airport-guide/), and [Best Day Trips from Ho Chi Minh City: Cu Chi Tunnels & Mekong Delta](/destinations/best-day-trips-from-ho-chi-minh-city/) before booking overnight rooms or intercity tickets along this corridor.
 
 ## Frequently Asked Questions (FAQ)
 

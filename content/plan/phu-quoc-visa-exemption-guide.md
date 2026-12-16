@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1544
+word_count: 1550
 ---
 # Phu Quoc 30-Day Visa Exemption Guide (2026-2027): Eligibility, Transit Traps & Mainland Rules
 
@@ -88,7 +88,7 @@ Phu Quoc International Airport (`PQC`) stands **10 kilometers south of Duong Don
 ### Planning Around Weather, Island Logistics, and APEC 2027
 - **Best Weather Window (`November – April`):** Dry west-coast sunshine (`27–31 deg C`), calm snorkeling around An Thoi islands, and predictable Hon Thom cable car operations (`650,000–750,000 VND` / `$26–$30 USD` round-trip, `7.9 km` sea crossing). Review island neighborhoods in [where to stay in Phu Quoc](/destinations/where-to-stay-in-phu-quoc/) and full beach breakdowns in our [Phu Quoc travel guide](/destinations/phu-quoc-travel-guide/).
 - **APEC 2027 Preparation Notice:** Phu Quoc hosts the [**APEC 2027 Leaders' Summit**](/plan/phu-quoc-apec-2027-travel-guide/) in November 2027, with ongoing `PQC` terminal expansion and coastal boulevard upgrades running throughout 2026 and 2027. Reserve dry-season beachfront rooms `60 to 90 days` ahead, especially between October and December 2027, or weigh a quieter island pace in our [Con Dao vs Phu Quoc comparison](/compare/con-dao-vs-phu-quoc/).
-- **Complete Entry & Arrival Logistics:** Check nationwide entry options in our [Vietnam e-Visa guide](/plan/vietnam-evisa/) and prepare SIM cards, ATMs, and pickup lanes with our [Vietnam airport arrival checklist](/plan/vietnam-airport-arrival-checklist/).
+- **Complete Entry & Arrival Logistics:** Check nationwide entry options in our [Vietnam e-Visa guide](/plan/vietnam-evisa/), compare [Vietnam E-Visa vs 45-Day Exemption](/compare/vietnam-evisa-vs-45-day-exemption/), and prepare SIM cards, ATMs, and pickup lanes with our [Vietnam airport arrival checklist](/plan/vietnam-airport-arrival-checklist/).
 
 ## Frequently Asked Questions
 

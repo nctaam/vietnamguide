@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1606
+word_count: 1617
 ---
 Catching a midday Ha Long Bay cruise directly from Ninh Binh requires strict morning departure discipline. Overnight vessels at Tuan Chau Marina and Ha Long International Cruise Port close their check-in desks between 11:45 and 12:15 before tenders depart for the bay at 12:30. Road transfers from Tam Coc, Trang An, and Ninh Binh City span 185 km to 215 km across four Red River Delta provinces, taking 3.5 to 4.0 hours by shared limousine or 2.75 to 3.25 hours by private car. Missing the 07:00 departure window in Ninh Binh puts your entire 4,500,000 VND ($180.00) overnight cruise booking at risk.
 
@@ -99,7 +99,7 @@ Two road alignments link Ninh Binh with Ha Long Bay.
 4. **Check Suitcase Limits:** Standard 9-seat Ford Transit vans allow one 24-inch bag (20 kg) per seat. Couples carrying two 28-inch suitcases should book an 11-seat Hyundai Solati or private SUV.
 5. **Verify Your Cruise Lounge Lot:** Check your cruise voucher for the exact Tuan Chau lot number (such as Lot 16 or Lot 32) before unloading bags at 11:00.
 
-Review [Ha Long to Ninh Binh Transport (2026): Bus vs Limousine](/plan/ha-long-to-ninh-binh-transport/), [7 Days in Vietnam: Best One-Week Itinerary](/itineraries/7-days-in-vietnam/), and [Cat Ba to Ninh Binh Transport (2026): Tourist Bus Combo](/plan/cat-ba-to-ninh-binh-transport/) to align departure windows and accommodation zones across connected stops.
+Review [Ninh Binh vs Ha Long Bay: Which Karst Trip Is Better?](/compare/ninh-binh-vs-ha-long-bay/), [Ha Long to Ninh Binh Transport (2026): Bus vs Limousine](/plan/ha-long-to-ninh-binh-transport/), [7 Days in Vietnam: Best One-Week Itinerary](/itineraries/7-days-in-vietnam/), and [Cat Ba to Ninh Binh Transport (2026): Tourist Bus Combo](/plan/cat-ba-to-ninh-binh-transport/) to align departure windows and accommodation zones across connected stops.
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 12
-word_count: 2314
+word_count: 2320
 ---
 # 10 Days in Vietnam: The Strategic First-Timer Itinerary
 
@@ -184,7 +184,7 @@ Spend your final morning discovering Saigon's cultural layers before heading to 
 
 ---
 
-Check [Vietnam Travel Insurance & Health Guide: What to Cover](/plan/health-travel-insurance-vietnam/), [Vietnam Travel Guide: First Trip Planning Order](/plan/vietnam-travel-guide/), and [Vietnam Train vs Flight (2026): Travel Comparison](/plan/vietnam-train-vs-flight/) before booking overnight rooms or intercity tickets along this corridor.
+Check [North-to-South vs South-to-North Vietnam: Best Direction](/compare/north-to-south-vs-south-to-north-vietnam/), [Vietnam Travel Insurance & Health Guide: What to Cover](/plan/health-travel-insurance-vietnam/), [Vietnam Travel Guide: First Trip Planning Order](/plan/vietnam-travel-guide/), and [Vietnam Train vs Flight (2026): Travel Comparison](/plan/vietnam-train-vs-flight/) before booking overnight rooms or intercity tickets along this corridor.
 
 ## Frequently Asked Questions
 

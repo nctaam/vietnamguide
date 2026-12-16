@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1448
+word_count: 1455
 ---
 # Vietnam Night Train Safety Tips (2026): Sleeper Berths
 
@@ -99,7 +99,7 @@ Verify your exact overnight corridor distance, berth dimensions, 4-berth vs 6-be
 ## Frequently Asked Questions
 
 ### Can a solo female traveler book a women-only sleeper cabin on Vietnam Railways?
-Standard `dsvn.vn` tickets do not segregate compartments by gender, so single bookings share a 4-berth room with randomly assigned travelers. Solo female travelers prioritizing privacy and security should book an **Upper Berth (`Tầng 2`, even numbers `2, 4, 6, 8...`)** inside a **4-berth Soft Sleeper (`950,000 to 1,650,000 VND`)** on flagship train **`SE1/SE2` or `SE3/SE4`**, or upgrade to a **VIP 2-Berth charter cabin** (**1,900,000 to 3,800,000 VND**) where at most one other traveler shares the compartment.
+Standard `dsvn.vn` tickets do not segregate compartments by gender, so single bookings share a 4-berth room with randomly assigned travelers. Solo female travelers prioritizing privacy and security should book an **Upper Berth (`Tầng 2`, even numbers `2, 4, 6, 8...`)** inside a **4-berth Soft Sleeper (`950,000 to 1,650,000 VND`)** on flagship train **`SE1/SE2` or `SE3/SE4`**, or upgrade to a **VIP 2-Berth charter cabin** (**1,900,000 to 3,800,000 VND**, covered in our [Vietnam luxury trains guide](/plan/vietnam-luxury-trains-sjourney-vietage-guide/)) where at most one other traveler shares the compartment.
 
 ### Where do I store a large 25 kg suitcase if it does not fit inside the lower bunk box?
 The enclosed metal bin underneath a **Lower Berth (`Tầng 1`)** accommodates suitcases up to **28 to 30 cm** thick, while the overhead cubby (`Hộc hành lý`) above the doorway holds medium duffels and backpacks. If your hardshell spinner exceeds **32 cm** in depth, slide it flat beneath the central folding window table and lock its handle to the steel bed leg with an **80,000 to 150,000 VND** combination cable lock.

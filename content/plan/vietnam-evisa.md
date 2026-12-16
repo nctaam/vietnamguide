@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2050
+word_count: 2056
 ---
 # Vietnam E-Visa Guide (2026): Official evisa.gov.vn Portal, Fees & Photo Rules
 
@@ -135,7 +135,7 @@ Tourist e-Visas (90 days) and unilateral visa exemptions (45 days) [**cannot be 
 
 ---
 
-Review [Money in Vietnam: Cash, Cards & Zero-Fee ATMs](/plan/money-cash-cards-atms/), [SIM & eSIM in Vietnam](/plan/sim-esim-vietnam/), and [Using Grab in Vietnam](/plan/grab-in-vietnam-guide/) to align departure windows and accommodation zones across connected stops.
+Review [Vietnam E-Visa vs 45-Day Exemption (2026-2027)](/compare/vietnam-evisa-vs-45-day-exemption/), [Money in Vietnam: Cash, Cards & Zero-Fee ATMs](/plan/money-cash-cards-atms/), [SIM & eSIM in Vietnam](/plan/sim-esim-vietnam/), and [Using Grab in Vietnam](/plan/grab-in-vietnam-guide/) to align departure windows and accommodation zones across connected stops.
 
 ## 7. Frequently Asked Questions
 

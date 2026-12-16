@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1770
+word_count: 1779
 ---
 # Saigon Airport (SGN) to District 1 Transfer Guide (2026): Grab TCP Garage, Bus 109 & T1/T2/T3 Terminals
 
@@ -123,7 +123,7 @@ Whether in a taxi or Grab, keep Google Maps open. Every legitimate trip into Dis
 
 ---
 
-Consult [Saigon Night Markets: 5 Best Food & Street Markets (2026)](/destinations/saigon-night-markets-guide/), [Saigon Street Food Guide: Night Markets & Must-Eats (2026)](/destinations/saigon-street-food-guide/), and [Ben Duoc vs Ben Dinh: Which Cu Chi Tunnels Site to Visit?](/compare/cu-chi-tunnels-ben-duoc-vs-ben-dinh/) for neighboring fares, timetables, and neighborhood comparisons.
+Consult [Long Thanh vs Tan Son Nhat Airport (2026-2027) Guide](/plan/long-thanh-vs-tan-son-nhat-airport-guide/), [Saigon Night Markets: 5 Best Food & Street Markets (2026)](/destinations/saigon-night-markets-guide/), [Saigon Street Food Guide: Night Markets & Must-Eats (2026)](/destinations/saigon-street-food-guide/), and [Ben Duoc vs Ben Dinh: Which Cu Chi Tunnels Site to Visit?](/compare/cu-chi-tunnels-ben-duoc-vs-ben-dinh/) for neighboring fares, timetables, and neighborhood comparisons.
 
 ## Frequently Asked Questions (FAQ)
 

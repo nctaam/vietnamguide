@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1455
+word_count: 1474
 ---
 # Vietnam Train vs Flight (2026): Travel Comparison
 
@@ -116,7 +116,7 @@ During the Central Vietnam typhoon and northeast monsoon season (**October to No
 1. **Step 1 — Short Northern Rail Hop (`Hanoi to Ninh Binh`):** Skip highway buses and book a `2 hour 15 minute` morning soft-seat train (`SE7` at `06:00` or `SE5` at `08:50`) from `120 Le Duan` for `140,000 VND` (`$5.60 USD`).
 2. **Step 2 — Overnight Sleeper into Central Vietnam (`Ninh Binh to Hue`):** Board `SE3` (`21:28`) or `SE19` (`21:55`) at Ninh Binh Station in a 4-berth cabin (`800,000–1,850,000 VND` / `$32–$74 USD`), waking up beside the Perfume River at `08:32 AM`.
 3. **Step 3: Coastal Pass by Daylight (`Hue to Da Nang`):** Catch the morning `HD1` (`07:45`) or afternoon `HD3` (`14:25`) Heritage Train across the `496m` Hai Van Pass for `207,000–234,000 VND` (`$8.00–$9.00 USD`), then transfer `30 km` by car (`350,000 VND`) to Hoi An.
-4. **Step 4: Fly the Southern Trunk (`Da Nang to HCMC`):** Book a `1 hour 25 minute` morning flight from Da Nang (`DAD`) to Saigon (`SGN`) on Vietnam Airlines or VietJet Air for `1,150,000–1,950,000 VND` (`$46–$78 USD`), saving `16 hours` over the southern rail leg.
+4. **Step 4: Fly the Southern Trunk (`Da Nang to HCMC`):** Book a `1 hour 25 minute` morning flight from Da Nang (`DAD`) to Saigon (`SGN`) on Vietnam Airlines or VietJet Air for `1,150,000–1,950,000 VND` (`$46–$78 USD`), saving `16 hours` over the southern rail leg. For luxury rail splurges along the central coast, compare The Vietage and SJourney in our [Vietnam luxury trains guide](/plan/vietnam-luxury-trains-sjourney-vietage-guide/).
 
 ---
 

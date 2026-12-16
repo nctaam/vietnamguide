@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 13
-word_count: 2575
+word_count: 2581
 ---
 # 14 Days in Vietnam: The Definitive Two-Week Route Guide
 
@@ -235,7 +235,7 @@ Depending on which month you travel, small adjustments ensure the best weather c
 
 ---
 
-Consult [Vietnam Travel Guide: First Trip Planning Order](/plan/vietnam-travel-guide/), [7 Days in Vietnam: Best One-Week Itinerary](/itineraries/7-days-in-vietnam/), and [Tet in Vietnam Travel Guide: Dates, Closures and Routes](/plan/tet-in-vietnam-travel-guide/) for neighboring fares, timetables, and neighborhood comparisons.
+Consult [North-to-South vs South-to-North Vietnam: Best Direction](/compare/north-to-south-vs-south-to-north-vietnam/), [Vietnam Travel Guide: First Trip Planning Order](/plan/vietnam-travel-guide/), [7 Days in Vietnam: Best One-Week Itinerary](/itineraries/7-days-in-vietnam/), and [Tet in Vietnam Travel Guide: Dates, Closures and Routes](/plan/tet-in-vietnam-travel-guide/) for neighboring fares, timetables, and neighborhood comparisons.
 
 ## Frequently Asked Questions
 

@@ -6,8 +6,8 @@ description: "Compare North vs Central vs South Vietnam for a first trip: choose
 travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1700
+reading_time_minutes: 9
+word_count: 1710
 ---
 ## Quick Verdict: Which Region Should You Visit First?
 
@@ -90,7 +90,7 @@ A direct flight between Hanoi (`HAN`) and Ho Chi Minh City (`SGN`) takes 2 hours
 
 ## Internal Next Steps and Planning Guides
 
-- Decide your entry and exit gateway in [Hanoi vs Ho Chi Minh City: Which Should You Visit First?](/compare/hanoi-vs-ho-chi-minh-city/).
+- Decide your entry and exit gateway in [Hanoi vs Ho Chi Minh City: Which Should You Visit First?](/compare/hanoi-vs-ho-chi-minh-city/) and compare full route direction in [North-to-South vs South-to-North Vietnam](/compare/north-to-south-vs-south-to-north-vietnam/).
 - Match your travel dates to regional dry windows in [Best Time to Visit Vietnam](/plan/best-time-to-visit-vietnam/).
 - Compare 1-week, 10-day, and 2-week schedules in [7 Days in Vietnam](/itineraries/7-days-in-vietnam/), [10 Days in Vietnam](/itineraries/10-days-in-vietnam/), and [14 Days in Vietnam](/itineraries/14-days-in-vietnam/).
 - Coordinate flights, sleeper trains, and expressway vans in [Transport Within Vietnam](/plan/transport-within-vietnam/).

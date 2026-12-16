@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1683
+word_count: 1697
 ---
 # Vietnam Airport Arrival Checklist: Step-by-Step Terminal Protocol for 2026
 
@@ -108,7 +108,7 @@ Pillars 10-14             Walk to Domestic Car Park     to Ride-Hailing Lot
 
 ---
 
-Pair this section with [Vietnam First Trip Planning Checklist](/plan/vietnam-first-trip-planning-checklist/), [Vietnam Plug Adapter & Electricity Guide (2026): Outlets](/plan/vietnam-plug-adapter-electricity-guide/), and [Vietnam Scooter Rental Checklist (2026): Bike Checks](/plan/vietnam-scooter-rental-checklist/) when finalizing your itinerary and local transfers.
+Pair this section with [Long Thanh vs Tan Son Nhat Airport Guide (2026-2027)](/plan/long-thanh-vs-tan-son-nhat-airport-guide/), [Vietnam E-Visa vs 45-Day Exemption](/compare/vietnam-evisa-vs-45-day-exemption/), [Vietnam First Trip Planning Checklist](/plan/vietnam-first-trip-planning-checklist/), [Vietnam Plug Adapter & Electricity Guide (2026): Outlets](/plan/vietnam-plug-adapter-electricity-guide/), and [Vietnam Scooter Rental Checklist (2026): Bike Checks](/plan/vietnam-scooter-rental-checklist/) when finalizing your itinerary and local transfers.
 
 ## Frequently Asked Questions
 

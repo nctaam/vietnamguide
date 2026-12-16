@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1529
+word_count: 1537
 ---
 # Hanoi Airport (HAN) to Old Quarter Transfer Guide (2026): Express Bus 86, Grab, Taxi & Late-Night Cars
 
@@ -117,7 +117,7 @@ After collecting your luggage on Level 1 of Terminal 2 (`International`) or Term
 
 ---
 
-Consult [Old Quarter vs French Quarter vs West Lake: Best Hanoi Base](/compare/old-quarter-vs-french-quarter-vs-west-lake/), [Hanoi Travel Guide: Where to Stay, What to Do and Route Fit](/destinations/hanoi-travel-guide/), and [Hanoi to Pu Luong Transport (2026): Shuttle vs Car](/plan/hanoi-to-pu-luong-transport/) for neighboring fares, timetables, and neighborhood comparisons.
+Consult [Old Quarter vs French Quarter vs West Lake: Best Hanoi Base](/compare/old-quarter-vs-french-quarter-vs-west-lake/), [Hanoi Metro Guide: Line 2A & Line 3 Fares](/plan/hanoi-metro-guide/), [Hanoi Travel Guide: Where to Stay, What to Do and Route Fit](/destinations/hanoi-travel-guide/), and [Hanoi to Pu Luong Transport (2026): Shuttle vs Car](/plan/hanoi-to-pu-luong-transport/) for neighboring fares, timetables, and neighborhood comparisons.
 
 ## Frequently Asked Questions (FAQ)
 

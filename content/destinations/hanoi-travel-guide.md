@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 17
-word_count: 3348
+word_count: 3355
 ---
 # Hanoi Travel Guide: Where to Stay, What to Do & Route Fit (2026)
 
@@ -187,7 +187,7 @@ HANOI TRAVEL ROUTE NETWORK (NORTHERN CIRCUIT)
 
 ---
 
-Pair this section with [Where to Stay in Hanoi: Old Quarter vs French Quarter vs Tay Ho (`/destinations/where-to-stay-in-hanoi/`)](/destinations/where-to-stay-in-hanoi/), [Best Things to Do in Hanoi (2026) (`/destinations/best-things-to-do-in-hanoi/`)](/destinations/best-things-to-do-in-hanoi/), and [Hanoi Street Food Guide: 15 Verified Stalls & Prices (`/destinations/hanoi-street-food-guide/`)](/destinations/hanoi-street-food-guide/) when finalizing your itinerary and local transfers.
+Pair this section with [Where to Stay in Hanoi: Old Quarter vs French Quarter vs Tay Ho](/destinations/where-to-stay-in-hanoi/), [Hanoi Metro Guide (Line 2A & Line 3)](/plan/hanoi-metro-guide/), [Best Things to Do in Hanoi (2026)](/destinations/best-things-to-do-in-hanoi/), and [Hanoi Street Food Guide: 15 Verified Stalls & Prices](/destinations/hanoi-street-food-guide/) when finalizing your itinerary and local transfers.
 
 ## Frequently Asked Questions (FAQ)
 

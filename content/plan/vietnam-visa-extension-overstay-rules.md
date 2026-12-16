@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1450
+word_count: 1461
 ---
 # Vietnam Visa Extension & Overstay Rules (2026-2027): Decree 282/2025 Fines & Border Runs
 
@@ -82,7 +82,7 @@ For long-stay visitors who want a second legal 45-day or 90-day stay without fly
 
 - **Trap 1: Counting Arrival Day as Day 0 Instead of Day 1:** Vietnam immigration counts your physical landing date as **Day 1**. Entering on May 1 with a 45-day waiver means your final permitted day is **June 14** (May has 31 days), not June 15. Always read the exact `DD/MM/YYYY` exit date stamped inside your passport before walking away from the arrival counter.
 - **Trap 2: Confusing Visa Validity With Entry Stamp Validity:** If your 90-day e-Visa specifies `01/03/2027 to 29/05/2027`, entering late on `15/03/2027` does **not** shift your exit deadline into June. Your permitted stay still ends strictly on `29/05/2027`.
-- **Trap 3: Missing Police Residence Registration (`Giấy xác nhận tạm trú`):** Every licensed hotel, homestay, and serviced apartment must register your passport online with local ward police within `12 to 24 hours` of check-in (`0 VND` fee). If you ever need an emergency hospital extension or must settle an accidental overstay at `44–46 Tran Phu` (Hanoi) or `333–337 Nguyen Trai` (HCMC), officers ask for your current residence registration printout immediately. Cross-check realistic trip pacing in [how many days in Vietnam](/plan/how-many-days-in-vietnam/) and full trip budgets on our [Vietnam travel cost calculator](/plan/vietnam-travel-cost/) before booking non-refundable onward flights.
+- **Trap 3: Missing Police Residence Registration (`Giấy xác nhận tạm trú`):** Every licensed hotel, homestay, and serviced apartment must register your passport online with local ward police within `12 to 24 hours` of check-in (`0 VND` fee). If you ever need an emergency hospital extension or must settle an accidental overstay at `44–46 Tran Phu` (Hanoi) or `333–337 Nguyen Trai` (HCMC), officers ask for your current residence registration printout immediately. Cross-check exemption vs 90-day permit rules in [Vietnam E-Visa vs 45-Day Exemption](/compare/vietnam-evisa-vs-45-day-exemption/), realistic trip pacing in [how many days in Vietnam](/plan/how-many-days-in-vietnam/), and full trip budgets on our [Vietnam travel cost calculator](/plan/vietnam-travel-cost/) before booking non-refundable onward flights.
 
 ## Frequently Asked Questions
 

@@ -595,6 +595,7 @@ function vg_get_visa_checker_slugs(): array
     return [
         'vietnam-evisa',
         'vietnam-visa-guide',
+        'vietnam-evisa-vs-45-day-exemption',
         'phu-quoc-visa-exemption-guide',
         'vietnam-visa-extension-overstay-rules',
         'vietnam-land-border-crossings-guide',
