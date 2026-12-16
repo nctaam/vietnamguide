@@ -7,7 +7,7 @@ travel_cluster: "ninh_binh"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1390
+word_count: 1411
 ---
 # Trang An Landscape Complex Guide (2026-2027): Routes 1–3, Tickets & UNESCO Core Tips
 
@@ -95,4 +95,4 @@ The temporary *Kong: Skull Island* tribal film set from the 2017 movie was **per
 Yes. Trang An operates dedicated calm-lagoon kayaking circuits separate from the main sampan queues (`08:00–16:00`), priced at **250,000–300,000 VND** (`2–3 hours`) for a single kayak or **400,000–450,000 VND** for a tandem two-seat kayak.
 
 ### How do I reach Trang An Wharf from Hanoi or Tam Coc?
-From Hanoi, ride a `9-seat` limousine van via the `CT01` Expressway (`95 km`, `90 minutes`, `150,000–230,000 VND`) or Reunification Express train (`SE7` `06:10`, `SE5` `08:50` from `120 Le Duan` to `Ga Ninh Binh`, `2 hours 15 minutes`, `95,000–180,000 VND`), followed by a `12-minute` (`8 km`, `100,000–130,000 VND`) GrabCar to the wharf. From Tam Coc, cycle `7 km` (`25 minutes`) or ride a scooter (`15 minutes`, `15,000 VND` official parking).
+From Hanoi, ride a `9-seat` limousine van via the `CT01` Expressway (`95 km`, `90 minutes`, `150,000–230,000 VND`) or Reunification Express train (`SE7` `06:10`, `SE5` `08:50` from `120 Le Duan` to `Ga Ninh Binh`, `2 hours 15 minutes`, `95,000–180,000 VND`), followed by a `12-minute` (`8 km`, `100,000–130,000 VND`) GrabCar to the wharf. From Tam Coc, cycle `7 km` (`25 minutes`) or ride a scooter (`15 minutes`, `15,000 VND` official parking). To combine Trang An with Hang Mua, Bich Dong, and Tam Coc without tour-bus bottlenecks, follow our [Ninh Binh 2-Day Itinerary](/itineraries/ninh-binh-2-day-itinerary/).

@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 19
-word_count: 3858
+word_count: 3870
 ---
 # Best Time for Northern Vietnam (2026): Hanoi, Ha Long Bay, Ninh Binh, Sapa & Ha Giang
 
@@ -127,7 +127,7 @@ Follow our [regional packing checklist](/plan/what-to-pack-for-vietnam-region-se
 No. Comfortable open-water swimming and kayaking without a windbreaker run from **April 20 through November 10**, when Gulf of Tonkin sea surface temperatures stay between **25°C and 29°C** and air temperatures sit at 24°C to 32°C. From **December 1 through March 31**, seawater cools to **18°C to 21°C** under 15°C to 20°C maritime winds. During those 4 winter months, overnight cruises remain enjoyable for dry cave walks through Sung Sot Cave (60 minutes) or Trung Trang Cave on Cat Ba Island (45 minutes), cycling 5 km to Viet Hai Village (90 minutes), squid fishing after 20:30, and soaking in heated onboard jacuzzi pools (maintained at 36°C to 38°C on 5-star ships priced from 4,500,000 VND / $180.00 USD).
 
 ### Is Northern Vietnam worth visiting in July or August if that is my only vacation window?
-Yes, provided you structure your route around altitude and flexible cruise buffers. First, allocate 3 to 4 nights to higher elevations such as [Sapa](/destinations/sapa-travel-guide/) (1,500 meters, daytime highs of 22°C to 25°C) or [Pu Luong](/destinations/pu-luong-travel-guide/) (600 meters, 25°C to 29°C), where terraced valleys are lush emerald green in July and turn bright gold in Y Ty and Sapa during the final 10 days of August. Second, in [Hanoi](/destinations/hanoi-travel-guide/) and [Ninh Binh](/destinations/ninh-binh-travel-guide/), start outdoor boat rides and temple walks at 06:30 before midday heat peaks at 35°C, and keep 2 buffer nights in Hanoi after your [Ha Long Bay](/destinations/ha-long-bay-travel-guide/) cruise in case a 24-hour tropical depression alert shifts sailing dates.
+Yes, provided you structure your route around altitude and flexible cruise buffers. First, allocate 3 to 4 nights to higher elevations such as [Sapa](/destinations/sapa-travel-guide/) (1,500 meters, daytime highs of 22°C to 25°C) or [Pu Luong](/destinations/pu-luong-travel-guide/) (600 meters, 25°C to 29°C), where terraced valleys are lush emerald green in July and turn bright gold in Y Ty and Sapa during the final 10 days of August. Second, in [Hanoi](/destinations/hanoi-travel-guide/) and [Ninh Binh](/destinations/ninh-binh-travel-guide/), start outdoor boat rides and temple walks at 06:30 before midday heat peaks at 35°C, and keep 2 buffer nights in Hanoi after your [Ha Long Bay](/destinations/ha-long-bay-travel-guide/) cruise in case a 24-hour tropical depression alert shifts sailing dates. Pair these seasonal buffers with our day-by-day [Northern Vietnam Itinerary (10 Days)](/itineraries/northern-vietnam-itinerary/).
 
 ### Which month has the clearest views from the top of Fansipan (3,143 meters) in Sapa?
 **Late October, November, December, and April** deliver the highest statistical probability (70% to 80% of days) of either cloudless blue skies or a dramatic **cloud-inversion sea (biển mây)** sitting at 1,700 meters while the 3,143-meter summit pyramid stands in crisp 8°C to 15°C sunshine. Regardless of the month, walk to the Sun Plaza station lobby in central Sapa at 07:30 to inspect the live summit webcam monitor and wind-speed readout before purchasing your 800,000 VND to 850,000 VND ($32.00 to $34.00 USD) cable car ticket.

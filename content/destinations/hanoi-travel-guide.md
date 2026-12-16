@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 17
-word_count: 3355
+word_count: 3379
 ---
 # Hanoi Travel Guide: Where to Stay, What to Do & Route Fit (2026)
 
@@ -210,3 +210,5 @@ Every weekend from **19:00 Friday continuously through 24:00 Sunday**, Hanoi clo
 - **Hanoi to Ha Long Bay / Lan Ha Bay (`160 km`, `2.5 hours` via Expressway CT04):** Book a **9-to-11-seat VIP limousine van (`250,000 VND to 350,000 VND` / `$10.00 to $14.00 USD` one-way)** with free Old Quarter hotel pickup at 08:00 AM, arriving at Tuan Chau Marina or Dong Bai Ferry Terminal (for Cat Ba Island, replacing legacy Got Pier) by 10:45 AM.
 - **Hanoi to Ninh Binh (`95 km`, `1.5 hours` via Expressway CT01):** Take a **VIP limousine van (`180,000 VND to 250,000 VND` / `$7.20 to $10.00 USD`)** directly to Tam Coc or Trang An, or ride the **Reunification Express train (`SE1, SE3, SE5, SE7`, `110,000 VND to 180,000 VND` / `$4.40 to $7.20 USD`, `2.2 hours`)** from Ga Ha Noi to Ninh Binh Station.
 - **Hanoi to Sa Pa (`315 km`):** Choose between the **daytime or overnight VIP 22-cabin sleeper bus (`350,000 VND to 450,000 VND` / `$14.00 to $18.00 USD`, `5.5 to 6.0 hours` via Expressway CT05 directly into Sa Pa town)** or the **overnight sleeper train (`SP3 / SP1` departing Hanoi Station Ga B at `22:00`, `450,000 VND to 850,000 VND` / `$18.00 to $34.00 USD` for a 4-berth soft sleeper, or `1,350,000–1,800,000 VND` / `$54.00–$72.00 USD` for a luxury Chapa/Sapaly/VicSapa wooden cabin)** arriving at Lao Cai Station at `05:55 AM`, followed by the **55-minute public Bus #01 (`26,000–28,000 VND` / `$1.00–$1.10 USD`)** or shared minivan (`90,000–200,000 VND`) up QL4D to Sa Pa Church.
+
+To sequence Hanoi with Ninh Binh, Ha Long Bay, and the northern highlands in one continuous loop, follow our [Northern Vietnam Itinerary (10 Days)](/itineraries/northern-vietnam-itinerary/).

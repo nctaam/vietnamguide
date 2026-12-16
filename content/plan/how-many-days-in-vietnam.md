@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1395
+word_count: 1416
 ---
 # How Many Days Do You Need in Vietnam? (2026-2027 Decision Guide)
 
@@ -102,4 +102,4 @@ Not comfortably. The Ha Giang Loop (`350 km` plus two `6-hour` buses from Hanoi)
 Budget **2–3 nights** in Hanoi, **1–2 nights** in Ninh Binh, **1 night** on a Ha Long/Lan Ha Bay cruise, **2 nights** in Hue, **3 nights** in Hoi An/Da Nang, **2–3 nights** in Ho Chi Minh City, and **3–4 nights** for Phu Quoc, Con Dao, or the Ha Giang Loop.
 
 ### Should I travel North-to-South or South-to-North?
-Both directions run smoothly on open-jaw tickets. **North-to-South** (Hanoi to HCMC) progresses naturally from cool historic quarters and limestone karsts down to warm beaches and modern Saigon dining, while **South-to-North** eases first-time Southeast Asia visitors in through Saigon's wider avenues and Metro Line 1.
+Both directions run smoothly on open-jaw tickets. **North-to-South** (Hanoi to HCMC) progresses naturally from cool historic quarters and limestone karsts down to warm beaches and modern Saigon dining, while **South-to-North** eases first-time Southeast Asia visitors in through Saigon's wider avenues and Metro Line 1. For short single-region stays, start with our [5-Day Vietnam Itinerary](/itineraries/5-days-in-vietnam/), or map a complete border-to-border month using our [30-Day Vietnam Itinerary](/itineraries/30-days-in-vietnam/).

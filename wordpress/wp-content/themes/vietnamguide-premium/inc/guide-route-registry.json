@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "route_count": 304,
+  "route_count": 312,
   "generated_at": "2026-09-28",
   "source": {
     "sitemap": "https://vietnamguide.net/page-sitemap.xml",
@@ -2109,6 +2109,34 @@
       "parent": "itineraries"
     },
     {
+      "path": "itineraries/30-days-in-vietnam",
+      "type": "itinerary",
+      "title": "30 Days in Vietnam Itinerary (2026-2027): 1-Month Grand Loop",
+      "description": "30 days in Vietnam itinerary: full north-to-south 1-month route using the 45-day waiver or 90-day e-Visa, sleeper trains, Ha Giang, caves, and islands.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "itineraries"
+    },
+    {
+      "path": "itineraries/5-days-in-vietnam",
+      "type": "itinerary",
+      "title": "5 Days in Vietnam Itinerary (2026-2027): Best 1-Region Plan",
+      "description": "5 days in Vietnam itinerary: pick 1 focused region (North, Central, or South) with day-by-day timing, 2026-2027 fares, transfers, and realistic costs.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "itineraries"
+    },
+    {
       "path": "itineraries/7-days-in-vietnam",
       "type": "itinerary",
       "title": "7 Days in Vietnam: Best One-Week Itinerary",
@@ -2179,6 +2207,20 @@
       "parent": "itineraries"
     },
     {
+      "path": "itineraries/ha-long-lan-ha-bay-3-day-itinerary",
+      "type": "itinerary",
+      "title": "Ha Long & Lan Ha Bay 3-Day Itinerary (2026-2027): 3D2N Plan",
+      "description": "Ha Long & Lan Ha Bay 3-day (3D2N) itinerary: compare Tuan Chau vs Dong Bai ports, Route 2-4 statutory permits, kayaking, Cat Ba, and real cruise costs.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "itineraries"
+    },
+    {
       "path": "itineraries/hanoi-in-2-days",
       "type": "itinerary",
       "title": "Hanoi in 2 Days: A Calm First-Time Itinerary",
@@ -2207,6 +2249,34 @@
       "parent": "itineraries"
     },
     {
+      "path": "itineraries/mekong-delta-itinerary",
+      "type": "itinerary",
+      "title": "Mekong Delta Itinerary (2-4 Days): Can Tho, Ben Tre & Boats",
+      "description": "Mekong Delta 2-to-4-day itinerary from Saigon: Ben Tre coconut canals, 05:30 Cai Rang Floating Market in Can Tho, Tra Su Forest (200k), and Phu Quoc.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "itineraries"
+    },
+    {
+      "path": "itineraries/ninh-binh-2-day-itinerary",
+      "type": "itinerary",
+      "title": "Ninh Binh 2-Day Itinerary (2026-2027): Trang An & Hang Mua",
+      "description": "Ninh Binh 2-day (1-night) itinerary from Hanoi: beat crowds at 06:00 Hang Mua (150k VND), 07:30 Trang An Route 3 (300k), Hoa Lu, Tam Coc, and budgets.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "itineraries"
+    },
+    {
       "path": "itineraries/northeast-vietnam-itinerary",
       "type": "itinerary",
       "title": "Northeast Vietnam Itinerary (2026): 5-7 Day Scenic Loop",
@@ -2221,6 +2291,20 @@
       "parent": "itineraries"
     },
     {
+      "path": "itineraries/northern-vietnam-itinerary",
+      "type": "itinerary",
+      "title": "Northern Vietnam Itinerary (7-10 Days): Hanoi, Karsts & Alps",
+      "description": "Northern Vietnam itinerary (7 to 10 days): link Hanoi, Ha Long / Lan Ha Bay, Ninh Binh, Sa Pa, and Ha Giang Loop with 2026-2027 transport and budgets.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "itineraries"
+    },
+    {
       "path": "itineraries/northwest-vietnam-itinerary",
       "type": "itinerary",
       "title": "Northwest Vietnam Itinerary (2026): 6 to 8-Day Loop",
@@ -2232,6 +2316,34 @@
       "content_owner": "VietnamGuide editorial team",
       "current_template": "legacy",
       "migration_status": "pending",
+      "parent": "itineraries"
+    },
+    {
+      "path": "itineraries/phong-nha-dmz-3-day-itinerary",
+      "type": "itinerary",
+      "title": "Phong Nha & DMZ 3-Day Itinerary: Quang Tri 2027 Cave Route",
+      "description": "Phong Nha & Quang Tri DMZ 3-day itinerary for 2027: combine Paradise Cave (270k VND), Phong Nha boat (700k), Vinh Moc Tunnels, and Dong Hoi rail links.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
+      "parent": "itineraries"
+    },
+    {
+      "path": "itineraries/sapa-3-day-itinerary",
+      "type": "itinerary",
+      "title": "Sa Pa 3-Day Itinerary (2026-2027): Treks, Fansipan & Trains",
+      "description": "Sa Pa 3-day itinerary from Hanoi: SP3/SP4 night train vs CT05 sleeper bus, Muong Hoa Valley trek (75k VND), Fansipan cable car (850k), and homestays.",
+      "status": "published",
+      "template": "guide",
+      "last_reviewed": "2026-12-16",
+      "source": "content-expansion-2026-2027",
+      "content_owner": "VietnamGuide editorial team",
+      "current_template": "guide",
+      "migration_status": "verified",
       "parent": "itineraries"
     },
     {

@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2161
+word_count: 2172
 ---
 # Sapa Travel Guide: Terraces, Trekking and Softer Travel
 
@@ -158,7 +158,7 @@ Sa Pa's subtropical highland climate at 1,600 meters is 8°C to 10°C cooler tha
 ## 7. Frequently Asked Questions
 
 ### How does Sa Pa compare to the Ha Giang Loop for a 3-to-4 day northern trip?
-Sa Pa prioritizes walking on foot through terraced river basins (1,200 to 1,600 meters) with comfortable 5.5-hour highway cabin buses from Hanoi and luxury lodge options. Ha Giang requires 3 to 4 full days of riding 350 km on motorcycles or cars across sheer limestone canyons (Ma Pi Leng Pass) after a 6.5-hour transit to Ha Giang City. Read our [Sapa vs Ha Giang comparison](/compare/sapa-vs-ha-giang/) and [Sapa to Ha Giang Transport Guide](/plan/sapa-to-ha-giang-transport/) if combining both on a 7-day northern route.
+Sa Pa prioritizes walking on foot through terraced river basins (1,200 to 1,600 meters) with comfortable 5.5-hour highway cabin buses from Hanoi and luxury lodge options. Ha Giang requires 3 to 4 full days of riding 350 km on motorcycles or cars across sheer limestone canyons (Ma Pi Leng Pass) after a 6.5-hour transit to Ha Giang City. Follow our [Sapa 3-Day Itinerary](/itineraries/sapa-3-day-itinerary/) for a daily trek-and-summit schedule, or read our [Sapa vs Ha Giang comparison](/compare/sapa-vs-ha-giang/) and [Sapa to Ha Giang Transport Guide](/plan/sapa-to-ha-giang-transport/) if combining both on a 7-day northern route.
 
 ### Can I visit the Bac Ha Sunday Market from Sa Pa?
 Yes. Bac Ha town lies 100 km east of Sa Pa (65 km from Lao Cai city) at 950 meters elevation. Flower H'mong traders gather every Sunday morning between 06:30 and 12:30 to trade textiles, horses, water buffalo, and steaming bowls of *thắng cố* soup. Shared minivans depart Sa Pa at 06:00 on Sundays for **250,000 to 300,000 VND ($10.00 to $12.00 USD)** round-trip (taking 2.5 hours each way); see our [Sapa to Bac Ha Transport Guide](/plan/sapa-to-bac-ha-transport/) for schedules.

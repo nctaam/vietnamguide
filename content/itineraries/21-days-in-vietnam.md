@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2122
+word_count: 2129
 ---
 # 21 Days in Vietnam: The Definitive Three-Week Route Guide
 
@@ -188,7 +188,7 @@ Board an early morning wooden sampan at 05:30 AM from Ninh Kieu Wharf (400,000â€
 
 ---
 
-Review [UNESCO Heritage Sites in Vietnam: 2026 Route Guide](/destinations/unesco-heritage-sites-vietnam/), [Southern Vietnam Itinerary (2026): 5 to 7-Day Route](/itineraries/southern-vietnam-itinerary/), and [Cu Chi Tunnels vs Mekong Delta Day Trip: Which Is Better?](/compare/cu-chi-tunnels-vs-mekong-delta-day-trip/) to align departure windows and accommodation zones across connected stops.
+Review [UNESCO Heritage Sites in Vietnam: 2026 Route Guide](/destinations/unesco-heritage-sites-vietnam/), [30-Day Vietnam Itinerary (2026): Full Month Route](/itineraries/30-days-in-vietnam/), [Southern Vietnam Itinerary (2026): 5 to 7-Day Route](/itineraries/southern-vietnam-itinerary/), and [Cu Chi Tunnels vs Mekong Delta Day Trip: Which Is Better?](/compare/cu-chi-tunnels-vs-mekong-delta-day-trip/) to align departure windows and accommodation zones across connected stops.
 
 ## Frequently Asked Questions
 

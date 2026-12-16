@@ -7,7 +7,7 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1478
+word_count: 1496
 ---
 # Vietnam DMZ & Quang Tri Travel Guide (2026-2027): Vinh Moc Tunnels, Hien Luong & Phong Nha Links
 
@@ -90,7 +90,7 @@ They tell two completely different stories. Vinh Moc Tunnels were carved as a th
 Adult admission costs `50,000 VND` (`$2.00`) at Vinh Moc Tunnels, `40,000 VND` (`$1.60`) at Hien Luong Bridge and Ben Hai River Museum, and `50,000 VND` (`$2.00`) at Khe Sanh Combat Base (Ta Con Airfield). Quang Tri Ancient Citadel and Truong Son National Martyrs Cemetery are free (`0 VND`). Bring cash.
 
 ### Can I visit the DMZ on the way from Phong Nha to Hue?
-Yes, and it is the smartest routing choice. A private car from Phong Nha to Hue (`210 km`) passes straight past Vinh Moc Tunnels, Hien Luong Bridge, and Quang Tri Ancient Citadel in `5.5 to 6.5 hours` including sightseeing stops for `1,800,000–2,200,000 VND` (`$72–$88 USD`) per vehicle.
+Yes, and it is the smartest routing choice. A private car from Phong Nha to Hue (`210 km`) passes straight past Vinh Moc Tunnels, Hien Luong Bridge, and Quang Tri Ancient Citadel in `5.5 to 6.5 hours` including sightseeing stops for `1,800,000–2,200,000 VND` (`$72–$88 USD`) per vehicle. Map every cave hour and 17th Parallel checkpoint along this drive with our [Phong Nha & DMZ 3-Day Itinerary](/itineraries/phong-nha-dmz-3-day-itinerary/).
 
 ### Is Quang Tri safe from unexploded ordnance for visitors today?
 Yes. All public DMZ sites, towns, beaches, national parks, and road corridors are cleared and completely safe. Simply stay on marked visitor paths when touring rural highland monuments like Khe Sanh.

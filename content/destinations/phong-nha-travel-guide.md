@@ -7,7 +7,7 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1832
+word_count: 1840
 ---
 # Phong Nha Travel Guide: Caves, Seasons and Route Fit
 
@@ -98,6 +98,6 @@ For **Hue** (210 km south), take a direct 4-hour tourist bus (**200,000 VND** to
 
 ## Internal Next Steps: Lock In Your Phong Nha Logistics
 
-- **Trekking & Expedition Comparisons:** Review fitness tiers and operators in [Phong Nha Cave Treks](/plan/phong-nha-cave-treks/).
+- **Trekking & Expedition Comparisons:** Follow our [Phong Nha & DMZ 3-Day Itinerary](/itineraries/phong-nha-dmz-3-day-itinerary/) or review fitness tiers and operators in [Phong Nha Cave Treks](/plan/phong-nha-cave-treks/).
 - **Accommodation Guides:** Compare lodges in [Where to Stay in Phong Nha](/destinations/where-to-stay-in-phong-nha/) and transit hotels in [Where to Stay in Dong Hoi](/destinations/where-to-stay-in-dong-hoi/).
 - **Inbound & Outbound Transit:** Plan exact timetables with [Dong Hoi to Phong Nha Transport](/plan/dong-hoi-to-phong-nha-transport/), [Hanoi to Phong Nha Transport](/plan/hanoi-to-phong-nha-transport/), [Ninh Binh to Phong Nha Transport](/plan/ninh-binh-to-phong-nha-transport/), [Phong Nha to Hue Transport](/plan/phong-nha-to-hue-transport/), and [Da Nang to Phong Nha Transport](/plan/da-nang-to-phong-nha-transport/).

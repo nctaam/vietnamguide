@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1586
+word_count: 1603
 ---
 ## CT05 Expressway vs Hanoi–Lao Cai Railway
 
@@ -102,4 +102,4 @@ Walk 80 meters left of the station exit to board **Public Bus #1** for **26,000�
 Yes. Noi Bai Airport sits at Km 0 of the `CT05` Expressway. **Sao Viet**, **G8 Sapa Open Tour**, and **HK Buslines** pick up passengers inside Terminal 1 and Terminal 2 lanes 45 minutes after departing downtown Hanoi (420,000–500,000 VND plus a 30,000 VND airport toll surcharge).
 
 ### Which is better for motion sickness: the Sapa train or the cabin bus?
-The **`SP3`/`SP4` overnight train** is far gentler during the first 8 hours along the flat Red River valley floor, leaving only a 50-minute mountain climb up `QL4D` across the 612-meter Mong Sen Viaduct. On road vehicles, book a **middle-row captain seat (Seats 3–6) in a 9-seat limousine** or a **lower-deck middle cabin (`Tầng 1, Giữa xe`)** on a 22-cabin bus.
+The **`SP3`/`SP4` overnight train** is far gentler during the first 8 hours along the flat Red River valley floor, leaving only a 50-minute mountain climb up `QL4D` across the 612-meter Mong Sen Viaduct. On road vehicles, book a **middle-row captain seat (Seats 3–6) in a 9-seat limousine** or a **lower-deck middle cabin (`Tầng 1, Giữa xe`)** on a 22-cabin bus. Once you arrive in town, plan your valley trails and Fansipan window with our [Sapa 3-Day Itinerary](/itineraries/sapa-3-day-itinerary/).

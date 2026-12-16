@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2248
+word_count: 2278
 ---
 # 7 Days in Vietnam: The Strategic One-Week Route Guide
 
@@ -194,7 +194,7 @@ Use [Where to Stay in Vietnam: Base Decision Guide](/plan/where-to-stay-in-vietn
 ## Frequently Asked Questions
 
 ### Can I see both Hanoi and Ho Chi Minh City in seven days?
-Technically yes, but it is strongly discouraged. Splitting seven days between Hanoi and Ho Chi Minh City leaves you with barely two days in each city after deducting airport transit and transfer times. You would miss Northern Vietnam’s world-renowned natural wonders (Ha Long Bay and Ninh Binh) or Southern Vietnam's Mekong Delta waterways, reducing your vacation to an exhausting checklist of hotel lobbies and airport boarding gates.
+Technically yes, but it is strongly discouraged. Splitting seven days between Hanoi and Ho Chi Minh City leaves you with barely two days in each city after deducting airport transit and transfer times. You would miss Northern Vietnam’s world-renowned natural wonders (Ha Long Bay and Ninh Binh) or Southern Vietnam's Mekong Delta waterways, reducing your vacation to an exhausting checklist of hotel lobbies and airport boarding gates. If your schedule shrinks to five nights, switch to our focused [5-Day Vietnam Itinerary](/itineraries/5-days-in-vietnam/); if you have three extra days for northern mountains, expand to the [10-Day Northern Vietnam Itinerary](/itineraries/northern-vietnam-itinerary/).
 
 ### Which month is best for this 7-day Northern itinerary?
 The prime window for Northern Vietnam is autumn (September to November) and spring (March to April). During these months, Hanoi experiences moderate temperatures (22°C–28°C), low rainfall, and clear sunny skies over Ha Long Bay. December through February brings dry but chilly weather (14°C–19°C) with frequent maritime mist, while May through August features tropical heat and occasional heavy monsoon showers.

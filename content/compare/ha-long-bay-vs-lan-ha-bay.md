@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1502
+word_count: 1509
 ---
 # Ha Long Bay vs Lan Ha Bay: Cruise Routes, Costs, and Port Selection
 
@@ -123,6 +123,6 @@ The prime weather windows are **October to November** (22°C to 27°C, crisp vis
 
 ## Internal Next Steps: Finalize Your Gulf of Tonkin Cruise
 
-- **Destination & Island Guides**: Compare itineraries in our [Ha Long Bay Travel Guide](/destinations/ha-long-bay-travel-guide/), [Cat Ba Travel Guide](/destinations/cat-ba-travel-guide/), [Bai Tu Long Bay Guide](/destinations/bai-tu-long-bay-guide/), and [Best Things to Do in Ha Long Bay](/destinations/best-things-to-do-in-ha-long-bay/).
+- **Destination & Island Guides**: Compare itineraries in our [Ha Long & Lan Ha Bay 3-Day Itinerary](/itineraries/ha-long-lan-ha-bay-3-day-itinerary/), [Ha Long Bay Travel Guide](/destinations/ha-long-bay-travel-guide/), [Cat Ba Travel Guide](/destinations/cat-ba-travel-guide/), [Bai Tu Long Bay Guide](/destinations/bai-tu-long-bay-guide/), and [Best Things to Do in Ha Long Bay](/destinations/best-things-to-do-in-ha-long-bay/).
 - **Pre-Booking Audit & Port Transfers**: Vet operators with [Ha Long Bay Cruise Questions Before Booking](/plan/ha-long-bay-cruise-questions-before-booking/), and arrange highway vans via [Hanoi to Ha Long Bay Transport](/plan/hanoi-to-ha-long-bay-transport/), [Hanoi to Cat Ba Island Transport](/plan/hanoi-to-cat-ba-island-transport/), or [Ninh Binh to Ha Long Bay Transfer](/plan/ninh-binh-to-ha-long-bay-transfer/).
 - **Pre/Post-Cruise Shore Lodging**: Compare marina and island hotels in [Where to Stay in Ha Long Bay](/destinations/where-to-stay-in-ha-long-bay/) and [Where to Stay on Cat Ba Island](/destinations/where-to-stay-in-cat-ba/).

@@ -6,8 +6,8 @@ description: "Mekong Delta travel guide: floating markets in Can Tho, Ben Tre ri
 travel_cluster: "mekong_delta"
 last_verified: "2026-10-23"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 15
-word_count: 3090
+reading_time_minutes: 16
+word_count: 3100
 ---
 # Mekong Delta Travel Guide: Day Trip, Overnight or Skip?
 
@@ -152,4 +152,4 @@ Seek out three daytime staples first: crispy fried elephant-ear fish wrapped in 
 For dinner in Can Tho, order *lẩu mắm Dạ Lý* (fermented fish hotpot with 25 river greens and water lilies, 250,000 VND to 380,000 VND, or $10.00 to $15.20 USD for two) alongside *bánh cống Cô Út* (deep-fried mung bean, taro, and shrimp cakes on Ly Tu Trong Street, 20,000 VND, or $0.80 USD each).
 
 ### Where should I go next to continue my journey?
-Read our direct head-to-head [Can Tho vs. Ben Tre Comparison](/compare/mekong-delta-overnight-vs-day-trip/), plan ground transfers with our [Saigon to Can Tho Transport Guide](/plan/ho-chi-minh-city-to-can-tho-transport/), or connect onward to southern beaches via our [Rach Gia to Phu Quoc Ferry Guide](/plan/rach-gia-to-phu-quoc-ferry/).
+Follow our day-by-day [Mekong Delta Itinerary (2 to 3 Days)](/itineraries/mekong-delta-itinerary/), read our direct head-to-head [Can Tho vs. Ben Tre Comparison](/compare/mekong-delta-overnight-vs-day-trip/), plan ground transfers with our [Saigon to Can Tho Transport Guide](/plan/ho-chi-minh-city-to-can-tho-transport/), or connect onward to southern beaches via our [Rach Gia to Phu Quoc Ferry Guide](/plan/rach-gia-to-phu-quoc-ferry/).

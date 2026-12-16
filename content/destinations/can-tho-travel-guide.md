@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1423
+word_count: 1444
 ---
 # Can Tho Travel Guide (2026-2027): Cai Rang Floating Market, Canals & Mekong Logistics
 
@@ -102,4 +102,4 @@ Depart Ninh Kieu Wharf between **`05:15 and 05:30`**. Wholesale trading peaks be
 Take a frequent FUTA Bus Lines expressway coach from **Mien Tay Bus Station** (`170 km`, `3 hours to 3 hours 30 minutes` via `CT01` expressway, `165,000–220,000 VND` / `$6.35–$8.45 USD`), which includes a free local minibus transfer from Can Tho Bus Station straight to your Ninh Kieu hotel.
 
 ### Can I travel from Can Tho directly to Phu Quoc or Con Dao?
-Yes. For **Con Dao**, ride `2 hours` to Tran De Port (now inside unified Can Tho City) for the `2h30` catamaran (`360,000–450,000 VND`), or take a direct `45-minute` flight from Can Tho Airport (`VCA`). For **Phu Quoc**, ride a `2.5-hour` FUTA bus (`130,000–170,000 VND`) west to Rach Gia pier for the `2h30` fast ferry (`315,000–340,000 VND`).
+Yes. For **Con Dao**, ride `2 hours` to Tran De Port (now inside unified Can Tho City) for the `2h30` catamaran (`360,000–450,000 VND`), or take a direct `45-minute` flight from Can Tho Airport (`VCA`). For **Phu Quoc**, ride a `2.5-hour` FUTA bus (`130,000–170,000 VND`) west to Rach Gia pier for the `2h30` fast ferry (`315,000–340,000 VND`). To pair Cai Rang Floating Market with Ben Tre, Tra Su Forest, or onward island boats, follow our [Mekong Delta Itinerary](/itineraries/mekong-delta-itinerary/).

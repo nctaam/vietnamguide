@@ -6,8 +6,8 @@ description: "Planning a trip from Hanoi to Phong Nha? Compare overnight trains 
 travel_cluster: "phong_nha_caves"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1490
+reading_time_minutes: 8
+word_count: 1510
 ---
 ## The 500 km Corridor: Direct Road to Son Trach vs Rail & Air via Dong Hoi
 
@@ -96,7 +96,7 @@ No. All Reunification Express trains (`SE1`, `SE3`, `SE19`) stop at **Dong Hoi R
 **HK Buslines**, **Queen Cafe**, and **Camel Travel** depart from Hanoi Old Quarter offices (around Tran Quang Khai and Nguyen Huu Huan) between 18:30 and 19:30, while **Hung Long** departs from Nuoc Ngam Station and Tran Khat Chan. All four drop passengers directly on DT20 main street in Son Trach between 04:00 AM and 04:30 AM for **350,000 VND to 550,000 VND ($14.00 to $22.00 USD)**.
 
 ### Can I start a Phong Nha cave tour on the same morning I arrive from Hanoi?
-Yes. Overnight sleeper buses arrive in Son Trach by 04:30 AM, giving you 3.5 hours to rest and eat breakfast before Oxalis and Jungle Boss pickups begin at 08:00 AM. If taking the overnight train, book **`SE3` (arriving Dong Hoi at 05:20 AM)** or **`SE19` (arriving 06:10 AM)** and pre-book a 50-minute private car to reach Phong Nha before 07:30 AM.
+Yes. Overnight sleeper buses arrive in Son Trach by 04:30 AM, giving you 3.5 hours to rest and eat breakfast before Oxalis and Jungle Boss pickups begin at 08:00 AM. If taking the overnight train, book **`SE3` (arriving Dong Hoi at 05:20 AM)** or **`SE19` (arriving 06:10 AM)** and pre-book a 50-minute private car to reach Phong Nha before 07:30 AM. Sequence those arrivals into cave days and the overland drive south to Hue using our [Phong Nha & DMZ 3-Day Itinerary](/itineraries/phong-nha-dmz-3-day-itinerary/).
 
 ### How much is a taxi or Grab from Dong Hoi Airport (VDH) or Train Station to Phong Nha?
 A private pre-booked 4-seat car or Grab taxi from either Dong Hoi Train Station (45 km) or Dong Hoi Airport (43 km) to Phong Nha town costs **500,000 VND to 650,000 VND ($20.00 to $26.00 USD)** per vehicle one-way and takes 45 to 50 minutes.
