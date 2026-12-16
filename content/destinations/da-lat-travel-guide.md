@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1632
+word_count: 1656
 ---
 # Da Lat Travel Guide: Highlands, Coffee & Route Planning (2026)
 
@@ -190,4 +190,4 @@ No direct railway connects Da Lat with Hoi An. The historic cog railway terminal
 Purchase coffee directly from certified specialty roasting establishments that publish elevation, harvest dates, and SCA cupping scores on the packaging. Top verified venues include **K'Ho Coffee** (Bon Dong village, Lac Duong), **La Viet Coffee** (200 Nguyen Cong Tru), and **The Married Beans** (44 Hung Vuong). Avoid tourist markets selling unsealed beans labeled "Kopi Luwak / Weasel Coffee," which are almost universally commercial-grade Robusta flavored with artificial vanilla syrups.
 
 ### Do I need an International Driving Permit (IDP) to rent a motorbike in Da Lat?
-Statutory Vietnamese road laws mandate that foreign drivers possess a valid 1968 Convention International Driving Permit (IDP) paired with their domestic motorcycle license. While local rental agencies rarely verify licenses before handing over keys, police checkpoints along suburban highways and mountain pass approaches (particularly QL20 and QL27C) conduct routine inspections. Driving without appropriate certification invalidates international travel insurance coverage in the event of an accident.
+Statutory Vietnamese road laws mandate that foreign drivers possess a valid 1968 Convention International Driving Permit (IDP) paired with their domestic motorcycle license. While local rental agencies rarely verify licenses before handing over keys, police checkpoints along suburban highways and mountain pass approaches (particularly QL20 and QL27C) conduct routine inspections. Driving without appropriate certification invalidates international travel insurance coverage in the event of an accident. If flying into the highlands instead of riding, check shuttle and fixed-taxi options in our [Lien Khuong Airport (DLI) to Da Lat transfer guide](/plan/lien-khuong-airport-to-da-lat/).

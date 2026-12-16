@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1643
+word_count: 1654
 ---
 # Ho Chi Minh City to Da Lat: Bus, Flight & Car
 
@@ -88,7 +88,7 @@ For families of three to six travelers, groups carrying golf bags or photography
 ## Frequently Asked Questions (FAQ)
 
 ### Should I take the daytime or overnight sleeper bus from Ho Chi Minh City to Da Lat?
-Overnight cabin buses departing between **22:30 and 23:30** save a hotel night and bypass daytime truck traffic on **QL20**, reaching Da Lat at **05:00 to 06:00** in **6.5 hours**. However, light sleepers or travelers who want to see the tea hills and mountain passes should book an **07:00 or 08:00** daytime VIP cabin bus or take a **50-minute** flight into **DLI**.
+Overnight cabin buses departing between **22:30 and 23:30** save a hotel night and bypass daytime truck traffic on **QL20**, reaching Da Lat at **05:00 to 06:00** in **6.5 hours**. However, light sleepers or travelers who want to see the tea hills and mountain passes should book an **07:00 or 08:00** daytime VIP cabin bus or take a **50-minute** flight into **DLI** (paired with our [Lien Khuong Airport to Da Lat transfer guide](/plan/lien-khuong-airport-to-da-lat/)).
 
 ### How do I connect from Da Lat to the southern beaches without backtracking to Saigon?
 From Da Lat, you can descend the scenic Dai Ninh Pass (**Đèo Đại Ninh**) or Gia Bac Pass (**Đèo Gia Bắc**) straight to the coast in **3.5 to 4 hours**; read our guide to [Da Lat to Mui Ne Transport](/plan/da-lat-to-mui-ne-transport/) for daily limousine and coaster schedules. Once on the coast, the **99 km** Dau Giay–Phan Thiet Expressway (**CT01**) returns you to Ho Chi Minh City in **2.5 to 3 hours**, or you can compare shorter weekend beach transfers in our [Saigon to Vung Tau Transport](/plan/saigon-to-vung-tau-transport/) breakdown.

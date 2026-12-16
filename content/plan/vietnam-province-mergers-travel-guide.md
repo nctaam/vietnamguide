@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1429
+word_count: 1458
 ---
 # Vietnam Province Mergers Guide (2026-2027): What Changed for Travelers
 
@@ -110,4 +110,4 @@ Your booking remains valid. Many international hotel portals and independent hom
 No. An approved Vietnam e-Visa stays valid as long as your passport number, legal name, travel dates, and entry checkpoint (among 83 approved ports) match your actual arrival.
 
 ### Did airport codes or Vietnam Railways station names change?
-No. Every IATA airport code (`HAN`, `DAD`, `SGN`, `PQC`, `HUI`, `CXR`, `VDH`, `UIH`, `DLI`) and every Vietnam Railways station (`Ga Ha Noi`, `Ga Dong Hoi`, `Ga Da Nang`, `Ga Dieu Tri`, `Ga Sai Gon`) kept its original name.
+No. Every IATA airport code (`HAN`, `DAD`, `SGN`, `PQC`, `HUI`, `CXR`, `VDH`, `UIH`, `DLI`) and every Vietnam Railways station (`Ga Ha Noi`, `Ga Dong Hoi`, `Ga Da Nang`, `Ga Dieu Tri`, `Ga Sai Gon`) kept its original name. For example, ferries to **Phu Quy Special Zone** (now inside expanded Lam Dong Province) still sail from Phan Thiet Port as detailed in our [Phu Quy Island travel guide](/destinations/phu-quy-island-travel-guide/).

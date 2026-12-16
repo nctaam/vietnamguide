@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2030
+word_count: 2059
 ---
 # Phu Quoc Travel Guide: Beaches, Where to Stay & Costs (2026)
 
@@ -158,4 +158,4 @@ The prime dry season runs for 6 months from **November through April**, bringing
 High-speed catamarans operated by **Superdong** and **Phu Quoc Express** sail daily into **Bai Vong Port** (14 kilometers east of Duong Dong). From **Ha Tien** (45 kilometers offshore), the ferry takes **75 minutes** and costs **215,000 VND to 250,000 VND ($8.60 to $10.00 USD)** one-way. From **Rach Gia** (120 kilometers offshore), the crossing takes **135 to 150 minutes** and costs **315,000 VND to 340,000 VND ($12.60 to $13.60 USD)** one-way for economy seats or 540,000 VND ($21.60 USD) for VIP cabins.
 
 ### How much do direct flights from Ho Chi Minh City or Hanoi to Phu Quoc cost?
-From **Ho Chi Minh City (SGN)**, over 18 daily nonstop flights take **55 minutes** across 300 kilometers, with one-way fares ranging from **750,000 VND to 1,450,000 VND ($30.00 to $58.00 USD)**. From **Hanoi (HAN)**, nonstop flights take **125 minutes** across 1,240 kilometers and cost **1,350,000 VND to 2,600,000 VND ($54.00 to $104.00 USD)** one-way.
+From **Ho Chi Minh City (SGN)**, over 18 daily nonstop flights take **55 minutes** across 300 kilometers, with one-way fares ranging from **750,000 VND to 1,450,000 VND ($30.00 to $58.00 USD)**. From **Hanoi (HAN)**, nonstop flights take **125 minutes** across 1,240 kilometers and cost **1,350,000 VND to 2,600,000 VND ($54.00 to $104.00 USD)** one-way. After landing at `PQC`, compare paid VinBus and GrabCar options in our [Phu Quoc Airport transfer guide](/plan/phu-quoc-airport-to-duong-dong-resorts/) and structure your island days with our [Phu Quoc 4 to 5-day itinerary](/itineraries/phu-quoc-itinerary/).

@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2252
+word_count: 2277
 ---
 # Cat Ba Travel Guide: Island Base, Lan Ha Bay, and Park Time
 
@@ -193,4 +193,4 @@ The premier travel window runs from **October to April**, bringing dry skies, ca
 Yes. Staying in a Cat Ba Town hotel (750,000 VND or $30.00 USD per night) and booking a 7.5 hours Lan Ha Bay day boat (650,000 VND to 950,000 VND or $26.00 to $38.00 USD departing Ben Beo Pier at 08:00 and returning at 15:30) delivers the exact same limestone scenery, Bright Cave kayaking (100 meters tunnel), and seafood lunch for a fraction of a $350.00 USD overnight cabin cruise.
 
 ### Is Cat Ba Island suitable for families with young children?
-Yes. Families enjoy the 12 minutes Sun World cable car ride (3,955 meters over the sea), level cycling (4.5 km) in Viet Hai village, and calm mornings at Cat Co 1 Beach. Skip the steep 400 meters limestone scramble atop Ngu Lam Peak with children under 7 years old, choosing the paved 300 meters Trung Trang Cave walk (45 minutes) instead.
+Yes. Families enjoy the 12 minutes Sun World cable car ride (3,955 meters over the sea), level cycling (4.5 km) in Viet Hai village, and calm mornings at Cat Co 1 Beach. Skip the steep 400 meters limestone scramble atop Ngu Lam Peak with children under 7 years old, choosing the paved 300 meters Trung Trang Cave walk (45 minutes) instead. Families flying in from central or southern Vietnam can skip Hanoi entirely using our [Cat Bi Airport (HPH) to Hai Phong & Cat Ba transfer guide](/plan/cat-bi-airport-to-hai-phong-cat-ba/).

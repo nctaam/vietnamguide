@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1461
+word_count: 1479
 ---
 # Con Dao vs Phu Quoc (2026): Remote Marine Sanctuary vs Mega-Resort Island
 
@@ -113,4 +113,4 @@ Foreign travelers of **all nationalities** flying **directly into Phu Quoc Inter
 Wild green sea turtles (`Chelonia mydas`) nest on the beaches of **Con Dao National Park**, primarily on **Bay Canh Island (`Hòn Bảy Cạnh`)** and **Hon Cau**, from **May through September**, with peak egg-laying and baby hatchling releases occurring in **June, July, and August**.
 
 ### How long is the ferry to Con Dao vs the ferry to Phu Quoc?
-To **Phu Quoc**, the fast ferry takes **`1 hour 15 minutes` from Ha Tien (`230,000–250,000 VND`)** or **`2 hours 15 minutes` from Rach Gia (`330,000–340,000 VND`)** across sheltered Gulf of Thailand waters. To **Con Dao**, the shortest ocean catamaran crossing is **`2 hours 30 minutes` from Tran De Port in Can Tho City (formerly Soc Trang; Superdong `360,000–370,000 VND` or Phu Quoc Express `390,000–450,000 VND` adult Eco)** or **`3 hours 45 minutes` from Vung Tau (`790,000–1,200,000 VND`)** across the open South China Sea.
+To **Phu Quoc**, the fast ferry takes **`1 hour 15 minutes` from Ha Tien (`230,000–250,000 VND`)** or **`2 hours 15 minutes` from Rach Gia (`330,000–340,000 VND`)** across sheltered Gulf of Thailand waters. To **Con Dao**, the shortest ocean catamaran crossing is **`2 hours 30 minutes` from Tran De Port in Can Tho City (formerly Soc Trang; Superdong `360,000–370,000 VND` or Phu Quoc Express `390,000–450,000 VND` adult Eco)** or **`3 hours 45 minutes` from Vung Tau (`790,000–1,200,000 VND`)** across the open South China Sea. If Phu Quoc fits your calendar, map out your days with our [Phu Quoc 4 to 5-day itinerary](/itineraries/phu-quoc-itinerary/).

@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1905
+word_count: 1929
 ---
 # Con Dao Travel Guide: Best Time, Where to Stay & Costs (2026)
 
@@ -205,4 +205,4 @@ Phu Quoc is a large, heavily developed resort island of 574 square kilometers wi
 Distinct culinary specialties include **Mứt Hạt Bàng** (snacks crafted from roasted seeds of ancient sea almond trees, seasoned with either sugar or coarse sea salt for 45,000 to 65,000 VND per bag), fresh red grouper (*cá mú đỏ*), sweet red lobster (*tôm hùm đỏ*), and fresh oyster porridge (*cháo hàu*).
 
 ### Is motorcycle riding safe on Con Son Island?
-Yes. Traffic on Con Dao is exceptionally light compared to mainland Vietnam, with virtually zero heavy truck traffic. Roads encircling the coast are paved and offer sweeping ocean vistas. However, drivers must exercise caution regarding sudden coastal wind gusts along cliffside curves, wandering mountain monkeys on the road, and loose gravel on hillside roads near Dam Trau. Wear an approved helmet and maintain speeds under 40 km/h.
+Yes. Traffic on Con Dao is exceptionally light compared to mainland Vietnam, with virtually zero heavy truck traffic. Roads encircling the coast are paved and offer sweeping ocean vistas. However, drivers must exercise caution regarding sudden coastal wind gusts along cliffside curves, wandering mountain monkeys on the road, and loose gravel on hillside roads near Dam Trau. Wear an approved helmet and maintain speeds under 40 km/h. Travelers looking for an equally uncrowded volcanic offshore island accessible by 2-hour catamaran from Phan Thiet can compare our [Phu Quy Island travel guide](/destinations/phu-quy-island-travel-guide/).

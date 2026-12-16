@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1550
+word_count: 1575
 ---
 # Phu Quoc 30-Day Visa Exemption Guide (2026-2027): Eligibility, Transit Traps & Mainland Rules
 
@@ -105,4 +105,4 @@ No. The 30-day Phu Quoc exemption limits you strictly to Phu Quoc Island. Domest
 No. Moving Phu Quoc into An Giang Province as Phu Quoc Special Zone did not cancel Decision 80/2013/QD-TTg or Resolution 80/NQ-CP. The 30-day visa-free entry rule remains completely active in 2026 and 2027.
 
 ### Can I extend my 30-day Phu Quoc visa exemption while on the island?
-Standard tourist visa exemptions are generally not extendable inside Vietnam. If you plan to stay beyond 30 days or want freedom to visit mainland destinations, apply online at `evisa.gov.vn` for a **90-day Vietnam e-Visa** (`$25 USD` single entry or `$50 USD` multiple entry) before departure.
+Standard tourist visa exemptions are generally not extendable inside Vietnam. If you plan to stay beyond 30 days or want freedom to visit mainland destinations, apply online at `evisa.gov.vn` for a **90-day Vietnam e-Visa** (`$25 USD` single entry or `$50 USD` multiple entry) before departure. Once your entry path is confirmed, plan airport pickup with our [Phu Quoc Airport transfer guide](/plan/phu-quoc-airport-to-duong-dong-resorts/) and daily island stops using our [Phu Quoc itinerary](/itineraries/phu-quoc-itinerary/).

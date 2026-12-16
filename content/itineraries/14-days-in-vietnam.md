@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 13
-word_count: 2581
+word_count: 2612
 ---
 # 14 Days in Vietnam: The Definitive Two-Week Route Guide
 
@@ -246,4 +246,4 @@ You can, but it requires cutting either Ninh Binh or the Mekong Delta. Sapa lies
 Travel with a medium rolling suitcase or a 40-to-50-liter travel backpack. Because you will board small sampans in Ninh Binh and the Mekong Delta, light and manageable luggage makes intercity transfers vastly smoother. Laundry service is fast and inexpensive everywhere in Vietnam (20,000–30,000 VND per kilogram, washed and folded within 24 hours).
 
 ### Is the tap water safe to drink during the trip?
-Do not drink tap water in Vietnam. Reputable hotels provide complimentary sealed glass or recyclable bottles daily. Sealed bottled water is available at every street corner for 10,000 to 15,000 VND. Ice cubes in established cafes and restaurants are produced industrially from purified water and are generally safe.
+Do not drink tap water in Vietnam. Reputable hotels provide complimentary sealed glass or recyclable bottles daily. Sealed bottled water is available at every street corner for 10,000 to 15,000 VND. Ice cubes in established cafes and restaurants are produced industrially from purified water and are generally safe. Travelers seeking a five-star pace across these same regions with private villas, Lan Ha Bay suites, and The Vietage rail can upgrade via our [Vietnam luxury itinerary (10 to 14 days)](/itineraries/vietnam-luxury-itinerary/).

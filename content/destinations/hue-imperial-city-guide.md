@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1871
+word_count: 1883
 ---
 # Hue Imperial City Guide: How to Visit Without Rushing
 
@@ -118,4 +118,4 @@ Connect your Hue Imperial City visit with regional transport, culinary stops, an
 - Compare south-bank riverside hotels against quiet garden homestays in [Where to Stay in Hue](/destinations/where-to-stay-in-hue/).
 - Weighing time allocation between central heritage towns? Read our head-to-head breakdown of [Hoi An vs Hue](/compare/hoi-an-vs-hue/).
 - Choose between coastal rail carriages and private cars over Hai Van Pass in [Da Nang to Hue Train vs Car](/itineraries/da-nang-to-hue-train-vs-car/) and [Hue to Hoi An Transport](/plan/hue-to-hoi-an-transport/).
-- Connect Hue directly into a 5-to-7-day regional loop using our [Central Vietnam Itinerary](/itineraries/central-vietnam-itinerary/) or head north via [Hue to Phong Nha Transport](/plan/hue-to-phong-nha-transport/).
+- Connect Hue directly into a 5-to-7-day regional loop using our [Central Vietnam Itinerary](/itineraries/central-vietnam-itinerary/), arrange Terminal T2 pickup via [Phu Bai Airport (HUI) to Hue Transfer](/plan/phu-bai-airport-to-hue/), or head north via [Hue to Phong Nha Transport](/plan/hue-to-phong-nha-transport/).

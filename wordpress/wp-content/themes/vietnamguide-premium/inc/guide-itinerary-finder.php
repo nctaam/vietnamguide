@@ -441,6 +441,46 @@ function vg_get_itinerary_finder_catalog(): array
             'season_url'      => '/plan/best-time-for-southern-vietnam/',
             'cta_label'       => 'View Mekong Itinerary',
         ],
+        [
+            'id'              => 'phu-quoc-5d',
+            'title'           => '4-5 Days Phu Quoc Island Escape',
+            'duration_label'  => '4-5 Days',
+            'duration_bucket' => 'short',
+            'style_labels'    => ['Beach', 'Islands'],
+            'style_values'    => ['beach', 'slow', 'family'],
+            'gateway_label'   => 'Phu Quoc (PQC)',
+            'gateway_value'   => 'hcmc',
+            'route_summary'   => 'Duong Dong &rarr; Hon Thom Cable Car &rarr; Khem &amp; Sao Beach &rarr; North Island',
+            'description'     => 'A zone-grouped island plan combining the 7,899.9m Hon Thom marine cable car (850,000 VND), Khem and Sao beaches, paid 2026 VinBus 17/19 routes (20k-50k VND), and 30-day visa-free PQC rules.',
+            'highlights'      => [
+                'Hon Thom Cable Car (850,000 VND) and Sunset Town Kiss Bridge in the south',
+                'Sheltered east-coast swims at Khem Beach and fresh bun quay in Duong Dong',
+                'Optional Vinpearl Safari (950k) & VinWonders (1,050k; 1,500k combo) or National Park loop',
+            ],
+            'url'             => '/itineraries/phu-quoc-itinerary/',
+            'season_url'      => '/plan/best-time-for-southern-vietnam/',
+            'cta_label'       => 'View Phu Quoc Itinerary',
+        ],
+        [
+            'id'              => 'vietnam-luxury-14d',
+            'title'           => '10-14 Days Vietnam Five-Star Luxury Route',
+            'duration_label'  => '10-14 Days',
+            'duration_bucket' => '14d',
+            'style_labels'    => ['Luxury', '5-Star Villas'],
+            'style_values'    => ['classic', 'beach', 'slow', 'food'],
+            'gateway_label'   => 'Hanoi &rarr; HCMC',
+            'gateway_value'   => 'hanoi',
+            'route_summary'   => 'Hanoi Metropole &rarr; Lan Ha Suite &rarr; Hue &rarr; Hoi An Villas &rarr; The Vietage &rarr; Saigon',
+            'description'     => 'Unhurried 2 to 3-night stays at Vietnam\'s finest heritage hotels, boutique Lan Ha Bay suites, central beachfront pool villas, The Vietage coastal rail ($420-$490), and Michelin dining.',
+            'highlights'      => [
+                'VIP airport fast-track, French Quarter suites, and 1-star Michelin Hanoi & Saigon tasting menus',
+                'Boutique 10-to-24-suite Lan Ha Bay vessel and private chauffeur over Hai Van Pass',
+                'The Vietage by Anantara rail to Quy Nhon, Ninh Van Bay, or Vinh Hy cliffside pool villas',
+            ],
+            'url'             => '/itineraries/vietnam-luxury-itinerary/',
+            'season_url'      => '/plan/best-time-to-visit-vietnam/',
+            'cta_label'       => 'View Luxury Itinerary',
+        ],
     ];
 }
 
@@ -692,6 +732,8 @@ function vg_get_itinerary_finder_slugs(): array
         'sleeper-buses-in-vietnam',
         'vietnam-sleeper-bus-guide',
         'vietnam-sleeper-bus-survival-guide',
+        'phu-quoc-itinerary',
+        'vietnam-luxury-itinerary',
     ];
 }
 

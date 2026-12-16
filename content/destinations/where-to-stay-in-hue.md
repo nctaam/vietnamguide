@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1526
+word_count: 1548
 ---
 # Where to Stay in Hue: Best Areas & Hotels (2026)
 
@@ -101,4 +101,4 @@ Phu Bai International Airport (`HUI` Terminal 2) sits 15 km southeast of central
 Book along **western Le Loi Street** (such as Azerai La Residence or Silk Path Grand Hue) or **Bui Thi Xuan Street**, located 300 to 600 meters from Hue Railway Station (`02 Bui Thi Xuan`). From there, you can walk 5 minutes to catch the `07:45` (`HD1`) or `14:25` (`HD3`) Heritage Train to Da Nang (`207,000–234,000 VND`).
 
 ### How many nights do I need in Hue?
-Two full nights cover the essentials: Day 1 for the Imperial Citadel (`Đại Nội`), Thien Mu Pagoda, and a Perfume River sunset walk, and Day 2 for Minh Mang, Khai Dinh, and Tu Duc Tombs. Add a third night to cycle Thuy Bieu pomelo orchards or soak in the Alba Wellness Valley hot springs.
+Two full nights cover the essentials: Day 1 for the Imperial Citadel (`Đại Nội`), Thien Mu Pagoda, and a Perfume River sunset walk, and Day 2 for Minh Mang, Khai Dinh, and Tu Duc Tombs. Add a third night to cycle Thuy Bieu pomelo orchards or soak in the Alba Wellness Valley hot springs. If flying directly into Terminal T2, check exact GrabCar and shuttle fares in our [Phu Bai Airport (HUI) to Hue transfer guide](/plan/phu-bai-airport-to-hue/).

@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1526
+word_count: 1553
 ---
 # Where to Stay in Phu Quoc: Best Beaches & Areas
 
@@ -73,4 +73,4 @@ Book the **East Coast at Bai Khem (Kem Beach)** (such as Premier Residences, New
 Choose **Central Long Beach (Tran Hung Dao Street)** for walkable access to 30+ restaurants, Phu Quoc Night Market (Bach Dang), Dinh Cau Temple, VinBus stops (20,000–50,000 VND), and a 10–15 minute ride from PQC Airport. Pick **Ong Lang Beach** (8 km north) if you prefer low-rise eco-bungalows shaded by casuarina and coconut trees, golden rocky coves, and zero high-rise hotel towers.
 
 ### Should I split my stay between North and South Phu Quoc?
-On a trip of **5 nights or longer**, split your stay across the 574 km² island: spend **3 nights in Central Long Beach or Ong Lang** for west-coast sunsets, night markets, and Vinpearl Safari (950,000 VND), followed by **2 nights at Bai Khem or Sunset Town** in the south for the 7,899.9m Hon Thom Cable Car (850,000 VND) and An Thoi 4-island speedboats.
+On a trip of **5 nights or longer**, split your stay across the 574 km² island: spend **3 nights in Central Long Beach or Ong Lang** for west-coast sunsets, night markets, and Vinpearl Safari (950,000 VND), followed by **2 nights at Bai Khem or Sunset Town** in the south for the 7,899.9m Hon Thom Cable Car (850,000 VND) and An Thoi 4-island speedboats. Map each island zone in our [Phu Quoc 4 to 5-day itinerary](/itineraries/phu-quoc-itinerary/) and check arrival fares in our [Phu Quoc Airport to Duong Dong and resorts guide](/plan/phu-quoc-airport-to-duong-dong-resorts/).

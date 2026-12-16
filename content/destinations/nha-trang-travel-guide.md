@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2027
+word_count: 2049
 ---
 # Nha Trang Travel Guide: Beach, Food, Cam Ranh and Islands
 
@@ -140,7 +140,7 @@ Consult [Where to Stay in Cam Ranh (2026): Bai Dai Beach Resorts](/destinations/
 Allocate **2 to 3 nights (3 full days)**. Spend Day 1 relaxing on Tran Phu Beach or at a Bai Dai resort in Cam Ranh followed by dinner along Thap Ba Seafood Street, dedicate Day 2 to a morning two-tank dive or speedboat trip to Hon Mun and Hon Tam islands, and spend Day 3 visiting Po Nagar Cham Towers, Long Son Pagoda, and soaking for 2 hours at I-Resort Geothermal Mud Baths before catching an afternoon limousine van to Da Lat or sleeper train to Da Nang or Saigon.
 
 ### Is it better to stay in downtown Nha Trang or Cam Ranh (Bai Dai)?
-Base yourself in **central Nha Trang (Tran Phu Boulevard)** if you want to walk out of your hotel lobby to dozens of local *nem nướng* and seafood eateries, craft breweries, and island boat piers without paying for long taxi rides. Choose **Cam Ranh (Bai Dai)** if you want a quiet, self-contained 5-star beachfront resort 10 minutes from CXR airport with powdery sand and calm wading water for children.
+Base yourself in **central Nha Trang (Tran Phu Boulevard)** if you want to walk out of your hotel lobby to dozens of local *nem nướng* and seafood eateries, craft breweries, and island boat piers without paying for long taxi rides. Choose **Cam Ranh (Bai Dai)** if you want a quiet, self-contained 5-star beachfront resort 10 minutes from CXR airport with powdery sand and calm wading water for children. Compare exact Bus #18, fixed taxi, and GrabCar fares for both zones in our [Cam Ranh Airport to Nha Trang transfer guide](/plan/cam-ranh-airport-to-nha-trang/).
 
 ### Are Hon Mun coral reefs open for scuba diving in 2026?
 Scuba diving inside Hon Mun's strict core protection zone remains suspended under Khanh Hoa Bay Management Board coral-recovery rules (feeding fish is also strictly prohibited). Guided surface snorkeling and swimming are permitted in designated shallow buffer zones, while licensed PADI and SSI dive centers conduct boat dives at approved outer Nha Trang Bay reef sites such as Hon Rom, Hon Mot, and Coral Bay. Unguided mass-tour helmet walking is restricted to designated sandy platforms off Hon Tam and Mini Beach.

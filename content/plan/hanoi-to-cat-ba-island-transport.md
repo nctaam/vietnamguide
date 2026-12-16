@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1570
+word_count: 1592
 ---
 # Hanoi to Cat Ba Island Transport: Tourist Combo Bus, Dong Bai Ferry, and Cable Car
 
@@ -178,4 +178,4 @@ Yes. Standard tourist combo tickets from operators like Daiichi Travel and Cat B
 Dong Bai Pier features wider vehicle holding bays and modern berthing docks compared to the cramped facilities of legacy Got Pier. However, passenger volume during June and July weekends remains intense. Utilizing a combo bus with dedicated speedboat transfers bypasses vehicle lanes entirely.
 
 ### What should I do if a typhoon warning halts ferry operations?
-During tropical storms (primarily July and August), maritime authorities issue sailing suspensions (*lệnh cấm biển*), shutting down passenger speedboats, cable cars, and vehicle ferries. Bus operators will cancel bookings with full refunds or hold passengers in Hai Phong City until the maritime ban is lifted.
+During tropical storms (primarily July and August), maritime authorities issue sailing suspensions (*lệnh cấm biển*), shutting down passenger speedboats, cable cars, and vehicle ferries. Bus operators will cancel bookings with full refunds or hold passengers in Hai Phong City until the maritime ban is lifted. If arriving via Hai Phong flights rather than Hanoi, review our [Cat Bi Airport (HPH) to Hai Phong & Cat Ba transfer guide](/plan/cat-bi-airport-to-hai-phong-cat-ba/).

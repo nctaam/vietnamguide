@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1437
+word_count: 1464
 ---
 # Where to Stay in Da Lat: Best Areas & Hotels (2026)
 
@@ -111,4 +111,4 @@ No—since the Prenn Pass road was widened to four lanes, a taxi between Tuyen L
 Most rooms in Da Lat do not need air conditioning because the 1,500-meter Langbiang Plateau stays between 14°C and 24°C year-round. Instead, verify that your room is on an upper floor with an exterior window and fan rather than a damp windowless basement level.
 
 ### How much is a taxi from Lien Khuong Airport (DLI) to Da Lat?
-Lien Khuong Airport sits 30 kilometers south of central Da Lat. A metered taxi or GrabCar costs 200,000 to 250,000 VND ($8 to $10 USD) to central Da Lat (35 minutes via Prenn Pass), while the official airport shuttle bus costs 40,000 to 50,000 VND ($1.60 to $2 USD) per seat.
+Lien Khuong Airport sits 30 kilometers south of central Da Lat. A metered taxi or GrabCar costs 250,000 to 320,000 VND ($9.60 to $12.30 USD) to central Da Lat (35–45 minutes via CT27 expressway and Prenn Pass), while the official airport shuttle bus costs 40,000 to 50,000 VND ($1.55 to $1.95 USD) per seat. Review full tolls and Tuyen Lam Lake transfer rates in our [Lien Khuong Airport (DLI) to Da Lat transfer guide](/plan/lien-khuong-airport-to-da-lat/).

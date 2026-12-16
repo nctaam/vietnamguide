@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1569
+word_count: 1583
 ---
 # Where to Stay in Nha Trang: Best Areas & Hotels
 
@@ -74,4 +74,4 @@ Match your zone to your evening plans. Stay on **Central Tran Phu** or the **Ngu
 January through August is dry season. Backed by 300+ sunny days per year, Nha Trang reaches peak underwater reef visibility (15m–25m at Hon Mun Marine Park) between **March and August**, when daytime temperatures hold at 30°C–33°C and bay waters stay glassy. Skip boat-dependent island stays in **late October and November**, when northeast monsoon rains and 2 meters swells disrupt speedboats.
 
 ### How do I get from Cam Ranh Airport (CXR) to Central Nha Trang hotels?
-Walk outside CXR Terminal T1 or T2 to **Pillar 4** and board orange **Dat Moi Airport Bus #18** (65,000 VND / $2.60 USD per ticket, departing every 30 minutes from 05:30 to 21:30), which drives 35 km north in 40 minutes and drops passengers right along Tran Phu Boulevard before ending on Yersin Street. Prefer a direct car? A private GrabCar costs 280,000–350,000 VND ($11.20–$14.00 USD) including airport tolls.
+Walk outside CXR Terminal T1 or T2 to **Pillar 4** and board orange **Dat Moi Airport Bus #18** (65,000 VND / $2.60 USD per ticket, departing every 30 minutes from 05:30 to 21:30), which drives 35 km north in 40 minutes and drops passengers right along Tran Phu Boulevard before ending on Yersin Street. Prefer a direct car? A private GrabCar costs 280,000–350,000 VND ($11.20–$14.00 USD) including airport tolls; see full zone breakdowns in our [Cam Ranh Airport to Nha Trang transfer guide](/plan/cam-ranh-airport-to-nha-trang/).
