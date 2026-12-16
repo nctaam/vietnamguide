@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1911
+word_count: 1944
 ---
 # What to Pack for Vietnam by Region & Season (2026): Clothing, Plugs & Dress Codes
 
@@ -139,4 +139,4 @@ All drone lithium batteries (`<= 100Wh`) must be packed in your cabin bag, while
 A **20-to-24-inch wheeled suitcase (`55 cm–65 cm` height, `10–15 kg`)** or a **40L–50L travel backpack** fits easily inside all GrabCars, 9-seater limousine vans (`250,000–400,000 VND` / `$9.80–$15.70 USD`), Ha Long cruise tenders, and the `30 cm` under-bunk storage bay inside Vietnam Railways 4-berth sleeper compartments (`SE1/SE3`). Avoid oversized `28-to-30-inch` (`76 cm+`) trunks, which cannot slide beneath train berths and require manual lifting up narrow 1.2-meter gangways on Mekong Delta and Phu Quoc ferries (`310,000 VND` / `$12.20 USD`).
 
 ### What cash, ATMs, and eSIM connectivity items should I pack in my daypack?
-Carry a multi-currency debit card (such as Charles Schwab, Wise, or Revolut) plus $200 USD in crisp, uncreased $100 bills printed after 2017 for emergency exchange at licensed gold shops or Vietcombank counters. VPBank ATMs across Hanoi, Da Nang, and Ho Chi Minh City dispense up to 10,000,000 VND ($385.00 USD) per withdrawal with 0 VND local operator fees (TPBank ended zero-fee withdrawals and now charges ~50,000–55,000 VND). For mobile data, install a Viettel 4G/5G eSIM or physical SIM card (150,000–250,000 VND / $5.90–$9.80 USD for 5GB per day over 15–30 days) at the airport arrival hall, as Viettel maintains the strongest cellular reception along remote mountain passes in Ha Giang, Sa Pa, and Phong Nha.
+Carry a multi-currency debit card (such as Charles Schwab, Wise, or Revolut) plus $200 USD in crisp, uncreased $100 bills printed after 2017 for emergency exchange at licensed gold shops or Vietcombank counters. VPBank ATMs across Hanoi, Da Nang, and Ho Chi Minh City dispense up to 10,000,000 VND ($385.00 USD) per withdrawal with 0 VND local operator fees (TPBank ended zero-fee withdrawals and now charges ~50,000–55,000 VND). For mobile data, install a Viettel 4G/5G eSIM or physical SIM card (150,000–250,000 VND / $5.90–$9.80 USD for 5GB per day over 15–30 days) at the airport arrival hall, as Viettel maintains the strongest cellular reception along remote mountain passes in Ha Giang, Sa Pa, and Phong Nha. Before zipping your bags, verify strict 2026–2027 vape and drone bans in our [Vietnam customs allowances and prohibited items guide](/plan/vietnam-customs-allowances-prohibited-items/), and check safety essentials in our [Solo female travel in Vietnam guide](/plan/solo-female-travel-in-vietnam/).

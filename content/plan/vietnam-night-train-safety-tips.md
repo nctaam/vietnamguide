@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1455
+word_count: 1477
 ---
 # Vietnam Night Train Safety Tips (2026): Sleeper Berths
 
@@ -105,4 +105,4 @@ Standard `dsvn.vn` tickets do not segregate compartments by gender, so single bo
 The enclosed metal bin underneath a **Lower Berth (`Tầng 1`)** accommodates suitcases up to **28 to 30 cm** thick, while the overhead cubby (`Hộc hành lý`) above the doorway holds medium duffels and backpacks. If your hardshell spinner exceeds **32 cm** in depth, slide it flat beneath the central folding window table and lock its handle to the steel bed leg with an **80,000 to 150,000 VND** combination cable lock.
 
 ### Are sheets, blankets, and pillows freshly washed on Vietnam night trains?
-Yes on origin departures from **Hanoi (`0 km`)** or **Saigon (`1,726 km`)**, where cotton sheets and pillowcases on `SE1/SE2`, `SE3/SE4`, and VIP charter carriages are laundered and sealed in plastic bags. However, if you board mid-route at an intermediate stop like **Ninh Binh, Vinh, or Hue** after another passenger just exited that bunk, ask the carriage attendant (`Trưởng toa`) in Room 1 for a fresh set (*"Cho tôi xin bộ ga gối mới"*) or bring a **150-gram** silk sleeping liner.
+Yes on origin departures from **Hanoi (`0 km`)** or **Saigon (`1,726 km`)**, where cotton sheets and pillowcases on `SE1/SE2`, `SE3/SE4`, and VIP charter carriages are laundered and sealed in plastic bags. However, if you board mid-route at an intermediate stop like **Ninh Binh, Vinh, or Hue** after another passenger just exited that bunk, ask the carriage attendant (`Trưởng toa`) in Room 1 for a fresh set (*"Cho tôi xin bộ ga gối mới"*) or bring a **150-gram** silk sleeping liner. Independent female travelers can combine these sleeper habits with city safety and budget norms in our [Solo female travel in Vietnam guide](/plan/solo-female-travel-in-vietnam/).

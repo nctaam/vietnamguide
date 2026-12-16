@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1906
+word_count: 1917
 ---
 # Vietnam SIM Card: Airport vs City Stores Guide (2026)
 
@@ -141,4 +141,4 @@ Yes. Under **Decree 163/2024/ND-CP**, every Vietnamese `+84` SIM card or local e
 Official **Viettel**, **Vinaphone**, and **MobiFone** prepaid plans support full-speed 4G and 5G personal hotspot sharing with zero carrier throttling until you reach your daily allowance (`2 GB` on `SD120` or `5 GB` on `SD135`). Once the daily cap hits zero, data pauses cleanly until `00:00` rather than billing surprise overage charges. By contrast, many "unlimited" foreign roaming eSIMs cap tethering strictly at `500 MB/day` or drop speeds to unusable 2G rates after `3 GB`.
 
 ### Which carrier works best for rural Ha Giang Loop, Phong Nha, and island routes?
-Pick **Viettel** without hesitation. Across the **350 km** [Ha Giang Loop](/destinations/ha-giang-loop-planning-guide/) (including Dong Van **145 km** north of Ha Giang City and Ma Pi Leng Pass **22 km** outside Meo Vac), inland valleys **45 km** from Dong Hoi in [Phong Nha](/destinations/phong-nha-travel-guide/), and offshore islands like Con Dao (**185 km** from Vung Tau), Viettel's military-built tower network holds steady 4G signal where Vinaphone and MobiFone frequently drop out. See our full carrier comparison in [SIM & eSIM Vietnam](/plan/sim-esim-vietnam/) before locking in a multi-week mountain route.
+Pick **Viettel** without hesitation. Across the **350 km** [Ha Giang Loop](/destinations/ha-giang-loop-planning-guide/) (including Dong Van **145 km** north of Ha Giang City and Ma Pi Leng Pass **22 km** outside Meo Vac), inland valleys **45 km** from Dong Hoi in [Phong Nha](/destinations/phong-nha-travel-guide/), and offshore islands like Con Dao (**185 km** from Vung Tau), Viettel's military-built tower network holds steady 4G signal where Vinaphone and MobiFone frequently drop out. See our full carrier comparison in [SIM & eSIM Vietnam](/plan/sim-esim-vietnam/) before locking in a multi-week mountain route, or check fiber-plus-5G remote setups in our [Digital nomad Vietnam guide](/plan/digital-nomad-vietnam-guide/).

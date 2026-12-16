@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1487
+word_count: 1493
 ---
 # Vietnam Luxury Trains (2026-2027): SJourney, The Vietage & Boutique Sleepers
 
@@ -84,4 +84,4 @@ No. All mainline Reunification Express trains (including The Vietage carriages) 
 Yes. Private charter operators (**Lotus Train, Violette Train, Laman Express** on `Hanoi–Hue/Da Nang`; **Chapa Express, Sapaly Express** on `Hanoi–Lao Cai/Sapa`) sell refurbished **VIP 2-berth private compartments** for **$160 to $290 USD (`4.16M–7.54M VND`)** per cabin, or `4-berth` berths from `$75–$120 USD`.
 
 ### Is the Hue to Da Nang Central Heritage Train (`HD1/HD2`) a luxury train?
-It is a dedicated scenic tourist train rather than five-star dining luxury, priced at **207,000 to 234,000 VND (`$7.95–$9.00 USD`)** for standard panoramic soft seats or **395,000 to 407,000 VND (`$15.20–$15.65 USD`)** for VIP seats, featuring live `Ca Hue` folk music and a `10-minute` Lang Co Lagoon stop over the Hai Van Pass. To combine **The Vietage** or **SJourney** with Vietnam's top five-star resorts and private bay suites, follow our [10 to 14-day Vietnam luxury itinerary](/itineraries/vietnam-luxury-itinerary/).
+It is a dedicated scenic tourist train rather than five-star dining luxury, priced at **207,000 to 234,000 VND (`$7.95–$9.00 USD`)** for standard panoramic soft seats or **395,000 to 407,000 VND (`$15.20–$15.65 USD`)** for VIP seats, featuring live `Ca Hue` folk music and a `10-minute` Lang Co Lagoon stop over the Hai Van Pass. To combine **The Vietage** or **SJourney** with Vietnam's top five-star resorts and private bay suites, follow our [10 to 14-day Vietnam luxury itinerary](/itineraries/vietnam-luxury-itinerary/) and complete [Vietnam luxury travel guide](/plan/vietnam-luxury-travel-guide/).

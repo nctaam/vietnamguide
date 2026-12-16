@@ -6,8 +6,8 @@ description: "Plan Vietnam rainy season travel in 2026 with regional weather log
 travel_cluster: "national_circuit"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 10
-word_count: 2086
+reading_time_minutes: 11
+word_count: 2101
 ---
 # Vietnam Rainy Season Travel: Flexible Route Guide (2026)
 
@@ -129,4 +129,4 @@ When a tropical storm or gale warning enters the Gulf of Tonkin (most common in 
 Rarely. Unless a tropical depression passes directly overhead, southern wet-season days begin with 5 to 6 hours of bright morning sunshine (28°C to 33°C) from 07:00 to 13:30, followed by a heavy convective downpour lasting **40 to 75 minutes** between 14:30 and 17:00, and a cool, dry evening for night markets and rooftop dining.
 
 ### Which month has the highest risk of itinerary disruption in Vietnam?
-**October and early November in Central Vietnam (Hue, Da Nang, Hoi An)** carry the highest risk of multi-day disruption because northeast monsoon surges stall against the Truong Son mountains, dropping 500 to 900 mm of sustained rain over 3 to 5 consecutive days. During October and November, focus your outdoor time in Northern Vietnam (Hanoi, Ninh Binh, Ha Giang, Sa Pa) and Southern Vietnam (Mui Ne, Phan Rang, Ho Chi Minh City, Mekong Delta).
+**October and early November in Central Vietnam (Hue, Da Nang, Hoi An)** carry the highest risk of multi-day disruption because northeast monsoon surges stall against the Truong Son mountains, dropping 500 to 900 mm of sustained rain over 3 to 5 consecutive days. During October and November, focus your outdoor time in Northern Vietnam (Hanoi, Ninh Binh, Ha Giang, Sa Pa) and Southern Vietnam (Mui Ne, Phan Rang, Ho Chi Minh City, Mekong Delta). For storm port-closure protocols and 48-hour rerouting plans, read our [Typhoon season in Vietnam guide](/plan/typhoon-season-in-vietnam/).

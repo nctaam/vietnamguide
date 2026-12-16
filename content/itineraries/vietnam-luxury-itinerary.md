@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1536
+word_count: 1555
 ---
 # Vietnam Luxury Itinerary (2026-2027): 10 to 14-Day Route
 
@@ -86,4 +86,4 @@ Excluding international business-class airfare, a five-star couple should budget
 No. **Hai Au Aviation ceased Ha Long Bay seaplane transfers on April 1, 2026**, and commercial Bell 505 scenic helicopter tours remain suspended. The most comfortable 2026–2027 transfer from Hanoi to Tuan Chau or Ha Long International Cruise Port is a private chauffeured **Mercedes V-Class** or **DCar President limousine** via Expressway `CT04/CT06` (`2 hours 30 minutes` door-to-door).
 
 ### How far ahead should I reserve Vietnam's top five-star resorts and The Vietage?
-Book **The Vietage by Anantara** (strictly `12` seats per departure), **Four Seasons The Nam Hai**, **Amanoi**, **Six Senses Ninh Van Bay**, and **Heritage Line Ylang** **`3 to 5 months` ahead** for dry-season dates (`February–April` and `November–December`), and **`6 months` ahead** if your travel overlaps Christmas, New Year, or **Tet Lunar New Year (`February 4–10, 2027`)**.
+Book **The Vietage by Anantara** (strictly `12` seats per departure), **Four Seasons The Nam Hai**, **Amanoi**, **Six Senses Ninh Van Bay**, and **Heritage Line Ylang** **`3 to 5 months` ahead** for dry-season dates (`February–April` and `November–December`), and **`6 months` ahead** if your travel overlaps Christmas, New Year, or **Tet Lunar New Year (`February 4–10, 2027`)**. For full resort benchmarks, Michelin dining tables, VIP fast-track, and seasonal beach matching, read our [Vietnam luxury travel guide](/plan/vietnam-luxury-travel-guide/).

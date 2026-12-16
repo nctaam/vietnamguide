@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1414
+word_count: 1446
 ---
 # Vegetarian in Vietnam (2026): Food Guide & Phrases
 
@@ -105,4 +105,4 @@ Yes. Every reputable **2D1N and 3D2N cruise operator** in Ha Long Bay and Lan Ha
 Plain fried or steamed soybean tofu itself is **100% plant-based**, coagulated with sour whey water (**Nước chua**) or calcium sulfate. However, watch how it is topped: in northern Vietnam, street vendors often dip fried tofu in fermented shrimp paste (**Bún đậu mắm tôm**) or drizzle it with scallion oil rendered from pork lard (**Mỡ hành**). Always specify **"Chấm nước tương / xì dầu"** (dip in soy sauce) and **"Dầu thực vật"** (vegetable oil).
 
 ### How do I find hidden local "Quán Chay" stalls on Google Maps and GrabFood?
-Open **Google Maps** or the **GrabFood** delivery app and type **`"Quán chay"`**, **`"Cơm chay"`**, or **`"Bún chay"`** rather than the English word "vegetarian." Searching in Vietnamese reveals **5x to 8x more neighborhood family eateries** within a **1 km radius**, most charging **25,000 to 45,000 VND ($1.00 to $1.80 USD)** per bowl and holding **4.5+ star** ratings from local Buddhist diners.
+Open **Google Maps** or the **GrabFood** delivery app and type **`"Quán chay"`**, **`"Cơm chay"`**, or **`"Bún chay"`** rather than the English word "vegetarian." Searching in Vietnamese reveals **5x to 8x more neighborhood family eateries** within a **1 km radius**, most charging **25,000 to 45,000 VND ($1.00 to $1.80 USD)** per bowl and holding **4.5+ star** ratings from local Buddhist diners. Muslim travelers also rely on these pure *chay* kitchens across rural provinces (see our [Halal travel in Vietnam guide](/plan/halal-travel-in-vietnam/)), while omnivores can browse all regional classics in our [Vietnam street food guide](/destinations/vietnam-street-food-guide/).

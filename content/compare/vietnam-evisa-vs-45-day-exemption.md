@@ -6,8 +6,8 @@ description: "Vietnam 90-day e-Visa ($25-$50) vs 45-day visa-free entry (24 nati
 travel_cluster: "national_circuit"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1495
+reading_time_minutes: 8
+word_count: 1514
 ---
 # Vietnam E-Visa vs 45-Day Exemption (2026-2027): Costs, Eligibility & Border Rules
 
@@ -87,4 +87,4 @@ Yes. Vietnam abolished the old 30-day waiting gap between visa-free entries. Cit
 Buy the **`$25 USD` (`~650,000 VND`) single-entry e-Visa** if you are visiting Vietnam once continuously (up to `90` days) and flying onward afterward. Buy the **`$50 USD` (`~1,300,000 VND`) multiple-entry e-Visa** only if you hold a non-exempt passport and plan to exit Vietnam mid-trip (for example, a side trip from Saigon to Angkor Wat in Cambodia) and return to Vietnam within `90` days. If you plan a full-month North-to-South journey under either entry path, map your stops with our [30-Day Vietnam Itinerary](/itineraries/30-days-in-vietnam/).
 
 ### Can I extend my 45-day exemption or 90-day e-Visa inside Vietnam?
-No. Regular tourist exemptions and e-Visas cannot be extended inside Vietnam. To stay longer legally without incurring fines under **Decree 282/2025/ND-CP** (`500,000–2,000,000 VND` for `1–15` days), exit Vietnam before `23:59` on your stamped expiry date and re-enter on a fresh waiver or newly approved e-Visa.
+No. Regular tourist exemptions and e-Visas cannot be extended inside Vietnam. To stay longer legally without incurring fines under **Decree 282/2025/ND-CP** (`500,000–2,000,000 VND` for `1–15` days), exit Vietnam before `23:59` on your stamped expiry date and re-enter on a fresh waiver or newly approved e-Visa. Long-stay remote workers can review practical 90-day border runs and monthly hub costs in our [Digital nomad Vietnam guide](/plan/digital-nomad-vietnam-guide/).

@@ -1,0 +1,82 @@
+---
+title: "Vietnam Customs Allowances & Prohibited Items (2026-2027)"
+slug: "vietnam-customs-allowances-prohibited-items"
+route_path: "plan/vietnam-customs-allowances-prohibited-items"
+description: "Check 2026-2027 Vietnam customs limits before flying: total vape ban (Res 173/2024), $5,000 USD cash declaration, Decree 288/2025 drone rules, duty-free."
+travel_cluster: "national_circuit"
+last_verified: "2026-12-16"
+author: "VietnamGuide Editorial Team"
+reading_time_minutes: 7
+word_count: 1388
+---
+# Vietnam Customs Allowances & Prohibited Items (2026-2027)
+
+Clearing customs at **Noi Bai (`HAN`)**, **Tan Son Nhat (`SGN`)**, **Da Nang (`DAD`)**, **Cam Ranh (`CXR`)**, or **Phu Quoc (`PQC`)** takes under `5 minutes` when your luggage stays inside statutory limits, yet **two major 2025–2026 statutory changes** have caught thousands of international travelers off guard. First, under **National Assembly Resolution `173/2024/QH15`** (in force since January 1, 2025), **all e-cigarettes, vapes, e-liquids, and heated tobacco devices (`IQOS`, `Glo`) are 100% prohibited nationwide with zero personal-use exemption**. Second, **Decree `288/2025/ND-CP`** (effective November 5, 2025, superseding prior legacy defense aviation rules) updated registration and Ministry of National Defense flight-permit enforcement for **drones and UAVs**, meaning undeclared flycams face immediate customs impoundment at arrival X-ray belts.
+
+![Tan Son Nhat International Airport terminal complex where inbound baggage passes Vietnam Customs X-ray screening](https://vietnamguide.net/wp-content/uploads/editorial-2026/hcmc-tan-son-nhat-airport.jpg)
+
+Every allowance, cash ceiling, and legal citation below reflects verified **2026–2027** Vietnamese customs statutes (**Decree `134/2016/ND-CP`**, **Circular `15/2011/TT-NHNN`**, **Resolution `173/2024/QH15`**, and **Decree `288/2025/ND-CP`**), with VND equivalents calculated at **`26,000 VND = $1 USD`**.
+
+> **Practical Verdict:** Leave **every vape, e-cigarette pod, heated tobacco stick, CBD oil, and unpermitted drone** at home before boarding your flight to Vietnam: there is zero tourist loophole, and customs X-rays scan **100% of checked and carry-on bags** on exit from baggage claim. Carry no more than **`$5,000 USD` in foreign cash** (or **`15,000,000 VND`**) per individual without filing a written red-channel declaration form, stay within **`1.5 L` spirits / `2 L` wine / `200` conventional cigarettes** (`age 18+`), and pack personal prescription medicines in original pharmacy boxes accompanied by an English doctor's letter.
+
+## 2026-2027 Vietnam Duty-Free Allowances & Declaration Thresholds
+
+| Customs Category | Legal Limit (Per Individual Traveler) | Red-Channel Declaration Trigger | Governing Rule / Enforcement Reality |
+| :--- | :--- | :--- | :--- |
+| **Foreign Currency Cash** | Up to **`$5,000 USD`** (or foreign equivalent) | **`> $5,000 USD`** (physical banknotes per person: cannot pool as family) | Mandatory written customs declaration on arrival & departure (`Circular 15/2011/TT-NHNN`); undeclared excess faces steep fines & seizure |
+| **Vietnamese Dong Cash (`VND`)** | Up to **`15,000,000 VND`** (`~$577 USD`) | **`> 15,000,000 VND`** in physical banknotes | Same mandatory written declaration rule on entry and exit |
+| **Gold & Bullion** | Personal jewelry **`< 300 grams`** | **`>= 300 grams`** jewelry; **raw gold bars strictly restricted** | Carrying raw bullion requires State Bank of Vietnam license |
+| **Spirits & Liquor (`>= 20% ABV`)** | **`1.5 liters`** (travelers aged `18+` only) | Exceeding `1.5 L` triggers full excise & VAT duty | Alcohol limits are **alternative**, not cumulative across all three tiers (`Decree 134/2016/ND-CP`) |
+| **Wine & Fermented Drinks (`< 20% ABV`)** | **`2.0 liters`** (`or 3.0 liters` of beer; `18+` only) | Exceeding limit (unopened bottles above cap taxed at customs) | Note: a single unopened `2 L` bottle exceeding limit by `< 1 L` is exempt; larger excess is taxed |
+| **Conventional Tobacco (`18+` Only)** | **`200` cigarettes** OR **`20` cigars** OR **`250 g`** loose tobacco | Exceeding cap (max 1 carton of standard cigarettes) | Applies strictly to traditional combustible tobacco; **zero e-cigarettes/vapes allowed** |
+| **E-Cigarettes, Vapes & Heated Tobacco (`IQOS`)** | **`0` (100% PROHIBITED)** | **Total statutory ban** (`Resolution 173/2024/QH15`) | Confiscated & destroyed; administrative fines **`3,000,000–5,000,000 VND`** (`$115–$192 USD`) for possession/use |
+| **Personal Gifts & General Goods** | Total customs value **`<= 10,000,000 VND`** (`~$385 USD`) | Commercial quantities or new boxed gifts `> 10M VND` | Personal used phone, laptop, and camera for your trip are exempt from this gift cap |
+
+## Strict 2025–2027 Prohibitions: Vapes, Drugs, CBD & Drones
+
+Do not rely on outdated 2022–2024 travel blogs claiming customs ignores personal vapes or mini-drones. Enforcement tightened dramatically across all Vietnamese international terminals:
+
+1. **E-Cigarettes, Vapes, Nicotine Pods & Heated Tobacco (`Resolution 173/2024/QH15`):** Effective **January 1, 2025**, Vietnam banned the production, trading, import, storage, transport, and **personal use** of electronic cigarettes, disposable vapes, e-liquids, and heated tobacco products (`IQOS`, `Terea`, `Glo`). Airport X-ray officers actively pull bags containing vape batteries or cartridges for confiscation, and police can issue **`3,000,000 to 5,000,000 VND` (`$115–$192 USD`)** fines for vaping in public spaces or hotel zones. Switch to nicotine patches, nicotine gum, or conventional tobacco within the `200-cigarette` cap before flying.
+2. **Narcotics, Cannabis & CBD Products (`Zero Tolerance`):** Vietnam enforces among the strictest narcotics penalties in Asia. **All cannabis products, THC edibles, cannabis-infused gummies, and unapproved CBD oils** are strictly illegal to import even if legally prescribed in your home country (including Thailand, Canada, or US states). Double-check toiletry bags and jacket pockets before boarding flights from Bangkok or North America so zero stray gummies or trace pouches enter Vietnam.
+3. **Drones & Unmanned Aerial Vehicles (`Decree 288/2025/ND-CP`):** Effective **November 5, 2025**, **Decree `288/2025/ND-CP`** governs UAV registration, operator compliance, and **Ministry of National Defense** flight permits (superseding prior legacy defense aviation regulations). While sub-`250 g` recreational models enjoy narrowed exemptions strictly outside restricted zones, foreign tourists still face mandatory registration rules, local compliance checks, and strict airport customs scrutiny (especially at Da Nang `DAD` and Tan Son Nhat `SGN`), where officers routinely impound drones lacking purchase receipts or Ministry of Defense approval until departure. Because flying anywhere near military zones, government buildings, airports, borders (`Ha Giang`, `Cao Bang`, `Phu Quy`), or crowded heritage sites (`Hoi An`, `Hue Citadel`, `Ba Dinh Square`) is strictly forbidden, most leisure travelers are far better off leaving drones at home.
+4. **Weapons, Pepper Spray & Prohibited Print/Media:** Pepper spray, stun guns, switchblades, realistic airsoft replicas, fireworks, and pornographic or politically sensitive publications/maps violating Vietnamese territorial sovereignty are strictly barred from both checked and cabin luggage.
+
+![Da Nang International Airport arrivals gateway enforcing unified national customs inspections](https://vietnamguide.net/wp-content/uploads/editorial-2026/da-nang-airport-dad.jpg)
+
+## Prescription Medications, Cash Rules & Departure Restrictions
+
+Travelling smoothly with personal medicine, travel cash, and souvenirs requires four quick habits:
+
+- **Bringing Prescription Medicine Safely:** Standard personal prescriptions (blood pressure, insulin, asthma inhalers, antibiotics, thyroid pills) clear Vietnam customs smoothly when carried in **original labeled pharmacy packaging** matching your passport name, restricted to a reasonable trip supply (`typically <= 30–90 days`), and backed by a **signed English doctor's prescription letter**. Extra vigilance applies to **controlled psychotropic or narcotic pain medications** (such as Adderall/amphetamines, Ritalin, codeine, tramadol, oxycodone, Xanax/alprazolam, or Valium/diazepam): carry strictly `<= 7 days` (narcotic) or `<= 10 days` (psychotropic) supply with an original signed physician letter stating exact dosage, or consult your doctor about non-controlled alternatives prior to departure.
+- **Cash Declaration (`$5,000 USD` / `15,000,000 VND` Per Person):** Note that cash caps apply to **each individual traveler**: a married couple carrying `$8,000 USD` inside one husband's money belt violates the `$5,000` single-person limit unless declared in writing on the arrival customs form (`Tờ khai hải quan`). Declaring legitimate cash above `$5,000 USD` is **100% legal and free (`0 VND` tax)**; keeping the stamped yellow declaration slip also proves legality if you leave Vietnam with over `$5,000 USD` remaining.
+- **Outbound Souvenir & Airline Bans (Leaving Vietnam):** When packing to fly home, never purchase **ivory, tortoiseshell, sea-turtle shells, wild coral, pangolin scales, rare hardwood carvings, or uncertified antiques** (strict CITES and Cultural Heritage Act bans with heavy criminal penalties). Additionally, remember two airline security rules on domestic and international flights leaving Vietnam: **Phu Quoc fish sauce (`nước mắm`)** and **fresh whole durian** are banned in cabin luggage and rejected by most airlines in checked bags, and all **lithium power banks (`<= 100 Wh` / `~27,000 mAh` max)** must travel strictly inside **cabin carry-on luggage**, never inside checked suitcases.
+
+## Green Channel vs. Red Channel Step-by-Step at Airport Arrival
+
+1. **After Collecting Checked Bags:** Every arriving passenger walks toward the customs exit hall where **100% of checked suitcases and carry-on bags pass through airport X-ray scanners** before the sliding public doors.
+2. **Take the Green Channel (`Nothing to Declare`)** if you hold `<= $5,000 USD` cash, `<= 15,000,000 VND`, alcohol/cigarettes within age-`18+` caps, zero vapes/drones, and gifts valued under `10,000,000 VND`.
+3. **Take the Red Channel (`Goods to Declare`)** voluntarily if carrying `> $5,000 USD` cash, `>= 300 g` gold jewelry, commercial samples, high-value professional cinema cameras/drones requiring temporary re-export registration (`ATA Carnet` or customs form), or controlled prescriptions. Completing the bilingual declaration desk form takes `10 minutes` and protects you cleanly on exit. Pair this arrival protocol with our [Vietnam airport arrival checklist](/plan/vietnam-airport-arrival-checklist/), [Vietnam e-Visa guide](/plan/vietnam-evisa/), [What to pack for Vietnam](/plan/what-to-pack-for-vietnam-region-season/), and [Vietnam first-time mistakes guide](/plan/vietnam-first-time-mistakes/).
+
+## Real Arrival Timelines, Duty Calculation Examples & VAT Refund at Departure
+
+Understanding exactly how long customs clearance takes at Vietnam's major gateways: and how both import duties and outbound **VAT refunds (`8.5%` net)** actually work: eliminates last-minute terminal surprises:
+
+- **Realistic Touchdown-to-Curb Timelines Across International Gateways:** At **Tan Son Nhat (`SGN T2`, `8 km` / `35 minutes` from District 1)** and **Noi Bai (`HAN T2`, `30 km` / `45 minutes` from Old Quarter)**, expect `25 to 55 minutes` for passport control, `15 minutes` waiting at baggage carousels, and **`3 to 8 minutes`** passing bags through Green Channel X-ray belts (`total 45 to 75 minutes` standard, or `15–20 minutes` with `$45–$75 USD` VIP Fast-Track). Filing a voluntary Red Channel cash or equipment declaration adds `10 to 15 minutes` at the customs counter. At smaller international hubs: **Da Nang (`DAD T2`, `3 km` / `10 minutes` to center)**, **Cam Ranh (`CXR T2`, `35 km` / `45 minutes` to Nha Trang)**, and **Phu Quoc (`PQC`, `10 km` / `15 minutes` to Duong Dong)**: total arrival processing commonly clears in **`20 to 35 minutes`**.
+- **Concrete Penalty & Tax Benchmarks (Why Compliance Pays):** Bringing `2` extra bottles of spirits above the `1.5 L` allowance triggers combined Special Consumption Tax (`65%`), import tariff, and VAT that can double the bottle's retail cost (`800,000–1,800,000 VND` / `$31–$69 USD` in duties). Far steeper are non-declaration cash fines: failing to declare `$2,000 USD` above the `$5,000 USD` threshold (`$7,000 USD` total) can draw administrative penalties of **`1,000,000 to 50,000,000 VND` (`$38–$1,923 USD`)** depending on the undeclared amount, whereas declaring that exact same cash honestly at the Red Channel desk costs **`0 VND`**. Similarly, sneaking a disposable `$15 USD` vape cartridge inside checked luggage risks confiscation plus **`3,000,000–5,000,000 VND` (`$115–$192 USD`)** in statutory penalties under Resolution `173/2024/QH15`.
+- **Claiming Vietnam's Tourist VAT Refund (`8.5%` Net Cash Back) When Flying Out:** Foreign visitors departing from `HAN T2`, `SGN T2`, `DAD T2`, `CXR T2`, or `PQC` can reclaim **`85%` of the `10%` VAT (`8.5%` net refund; `15%` bank service fee)** on unused retail goods (`watches, electronics, tailored silk, lacquerware`) worth **`>= 2,000,000 VND` (`~$77 USD`)** bought on a single day at participating "VAT Refund for Tourists" stores within `60 days` of departure. Bring your passport to the store to obtain the stamped VAT Refund Invoice, show the unused items and invoice at the **Customs VAT Inspection Desk BEFORE checking in luggage** (arrive `3 hours` prior to departure), and collect instant cash in VND/USD or card credit at the designated **BIDV / VietinBank / Vietcombank VAT Refund Counter** past immigration.
+
+**Land Border & Seaport Customs Note (`Cambodia`, `Laos`, `Cruise Ports`):** Travelers entering overland via **Moc Bai (`70 km` / `2 hours` northwest of Ho Chi Minh City)**, **Lao Bao (`80 km` west of Dong Ha)**, or **Chau Doc river speedboats (`5 hours` from Phnom Penh)** face the exact same statutory customs allowances and prohibitions as international airports: **`$5,000 USD` (`15,000,000 VND`)** cash declaration ceiling, **`1.5 L` spirits / `200` cigarettes**, total **vape/e-cigarette ban (`3,000,000–5,000,000 VND` fine)**, and strict **Decree `288/2025/ND-CP`** drone screening. Overland coaches typically pause `30 to 45 minutes` while every suitcase runs through customs X-ray belts; keep your stamped passport, printed `$25 USD` e-Visa, and medicine letters in your hand luggage so inspection clears cleanly on the first pass.
+
+## Frequently Asked Questions
+
+### Can I bring a personal vape or IQOS into Vietnam in 2026-2027?
+No. Under **National Assembly Resolution `173/2024/QH15`** (effective January 1, 2025), all e-cigarettes, vapes, e-liquids, and heated tobacco products (`IQOS`, `Glo`) are **completely banned across Vietnam** with **zero personal-use exemption**. Customs X-ray officers confiscate devices on arrival, and possession or public use carries **`3,000,000 to 5,000,000 VND`** fines.
+
+### How much cash can I carry into Vietnam without declaring it?
+Each individual traveler may carry up to **`$5,000 USD`** (or equivalent foreign currency) **and/or `15,000,000 VND`** in physical cash without filing a customs declaration. Carrying more than either threshold is completely legal as long as you declare the exact total in writing at the Red Channel desk upon arrival (`0 VND` fee).
+
+### Can tourists bring a DJI Mini drone under 250g into Vietnam in 2026-2027?
+Bringing any drone into Vietnam remains tightly regulated under **Decree `288/2025/ND-CP`** (effective November 5, 2025). Even sub-`250 g` drones are subject to registration, strict no-fly zones (airports, military bases, border regions, central heritage quarters), and routine customs inspection at arrival terminals where unpermitted drones risk temporary impoundment until departure. Leave drones at home unless you hold verified advance authorization and clear documentation.
+
+### What are the duty-free alcohol and cigarette limits for entering Vietnam?
+Adults aged `18+` may bring **`1.5 liters`** of spirits (`>= 20% ABV`), OR **`2.0 liters`** of wine/alcoholic drinks (`< 20% ABV`), OR **`3.0 liters`** of beer, plus **`200` conventional cigarettes** (OR `20` cigars OR `250 g` loose tobacco) and personal gifts valued up to **`10,000,000 VND` (`~$385 USD`)**.

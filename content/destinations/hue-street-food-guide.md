@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2209
+word_count: 2226
 ---
 # Hue Street Food Guide: 9 Essential Dishes & Stalls (2026)
 
@@ -186,4 +186,4 @@ Hue cuisine is the spiciest regional culinary tradition in Vietnam. Local cooks 
 Dedicated street restaurants such as Bún Bò Bà Tuyết, Quán Bà Đỏ, Quán Hạnh, and Cơm Hến Hoa Đông display printed wall menus with fixed VND tariffs. Inside Đông Ba Market, municipal regulations require price boards, though travelers should still confirm the single-bowl price (20,000 to 35,000 VND / $0.80 to $1.40 USD) before sitting down.
 
 ### What is the best way to navigate between Hue's North Bank and South Bank food zones?
-Hue's culinary map spans a compact 3 km by 4 km radius bisected by the Perfume River. Grab Bike rides between any two stalls cost 15,000 to 25,000 VND ($0.60 to $1.00 USD) and take 5 to 10 minutes, while 4-seat Grab Car or Xanh SM electric taxi rides cost 30,000 to 55,000 VND ($1.20 to $2.15 USD).
+Hue's culinary map spans a compact 3 km by 4 km radius bisected by the Perfume River. Grab Bike rides between any two stalls cost 15,000 to 25,000 VND ($0.60 to $1.00 USD) and take 5 to 10 minutes, while 4-seat Grab Car or Xanh SM electric taxi rides cost 30,000 to 55,000 VND ($1.20 to $2.15 USD). To pair Hue's royal snacks with Hanoi and Saigon classics, explore our full [Vietnam street food guide](/destinations/vietnam-street-food-guide/).

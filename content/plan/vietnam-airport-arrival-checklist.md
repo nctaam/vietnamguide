@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1746
+word_count: 1770
 ---
 # Vietnam Airport Arrival Checklist: Step-by-Step Terminal Protocol for 2026
 
@@ -122,4 +122,4 @@ Always carry **one crisp paper printout** of your 90-day e-Visa (`evisa.gov.vn`)
 For **00:00 to 05:00** arrivals, install a **travel eSIM** before flying, withdraw cash from 24-hour **VPBank or Vietcombank ATMs**, and hail a **24/7 GrabCar** (320,000 to 400,000 VND at `HAN`; 140,000 to 200,000 VND at `SGN`) or pre-book a hotel car ($15.00–$22.00 USD).
 
 ### Can I connect from an international arrival to a domestic flight in 90 minutes?
-**No, allow at least 3 hours (180 minutes)** at `HAN` or `SGN` to clear immigration (20 to 60 minutes), claim bags, pass customs X-ray, ride the 15-minute shuttle to the Domestic Terminal (`T1` at `HAN`, `T1/T3` at `SGN`), and check in before domestic bag drop closes **40 minutes before departure**. For regional hub arrivals beyond Hanoi, Saigon, and Da Nang, review our dedicated transfer guides for [Cam Ranh Airport (`CXR`) to Nha Trang](/plan/cam-ranh-airport-to-nha-trang/), [Phu Quoc Airport (`PQC`) to Duong Dong & Resorts](/plan/phu-quoc-airport-to-duong-dong-resorts/), [Phu Bai Airport (`HUI`) to Hue](/plan/phu-bai-airport-to-hue/), [Lien Khuong Airport (`DLI`) to Da Lat](/plan/lien-khuong-airport-to-da-lat/), and [Cat Bi Airport (`HPH`) to Hai Phong & Cat Ba](/plan/cat-bi-airport-to-hai-phong-cat-ba/).
+**No, allow at least 3 hours (180 minutes)** at `HAN` or `SGN` to clear immigration (20 to 60 minutes), claim bags, pass customs X-ray, ride the 15-minute shuttle to the Domestic Terminal (`T1` at `HAN`, `T1/T3` at `SGN`), and check in before domestic bag drop closes **40 minutes before departure**. For regional hub arrivals beyond Hanoi, Saigon, and Da Nang, review our dedicated transfer guides for [Cam Ranh Airport (`CXR`) to Nha Trang](/plan/cam-ranh-airport-to-nha-trang/), [Phu Quoc Airport (`PQC`) to Duong Dong & Resorts](/plan/phu-quoc-airport-to-duong-dong-resorts/), [Phu Bai Airport (`HUI`) to Hue](/plan/phu-bai-airport-to-hue/), [Lien Khuong Airport (`DLI`) to Da Lat](/plan/lien-khuong-airport-to-da-lat/), and [Cat Bi Airport (`HPH`) to Hai Phong & Cat Ba](/plan/cat-bi-airport-to-hai-phong-cat-ba/). Before passing baggage X-ray, check vape bans and cash thresholds in our [Vietnam customs allowances guide](/plan/vietnam-customs-allowances-prohibited-items/) and review our [12 first-time Vietnam mistakes guide](/plan/vietnam-first-time-mistakes/).

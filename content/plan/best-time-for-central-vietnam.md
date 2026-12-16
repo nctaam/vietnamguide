@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1399
+word_count: 1418
 ---
 # Best Time to Visit Central Vietnam (2026-2027): Da Nang, Hoi An, Hue & Phong Nha Weather
 
@@ -107,4 +107,4 @@ June and July bring `34–37 deg C` midday heat, which makes them **ideal for be
 Hue receives significantly more winter rain than Da Nang because it sits north of Hai Van Pass. For dry skies at the Imperial Citadel and Royal Tombs, visit Hue between **March and August** (especially `March–May` before summer heat peaks).
 
 ### Can I swim in Da Nang or Hoi An in December and January?
-Water temperatures drop to `21–22 deg C` and northeast monsoon winds push rough surf onto My Khe and An Bang beaches (`red-flag` no-swim warnings are common). You can walk the sand and enjoy heritage towns, but for warm winter swimming fly `85 minutes` south to Phu Quoc or Con Dao.
+Water temperatures drop to `21–22 deg C` and northeast monsoon winds push rough surf onto My Khe and An Bang beaches (`red-flag` no-swim warnings are common). You can walk the sand and enjoy heritage towns, but for warm winter swimming fly `85 minutes` south to Phu Quoc or Con Dao. For October–December flood and storm pivot strategies along the central coast, see our [Typhoon season in Vietnam guide](/plan/typhoon-season-in-vietnam/).

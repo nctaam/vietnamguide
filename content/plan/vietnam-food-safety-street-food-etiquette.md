@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 12
-word_count: 2354
+word_count: 2380
 ---
 # Vietnam Food Safety and Street Food Etiquette Guide
 
@@ -144,4 +144,4 @@ Peanuts (*Lạc* in the North, *Đậu phộng* in the South) are almost never b
 However, crushed roasted peanuts are scooped as a final garnish onto **Bún bò Nam Bộ** (65,000 VND / $2.60 USD), **Bún thịt nướng** (50,000 VND / $2.00 USD), **Mì Quảng** (40,000 VND / $1.60 USD), **Gỏi cuốn** peanut hoisin dip (15,000 VND / $0.60 USD per roll), and green papaya salad (*Nộm bò khô*, 45,000 VND / $1.80 USD). Always display a printed Vietnamese allergy card 2 minutes before ordering.
 
 ### Is it rude to call out *"Em ơi!"* to get a server's attention at a busy Vietnamese street stall?
-Not at all. Waiting silently for eye contact at a 40-seat sidewalk stall during the 12:00 lunch rush means you may wait **15 minutes to 20 minutes** without receiving your check. Raise your hand 20 cm above shoulder level with a polite smile and call out **"Em ơi, tính tiền!"** (*Excuse me, bill please!*) to a server younger than you, **"Chị ơi!"** to an older woman, or **"Anh ơi!"** to an older man. Tipping is not mandatory at street carts, though rounding a **45,000 VND ($1.80 USD)** bill up to **50,000 VND ($2.00 USD)** is warmly appreciated.
+Not at all. Waiting silently for eye contact at a 40-seat sidewalk stall during the 12:00 lunch rush means you may wait **15 minutes to 20 minutes** without receiving your check. Raise your hand 20 cm above shoulder level with a polite smile and call out **"Em ơi, tính tiền!"** (*Excuse me, bill please!*) to a server younger than you, **"Chị ơi!"** to an older woman, or **"Anh ơi!"** to an older man. Tipping is not mandatory at street carts, though rounding a **45,000 VND ($1.80 USD)** bill up to **50,000 VND ($2.00 USD)** is warmly appreciated. Explore 18 essential regional dishes in our [Vietnam street food guide](/destinations/vietnam-street-food-guide/) or check verified mosques and pork-free dining hubs in our [Halal travel in Vietnam guide](/plan/halal-travel-in-vietnam/).

@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1461
+word_count: 1477
 ---
 # Vietnam Visa Extension & Overstay Rules (2026-2027): Decree 282/2025 Fines & Border Runs
 
@@ -99,4 +99,4 @@ Only very brief 1-to-2-day overstays are occasionally cleared at airport immigra
 No. Official portal rules at `evisa.gov.vn` require applicants to be physically outside Vietnam when applying. Cross out of Vietnam first, apply online while abroad (`3–5` working days, `$25 USD`), and re-enter once approved.
 
 ### Does leaving Vietnam for a day on a multiple-entry e-Visa give me another 90 days?
-No. A `$50 USD` multiple-entry e-Visa allows multiple entries strictly within the **original 90-day validity dates** printed on the visa. Exiting on Day 85 and re-entering on Day 86 still requires departing Vietnam on or before Day 90.
+No. A `$50 USD` multiple-entry e-Visa allows multiple entries strictly within the **original 90-day validity dates** printed on the visa. Exiting on Day 85 and re-entering on Day 86 still requires departing Vietnam on or before Day 90. Remote workers structuring 90-day stays and regional border exits can follow our [Digital nomad Vietnam guide](/plan/digital-nomad-vietnam-guide/).
