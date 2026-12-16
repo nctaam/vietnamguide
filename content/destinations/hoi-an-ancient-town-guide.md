@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 16
-word_count: 3191
+word_count: 3207
 ---
 # Hoi An Ancient Town Guide: When to Stay, Visit or Skip (2026)
 
@@ -192,4 +192,4 @@ Stay overnight for **at least 2 to 3 nights**. Day-trippers who commute **30 km*
 Between **October 1 and November 20**, tropical depressions dropping **300 mm to 500 mm** of rain into the Quang Nam mountains combine with high tides and upstream hydropower dam releases to push the Thu Bon River over its banks 1 to 3 times per season. Water covers **Bach Dang Street** and **Nguyen Thai Hoc Street** by **0.4 meters to 1.2 meters** for **24 hours to 72 hours**. Streets just **300 meters** north (such as **Ly Thuong Kiet**, **Hai Ba Trung**, and **Tran Hung Dao**) and coastal resorts at **An Bang Beach** (**4.5 km** away) remain high and dry, so book accommodation along those higher streets if visiting in October or November.
 
 ### Where should I go next to plan my Hoi An and Central Coast itinerary?
-Compare coastal bases in our [Da Nang vs. Hoi An Comparison](/compare/da-nang-vs-hoi-an/), inspect nearby sandy stretches in our [Da Nang Beaches Guide](/destinations/da-nang-beaches-guide/), or check transfer options in our [Da Nang Airport to Hoi An Transport Guide](/plan/da-nang-airport-to-hoi-an/).
+Compare coastal bases in our [Da Nang vs. Hoi An Comparison](/compare/da-nang-vs-hoi-an/), inspect nearby sandy stretches in our [Da Nang Beaches Guide](/destinations/da-nang-beaches-guide/), or check inbound routes in our [Da Nang Airport to Hoi An Transfer Guide](/plan/da-nang-airport-to-hoi-an/), [Hanoi to Hoi An Transport Guide](/plan/hanoi-to-hoi-an-transport/), and [Ho Chi Minh City to Hoi An Transport Guide](/plan/ho-chi-minh-city-to-hoi-an-transport/).

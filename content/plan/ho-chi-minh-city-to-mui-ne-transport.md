@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1617
+word_count: 1634
 ---
 # Ho Chi Minh City to Mui Ne: Express Bus, Train & Car
 
@@ -92,4 +92,4 @@ For families, groups of three to six travelers, or kitesurfers carrying board ba
 Yes. If your flight lands at **SGN** before **17:30**, you can book a **Vie Limo** or **G5Car** 9-seat limousine van (**380,000 to 420,000 VND** / **$15.20 to $16.80 USD**) from the terminal pickup columns, or pre-book a private 4-seater or 7-seater car (**1,600,000 to 1,950,000 VND** / **$64.00 to $78.00 USD**) that reaches your Mui Ne resort in **2 hours 40 minutes**.
 
 ### How does the Mui Ne beach drive compare with Vung Tau or continuing up to Da Lat?
-Thanks to the **CT01 Expressway**, reaching Mui Ne (**2.5 to 3 hours**) takes barely **30 minutes** longer than the trip covered in our [Saigon to Vung Tau Transport](/plan/saigon-to-vung-tau-transport/) guide. After your beach stay, instead of returning directly to Saigon, you can climb **1,500m** into the cool pine highlands in **3.5 to 4 hours** via our [Da Lat to Mui Ne Transport](/plan/da-lat-to-mui-ne-transport/) route over Dai Ninh Pass (**QL28B**).
+Thanks to the **CT01 Expressway**, reaching Mui Ne (**2.5 to 3 hours**) takes barely **30 minutes** longer than the trip covered in our [Saigon to Vung Tau Transport](/plan/saigon-to-vung-tau-transport/) guide. After your beach stay, instead of returning directly to Saigon, you can climb **1,500m** into the cool pine highlands in **3.5 to 4 hours** via our [Da Lat to Mui Ne Transport](/plan/da-lat-to-mui-ne-transport/) route over Dai Ninh Pass (**QL28B**), or continue north up the CT01 coastal expressway using our [Nha Trang to Mui Ne Transport](/plan/nha-trang-to-mui-ne-transport/) guide.

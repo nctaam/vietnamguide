@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 20
-word_count: 3971
+word_count: 3998
 ---
 # Da Nang Travel Guide: Beaches, City Base & Day Trips
 
@@ -178,4 +178,4 @@ For a classic 5-to-7-day Central Vietnam itinerary, allocate **3 full days (3 ni
 Yes, and as analyzed in our [Da Nang vs Hoi An base guide](/compare/da-nang-vs-hoi-an/), over 40% of repeat visitors prefer this setup. Because Da Nang offers newer high-rise hotels at **30% lower nightly rates than Hoi An** (a 4-star ocean-view room with rooftop pool on My Khe Beach costs 1,100,000 VND / $44.00 USD, compared to 1,800,000 VND / $72.00 USD in Hoi An), plus a 15-minute airport transfer and wide beaches that have not suffered coastal erosion, you can spend your mornings swimming at My Khe and take a **40-minute, 320,000 VND ($12.80 USD) GrabCar** south to Hoi An at 15:30 for lantern walks and riverside dining.
 
 ### Is My Khe Beach safe for swimming and beginner surfing?
-From **March through August**, My Khe Beach is one of the safest urban swimming beaches in Asia: the sandy seabed slopes gradually at 2% to 3%, water temperatures sit between 26°C and 30°C, and municipal lifeguards monitor roped-off swimming zones with yellow-and-red flags from **05:00 to 18:30**. From **September 15 through December**, strong northeast monsoon winds generate 1.5-meter to 2.5-meter shore breaks and rip currents, making autumn the prime season for surf lessons (**600,000 VND to 850,000 VND / $24.00 to $34.00 USD** for a 2-hour 1-on-1 coaching session with a 9-foot foam longboard), while casual swimmers must strictly stay inside the green/yellow buoy lines and obey red no-swim flags.
+From **March through August**, My Khe Beach is one of the safest urban swimming beaches in Asia: the sandy seabed slopes gradually at 2% to 3%, water temperatures sit between 26°C and 30°C, and municipal lifeguards monitor roped-off swimming zones with yellow-and-red flags from **05:00 to 18:30**. From **September 15 through December**, strong northeast monsoon winds generate 1.5-meter to 2.5-meter shore breaks and rip currents, making autumn the prime season for surf lessons (**600,000 VND to 850,000 VND / $24.00 to $34.00 USD** for a 2-hour 1-on-1 coaching session with a 9-foot foam longboard), while casual swimmers must strictly stay inside the green/yellow buoy lines and obey red no-swim flags. Plan inbound flights or overnight sleepers into Da Nang with our [Hanoi to Da Nang transport guide](/plan/hanoi-to-da-nang-transport/) and [Ho Chi Minh City to Da Nang transport guide](/plan/ho-chi-minh-city-to-da-nang-transport/).

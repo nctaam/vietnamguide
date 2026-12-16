@@ -6,8 +6,8 @@ description: "Comparing Reunification Express sleeper trains (SE lines, 4-berth 
 travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1474
+reading_time_minutes: 8
+word_count: 1500
 ---
 # Vietnam Train vs Flight (2026): Travel Comparison
 
@@ -129,4 +129,4 @@ On short daytime corridors (`100–300 km`), trains are `70% to 85%` cheaper (`9
 No. All passenger trains operate on the single-track `1,000 mm` metre-gauge network at average speeds of `50–60 km/h` (topping out around `80–90 km/h` on flat sections). Vietnam's proposed `1,541 km` North–South high-speed railway (`350 km/h`) remains in long-term infrastructure planning and will not carry passengers in 2026.
 
 ### Which train numbers are best between Hanoi, Hue, Da Nang, and Saigon?
-Always prioritize `SE1/SE2` and `SE3/SE4` on the full Hanoi–HCMC trunk, or `SE19/SE20` between Hanoi and Da Nang. These premier express services use newer air-conditioned Dalian and Gia Lam carriages, make fewer provincial stops, and run `2 to 4 hours` faster than older `SE5/SE6` or `SE7/SE8` formations.
+Always prioritize `SE1/SE2` and `SE3/SE4` on the full Hanoi–HCMC trunk, or `SE19/SE20` between Hanoi and Da Nang. These premier express services use newer air-conditioned Dalian and Gia Lam carriages, make fewer provincial stops, and run `2 to 4 hours` faster than older `SE5/SE6` or `SE7/SE8` formations. See exact corridor trade-offs in our [Hanoi to Ho Chi Minh City](/plan/hanoi-to-ho-chi-minh-city-transport/), [Hanoi to Da Nang](/plan/hanoi-to-da-nang-transport/), and [Ho Chi Minh City to Nha Trang transport guides](/plan/ho-chi-minh-city-to-nha-trang-transport/).

@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1452
+word_count: 1478
 ---
 # Where to Stay in Hoi An: Old Town vs Beach & Fields (2026)
 
@@ -92,4 +92,4 @@ A pre-booked private 4-seat car arranged through your Hoi An hotel or Klook cost
 Hoi An farmers cultivate two annual rice crops in Cam Chau and Cam Thanh. You will see lush emerald green paddies in February through March and again in June through July, transitioning to golden harvest stalks in April and August. During May and from mid-September through December, the paddies are either harvested stubble or flooded water basins.
 
 ### Can cars drive to hotels inside Hoi An Ancient Town?
-No motor vehicles are permitted inside the core UNESCO pedestrian streets (Tran Phu, Nguyen Thai Hoc, Bach Dang, Nguyen Thi Minh Khai) from 09:00 to 11:00 and 15:00 to 21:30 daily. However, virtually all hotels sit just outside these barriers along Hai Ba Trung, Phan Chu Trinh, Hung Vuong, or Nguyen Phuc Chu, where airport cars and Grab taxis can drop you directly at the hotel lobby 24 hours a day.
+No motor vehicles are permitted inside the core UNESCO pedestrian streets (Tran Phu, Nguyen Thai Hoc, Bach Dang, Nguyen Thi Minh Khai) from 09:00 to 11:00 and 15:00 to 21:30 daily. However, virtually all hotels sit just outside these barriers along Hai Ba Trung, Phan Chu Trinh, Hung Vuong, or Nguyen Phuc Chu, where airport cars and Grab taxis can drop you directly at the hotel lobby 24 hours a day. Map complete arrival connections from north or south in our [Hanoi to Hoi An transport guide](/plan/hanoi-to-hoi-an-transport/) and [Ho Chi Minh City to Hoi An transport guide](/plan/ho-chi-minh-city-to-hoi-an-transport/).

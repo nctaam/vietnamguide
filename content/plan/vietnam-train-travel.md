@@ -6,8 +6,8 @@ description: "Complete Vietnam train travel guide: compare 4-berth soft sleepers
 travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1694
+reading_time_minutes: 9
+word_count: 1717
 ---
 # Vietnam Train Travel: 2026 Reunification Express, Sleeper Cabins & Scenic Routes
 
@@ -97,4 +97,4 @@ Use [Vietnam Luxury Trains: SJourney & The Vietage Guide](/plan/vietnam-luxury-t
 Flagship **`SE1/SE2`, `SE3/SE4`, and `SE19/SE20`** carriages feature a western sit-down toilet and sink at the end of the hall. Pack **tissues, wet wipes, and hand sanitizer**, or upgrade to a private charter carriage (`Lotus Train`, `Violette`, `Chapa Express`) with an hourly steward.
 
 ### Is it better to take the overnight train or fly from Hanoi to Da Nang/Hue?
-On a 7-day trip, a 1-hour 20-minute flight (1,100,000 to 1,800,000 VND) saves time. On a 10-to-14-day trip, the **`SE19` or `SE3` overnight 4-berth sleeper (950,000 to 1,450,000 VND)** saves a hotel night, drops you in central Hue (02 Bui Thi Xuan), and crosses the **Hai Van Pass and Lang Co Bay** in morning daylight.
+On a 7-day trip, a 1-hour 20-minute flight (1,100,000 to 1,800,000 VND) saves time. On a 10-to-14-day trip, the **`SE19` or `SE3` overnight 4-berth sleeper (950,000 to 1,450,000 VND)** saves a hotel night, drops you in central Hue (02 Bui Thi Xuan), and crosses the **Hai Van Pass and Lang Co Bay** in morning daylight. Compare full timetables and cabin tiers in our [Hanoi to Da Nang transport guide](/plan/hanoi-to-da-nang-transport/) and [Hanoi to Ho Chi Minh City transport guide](/plan/hanoi-to-ho-chi-minh-city-transport/).

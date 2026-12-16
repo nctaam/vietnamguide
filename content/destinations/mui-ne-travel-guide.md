@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1412
+word_count: 1427
 ---
 # Mui Ne Travel Guide (2026-2027): Sand Dunes, Kitesurfing & Realistic Beach Planning
 
@@ -104,4 +104,4 @@ Beach quality depends heavily on where you stay. Several central `Nguyen Dinh Ch
 A **private jeep** for 1 to 4 guests costs **`550,000–700,000 VND` (`$21–$27 USD`)** for a 4.5-hour loop (`04:30–09:00` sunrise or `13:30–18:00` sunset), plus `15,000 VND` each at White Sand Dunes and Fairy Stream. Optional ATV quad rides at White Sand Dunes cost extra (`600,000–800,000 VND`).
 
 ### Can I easily combine Mui Ne with Da Lat?
-Yes. Both destinations now sit inside **Lam Dong Province**, linked by a `160 km` (`3 hours 30 minutes to 4 hours`) mountain-to-coast drive via upgraded `QL28B` (Dai Ninh Pass), with daily morning limousines costing `180,000–250,000 VND` (`$6.90–$9.60 USD`). Between March and August, you can also extend from nearby Phan Thiet Port by 2-hour fast catamaran using our [Phu Quy Island travel guide](/destinations/phu-quy-island-travel-guide/).
+Yes. Both destinations now sit inside **Lam Dong Province**, linked by a `160 km` (`3 hours 30 minutes to 4 hours`) mountain-to-coast drive via upgraded `QL28B` (Dai Ninh Pass), with daily morning limousines costing `180,000–250,000 VND` (`$6.90–$9.60 USD`). Between March and August, you can also extend from nearby Phan Thiet Port by 2-hour fast catamaran using our [Phu Quy Island travel guide](/destinations/phu-quy-island-travel-guide/), or continue north up the coast via our [Nha Trang to Mui Ne transport guide](/plan/nha-trang-to-mui-ne-transport/).

@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2049
+word_count: 2078
 ---
 # Nha Trang Travel Guide: Beach, Food, Cam Ranh and Islands
 
@@ -143,4 +143,4 @@ Allocate **2 to 3 nights (3 full days)**. Spend Day 1 relaxing on Tran Phu Beach
 Base yourself in **central Nha Trang (Tran Phu Boulevard)** if you want to walk out of your hotel lobby to dozens of local *nem nướng* and seafood eateries, craft breweries, and island boat piers without paying for long taxi rides. Choose **Cam Ranh (Bai Dai)** if you want a quiet, self-contained 5-star beachfront resort 10 minutes from CXR airport with powdery sand and calm wading water for children. Compare exact Bus #18, fixed taxi, and GrabCar fares for both zones in our [Cam Ranh Airport to Nha Trang transfer guide](/plan/cam-ranh-airport-to-nha-trang/).
 
 ### Are Hon Mun coral reefs open for scuba diving in 2026?
-Scuba diving inside Hon Mun's strict core protection zone remains suspended under Khanh Hoa Bay Management Board coral-recovery rules (feeding fish is also strictly prohibited). Guided surface snorkeling and swimming are permitted in designated shallow buffer zones, while licensed PADI and SSI dive centers conduct boat dives at approved outer Nha Trang Bay reef sites such as Hon Rom, Hon Mot, and Coral Bay. Unguided mass-tour helmet walking is restricted to designated sandy platforms off Hon Tam and Mini Beach.
+Scuba diving inside Hon Mun's strict core protection zone remains suspended under Khanh Hoa Bay Management Board coral-recovery rules (feeding fish is also strictly prohibited). Guided surface snorkeling and swimming are permitted in designated shallow buffer zones, while licensed PADI and SSI dive centers conduct boat dives at approved outer Nha Trang Bay reef sites such as Hon Rom, Hon Mot, and Coral Bay. Unguided mass-tour helmet walking is restricted to designated sandy platforms off Hon Tam and Mini Beach. Compare highway expressway coaches and overnight rail options along the south-central coast in our [Ho Chi Minh City to Nha Trang](/plan/ho-chi-minh-city-to-nha-trang-transport/) and [Nha Trang to Mui Ne transport guides](/plan/nha-trang-to-mui-ne-transport/).

@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1520
+word_count: 1541
 ---
 # Transport Within Vietnam (2026): Domestic Flights, Trains, VIP Buses & Cars
 
@@ -119,4 +119,4 @@ Hiring a modern, air-conditioned **private sedan (`4-seater`) or SUV/MPV (`7-sea
 **Practically no, and you should never attempt it.** Even if you hold a valid **1968 Vienna Convention IDP**, car rental agencies in Vietnam almost exclusively rent vehicles *with* a professional local driver because mixed-flow urban scooter traffic, complex liability laws after accidents, and provincial police procedures make self-driving a 4-wheel car stressful and financially risky, especially when adding a dedicated local driver to a rental car costs only `$15–$25 USD` extra per day!
 
 ### Do VIP sleeper buses and trains have onboard toilets?
-**All Reunification Express trains (`SE1–SE22`) have toilets at both ends of every carriage**, whereas **only about 40% of VIP 22-room cabin buses have an onboard chemical toilet** (for example, *Futa Ha Son* on the Sapa route and select *HK Buslines* coaches include toilets, while many Ha Giang and Ninh Binh cabin buses do not). Regardless, all long-distance buses make a scheduled **`20-minute` rest stop every `2.5 to 3.5 hours`** at highway service plazas equipped with clean washrooms (`free or 3,000–5,000 VND`) and hot food stalls.
+**All Reunification Express trains (`SE1–SE22`) have toilets at both ends of every carriage**, whereas **only about 40% of VIP 22-room cabin buses have an onboard chemical toilet** (for example, *Futa Ha Son* on the Sapa route and select *HK Buslines* coaches include toilets, while many Ha Giang and Ninh Binh cabin buses do not). Regardless, all long-distance buses make a scheduled **`20-minute` rest stop every `2.5 to 3.5 hours`** at highway service plazas equipped with clean washrooms (`free or 3,000–5,000 VND`) and hot food stalls. For trunk-corridor breakdowns, check our [Hanoi to Ho Chi Minh City](/plan/hanoi-to-ho-chi-minh-city-transport/) and [Ho Chi Minh City to Nha Trang transport guides](/plan/ho-chi-minh-city-to-nha-trang-transport/).

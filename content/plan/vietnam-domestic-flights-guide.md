@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1725
+word_count: 1755
 ---
 # Vietnam Domestic Flights Guide (2026): Airlines & Tips
 
@@ -110,4 +110,4 @@ Following the commissioning of **Domestic Terminal 3 (T3)** at Tan Son Nhat Airp
 Schedule a minimum **3.0 to 3.5 hour connection buffer** at Ho Chi Minh City (SGN) or Hanoi (HAN) when self-transferring on separate tickets. Clearing Terminal 2 passport control, waiting for checked bags, walking through customs (60 to 90 minutes total), and riding the inter-terminal shuttle bus to Terminal 1 or Terminal 3 (5 to 15 minutes) leaves no margin for a 90-minute connection before the strict **40-minute check-in cutoff**.
 
 ### Can I board a Vietnamese domestic flight using a digital boarding pass on my phone?
-Yes, passengers departing from major airports including **Hanoi (HAN), Ho Chi Minh City (SGN), Da Nang (DAD), Cam Ranh (CXR), Phu Quoc (PQC), and Da Lat (DLI)** without checked bags can clear security and board using a mobile QR pass. Budget carriers still weigh 7 kg cabin bags at the departure gate.
+Yes, passengers departing from major airports including **Hanoi (HAN), Ho Chi Minh City (SGN), Da Nang (DAD), Cam Ranh (CXR), Phu Quoc (PQC), and Da Lat (DLI)** without checked bags can clear security and board using a mobile QR pass. Budget carriers still weigh 7 kg cabin bags at the departure gate. For full door-to-door comparisons on Vietnam's two busiest air corridors, read our [Hanoi to Ho Chi Minh City transport guide](/plan/hanoi-to-ho-chi-minh-city-transport/) and [Ho Chi Minh City to Da Nang transport guide](/plan/ho-chi-minh-city-to-da-nang-transport/).

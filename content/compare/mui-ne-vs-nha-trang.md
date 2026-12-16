@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1541
+word_count: 1559
 ---
 # Mui Ne vs Nha Trang: Sand Dunes & Surf vs Urban Island Beachfront
 
@@ -300,4 +300,4 @@ Yes. Thanks to the Dau Giay – Phan Thiet Expressway (CT01), transit from centr
 No commercial airport currently operates in Mui Ne. Travelers flying into the region land at either Ho Chi Minh City (SGN) followed by a 2.5-hour expressway transfer, or Lien Khuong Airport (DLI) in Da Lat, followed by a 3.5-hour descent through the mountain passes.
 
 ### How much do the ATV rentals at Mui Ne White Sand Dunes cost?
-Renting an all-terrain vehicle (ATV/quad bike) at Bau Trang White Sand Dunes typically costs between 600,000 and 800,000 VND ($24–$32 USD) per vehicle for a 20-to-30-minute session across the dune slopes.
+Renting an all-terrain vehicle (ATV/quad bike) at Bau Trang White Sand Dunes typically costs between 600,000 and 800,000 VND ($24–$32 USD) per vehicle for a 20-to-30-minute session across the dune slopes. To combine both beaches cleanly along the CT01 expressway, follow our [Nha Trang to Mui Ne transport guide](/plan/nha-trang-to-mui-ne-transport/).

@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1534
+word_count: 1562
 ---
 # Da Nang Airport (DAD) to Hoi An & My Khe Beach Transfer Guide (2026): Private Car, Grab & Shuttle Bus
 
@@ -125,4 +125,4 @@ The `28 to 30 km` drive from Da Nang International Airport (`DAD`) to **Hoi An A
 Yes. Marble Mountains sits directly on the coastal road halfway between Da Nang Airport and Hoi An (`18 minutes` south of `DAD`). Most pre-booked private car operators let you add a **60 to 90-minute sightseeing stop at Marble Mountains** for an extra **`100,000 to 150,000 VND` (`~$4–$6 USD`)** while the driver watches your luggage in the locked car.
 
 ### How far is My Khe Beach from Da Nang Airport (`DAD`)?
-**My Khe Beach (`Biển Mỹ Khê`)** and the **An Thuong (`An Thượng`)** expat/traveler neighborhood are only **`5.5 to 6.5 kilometers` (`12 to 15 minutes`)** east of Da Nang Airport across the Han River, costing **`85,000 to 125,000 VND` (`~$3.40–$5.00 USD`)** via GrabCar or Xanh SM.
+**My Khe Beach (`Biển Mỹ Khê`)** and the **An Thuong (`An Thượng`)** expat/traveler neighborhood are only **`5.5 to 6.5 kilometers` (`12 to 15 minutes`)** east of Da Nang Airport across the Han River, costing **`85,000 to 125,000 VND` (`~$3.40–$5.00 USD`)** via GrabCar or Xanh SM. For full door-to-door flight, train, and bus timing from either hub city, read our [Hanoi to Hoi An](/plan/hanoi-to-hoi-an-transport/) and [Ho Chi Minh City to Hoi An transport guides](/plan/ho-chi-minh-city-to-hoi-an-transport/).
