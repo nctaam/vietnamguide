@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1467
+word_count: 1483
 ---
 # Where to Stay in Cao Bang (2026): City vs Waterfall
 
@@ -92,6 +92,8 @@ Immediately east of **Ma Phuc Pass** in **Quang Uyen (35 km from Cao Bang City)*
 ---
 
 Consult [Where to Stay in Bac Ha (2026): Town vs Village Stays](/destinations/where-to-stay-in-bac-ha/), [Hanoi to Cao Bang Transport (2026): Limousine & Bus](/plan/hanoi-to-cao-bang-transport/), and [Cao Bang Travel Guide: Ban Gioc Waterfall & Loop Routes](/destinations/cao-bang-travel-guide/) for neighboring fares, timetables, and neighborhood comparisons.
+
+Compare sleeping in Khuoi Ky village right beside the cascades in our [Ban Gioc Waterfall guide](/destinations/ban-gioc-waterfall-guide/).
 
 ## Frequently Asked Questions
 

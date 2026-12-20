@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1781
+word_count: 1797
 ---
 # Da Nang vs Hoi An: Which Central Vietnam Base Is Better?
 
@@ -240,6 +240,8 @@ Use this structured breakdown to make an informed choice based on your party and
    - You want a dynamic, non-touristy urban energy with craft breweries, rooftop lounges, and massive local seafood markets.
 
 ---
+
+Plan a half-day stop halfway between both cities using our [Marble Mountains and Son Tra guide](/destinations/marble-mountains-son-tra-da-nang-guide/).
 
 ## Frequently Asked Questions
 

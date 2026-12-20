@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1712
+word_count: 1729
 ---
 # Phu Quoc Itinerary (2026-2027): 4 to 5-Day Island Plan
 
@@ -80,6 +80,8 @@ Use your last morning for an unhurried `07:30` beach swim, iced Vietnamese coffe
 
 - **Flying Out (`PQC`):** Arrive `90 minutes` prior for domestic flights to Ho Chi Minh City (`55 min`), Hanoi (`2h10`), or Da Nang (`1h45`), and `2.5 hours` prior for direct international flights (Seoul, Taipei, Kuala Lumpur, Bangkok, Singapore).
 - **Ferry to the Mekong Delta (`Bai Vong Pier`, `14 km` east of Duong Dong):** **Superdong** and **Phu Quoc Express** high-speed catamarans connect Bai Vong Pier to **Ha Tien** (`1 hour 15 minutes`, Superdong Eco **`230,000 VND`**; Phu Quoc Express Eco **`216,000–250,000 VND`**) or **Rach Gia** (`2 hours 30 minutes`, **`315,000–340,000 VND`**). Pair sea crossings with our [Rach Gia to Phu Quoc ferry guide](/plan/rach-gia-to-phu-quoc-ferry/), [Ha Tien to Phu Quoc ferry guide](/plan/ha-tien-to-phu-quoc-ferry/), and [Phu Quoc travel guide](/destinations/phu-quoc-travel-guide/), or compare island alternatives in [Con Dao vs Phu Quoc](/compare/con-dao-vs-phu-quoc/) and [Phu Quoc vs Nha Trang](/compare/phu-quoc-vs-nha-trang/).
+
+Extend Phu Quoc into a multi-island winter or shoulder-season route with our [Vietnam beach and island itinerary](/itineraries/vietnam-beach-island-itinerary/).
 
 ## Frequently Asked Questions
 

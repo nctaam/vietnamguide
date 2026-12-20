@@ -6,8 +6,8 @@ description: "Authoritative Hue Imperial City guide: decide whether Hue deserves
 travel_cluster: "central_heritage"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 9
-word_count: 1889
+reading_time_minutes: 10
+word_count: 1907
 ---
 # Hue Imperial City Guide: How to Visit Without Rushing
 
@@ -98,6 +98,8 @@ Situated 7 km to 14 km southwest of the Citadel along the Perfume River hills, t
 
 - **Use One-Way Citadel Footpaths:** Enter via southern Ngo Mon Gate on Đường 23 Tháng 8 and exit via northern Hien Nhon Gate or eastern Hoa Binh Gate so you never backtrack across unshaded 400 m brick courtyards.
 - **Carry 1.5 Liters of Electrolytes:** Between May and August, humidity and radiant brick temperatures reach 39°C; buy chilled mineral water (10,000 VND / $0.40) at the Dien Tho Residence pavilion.
+
+Plan your southbound exit over Lang Co Lagoon and `496 m` Hai Van Quan in our [Hai Van Pass guide](/destinations/hai-van-pass-guide/).
 
 ## Frequently Asked Questions About Visiting Hue Imperial City
 

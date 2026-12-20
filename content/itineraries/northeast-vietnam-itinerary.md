@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1995
+word_count: 2011
 ---
 # Northeast Vietnam Itinerary (2026): 5 to 7-Day Ba Be, Cao Bang & Ha Giang Loop
 
@@ -133,6 +133,8 @@ If you have seven days, link Cao Bang directly into the Ha Giang UNESCO Global G
 ---
 
 Check [Hanoi to Cao Bang Transport (2026): Limousine & Bus](/plan/hanoi-to-cao-bang-transport/), [Where to Stay in Cao Bang (2026): City vs Waterfall](/destinations/where-to-stay-in-cao-bang/), and [Hanoi to Ba Be Lake Transport (2026): Bus & Transfers](/plan/hanoi-to-ba-be-transport/) before booking overnight rooms or intercity tickets along this corridor.
+
+Plan your morning arrival and Khuoi Ky Stone Village overnight using our [Ban Gioc Waterfall guide](/destinations/ban-gioc-waterfall-guide/).
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1397
+word_count: 1416
 ---
 # Da Nang to Hue Train vs Car (2026): Hai Van Pass Route & Cost Comparison
 
@@ -114,6 +114,8 @@ Ever since the `6.28-kilometer` **Hai Van Road Tunnel** opened inside the mounta
 ---
 
 Consult [Central Vietnam Itinerary (2026): 5 to 7-Day Route](/itineraries/central-vietnam-itinerary/), [Hoi An vs Hue: Which Central Vietnam Stop Is Better?](/compare/hoi-an-vs-hue/), and [Hue to Hoi An: Train, Car, Bus & Hai Van Pass](/plan/hue-to-hoi-an-transport/) for neighboring fares, timetables, and neighborhood comparisons.
+
+Compare every stop along the `21 km` ridge, Easy Rider luggage vans, and `HD1–HD4` rail seats in our [Hai Van Pass guide](/destinations/hai-van-pass-guide/).
 
 ## Frequently Asked Questions
 

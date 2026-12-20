@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1370
+word_count: 1387
 ---
 # Vietnam Luxury Travel Guide (2026-2027): Resorts, Rail & Costs
 
@@ -75,6 +75,8 @@ High-end travel across Vietnam runs noticeably smoother when you book through th
 - **Clear Tipping Benchmarks at Five-Star Properties:** High-end Vietnamese resorts and Michelin-starred restaurants already apply **`5%` service charge plus `8%–10%` VAT** on room and dining bills, so aggressive `20%` Western tipping is never expected. For genuinely attentive personal service, discrete cash envelopes in crisp VND notes are warmly appreciated: **`200,000–300,000 VND` (`$7.70–$11.55 USD`) per day** for a dedicated private driver, **`400,000–600,000 VND` (`$15.40–$23.10 USD`) per day** for an expert private cultural guide, **`150,000–250,000 VND` (`$5.75–$9.60 USD`)** for a `90-minute` five-star spa therapist, and **`300,000–500,000 VND` (`$11.55–$19.25 USD`)** at checkout for an attentive resort villa host or cruise butler.
 
 Compare design-led stays across every region inside our [best boutique hotels and resorts in Vietnam guide](/destinations/best-boutique-hotels-resorts-vietnam/).
+
+Planning a newlywed escape with pool villas and Lan Ha Bay suites? See our [Vietnam honeymoon itinerary](/itineraries/vietnam-honeymoon-itinerary/).
 
 ## Frequently Asked Questions
 

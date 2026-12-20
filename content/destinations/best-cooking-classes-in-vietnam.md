@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1353
+word_count: 1366
 ---
 # Best Cooking Classes in Vietnam (2026-2027): Costs & Cities
 
@@ -74,6 +74,8 @@ Avoid tourist-trap disappointment by verifying five concrete criteria in the cla
 3. **Skip Forced Add-On Detours:** If a Hoi An listing charges `750,000 VND` (`$28.85 USD`) and includes "hotel pickup + `45-minute` coconut basket boat + market tour + `4` dishes," expect rushed `35-minute` assembly-line cooking. Book a dedicated culinary school where **>= `2 hours`** happen at the stove.
 4. **Menu Selection vs. Fixed Set:** Top boutique kitchens (like **Green Bamboo in Hoi An**, `~1,300,000 VND`) let every guest choose a different signature dish from a `30-item` menu so a small group cooks and shares `6–8` distinct Vietnamese plates together.
 5. **Take-Home Recipe Booklet & Ingredient Substitutes:** Good instructors hand out printed or PDF recipe sheets listing exact **Western supermarket substitutes** (e.g., swapping sawtooth coriander for cilantro + lime zest, or finding genuine high-protein fish sauce brands abroad). Explore regional flavors first in our [Vietnam street food guide](/destinations/vietnam-street-food-guide/).
+
+Build hands-on cooking schools into a full `12-day` route via our [Vietnam food itinerary](/itineraries/vietnam-food-itinerary/).
 
 ## Frequently Asked Questions
 

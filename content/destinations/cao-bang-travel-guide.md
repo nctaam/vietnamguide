@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 13
-word_count: 2543
+word_count: 2560
 ---
 # Cao Bang Travel Guide: Ban Gioc Waterfall & Loop Routes
 
@@ -156,6 +156,8 @@ CAO BANG UNESCO GEOPARK 3-DAY MOTORBIKE CIRCUIT (295 KM)
 ---
 
 Pair this section with [Where to Stay in Cao Bang (2026): City vs Waterfall](/destinations/where-to-stay-in-cao-bang/), [Hanoi to Cao Bang Transport (2026): Limousine & Bus](/plan/hanoi-to-cao-bang-transport/), and [Northeast Vietnam Itinerary (2026): 5-7 Day Scenic Loop](/itineraries/northeast-vietnam-itinerary/) when finalizing your itinerary and local transfers.
+
+Review the updated `40,000 VND` entry tariff, `50,000 VND` bamboo rafts, and Nguom Ngao Cave inside our [Ban Gioc Waterfall guide](/destinations/ban-gioc-waterfall-guide/).
 
 ## Frequently Asked Questions
 

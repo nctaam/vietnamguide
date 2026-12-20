@@ -6,8 +6,8 @@ description: "30 days in Vietnam itinerary: full north-to-south 1-month route us
 travel_cluster: "national_circuit"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1494
+reading_time_minutes: 8
+word_count: 1510
 ---
 # 30 Days in Vietnam Itinerary (2026-2027): The Complete 1-Month North-to-South Route
 
@@ -66,6 +66,8 @@ Because Vietnam spans `15 degrees` of latitude, no single 30-day window delivers
 - **October – November Typhoon Pivot:** If a tropical storm floods Hoi An's Bach Dang riverfront or temporarily halts Phong Nha Water Cave, shift `2 nights` away from the Central Coast into **Pu Luong / Cao Bang** (dry northern autumn) or down to **Da Lat and Phu Quoc** (transitioning dry). Domestic flights between `HAN`, `DAD`, `DLI`, and `SGN` (`1,100,000–2,000,000 VND`) make last-minute weather pivots easy.
 - **Cash, Cards & Laundry Rhythm Across 30 Days:** Carry two bank cards (one debit for zero-fee **VPBank ATM** withdrawals up to `10,000,000 VND` per transaction, plus one backup credit card for hotels, `Metro Line 1`, Grab, and flights). Wash clothes every `5 to 6 days` at family-run laundry shops (`25,000–35,000 VND/kg`, returned folded in `24 hours`) rather than carrying `20 kg` of shirts across `10` different buses and sleeper trains.
 - **2027 Holiday & Airport Check:** Avoid domestic trunk trains and flights during peak **Tet Lunar New Year (`February 4–10, 2027`)** unless booked `60–90 days` ahead, and verify whether your outbound Saigon international flight after **March 28, 2027** departs from urban `SGN` or eastern **Long Thanh (`LTH`, `45 km`)**.
+
+Prefer fewer hotel checkouts and `4–5` nights per base? Compare pacing in our [slow travel Vietnam itinerary](/itineraries/slow-travel-vietnam-itinerary/).
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1547
+word_count: 1563
 ---
 # Hue to Hoi An: Train, Car, Bus & Hai Van Pass
 
@@ -82,6 +82,8 @@ If you are traveling solo on a budget or visiting during heavy October–Novembe
 ---
 
 Check [Quy Nhon to Hoi An Transport (2026): Train, Bus & Car](/plan/quy-nhon-to-hoi-an-transport/), [Hoi An vs Hue: Which Central Vietnam Stop Is Better?](/compare/hoi-an-vs-hue/), and [Central Vietnam Itinerary (2026): 5 to 7-Day Route](/itineraries/central-vietnam-itinerary/) before booking overnight rooms or intercity tickets along this corridor.
+
+Avoid dark tunnel buses and pick the best coastal crossing with our [Hai Van Pass guide](/destinations/hai-van-pass-guide/).
 
 ## Frequently Asked Questions (FAQ)
 

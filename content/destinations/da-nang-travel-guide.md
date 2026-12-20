@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 20
-word_count: 3998
+word_count: 4018
 ---
 # Da Nang Travel Guide: Beaches, City Base & Day Trips
 
@@ -168,6 +168,8 @@ Da Nang International Airport (`DAD`) is the most centrally located major airpor
    * **DAD Airport Directly to Hoi An Ancient Town (30 km, 45 mins)**: **320,000 VND to 400,000 VND ($12.80 to $16.00 USD)** by GrabCar, or **280,000 VND to 350,000 VND ($11.20 to $14.00 USD)** via a pre-booked hotel sedan.
 
 ---
+
+Combine Da Nang's limestone cave pagodas and `67 m` Lady Buddha in one loop with our [Marble Mountains and Son Tra guide](/destinations/marble-mountains-son-tra-da-nang-guide/).
 
 ## Frequently Asked Questions About Visiting Da Nang
 

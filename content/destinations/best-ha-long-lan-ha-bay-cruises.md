@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-12-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1380
+word_count: 1396
 ---
 # Best Ha Long & Lan Ha Bay Cruises (2026-2027): Tiers & Fees
 
@@ -72,6 +72,8 @@ Between **July and September**, tropical depressions occasionally trigger **Quan
 1. **Demand a Written Weather-Cancellation Policy Before Paying:** Reputable operators issue a **`100%` refund** (minus any consumed lunch or Hanoi transfer cost if you already drove to port) or offer free date rescheduling when port authorities cancel departures. Never book a non-refundable third-party voucher that retains `50%` during port closures.
 2. **Verify Vessel Hull Year & Real Cabin Count:** Ask for the ship's exact **launch/refurbishment year** (`2019–2026` steel hulls run quieter generators and wider balconies than aging wooden boats) and **total cabin count** (`18–32` cabins balances stability with peaceful dining; avoid `50–100+` cabin party mega-boats if seeking calm scenery). Request an upper-deck or bow-facing cabin away from lower-deck engine vibrations and anchoring chains if you are a light sleeper, and confirm whether kayaks are included at `0 VND` or billed separately.
 3. **Avoid Fake "Halong Bay" Street-Agency Resellers in Hanoi Old Quarter:** Cross-check the exact vessel name on recent independent reviews (`2025–2026` dates only) and confirm in writing whether your confirmed quote includes **Hanoi round-trip limousine, all bay/port permits (`610,000 VND`), kayaking, and VAT**. Check dietary notes (`vegetarian`, `vegan`, `Halal`, `gluten-free`, `nut allergies`) at least `48 hours` before boarding because kitchen galleys load fresh provisions onto boats once daily at `09:00 AM` at Tuan Chau and Ha Long piers. Pair your booking with our [Ha Long Bay travel guide](/destinations/ha-long-bay-travel-guide/) and [Ninh Binh vs Ha Long Bay comparison](/compare/ninh-binh-vs-ha-long-bay/).
+
+Pair a private-balcony Lan Ha Bay vessel with coastal pool villas in our [Vietnam honeymoon itinerary](/itineraries/vietnam-honeymoon-itinerary/).
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1406
+word_count: 1422
 ---
 # Best Things to Do in Sapa (2026): Muong Hoa Valley Treks, Fansipan Cable Car, O Quy Ho Pass & Villages
 
@@ -94,6 +94,8 @@ Wake up above the rice terraces in **Ta Van**, hike `2 hours` through the bamboo
 ---
 
 Use [Sapa Trekking Routes Guide: Trails, Difficulty & Maps (2026)](/plan/sapa-trekking-routes-guide/), [Sapa Travel Guide: Terraces, Trekking and Softer Travel](/destinations/sapa-travel-guide/), and [Sapa Trekking Guided vs Self-Guided: Mountain Route Guide](/plan/sapa-trekking-guided-vs-self-guided/) alongside these rates to verify onward transport and base options.
+
+Compare the `15-minute` cable car with the guided Tram Ton trek in our [Fansipan Cable Car guide](/destinations/fansipan-cable-car-guide/).
 
 ## Frequently Asked Questions (FAQ)
 

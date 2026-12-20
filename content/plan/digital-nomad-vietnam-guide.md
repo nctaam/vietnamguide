@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1375
+word_count: 1390
 ---
 # Digital Nomad Vietnam Guide (2026-2027): Visas, Hubs & Costs
 
@@ -65,6 +65,8 @@ Budgeting accurately across housing, utilities, health coverage, and `90-day` vi
 - **Smooth `90-Day` Visa Exit Planning:** Start preparing your next `90-day` e-Visa exit **`10 days` before expiry**. Flying `DAD -> Kuala Lumpur` (`2h50`, `$95–$160 USD` round-trip) or `SGN -> Bangkok` (`1h30`, `$100–$170 USD` round-trip) for a five-day change of scenery while your new **`$25 USD` e-Visa** processes at `https://evisa.gov.vn` (`3–5` working days) beats cramped same-day land border runs by miles. Before leaving for any regional visa hop, notify your serviced-apartment host so they pause cleaning while keeping your luggage securely locked, verify your passport still carries at least two blank pages plus six months validity, and check seasonal airline sales three weeks ahead so return flights stay under `$140 USD` total. Keeping digital copies of your tenancy contract, landlord residence registration receipt, and valid international medical insurance inside a cloud folder makes every quarterly reentry calm, predictable, and trouble-free.
 
 Pair fiber workspace Wi-Fi with a high-speed backup line from our [best eSIM for Vietnam guide](/plan/best-esim-for-vietnam/).
+
+Turn a monthly workation into an overland rail-and-cafe route with our [slow travel Vietnam itinerary](/itineraries/slow-travel-vietnam-itinerary/).
 
 ## Frequently Asked Questions
 

@@ -6,8 +6,8 @@ description: "Hanoi to Cao Bang transport guide: VIP limousine vans, overnight s
 travel_cluster: "far_north_frontier"
 last_verified: "2026-10-25"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1491
+reading_time_minutes: 8
+word_count: 1509
 ---
 # Hanoi to Cao Bang Transport (2026): Limousine & Bus
 
@@ -164,6 +164,8 @@ Cao Bang City is the main logistical transit point. The majestic **Ban Gioc Wate
 ---
 
 Pair this section with [Where to Stay in Cao Bang (2026): City vs Waterfall](/destinations/where-to-stay-in-cao-bang/), [Ha Giang to Cao Bang Transport (2026): Bus vs Van](/plan/ha-giang-to-cao-bang-transport/), and [Northeast Vietnam Itinerary (2026): 5-7 Day Scenic Loop](/itineraries/northeast-vietnam-itinerary/) when finalizing your itinerary and local transfers.
+
+Once you reach Cao Bang City, follow local Bus `#07` and private-car steps in our [Ban Gioc Waterfall guide](/destinations/ban-gioc-waterfall-guide/).
 
 ## Frequently Asked Questions (FAQ)
 

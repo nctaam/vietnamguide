@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2226
+word_count: 2240
 ---
 # Hue Street Food Guide: 9 Essential Dishes & Stalls (2026)
 
@@ -176,6 +176,8 @@ Follow this chronological routing sequence to sample 8 dishes across Hue with mi
 ---
 
 Check [Hoi An vs Hue: Which Central Vietnam Stop Is Better?](/compare/hoi-an-vs-hue/), [Best Things to Do in Hue: What Is Actually Worth Your Time](/destinations/best-things-to-do-in-hue/), and [Hoi An Street Food Guide: 9 Essential Dishes & Stalls (2026)](/destinations/hoi-an-street-food-guide/) before booking overnight rooms or intercity tickets along this corridor.
+
+Link Hue's royal bowls with Hanoi and Saigon kitchens inside our [Vietnam food itinerary](/itineraries/vietnam-food-itinerary/).
 
 ## Frequently Asked Questions
 

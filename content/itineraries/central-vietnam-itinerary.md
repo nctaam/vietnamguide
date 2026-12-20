@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1862
+word_count: 1877
 ---
 # Central Vietnam Itinerary (2026): The 5 to 7-Day Heritage Route
 
@@ -164,6 +164,8 @@ Travelers linking northern cave systems in [Phong Nha](/destinations/phong-nha-t
 | **Stage 4: Da Nang → Hoi An Ancient Town & My Son Sanctuary** | `30 km` south to Hoi An (`+45 km` west to My Son) | `40–45 mins` to Hoi An (`55–60 mins` to My Son) | **Da Nang ↔ Hoi An GrabCar**: `320,000–380,000 VND` (`$12.80–$15.20 USD`) or shared shuttle `150,000 VND` (`$6.00 USD`) | **Hoi An Old Town Ticket**: `120,000 VND` (`$4.80 USD`); **My Son Sanctuary**: `150,000 VND` (`$6.00 USD`, includes electric shuttle across `2 km` valley trail) |
 
 ---
+
+Map private cars, licensed Easy Riders, and `207,000–234,000 VND` Heritage Trains inside our [Hai Van Pass guide](/destinations/hai-van-pass-guide/).
 
 ## Frequently Asked Questions
 

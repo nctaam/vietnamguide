@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1432
+word_count: 1446
 ---
 # How Many Days Do You Need in Vietnam? (2026-2027 Decision Guide)
 
@@ -86,6 +86,8 @@ Vietnam does not share one uniform dry season. Before locking flight dates, alig
 4. **Traveling Over Tet Lunar New Year Without Buffers:** In **2027**, Tet Day 1 falls on **February 6, 2027** (public holiday February 4–10, 2027). Domestic airfares double (`2,500,000–4,200,000 VND`), trains sell out 30 to 60 days ahead, and family-run restaurants close for 3 to 5 days. Read our [Tet in Vietnam travel guide](/plan/tet-in-vietnam-travel-guide/) and price your exact daily budget on our [Vietnam travel cost calculator](/plan/vietnam-travel-cost/).
 
 > **Visa Window Check:** Passport holders from 24 countries (including UK, France, Germany, Italy, Spain, Japan, South Korea, and expanded 2025 European nations under Resolutions 44/NQ-CP and 229/NQ-CP) receive **45 days visa-free**; all nationalities worldwide qualify online at `evisa.gov.vn` for a **90-day e-Visa** (`$25 USD` single / `$50 USD` multiple). Confirm exact entry rules in our [Vietnam e-Visa guide](/plan/vietnam-evisa/).
+
+If you have `21–28` days and dislike rushing airports, read our [slow travel Vietnam itinerary](/itineraries/slow-travel-vietnam-itinerary/).
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1378
+word_count: 1393
 ---
 # Vietnam Street Food Guide (2026-2027): 18 Essential Regional Dishes
 
@@ -79,6 +79,8 @@ Mastering a handful of ordering words and matching your meals to each city's rea
 **Understanding Vietnamese Coffee Culture & Dessert Stalls (*Chè*):** Street eating in Vietnam pairs naturally with sidewalk coffee and sweet evening dessert bowls. Traditional Robusta coffee drips slowly through an aluminum *phin* filter (`5 to 7 minutes`) over thick sweetened condensed milk (*cà phê sữa đá*, `20,000–35,000 VND`), creamy whipped egg foam in Hanoi (*cà phê trứng*, `35,000–55,000 VND`), salted cream in Hue (*cà phê muối*, `20,000–35,000 VND`), or blended coconut slush (*cà phê cốt dừa*, `45,000–60,000 VND`). After dinner, look for glass counters lined with colorful trays of lotus seeds, mung beans, pandan jelly, pomelo rind, and roasted peanuts serving chilled ***chè*** sweet soups (`20,000–35,000 VND` per glass). Because street coffee packs twice the caffeine of standard Arabica espresso, order *bạc xỉu* (extra milk, light coffee) if you want an afternoon treat without staying wide awake past midnight. Sampling regional bowls across morning markets, neighborhood alleys, and late-night grills gives you a direct window into everyday Vietnamese hospitality at a tiny fraction of formal restaurant prices.
 
 Turn market tastings into home kitchen skills using our [best cooking classes in Vietnam guide](/destinations/best-cooking-classes-in-vietnam/).
+
+Sequence every regional noodle bowl, market tour, and Michelin table in our [Vietnam food itinerary](/itineraries/vietnam-food-itinerary/).
 
 ## Frequently Asked Questions
 

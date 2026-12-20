@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1572
+word_count: 1585
 ---
 # Vietnam Luxury Itinerary (2026-2027): 10 to 14-Day Route
 
@@ -75,6 +75,8 @@ Take a `1-hour-10-minute` flight into **Tan Son Nhat (`SGN`, Terminal T3 for Vie
 - **Seamless Departure:** Book **SGN T2 Departure VIP Fast-Track (`$50–$70 USD/pax`)** to bypass peak evening immigration queues, and verify seasonal weather alignment across all three zones with our [best time to visit Vietnam guide](/plan/best-time-to-visit-vietnam/) and [14-day Vietnam itinerary](/itineraries/14-days-in-vietnam/).
 
 Verify nightly rate tiers and direct-booking perks in our [best boutique hotels and resorts in Vietnam guide](/destinations/best-boutique-hotels-resorts-vietnam/).
+
+Tailor your romantic suite pacing and honeymoon perks inside our [Vietnam honeymoon itinerary](/itineraries/vietnam-honeymoon-itinerary/).
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1598
+word_count: 1615
 ---
 # Best Islands in Vietnam: Phu Quoc, Con Dao, Cat Ba, and More
 
@@ -100,3 +100,5 @@ Nam Du Archipelago (`65 km` offshore from Rach Gia in An Giang Province, formerl
 
 ### Where should I go next to plan my island trip?
 Compare our head-to-head [Con Dao vs. Phu Quoc Guide](/compare/con-dao-vs-phu-quoc/), review our [Ly Son vs. Cham Islands Guide](/compare/ly-son-vs-cham-islands/), or check ferry schedules in our [Rach Gia to Phu Quoc Ferry Guide](/plan/rach-gia-to-phu-quoc-ferry/) and [Hanoi to Cat Ba Island Transport Guide](/plan/hanoi-to-cat-ba-island-transport/).
+
+Chain Vietnam's top islands by monsoon season and ferry links inside our [Vietnam beach and island itinerary](/itineraries/vietnam-beach-island-itinerary/).

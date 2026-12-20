@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1473
+word_count: 1487
 ---
 # Sa Pa vs Ha Giang (2026): Terraced Trekking & Fansipan vs Karst Motorbike Loop
 
@@ -109,6 +109,8 @@ Both regions are home to distinct upland minority communities, yet the way you e
 ---
 
 Pair this section with [Vietnam Rice Terraces Guide: Sapa, Mu Cang Chai & More](/compare/vietnam-rice-terraces-guide/), [Where to Stay in Ha Giang (2026): Loop Bases & Stays](/destinations/where-to-stay-in-ha-giang/), and [Sapa to Ha Giang Transport (2026): Bus vs Limousine](/plan/sapa-to-ha-giang-transport/) when finalizing your itinerary and local transfers.
+
+Weighing Sa Pa's `3,143 m` summit access? Read exact `2026–2027` rates in our [Fansipan Cable Car guide](/destinations/fansipan-cable-car-guide/).
 
 ## Frequently Asked Questions (FAQ)
 
