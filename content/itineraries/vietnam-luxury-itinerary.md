@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1555
+word_count: 1572
 ---
 # Vietnam Luxury Itinerary (2026-2027): 10 to 14-Day Route
 
@@ -73,6 +73,8 @@ Take a `1-hour-10-minute` flight into **Tan Son Nhat (`SGN`, Terminal T3 for Vie
 - **Day 13: Private Speedboat to Cu Chi Tunnels & Contemporary Art:** Skip the `2.5-hour` highway bus crawl by boarding a **private luxury wooden speedboat (`$420–$550 USD` charter for two)** from **Bach Dang Wharf** at `07:30`, skimming `75 minutes` up the Saigon River with tropical fruit and chilled towels to arrive at **Ben Dinh or Ben Duoc Cu Chi Tunnels (`135,000 VND` foreign adult tariff at Ben Dinh)** before tour groups land. Return by `13:30` for an afternoon visit to **The Factory Contemporary Arts Centre** or **Independence Palace (`40,000 VND` main / `80,000 VND` combo)** and **War Remnants Museum (`60,000 VND`)**.
 - **Farewell Dining:** Book **Anan Saigon** (`89 Ton That Dam`, 1 Michelin Star, Chef Peter Cuong Franklin's modern tasting menu inside a historic wet market, `2,400,000–3,200,000 VND` per guest) or **Akuna** (`Le Meridien`, 1 Michelin Star), followed by craft cocktails overlooking the illuminated riverfront.
 - **Seamless Departure:** Book **SGN T2 Departure VIP Fast-Track (`$50–$70 USD/pax`)** to bypass peak evening immigration queues, and verify seasonal weather alignment across all three zones with our [best time to visit Vietnam guide](/plan/best-time-to-visit-vietnam/) and [14-day Vietnam itinerary](/itineraries/14-days-in-vietnam/).
+
+Verify nightly rate tiers and direct-booking perks in our [best boutique hotels and resorts in Vietnam guide](/destinations/best-boutique-hotels-resorts-vietnam/).
 
 ## Frequently Asked Questions
 

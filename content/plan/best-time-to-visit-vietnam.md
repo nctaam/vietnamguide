@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1940
+word_count: 1954
 ---
 # Best Time to Visit Vietnam (2026): Month-by-Month Weather, Regions & Route Pivots
 
@@ -127,6 +127,8 @@ Vietnam's statutory holidays create sharp spikes in transport pricing and hotel 
 ---
 
 Check [Best Places to Visit in Vietnam: Where to Go First](/destinations/best-places-to-visit-vietnam/), [North vs Central vs South Vietnam: Where to Go First](/compare/north-central-south-vietnam/), and [Vietnam in December: Weather and Best Routes](/plan/vietnam-in-december/) before booking overnight rooms or intercity tickets along this corridor.
+
+Cross-check **Tet `Feb 4–10, 2027`** and national holiday closures inside our [Vietnam etiquette and 2027 festivals calendar](/plan/vietnam-etiquette-festivals-calendar/).
 
 ## Frequently Asked Questions (2026)
 

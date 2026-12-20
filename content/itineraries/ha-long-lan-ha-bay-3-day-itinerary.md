@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1519
+word_count: 1538
 ---
 # Ha Long & Lan Ha Bay 3-Day Itinerary (2026-2027): Deep-Bay 3D2N Cruise vs Cat Ba Hybrid
 
@@ -76,6 +76,8 @@ Two ships advertising "5-Star 3D2N Luxury" at `$220 USD` vs `$420 USD` deliver v
 2. **Real Day-2 Excursion Boat Quality:** On a true `3D2N` voyage, the main mother ship returns toward harbor on Day 2 morning to swap `2D1N` guests while `3D2N` passengers board a smaller day boat (`08:30–16:00`). Ask your operator explicitly whether Day 2 uses their own private wooden/steel day vessel (serving hot plated lunch) or merges you onto a crowded third-party Cat Ba tour boat.
 3. **Beverage Tabs, Plastic Ban & Gratuities:** Under Quang Ninh's strict **Single-Use Plastic Ban**, do not carry disposable plastic water bottles (`<1.5L`) onto the pier; ships provide chilled glass carafes in cabins. Budget **`600,000–1,400,000 VND` (`$23–$54 USD`)** extra per couple across 3 days for sunset cocktails (`130,000–180,000 VND`), cold beers (`65,000–85,000 VND`), and voluntary crew gratuities (`150,000–250,000 VND` per guest per night placed into the reception tip box on Day 3 morning).
 4. **Mainland Backup if Weather Hits:** If fog or storm swells hold boats at anchor for half a day, Bai Chay's **Sun World Queen Cable Car (`380,000 VND`)** and Hon Gai's black-glass **Quang Ninh Museum (`40,000 VND`)** offer rewarding dry-land hours just `10 to 15 minutes` from port.
+
+Select the right steel-hulled ship and pier transfer inside our [best Ha Long and Lan Ha Bay cruises guide](/destinations/best-ha-long-lan-ha-bay-cruises/).
 
 ## Frequently Asked Questions
 

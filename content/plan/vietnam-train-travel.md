@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1717
+word_count: 1738
 ---
 # Vietnam Train Travel: 2026 Reunification Express, Sleeper Cabins & Scenic Routes
 
@@ -84,6 +84,8 @@ Rather than riding all 1,726 km from Hanoi to Saigon nonstop (33 hours), smart i
 ---
 
 Use [Vietnam Luxury Trains: SJourney & The Vietage Guide](/plan/vietnam-luxury-trains-sjourney-vietage-guide/), [Vietnam Night Train Safety Tips (2026): Sleeper Berths](/plan/vietnam-night-train-safety-tips/), [Da Nang to Hue Train vs Car: Hai Van Pass Guide (2026)](/itineraries/da-nang-to-hue-train-vs-car/), and [Hoi An vs Hue: Which Central Vietnam Stop Is Better?](/compare/hoi-an-vs-hue/) alongside these rates to verify onward transport and base options.
+
+Troubleshoot foreign Visa/Mastercard OTP checkouts on `dsvn.vn` vs. Baolau and 12Go in our [booking trains, buses and flights in Vietnam guide](/plan/booking-trains-buses-flights-vietnam-guide/).
 
 ## Frequently Asked Questions
 

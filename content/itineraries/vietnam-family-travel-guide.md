@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2167
+word_count: 2185
 ---
 # Vietnam Family Travel Guide (2026): Route & Kid Advice
 
@@ -163,6 +163,8 @@ Vietnamese cuisine is naturally fresh, minimally processed, and rarely fiery unl
 ---
 
 Use [Tap Water in Vietnam: Drinking, Ice, Brushing Teeth (2026)](/plan/tap-water-in-vietnam/), [UNESCO Heritage Sites in Vietnam: 2026 Route Guide](/destinations/unesco-heritage-sites-vietnam/), and [Vietnam Night Train Safety Tips (2026): Sleeper Berths](/plan/vietnam-night-train-safety-tips/) alongside these rates to verify onward transport and base options.
+
+Traveling with grandparents or reduced-mobility family members? Plan smooth private-MPV routes with our [accessible travel in Vietnam guide](/plan/accessible-travel-vietnam/).
 
 ## Frequently Asked Questions
 

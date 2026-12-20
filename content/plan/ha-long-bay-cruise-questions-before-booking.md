@@ -6,8 +6,8 @@ description: "Ask these crucial Ha Long Bay cruise questions before booking: por
 travel_cluster: "ha_long_bay"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 8
-word_count: 1690
+reading_time_minutes: 9
+word_count: 1709
 ---
 # 10 Ha Long Bay Cruise Questions to Ask Before Booking (2026): Lan Ha vs Bai Tu Long, Hidden Fees & Hull Safety
 
@@ -112,6 +112,8 @@ On modern steel ships (`Stellar of the Seas`, `Capella`, `Orchid`, `Mon Cheri`, 
 - **Flying out of Hanoi (`HAN`) on Disembarkation Day?**: Never book a domestic flight departing Noi Bai before **`17:30`** or an international flight before **`18:30`** on the day your cruise ends.
 
 ---
+
+See current `2026–2027` cabin rates and vessel tiers side-by-side in our [best Ha Long and Lan Ha Bay cruises guide](/destinations/best-ha-long-lan-ha-bay-cruises/).
 
 ## Frequently Asked Questions (FAQ)
 

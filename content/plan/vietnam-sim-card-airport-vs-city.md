@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1917
+word_count: 1934
 ---
 # Vietnam SIM Card: Airport vs City Stores Guide (2026)
 
@@ -128,6 +128,8 @@ Before buying a data-only eSIM, consider your app setup. Review our [Vietnam Tra
 4. **Top-Up and Extension After `30 Days`:** Extending your stay on a `90-day` e-Visa? Do not buy a new SIM card. Open the *My Viettel* or *My VNPT* app, purchase a `100,000 VND` (`$4.00 USD`) top-up scratch card at any Circle K or WinMart convenience shop, and dial `*100*<PIN_CODE>#` to reload. Your existing `30-day` data bundle will automatically renew at midnight without another store visit.
 
 ---
+
+For pre-flight QR plans that activate before customs, compare carriers inside our [best eSIM for Vietnam guide](/plan/best-esim-for-vietnam/).
 
 ## Frequently Asked Questions (2026)
 

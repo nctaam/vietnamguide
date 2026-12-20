@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1676
+word_count: 1694
 ---
 ## Quick Verdict: Should You Visit Vietnam in February?
 
@@ -78,6 +78,8 @@ During the 10-day Tết window, operating restaurants, private drivers, and tour
 - **Prepare Crisp Red Envelopes (*Lì Xì*):** Keep crisp 20,000 VND ($0.80 USD), 50,000 VND ($2.00 USD), and 100,000 VND ($4.00 USD) polymer bills inside red envelopes (*phong bao lì xì*, 15,000 VND / $0.60 USD per pack at Phố Hàng Mã) to tip hotel housekeepers, cruise stewards, and drivers on Mùng 1 through Mùng 3.
 - **Observe First-Visitor Etiquette (*Xông Đất*) and Dress Codes:** Never enter a private home uninvited on Mùng 1 morning, as the first visitor sets the household's luck for 12 months. When visiting Ngọc Sơn Temple (50,000 VND / $1.95 USD entry) or Chùa Vĩnh Nghiêm, wear bright red, yellow, or pastel shirts covering shoulders and knees, avoiding all-black or all-white mourning attire.
 - **Use Buddhist Pagodas and Convenience Chains for Holiday Meals:** During Mùng 1 and Mùng 2, 24-hour Circle K and FamilyMart stores stock steamed buns (25,000 VND / $1.00 USD) and water (10,000 VND / $0.40 USD), while vegetarian kitchens (*cơm chay*) near Buddhist temples serve hot lunches for 50,000 VND ($2.00 USD); see our [Vegetarian in Vietnam](/plan/vietnam-vegetarian-travel-guide/) resource.
+
+Review day-by-day **Tet `Feb 4–10, 2027`** shop closures, flower streets, and tipping norms in our [Vietnam etiquette and 2027 festivals calendar](/plan/vietnam-etiquette-festivals-calendar/).
 
 ## Frequently Asked Questions
 

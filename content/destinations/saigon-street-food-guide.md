@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1652
+word_count: 1667
 ---
 # Saigon Street Food Guide (2026): 15 Must-Eat Dishes, Michelin Bib Gourmand Stalls, Districts & Prices
 
@@ -121,6 +121,8 @@ After visiting the War Remnants Museum and Pink Church (`Nhà Thờ Tân Định
 At dusk, stroll through the neon flower lanes of **Chợ Hồ Thị Kỷ (`District 10`)** for street skewers and Cambodian sweet soup, then ride a 10-minute GrabCar to **Ốc Oanh (`534 Vĩnh Khánh, District 4`)** or **Ốc Đào (`212B/D48 Nguyễn Trãi, District 1`)** for garlic-butter sea snails (`Ốc Hương Xào Bơ Tỏi`) and grilled scallops.
 
 ---
+
+Explore wet-market walks and southern farm kitchens in our [best cooking classes in Vietnam guide](/destinations/best-cooking-classes-in-vietnam/).
 
 ## Frequently Asked Questions (FAQ)
 

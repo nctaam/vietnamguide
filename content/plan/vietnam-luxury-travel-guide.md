@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1354
+word_count: 1370
 ---
 # Vietnam Luxury Travel Guide (2026-2027): Resorts, Rail & Costs
 
@@ -73,6 +73,8 @@ High-end travel across Vietnam runs noticeably smoother when you book through th
 - **Direct Resort Perks vs. Virtuoso / Preferred Partner Advisors:** Flagship properties (*Sofitel Legend Metropole Hanoi*, *Capella Hanoi*, *Four Seasons Resort The Nam Hai*, *InterContinental Danang Sun Peninsula*, *Amanoi*, *Six Senses Ninh Van Bay*, *Six Senses Con Dao*, *Regent Phu Quoc*, *Park Hyatt Saigon*) rarely discount headline seasonal rates on public aggregators, yet booking through a luxury advisor program (Virtuoso, Four Seasons Preferred Partner, Hyatt Privé, IHG Destined) or directly on the resort's bespoke multi-night package routinely adds **`$100 USD` (`2,600,000 VND`) resort spa/dining credit**, complimentary daily breakfast for two, priority room upgrade on arrival, and **complimentary private airport transfers** (`saving $120–$280 USD` per leg at properties like *Four Seasons*, *Amanoi*, and *Six Senses Con Dao*).
 - **Vetting Private Chauffeur Vehicles (`40 km` to `160 km` Regional Legs):** Specify vehicle class explicitly whenever booking intercity drives: such as **Hanoi to Tuan Chau Marina (`155 km`, `2 hours 30 minutes`, `3,900,000–4,940,000 VND` / `$150–$190 USD`)** or **Hue over Hai Van Pass to Hoi An (`130 km`, `3 hours 30 minutes`, `2,860,000–3,770,000 VND` / `$110–$145 USD`)**. Request a late-model **Mercedes-Benz E-Class**, **Mercedes V-Class**, or **DCar President VIP limousine** (`fitted with reclining captain seats, chilled glass water bottles, and high-speed Wi-Fi`), ensuring your driver does not double as a tour guide (always hire a separate licensed English-speaking cultural historian for `2,800,000–4,500,000 VND` / `$108–$173 USD` per full day so your driver focuses exclusively on highway safety).
 - **Clear Tipping Benchmarks at Five-Star Properties:** High-end Vietnamese resorts and Michelin-starred restaurants already apply **`5%` service charge plus `8%–10%` VAT** on room and dining bills, so aggressive `20%` Western tipping is never expected. For genuinely attentive personal service, discrete cash envelopes in crisp VND notes are warmly appreciated: **`200,000–300,000 VND` (`$7.70–$11.55 USD`) per day** for a dedicated private driver, **`400,000–600,000 VND` (`$15.40–$23.10 USD`) per day** for an expert private cultural guide, **`150,000–250,000 VND` (`$5.75–$9.60 USD`)** for a `90-minute` five-star spa therapist, and **`300,000–500,000 VND` (`$11.55–$19.25 USD`)** at checkout for an attentive resort villa host or cruise butler.
+
+Compare design-led stays across every region inside our [best boutique hotels and resorts in Vietnam guide](/destinations/best-boutique-hotels-resorts-vietnam/).
 
 ## Frequently Asked Questions
 

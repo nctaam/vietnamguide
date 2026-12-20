@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1987
+word_count: 2004
 ---
 # Vietnam Travel Guide: First Trip Planning Order
 
@@ -122,6 +122,8 @@ Major heritage complexes and national parks publish fixed state ticket prices in
 - **Southern Landmarks**: **War Remnants Museum (HCMC)** costs **60,000 VND ($2.30 USD, effective Oct 1, 2026)**; **Independence Palace** charges **40,000 VND ($1.55 USD)** for main halls or **80,000 VND ($3.10 USD)** with the Exhibit Building; **Cu Chi Tunnels (Ben Dinh & Ben Duoc, 50–70 km northwest of District 1)** charges **135,000 VND ($5.20 USD, effective Feb 1, 2026)** for foreign visitors (35,000 VND admission plus 100,000 VND mandatory guide/service fee).
 
 ---
+
+Check temple etiquette, tipping norms, and exact `2027` public holidays in our [Vietnam etiquette and 2027 festivals calendar](/plan/vietnam-etiquette-festivals-calendar/).
 
 ## Frequently Asked Questions (2026)
 

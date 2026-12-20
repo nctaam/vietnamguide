@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1616
+word_count: 1633
 ---
 # Vietnam Motorbike License Laws (2026): IDP & Legal Rules
 
@@ -116,6 +116,8 @@ Even fully legal riders carrying a **1968 Vienna IDP** and a home **Category A**
 ---
 
 Use [Vietnam Scooter Rental Checklist (2026): Bike Checks](/plan/vietnam-scooter-rental-checklist/), [Vietnam Travel Insurance & Health Guide: What to Cover](/plan/health-travel-insurance-vietnam/), and [Vietnam in August: Monsoon Surf, Rice Green & Heat](/plan/vietnam-in-august/) alongside these rates to verify onward transport and base options.
+
+Verify your exact scooter and Easy Rider policy clauses inside our [best travel insurance for Vietnam guide](/plan/best-travel-insurance-for-vietnam/).
 
 ## Frequently Asked Questions
 

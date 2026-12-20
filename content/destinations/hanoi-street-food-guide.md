@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 12
-word_count: 2303
+word_count: 2320
 ---
 # Hanoi Street Food Guide: Iconic Dishes, Provenance, and Sidewalk Etiquette
 
@@ -143,6 +143,8 @@ stool; share table   inside curb line     in Pho; never hoisin   notes at depart
 ---
 
 Review [Hanoi in 2 Days: A Calm First-Time Itinerary](/itineraries/hanoi-in-2-days/) and [Hanoi Train Street Guide: Timetable, Cafes & Rules (2026)](/destinations/hanoi-train-street-guide/) to align departure windows and accommodation zones across connected stops.
+
+Learn *bun cha*, *pho*, and *egg coffee* from scratch with our [best cooking classes in Vietnam guide](/destinations/best-cooking-classes-in-vietnam/).
 
 ## Frequently Asked Questions
 

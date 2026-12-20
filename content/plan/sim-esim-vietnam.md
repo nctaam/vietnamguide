@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2255
+word_count: 2274
 ---
 # SIM & eSIM in Vietnam (2026): Viettel vs Airalo, Passport Rules & Airport Traps
 
@@ -158,3 +158,5 @@ Use [Using Grab in Vietnam (`plan/grab-in-vietnam-guide`)](/plan/grab-in-vietnam
 
 ### Will my phone connect to 5G in Vietnam in 2026?
 **Yes, across major urban centers.** Following commercial 5G spectrum rollouts on the 2600 MHz (`n41`) and 3700 MHz (`n78`) bands, **Viettel** and **Vinaphone** deliver active 5G speeds of 250 Mbps to 600 Mbps across central **Hanoi, Ho Chi Minh City, Da Nang, Hue, Nha Trang, Hai Phong, Da Lat, and Can Tho** at 0 VND ($0.00 USD) extra surcharge on standard 160,000 VND to 260,000 VND ($6.40 to $10.40 USD) data packages.
+
+See our carrier-tested [best eSIM for Vietnam guide](/plan/best-esim-for-vietnam/) for `2026–2027` Viettel vs. Gigago vs. Airalo pricing and Decree `163/2024/ND-CP` setup steps.

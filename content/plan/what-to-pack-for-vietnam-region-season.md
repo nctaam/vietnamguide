@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1944
+word_count: 1964
 ---
 # What to Pack for Vietnam by Region & Season (2026): Clothing, Plugs & Dress Codes
 
@@ -126,6 +126,8 @@ Vietnam operates over 3,000 air-conditioned **FPT Long Chau**, **Pharmacity**, a
 ---
 
 Pair this section with [Best Places to Visit in Vietnam: Where to Go First](/destinations/best-places-to-visit-vietnam/), [Vietnam in May: Weather, Crowds & Regional Travel (2026)](/plan/vietnam-in-may/), and [Vietnam Rainy Season Travel: Flexible Route Guide](/plan/vietnam-rainy-season-flexible-route/) when finalizing your itinerary and local transfers.
+
+Traveling with a wheelchair or mobility aid? Review ramp hotels and airport `WCHR` support in our [accessible travel in Vietnam guide](/plan/accessible-travel-vietnam/).
 
 ## Frequently Asked Questions
 

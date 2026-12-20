@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 16
-word_count: 3207
+word_count: 3223
 ---
 # Hoi An Ancient Town Guide: When to Stay, Visit or Skip (2026)
 
@@ -176,6 +176,8 @@ Hoi An has no railway station or airport. Every visitor connects through **Da Na
 - **Heritage Cyclos (*Xích Lô*):** Blue-uniformed union cyclo drivers stationed near Phan Chu Trinh and Tran Phu offer **30-minute** pedicab loops around the old quarter for a regulated rate of **150,000 VND ($6.00 USD)** per cyclo.
 
 ---
+
+Compare Tra Que farm sessions and riverside kitchens in our [best cooking classes in Vietnam guide](/destinations/best-cooking-classes-in-vietnam/).
 
 ## Frequently Asked Questions
 

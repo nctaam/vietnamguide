@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1518
+word_count: 1537
 ---
 # Vietnam Sleeper Bus Guide: Cabin vs Sleeper & Safety (2026)
 
@@ -104,6 +104,8 @@ Large 20 kg suitcases go into the undercarriage hold with a numbered claim tag. 
 ---
 
 Pair this section with [Vietnam Sleeper Bus Survival Guide (2026): Bunks & Tips](/plan/vietnam-sleeper-bus-survival-guide/), [Vietnam Food Safety and Street Food Etiquette Guide](/plan/vietnam-food-safety-street-food-etiquette/), and [Tap Water in Vietnam: Drinking, Ice, Brushing Teeth (2026)](/plan/tap-water-in-vietnam/) when finalizing your itinerary and local transfers.
+
+Compare Vexere, Futa, and 12Go booking steps across modes in our [booking trains, buses and flights in Vietnam guide](/plan/booking-trains-buses-flights-vietnam-guide/).
 
 ## Frequently Asked Questions
 

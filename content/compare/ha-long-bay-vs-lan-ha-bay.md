@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1509
+word_count: 1533
 ---
 # Ha Long Bay vs Lan Ha Bay: Cruise Routes, Costs, and Port Selection
 
@@ -107,6 +107,8 @@ Coordinating your [Hanoi to Ha Long Bay transport](/plan/hanoi-to-ha-long-bay-tr
 - **Avoid Aft Lower-Deck Cabins Near Engine Rooms**: When booking mid-range ships ($120.00 to $160.00 USD), request a cabin on the **2nd Deck (Upper Deck)** or mid-ship forward; aft cabins on Deck 1 experience 55 dB to 65 dB diesel generator hum until 23:00 and when anchors raise at 05:45.
 
 ---
+
+Once you choose a bay, compare individual ship classes and all-in cabin budgets in our [best Ha Long and Lan Ha Bay cruises guide](/destinations/best-ha-long-lan-ha-bay-cruises/).
 
 ## Frequently Asked Questions
 

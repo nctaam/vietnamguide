@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1500
+word_count: 1520
 ---
 # Vietnam Train vs Flight (2026): Travel Comparison
 
@@ -119,6 +119,8 @@ During the Central Vietnam typhoon and northeast monsoon season (**October to No
 4. **Step 4: Fly the Southern Trunk (`Da Nang to HCMC`):** Book a `1 hour 25 minute` morning flight from Da Nang (`DAD`) to Saigon (`SGN`) on Vietnam Airlines or VietJet Air for `1,150,000–1,950,000 VND` (`$46–$78 USD`), saving `16 hours` over the southern rail leg. For luxury rail splurges along the central coast, compare The Vietage and SJourney in our [Vietnam luxury trains guide](/plan/vietnam-luxury-trains-sjourney-vietage-guide/).
 
 ---
+
+Check platform fees, `SGN T1/T3` terminal splits, and Tet `30%` rail refund rules in our [booking trains, buses and flights in Vietnam guide](/plan/booking-trains-buses-flights-vietnam-guide/).
 
 ## Frequently Asked Questions (FAQ)
 

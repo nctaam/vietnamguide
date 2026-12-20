@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1359
+word_count: 1375
 ---
 # Digital Nomad Vietnam Guide (2026-2027): Visas, Hubs & Costs
 
@@ -63,6 +63,8 @@ Budgeting accurately across housing, utilities, health coverage, and `90-day` vi
   - **Local Mobility (`Scooter vs. Grab`):** Monthly `125cc` Honda Air Blade or NVX scooter rental runs `1,500,000–2,200,000 VND` (`$58–$85 USD`: requires valid 1968 IDP motorcycle endorsement), while relying strictly on daily **GrabBike (`20,000–35,000 VND`)**, **GrabCar (`50,000–120,000 VND`)**, and **HCMC Metro Line 1 (`6,000–20,000 VND`)** costs roughly `1,800,000–3,000,000 VND` (`$69–$115 USD`) monthly with zero driving liability.
 - **International Hospitals & Outpatient Costs:** Vietnam's three main nomad hubs house modern, English-speaking international hospitals (**Family Medical Practice** in Hanoi, Da Nang, and HCMC; **FV Hospital** in Saigon District 7; **Vinmec International Hospital** in Hanoi, Da Nang, and HCMC). Standard GP outpatient consultations cost **`1,200,000–2,200,000 VND` (`$46–$85 USD`)** out of pocket, dental cleanings run `500,000–900,000 VND` (`$19–$35 USD`), and comprehensive global nomad medical insurance (`SafetyWing`, `Genki`, `Cigna Global`, `$55–$160 USD/month`) covers emergency hospitalization and evacuation cleanly.
 - **Smooth `90-Day` Visa Exit Planning:** Start preparing your next `90-day` e-Visa exit **`10 days` before expiry**. Flying `DAD -> Kuala Lumpur` (`2h50`, `$95–$160 USD` round-trip) or `SGN -> Bangkok` (`1h30`, `$100–$170 USD` round-trip) for a five-day change of scenery while your new **`$25 USD` e-Visa** processes at `https://evisa.gov.vn` (`3–5` working days) beats cramped same-day land border runs by miles. Before leaving for any regional visa hop, notify your serviced-apartment host so they pause cleaning while keeping your luggage securely locked, verify your passport still carries at least two blank pages plus six months validity, and check seasonal airline sales three weeks ahead so return flights stay under `$140 USD` total. Keeping digital copies of your tenancy contract, landlord residence registration receipt, and valid international medical insurance inside a cloud folder makes every quarterly reentry calm, predictable, and trouble-free.
+
+Pair fiber workspace Wi-Fi with a high-speed backup line from our [best eSIM for Vietnam guide](/plan/best-esim-for-vietnam/).
 
 ## Frequently Asked Questions
 

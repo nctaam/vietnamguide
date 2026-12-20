@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1395
+word_count: 1411
 ---
 # Ho Chi Minh City Metro Line 1 Guide (2026-2027): Stations, Fares & Rider Tips
 
@@ -89,6 +89,8 @@ Trains run **365 days a year from 05:00 to 22:00** (extended past 23:00 on major
 - **Peak Hours & Accessibility:** All 14 stations feature street-to-platform elevators, escalators, tactile floor blocks, and platform screen doors (full-height in the 3 underground District 1 stations, half-height on the 11 elevated stations). If traveling with two large suitcases to the New Eastern Bus Station, avoid `07:30–08:30` and `17:30–18:30` weekday commuter surges.
 
 > **Airport & Future Line Note:** Metro Line 2 (`Ben Thanh – Tham Luong`, `11.3 km`) is in active construction along the northwestern corridor, and no urban rail line directly reaches Tan Son Nhat Terminal 1, 2, or 3 yet. Allow 30 to 50 minutes by road between `SGN` and Ben Thanh Station, compare central bases in [District 1 vs District 3 vs Thao Dien](/compare/hcmc-district-1-vs-district-3-vs-thao-dien/), check Northern urban rail in our [Hanoi Metro guide](/plan/hanoi-metro-guide/), and review our [Ho Chi Minh City 2-day itinerary](/itineraries/ho-chi-minh-city-in-2-days/) and [Vietnam travel apps guide](/plan/vietnam-travel-apps/) for offline maps and Grab booking tips.
+
+See how elevator-equipped Line 1 stations anchor step-free routes in our [accessible travel in Vietnam guide](/plan/accessible-travel-vietnam/).
 
 ## Frequently Asked Questions
 

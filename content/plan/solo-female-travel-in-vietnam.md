@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1500
+word_count: 1518
 ---
 # Solo Female Travel in Vietnam (2026-2027): Safety, Transit & Costs
 
@@ -68,6 +68,8 @@ Planning realistic door-to-door transit distances and daily expenses takes every
 - **Days 4–5 (`Ninh Binh`, `95 km` south of Hanoi, `90 minutes` via `CT01` Expressway):** Ride a `9-seat` VIP limousine van (`200,000–250,000 VND` / `$7.70–$9.60 USD`) directly to a Tam Coc homestay (`550,000–950,000 VND` / `$21.15–$36.55 USD` per night). Take a `12-minute` (`7 km`) GrabCar (`110,000 VND` / `$4.25 USD`) at `07:00` to **Trang An Wharf (`300,000 VND` / `$11.55 USD` boat ticket, `2.5 hours`)** where ticket marshals pair solo passengers smoothly into shared `4-person` sampans with zero solo surcharge, then cycle `5 km` (`20 minutes`) to **Hang Mua (`150,000 VND` / `$5.75 USD`)**.
 - **Days 6–7 (`Cat Ba Island & Lan Ha Bay`, `165 km`, `3 hours 30 minutes`):** Skip heavy single-occupancy cruise markups (`$160–$260 USD` solo fee) by taking a direct Ninh Binh to Cat Ba transfer (`350,000–450,000 VND` / `$13.45–$17.30 USD`, crossing Dong Bai ferry `12,000 VND` / `$0.45 USD` in `25 minutes`), sleeping at a quiet sea-view Cat Ba hotel (`700,000 VND` / `$26.90 USD` per night), and booking a `7.5-hour` small-group Lan Ha Bay kayak boat (`850,000 VND` / `$32.70 USD` all-inclusive).
 - **Days 8–10 (`Da Nang & Hoi An`, `1h20` flight `HPH` or `HAN -> DAD`, `29 km` / `45 minutes` coastal hop):** Fly **Vietnam Airlines** (`1,500,000–2,200,000 VND` / `$57.70–$84.60 USD`), take **Hoi An Express Shared Shuttle (`140,000 VND` / `$5.40 USD`)** into Cam Chau (`700,000–1,100,000 VND` / `$26.90–$42.30 USD` per night), walk Ancient Town (`120,000 VND` / `$4.60 USD` covering `5` sites), and cycle `4.5 km` (`15 minutes`) out to An Bang Beach before flying home.
+
+Lock strong medical evacuation and night-transit coverage ahead of departure with our [best travel insurance for Vietnam guide](/plan/best-travel-insurance-for-vietnam/).
 
 ## Frequently Asked Questions
 

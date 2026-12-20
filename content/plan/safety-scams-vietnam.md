@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 15
-word_count: 2920
+word_count: 2935
 ---
 # Vietnam Safety & Scams Guide (2026): Taxi Clones, Street Hustles & Emergency Numbers
 
@@ -132,3 +132,5 @@ Check [Using Grab in Vietnam (`plan/grab-in-vietnam-guide`)](/plan/grab-in-vietn
 
 ### Is dengue fever or malaria a risk for tourists in Vietnam?
 **Malaria is virtually zero-risk** along Vietnam's main travel route (Hanoi, Ha Long Bay, Ninh Binh, Sapa, Hue, Da Nang, Hoi An, Nha Trang, Da Lat, Ho Chi Minh City, Can Tho, and Phu Quoc). However, **Dengue Fever** (transmitted by daytime-biting *Aedes aegypti* mosquitoes, peaking for 2 hours after dawn between **06:00 and 08:30** and 2 hours before dusk between **16:30 and 18:30** during the warm monsoon months of **May through November**, when temperatures sit at **27°C–34°C** with **200 mm to 300 mm** monthly rainfall and **80% humidity**) occurs in both cities and delta towns. Apply a **20% to 30% DEET or Picaridin repellent** (or buy local **`Soffell` or `Remos` 15% DEET spray for 35,000 VND to 45,000 VND / $1.40 to $1.80 USD** at any *Pharmacity*, *Long Chau*, or *Circle K*) to your ankles, calves, and forearms every morning at 07:00 and late afternoon at 16:00. Women traveling independently can pair these precautions with our [Solo female travel in Vietnam guide](/plan/solo-female-travel-in-vietnam/) and avoid common planning traps using our [12 first-time Vietnam mistakes guide](/plan/vietnam-first-time-mistakes/).
+
+Review emergency evacuation limits and international hospitals (`FV`, `HFH`, `Raffles`) in our [best travel insurance for Vietnam guide](/plan/best-travel-insurance-for-vietnam/).

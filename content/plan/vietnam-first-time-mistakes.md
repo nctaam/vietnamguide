@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1418
+word_count: 1433
 ---
 # 12 First-Time Vietnam Travel Mistakes to Avoid (2026-2027)
 
@@ -71,6 +71,8 @@ Fixing these `12` avoidable errors before you fly routinely saves a couple **`7,
   4. Verify zero vapes, e-liquids, heated tobacco sticks, CBD oils, or unpermitted drones sit inside any pocket or toiletry pouch before checking in at departure.
 
 **One Final Mindset Rule for Enjoying Vietnam Effortlessly:** Keep `20%` of your calendar unscheduled so you can linger over a `35,000 VND` morning coffee in Hanoi's French Quarter, spend an extra hour watching fishermen haul nets in Mui Ne, or swap rainy afternoon plans for a `90-minute` herbal massage (`350,000–550,000 VND` / `$13.45–$21.15 USD`). Vietnam moves smoothly when you respect distances (`1,650 km` end-to-end), carry small VND bills alongside Grab, verify exact 2026–2027 terminal and ferry rules, and give every region at least two unhurried mornings to reveal itself naturally.
+
+Avoid temple dress-code blunders and `2027` holiday sellouts with our [Vietnam etiquette and 2027 festivals calendar](/plan/vietnam-etiquette-festivals-calendar/).
 
 ## Frequently Asked Questions
 
