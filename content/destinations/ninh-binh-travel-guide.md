@@ -7,7 +7,7 @@ travel_cluster: "ninh_binh"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1775
+word_count: 1795
 ---
 # Ninh Binh Travel Guide: Day Trip, Overnight, or Skip?
 
@@ -82,6 +82,8 @@ Departing directly from the center of Tam Coc village along the Ngo Dong River:
 
 - **Order Verified Regional Specialties:** Ninh Binh's limestone crags support free-range mountain goats (`Thịt dê núi`). Order *Dê tái chanh* (steamed goat slices tossed with lime leaf, ginger, and sesame for **160,000 VND to 220,000 VND** per plate) paired with *Cơm cháy* (crispy scorched rice crust dipped in goat-bone mushroom sauce for **60,000 VND to 90,000 VND**) at local restaurants along Đường Tràng An rather than tourist buffets near the bus lots.
 - **Pack Sun & Rain Protection for Open Sampans:** Metal sampans at Trang An and Tam Coc have zero fixed roof canopies. Carry a UPF 50+ sun hat, sunglasses, 1.5 liters of water, and small **10,000 VND** to **50,000 VND** banknotes for parking and tips.
+
+Deciding between Ninh Binh's flat river sampans and central Vietnam's giant caves? See our [Phong Nha vs Ninh Binh comparison](/compare/phong-nha-vs-ninh-binh/).
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1533
+word_count: 1554
 ---
 # Ha Long Bay vs Lan Ha Bay: Cruise Routes, Costs, and Port Selection
 
@@ -109,6 +109,8 @@ Coordinating your [Hanoi to Ha Long Bay transport](/plan/hanoi-to-ha-long-bay-tr
 ---
 
 Once you choose a bay, compare individual ship classes and all-in cabin budgets in our [best Ha Long and Lan Ha Bay cruises guide](/destinations/best-ha-long-lan-ha-bay-cruises/).
+
+Want even fewer overnight ships than Lan Ha Bay? Check our companion [Ha Long Bay vs Bai Tu Long Bay guide](/compare/ha-long-bay-vs-bai-tu-long-bay/).
 
 ## Frequently Asked Questions
 

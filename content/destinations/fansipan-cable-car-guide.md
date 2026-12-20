@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-12-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1362
+word_count: 1381
 ---
 # Fansipan Cable Car Guide (2026-2027): 850k VND & Summit Tips
 
@@ -77,6 +77,8 @@ Hikers craving sweat rather than cable wires can still climb Mount Fansipan on f
 
 - **1-Day Express Trek (`Tram Ton Pass 1,900 m -> Summit 3,143 m -> Cable Car Down`):** Starts at **Tram Ton Ranger Station (`15 km` / `30 minutes` west of Sa Pa along scenic O Quy Ho Pass)** at `06:30`, climbs `11.2 km` (`+1,250 m` vertical gain over `5.5–7 hours`), reaches the summit around `13:00`, and rides the **cable car down** (`~1,800,000–2,400,000 VND` / `$69–$92 USD` per person including guide, park permits, packed lunch, transfers, and one-way downhill cable car ticket).
 - **2-Day / 1-Night Trek (`Overnight 2,800 m Camp`):** Spreads the climb across two days (`~2,600,000–3,600,000 VND` / `$100–$138 USD` including porters, hot camp dinner, sleeping bag in basic timber huts, and return transit). Make sure your travel policy explicitly covers **`>= 3,500 m` altitude trekking** (details in our [Best travel insurance for Vietnam guide](/plan/best-travel-insurance-for-vietnam/)). Combine your peak morning with afternoon views at **O Quy Ho Pass (`15 km` west)** using our [Sa Pa 3-day itinerary](/itineraries/sapa-3-day-itinerary/), [Sa Pa travel guide](/destinations/sapa-travel-guide/), and [Best things to do in Sa Pa](/destinations/best-things-to-do-in-sapa/).
+
+Choosing one 1,500-meter mountain escape for your Vietnam itinerary? Compare costs and seasons in [Sapa vs Da Lat](/compare/sapa-vs-da-lat/).
 
 ## Frequently Asked Questions
 

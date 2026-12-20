@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-12-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1389
+word_count: 1413
 ---
 # Ben Tre Travel Guide (2026-2027): Coconut Canals & Mekong
 
@@ -73,6 +73,8 @@ Ben Tre enjoys tropical river warmth year-round (`25–34°C`):
 - **May – August (`Peak Fruit Harvest Season`):** Rambutan, mangosteen, durian, and sweet pomelo weigh down every orchard branch across **Cho Lach** and **Mo Cay**; brief `45-minute` afternoon showers refresh dusty trails without stopping boats.
 - **September – November (`High-Water Floating Season`):** Swollen chocolate-rich Mekong channels bring deepest access into narrow nipa-palm creeks (`pack a light rain poncho and mosquito repellent with DEET/picaridin for dusk`).
 - **All-In 2-Day / 1-Night Ben Tre Budget (`Per Adult, Split Couple`):** Round-trip Saigon VIP limousine (`280,000 VND`) + `1` night canal eco-lodge (`650,000–1,100,000 VND` per guest with breakfast & free bikes) + private half-day river & sampan boat split (`550,000 VND`) + `3` Mekong meals, coconuts & tips (`450,000 VND`) = **`1,930,000–2,380,000 VND` (`$74–$92 USD`) per person all-in**. Pair this pillar with our [Where to stay in Ben Tre](/destinations/where-to-stay-in-ben-tre/), [Ho Chi Minh City to Ben Tre transport guide](/plan/ho-chi-minh-city-to-ben-tre-transport/), [Can Tho travel guide](/destinations/can-tho-travel-guide/), and [Mekong Delta itinerary](/itineraries/mekong-delta-itinerary/).
+
+Deciding whether to stay close in Ben Tre or continue west for Cai Rang Floating Market? Read our [Can Tho vs Ben Tre guide](/compare/can-tho-vs-ben-tre/).
 
 ## Frequently Asked Questions
 

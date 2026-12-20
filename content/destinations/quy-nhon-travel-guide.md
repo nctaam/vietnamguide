@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1788
+word_count: 1810
 ---
 # Quy Nhon Travel Guide: Quiet Beaches, Ky Co & Transfers
 
@@ -258,6 +258,8 @@ Mainline Reunification Express trains halt at **Dieu Tri Station** (*Ga Diêu Tr
 ---
 
 Use [Where to Stay in Cam Ranh (2026): Bai Dai Beach Resorts](/destinations/where-to-stay-in-cam-ranh/), [Best Things to Do in Quy Nhon: Cliffs, Bays & Beaches](/destinations/best-things-to-do-in-quy-nhon/), and [Nha Trang to Quy Nhon Transport (2026): Train vs Van](/plan/nha-trang-to-quy-nhon-transport/) alongside these rates to verify onward transport and base options.
+
+Deciding between Quy Nhon's quiet coves and Nha Trang's resort bay, diving, and nightlife? Compare both in [Quy Nhon vs Nha Trang](/compare/quy-nhon-vs-nha-trang/).
 
 ## Frequently Asked Questions
 

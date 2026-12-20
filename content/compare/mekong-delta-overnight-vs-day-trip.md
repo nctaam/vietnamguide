@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1952
+word_count: 1979
 ---
 # Mekong Delta Overnight vs Day Trip: Which Is Worth It?
 
@@ -149,6 +149,8 @@ For independent travelers skipping packaged group tours, intercity buses and pri
 ---
 
 Use [Mekong Delta Itinerary (2 to 3 Days)](/itineraries/mekong-delta-itinerary/), [Mekong Delta Floating Markets: Cai Rang & Cai Be](/destinations/mekong-delta-floating-markets-guide/), [Mekong Delta Travel Guide: Day Trip, Overnight or Skip?](/destinations/mekong-delta-travel-guide/), and [Cu Chi Tunnels vs Mekong Delta Day Trip: Which Is Better?](/compare/cu-chi-tunnels-vs-mekong-delta-day-trip/) alongside these rates to verify onward transport and base options.
+
+Ready to pick the exact Mekong town for your trip length? Compare Ben Tre's day-trip ease against Can Tho's dawn market in [Can Tho vs Ben Tre](/compare/can-tho-vs-ben-tre/).
 
 ## Frequently Asked Questions
 

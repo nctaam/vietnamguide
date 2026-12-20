@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1479
+word_count: 1499
 ---
 # Con Dao vs Phu Quoc (2026): Remote Marine Sanctuary vs Mega-Resort Island
 
@@ -100,6 +100,8 @@ On **Phu Quoc**, GrabCar and Xanh SM electric taxis operate island-wide (`80,000
 ---
 
 Pair this section with [Best Islands in Vietnam: Phu Quoc, Con Dao, Cat Ba, and More](/destinations/best-islands-in-vietnam/), [Best Beaches in Vietnam: Where to Go by Month](/destinations/best-beaches-in-vietnam/), and [Phu Quoc vs Nha Trang: Which Beach Is Better?](/compare/phu-quoc-vs-nha-trang/) when finalizing your itinerary and local transfers.
+
+Prefer a mainland city beach paired with Hoi An and Hue? Compare seasonal trade-offs in [Da Nang vs Phu Quoc](/compare/da-nang-vs-phu-quoc/).
 
 ## Frequently Asked Questions (FAQ)
 

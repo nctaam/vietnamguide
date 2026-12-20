@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 13
-word_count: 2504
+word_count: 2528
 ---
 # Bai Tu Long Bay Travel Guide (2026): Uncrowded Cruise Routes, Ao Tien Port, Vung Vieng & Kayaking
 
@@ -116,6 +116,8 @@ After a 07:00 light breakfast, board the tender at 07:45 for **Hon Co Island** (
 ---
 
 Check [Best Things to Do in Ha Long Bay: Caves & Cruises](/destinations/best-things-to-do-in-ha-long-bay/), [Ha Long Bay Day Trip vs Overnight Cruise: 2026 Comparison](/itineraries/ha-long-bay-day-trip-vs-overnight-cruise/), and [Ha Long to Ninh Binh Transport (2026): Bus vs Limousine](/plan/ha-long-to-ninh-binh-transport/) before booking overnight rooms or intercity tickets along this corridor.
+
+Still deciding between classic Route 2 landmarks and Bai Tu Long's empty channels? Review our [Ha Long Bay vs Bai Tu Long Bay comparison](/compare/ha-long-bay-vs-bai-tu-long-bay/).
 
 ## Frequently Asked Questions (FAQ)
 

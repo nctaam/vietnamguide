@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1678
+word_count: 1697
 ---
 # Da Lat Travel Guide: Highlands, Coffee & Route Planning (2026)
 
@@ -176,6 +176,8 @@ To link Da Lat's suburban corridors without criss-crossing central roundabouts, 
 Pair this section with [Central Highlands Vietnam Itinerary (2026): 5-7 Day Route](/itineraries/central-highlands-vietnam-itinerary/), [Da Lat to Buon Ma Thuot Transport (2026): Bus & Car](/plan/da-lat-to-buon-ma-thuot-transport/), and [Da Lat to Mui Ne Transport (2026): Bus, Van & Car](/plan/da-lat-to-mui-ne-transport/) when finalizing your itinerary and local transfers.
 
 Group Pongour Waterfall, Cau Dat sunrise tea hills, and Langbiang into clean loops with our [best day trips from Da Lat guide](/destinations/best-day-trips-from-da-lat/).
+
+Deciding between Da Lat's steady spring weather and Sapa's dramatic terraced valleys? See our [Sapa vs Da Lat comparison](/compare/sapa-vs-da-lat/).
 
 ## Frequently Asked Questions
 

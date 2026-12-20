@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2208
+word_count: 2224
 ---
 # Sapa Travel Guide: Terraces, Trekking and Softer Travel
 
@@ -169,3 +169,5 @@ Carry **500,000 to 1,000,000 VND ($20.00 to $40.00 USD)** in 20,000, 50,000, and
 Check the flat `850,000 VND` daily cable-car fare, peak funicular, and cloud-hunting hours in our [Fansipan Cable Car guide](/destinations/fansipan-cable-car-guide/).
 
 Pair Sa Pa's misty peaks with Lao Cai's traditional Sunday highland trading plateau in our [Bac Ha travel guide](/destinations/bac-ha-travel-guide/).
+
+Comparing northern rice terraces with Vietnam's pine-forested southern highlands? Read our [Sapa vs Da Lat guide](/compare/sapa-vs-da-lat/).

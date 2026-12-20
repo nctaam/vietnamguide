@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-23"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 16
-word_count: 3100
+word_count: 3121
 ---
 # Mekong Delta Travel Guide: Day Trip, Overnight or Skip?
 
@@ -153,3 +153,5 @@ For dinner in Can Tho, order *lẩu mắm Dạ Lý* (fermented fish hotpot with 
 
 ### Where should I go next to continue my journey?
 Follow our day-by-day [Mekong Delta Itinerary (2 to 3 Days)](/itineraries/mekong-delta-itinerary/), read our direct head-to-head [Can Tho vs. Ben Tre Comparison](/compare/mekong-delta-overnight-vs-day-trip/), plan ground transfers with our [Saigon to Can Tho Transport Guide](/plan/ho-chi-minh-city-to-can-tho-transport/), or connect onward to southern beaches via our [Rach Gia to Phu Quoc Ferry Guide](/plan/rach-gia-to-phu-quoc-ferry/).
+
+Choosing your main Mekong Delta base from Ho Chi Minh City? Compare both top hubs in [Can Tho vs Ben Tre](/compare/can-tho-vs-ben-tre/).

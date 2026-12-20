@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1351
+word_count: 1369
 ---
 # Phu Quoc APEC 2027 Travel Guide: Summit Dates, Airport Upgrades & Booking Strategy
 
@@ -85,6 +85,8 @@ Follow four practical booking rules to protect your 2027 island budget:
 4. **Plan a Post-Summit Winter Trip (December 2027 – April 2028):** Leisure travelers visiting immediately after APEC enjoy all the benefits of the `186,000-billion-VND` upgrade (fast immigration inside Terminal T2, smooth multi-lane southern boulevards, LRT rail access, and clean dry-season seas) with zero summit roadblocks.
 
 > **Practical Tip on Road Noise:** Before finalizing any 2027 boutique hotel along `Tran Hung Dao` or `DT.975`, message the front desk directly to confirm whether road-widening or trenching is active outside their gate during your week. Properties tucked west down sandy beach lanes in Ong Lang or Cua Can stay sheltered from arterial truck traffic.
+
+Comparing Phu Quoc's winter resort pricing against mainland summer beaches? Check our [Da Nang vs Phu Quoc guide](/compare/da-nang-vs-phu-quoc/).
 
 ## Frequently Asked Questions
 

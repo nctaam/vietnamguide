@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1952
+word_count: 1969
 ---
 # Quy Nhon to Nha Trang Transport (2026): Train vs Bus
 
@@ -97,6 +97,8 @@ For groups of 3 to 5 passengers or travelers who want to see Phu Yen's volcanic 
 3. **Verify Nha Trang Arrival Points:** Train passengers arrive right downtown at `17 Thai Nguyen`, whereas standard highway coaches terminate 7 km inland at the Southern Bus Station on `23/10 Street` (`90,000 to 120,000 VND` / `$3.60 to $4.80 USD` Grab ride to Tran Phu Beach if you do not use Futa's complimentary transfer shuttle).
 
 ---
+
+Still deciding which South-Central coastal hub deserves more nights? See our [Quy Nhon vs Nha Trang comparison](/compare/quy-nhon-vs-nha-trang/).
 
 ## Frequently Asked Questions (2026)
 

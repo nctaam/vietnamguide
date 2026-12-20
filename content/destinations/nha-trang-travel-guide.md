@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 2078
+word_count: 2099
 ---
 # Nha Trang Travel Guide: Beach, Food, Cam Ranh and Islands
 
@@ -144,3 +144,5 @@ Base yourself in **central Nha Trang (Tran Phu Boulevard)** if you want to walk 
 
 ### Are Hon Mun coral reefs open for scuba diving in 2026?
 Scuba diving inside Hon Mun's strict core protection zone remains suspended under Khanh Hoa Bay Management Board coral-recovery rules (feeding fish is also strictly prohibited). Guided surface snorkeling and swimming are permitted in designated shallow buffer zones, while licensed PADI and SSI dive centers conduct boat dives at approved outer Nha Trang Bay reef sites such as Hon Rom, Hon Mot, and Coral Bay. Unguided mass-tour helmet walking is restricted to designated sandy platforms off Hon Tam and Mini Beach. Compare highway expressway coaches and overnight rail options along the south-central coast in our [Ho Chi Minh City to Nha Trang](/plan/ho-chi-minh-city-to-nha-trang-transport/) and [Nha Trang to Mui Ne transport guides](/plan/nha-trang-to-mui-ne-transport/).
+
+Choosing between Nha Trang's island-hopping bay and central Vietnam's heritage coast? Compare seasons and airports in [Da Nang vs Nha Trang](/compare/da-nang-vs-nha-trang/).

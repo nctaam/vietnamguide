@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1518
+word_count: 1536
 ---
 Covering 530 km (329 miles) along Vietnam's South Central Coast, the corridor between Da Nang and Nha Trang in Khanh Hoa Province links two of the country's largest beachfront hubs. Three transit modes compete across this distance in 2026. You can fly nonstop in 1 hour 05 minutes, ride the Reunification Express railway for 9.5 to 10.5 hours past the granite headlands of Phu Yen, or book an overnight highway sleeper coach for 9.5 to 11 hours down the CT01 and QL1A trunk roads.
 
@@ -84,3 +84,5 @@ To save a night's hotel cost and wake up in Khanh Hoa at dawn, highway coaches d
 * **Cuc Tu & Hanh Cafe:** Budget 34-berth coaches (320,000–380,000 VND / $12.80–$15.20 USD) making two 20-minute rest stops in Quang Ngai and Song Cau (Phu Yen).
 
 Coaches depart from **Da Nang Central Bus Station** (185 Ton Duc Thang Street, Lien Chieu District, 7 km northwest of downtown; 90,000–120,000 VND / $3.60–$4.80 USD by Grab) and arrive at **Nha Trang Southern Bus Station** (Km6 23/10 Street, Vinh Trung, 7.5 km west of the beach; 100,000–130,000 VND / $4.00–$5.20 USD by taxi). Always reserve a **lower-deck middle berth (Tang Duoi, rows A2 to A5)** to minimize sway over Ca Pass. Once in town, consult our guide on [Where to Stay in Nha Trang](/destinations/where-to-stay-in-nha-trang/) or plan a northern stopover via [Hoi An to Quy Nhon Transport](/plan/hoi-an-to-quy-nhon-transport/).
+
+Unsure how many nights to allocate to each coastal city? See our [Da Nang vs Nha Trang guide](/compare/da-nang-vs-nha-trang/).

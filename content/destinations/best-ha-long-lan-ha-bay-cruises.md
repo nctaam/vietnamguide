@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-12-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1396
+word_count: 1419
 ---
 # Best Ha Long & Lan Ha Bay Cruises (2026-2027): Tiers & Fees
 
@@ -74,6 +74,8 @@ Between **July and September**, tropical depressions occasionally trigger **Quan
 3. **Avoid Fake "Halong Bay" Street-Agency Resellers in Hanoi Old Quarter:** Cross-check the exact vessel name on recent independent reviews (`2025–2026` dates only) and confirm in writing whether your confirmed quote includes **Hanoi round-trip limousine, all bay/port permits (`610,000 VND`), kayaking, and VAT**. Check dietary notes (`vegetarian`, `vegan`, `Halal`, `gluten-free`, `nut allergies`) at least `48 hours` before boarding because kitchen galleys load fresh provisions onto boats once daily at `09:00 AM` at Tuan Chau and Ha Long piers. Pair your booking with our [Ha Long Bay travel guide](/destinations/ha-long-bay-travel-guide/) and [Ninh Binh vs Ha Long Bay comparison](/compare/ninh-binh-vs-ha-long-bay/).
 
 Pair a private-balcony Lan Ha Bay vessel with coastal pool villas in our [Vietnam honeymoon itinerary](/itineraries/vietnam-honeymoon-itinerary/).
+
+Comparing central Ha Long's modern steel fleet against Bai Tu Long's smaller wooden junks? See [Ha Long Bay vs Bai Tu Long Bay](/compare/ha-long-bay-vs-bai-tu-long-bay/).
 
 ## Frequently Asked Questions
 

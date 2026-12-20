@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1559
+word_count: 1578
 ---
 # Mui Ne vs Nha Trang: Sand Dunes & Surf vs Urban Island Beachfront
 
@@ -284,6 +284,8 @@ Nha Trang, located 435 kilometers northeast of Ho Chi Minh City, is best reached
 ---
 
 Pair this section with [Where to Stay in Nha Trang: Best Areas & Hotels](/destinations/where-to-stay-in-nha-trang/), [Nha Trang Travel Guide: Beach, Food, Cam Ranh and Islands](/destinations/nha-trang-travel-guide/), and [Best Things to Do in Nha Trang: Beaches & Islands](/destinations/best-things-to-do-in-nha-trang/) when finalizing your itinerary and local transfers.
+
+Looking north of Nha Trang for quieter beaches and Cham towers? Compare both in [Quy Nhon vs Nha Trang](/compare/quy-nhon-vs-nha-trang/).
 
 ## Frequently Asked Questions
 

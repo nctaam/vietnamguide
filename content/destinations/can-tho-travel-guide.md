@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1462
+word_count: 1484
 ---
 # Can Tho Travel Guide (2026-2027): Cai Rang Floating Market, Canals & Mekong Logistics
 
@@ -88,6 +88,8 @@ Travelers short on time often wonder which Mekong Delta town fits best: pick **B
 - **Best Timing:** **December through April** offers dry sunny skies (`23–34 deg C`) for cycling and river cruises; **May through July** brings peak tropical orchard harvests (`rambutan`, `mangosteen`, `durian`) with refreshing afternoon rain bursts. Check regional cycles in [best time for southern Vietnam](/plan/best-time-for-southern-vietnam/) and fit Can Tho cleanly into a [Southern Vietnam itinerary](/itineraries/southern-vietnam-itinerary/).
 
 Break up the `3-hour` Saigon drive with one quiet night among nipa-palm creeks using our [Ben Tre travel guide](/destinations/ben-tre-travel-guide/).
+
+Weighing Can Tho's dawn floating market against Ben Tre's closer coconut canals? Compare transit and budgets in [Can Tho vs Ben Tre](/compare/can-tho-vs-ben-tre/).
 
 ## Frequently Asked Questions
 
