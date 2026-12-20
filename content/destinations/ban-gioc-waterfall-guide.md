@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-12-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1355
+word_count: 1373
 ---
 # Ban Gioc Waterfall Guide (2026-2027): 40k VND & Cao Bang
 
@@ -74,6 +74,8 @@ Rushing Ban Gioc as a `14-hour` Hanoi overnight bus dash leaves you exhausted. G
 - **Day 1 (`Cao Bang -> Ma Phuc Pass -> Phuc Sen -> Nguom Ngao -> Khuoi Ky Village`):** Depart Cao Bang at `08:30`, stop at **Ma Phuc Pass (`7` hairpin limestone bends)** and **Phuc Sen Nung Blacksmith Village** (`hand-forged carbon steel kitchen knives 150,000–350,000 VND`), explore cool subterranean chambers inside **Nguom Ngao Cave (`40,000 VND`, `90 minutes`)** in early afternoon, climb up to **Truc Lam Pagoda (`0 VND`)** for golden late-afternoon waterfall light, and sleep inside a `400-year-old` stone stilt home in **Khuoi Ky** (`or riverside Yen Nhi / Saigon Ban Gioc Resort`, `450,000–1,400,000 VND/night`).
 - **Day 2 (`07:15 Empty Ban Gioc Morning -> Angel Eye Mountain -> Return`):** Walk straight into **Ban Gioc Waterfall (`40,000 VND`)** at `07:15` opening: zero tour buses arrive from Cao Bang until `10:30`! Board a **`50,000 VND` bamboo raft** (`pack a dry bag or rain poncho for camera lenses`), linger for unhurried photos across the misty river meadow, then drive back via **Phong Nam Valley** and **Angel Eye Mountain (`Nui Thung`)** before connecting south to **Ba Be Lake** or back to **Hanoi**.
 - **Strict Border & Drone Compliance Rules:** Ban Gioc sits directly on an active international border (`Vietnam controls the right/southern main falls; China administers the left/northern bank`). Carry your **original passport** (border police occasionally verify check-ins at Khuoi Ky homestays and checkpoints), **never step onto the northern Chinese riverbank** from bamboo rafts, and **leave recreational drones packed away**: flying UAVs near international borders is strictly prohibited under **Decree `288/2025/ND-CP`** and results in immediate border-guard confiscation. Combine this guide with our [Cao Bang travel guide](/destinations/cao-bang-travel-guide/), [Where to stay in Cao Bang](/destinations/where-to-stay-in-cao-bang/), and [Hanoi to Cao Bang transport guide](/plan/hanoi-to-cao-bang-transport/).
+
+Compare Ban Gioc alongside Dray Nur, Pongour, Dambri, and Love Waterfall inside our [best waterfalls in Vietnam guide](/destinations/best-waterfalls-in-vietnam/).
 
 ## Frequently Asked Questions
 

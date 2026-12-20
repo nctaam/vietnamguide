@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1876
+word_count: 1893
 ---
 # Best Things to Do in Hoi An: What Is Actually Worth It
 
@@ -191,3 +191,5 @@ The optimal dry window spans **February through August**. **February to April** 
 
 ### How do I travel from Da Nang Airport or Da Nang Train Station to Hoi An?
 Da Nang International Airport (`DAD`) and Da Nang Railway Station sit `30 km` northwest of Hoi An (`45 to 50 minutes` via Vo Nguyen Giap coastal road). A pre-booked private 4-seater car costs `300,000 to 350,000 VND` (`$11.80 to $13.70 USD`), GrabCar ranges from `340,000 to 420,000 VND` (`$13.35 to $16.50 USD`), and the Barri Ann or Hoi An Express shared airport shuttle bus costs `130,000 to 150,000 VND` (`$5.10 to $5.90 USD`) per seat. Compare routes in our [Da Nang to Hoi An Transfer Guide](/plan/da-nang-airport-to-hoi-an/) and [Hue vs. Hoi An Comparison](/compare/hoi-an-vs-hue/).
+
+Plan half-day and full-day excursions outside Old Town with our [best day trips from Hoi An guide](/destinations/best-day-trips-from-hoi-an/).

@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1360
+word_count: 1376
 ---
 # Best National Parks in Vietnam (2026-2027): Wildlife & Fees
 
@@ -80,6 +80,8 @@ Smart gear turns humid tropical forest hikes completely enjoyable (`zero bites, 
 
 - **Dry Season vs. Leech Season (`Pack Leech Socks May–Oct!`):** Between **May and October**, damp forest leaf litter in **Cat Tien**, **Cuc Phuong**, **Cat Ba**, and **Bach Ma** teems with tiny harmless but persistent terrestrial leeches. Buy **`50,000–80,000 VND` cloth knee-high leech socks** right at park ranger headquarters, tuck long light trekking pants inside them, and spray **`DEET / picaridin`** on shoe cuffs (`November–April` stays nearly leech-free!).
 - **Strict Leave-No-Trace & Wildlife Rules:** Never feed wild macaques (`Cat Ba`, `Son Tra`, `Con Dao`), never touch or ride captive animals, stay strictly on signed trails with certified park rangers for deep-forest or cave routes, carry a refillable `1.5 L` bottle (`zero single-use plastic`), and verify your policy covers trekking & caving via our [Best travel insurance for Vietnam guide](/plan/best-travel-insurance-for-vietnam/). Explore sister nature pillars in our [Cat Ba travel guide](/destinations/cat-ba-travel-guide/), [Con Dao travel guide](/destinations/con-dao-travel-guide/), and [Vinh Hy Bay travel guide](/destinations/vinh-hy-ninh-thuan-travel-guide/).
+
+Explore Vietnam's top show caverns and guided cave expeditions in our [best caves in Vietnam guide](/destinations/best-caves-in-vietnam/).
 
 ## Frequently Asked Questions
 

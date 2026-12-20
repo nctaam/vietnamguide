@@ -6,8 +6,8 @@ description: "Visit Vietnam's 17th Parallel DMZ in Quang Tri (Visit Vietnam Year
 travel_cluster: "phong_nha_caves"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1496
+reading_time_minutes: 8
+word_count: 1516
 ---
 # Vietnam DMZ & Quang Tri Travel Guide (2026-2027): Vinh Moc Tunnels, Hien Luong & Phong Nha Links
 
@@ -80,6 +80,8 @@ Choosing your overnight base determines how much highway time you spend on `QL1A
 - **Footwear & Gear:** Wear closed-toe walking shoes with solid traction (tunnels stay cool at `22–24 deg C` with damp clay floors year-round), bring sun protection for exposed riverbanks at Hien Luong, and carry `300,000–500,000 VND` cash for entry booths and rural lunch stops.
 
 > **Guiding Tip:** Many western DMZ battle sites (`Rockpile`, `Camp Carroll`, `McNamara Line`) look like peaceful green farmland today. Hiring a specialist DMZ guide out of Hue or Dong Ha (`800,000–1,200,000 VND` / `$32–$48 USD` per day) who carries 1966–1972 archival terrain maps brings the landscape into crisp focus. Pair this stop with our [Central Vietnam itinerary](/itineraries/central-vietnam-itinerary/) and [Hue Imperial City guide](/destinations/hue-imperial-city-guide/).
+
+Compare Vinh Moc Tunnels alongside Bach Ma and An Bang Ghost City in our [best day trips from Hue guide](/destinations/best-day-trips-from-hue/).
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1530
+word_count: 1546
 ---
 # Vietnam First Trip Planning Checklist
 
@@ -124,6 +124,8 @@ Upon landing at `HAN`, `SGN`, or `DAD`, execute four steps in your first 60 minu
 Use [Vietnam Scooter Rental Checklist (2026): Bike Checks](/plan/vietnam-scooter-rental-checklist/), [Vietnam Airport Arrival Checklist](/plan/vietnam-airport-arrival-checklist/), and [Best Vietnam Routes for First-Time Visitors: Planning Guide](/plan/best-vietnam-routes-first-time-visitors/) alongside these rates to verify onward transport and base options.
 
 Audit medical and motorbike policy rules in our [best travel insurance for Vietnam guide](/plan/best-travel-insurance-for-vietnam/) and check step-free options in our [accessible travel in Vietnam guide](/plan/accessible-travel-vietnam/).
+
+See where an 80/20 hybrid strategy saves `$700–$1,800 USD` in our [guided tour vs independent Vietnam guide](/compare/guided-tour-vs-independent-travel-vietnam/).
 
 ## Frequently Asked Questions
 

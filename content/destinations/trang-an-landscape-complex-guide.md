@@ -7,7 +7,7 @@ travel_cluster: "ninh_binh"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1411
+word_count: 1431
 ---
 # Trang An Landscape Complex Guide (2026-2027): Routes 1–3, Tickets & UNESCO Core Tips
 
@@ -79,6 +79,8 @@ Sleeping one night in a Tam Coc or Truong Yen bungalow (`650,000–1,600,000 VND
 5. **`15:30 – 17:30` (Bich Dong Cave Pagoda or Van Long Wetland):** Pedal `3 kilometers` south of Tam Coc to **Bich Dong Pagoda** (`0 VND` admission, `10,000 VND` parking, `45 minutes` climbing three limestone temple tiers), or drive `18 kilometers` (`30 minutes`) north to **Van Long Wetland Reserve** (`100,000 VND` bamboo boat combo, `90 minutes`) to spot critically endangered Delacour's langurs climbing karst cliffs before sunset.
 
 Total independent daytime spend for two adults sharing a scooter (tickets for Hang Mua + Trang An + Hoa Lu + lunch + parking + tips + fuel) averages **`850,000 to 1,050,000 VND` (`$32.70–$40.40 USD`) per person**, delivering twice the quiet water hours and triple the flexibility of a rushed `1,100,000–1,400,000 VND` Hanoi coach tour.
+
+See how Ninh Binh's river grottoes compare with Phong Nha and Ha Long in our [best caves in Vietnam guide](/destinations/best-caves-in-vietnam/).
 
 ## Frequently Asked Questions
 

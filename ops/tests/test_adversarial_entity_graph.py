@@ -189,6 +189,8 @@ class TestAdversarialEntityGraph(unittest.TestCase):
             'destinations/best-cooking-classes-in-vietnam',
             'destinations/best-boutique-hotels-resorts-vietnam',
             'destinations/best-national-parks-in-vietnam',
+            'destinations/best-caves-in-vietnam',
+            'destinations/best-waterfalls-in-vietnam',
         }
         unexpected_fallbacks = set(destination_routes_in_national) - national_destination_allowlist
         self.assertEqual(

@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1558
+word_count: 1578
 ---
 # Best Travel Apps for Vietnam (2026): Rides, Maps & Pay
 
@@ -108,6 +108,8 @@ Why can't short-term visitors open local e-wallets like **MoMo, ZaloPay, or VNPa
 Check [Vietnam Coffee Guide: Egg, Salt, Coconut & Cafes (2026)](/destinations/vietnam-coffee-guide/), [Vietnam Sleeper Bus Survival Guide (2026): Bunks & Tips](/plan/vietnam-sleeper-bus-survival-guide/), and [Vietnam Food Safety and Street Food Etiquette Guide](/plan/vietnam-food-safety-street-food-etiquette/) before booking overnight rooms or intercity tickets along this corridor.
 
 Follow exact ticket-portal workflows for rail, coaches, and domestic flights in our [booking trains, buses and flights in Vietnam guide](/plan/booking-trains-buses-flights-vietnam-guide/).
+
+Compare live per-kilometer fares, rain surge rules, and airport lanes in our [Grab vs Xanh SM vs meter taxi guide](/compare/grab-vs-xanh-sm-vs-meter-taxi-vietnam/).
 
 ## Frequently Asked Questions
 

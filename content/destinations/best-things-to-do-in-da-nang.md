@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1620
+word_count: 1636
 ---
 # Best Things to Do in Da Nang (2026): Marble Mountains, Son Tra Peninsula, Dragon Bridge & My Khe Beach
 
@@ -96,6 +96,8 @@ On your third day, either ride/take the scenic **Heritage Train over Hai Van Pas
 Review [Ba Na Hills Golden Bridge: Cable Car, Fog & Map (2026)](/destinations/ba-na-hills-golden-bridge-guide/), [Da Nang Street Food Guide: Seafood, Mi Quang & Gems (2026)](/destinations/da-nang-street-food-guide/), and [Da Nang vs Hoi An: Which Central Vietnam Base Is Better?](/compare/da-nang-vs-hoi-an/) to align departure windows and accommodation zones across connected stops.
 
 Verify `40,000 VND` Thuy Son tickets, `15,000 VND` glass lift, and Son Tra's automatic-scooter ban in our [Marble Mountains and Son Tra guide](/destinations/marble-mountains-son-tra-da-nang-guide/).
+
+Extend your stay beyond My Khe Beach using our [best day trips from Da Nang guide](/destinations/best-day-trips-from-da-nang/).
 
 ## Frequently Asked Questions (FAQ)
 

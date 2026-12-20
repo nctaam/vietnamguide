@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1606
+word_count: 1624
 ---
 # Hoi An vs Hue: Architecture, Cuisine, Atmosphere, and Itinerary Allocation
 
@@ -120,6 +120,8 @@ Connecting [Hue to Hoi An](/plan/hue-to-hoi-an-transport/) requires crossing the
 - **Budget 72 Hours for Custom Tailoring in Hội An**: As detailed in our [Hoi An Tailoring Guide](/destinations/hoi-an-tailoring-guide/), ordering a custom wool suit ($110.00 to $220.00 USD / 2,750,000 VND to 5,500,000 VND) at Yaly Couture (358 Đường Nguyễn Duy Hiệu) or Bebe Tailor (05 Đường Hoàng Diệu) requires 3 separate fittings spaced across 2.5 days to 3 days.
 
 ---
+
+Weighing Hue's surrounding outings like Vinh Moc and Bach Ma? Read our [best day trips from Hue guide](/destinations/best-day-trips-from-hue/).
 
 ## Frequently Asked Questions
 

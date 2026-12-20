@@ -6,8 +6,8 @@ description: "Discover the best things to do in Da Lat: Arabica coffee cupping, 
 travel_cluster: "central_highlands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 9
-word_count: 1891
+reading_time_minutes: 10
+word_count: 1908
 ---
 # Best Things to Do in Da Lat: Highlands & Waterfalls (2026)
 
@@ -202,6 +202,8 @@ DAY 3: COLONIAL RAILS & HIGH-PLATEAU FARMS
 ```
 
 ---
+
+Map countryside waterfall loops and private driver budgets in our [best day trips from Da Lat guide](/destinations/best-day-trips-from-da-lat/).
 
 ## Frequently Asked Questions
 

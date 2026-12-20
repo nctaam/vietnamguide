@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1383
+word_count: 1401
 ---
 # Lien Khuong Airport (DLI) to Da Lat: 2026-2027 Transfer Guide
 
@@ -71,6 +71,8 @@ With **Lien Khuong Airport (`DLI`)** fully reopened on its upgraded 4E runway si
 - **Direct Airport Transfers to Outlying Highland Attractions:** Because `DLI` sits right next to **Duc Trong** (`22 km` south of **Elephant Waterfall / Linh An Pagoda** and `32 km` north of **Pongour Waterfall**), morning arrivals landing before `11:00` can turn the airport drive into a half-day waterfall circuit. Pre-booking a private `4-seat` car (`700,000–900,000 VND` / `$26.90–$34.60 USD`) lets you store suitcases securely in the trunk, visit **Pongour Waterfall (`20,000 VND`)** or **Datanla Alpine Coaster (`250,000 VND` round-trip right off Prenn Pass)** en route, and roll into your central Da Lat hotel exactly at `14:00` check-in without backtracking south the following day.
 - **Handling Steep Da Lat Homestay Lanes & Luggage:** Many boutique pine-hill villas in Ward 3, Ward 4, and Ward 10 sit down steep, narrow concrete alleys (`30–100 meters` off main roads) where `29-seat` airport shuttle coaches cannot enter. Share your exact Google Maps pin with your **Lado Taxi** or **GrabCar** driver before leaving `DLI` so they drop you at the closest car-accessible gate, and book a **`7-seat` vehicle (`320,000–380,000 VND`)** if three or four travelers carry full-size rolling suitcases up the mountain grade.
 - **SIM Cards, Warm Layers & Local Cash:** **Viettel** holds the strongest 4G/5G coverage across Lam Dong's forested hills and coffee farms outside town (`180,000–280,000 VND` at `DLI` kiosks). Carry at least `1,000,000 VND` in small notes from `DLI` ATMs for the `50,000 VND` shuttle, `30,000 VND` Dinh An toll if paying cash on a metered ride, and Da Lat Night Market warm soy milk (`15,000 VND`) or grilled rice paper (*banh trang nuong*, `25,000 VND`). Also keep an umbrella or light rain shell handy from **May through October**, when quick highland afternoon showers cool the air sharply right as you step off the bus near Xuan Huong Lake.
+
+Plan your countryside waterfalls and coffee farms after landing using our [best day trips from Da Lat guide](/destinations/best-day-trips-from-da-lat/).
 
 ## Frequently Asked Questions
 

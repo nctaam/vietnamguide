@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 16
-word_count: 3223
+word_count: 3243
 ---
 # Hoi An Ancient Town Guide: When to Stay, Visit or Skip (2026)
 
@@ -178,6 +178,8 @@ Hoi An has no railway station or airport. Every visitor connects through **Da Na
 ---
 
 Compare Tra Que farm sessions and riverside kitchens in our [best cooking classes in Vietnam guide](/destinations/best-cooking-classes-in-vietnam/).
+
+Compare sunrise My Son, Cham Islands speedboats, and Hai Van Pass inside our [best day trips from Hoi An guide](/destinations/best-day-trips-from-hoi-an/).
 
 ## Frequently Asked Questions
 

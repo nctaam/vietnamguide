@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1370
+word_count: 1388
 ---
 # Booking Trains, Buses & Flights in Vietnam (2026-2027)
 
@@ -76,6 +76,8 @@ Avoid failed payments and sold-out peak seats with one simple calendar:
   - **Normal Months (`Mar–Nov` outside holidays):** Book domestic flights **`3–6 weeks` ahead** (`1,300,000–2,400,000 VND` one-way `HAN <-> SGN`), sleeper trains **`2–4 weeks` ahead** (`earlier for lower soft-sleeper berths`), and VIP buses/ferries **`3–7 days` ahead**.
   - **Peak Holidays (`Christmas/NYE`, `Tet Feb 4–10, 2027`, `Apr 30–May 1`, `Sep 2`):** Book flights and trains **`60 to 90 days` ahead** the moment Vietnam Railways opens holiday blocks; walk-up fares double (`3,200,000–4,800,000 VND`) and sleeper berths sell out `100%`.
 - **Name Accuracy, Luggage Tags & Print-Copy Safety Net:** Always type your exact **passport full name (`including middle names`)** on domestic airline tickets and railway bookings; Vietnam Airlines and Vietjet gate staff verify ID characters strictly before issuing boarding passes, and name-correction fees run **`450,000–600,000 VND` (`$17.30–$23.10 USD`)** per sector if caught at the desk. For sleeper buses and high-speed ferries (`Phu Quoc`, `Con Dao`, `Phu Quy`), screenshot every QR confirmation offline before leaving hotel Wi-Fi because rural depots and harbors occasionally drop mobile signal during boarding rush. Keep valuables, passports, and power banks (`<= 100 Wh`) strictly inside your personal daypack at your seat rather than under-floor bus luggage bays or checked bags, and verify boarding-gate numbers on live terminal monitors `60 minutes` prior to departure because domestic gates in Hanoi (`HAN T1`) and Saigon (`SGN T1/T3`) shift frequently during afternoon rainstorms.
+
+Handle short city hops and airport rides cleanly using our [Grab vs Xanh SM vs meter taxi guide](/compare/grab-vs-xanh-sm-vs-meter-taxi-vietnam/).
 
 ## Frequently Asked Questions
 

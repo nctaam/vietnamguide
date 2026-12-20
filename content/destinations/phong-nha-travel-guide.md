@@ -7,7 +7,7 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1864
+word_count: 1884
 ---
 # Phong Nha Travel Guide: Caves, Seasons and Route Fit
 
@@ -86,6 +86,8 @@ Beyond the boardwalks, multi-day caving inside the national park requires licens
 - **Carry Cash into Sơn Trạch:** Sơn Trạch town has only two Agribank ATMs along ĐT20 that frequently run out of **500,000 VND** notes on weekends. Withdraw **2,000,000 VND to 3,000,000 VND** in Dong Hoi, Hue, or Hanoi before arriving.
 
 Compare Phong Nha's UNESCO caves with Cat Tien wildlife, Cuc Phuong primates, and Ba Be lake inside our [best national parks in Vietnam guide](/destinations/best-national-parks-in-vietnam/).
+
+Compare Phong Nha's underground giants alongside Nguom Ngao, Sung Sot, and Trang An in our [best caves in Vietnam guide](/destinations/best-caves-in-vietnam/).
 
 ## Frequently Asked Questions
 

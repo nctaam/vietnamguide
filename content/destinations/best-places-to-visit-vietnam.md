@@ -7,7 +7,7 @@ travel_cluster: "national_circuit"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1618
+word_count: 1631
 ---
 # Best Places to Visit in Vietnam: Where to Go First
 
@@ -115,3 +115,5 @@ Use **domestic flights** (`1 hour 15 minutes` to `2 hours`) for long regional ju
 Review our ready-to-book [Best Vietnam Routes for First-Time Visitors](/plan/best-vietnam-routes-first-time-visitors/), compare northern and southern hubs in our [Hanoi versus Ho Chi Minh City Guide](/compare/hanoi-vs-ho-chi-minh-city/), or check month-by-month weather shifts in our [Best Time to Visit Vietnam Guide](/plan/best-time-to-visit-vietnam/).
 
 Prioritizing wildlife, caves, and rainforest trekking? Compare all eight top reserves in our [best national parks in Vietnam guide](/destinations/best-national-parks-in-vietnam/).
+
+Chasing dramatic mountain cascades across seasons? Check our [best waterfalls in Vietnam guide](/destinations/best-waterfalls-in-vietnam/).

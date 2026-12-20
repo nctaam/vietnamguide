@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1404
+word_count: 1426
 ---
 # My Son Sanctuary Guide (2026-2027): Champa Ruins, Tickets & Sunrise Strategy
 
@@ -84,6 +84,8 @@ Because My Son takes `2.5 hours` on site plus `2 hours` total round-trip driving
 - **Adding Marble Mountains (`40,000 VND` entry):** Travelers staying in Da Nang can finish a `06:30–09:00` My Son visit, drive `45 km` east (`60 minutes`), explore Marble Mountains (`Thuy Son` limestone caves and pagodas) from `10:15 to 12:00`, and dine on grilled seafood along My Khe Beach.
 
 > **Weather & Footwear Note:** Between **May and August**, My Son's bowl-shaped valley traps stagnant heat reaching `36–39 deg C` by `11:00` with limited shade around Groups A, B, and C. Carry `1.5 liters` of water, a wide-brim sun hat, and breathable cotton clothes covering shoulders and knees out of respect for sacred temple ground. During **October and November**, pack a light rain jacket and grippy trail sneakers as mossy brick paths get slick in monsoon rain. Check seasonal rainfall in [best time for central Vietnam](/plan/best-time-for-central-vietnam/) and see all nine inscribed sites in our [UNESCO heritage sites in Vietnam guide](/destinations/unesco-heritage-sites-vietnam/).
+
+Pair your morning temple visit with Tra Que, Cham Islands, and Marble Mountains in our [best day trips from Hoi An guide](/destinations/best-day-trips-from-hoi-an/).
 
 ## Frequently Asked Questions
 

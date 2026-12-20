@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-12-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1352
+word_count: 1368
 ---
 # Buon Ma Thuot Travel Guide (2026-2027): Coffee & Dray Nur
 
@@ -73,6 +73,8 @@ Buon Ma Thuot's food scene reflects Central Highlands herbs, wild river fish, an
 - **Four Must-Try Local Dishes (`25,000–65,000 VND` Each):** Order **`bun do` (`crimson annatto-crab rice noodles with quail eggs and water spinach`, `30,000–40,000 VND` on Phan Dinh Giot evening street)**, **`banh uot thit nuong` (`stack-your-own steamed rice sheets with lemongrass grilled pork, mango, and fermented anchovy dip`, `45,000–65,000 VND` on Tran Nhat Duat)**, **`bo nhung me` (`sizzling tamarind beef skillet with crispy baguette`, `120,000–160,000 VND` for two)**, and **`ga nuong com lam` (`charcoal free-range hill chicken with bamboo-tube sticky rice`, `250,000–320,000 VND` whole bird)**.
 - **Best Months (`November – April` Dry Season):** Cool crisp mornings (`16–22°C`), warm sunny afternoons (`27–31°C`), active coffee harvests (`Nov–Jan`), white coffee blossoms (`Feb–Mar`), and dry forest tracks inside **Yok Don**. **May–October** brings lush green plateaus and dramatic booming waterfalls at **Dray Nur**, paired with predictable `1–2 hour` afternoon rainstorms.
 - **Realistic 2-Night Budget (`Per Adult, Split Double Room`):** Clean central `3.5–4 star` boutique hotel (**Elephants Hotel**, **Sai Gon – Ban Me**, **SOJO**, `450,000–850,000 VND` per guest/night) + `1` full-day private car covering Dray Nur & Ako Dhong (`650,000 VND` split) + **Yok Don ethical elephant half-day (`1,500,000 VND`)** + **World Coffee Museum (`150,000 VND`)** + `2` days of local food & specialty coffee (`550,000 VND`) = **`3,750,000–4,550,000 VND` (`$144–$175 USD`) per adult** excluding flights/intercity bus. Pair this guide with our [Where to stay in Buon Ma Thuot](/destinations/where-to-stay-in-buon-ma-thuot/), [Da Lat to Buon Ma Thuot transport guide](/plan/da-lat-to-buon-ma-thuot-transport/), [Buon Ma Thuot to Nha Trang transport guide](/plan/buon-ma-thuot-to-nha-trang-transport/), and [Central Highlands Vietnam itinerary](/itineraries/central-highlands-vietnam-itinerary/).
+
+See how Dray Nur's wide basalt drop compares nationwide in our [best waterfalls in Vietnam guide](/destinations/best-waterfalls-in-vietnam/).
 
 ## Frequently Asked Questions
 

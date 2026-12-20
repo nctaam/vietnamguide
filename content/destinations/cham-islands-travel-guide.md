@@ -7,7 +7,7 @@ travel_cluster: "central_heritage"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1466
+word_count: 1483
 ---
 # Cham Islands Travel Guide: Hoi An Day Trip or Overnight?
 
@@ -111,3 +111,5 @@ Hon Lao Island has **no bank branches or ATMs**, though family homestays and sea
 
 ### Where should I go next to compare Central Vietnam beaches and islands?
 Read our head-to-head [Ly Son versus Cham Islands Comparison](/compare/ly-son-vs-cham-islands/), check our step-by-step [Cham Islands Day Trip Logistics Guide](/plan/cham-islands-day-trip-guide/), or compare mainland coastal stretches in our [Best Beaches in Vietnam Guide](/destinations/best-beaches-in-vietnam/).
+
+Compare snorkeling Cu Lao Cham alongside inland ruins in our [best day trips from Hoi An guide](/destinations/best-day-trips-from-hoi-an/).

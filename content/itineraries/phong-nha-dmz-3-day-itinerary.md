@@ -7,7 +7,7 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1418
+word_count: 1437
 ---
 # Phong Nha & DMZ 3-Day Itinerary (2026-2027): Quang Tri National Tourism Year Cave & History Route
 
@@ -76,6 +76,8 @@ Son Trach (`Phong Nha` village) remains a compact rural valley community `45 kil
 2. **ATM Cash Strategy in Son Trach:** Only a small handful of ATMs operate along Son Trach's main road (`Agribank` and `BIDV`), and they occasionally run low on cash during busy national holidays and **2027 National Tourism Year** festival weekends. Withdraw **`2,000,000–3,000,000 VND`** (`$77–$115 USD`) in Hanoi, Ninh Binh, or Dong Hoi before heading into the park so you can pay boatmen, homestay meals, scooter rentals (`130,000–150,000 VND`), and rural DMZ ticket windows smoothly in cash.
 3. **Flying vs Training Out of Dong Hoi (`VDH` Airport):** If your schedule runs tightly southbound or northbound, **Dong Hoi Airport (`VDH`, `40 km` east of Phong Nha, `45 minutes`, `450,000–550,000 VND` taxi)** operates daily `65-to-95-minute` flights connecting directly to **Hanoi (`HAN`)** and **Ho Chi Minh City (`SGN`)** (`1,200,000–2,100,000 VND` / `$46–$81 USD`). However, when continuing south to **Hue (`165 km`)**, overland private car via the DMZ beats flying every single time.
 4. **Reserving Wild Jungle Caving & 2027 Lodges Early:** Standard boardwalk caves (`Paradise`, `Phong Nha Boat`, `Vinh Moc`) require zero advance booking. By contrast, licensed small-group jungle treks (**Hang Va, Hang En, Tu Lan, Elephant Cave**) enforce strict daily environmental caps; reserve `2 to 4 weeks` ahead during `March–August`, and `60+ days` ahead during Quang Tri's peak spring–summer **2027 National Tourism Year** months.
+
+Check Paradise Cave, Phong Nha boat tariffs, and Hang En booking windows inside our [best caves in Vietnam guide](/destinations/best-caves-in-vietnam/).
 
 ## Frequently Asked Questions
 
