@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1400
+word_count: 1415
 ---
 # Cam Ranh Airport (CXR) to Nha Trang: 2026-2027 Transfer Guide
 
@@ -75,6 +75,8 @@ When heading back from downtown Nha Trang to `CXR`, ground conditions differ sli
 - **Early-Morning Departures (`05:30–08:30` Flights):** GrabCar supply inside central Loc Tho and Tran Phu stays active `24/7`, though surge pricing occasionally pushes `04:30` rides `15%` higher (`360,000–420,000 VND`). Booking a fixed airport sedan through your Nha Trang hotel front desk the evening prior (`280,000–320,000 VND` outbound from city to `CXR`) is routinely **`30,000 to 50,000 VND` cheaper** than the inbound airport-to-city rate because local drivers want return fares.
 - **October to December Coastal Rain Buffer:** Nha Trang sits in Vietnam's south-central rainy belt from **October through mid-December**. Heavy squalls along Cu Hin Pass slow highway speeds by `10 to 15 minutes` and create brief lane pooling near Binh Tan Bridge. Leave Tran Phu `3 hours` before domestic departures and `4 hours` before international check-in whenever monsoon rain is active.
 - **Rail & Island Ferry Connections:** If connecting straight from `CXR` to **Nha Trang Railway Station (`17 Thai Nguyen Street`, `36 km`, `45 minutes`)** for southbound trains to Saigon or northbound **The Vietage** departures to Quy Nhon, allow `90 minutes` between landing and train boarding. Travelers bound for **Vinpearl Hon Tre Island** should instruct their driver to stop at **Cau Da / Vinpearl Harbour Cable Car Terminal (`33 km`, `40 minutes`)** on southern Tran Phu rather than riding all the way into downtown.
+
+Heading `75 minutes` south along coastal `DT702` instead of Nha Trang? Read our [Vinh Hy Bay travel guide](/destinations/vinh-hy-ninh-thuan-travel-guide/).
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1512
+word_count: 1530
 ---
 # Ho Chi Minh City to Ben Tre Transport (2026): Van & Bus
 
@@ -90,6 +90,8 @@ Travelers arriving independently by limousine van often worry that local boat pi
 ---
 
 Consult [Where to Stay in Ben Tre (2026): Best River & Eco-Stays](/destinations/where-to-stay-in-ben-tre/), [Ho Chi Minh City to Can Tho: Limousine, Bus & Car](/plan/ho-chi-minh-city-to-can-tho-transport/), and [Ho Chi Minh City to Da Lat: Bus, Flight & Car](/plan/ho-chi-minh-city-to-da-lat-transport/) for neighboring fares, timetables, and neighborhood comparisons.
+
+Check private riverboat charters, Mo Cay eco-lodges, and Can Tho onward links in our [Ben Tre travel guide](/destinations/ben-tre-travel-guide/).
 
 ## Frequently Asked Questions (FAQ)
 

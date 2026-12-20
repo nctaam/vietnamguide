@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1514
+word_count: 1535
 ---
 # Where to Stay in Ben Tre (2026): Best River & Eco-Stays
 
@@ -91,6 +91,8 @@ Travelers with a private car or motorbike who want zero foreign tourists can pus
 ---
 
 Consult [Ho Chi Minh City to Ben Tre Transport (2026): Van & Bus](/plan/ho-chi-minh-city-to-ben-tre-transport/), [Where to Stay in Bac Lieu (2026): Hotels & Farm Stays](/destinations/where-to-stay-in-bac-lieu/), and [Mekong Delta Travel Guide: Day Trip, Overnight or Skip?](/destinations/mekong-delta-travel-guide/) for neighboring fares, timetables, and neighborhood comparisons.
+
+Skip crowded My Tho day buses and plan dawn coconut-canal sampans and flat orchard cycling in our [Ben Tre travel guide](/destinations/ben-tre-travel-guide/).
 
 ## Frequently Asked Questions
 

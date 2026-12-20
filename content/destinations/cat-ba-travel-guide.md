@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-10-20"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2277
+word_count: 2292
 ---
 # Cat Ba Travel Guide: Island Base, Lan Ha Bay, and Park Time
 
@@ -183,6 +183,8 @@ Travelers arriving from Ha Long City can also board the **Tuan Chau to Gia Luan 
 ---
 
 Check [Ha Long & Lan Ha Bay 3-Day Itinerary](/itineraries/ha-long-lan-ha-bay-3-day-itinerary/), [Hanoi to Cat Ba Island Transport: Bus & Ferry Guide (2026)](/plan/hanoi-to-cat-ba-island-transport/), [Where to Stay on Cat Ba Island (2026): Best Areas](/destinations/where-to-stay-in-cat-ba/), and [Best Day Trips from Hanoi: Ninh Binh, Ha Long or Stay?](/destinations/best-day-trips-from-hanoi/) before booking overnight rooms or intercity tickets along this corridor.
+
+Passing through mainland piers or `HPH` airport? Break up transit with our [Hai Phong travel guide](/destinations/hai-phong-travel-guide/).
 
 ## Frequently Asked Questions
 

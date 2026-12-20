@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1393
+word_count: 1409
 ---
 # Cat Bi Airport (HPH) to Hai Phong & Cat Ba Island (2026-2027)
 
@@ -74,6 +74,8 @@ Navigating the **Dong Bai–Cai Vieng** sea crossing smoothly depends heavily on
 3. **Return Trip (`Cat Ba Town -> Cat Bi Airport HPH`):** Never cut your island-to-airport transfer tight. Depart **Cat Ba Town** at least **`4 hours` before domestic flights** out of `HPH` (`4 hours 45 minutes` before international flights). Budget `35 minutes` from Cat Ba Town to Cai Vieng Pier, `30 to 45 minutes` waiting and crossing on the Dong Bai ferry (or `20 minutes` by pre-booked speedboat), `40 minutes` driving across Tan Vu Sea Bridge to `HPH`, and `90 minutes` for airport baggage drop and security. Pre-booking a **`Cat Ba Express` or `Good Morning Cat Ba` shared airport coach (`250,000–350,000 VND`)** or a **two-car private relay (`1,200,000–1,850,000 VND`)** the evening before guarantees a waiting car on the Dong Bai mainland side, where instant GrabCar supply is thinner than inside Hai Phong city.
 4. **Tropical Storm & Fog Port Advisories (`July–September` & `January–February`):** If Hai Phong port authorities suspend small speedboats during high Gulf of Tonkin wind gusts (`Beaufort Scale 6+`), the larger steel **Dong Bai public car ferries (`12,000 VND`)** usually remain running longer, and the **Cat Hai Cable Car** operates unless sustained winds cross safety limits. During **July–September** typhoon watches, stay flexible or shift your final night from Cat Ba Town to central Hai Phong (`15 minutes` from `HPH`) so a morning ferry pause cannot cost you a flight.
 5. **Rail Link from Hai Phong Station to Hanoi (`102 km`, `2h30`):** Travelers finishing a Cat Ba trip who want to continue west to Hanoi without flying can pair a `15-minute` GrabCar from `HPH` (`100,000–140,000 VND`) or a mainland ferry transfer straight into **Hai Phong Railway Station (`75 Luong Khanh Thien`)** for four daily **Hoa Phuong Do** tourist trains (`HP1/HP2`, `LP2–LP8`, **`105,000–135,000 VND`**) right into downtown Hanoi Station (`Ga Ha Noi`).
+
+Spend one night tasting northern Vietnam's boldest maritime street food with our [Hai Phong travel guide](/destinations/hai-phong-travel-guide/).
 
 ## Frequently Asked Questions
 

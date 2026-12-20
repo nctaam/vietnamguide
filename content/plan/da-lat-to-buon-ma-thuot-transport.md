@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1510
+word_count: 1527
 ---
 # Da Lat to Buon Ma Thuot Transport: Bus, Car & Route QL27 (2026)
 
@@ -153,6 +153,8 @@ To track elevation drops, mountain pass segments, and carrier pricing along the 
 ---
 
 Use [Central Highlands Vietnam Itinerary (2026): 5-7 Day Route](/itineraries/central-highlands-vietnam-itinerary/), [Buon Ma Thuot to Nha Trang Transport (2026): Bus & Car](/plan/buon-ma-thuot-to-nha-trang-transport/), and [Buon Ma Thuot to Pleiku Transport (2026): Bus vs Van](/plan/buon-ma-thuot-to-pleiku-transport/) alongside these rates to verify onward transport and base options.
+
+Plan coffee roasteries, Lak Lake, and `BMV` flights once you arrive with our [Buon Ma Thuot travel guide](/destinations/buon-ma-thuot-travel-guide/).
 
 ## Frequently Asked Questions
 

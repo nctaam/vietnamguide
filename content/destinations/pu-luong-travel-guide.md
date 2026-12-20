@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1569
+word_count: 1587
 ---
 # Pu Luong Nature Reserve Travel Guide (2026): Rice Terraces, Bamboo Water Wheels, Treks & Hanoi Limousines
 
@@ -124,6 +124,8 @@ Set out on foot at **`08:00 AM`** (while temperatures are cool) along the `6 km`
 On your final morning, either visit the lively **`06:30 AM` Pho Doan Ethnic Market** (`if it is Thursday or Sunday`), hike part of the trail up **`Đỉnh Pù Luông` (`1,700m`)**, or relax by the infinity pool before boarding the **`13:00–13:30` limousine** onward to **Ninh Binh (`Tam Coc / Trang An`)** or back to **Hanoi (`arriving 18:00`)**.
 
 ---
+
+Link Pu Luong's mountain terraces with flat White Thai valleys just `1.5 hours` north using our [Mai Chau travel guide](/destinations/mai-chau-travel-guide/).
 
 ## Frequently Asked Questions (FAQ)
 

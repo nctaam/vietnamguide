@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1501
+word_count: 1516
 ---
 # 8 Best Day Trips from Ho Chi Minh City (2026): Cu Chi Tunnels, Mekong Delta, Can Gio, Ba Den & Vung Tau
 
@@ -85,6 +85,8 @@ If you have a third day in the south, take the cultural-and-mountain circuit to 
 ---
 
 Use [Southern Vietnam Itinerary (2026): 5 to 7-Day Route](/itineraries/southern-vietnam-itinerary/), [Ho Chi Minh City to Ben Tre Transport (2026): Van & Bus](/plan/ho-chi-minh-city-to-ben-tre-transport/), and [Cu Chi Tunnels vs Mekong Delta Day Trip: Which Is Better?](/compare/cu-chi-tunnels-vs-mekong-delta-day-trip/) alongside these rates to verify onward transport and base options.
+
+Turn a quick seaside outing into a weekday overnight with our [Vung Tau travel guide](/destinations/vung-tau-travel-guide/).
 
 ## Frequently Asked Questions (FAQ)
 

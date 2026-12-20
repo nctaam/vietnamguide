@@ -7,7 +7,7 @@ travel_cluster: "northern_triangle"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1554
+word_count: 1569
 ---
 ## Corridor Overview: Meter-Gauge Railway vs Expressway CT04
 
@@ -91,6 +91,8 @@ Hai Phong serves two major tourist itineraries: day-trippers arriving for the cu
 **For Cat Ba Island Connections:** Skip the train into downtown Hai Phong if your final destination is Cat Ba Island. Instead, book an integrated **Hanoi–Cat Ba combo ticket** with **Good Morning Cat Ba**, **Cat Ba Express**, or **Daiichi Travel** for **320,000 VND to 380,000 VND** ($12.80 to $15.20). These buses stay on Expressway CT04 past downtown Hai Phong, cross the 5.44 km Tan Vu–Lach Huyen Sea Bridge onto Cat Hai Island, and transfer you across the channel via the **Dong Bai – Cai Vieng Ferry** or the **Sun World Cat Hai Cable Car** (70,000 VND / $2.70 one-way, 10 minutes), reaching Cat Ba Town in 3.5 hours total.
 
 Pair this section with [Hanoi to Cat Ba Island Transport: Bus & Ferry Guide (2026)](/plan/hanoi-to-cat-ba-island-transport/), [Hanoi to Hue Transport (2026): Train, Flight or Bus](/plan/hanoi-to-hue-transport/), and [Hanoi to Ninh Binh Transport: Train, Van or Car?](/plan/hanoi-to-ninh-binh-transport/) when finalizing your itinerary and local transfers.
+
+Plan your `24-hour` street-food loop and Cat Bi `HPH` onward flights inside our [Hai Phong travel guide](/destinations/hai-phong-travel-guide/).
 
 ## Frequently Asked Questions
 

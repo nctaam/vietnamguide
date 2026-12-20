@@ -6,8 +6,8 @@ description: "Where to stay in Buon Ma Thuot: central business hotels vs Ako Dho
 travel_cluster: "central_highlands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1481
+reading_time_minutes: 8
+word_count: 1502
 ---
 # Where to Stay in Buon Ma Thuot (2026): City & Eco-Stays
 
@@ -73,3 +73,5 @@ Head `42–45 km` (`1 hour`) northwest along Provincial Road `TL1` toward the Ca
 Since partnering with **Animals Asia (`Tổ chức Động vật Châu Á`)** in `2018`, Yok Don has served as Vietnam's flagship model for ethical elephant welfare. All tourist elephant rides are permanently banned (`0` riding allowed). Instead, small groups of `2–8` hikers accompany park rangers and former mahouts on half-day (`800,000 VND/person`, `08:00–11:30 AM`) or full-day (`1,400,000–1,500,000 VND/person` including forest picnic lunch) ethical observation treks. You watch rescued elephants roam unchained through the dipterocarp woodland, strip wild bamboo shoots, dust-bathe in red soil, and swim across the Serepok River on their own schedule. Overnight birders and trekkers can rent clean, basic air-conditioned rooms or stilt-house beds at the **Yok Don National Park Guesthouse** inside the park headquarters (`350,000–600,000 VND` / `$14–$24 USD`), allowing `05:30 AM` trail starts to spot white-rumped pygmy falcons, green peafowl, and black-headed woodpeckers, plus `450,000 VND` guided night safaris.
 
 Review [Where to Stay in Bao Loc (2026): Tea Hills vs Town Center](/destinations/where-to-stay-in-bao-loc/), [Buon Ma Thuot to Nha Trang Transport (2026): Bus & Car](/plan/buon-ma-thuot-to-nha-trang-transport/), and [Buon Ma Thuot to Pleiku Transport (2026): Bus vs Van](/plan/buon-ma-thuot-to-pleiku-transport/) to align departure windows and accommodation zones across connected stops.
+
+Explore the World Coffee Museum, Dray Nur Waterfall, and Yok Don ethical elephant walks in our [Buon Ma Thuot travel guide](/destinations/buon-ma-thuot-travel-guide/).

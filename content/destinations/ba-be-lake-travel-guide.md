@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2169
+word_count: 2189
 ---
 # Ba Be Lake Travel Guide (2026): Boat Tours & Homestays
 
@@ -151,6 +151,8 @@ Booking a direct 9-seat **Thuong Nga Limousine** van (300,000 VND to 380,000 VND
 ---
 
 Use [Where to Stay in Bao Lac (2026): Mountain Transit Stays](/destinations/where-to-stay-in-bao-lac/), [Where to Stay in Ba Be (2026): Lake Homestays & Lodges](/destinations/where-to-stay-in-ba-be/), and [Northeast Vietnam Itinerary (2026): 5-7 Day Scenic Loop](/itineraries/northeast-vietnam-itinerary/) alongside these rates to verify onward transport and base options.
+
+See how Ba Be's `70,000 VND` mountain lake pairs with Vietnam's other top reserves in our [best national parks in Vietnam guide](/destinations/best-national-parks-in-vietnam/).
 
 ## Frequently Asked Questions
 

@@ -6,8 +6,8 @@ description: "Vung Tau to Con Dao ferry: Con Dao Express 36 fast catamaran timet
 travel_cluster: "southern_delta"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 9
-word_count: 1883
+reading_time_minutes: 10
+word_count: 1907
 ---
 ## Crossing the Open South China Sea from Vung Tau to Con Dao
 
@@ -101,6 +101,8 @@ As you walk down the concrete jetty (`250 meters` long) to the port gate, four t
 * **Port Motorbike Rental:** Several local shops deliver `110cc` to `125cc` automatic scooters (*Honda Vision* or *AirBlade*) directly to Ben Dam Port for `150,000 to 200,000 VND` (`$6.00 to $8.00 USD`) per `24 hours`. Arrange delivery via WhatsApp or Zalo the day before arrival so your helmet and scooter are waiting at the pier gate, saving the `50,000 VND` transfer fee into town. Be aware that the only petrol station on the southern half of the island sits in Con Son Town (`12 km` away), so verify the tank holds at least `1.5 liters` of fuel before riding up the steep coastal pass past **Bai Nhat Beach**.
 
 ---
+
+Arriving a night early before boarding the Con Dao ferry? Explore Front Beach, Back Beach, and lighthouse views in our [Vung Tau travel guide](/destinations/vung-tau-travel-guide/).
 
 ## Frequently Asked Questions (2026)
 

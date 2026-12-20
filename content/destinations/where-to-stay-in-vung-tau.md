@@ -6,8 +6,8 @@ description: "Where to stay in Vung Tau: Back Beach resort towers vs Front Beach
 travel_cluster: "southern_delta"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1491
+reading_time_minutes: 8
+word_count: 1508
 ---
 # Where to Stay in Vung Tau (2026): Best Beaches & Hotels
 
@@ -89,6 +89,8 @@ Continuing **45–55 km** east of Vung Tau along the newly widened coastal highw
 ---
 
 Use [Saigon to Vung Tau Transport (2026): Ferry vs Limousine](/plan/saigon-to-vung-tau-transport/), [Vung Tau to Con Dao Ferry (2026): Express Catamaran](/plan/vung-tau-to-con-dao-ferry/), and [How to Get to Con Dao: Flight vs High-Speed Ferry (2026)](/plan/how-to-get-to-con-dao-flight-vs-ferry/) alongside these rates to verify onward transport and base options.
+
+Check `2-hour` GreenlinesDP hydrofoil fares, `30,000 VND` White Palace entry, and *banh khot* stops in our [Vung Tau travel guide](/destinations/vung-tau-travel-guide/).
 
 ## Frequently Asked Questions
 

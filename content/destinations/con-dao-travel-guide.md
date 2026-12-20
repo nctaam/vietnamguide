@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 10
-word_count: 1947
+word_count: 1965
 ---
 # Con Dao Travel Guide: Best Time, Where to Stay & Costs (2026)
 
@@ -191,6 +191,8 @@ Planning daily travel expenditures on Con Dao reflects its island logistics:
 Review [How to Get to Con Dao: Flight vs High-Speed Ferry (2026)](/plan/how-to-get-to-con-dao-flight-vs-ferry/), [Con Dao vs Phu Quoc: Which Vietnam Island is Better? (2026)](/compare/con-dao-vs-phu-quoc/), and [Tran De to Con Dao Ferry (2026): Superdong Speedboat](/plan/tran-de-to-con-dao-ferry/) to align departure windows and accommodation zones across connected stops.
 
 Pair Con Dao's marine reefs with Phu Quoc or Phu Quy using our [Vietnam beach and island itinerary](/itineraries/vietnam-beach-island-itinerary/).
+
+Compare Con Dao's marine turtle reefs with mainland jungle reserves in our [best national parks in Vietnam guide](/destinations/best-national-parks-in-vietnam/).
 
 ## Frequently Asked Questions
 

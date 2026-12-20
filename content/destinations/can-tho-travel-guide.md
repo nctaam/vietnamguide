@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-12-14"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1444
+word_count: 1462
 ---
 # Can Tho Travel Guide (2026-2027): Cai Rang Floating Market, Canals & Mekong Logistics
 
@@ -86,6 +86,8 @@ Travelers short on time often wonder which Mekong Delta town fits best: pick **B
 - **Central Ninh Kieu Wharf (`500,000–2,800,000 VND` / `$19–$108 USD`):** Best for 1-night visits because you walk `3 to 8 minutes` directly to `05:15` sunrise boat piers and evening street-food lanes (`Sheraton Can Tho`, `TTC Hotel`, `Iris Hotel`, clean boutique stays along `Hai Ba Trung`).
 - **Canal-Side Eco-Lodges (`1,100,000–6,500,000 VND` / `$42–$250 USD`):** Properties along quiet Cai Rang and Phong Dien waterways (`Azerai Can Tho` on Au Islet, `Mekong Rustic`, `Nguyen Shack`, `Can Tho Eco Resort`) offer bicycle loops and private dock pickups for Cai Rang Market. Compare full neighborhood pros and cons in [where to stay in Can Tho](/destinations/where-to-stay-in-can-tho/).
 - **Best Timing:** **December through April** offers dry sunny skies (`23–34 deg C`) for cycling and river cruises; **May through July** brings peak tropical orchard harvests (`rambutan`, `mangosteen`, `durian`) with refreshing afternoon rain bursts. Check regional cycles in [best time for southern Vietnam](/plan/best-time-for-southern-vietnam/) and fit Can Tho cleanly into a [Southern Vietnam itinerary](/itineraries/southern-vietnam-itinerary/).
+
+Break up the `3-hour` Saigon drive with one quiet night among nipa-palm creeks using our [Ben Tre travel guide](/destinations/ben-tre-travel-guide/).
 
 ## Frequently Asked Questions
 

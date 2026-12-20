@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1572
+word_count: 1587
 ---
 # Northwest Vietnam Itinerary (2026): 6 to 8-Day Rice Terrace & Valley Loop
 
@@ -119,6 +119,8 @@ Check the live summit webcam at **Sun Plaza** in central Sapa at `07:30`. If the
 ---
 
 Consult [Hanoi to Mai Chau Transport (2026): Bus vs Limousine](/plan/hanoi-to-mai-chau-transport/), [Mai Chau to Pu Luong Transport (2026): Van vs Bike](/plan/mai-chau-to-pu-luong-transport/), and [Hanoi to Ninh Binh: Train vs Limousine Van (2026)](/plan/hanoi-to-ninh-binh-train-vs-limousine/) for neighboring fares, timetables, and neighborhood comparisons.
+
+Time your Lao Cai weekend around Flower Hmong markets using our [Bac Ha travel guide](/destinations/bac-ha-travel-guide/).
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1749
+word_count: 1768
 ---
 # Central Highlands Vietnam Itinerary (2026): 5 to 7-Day Da Lat, Buon Ma Thuot & Kon Tum Route
 
@@ -120,6 +120,8 @@ Spend the morning walking the cedar steps down to **Pa Sy Waterfall (`Thác Pa S
 ---
 
 Pair this section with [Da Lat to Buon Ma Thuot Transport (2026): Bus & Car](/plan/da-lat-to-buon-ma-thuot-transport/), [Best Things to Do in Da Lat: Highlands & Waterfalls](/destinations/best-things-to-do-in-da-lat/), and [Da Lat Coffee Farms: Arabica Tour & Cupping Guide](/destinations/da-lat-coffee-farms-guide/) when finalizing your itinerary and local transfers.
+
+Dive deeper into Dak Lak's coffee capital and Yok Don National Park inside our [Buon Ma Thuot travel guide](/destinations/buon-ma-thuot-travel-guide/).
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1585
+word_count: 1603
 ---
 # Mai Chau to Pu Luong Transport (2026): Van vs Bike
 
@@ -99,6 +99,8 @@ Turning the 45 km transfer into a 3.5-hour morning excursion lets you visit the 
 5. **Step 5: Climb the QL15C Ridge to Ban Don (11:15 – 12:00):** Ascend the final 9 km of switchbacks from Pho Doan (380 m) to the Ban Bang and Ban Don ridge (720 m) for lunch and 13:00 check-in.
 
 Use [Hanoi to Mai Chau Transport (2026): Bus vs Limousine](/plan/hanoi-to-mai-chau-transport/), [Where to Stay in Mai Chau (2026): Best Areas & Lodges](/destinations/where-to-stay-in-mai-chau/), and [Northwest Vietnam Itinerary (2026): 6 to 8-Day Loop](/itineraries/northwest-vietnam-itinerary/) alongside these rates to verify onward transport and base options.
+
+Before heading south to Pu Luong, review valley cycling and stilt-house options in our [Mai Chau travel guide](/destinations/mai-chau-travel-guide/).
 
 ## Frequently Asked Questions (FAQ)
 

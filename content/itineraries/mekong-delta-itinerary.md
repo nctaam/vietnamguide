@@ -7,7 +7,7 @@ travel_cluster: "mekong_delta"
 last_verified: "2026-12-16"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1369
+word_count: 1387
 ---
 # Mekong Delta Itinerary (2–4 Days, 2026-2027): Can Tho, Ben Tre, Tra Su & Phu Quoc Link
 
@@ -75,6 +75,8 @@ Navigating river towns independently is calm, affordable, and safe once you know
 2. **Book Your `05:15` Cai Rang Boat Directly Through Your Homestay or Ninh Kieu Pier:** Never wait until `07:00` to walk down to the pier and haggle with dock brokers quoting `700,000+ VND`. Ask your Can Tho hotel or homestay host the afternoon prior to arrange a licensed local wooden boat captain for **`350,000–500,000 VND` (`$13.50–$19.25 USD`) total** (`3` hours covering Cai Rang Market, rice-noodle drying yard, and small shaded fruit canals).
 3. **What to Pack for River & Orchard Humidity:** Temperatures hold `28–34 deg C` year-round with `75%–85%` humidity. Bring lightweight quick-dry shirts, a sun hat for open morning boats, DEET or picaridin mosquito repellent for dawn docks and dusk riverside dinners in Chau Doc, slip-on sandals for stepping into wooden sampans, and small **`10,000–50,000 VND`** notes for floating noodle skiffs and rural fruit stands.
 4. **Four Regional Dishes Worth Seeking Out:** Order **`hu tieu`** right on the water at Cai Rang (`40,000–50,000 VND`), giant crispy **`banh xeo`** stuffed with mung beans, prawns, and coconut heart in Can Tho (`65,000–90,000 VND`), **`bun ca Chau Doc`** turmeric snakehead-fish noodle soup with *bong dien dien* blossoms (`45,000 VND`), and **`banh pia`** flaky durian-taro pastries from Soc Trang bakeries (`65,000 VND/pack`).
+
+Explore Nhon Thanh brick kilns, flat orchard biking, and tide-timed wooden boats inside our [Ben Tre travel guide](/destinations/ben-tre-travel-guide/).
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1568
+word_count: 1587
 ---
 # Where to Stay in Mai Chau (2026): Best Areas & Lodges
 
@@ -107,6 +107,8 @@ Two resort properties anchor this scenic rim:
 ---
 
 Review [Northwest Vietnam Itinerary (2026): 6 to 8-Day Loop](/itineraries/northwest-vietnam-itinerary/), [Hanoi to Mai Chau Transport (2026): Bus vs Limousine](/plan/hanoi-to-mai-chau-transport/), and [Mai Chau to Pu Luong Transport (2026): Van vs Bike](/plan/mai-chau-to-pu-luong-transport/) to align departure windows and accommodation zones across connected stops.
+
+Explore cycling loops, White Rock Pass transit, and Ba Khan Lake detours in our complete [Mai Chau travel guide](/destinations/mai-chau-travel-guide/).
 
 ## Frequently Asked Questions
 

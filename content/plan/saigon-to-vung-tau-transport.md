@@ -7,7 +7,7 @@ travel_cluster: "southern_delta"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1451
+word_count: 1469
 ---
 # Saigon to Vung Tau Transport (2026): Ferry vs Limousine
 
@@ -101,6 +101,8 @@ For families of `3 to 6` travelers or groups carrying surfboards and golf bags, 
 * **9-Seat Private Limousine Charter:** `2,200,000–2,500,000 VND` (`$88.00–$100.00 USD`) one way.
 
 If Vung Tau is the first stop on a southern itinerary that later heads west into the Mekong Delta, return to Ho Chi Minh City and connect via Western Bus Station (*Bến Xe Miền Tây*) using our [Ho Chi Minh City to Chau Doc Transport](/plan/ho-chi-minh-city-to-chau-doc-transport/) or [Can Tho to Chau Doc Transport](/plan/can-tho-to-chau-doc-transport/) guides.
+
+Once you dock at Front Beach, plan beaches, Christ Statue, and seafood in our [Vung Tau travel guide](/destinations/vung-tau-travel-guide/).
 
 ## Frequently Asked Questions (FAQ)
 

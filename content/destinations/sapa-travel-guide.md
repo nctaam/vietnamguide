@@ -7,7 +7,7 @@ travel_cluster: "northern_highlands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 11
-word_count: 2189
+word_count: 2208
 ---
 # Sapa Travel Guide: Terraces, Trekking and Softer Travel
 
@@ -167,3 +167,5 @@ Yes. Bac Ha town lies 100 km east of Sa Pa (65 km from Lao Cai city) at 950 mete
 Carry **500,000 to 1,000,000 VND ($20.00 to $40.00 USD)** in 20,000, 50,000, and 100,000 VND banknotes. ATMs operate only along Cau May, Xuan Vien, and Fansipan streets in Sa Pa town center; village homestays, herbal bathhouses in Ta Phin, and trailside noodle stalls in Y Linh Ho and Lao Chai operate strictly on cash.
 
 Check the flat `850,000 VND` daily cable-car fare, peak funicular, and cloud-hunting hours in our [Fansipan Cable Car guide](/destinations/fansipan-cable-car-guide/).
+
+Pair Sa Pa's misty peaks with Lao Cai's traditional Sunday highland trading plateau in our [Bac Ha travel guide](/destinations/bac-ha-travel-guide/).

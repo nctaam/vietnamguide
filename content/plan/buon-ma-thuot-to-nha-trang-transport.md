@@ -7,7 +7,7 @@ travel_cluster: "central_highlands"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1454
+word_count: 1473
 ---
 # Buon Ma Thuot to Nha Trang Transport (2026): Bus & Car
 
@@ -86,3 +86,5 @@ Riding the **185 km** from Buon Ma Thuot to Nha Trang by motorbike takes **4.5 t
 ---
 
 Use [Da Lat to Buon Ma Thuot Transport (2026): Bus & Car](/plan/da-lat-to-buon-ma-thuot-transport/) alongside these rates to verify onward transport and base options.
+
+Review Dray Nur, Ako Dhong village, and ethical wildlife tours before departing in our [Buon Ma Thuot travel guide](/destinations/buon-ma-thuot-travel-guide/).

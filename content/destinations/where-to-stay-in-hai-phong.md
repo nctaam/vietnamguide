@@ -7,7 +7,7 @@ travel_cluster: "ha_long_bay"
 last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1435
+word_count: 1458
 ---
 ## Strategic District Selection in Hai Phong
 
@@ -99,6 +99,8 @@ Hai Phong functions as an essential connector in northern itineraries. If you ar
 For onward island exploration, coordinate your maritime logistics using [Hanoi to Cat Ba Island Transport](/plan/hanoi-to-cat-ba-island-transport/) or plan a direct transfer southward using [Cat Ba to Ninh Binh Transport](/plan/cat-ba-to-ninh-binh-transport/).
 
 ---
+
+Map the walkable *banh da cua* food tour, Hanoi rail links, and `12,000 VND` Dong Bai Cat Ba ferry in our [Hai Phong travel guide](/destinations/hai-phong-travel-guide/).
 
 ## Frequently Asked Questions
 

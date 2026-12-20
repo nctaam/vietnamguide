@@ -7,7 +7,7 @@ travel_cluster: "phong_nha_caves"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 9
-word_count: 1840
+word_count: 1864
 ---
 # Phong Nha Travel Guide: Caves, Seasons and Route Fit
 
@@ -84,6 +84,8 @@ Beyond the boardwalks, multi-day caving inside the national park requires licens
 
 - **Split the 700,000 VND Phong Nha Boat Fee:** Never pay **700,000 VND** solo unless you want an empty boat. Wait 10 minutes to 15 minutes in the shaded dispatch hall at Bến thuyền Phong Nha; staff group solo and couple travelers into 8-to-12-person boats, dropping your boat share to **60,000 VND to 90,000 VND** ($2.40 to $3.60) per person on top of the **150,000 VND** entry ticket.
 - **Carry Cash into Sơn Trạch:** Sơn Trạch town has only two Agribank ATMs along ĐT20 that frequently run out of **500,000 VND** notes on weekends. Withdraw **2,000,000 VND to 3,000,000 VND** in Dong Hoi, Hue, or Hanoi before arriving.
+
+Compare Phong Nha's UNESCO caves with Cat Tien wildlife, Cuc Phuong primates, and Ba Be lake inside our [best national parks in Vietnam guide](/destinations/best-national-parks-in-vietnam/).
 
 ## Frequently Asked Questions
 

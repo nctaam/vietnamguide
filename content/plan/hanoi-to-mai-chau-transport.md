@@ -7,7 +7,7 @@ travel_cluster: "far_north_frontier"
 last_verified: "2026-10-31"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1628
+word_count: 1644
 ---
 # Hanoi to Mai Chau Transport (2026): Limousine Shuttles, Local Buses, and Thung Khe Pass Routing
 
@@ -101,6 +101,8 @@ Follow this two-wheel route:
 4. **Reconfirm Return Pickup by 18:00**: Message the dispatcher via Zalo the evening before departure to verify your pickup pin and van license plate.
 
 Consult [Northwest Vietnam Itinerary (2026): 6 to 8-Day Loop](/itineraries/northwest-vietnam-itinerary/), [Hanoi to Tam Dao Transport (2026): Bus, Van & Bike](/plan/hanoi-to-tam-dao-transport/), and [Hanoi to Dien Bien Phu Transport (2026): Flight vs Bus](/plan/hanoi-to-dien-bien-phu-transport/) for neighboring fares, timetables, and neighborhood comparisons.
+
+Plan your village base, flat bike routes, and two-night budget inside our [Mai Chau travel guide](/destinations/mai-chau-travel-guide/).
 
 ## Frequently Asked Questions
 

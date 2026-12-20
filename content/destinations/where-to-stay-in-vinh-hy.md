@@ -6,8 +6,8 @@ description: "Amanoi cliffside villas ($1,000+ USD) vs Vinh Hy fishing village h
 travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
-reading_time_minutes: 7
-word_count: 1489
+reading_time_minutes: 8
+word_count: 1508
 ---
 # Where to Stay in Vinh Hy (2026): Luxury vs Village
 
@@ -66,6 +66,8 @@ Twelve kilometers north of Vinh Hy on **DT702** sits **Bai Kinh** (*Bãi Kinh*, 
 Thirty kilometers south of Vinh Hy, **Ninh Chu Beach** (*Bãi biển Ninh Chữ*) offers a wide 10 km sandy swimming beach lined with full-service resorts (**Hoan My Resort Ninh Chu**, **Saigon Ninh Chu**, and **TTC Resort**, **1,300,000–2,800,000 VND / $52–$112 USD**). Basing at Ninh Chu provides direct beach swimming, 20-minute taxi access from **Thap Cham Railway Station** (*Ga Tháp Chàm*), and easy visits to the 13th-century **Po Klong Garai Cham Towers** (**20,000 VND** entry).
 
 Review [Where to Stay in Phan Rang (2026): Hotels & Resorts](/destinations/where-to-stay-in-phan-rang/), [Mekong Delta Travel Guide: Day Trip, Overnight or Skip?](/destinations/mekong-delta-travel-guide/), and [Phong Nha to Hue Transport: Bus, Train & DMZ Car (2026)](/plan/phong-nha-to-hue-transport/) to align departure windows and accommodation zones across connected stops.
+
+Plan the scenic `DT702` coastal road, `40,000 VND` Hang Rai coral shelf, and snorkel charters inside our [Vinh Hy Bay travel guide](/destinations/vinh-hy-ninh-thuan-travel-guide/).
 
 ## Frequently Asked Questions
 

@@ -7,7 +7,7 @@ travel_cluster: "coastal_islands"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 8
-word_count: 1521
+word_count: 1540
 ---
 # Where to Stay in Phan Rang (2026): Hotels & Resorts
 
@@ -68,6 +68,8 @@ If your primary focus is Cham civilization, train logistics, and authentic Ninh 
 Twelve kilometers northeast of Ninh Chu Bridge along the coastal cliff road `DT702` toward [Where to Stay in Vinh Hy](/destinations/where-to-stay-in-vinh-hy/), **My Hoa Lagoon** (`Biển Mỹ Hòa`, Vinh Hai Commune) features a 4 km barrier reef that traps a waist-deep, butter-flat turquoise lagoon inside the outer ocean surf.
 
 Between **November and March** (and during the secondary southwest wind window from **June to August**), international kitesurfers and wing-foilers fill My Hoa's beachfront eco-lodges, surf hostels, and glamping pods (**Phi Kite School & Resort**, **My Hoa Lagoon Kitesurfing Center**, and **Sirocco My Hoa**, **450,000–1,800,000 VND** / **$18–$72 USD** per night; 3-hour IKO kite lessons **2,200,000–2,800,000 VND** / **$88–$112 USD**, equipment storage and rescue pack **250,000 VND/day**). Watch the lunar tide chart carefully: at mid-to-high tide (`1.1 to 1.8 meters`), the lagoon provides 800 meters of glass-smooth riding water, whereas dead low tide exposes sharp dead coral plates requiring neoprene reef booties. My Hoa also makes an ideal midway basecamp: you sit 10 minutes north of Ninh Chu Beach, 15 minutes south of **Hang Rai Ancient Coral Reef** (**40,000 VND** entry) and **Thai An Grape Vineyards** (**0 VND** entry, fresh grapes **50,000–80,000 VND/kg**), and 25 minutes (26 km) south of **Vinh Hy Bay** (**80,000–120,000 VND** glass-bottom coral boats) and the ultra-luxury cliffside pavilions of **Amanoi** (**28,000,000–95,000,000+ VND** / **$1,100–$3,800+ USD** per night).
+
+Pair Phan Rang's `20,000 VND` Po Klong Garai Cham Towers with turquoise coves `55 minutes` north in our [Vinh Hy Bay travel guide](/destinations/vinh-hy-ninh-thuan-travel-guide/).
 
 ## Frequently Asked Questions
 
