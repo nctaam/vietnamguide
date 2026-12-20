@@ -638,6 +638,30 @@ function vg_get_canonical_alias_redirect_map(): array
         'plan/visa'                    => '/plan/vietnam-evisa/',
         'plan/best-time'               => '/plan/best-time-to-visit-vietnam/',
         'compare/hanoi-vs-saigon'      => '/compare/hanoi-vs-ho-chi-minh-city/',
+
+        // Legacy 404 & Cross-Hub Remediation Aliases (GSC Audit 2026-12-20)
+        'costs/ho-chi-minh-city-mekong-budget'                       => '/itineraries/mekong-delta-itinerary/',
+        'destinations/pu-luong-trekking-routes-guide'                => '/plan/pu-luong-trekking-routes-guide/',
+        'plan/vietnam-train-travel-guide'                            => '/plan/vietnam-train-travel/',
+        'destinations/sapa-trekking-routes-guide'                    => '/plan/sapa-trekking-routes-guide/',
+        'destinations/best-places-to-visit-in-vietnam'               => '/destinations/best-places-to-visit-vietnam/',
+        'destinations/mekong-delta-overnight-vs-day-trip'            => '/compare/mekong-delta-overnight-vs-day-trip/',
+        'vietnam-travel-apps'                                        => '/plan/vietnam-travel-apps/',
+        'plan/vietnam-travel-insurance-guide'                        => '/plan/best-travel-insurance-for-vietnam/',
+        'destinations/ha-giang-travel-guide'                         => '/destinations/ha-giang-loop-planning-guide/',
+        'destinations/phong-nha-cave-treks'                          => '/destinations/phong-nha-travel-guide/',
+        'destinations/phu-quoc-snorkeling-diving-guide'              => '/destinations/phu-quoc-travel-guide/',
+        'ha-giang-loop-by-car-alternative'                           => '/destinations/ha-giang-loop-planning-guide/',
+        'ha-giang-safety-guide'                                      => '/plan/ha-giang-safety-guide/',
+        'vietnam-first-trip-planning-checklist'                      => '/plan/vietnam-first-trip-planning-checklist/',
+        'destinations/ha-giang-easy-rider-vs-self-drive'             => '/compare/ha-giang-easy-rider-vs-self-drive/',
+        'plan/hanoi-to-catba'                                        => '/plan/hanoi-to-cat-ba-island-transport/',
+        'destinations/ninh-binh-without-rushing'                     => '/plan/ninh-binh-without-rushing/',
+        'destinations/ha-long-bay-cruise-questions-before-booking'   => '/plan/ha-long-bay-cruise-questions-before-booking/',
+        'destinations/sapa-trekking-guided-vs-self-guided'           => '/plan/sapa-trekking-guided-vs-self-guided/',
+        'plan/sim-and-esim-vietnam'                                  => '/plan/sim-esim-vietnam/',
+        'destinations/hanoi-first-time-visitor-mistakes'             => '/plan/hanoi-first-time-visitor-mistakes/',
+        'itineraries/vietnam-beach-itinerary'                        => '/itineraries/vietnam-beach-island-itinerary/',
     ];
 
     return $map;
@@ -1268,5 +1292,245 @@ function vg_inject_utility_conversion_forms(string $content): string
     return $content;
 }
 add_filter('the_content', 'vg_inject_utility_conversion_forms', 25);
+
+/**
+ * Renders a categorized, crawlable full directory of every published guide under a Hub
+ * (/plan/, /destinations/, /itineraries/, /compare/) directly from the compiled route registry
+ * so 100% of canonical guides remain within <= 2 clicks of the homepage.
+ */
+function vg_render_hub_directory_index(string $hubSlug): string
+{
+    $hubSlug = strtolower(trim($hubSlug, '/'));
+    $hubMeta = [
+        'plan' => [
+            'heading' => 'Complete Vietnam Planning Index',
+            'lede'    => 'Every practical guide covering visas, money, safety, monthly weather, airport transfers, and city-to-city routes.',
+            'flagships' => [
+                'plan/vietnam-travel-guide',
+                'plan/vietnam-evisa',
+                'plan/money-cash-cards-atms',
+                'plan/safety-scams-vietnam',
+                'plan/health-travel-insurance-vietnam',
+                'plan/best-time-to-visit-vietnam',
+                'plan/vietnam-province-mergers-travel-guide',
+                'plan/hanoi-airport-to-old-quarter',
+                'plan/transport-within-vietnam',
+                'plan/vietnam-first-trip-planning-checklist',
+                'plan/best-esim-for-vietnam',
+                'plan/best-travel-insurance-for-vietnam',
+            ],
+        ],
+        'destinations' => [
+            'heading' => 'Complete Vietnam Destinations Index',
+            'lede'    => 'Every city guide, island breakdown, national park, day-trip hub, and neighborhood stay guide across Vietnam.',
+            'flagships' => [
+                'destinations/hanoi-travel-guide',
+                'destinations/ho-chi-minh-city-travel-guide',
+                'destinations/ha-long-bay-travel-guide',
+                'destinations/da-nang-travel-guide',
+                'destinations/hoi-an-ancient-town-guide',
+                'destinations/hue-imperial-city-guide',
+                'destinations/ninh-binh-travel-guide',
+                'destinations/sapa-travel-guide',
+                'destinations/ha-giang-loop-planning-guide',
+                'destinations/phu-quoc-travel-guide',
+                'destinations/nha-trang-travel-guide',
+                'destinations/mekong-delta-travel-guide',
+                'destinations/quy-nhon-travel-guide',
+                'destinations/con-dao-travel-guide',
+                'destinations/bai-tu-long-bay-guide',
+                'destinations/tam-coc-travel-guide',
+                'destinations/phong-nha-travel-guide',
+                'destinations/da-lat-travel-guide',
+                'destinations/where-to-stay-in-hanoi',
+                'destinations/where-to-stay-in-ho-chi-minh-city',
+                'destinations/best-day-trips-from-hanoi',
+                'destinations/best-day-trips-from-ho-chi-minh-city',
+                'destinations/unesco-heritage-sites-vietnam',
+                'destinations/best-places-to-visit-vietnam',
+            ],
+        ],
+        'itineraries' => [
+            'heading' => 'Complete Vietnam Itineraries Index',
+            'lede'    => 'All day-by-day Vietnam routes by trip length, region, and travel pace.',
+            'flagships' => [
+                'itineraries/7-days-in-vietnam',
+                'itineraries/10-days-in-vietnam',
+                'itineraries/14-days-in-vietnam',
+                'itineraries/21-days-in-vietnam',
+                'itineraries/hanoi-in-2-days',
+                'itineraries/ho-chi-minh-city-in-2-days',
+                'itineraries/northern-vietnam-itinerary',
+                'itineraries/central-vietnam-itinerary',
+                'itineraries/southern-vietnam-itinerary',
+                'itineraries/mekong-delta-itinerary',
+            ],
+        ],
+        'compare' => [
+            'heading' => 'Complete Vietnam Comparisons Index',
+            'lede'    => 'Side-by-side trade-offs across cities, bays, islands, neighborhoods, visas, and transport choices.',
+            'flagships' => [
+                'compare/north-central-south-vietnam',
+                'compare/hanoi-vs-ho-chi-minh-city',
+                'compare/ha-long-bay-vs-lan-ha-bay',
+                'compare/ha-long-bay-vs-bai-tu-long-bay',
+                'compare/da-nang-vs-hoi-an',
+                'compare/da-nang-vs-phu-quoc',
+                'compare/da-nang-vs-nha-trang',
+                'compare/hoi-an-vs-hue',
+                'compare/sapa-vs-ha-giang',
+                'compare/sapa-vs-da-lat',
+                'compare/phong-nha-vs-ninh-binh',
+                'compare/ninh-binh-day-trip-vs-overnight',
+                'compare/old-quarter-vs-french-quarter-vs-west-lake',
+                'compare/cu-chi-tunnels-vs-mekong-delta-day-trip',
+            ],
+        ],
+    ];
+
+    if (! isset($hubMeta[$hubSlug])) {
+        return '';
+    }
+
+    $registry = vg_guide_route_registry();
+    if ($registry === []) {
+        return '';
+    }
+
+    $hubRoutes = [];
+    foreach ($registry as $path => $record) {
+        if (! is_array($record) || ($record['status'] ?? '') !== 'published') {
+            continue;
+        }
+        $parent = strtolower(trim((string) ($record['parent'] ?? ''), '/'));
+        if ($parent === $hubSlug || str_starts_with((string) $path, $hubSlug . '/')) {
+            $hubRoutes[(string) $path] = $record;
+        }
+    }
+
+    if ($hubRoutes === []) {
+        return '';
+    }
+
+    $flagshipItems = [];
+    $flagshipSet   = [];
+    foreach ($hubMeta[$hubSlug]['flagships'] as $fPath) {
+        if (isset($hubRoutes[$fPath])) {
+            $flagshipItems[$fPath] = $hubRoutes[$fPath];
+            $flagshipSet[$fPath]   = true;
+        }
+    }
+
+    $groups = [];
+    if ($hubSlug === 'plan') {
+        $groups = [
+            'Core Planning, Visas, Money & Practical Rules' => [],
+            'Monthly Weather & Seasonal Planning'           => [],
+            'Airports, Ferries & Border Crossings'          => [],
+            'City-to-City Transport Routes'                 => [],
+        ];
+        foreach ($hubRoutes as $path => $record) {
+            if (isset($flagshipSet[$path])) {
+                continue;
+            }
+            $slug = basename($path);
+            if (str_contains($slug, '-to-') && (str_ends_with($slug, '-transport') || str_contains($slug, '-transfer') || str_contains($slug, '-train-vs-'))) {
+                $groups['City-to-City Transport Routes'][$path] = $record;
+            } elseif (str_starts_with($slug, 'vietnam-in-') || str_starts_with($slug, 'best-time-') || str_contains($slug, 'rainy-season') || str_starts_with($slug, 'tet-in-') || str_contains($slug, 'festivals-calendar')) {
+                $groups['Monthly Weather & Seasonal Planning'][$path] = $record;
+            } elseif (str_contains($slug, 'airport') || str_contains($slug, 'ferry') || str_contains($slug, 'border') || str_contains($slug, 'cambodia')) {
+                $groups['Airports, Ferries & Border Crossings'][$path] = $record;
+            } else {
+                $groups['Core Planning, Visas, Money & Practical Rules'][$path] = $record;
+            }
+        }
+    } elseif ($hubSlug === 'destinations') {
+        $groups = [
+            'Regional, City & Island Travel Guides'      => [],
+            'Highlights, Beaches, Parks, Caves & Food'   => [],
+            'Where to Stay Neighborhood Guides'          => [],
+        ];
+        foreach ($hubRoutes as $path => $record) {
+            if (isset($flagshipSet[$path])) {
+                continue;
+            }
+            $slug = basename($path);
+            if (str_starts_with($slug, 'where-to-stay-')) {
+                $groups['Where to Stay Neighborhood Guides'][$path] = $record;
+            } elseif (str_starts_with($slug, 'best-') || str_contains($slug, '-food-') || str_contains($slug, '-beaches-') || str_contains($slug, '-coffee-') || str_contains($slug, '-waterfalls-') || str_contains($slug, 'cable-car') || str_contains($slug, 'train-street') || str_contains($slug, 'floating-markets') || str_contains($slug, 'sanctuary') || str_contains($slug, 'tunnels') || str_contains($slug, 'pass-guide') || str_contains($slug, 'marble-mountains') || str_contains($slug, 'ban-gioc')) {
+                $groups['Highlights, Beaches, Parks, Caves & Food'][$path] = $record;
+            } else {
+                $groups['Regional, City & Island Travel Guides'][$path] = $record;
+            }
+        }
+    } elseif ($hubSlug === 'itineraries') {
+        $groups = [
+            'All Thematic, Regional & Short Itineraries' => [],
+        ];
+        foreach ($hubRoutes as $path => $record) {
+            if (isset($flagshipSet[$path])) {
+                continue;
+            }
+            $groups['All Thematic, Regional & Short Itineraries'][$path] = $record;
+        }
+    } else {
+        $groups = [
+            'More Destination, Route & Style Comparisons' => [],
+        ];
+        foreach ($hubRoutes as $path => $record) {
+            if (isset($flagshipSet[$path])) {
+                continue;
+            }
+            $groups['More Destination, Route & Style Comparisons'][$path] = $record;
+        }
+    }
+
+    $sortByTitle = static function (array $a, array $b): int {
+        return strcasecmp((string) ($a['title'] ?? ''), (string) ($b['title'] ?? ''));
+    };
+
+    $totalCount = count($hubRoutes);
+    $cleanLabel = static function (string $title): string {
+        $label = preg_replace('/\s*\(202[5-7](?:[–-]202[6-8])?\)\s*/u', ' ', $title);
+        return trim(preg_replace('/\s+/', ' ', (string) ($label ?? $title)) ?? $title);
+    };
+
+    ob_start();
+    ?>
+    <section class="vg-hub-directory" aria-labelledby="vg-hub-dir-title">
+        <header class="vg-hub-directory__header">
+            <p class="vg-hub-directory__eyebrow"><?php echo esc_html(sprintf('%d Verified Guides', $totalCount)); ?></p>
+            <h3 id="vg-hub-dir-title" class="vg-hub-directory__title"><?php echo esc_html($hubMeta[$hubSlug]['heading']); ?></h3>
+            <p class="vg-hub-directory__lede"><?php echo esc_html($hubMeta[$hubSlug]['lede']); ?></p>
+        </header>
+
+        <?php if ($flagshipItems !== []) : ?>
+            <div class="vg-hub-dir-group vg-hub-dir-group--flagship">
+                <h4 class="vg-hub-dir-group__title">Essential Pillar Guides</h4>
+                <ul class="vg-hub-dir-list">
+                    <?php foreach ($flagshipItems as $path => $record) : ?>
+<li><a href="<?php echo esc_url(home_url('/' . trim((string) $path, '/') . '/')); ?>"><?php echo esc_html($cleanLabel((string) ($record['title'] ?? $path))); ?></a></li>
+                    <?php endforeach; ?>
+                </ul>
+            </div>
+        <?php endif; ?>
+
+        <?php foreach ($groups as $groupTitle => $items) : ?>
+            <?php if ($items === []) { continue; } ?>
+            <?php uasort($items, $sortByTitle); ?>
+            <div class="vg-hub-dir-group">
+                <h4 class="vg-hub-dir-group__title"><?php echo esc_html($groupTitle); ?> <span class="vg-hub-dir-group__count">(<?php echo esc_html((string) count($items)); ?>)</span></h4>
+                <ul class="vg-hub-dir-list">
+                    <?php foreach ($items as $path => $record) : ?>
+<li><a href="<?php echo esc_url(home_url('/' . trim((string) $path, '/') . '/')); ?>"><?php echo esc_html($cleanLabel((string) ($record['title'] ?? $path))); ?></a></li>
+                    <?php endforeach; ?>
+                </ul>
+            </div>
+        <?php endforeach; ?>
+    </section>
+    <?php
+    return (string) ob_get_clean();
+}
+
 
 

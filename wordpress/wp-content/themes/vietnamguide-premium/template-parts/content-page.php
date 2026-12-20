@@ -35,6 +35,14 @@ if (class_exists('WP_HTML_Tag_Processor')) {
             <div class="vg-entry-content">
                 <?php echo $content; ?>
                 <?php
+                $hubDirectorySlug = strtolower((string) get_post_field('post_name'));
+                if (
+                    function_exists('vg_render_hub_directory_index')
+                    && in_array($hubDirectorySlug, ['plan', 'destinations', 'itineraries', 'compare'], true)
+                    && (int) get_post_field('post_parent') === 0
+                ) {
+                    echo vg_render_hub_directory_index($hubDirectorySlug);
+                }
                 wp_link_pages([
                     'before' => '<nav class="vg-page-links" aria-label="' . esc_attr__('Page navigation', 'vietnamguide-premium') . '">',
                     'after' => '</nav>',

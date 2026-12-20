@@ -1012,6 +1012,57 @@ class RouteContractTests(unittest.TestCase):
             self.assertIn('<p>#hashtag</p>', out['md_html'])
             self.assertIn('<p>|incomplete table</p>', out['md_html'])
 
+    def test_hub_directory_covers_all_registry_routes_and_gsc_404_redirects_valid(self):
+        """All published registry routes must be linked directly by the 4 Hub directories (<= 2 clicks) and all 301 alias targets must resolve."""
+        res = self._run_php_harness(
+            """
+            function esc_html($s) { return htmlspecialchars((string) $s, ENT_QUOTES, 'UTF-8'); }
+            function esc_url($s) { return htmlspecialchars((string) $s, ENT_QUOTES, 'UTF-8'); }
+            $reg = vg_guide_route_registry();
+            $rendered = [];
+            $hub_counts = [];
+            foreach (['plan', 'destinations', 'itineraries', 'compare'] as $hub) {
+                $html = vg_render_hub_directory_index($hub);
+                preg_match_all('#href="https://vietnamguide\\.net/([^"]+)/"#', $html, $m);
+                $uniq = array_unique($m[1]);
+                $hub_counts[$hub] = count($uniq);
+                foreach ($uniq as $u) { $rendered[$u] = true; }
+            }
+            $missing = array_values(array_diff(array_keys($reg), array_keys($rendered)));
+            $rmap = vg_get_canonical_alias_redirect_map();
+            $bad_targets = [];
+            $collisions = [];
+            foreach ($rmap as $src => $dst) {
+                $norm = trim($dst, '/');
+                if (!isset($reg[$norm]) && !in_array($norm, ['plan/vietnam-travel-cost', 'affiliate-disclosure', 'source-update-policy'], true)) {
+                    $bad_targets[$src] = $dst;
+                }
+                if (isset($reg[$src])) {
+                    $collisions[] = $src;
+                }
+            }
+            echo json_encode([
+                'reg_count' => count($reg),
+                'rendered_count' => count($rendered),
+                'missing' => $missing,
+                'hub_counts' => $hub_counts,
+                'redirect_count' => count($rmap),
+                'bad_targets' => $bad_targets,
+                'collisions' => $collisions,
+                'has_train_404_fix' => ($rmap['plan/vietnam-train-travel-guide'] ?? '') === '/plan/vietnam-train-travel/',
+                'has_catba_404_fix' => ($rmap['plan/hanoi-to-catba'] ?? '') === '/plan/hanoi-to-cat-ba-island-transport/',
+            ]);
+            """
+        )
+        self.assertEqual(res.returncode, 0, res.stderr)
+        data = json.loads(res.stdout)
+        self.assertEqual(data['missing'], [], f"Routes missing from 4 Hub directories: {data['missing']}")
+        self.assertEqual(data['rendered_count'], data['reg_count'])
+        self.assertEqual(data['bad_targets'], [])
+        self.assertEqual(data['collisions'], [])
+        self.assertTrue(data['has_train_404_fix'])
+        self.assertTrue(data['has_catba_404_fix'])
+
 
 if __name__ == '__main__':
     unittest.main()

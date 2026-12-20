@@ -930,6 +930,7 @@ echo json_encode([
         )
         expected_title = mang_den_record['title']
         expected_desc = mang_den_record['description']
+        expected_lastmod = f"{mang_den_record['last_reviewed']}T12:00:00+07:00"
 
         self.assertEqual(out['doc_title'], expected_title)
         self.assertEqual(out['rm_title'], expected_title)
@@ -944,7 +945,7 @@ echo json_encode([
         self.assertEqual(out['schema']['richSnippet']['description'], expected_desc)
         self.assertEqual(out['schema']['WebPage']['name'], expected_title)
         self.assertEqual(out['schema']['WebPage']['description'], expected_desc)
-        self.assertEqual(out['schema']['WebPage']['dateModified'], '2026-09-28T12:00:00+07:00')
+        self.assertEqual(out['schema']['WebPage']['dateModified'], expected_lastmod)
 
     def test_sitemap_lastmod_sync_with_registry(self):
         """XML Sitemap entries (Rank Math and WP Core) must synchronize lastmod with canonical registry last_reviewed."""
@@ -973,8 +974,12 @@ echo json_encode([
         res = _run_php(php_code)
         self.assertEqual(res.returncode, 0, f"PHP error:\n{res.stderr}")
         out = json.loads(res.stdout)
-        self.assertEqual(out['rm_mod'], '2026-09-28T12:00:00+07:00')
-        self.assertEqual(out['wp_lastmod'], '2026-09-28T12:00:00+07:00')
+        mang_den_record = next(
+            r for r in self.routes if r.get('path') == 'destinations/mang-den-travel-guide'
+        )
+        expected_lastmod = f"{mang_den_record['last_reviewed']}T12:00:00+07:00"
+        self.assertEqual(out['rm_mod'], expected_lastmod)
+        self.assertEqual(out['wp_lastmod'], expected_lastmod)
 
     def test_travel_clusters_registry_all_12_clusters(self):
         """All 12 travel clusters in vg_get_travel_clusters_registry() must be defined with valid schemas, geo coordinates, and journey links."""
