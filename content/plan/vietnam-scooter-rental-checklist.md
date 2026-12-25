@@ -1,8 +1,8 @@
 ---
-title: "Vietnam Scooter Rental Checklist (2026): Bike Checks"
+title: "Vietnam Scooter Rental (2026): IDP Law, Scams & 10 Checks"
 slug: "vietnam-scooter-rental-checklist"
 route_path: "plan/vietnam-scooter-rental-checklist"
-description: "Vietnam scooter rental checklist: brake testing, tire checks, blue card papers, helmet safety, damage video recording, and deposit rules for 2026 travel."
+description: "Rent a motorbike in Vietnam safely: 150k VND/day rates, 1968 IDP license rules, blue card checks, brake/tire test, damage video & deposit scam protection."
 travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"

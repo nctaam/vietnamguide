@@ -1,8 +1,8 @@
 ---
-title: "21 Days in Vietnam: Best Three-Week Route for First Trips"
+title: "21 Days in Vietnam (2026): North-to-South Route & Budget"
 slug: "21-days-in-vietnam"
 route_path: "itineraries/21-days-in-vietnam"
-description: "Plan 21 days in Vietnam with a complete full-country route from North to South featuring Ha Giang Loop, Sapa, Central Heritage, Saigon, and Mekong Delta."
+description: "Complete 3-week Vietnam itinerary from Hanoi to Mekong Delta: Ha Giang, Ha Long, Ninh Binh, Hoi An, Hue & Saigon with 2026 daily costs and transit times."
 travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"

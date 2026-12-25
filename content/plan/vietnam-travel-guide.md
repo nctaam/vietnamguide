@@ -1,8 +1,8 @@
 ---
-title: "Vietnam Travel Guide: First Trip Planning Order"
+title: "Vietnam Travel Guide (2026): First-Timer Plan, Visa & Cost"
 slug: "vietnam-travel-guide"
 route_path: "plan/vietnam-travel-guide"
-description: "Complete Vietnam travel guide for first-timers: step-by-step route planning, visa rules, regional climates, daily budgets, transport, and cultural norms."
+description: "Everything to plan your first Vietnam trip in 2026: 45-day visa waivers & $25 e-visa, best months by region, 7-21 day routes, real daily costs & transport."
 travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"

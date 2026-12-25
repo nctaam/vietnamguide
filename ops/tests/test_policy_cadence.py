@@ -273,10 +273,14 @@ class TestPolicyCadence(unittest.TestCase):
         seo_path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', 'wordpress', 'wp-content', 'themes', 'vietnamguide-premium', 'inc', 'seo-schema.php'))
         with open(seo_path, 'r', encoding='utf-8') as f:
             content = f.read()
-        self.assertTrue(re.search(r"'currenciesAccepted'\s*=>\s*'VND'", content))
-        self.assertTrue(re.search(r"'availableLanguage'\s*=>\s*\[\s*'en',\s*'vi'\s*\]", content))
+        self.assertNotIn("'currenciesAccepted'", content)
+        self.assertNotIn("'availableLanguage'", content)
+        self.assertNotIn("'@type'        => 'TravelAction'", content)
+        self.assertNotIn("'@type' => 'TravelAction'", content)
         self.assertTrue(re.search(r"'publicAccess'\s*=>\s*true", content))
-        self.assertTrue(re.search(r"'actionStatus'\s*=>\s*'https://schema\.org/PotentialActionStatus'", content))
+        self.assertIn("'containedInPlace'", content)
+        self.assertIn("'geo'", content)
+        self.assertIn("'sameAs'", content)
 
     def test_live_https_travel_schema_enrichment(self):
         """Verify live production endpoints serve valid enriched TouristDestination JSON-LD schema."""
@@ -311,8 +315,13 @@ class TestPolicyCadence(unittest.TestCase):
                         for node in nodes:
                             if isinstance(node, dict) and node.get('@type') == 'TouristDestination':
                                 found_destination = True
-                                self.assertEqual(node.get('currenciesAccepted'), 'VND')
-                                self.assertIn('en', node.get('availableLanguage', []))
+                                self.assertNotIn('currenciesAccepted', node)
+                                self.assertNotIn('availableLanguage', node)
+                                self.assertNotIn('itinerary', node)
+                                self.assertNotIn('potentialAction', node)
+                                self.assertIs(node.get('publicAccess'), True)
+                                self.assertIn('geo', node)
+                                self.assertIn('sameAs', node)
                                 self.assertEqual(node.get('containedInPlace', {}).get('name'), 'Vietnam')
                                 break
                     except Exception:

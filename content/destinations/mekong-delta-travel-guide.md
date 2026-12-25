@@ -1,8 +1,8 @@
 ---
-title: "Mekong Delta Travel Guide: Day Trip, Overnight or Skip?"
+title: "Mekong Delta Guide (2026): Can Tho, Day Trip vs Overnight"
 slug: "mekong-delta-travel-guide"
 route_path: "destinations/mekong-delta-travel-guide"
-description: "Mekong Delta travel guide: floating markets in Can Tho, Ben Tre riverboat day trips, homestays in Vinh Long, Chau Doc border routes, and transfer logistics."
+description: "Plan the Mekong Delta in 2026: Cai Rang floating market at dawn, Ben Tre vs Can Tho bases, 2-hour expressway transfers from HCMC & Cambodia river routes."
 travel_cluster: "mekong_delta"
 last_verified: "2026-10-23"
 author: "VietnamGuide Editorial Team"

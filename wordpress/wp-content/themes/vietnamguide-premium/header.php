@@ -10,11 +10,20 @@
         var consent = null;
         try { consent = localStorage.getItem('vg_cookie_consent'); } catch(e) {}
         var isGranted = (consent === 'accepted');
+        var eeaRegions = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'];
         gtag('consent', 'default', {
             'ad_storage': isGranted ? 'granted' : 'denied',
             'ad_user_data': isGranted ? 'granted' : 'denied',
             'ad_personalization': isGranted ? 'granted' : 'denied',
             'analytics_storage': isGranted ? 'granted' : 'denied',
+            'region': eeaRegions,
+            'wait_for_update': 500
+        });
+        gtag('consent', 'default', {
+            'ad_storage': isGranted ? 'granted' : 'denied',
+            'ad_user_data': isGranted ? 'granted' : 'denied',
+            'ad_personalization': isGranted ? 'granted' : 'denied',
+            'analytics_storage': (consent === 'declined') ? 'denied' : 'granted',
             'wait_for_update': 500
         });
     })();
@@ -54,8 +63,8 @@
             ]);
             ?>
         </nav>
-        <a class="vg-header-action" href="<?php echo esc_url(vg_home_url('plan')); ?>">
-            <?php esc_html_e('Plan your trip', 'vietnamguide-premium'); ?>
+        <a class="vg-header-action" href="<?php echo esc_url(vg_home_url('plan/vietnam-travel-guide')); ?>">
+            <?php esc_html_e('Start planning', 'vietnamguide-premium'); ?>
         </a>
     </div>
 </header>

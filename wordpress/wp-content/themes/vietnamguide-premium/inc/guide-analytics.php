@@ -225,3 +225,136 @@ add_action('wp_footer', static function (): void {
     </script>
     <?php
 }, 20);
+
+/**
+ * Output sitewide telemetry listeners and cache-safe REST newsletter/contact form AJAX bridge.
+ */
+add_action('wp_footer', static function (): void {
+    ?>
+    <script>
+    (function () {
+        'use strict';
+        function track(name, params) {
+            if (typeof window.vgTrack === 'function') {
+                window.vgTrack(name, params || {});
+            }
+        }
+        try {
+            if (document.referrer) {
+                var refHost = new URL(document.referrer).hostname.replace(/^www\./, '').toLowerCase();
+                var aiHosts = ['chatgpt.com', 'chat.openai.com', 'perplexity.ai', 'claude.ai', 'copilot.microsoft.com', 'gemini.google.com'];
+                if (aiHosts.indexOf(refHost) !== -1) {
+                    track('ai_referral_landing', { source: refHost, path: window.location.pathname });
+                }
+            }
+        } catch (err) {}
+        document.addEventListener('click', function (e) {
+            var target = e.target;
+            if (!target || !target.closest) { return; }
+            var eventEl = target.closest('[data-vg-event]');
+            if (eventEl) {
+                track(eventEl.getAttribute('data-vg-event'), {
+                    href: eventEl.getAttribute('href') || '',
+                    label: (eventEl.textContent || '').trim().slice(0, 80)
+                });
+            }
+            if (target.closest('[data-vg-copy-link]')) {
+                track('copy_link', { path: window.location.pathname });
+            }
+            if (target.closest('[data-vg-print]')) {
+                track('print_guide', { path: window.location.pathname });
+            }
+            var linkEl = target.closest('a[href^="http"]');
+            if (linkEl && linkEl.hostname && linkEl.hostname !== window.location.hostname) {
+                track('outbound_click', {
+                    host: linkEl.hostname,
+                    url: linkEl.href.slice(0, 200),
+                    path: window.location.pathname
+                });
+            }
+        });
+        function setFormStatus(form, message, isError) {
+            var box = form.querySelector('.vg-conversion-status');
+            if (!box) {
+                box = document.createElement('div');
+                box.className = 'vg-conversion-status';
+                box.setAttribute('aria-live', 'polite');
+                form.appendChild(box);
+            }
+            box.hidden = false;
+            box.className = 'vg-conversion-status vg-conversion-alert' + (isError ? ' vg-conversion-alert--error' : ' vg-conversion-alert--success');
+            box.setAttribute('role', isError ? 'alert' : 'status');
+            box.textContent = message;
+        }
+        document.addEventListener('submit', function (e) {
+            var form = e.target;
+            if (!form || !form.matches || typeof window.fetch !== 'function') { return; }
+            var isNewsletter = form.matches('form[data-vg-newsletter-form]');
+            var isContact = form.matches('form[data-vg-contact-form]');
+            if (!isNewsletter && !isContact) { return; }
+            e.preventDefault();
+            var submitBtn = form.querySelector('button[type="submit"]');
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.setAttribute('aria-busy', 'true');
+            }
+            var endpoint = isNewsletter ? '/wp-json/vietnamguide/v1/subscribe' : '/wp-json/vietnamguide/v1/contact';
+            var payload = isNewsletter
+                ? {
+                    email: (form.querySelector('[name="vg_subscriber_email"]') || {}).value || '',
+                    website: (form.querySelector('[name="vg_hp_website"]') || {}).value || '',
+                    source: (form.querySelector('[name="vg_source_path"]') || {}).value || window.location.pathname
+                }
+                : {
+                    name: (form.querySelector('[name="vg_contact_name"]') || {}).value || '',
+                    email: (form.querySelector('[name="vg_contact_email"]') || {}).value || '',
+                    topic: (form.querySelector('[name="vg_contact_topic"]') || {}).value || 'route_correction',
+                    message: (form.querySelector('[name="vg_contact_message"]') || {}).value || '',
+                    company: (form.querySelector('[name="vg_hp_company"]') || {}).value || ''
+                };
+            window.fetch(endpoint, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            })
+                .then(function (res) {
+                    return res.json().then(function (data) { return { ok: res.ok, data: data }; });
+                })
+                .then(function (result) {
+                    if (result.ok && result.data && result.data.ok) {
+                        setFormStatus(
+                            form,
+                            isNewsletter
+                                ? 'Subscribed. You are on the list for our next monthly update.'
+                                : 'Message sent. Our team will review your note.',
+                            false
+                        );
+                        if (isNewsletter) {
+                            track('newsletter_submit', { source: payload.source });
+                        } else {
+                            track('contact_submit', { topic: payload.topic });
+                        }
+                        form.reset();
+                    } else {
+                        var errMsg = (result.data && result.data.status === 'rate_limited')
+                            ? 'Too many attempts. Please wait a few minutes and try again.'
+                            : (isNewsletter
+                                ? 'Please enter a valid email address and try again.'
+                                : 'Please enter a valid email address and a message of at least 10 characters.');
+                        setFormStatus(form, errMsg, true);
+                    }
+                })
+                .catch(function () {
+                    setFormStatus(form, 'Network error. Please try again in a moment.', true);
+                })
+                .finally(function () {
+                    if (submitBtn) {
+                        submitBtn.disabled = false;
+                        submitBtn.removeAttribute('aria-busy');
+                    }
+                });
+        });
+    })();
+    </script>
+    <?php
+}, 20);

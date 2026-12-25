@@ -53,7 +53,7 @@ $data = vg_homepage_data();
                 <span class="vg-hero__quick-chips-title"><?php esc_html_e('Popular:', 'vietnamguide-premium'); ?></span>
                 <a href="<?php echo esc_url(vg_home_url('itineraries/10-days-in-vietnam')); ?>" class="vg-hero__chip" data-vg-event="hero_chip_click"><?php esc_html_e('10-day route', 'vietnamguide-premium'); ?></a>
                 <a href="<?php echo esc_url(vg_home_url('compare/ha-long-bay-vs-lan-ha-bay')); ?>" class="vg-hero__chip" data-vg-event="hero_chip_click"><?php esc_html_e('Ha Long vs Lan Ha', 'vietnamguide-premium'); ?></a>
-                <a href="<?php echo esc_url(vg_home_url('destinations/best-things-to-do-in-hoi-an')); ?>" class="vg-hero__chip" data-vg-event="hero_chip_click"><?php esc_html_e('Hoi An', 'vietnamguide-premium'); ?></a>
+                <a href="<?php echo esc_url(vg_home_url('destinations/hoi-an-ancient-town-guide')); ?>" class="vg-hero__chip" data-vg-event="hero_chip_click"><?php esc_html_e('Hoi An', 'vietnamguide-premium'); ?></a>
                 <a href="<?php echo esc_url(vg_home_url('plan/vietnam-evisa')); ?>" class="vg-hero__chip" data-vg-event="hero_chip_click"><?php esc_html_e('Vietnam e-visa', 'vietnamguide-premium'); ?></a>
             </div>
         </div>

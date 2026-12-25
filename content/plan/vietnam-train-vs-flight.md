@@ -1,8 +1,8 @@
 ---
-title: "Vietnam Train vs Flight (2026): Travel Comparison"
+title: "Vietnam Train vs Flight (2026): Costs, Times & Honest Pick"
 slug: "vietnam-train-vs-flight"
 route_path: "plan/vietnam-train-vs-flight"
-description: "Comparing Reunification Express sleeper trains (SE lines, 4-berth cabins) with 1-hour domestic flights for Hanoi, Da Nang, and Saigon. 2026 costs and advice."
+description: "Sleeper train vs 1.5h flight in Vietnam: compare 2026 SE1-SE4 cabin fares ($40-$70) against flights with airport transfers for Hanoi, Hue, Da Nang & Saigon."
 travel_cluster: "national_circuit"
 last_verified: "2026-11-01"
 author: "VietnamGuide Editorial Team"

@@ -1,8 +1,8 @@
 ---
-title: "Vietnam Sleeper Bus Guide: Cabin vs Sleeper & Safety (2026)"
+title: "Vietnam Sleeper Bus (2026): VIP Cabins, Best Lines & Safety"
 slug: "vietnam-sleeper-bus-guide"
 route_path: "plan/vietnam-sleeper-bus-guide"
-description: "Complete Vietnam sleeper bus guide: compare luxury VIP private cabin buses with standard sleepers, top operators, safety tips, booking, and hygiene."
+description: "Compare VIP private cabin buses vs standard sleepers in Vietnam: verified 2026 fares, safest routes, luggage rules, height limits & when to take trains."
 travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"

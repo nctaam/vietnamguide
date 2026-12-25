@@ -31,11 +31,36 @@ $footer_data = vg_homepage_data();
             ]);
             ?>
         </nav>
+        <nav class="vg-site-footer__col" aria-label="<?php esc_attr_e('Top Vietnam destinations', 'vietnamguide-premium'); ?>">
+            <span class="vg-footer-heading"><?php esc_html_e('Top Destinations', 'vietnamguide-premium'); ?></span>
+            <ul class="vg-footer-links">
+                <li><a href="<?php echo esc_url(vg_home_url('destinations/hanoi-travel-guide')); ?>"><?php esc_html_e('Hanoi', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('destinations/ho-chi-minh-city-travel-guide')); ?>"><?php esc_html_e('Ho Chi Minh City', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('destinations/ha-long-bay-travel-guide')); ?>"><?php esc_html_e('Ha Long Bay', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('destinations/da-nang-travel-guide')); ?>"><?php esc_html_e('Da Nang', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('destinations/hoi-an-ancient-town-guide')); ?>"><?php esc_html_e('Hoi An', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('destinations/phu-quoc-travel-guide')); ?>"><?php esc_html_e('Phu Quoc', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('destinations/ninh-binh-travel-guide')); ?>"><?php esc_html_e('Ninh Binh', 'vietnamguide-premium'); ?></a></li>
+            </ul>
+        </nav>
+        <nav class="vg-site-footer__col" aria-label="<?php esc_attr_e('Essential planning guides', 'vietnamguide-premium'); ?>">
+            <span class="vg-footer-heading"><?php esc_html_e('Essential Guides', 'vietnamguide-premium'); ?></span>
+            <ul class="vg-footer-links">
+                <li><a href="<?php echo esc_url(vg_home_url('plan/vietnam-travel-guide')); ?>"><?php esc_html_e('First-Timer Guide', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('plan/vietnam-evisa')); ?>"><?php esc_html_e('Vietnam E-Visa', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('plan/vietnam-travel-cost')); ?>"><?php esc_html_e('Travel Costs', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('plan/money-cash-cards-atms')); ?>"><?php esc_html_e('Money & ATMs', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('plan/best-time-to-visit-vietnam')); ?>"><?php esc_html_e('Best Time to Visit', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('plan/safety-scams-vietnam')); ?>"><?php esc_html_e('Safety & Scams', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('plan/sim-esim-vietnam')); ?>"><?php esc_html_e('SIM & eSIM', 'vietnamguide-premium'); ?></a></li>
+            </ul>
+        </nav>
         <nav class="vg-site-footer__col" aria-label="<?php esc_attr_e('Editorial standards and legal', 'vietnamguide-premium'); ?>">
             <span class="vg-footer-heading"><?php esc_html_e('About & Policies', 'vietnamguide-premium'); ?></span>
             <ul class="vg-footer-links vg-footer-links--legal">
                 <li><a href="<?php echo esc_url(vg_home_url('about')); ?>"><?php esc_html_e('About', 'vietnamguide-premium'); ?></a></li>
                 <li><a href="<?php echo esc_url(vg_home_url('contact')); ?>"><?php esc_html_e('Contact', 'vietnamguide-premium'); ?></a></li>
+                <li><a href="<?php echo esc_url(vg_home_url('newsletter')); ?>"><?php esc_html_e('Newsletter', 'vietnamguide-premium'); ?></a></li>
                 <li><a href="<?php echo esc_url(vg_home_url('privacy-policy')); ?>"><?php esc_html_e('Privacy policy', 'vietnamguide-premium'); ?></a></li>
                 <li><a href="<?php echo esc_url(vg_home_url('terms-of-service')); ?>"><?php esc_html_e('Terms of service', 'vietnamguide-premium'); ?></a></li>
                 <li><a href="<?php echo esc_url(vg_home_url('affiliate-disclosure')); ?>"><?php esc_html_e('Affiliate disclosure', 'vietnamguide-premium'); ?></a></li>

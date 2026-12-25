@@ -46,7 +46,8 @@ function vg_schema_clean_data(mixed $value, int $depth = 0): mixed
 
 /**
  * Rich Travel Schema Structured Data Filter for Rank Math JSON-LD Graph.
- * Enriches the graph with TouristDestination, TouristTrip, and TravelAction entities.
+ * Enriches /destinations/* with TouristDestination and /itineraries/* with TouristTrip,
+ * and cleans invalid Schema.org properties, synthetic team Person nodes, and duplicate inline objects.
  */
 function vg_rich_travel_schema_filter($data, $context = null): array
 {
@@ -110,6 +111,8 @@ function vg_rich_travel_schema_filter($data, $context = null): array
         'newsletter',
     ];
     $is_non_travel_page = $is_search_or_404 || in_array($uri_path, $non_travel_paths, true);
+    $is_destination_page = ! $is_non_travel_page && str_starts_with($uri_path, 'destinations/');
+    $is_itinerary_page = ! $is_non_travel_page && str_starts_with($uri_path, 'itineraries/');
 
     $cluster = vg_find_travel_cluster_by_path($uri_path);
     $canonical_base = function_exists('home_url') ? untrailingslashit(home_url()) : 'https://vietnamguide.net';
@@ -117,34 +120,35 @@ function vg_rich_travel_schema_filter($data, $context = null): array
 
     $dest_id = "{$current_url}#tourist-destination";
     $trip_id = "{$current_url}#tourist-trip";
-    $action_id = "{$current_url}#travel-action";
+    $org_id = "{$canonical_base}/#organization";
     $webpage_id = "{$current_url}#webpage";
     $primary_image_id = "{$current_url}#primaryimage";
     $discover_image = vg_resolve_discover_image_object($uri_path);
 
-    // Idempotence check: return early if destination node already exists in this graph
+    // Idempotence check: return early if scoped destination/trip node already exists in this graph
     $existing_nodes = isset($data['@graph']) && is_array($data['@graph']) ? $data['@graph'] : $data;
     foreach ($existing_nodes as $existing) {
-        if (is_array($existing) && ($existing['@id'] ?? '') === $dest_id) {
+        if (is_array($existing) && (
+            ($is_destination_page && ($existing['@id'] ?? '') === $dest_id)
+            || ($is_itinerary_page && ($existing['@id'] ?? '') === $trip_id)
+        )) {
             return $data;
         }
     }
 
-    // 1. TouristDestination Node
+    // 1. TouristDestination Node (emitted strictly on /destinations/*)
     $dest_schema = $cluster['destination_schema'];
     $dest_node = [
-        '@type'              => 'TouristDestination',
-        '@id'                => $dest_id,
-        'name'               => $dest_schema['name'],
-        'description'        => $dest_schema['description'],
-        'url'                => $current_url,
-        'image'              => ['@id' => $primary_image_id],
-        'touristType'        => $dest_schema['tourist_type'],
-        'currenciesAccepted'  => 'VND',
-        'availableLanguage'   => ['en', 'vi'],
+        '@type'               => 'TouristDestination',
+        '@id'                 => $dest_id,
+        'name'                => $dest_schema['name'],
+        'description'         => $dest_schema['description'],
+        'url'                 => $current_url,
+        'image'               => ['@id' => $primary_image_id],
+        'touristType'         => $dest_schema['tourist_type'],
         'publicAccess'        => true,
         'isAccessibleForFree' => false,
-        'containedInPlace'   => ! empty($dest_schema['containedInPlace']) ? $dest_schema['containedInPlace'] : (($cluster['id'] === 'national_circuit' || ($dest_schema['name'] ?? '') === 'Vietnam') ? [
+        'containedInPlace'    => ! empty($dest_schema['containedInPlace']) ? $dest_schema['containedInPlace'] : (($cluster['id'] === 'national_circuit' || ($dest_schema['name'] ?? '') === 'Vietnam') ? [
             '@type'  => 'Place',
             'name'   => 'Southeast Asia',
             'sameAs' => 'https://www.wikidata.org/wiki/Q11708',
@@ -153,7 +157,7 @@ function vg_rich_travel_schema_filter($data, $context = null): array
             'name'   => 'Vietnam',
             'sameAs' => 'https://www.wikidata.org/wiki/Q881',
         ]),
-        'subjectOf'          => [
+        'subjectOf'           => [
             '@id' => $webpage_id,
         ],
     ];
@@ -201,10 +205,8 @@ function vg_rich_travel_schema_filter($data, $context = null): array
         }
         $dest_node['includesAttraction'] = $attractions;
     }
-    $dest_node['itinerary'] = ['@id' => $trip_id];
-    $dest_node['potentialAction'] = ['@id' => $action_id];
 
-    // 2. TouristTrip Node
+    // 2. TouristTrip Node (emitted strictly on /itineraries/*)
     $trip_schema = $cluster['trip_schema'];
     $trip_items = [];
     $pos = 1;
@@ -228,18 +230,7 @@ function vg_rich_travel_schema_filter($data, $context = null): array
         'name'        => $trip_schema['name'],
         'description' => $trip_schema['description'],
         'touristType' => $trip_schema['tourist_type'],
-        'provider'    => [
-            '@type' => 'Organization',
-            'name'  => 'VietnamGuide.net',
-            'url'   => "{$canonical_base}/",
-        ],
-        'offers'      => [
-            '@type'         => 'Offer',
-            'price'         => '0',
-            'priceCurrency' => 'USD',
-            'category'      => 'Free Editorial Route Planning',
-            'url'           => $current_url,
-        ],
+        'provider'    => ['@id' => $org_id],
         'itinerary'   => [
             '@type'           => 'ItemList',
             'numberOfItems'   => count($trip_items),
@@ -247,52 +238,7 @@ function vg_rich_travel_schema_filter($data, $context = null): array
         ],
     ];
 
-    // 3. TravelAction Node
-    $action_schema = $cluster['action_schema'];
-    $to_locations = [];
-    foreach ($trip_schema['stops'] as $idx => $stop) {
-        if ($idx === 0 && count($trip_schema['stops']) > 1) {
-            continue;
-        }
-        $to_url = (str_starts_with($stop['url'], 'http://') || str_starts_with($stop['url'], 'https://'))
-            ? $stop['url']
-            : $canonical_base . '/' . ltrim($stop['url'], '/');
-        $to_locations[] = [
-            '@type' => 'TouristDestination',
-            'name'  => $stop['name'],
-            'url'   => $to_url,
-        ];
-    }
-    $from_stop = $trip_schema['stops'][0] ?? ['name' => $dest_schema['name'], 'url' => $current_url];
-    $from_url = (str_starts_with($from_stop['url'], 'http://') || str_starts_with($from_stop['url'], 'https://'))
-        ? $from_stop['url']
-        : $canonical_base . '/' . ltrim($from_stop['url'], '/');
-
-    $action_node = [
-        '@type'        => 'TravelAction',
-        '@id'          => $action_id,
-        'name'         => $action_schema['name'],
-        'actionStatus' => 'https://schema.org/PotentialActionStatus',
-        'agent'        => [
-            '@type' => 'Organization',
-            'name'  => 'VietnamGuide.net',
-            'url'   => "{$canonical_base}/",
-        ],
-        'fromLocation' => [
-            '@type' => 'TouristDestination',
-            'name'  => $from_stop['name'],
-            'url'   => $from_url,
-        ],
-        'toLocation'   => $to_locations,
-        'result'       => ['@id' => $trip_id],
-        'instrument'   => [
-            '@type' => 'Thing',
-            'name'  => $action_schema['method'] ?? 'Express Highway & Rail',
-        ],
-    ];
-
-
-    // Connect WebPage and Article nodes to TouristDestination via Schema.org 'about' property
+    // Connect WebPage and Article nodes to scoped TouristDestination or TouristTrip via Schema.org 'about'
     $nodes = &$data;
     if (isset($data['@graph']) && is_array($data['@graph'])) {
         $nodes = &$data['@graph'];
@@ -332,24 +278,24 @@ function vg_rich_travel_schema_filter($data, $context = null): array
             }
         }
 
-        if (! $is_non_travel_page && ($is_article || $is_webpage)) {
-            // CreativeWork.about -> TouristDestination is standard Schema.org
+        if (($is_destination_page || $is_itinerary_page) && ($is_article || $is_webpage)) {
+            $about_target_id = $is_destination_page ? $dest_id : $trip_id;
             if (! isset($node['about'])) {
-                $node['about'] = ['@id' => $dest_id];
+                $node['about'] = ['@id' => $about_target_id];
             } elseif (is_array($node['about'])) {
                 $isAssoc = array_keys($node['about']) !== range(0, count($node['about']) - 1);
                 if ($isAssoc) {
-                    $node['about'] = [$node['about'], ['@id' => $dest_id]];
+                    $node['about'] = [$node['about'], ['@id' => $about_target_id]];
                 } else {
                     $alreadyLinked = false;
                     foreach ($node['about'] as $ab) {
-                        if (is_array($ab) && ($ab['@id'] ?? '') === $dest_id) {
+                        if (is_array($ab) && ($ab['@id'] ?? '') === $about_target_id) {
                             $alreadyLinked = true;
                             break;
                         }
                     }
                     if (! $alreadyLinked) {
-                        $node['about'][] = ['@id' => $dest_id];
+                        $node['about'][] = ['@id' => $about_target_id];
                     }
                 }
             }
@@ -357,6 +303,7 @@ function vg_rich_travel_schema_filter($data, $context = null): array
 
         if ($is_webpage) {
             $node['primaryImageOfPage'] = ['@id' => $primary_image_id];
+            $node['reviewedBy'] = ['@id' => $org_id];
             if (is_array($registry_record)) {
                 if (! empty($registry_record['title'])) {
                     $node['name'] = (string) $registry_record['title'];
@@ -393,52 +340,16 @@ function vg_rich_travel_schema_filter($data, $context = null): array
             }
 
             if (! empty($discover_image['url'])) {
-                $node['image'] = [
-                    '@type'   => 'ImageObject',
-                    '@id'     => $primary_image_id,
-                    'url'     => $discover_image['url'],
-                    'width'   => (int) $discover_image['width'],
-                    'height'  => (int) $discover_image['height'],
-                    'caption' => $discover_image['caption'],
-                ];
+                $node['image'] = ['@id' => $primary_image_id];
             }
 
-            $node['reviewedBy'] = [
-                '@type'    => 'Person',
-                'name'     => 'VietnamGuide editorial team',
-                'url'      => "{$canonical_base}/editorial-policy/",
-                'worksFor' => [
-                    '@id' => "{$canonical_base}/#organization",
-                ],
+            unset($node['breadcrumb'], $node['reviewedBy']);
+            $node['author'] = ['@id' => $org_id];
+            $node['publisher'] = ['@id' => $org_id];
+            $node['speakable'] = [
+                '@type'       => 'SpeakableSpecification',
+                'cssSelector' => ['.vg-guide-lead', '.vg-callout', '.vg-guide-article > p:first-of-type'],
             ];
-            if (isset($node['author']) && is_array($node['author'])) {
-                if (empty($node['author']['name'])) {
-                    $node['author']['name'] = function_exists('vg_public_editorial_author_name')
-                        ? vg_public_editorial_author_name()
-                        : 'VietnamGuide editorial team';
-                }
-                if (! isset($node['author']['url'])) {
-                    $node['author']['url'] = "{$canonical_base}/editorial-policy/#team";
-                }
-                if (! isset($node['author']['worksFor'])) {
-                    $node['author']['worksFor'] = [
-                        '@type' => 'Organization',
-                        '@id'   => "{$canonical_base}/#organization",
-                        'name'  => 'VietnamGuide.net',
-                    ];
-                }
-            }
-            if (isset($node['publisher']) && is_array($node['publisher']) && ! isset($node['publisher']['logo'])) {
-                $node['publisher']['logo'] = [
-                    '@type'      => 'ImageObject',
-                    '@id'        => "{$canonical_base}/#logo",
-                    'url'        => "{$canonical_base}/wp-content/themes/vietnamguide-premium/assets/images/vg-icon-512.png",
-                    'caption'    => 'VietnamGuide.net',
-                    'inLanguage' => 'en-US',
-                    'width'      => 512,
-                    'height'     => 512,
-                ];
-            }
         }
 
         $is_org = $node_type === 'Organization' || (is_array($node_type) && in_array('Organization', $node_type, true));
@@ -467,30 +378,47 @@ function vg_rich_travel_schema_filter($data, $context = null): array
 
         $is_person = $node_type === 'Person' || (is_array($node_type) && in_array('Person', $node_type, true));
         if ($is_person) {
-            if (empty($node['name'])) {
-                $node['name'] = function_exists('vg_public_editorial_author_name')
-                    ? vg_public_editorial_author_name()
-                    : 'VietnamGuide editorial team';
+            unset($node['publishingPrinciples']);
+            if (isset($node['image']) && is_array($node['image'])) {
+                $pImgUrl = (string) ($node['image']['url'] ?? '');
+                if (str_contains($pImgUrl, 'gravatar.com')) {
+                    unset($node['image']);
+                }
+            } elseif (isset($node['image']) && is_string($node['image']) && str_contains($node['image'], 'gravatar.com')) {
+                unset($node['image']);
             }
-            $node['jobTitle'] = 'Editorial Team';
-            $node['description'] = 'Independent travel editors and local researchers checking transport schedules, entry rules, and prices across Vietnam.';
-            $node['url'] = "{$canonical_base}/editorial-policy/#team";
-            $node['worksFor'] = [
-                '@type' => 'Organization',
-                '@id'   => "{$canonical_base}/#organization",
-                'name'  => 'VietnamGuide.net',
-            ];
-            $node['publishingPrinciples'] = "{$canonical_base}/editorial-policy/";
-            $node['knowsAbout'] = [
-                'Vietnam Travel Logistics',
-                'Vietnam Visa Regulations',
-                'Public Transport and Rail in Vietnam',
-                'Destination Planning',
-                'Travel Safety in Southeast Asia',
-            ];
         }
     }
     unset($node);
+
+    // Strip synthetic team Person nodes, gravatar ImageObjects, and any upstream TravelAction nodes from @graph
+    if (isset($data['@graph']) && is_array($data['@graph'])) {
+        $data['@graph'] = array_values(array_filter($data['@graph'], static function ($entry): bool {
+            if (! is_array($entry)) {
+                return false;
+            }
+            $t = $entry['@type'] ?? '';
+            $is_p = $t === 'Person' || (is_array($t) && in_array('Person', $t, true));
+            if ($is_p) {
+                $pName = strtolower(trim((string) ($entry['name'] ?? '')));
+                if ($pName === '' || str_contains($pName, 'vietnamguide') || str_contains($pName, 'editorial team') || $pName === 'admin') {
+                    return false;
+                }
+            }
+            $is_img = $t === 'ImageObject' || (is_array($t) && in_array('ImageObject', $t, true));
+            if ($is_img) {
+                $iId = (string) ($entry['@id'] ?? '');
+                $iUrl = (string) ($entry['url'] ?? '');
+                if (str_contains($iId, 'gravatar.com') || str_contains($iUrl, 'gravatar.com')) {
+                    return false;
+                }
+            }
+            if ($t === 'TravelAction' || (is_array($t) && in_array('TravelAction', $t, true))) {
+                return false;
+            }
+            return true;
+        }));
+    }
 
     if (! $is_search_or_404 && ! $found_primary_image && ! empty($discover_image['url'])) {
         $primary_image_node = [
@@ -551,11 +479,14 @@ function vg_rich_travel_schema_filter($data, $context = null): array
     // 5. WebApplication Node (if interactive toolkit exists for this URI)
     $webapp_node = vg_get_page_webapplication_schema($uri_path, $current_url);
 
-    // Append our rich Schema nodes to graph or schema array
+    // Append scoped rich Schema nodes to graph or schema array
     if (isset($data['@graph']) && is_array($data['@graph'])) {
-        $data['@graph'][] = $dest_node;
-        $data['@graph'][] = $trip_node;
-        $data['@graph'][] = $action_node;
+        if ($is_destination_page) {
+            $data['@graph'][] = $dest_node;
+        }
+        if ($is_itinerary_page) {
+            $data['@graph'][] = $trip_node;
+        }
         if ($faq_node !== null) {
             $data['@graph'][] = $faq_node;
         }
@@ -563,9 +494,12 @@ function vg_rich_travel_schema_filter($data, $context = null): array
             $data['@graph'][] = $webapp_node;
         }
     } else {
-        $data['tourist_destination'] = $dest_node;
-        $data['tourist_trip'] = $trip_node;
-        $data['travel_action'] = $action_node;
+        if ($is_destination_page) {
+            $data['tourist_destination'] = $dest_node;
+        }
+        if ($is_itinerary_page) {
+            $data['tourist_trip'] = $trip_node;
+        }
         if ($faq_node !== null) {
             $data['faq_page'] = $faq_node;
         }
@@ -1018,9 +952,7 @@ function vg_get_page_webapplication_schema(string $uri_path, string $current_url
         ],
         'featureList'         => $app['featureList'],
         'provider'            => [
-            '@type' => 'Organization',
-            'name'  => 'VietnamGuide.net',
-            'url'   => function_exists('home_url') ? untrailingslashit(home_url()) . '/' : 'https://vietnamguide.net/',
+            '@id' => (function_exists('home_url') ? untrailingslashit(home_url()) : 'https://vietnamguide.net') . '/#organization',
         ],
         'isPartOf'            => [
             '@id' => "{$current_url}#webpage",

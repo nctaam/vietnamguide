@@ -32,7 +32,7 @@ function vg_homepage_data(): array
         ],
         'destinations' => [
             ['title' => 'Hanoi', 'best_for' => 'Street food, historic lanes, and easy airport arrival via Bus 86 (45,000 VND).', 'skip_if' => 'Quiet beach resorts are your top priority.', 'url' => vg_home_url('destinations/hanoi-travel-guide')],
-            ['title' => 'Hoi An', 'best_for' => 'Walkable old town (120,000 VND 5-site ticket), tailors, and nearby beaches.', 'skip_if' => 'You prefer a fast-paced big city.', 'url' => vg_home_url('destinations/best-things-to-do-in-hoi-an')],
+            ['title' => 'Hoi An', 'best_for' => 'Walkable old town (120,000 VND 5-site ticket), tailors, and nearby beaches.', 'skip_if' => 'You prefer a fast-paced big city.', 'url' => vg_home_url('destinations/hoi-an-ancient-town-guide')],
             ['title' => 'Ninh Binh', 'best_for' => 'Limestone cliffs and Trang An boat rides (300,000 VND) without booking an overnight cruise.', 'skip_if' => 'Early mornings and countryside transfers sound tiring.', 'url' => vg_home_url('destinations/ninh-binh-travel-guide')],
             ['title' => 'Cat Ba', 'best_for' => 'An island base reached by the Dong Bai – Cai Vieng ferry (12,000 VND) with direct Lan Ha Bay trips.', 'skip_if' => 'Your main goal is an overnight Ha Long Bay cruise.', 'url' => vg_home_url('destinations/cat-ba-travel-guide')],
             ['title' => 'Ha Long Bay', 'best_for' => 'The classic limestone bay, 2.5 hours from Hanoi on the CT04/CT06 expressway.', 'skip_if' => 'Busy cruise piers put you off.', 'url' => vg_home_url('destinations/ha-long-bay-travel-guide')],

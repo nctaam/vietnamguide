@@ -649,7 +649,7 @@ function vg_get_canonical_alias_redirect_map(): array
         'vietnam-travel-apps'                                        => '/plan/vietnam-travel-apps/',
         'plan/vietnam-travel-insurance-guide'                        => '/plan/best-travel-insurance-for-vietnam/',
         'destinations/ha-giang-travel-guide'                         => '/destinations/ha-giang-loop-planning-guide/',
-        'destinations/phong-nha-cave-treks'                          => '/destinations/phong-nha-travel-guide/',
+        'destinations/phong-nha-cave-treks'                          => '/plan/phong-nha-cave-treks/',
         'destinations/phu-quoc-snorkeling-diving-guide'              => '/destinations/phu-quoc-travel-guide/',
         'ha-giang-loop-by-car-alternative'                           => '/destinations/ha-giang-loop-planning-guide/',
         'ha-giang-safety-guide'                                      => '/plan/ha-giang-safety-guide/',
@@ -946,12 +946,16 @@ function vg_process_newsletter_subscription_payload(string $email, string $honey
         update_option('vg_newsletter_subscribers', $subscribers, false);
     }
 
+    $unsubscribe_url = function_exists('home_url')
+        ? home_url('/wp-json/vietnamguide/v1/unsubscribe?email=' . rawurlencode($normalized_email) . '&token=' . vg_generate_unsubscribe_token($normalized_email))
+        : '/wp-json/vietnamguide/v1/unsubscribe?email=' . rawurlencode($normalized_email) . '&token=' . vg_generate_unsubscribe_token($normalized_email);
+
     if (function_exists('wp_mail')) {
         $admin_email = function_exists('get_option') ? (string) get_option('admin_email', '') : '';
         @wp_mail(
             $normalized_email,
             'VietnamGuide Newsletter — Subscription Confirmed',
-            "Thank you for subscribing to VietnamGuide updates.\n\nYou will receive practical updates when Vietnam e-visa rules, train timetables, or regional weather conditions change."
+            "Thank you for subscribing to VietnamGuide updates.\n\nYou will receive practical updates when Vietnam e-visa rules, train timetables, or regional weather conditions change.\n\nUnsubscribe anytime: {$unsubscribe_url}"
         );
         if ($admin_email !== '' && $admin_email !== $normalized_email) {
             @wp_mail(
@@ -1103,6 +1107,46 @@ add_action('admin_post_nopriv_vg_contact_submit', 'vg_handle_contact_submission'
 add_action('admin_post_vg_contact_submit', 'vg_handle_contact_submission');
 
 /**
+ * Generates an HMAC-SHA256 unsubscribe token for an email address.
+ */
+function vg_generate_unsubscribe_token(string $email): string
+{
+    $secret = function_exists('wp_salt') ? (string) wp_salt('auth') : 'vg-unsubscribe-salt';
+    return hash_hmac('sha256', strtolower(trim($email)), $secret);
+}
+
+/**
+ * Processes a one-click newsletter unsubscribe request.
+ *
+ * @return array{ok: bool, status: string}
+ */
+function vg_process_newsletter_unsubscribe_payload(string $email, string $token): array
+{
+    $clean_email = function_exists('sanitize_email') ? sanitize_email(trim($email)) : filter_var(trim($email), FILTER_SANITIZE_EMAIL);
+    $is_valid = function_exists('is_email') ? (bool) is_email($clean_email) : (bool) filter_var($clean_email, FILTER_VALIDATE_EMAIL);
+    if (! $is_valid || $clean_email === '' || $token === '') {
+        return ['ok' => false, 'status' => 'invalid_request'];
+    }
+
+    $normalized_email = strtolower((string) $clean_email);
+    $expected = vg_generate_unsubscribe_token($normalized_email);
+    if (! hash_equals($expected, $token)) {
+        return ['ok' => false, 'status' => 'invalid_token'];
+    }
+
+    $email_hash = hash('sha256', $normalized_email);
+    $subscribers = function_exists('get_option') ? get_option('vg_newsletter_subscribers', []) : [];
+    if (is_array($subscribers) && isset($subscribers[$email_hash])) {
+        unset($subscribers[$email_hash]);
+        if (function_exists('update_option')) {
+            update_option('vg_newsletter_subscribers', $subscribers, false);
+        }
+    }
+
+    return ['ok' => true, 'status' => 'unsubscribed'];
+}
+
+/**
  * Registers REST API endpoints for headless/AJAX newsletter and contact submissions.
  */
 function vg_register_conversion_rest_routes(): void
@@ -1119,6 +1163,16 @@ function vg_register_conversion_rest_routes(): void
             $honeypot = is_object($request) && method_exists($request, 'get_param') ? (string) $request->get_param('website') : '';
             $source   = is_object($request) && method_exists($request, 'get_param') ? (string) $request->get_param('source') : 'rest_api';
             return vg_process_newsletter_subscription_payload($email, $honeypot, $source);
+        },
+    ]);
+
+    register_rest_route('vietnamguide/v1', '/unsubscribe', [
+        'methods'             => ['GET', 'POST'],
+        'permission_callback' => '__return_true',
+        'callback'            => static function ($request) {
+            $email = is_object($request) && method_exists($request, 'get_param') ? (string) $request->get_param('email') : '';
+            $token = is_object($request) && method_exists($request, 'get_param') ? (string) $request->get_param('token') : '';
+            return vg_process_newsletter_unsubscribe_payload($email, $token);
         },
     ]);
 
@@ -1186,6 +1240,47 @@ function vg_render_newsletter_subscription_form(string $source_path = 'newslette
                     <button type="submit" class="vg-button vg-newsletter-form__submit">Subscribe</button>
                 </div>
                 <p class="vg-newsletter-form__privacy">Sent at most once per month. Unsubscribe in one click. Read our <a href="<?php echo esc_url(home_url('/privacy-policy/')); ?>">Privacy Policy</a>.</p>
+                <div class="vg-conversion-status" role="status" aria-live="polite" hidden></div>
+            </form>
+        </div>
+    </section>
+    <?php
+    return (string) ob_get_clean();
+}
+
+/**
+ * Renders a slim, Zero-H2 guide-end newsletter signup bar above related guides.
+ */
+function vg_render_guide_end_newsletter_bar(string $source_path = ''): string
+{
+    $action_url = function_exists('admin_url') ? admin_url('admin-post.php') : '/wp-admin/admin-post.php';
+    $nonce_val  = function_exists('wp_create_nonce') ? wp_create_nonce('vg_newsletter_subscribe_action') : 'vg_static_nonce';
+    $clean_src  = trim($source_path, '/') !== '' ? trim($source_path, '/') : 'guide';
+    $uid        = 'vg-guide-sub-' . substr(md5($clean_src), 0, 6);
+
+    ob_start();
+    ?>
+    <section class="vg-guide-newsletter" aria-label="Monthly Vietnam travel updates">
+        <div class="vg-guide-newsletter__inner">
+            <div class="vg-guide-newsletter__copy">
+                <p class="vg-guide-newsletter__kicker">Monthly updates &middot; Zero spam</p>
+                <p class="vg-guide-newsletter__title">Get Vietnam visa, fare, and weather updates by email</p>
+            </div>
+            <form method="post" action="<?php echo esc_url($action_url); ?>" class="vg-newsletter-form vg-newsletter-form--inline" data-vg-newsletter-form>
+                <input type="hidden" name="action" value="vg_newsletter_subscribe">
+                <input type="hidden" name="vg_newsletter_nonce" value="<?php echo esc_attr($nonce_val); ?>">
+                <input type="hidden" name="vg_source_path" value="<?php echo esc_attr($clean_src); ?>">
+                <div class="vg-hp-field" aria-hidden="true">
+                    <label for="<?php echo esc_attr($uid); ?>-hp">Leave this field empty</label>
+                    <input type="text" id="<?php echo esc_attr($uid); ?>-hp" name="vg_hp_website" value="" tabindex="-1" autocomplete="off">
+                </div>
+                <div class="vg-newsletter-form__row">
+                    <label for="<?php echo esc_attr($uid); ?>" class="screen-reader-text">Email address</label>
+                    <input type="email" id="<?php echo esc_attr($uid); ?>" name="vg_subscriber_email" class="vg-newsletter-form__input" placeholder="you@example.com" required autocomplete="email">
+                    <button type="submit" class="vg-newsletter-form__submit">Subscribe</button>
+                </div>
+                <p class="vg-newsletter-form__privacy">Unsubscribe in one click. <a href="<?php echo esc_url(home_url('/privacy-policy/')); ?>">Privacy Policy</a>.</p>
+                <div class="vg-conversion-status" role="status" aria-live="polite" hidden></div>
             </form>
         </div>
     </section>
@@ -1251,6 +1346,7 @@ function vg_render_contact_dispatch_form(): string
                     <textarea id="vg-contact-message" name="vg_contact_message" rows="4" required placeholder="Include the page URL, date you traveled, and the updated price or schedule..."></textarea>
                 </div>
                 <button type="submit" class="vg-button vg-contact-form__submit">Send message</button>
+                <div class="vg-conversion-status" role="status" aria-live="polite" hidden></div>
             </form>
         </div>
     </section>

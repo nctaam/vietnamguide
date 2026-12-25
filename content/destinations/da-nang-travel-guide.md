@@ -1,8 +1,8 @@
 ---
-title: "Da Nang Travel Guide: Beaches, City Base & Day Trips"
+title: "Da Nang Travel Guide (2026): Beaches, Hotels & Day Trips"
 slug: "da-nang-travel-guide"
 route_path: "destinations/da-nang-travel-guide"
-description: "Da Nang travel guide: My Khe beach resorts, Dragon Bridge weekend fire shows, Marble Mountains, Son Tra peninsula, and day trips to Hoi An and Hue."
+description: "Visit Da Nang in 2026: My Khe beachfront stays, Fri-Sun 21:00 Dragon Bridge fire show, Marble Mountains, Ba Na Hills (1M VND) & 45-min Hoi An/Hue trips."
 travel_cluster: "central_heritage"
 last_verified: "2026-11-02"
 author: "VietnamGuide Editorial Team"

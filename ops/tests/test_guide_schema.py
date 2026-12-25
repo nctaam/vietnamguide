@@ -354,19 +354,22 @@ class TestDestinationGuideSchema(unittest.TestCase):
                 self.assertGreaterEqual(len(dest_nodes), 1, f'TouristDestination node missing for {path}')
                 dest = dest_nodes[0]
 
-                # Google Rich Results & Schema.org Specification assertions
+                # Clean Schema.org TouristDestination contract (no invalid properties)
                 self.assertTrue(dest['@id'].endswith('#tourist-destination'))
                 self.assertIsInstance(dest.get('name'), str)
                 self.assertGreater(len(dest['name']), 2)
                 self.assertIsInstance(dest.get('description'), str)
                 self.assertGreater(len(dest['description']), 20)
-                self.assertEqual(dest.get('currenciesAccepted'), 'VND')
-                self.assertEqual(dest.get('availableLanguage'), ['en', 'vi'])
+                self.assertNotIn('currenciesAccepted', dest)
+                self.assertNotIn('availableLanguage', dest)
+                self.assertNotIn('itinerary', dest)
+                self.assertNotIn('potentialAction', dest)
                 self.assertTrue(dest.get('publicAccess'))
                 self.assertFalse(dest.get('isAccessibleForFree'))
                 self.assertIn('containedInPlace', dest)
-                self.assertIn('itinerary', dest)
-                self.assertIn('potentialAction', dest)
+                types = [n.get('@type') for n in graph]
+                self.assertNotIn('TouristTrip', types)
+                self.assertNotIn('TravelAction', types)
 
     def test_destination_geographic_and_attraction_metadata(self):
         """Destination guides must contain GeoCoordinates, hasMap link, and TouristAttraction entities."""
@@ -508,32 +511,38 @@ class TestRouteComparisonSchema(unittest.TestCase):
                     self.assertGreater(len(q['acceptedAnswer']['text']), 20)
 
     def test_comparison_article_editorial_and_publisher_contracts(self):
-        """Comparison articles must declare reviewedBy, publisher with 512x512 logo, speakable, and breadcrumb."""
+        """Comparison articles must link author/publisher/reviewedBy to #organization, use live speakable selectors, and omit invalid Article/tourist nodes."""
         data = _execute_schema_pipeline('compare/con-dao-vs-phu-quoc')
-        article = [n for n in data['@graph'] if n.get('@type') == 'Article'][0]
+        graph = data['@graph']
+        types = [n.get('@type') for n in graph]
+        self.assertNotIn('TouristDestination', types)
+        self.assertNotIn('TouristTrip', types)
+        self.assertNotIn('TravelAction', types)
 
-        # Editorial reviewedBy
-        self.assertIn('reviewedBy', article)
-        self.assertEqual(article['reviewedBy'].get('@type'), 'Person')
-        self.assertEqual(article['reviewedBy'].get('name'), 'VietnamGuide editorial team')
-        self.assertTrue(article['reviewedBy'].get('url', '').endswith('/editorial-policy/'))
+        article = [n for n in graph if n.get('@type') == 'Article'][0]
+        webpage = [n for n in graph if n.get('@type') == 'WebPage'][0]
+        org = [n for n in graph if n.get('@type') == 'Organization'][0]
 
-        # Publisher logo explicit dimensions (CLS = 0)
-        self.assertIn('publisher', article)
-        logo = article['publisher'].get('logo', {})
+        # Valid ownership: reviewedBy lives on WebPage, never Article; breadcrumb never on Article
+        self.assertNotIn('reviewedBy', article)
+        self.assertNotIn('breadcrumb', article)
+        self.assertTrue(str(webpage.get('reviewedBy', {}).get('@id', '')).endswith('#organization'))
+        self.assertTrue(str(article.get('author', {}).get('@id', '')).endswith('#organization'))
+        self.assertTrue(str(article.get('publisher', {}).get('@id', '')).endswith('#organization'))
+
+        # Organization logo explicit dimensions (CLS = 0)
+        logo = org.get('logo', {})
         self.assertEqual(logo.get('@type'), 'ImageObject')
         self.assertEqual(logo.get('width'), 512)
         self.assertEqual(logo.get('height'), 512)
         self.assertEqual(logo.get('inLanguage'), 'en-US')
 
-        # Speakable specification
+        # Speakable specification targets live DOM selectors
         self.assertIn('speakable', article)
         self.assertEqual(article['speakable'].get('@type'), 'SpeakableSpecification')
-        self.assertIn('.vg-concierge-verdict', article['speakable'].get('cssSelector', []))
-
-        # Breadcrumb reference
-        self.assertIn('breadcrumb', article)
-        self.assertTrue(article['breadcrumb'].get('@id', '').endswith('#breadcrumb'))
+        selectors = article['speakable'].get('cssSelector', [])
+        self.assertIn('.vg-guide-lead', selectors)
+        self.assertNotIn('.vg-concierge-verdict', selectors)
 
 
 class TestItineraryGuideSchema(unittest.TestCase):
@@ -555,21 +564,17 @@ class TestItineraryGuideSchema(unittest.TestCase):
                 self.assertEqual(len(trips), 1, f'TouristTrip missing for {path}')
                 trip = trips[0]
 
-                # Top-level trip properties
+                # Top-level trip properties (scoped strictly to /itineraries/*, no fake Offer or TravelAction)
+                types = [n.get('@type') for n in graph]
+                self.assertNotIn('TouristDestination', types)
+                self.assertNotIn('TravelAction', types)
                 self.assertTrue(trip['@id'].endswith('#tourist-trip'))
                 self.assertIsInstance(trip.get('name'), str)
                 self.assertGreater(len(trip['name']), 5)
                 self.assertIsInstance(trip.get('description'), str)
                 self.assertGreater(len(trip['description']), 20)
-                self.assertEqual(trip.get('provider', {}).get('name'), 'VietnamGuide.net')
-
-                # Free Editorial Route Planning Offer
-                self.assertIn('offers', trip)
-                offer = trip['offers']
-                self.assertEqual(offer.get('@type'), 'Offer')
-                self.assertEqual(offer.get('price'), '0')
-                self.assertEqual(offer.get('priceCurrency'), 'USD')
-                self.assertEqual(offer.get('category'), 'Free Editorial Route Planning')
+                self.assertTrue(str(trip.get('provider', {}).get('@id', '')).endswith('#organization'))
+                self.assertNotIn('offers', trip)
 
                 # Sequential multi-stop itinerary
                 self.assertIn('itinerary', trip)
@@ -586,19 +591,18 @@ class TestItineraryGuideSchema(unittest.TestCase):
                     self.assertTrue(len(elem['item'].get('name', '')) > 1)
                     self.assertTrue(elem['item'].get('url', '').startswith('https://'))
 
-    def test_itinerary_travel_action_from_and_to_locations(self):
-        """Itineraries must include a TravelAction node with origin, destination stops, and result link."""
+    def test_itinerary_excludes_travel_action_and_links_about_to_trip(self):
+        """Itineraries must omit TravelAction and link Article/WebPage about to #tourist-trip."""
         data = _execute_schema_pipeline('itineraries/14-days-in-vietnam')
         graph = data['@graph']
-        actions = [n for n in graph if n.get('@type') == 'TravelAction']
-        self.assertEqual(len(actions), 1)
-        action = actions[0]
-
-        self.assertEqual(action.get('actionStatus'), 'https://schema.org/PotentialActionStatus')
-        self.assertEqual(action.get('fromLocation', {}).get('@type'), 'TouristDestination')
-        self.assertIsInstance(action.get('toLocation'), list)
-        self.assertGreaterEqual(len(action['toLocation']), 1)
-        self.assertTrue(action.get('result', {}).get('@id', '').endswith('#tourist-trip'))
+        self.assertEqual(len([n for n in graph if n.get('@type') == 'TravelAction']), 0)
+        trip = [n for n in graph if n.get('@type') == 'TouristTrip'][0]
+        article = [n for n in graph if n.get('@type') == 'Article'][0]
+        webpage = [n for n in graph if n.get('@type') == 'WebPage'][0]
+        about_ids = [a.get('@id') for a in (article.get('about') if isinstance(article.get('about'), list) else [article.get('about')]) if isinstance(a, dict)]
+        wp_about_ids = [a.get('@id') for a in (webpage.get('about') if isinstance(webpage.get('about'), list) else [webpage.get('about')]) if isinstance(a, dict)]
+        self.assertIn(trip['@id'], about_ids)
+        self.assertIn(trip['@id'], wp_about_ids)
 
 
 class TestPracticalEssentialsSchema(unittest.TestCase):
@@ -701,7 +705,9 @@ class TestGoogleRichResultsCompliance(unittest.TestCase):
         self.assertIn('inLanguage', article)
         self.assertEqual(article['inLanguage'], 'en-US')
         self.assertIn('publisher', article)
-        logo = article['publisher'].get('logo', {})
+        pub_id = article['publisher'].get('@id')
+        org = next((n for n in data['@graph'] if n.get('@id') == pub_id), {})
+        logo = org.get('logo', {})
         self.assertEqual(logo.get('@type'), 'ImageObject')
         self.assertEqual(logo.get('width'), 512)
         self.assertEqual(logo.get('height'), 512)
@@ -736,8 +742,10 @@ class TestGoogleRichResultsCompliance(unittest.TestCase):
         }
 
         data = _execute_schema_pipeline('destinations/hue-travel-guide', initial_data=dirty_initial)
-        article = [n for n in data['@graph'] if n.get('@type') == 'Article'][0]
-        self.assertEqual(article['author']['name'], 'VietnamGuide editorial team')
+        graph = data['@graph']
+        article = [n for n in graph if n.get('@type') == 'Article'][0]
+        self.assertTrue(str(article['author'].get('@id', '')).endswith('#organization'))
+        self.assertEqual([n for n in graph if n.get('@type') == 'Person' and str(n.get('name', '')).lower() == 'admin'], [])
 
 
 class TestZeroClsImageDimensions(unittest.TestCase):
@@ -892,8 +900,10 @@ class TestSchemaRobustnessAndNullContext(unittest.TestCase):
         res = _run_php(php_body)
         self.assertEqual(res.returncode, 0, res.stderr)
         types = json.loads(res.stdout)['types']
-        self.assertIn('TouristDestination', types)
-        self.assertIn('TouristTrip', types)
+        self.assertIn('Organization', types)
+        self.assertNotIn('TouristDestination', types)
+        self.assertNotIn('TouristTrip', types)
+        self.assertNotIn('TravelAction', types)
 
     def test_idempotent_schema_filter_invocation(self):
         """Invoking vg_rich_travel_schema_filter multiple times must not duplicate TouristDestination nodes."""

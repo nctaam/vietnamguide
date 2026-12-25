@@ -1,8 +1,8 @@
 ---
-title: "Ho Chi Minh City Travel Guide: Districts, Food & Routes (2026)"
+title: "Ho Chi Minh City Guide (2026): Districts, Food & Metro 1"
 slug: "ho-chi-minh-city-travel-guide"
 route_path: "destinations/ho-chi-minh-city-travel-guide"
-description: "Ho Chi Minh City travel guide: District 1 vs District 3 bases, War Remnants Museum, street food scenes, Tan Son Nhat airport tips, and Cu Chi day trips."
+description: "Explore Saigon in 2026: District 1 vs District 3 stays, Metro Line 1 & SGN T3 arrival transfers, 60k VND War Remnants Museum, food alleys & Cu Chi trips."
 travel_cluster: "southern_delta"
 last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"

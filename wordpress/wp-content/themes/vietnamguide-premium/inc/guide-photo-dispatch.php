@@ -50,7 +50,7 @@ function vg_get_visual_dispatches_data(): array
             'field_notes' => 'Old Town heritage tickets cost 120,000 VND (5 sight coupons) and Hoài River wooden sampans charge 150,000–200,000 VND per 20-minute loop. Nearby Mỹ Sơn UNESCO Sanctuary costs 150,000 VND (including electric buggy), and Cù Lao Chàm Biosphere Reserve costs 70,000 VND sightseeing entry + 30,000 VND eco conservation fee (100,000 VND total).',
             'photographer' => 'Vietnam National Authority of Tourism (vietnam.travel)',
             'license' => 'Editorial Source Attribution',
-            'related_route' => '/destinations/best-things-to-do-in-hoi-an/',
+            'related_route' => '/destinations/hoi-an-ancient-town-guide/',
             'related_label' => 'Read Hoi An Guide',
         ],
         'sapa-terraces' => [

@@ -1,8 +1,8 @@
 ---
-title: "Tap Water in Vietnam: Drinking, Ice, Brushing Teeth (2026)"
+title: "Tap Water in Vietnam (2026): Safe to Drink, Brush or Ice?"
 slug: "tap-water-in-vietnam"
 route_path: "plan/tap-water-in-vietnam"
-description: "Can you drink tap water in Vietnam? Complete guide covering bottled water, street drink ice safety, brushing teeth, boiling, and avoiding stomach illness."
+description: "Do not drink Vietnam tap water: see when factory tube ice is safe, brushing teeth rules, boiled water tips, best bottled brands & avoiding traveler stomach."
 travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"

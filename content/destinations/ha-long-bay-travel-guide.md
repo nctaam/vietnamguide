@@ -1,8 +1,8 @@
 ---
-title: "Ha Long Bay Travel Guide: Cruise, Timing, and Route Fit (2026)"
+title: "Ha Long Bay Guide (2026): Cruises, 310k Fees & Best Routes"
 slug: "ha-long-bay-travel-guide"
 route_path: "destinations/ha-long-bay-travel-guide"
-description: "Ha Long Bay travel guide: decide between a 4-hour day cruise or a 2-day luxury overnight boat, pick Tuan Chau vs Halong International port, and avoid scams."
+description: "Plan Ha Long Bay in 2026: 1-day vs 2D1N overnight cruises, 310k VND day / 610k overnight fees, Tuan Chau vs Ha Long Port & when Lan Ha or Bai Tu Long wins."
 travel_cluster: "ha_long_bay"
 last_verified: "2026-12-06"
 author: "VietnamGuide Editorial Team"

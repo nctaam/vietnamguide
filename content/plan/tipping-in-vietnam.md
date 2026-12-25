@@ -1,8 +1,8 @@
 ---
-title: "Tipping in Vietnam: Etiquette, Rules & Amounts (2026)"
+title: "Tipping in Vietnam (2026): Do You Tip? Exact VND Amounts"
 slug: "tipping-in-vietnam"
 route_path: "plan/tipping-in-vietnam"
-description: "Complete tipping in Vietnam guide: when to tip, service charge norms for tour guides, drivers, spas, and restaurants, plus 2026 cash tipping norms in VND."
+description: "Not expected at street stalls: see exact 2026 tipping norms in VND for Vietnam tour guides (100k-200k), drivers, spas, Grab & restaurants without overpaying."
 travel_cluster: "national_circuit"
 last_verified: "2026-10-24"
 author: "VietnamGuide Editorial Team"

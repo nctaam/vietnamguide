@@ -136,7 +136,7 @@ class TestInteractiveShortcodes(unittest.TestCase):
         # Airport navigator targets
         self.assertIn('vietnam-airport-arrival-checklist', self.contents['airport_navigator'])
         self.assertIn('transport-within-vietnam', self.contents['airport_navigator'])
-        self.assertIn('safety-and-scams-in-vietnam', self.contents['airport_navigator'])
+        self.assertIn('safety-scams-vietnam', self.contents['airport_navigator'])
 
         # Packing checklist targets
         self.assertIn('vietnam-first-trip-planning-checklist', self.contents['packing_checklist'])

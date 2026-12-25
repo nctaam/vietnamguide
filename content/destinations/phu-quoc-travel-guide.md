@@ -1,8 +1,8 @@
 ---
-title: "Phu Quoc Travel Guide: Beaches, Where to Stay & Costs (2026)"
+title: "Phu Quoc Guide (2026): 30-Day Visa-Free, Beaches & Costs"
 slug: "phu-quoc-travel-guide"
 route_path: "destinations/phu-quoc-travel-guide"
-description: "Phu Quoc travel guide: 30-day visa exemption rules, best beaches from Sao to Ong Lang, where to stay, direct international flights, and night markets."
+description: "Plan Phu Quoc in 2026: 30-day direct-flight visa waiver, best dry-season beaches (Nov-Apr), Hon Thom cable car (850k VND), VinBus fares & where to stay."
 travel_cluster: "coastal_islands"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"

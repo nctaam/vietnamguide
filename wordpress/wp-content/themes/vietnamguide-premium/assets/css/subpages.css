@@ -1148,6 +1148,49 @@ nav[aria-label="Breadcrumbs"] a:hover {
   text-decoration: none;
 }
 
+.vg-guide-newsletter {
+  margin-top: 40px;
+  padding: 24px 28px;
+  border: 1px solid var(--vg-limestone);
+  border-top: 3px solid var(--vg-jade);
+  border-radius: var(--vg-radius-md);
+  background: var(--vg-surface-tint);
+}
+
+.vg-guide-newsletter__inner {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(300px, 1.1fr);
+  gap: 18px 32px;
+  align-items: center;
+}
+
+.vg-guide-newsletter__kicker {
+  margin: 0 0 6px;
+  color: var(--vg-jade);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.vg-guide-newsletter__title {
+  margin: 0;
+  font-family: var(--vg-display);
+  font-size: clamp(20px, 2vw, 24px);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--vg-ink);
+}
+
+.vg-newsletter-form--inline .vg-newsletter-form__privacy {
+  margin: 8px 0 0;
+  font-size: 12.5px;
+}
+
+.vg-conversion-status {
+  margin-top: 12px;
+}
+
 /* Complete Hub Directory Index (Crawl Depth <= 2 Clicks) */
 .vg-hub-directory {
   margin-top: 56px;
@@ -1278,6 +1321,10 @@ nav[aria-label="Breadcrumbs"] a:hover {
 
   .vg-contact-form__submit {
     width: 100%;
+  }
+
+  .vg-guide-newsletter__inner {
+    grid-template-columns: 1fr;
   }
 }
 

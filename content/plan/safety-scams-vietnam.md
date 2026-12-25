@@ -1,8 +1,8 @@
 ---
-title: "Vietnam Safety & Scams Guide (2026): Taxi Clones, Street Hustles & Emergency Numbers"
+title: "Vietnam Safety & Scams (2026): Taxi, ATM & Street Traps"
 slug: "safety-scams-vietnam"
 route_path: "plan/safety-scams-vietnam"
-description: "Vietnam safety and scams guide: practical advice on airport taxi fraud, fake Grab drivers, ATM skimming, street crossing safety, and emergency contacts."
+description: "Is Vietnam safe in 2026? Practical guide to avoiding airport taxi scams, fake Grab drivers, ATM skimmers, traffic crossings & emergency numbers (113/115)."
 travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"

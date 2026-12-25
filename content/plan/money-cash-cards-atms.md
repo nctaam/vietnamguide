@@ -1,17 +1,17 @@
 ---
-title: "Money in Vietnam (2026): Zero-Fee ATMs, Polymer Notes & Cash vs Card Guide"
+title: "Money in Vietnam (2026): Best Zero-Fee ATMs, Cash & Cards"
 slug: "money-cash-cards-atms"
 route_path: "plan/money-cash-cards-atms"
-description: "Plan money in Vietnam with VND cash, card use, ATM withdrawals, exchange checks, arrival cash, declaration thresholds, payment safety, and live checks."
+description: "Avoid ATM fees in Vietnam (2026): why VPBank charges 0 VND while TPBank adds 3.3%, VND cash vs Visa/Mastercard acceptance, airport exchange & daily cash."
 travel_cluster: "national_circuit"
 last_verified: "2026-10-22"
 author: "VietnamGuide Editorial Team"
 reading_time_minutes: 7
-word_count: 1498
+word_count: 1499
 ---
 # Money in Vietnam (2026): Zero-Fee ATMs, Polymer Notes & Cash vs Card Guide
 
-**Quick Verdict**: Vietnam operates a dual-speed economy in 2026: urban coffee chains (*Highlands*, *Katinat*), convenience stores (*Circle K*, *GS25*, *WinMart*), ride-hailing apps (*Grab*, *Xanh SM*), and hotels accept contactless **Apple Pay, Google Pay, Visa, and Mastercard** reliably, yet **street food vendors, wet markets, rural homestays (Ha Giang, Pu Luong, Ninh Binh, Mekong Delta), and many monument ticket booths remain 100% cash-only in Vietnamese Dong (`VND`)**. Never rely on outdated travel blogs claiming **`TPBank` (`purple LiveBank`)** is still free—TPBank ended its zero-fee policy for foreign cards and now levies a **`50,000–55,000 VND` (`~$2.00–$2.20 USD`)** surcharge per withdrawal. Instead, seek out green-and-white **`VPBank` (`Vietnam Prosperity Bank`)** ATMs, which remain **100% free (`0 VND` local operator fee)** for international Visa and Mastercard debit cards while dispensing up to **`10,000,000 VND` (`~$400 USD`) in a single transaction**. Pair a zero-foreign-transaction-fee debit card (*Charles Schwab*, *Wise*, *Revolut*, *Capital One 360*, or *Starling*) with `$200–$300 USD` in crisp, unmarked **`$100 USD` bills** for backup exchange at **Ha Trung Street (Hanoi)** or **Ben Thanh Market gold shops (Ho Chi Minh City)**.
+**Quick Verdict**: Vietnam operates a dual-speed economy in 2026: urban coffee chains (*Highlands*, *Katinat*), convenience stores (*Circle K*, *GS25*, *WinMart*), ride-hailing apps (*Grab*, *Xanh SM*), and hotels accept contactless **Apple Pay, Google Pay, Visa, and Mastercard** reliably, yet **street food vendors, wet markets, rural homestays (Ha Giang, Pu Luong, Ninh Binh, Mekong Delta), and many monument ticket booths remain 100% cash-only in Vietnamese Dong (`VND`)**. Never rely on outdated travel blogs claiming **`TPBank` (`purple LiveBank`)** is still free—TPBank ended its zero-fee policy for foreign cards and now levies a **`3.3%` surcharge (minimum `50,000–55,000 VND`, `~$2.00–$2.20 USD`)** per withdrawal. Instead, seek out green-and-white **`VPBank` (`Vietnam Prosperity Bank`)** ATMs, which remain **100% free (`0 VND` local operator fee)** for international Visa and Mastercard debit cards while dispensing up to **`10,000,000 VND` (`~$400 USD`) in a single transaction**. Pair a zero-foreign-transaction-fee debit card (*Charles Schwab*, *Wise*, *Revolut*, *Capital One 360*, or *Starling*) with `$200–$300 USD` in crisp, unmarked **`$100 USD` bills** for backup exchange at **Ha Trung Street (Hanoi)** or **Ben Thanh Market gold shops (Ho Chi Minh City)**.
 
 ```
 [ARRIVAL AT AIRPORT (HAN/SGN/DAD)] ---> Withdraw 3M-10M VND at VPBank ATM (0 VND Fee) or Exchange $50 USD Only
@@ -34,7 +34,7 @@ Most frustrations with Vietnamese ATMs stem from two hidden traps: **low per-tra
 | :--- | :--- | :--- | :--- | :--- |
 | **`VPBank` (`Vietnam Prosperity Bank`)** | **`0 VND` (`100% FREE`)** | **`10,000,000 VND`** (`~$400 USD`, up to `20M VND` at select branches) | Yes (dispenses `500k`, `200k`, `100k`, `50k` notes) | **#1 Best Choice in 2026.** Widely available across Hanoi, HCMC, Da Nang, Nha Trang, and Can Tho. |
 | **`ACB` (`Asia Commercial Bank`)** | **`0–55,000 VND`** (Free on select foreign Visa/Plus networks) | **`3,000,000–5,000,000 VND`** (`~$120–$200 USD`) | Standard auto-mix | Solid backup when VPBank is not nearby; screen clearly previews any fee before final confirmation. |
-| **`TPBank` (`Purple LiveBank 24/7`)** | **`50,000–55,000 VND`** (`~$2.00–$2.20 USD`) | **`5,000,000 VND`** (`~$200 USD`) | Yes (touchscreen bill selector) | **Policy Changed (No Longer Free).** Still useful for its `5,000,000 VND` limit and modern anti-skimming readers. |
+| **`TPBank` (`Purple LiveBank 24/7`)** | **`3.3%`** (min `50,000–55,000 VND` / `~$2.00–$2.20 USD`) | **`5,000,000 VND`** (`~$200 USD`) | Yes (touchscreen bill selector) | **Policy Changed (No Longer Free).** Still useful for its `5,000,000 VND` limit and modern anti-skimming readers. |
 | **`Vietcombank` (`VCB`) & `BIDV`** | **`50,000–66,000 VND`** (`~$2.00–$2.65 USD`) | **`3,000,000–5,000,000 VND`** (`~$120–$200 USD`) | No (mostly `500,000 VND` bricks) | Ubiquitous at airports, train stations, and provincial towns (`Ninh Binh`, `Hue`, `Hoi An`). |
 | **`Techcombank` & `VietinBank`** | **`55,000–66,000 VND`** (`~$2.20–$2.65 USD`) | **`2,000,000–3,000,000 VND`** (`~$80–$120 USD`) | No | Low single-withdrawal caps make them expensive unless your home card refunds all ATM fees (*Charles Schwab*). |
 | **`HSBC`, `MB Bank` & `Sacombank`** | **`3.0%–3.3%` of withdrawal** (min `50,000–60,000 VND`) | **`5,000,000–10,000,000 VND`** (`~$200–$400 USD`) | Standard | **Avoid Percentage-Fee ATMs.** Withdrawing `10,000,000 VND` on a `3.3%` machine costs a painful **`330,000 VND` (`$13.20 USD`)** fee! |

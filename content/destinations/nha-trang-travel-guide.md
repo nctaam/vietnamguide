@@ -1,8 +1,8 @@
 ---
-title: "Nha Trang Travel Guide: Beach, Food, Cam Ranh and Islands"
+title: "Nha Trang Guide (2026): Beaches, Islands, Mud Baths & Stay"
 slug: "nha-trang-travel-guide"
 route_path: "destinations/nha-trang-travel-guide"
-description: "Nha Trang travel guide: urban beachfront hotels, island hopping boat tours, mud baths, diving spots, Cam Ranh airport transfers, and seasonal timing."
+description: "Explore Nha Trang in 2026: best beach neighborhoods, Cam Ranh airport transfers (45 mins), island snorkeling, mud baths, VinWonders (1.05M VND) & seasons."
 travel_cluster: "coastal_islands"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"

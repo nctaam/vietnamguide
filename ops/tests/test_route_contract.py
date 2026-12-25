@@ -263,7 +263,7 @@ class RouteContractTests(unittest.TestCase):
         expected_total = len(load_registry(REPO_PATH / 'ops' / 'route_registry.json'))
         self.assertEqual(
             result.stdout.splitlines(),
-            [str(expected_total), 'Vietnam E-Visa Guide: Official Portal, Fees and Mistakes'],
+            [str(expected_total), 'Vietnam E-Visa (2026): Official $25 Portal, 90-Day & Rules'],
         )
 
     def test_aio_registry_inventory_path_set_matches_frozen_registry(self):

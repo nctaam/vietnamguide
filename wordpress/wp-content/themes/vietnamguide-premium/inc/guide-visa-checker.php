@@ -594,7 +594,6 @@ function vg_get_visa_checker_slugs(): array
 {
     return [
         'vietnam-evisa',
-        'vietnam-visa-guide',
         'vietnam-evisa-vs-45-day-exemption',
         'phu-quoc-visa-exemption-guide',
         'vietnam-visa-extension-overstay-rules',
@@ -649,10 +648,7 @@ function vg_inject_visa_checker_on_page(string $content): string
     $isTargetPage = in_array($currentSlug, $visaSlugs, true)
         || is_page('vietnam-evisa')
         || is_page('plan/vietnam-evisa')
-        || (is_singular('page') && get_post_field('post_name') === 'vietnam-evisa')
-        || is_page('vietnam-visa-guide')
-        || is_page('plan/vietnam-visa-guide')
-        || (is_singular('page') && get_post_field('post_name') === 'vietnam-visa-guide');
+        || (is_singular('page') && get_post_field('post_name') === 'vietnam-evisa');
 
     if (! $isTargetPage) {
         return $content;

@@ -1161,8 +1161,8 @@ img {
 
 .vg-site-footer__inner {
   display: grid;
-  grid-template-columns: minmax(260px, 1.35fr) minmax(160px, 0.8fr) minmax(180px, 0.85fr);
-  gap: clamp(36px, 6vw, 88px);
+  grid-template-columns: minmax(210px, 1.25fr) repeat(4, minmax(130px, 1fr));
+  gap: clamp(24px, 3.2vw, 44px);
   width: min(calc(100% - 64px), var(--vg-wide));
   margin-inline: auto;
   padding-block: clamp(56px, 6vw, 80px);
@@ -1911,8 +1911,12 @@ body:has(.vg-cookie-banner:not([hidden]):not([data-vg-closing])) .vg-back-to-top
   }
 
   .vg-site-footer__inner {
-    grid-template-columns: minmax(200px, 1.2fr) minmax(130px, 0.85fr) minmax(150px, 0.95fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 28px;
+  }
+
+  .vg-site-footer__brand {
+    grid-column: 1 / -1;
   }
 }
 

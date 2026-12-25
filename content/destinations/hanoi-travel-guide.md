@@ -1,8 +1,8 @@
 ---
-title: "Hanoi Travel Guide: Where to Stay, What to Do & Route Fit (2026)"
+title: "Hanoi Travel Guide (2026): Areas, 3-Day Plan, Food & Costs"
 slug: "hanoi-travel-guide"
 route_path: "destinations/hanoi-travel-guide"
-description: "Hanoi travel guide: how many days to stay, Old Quarter vs French Quarter hotels, Noi Bai airport taxis, street food safety, and day trips to Ninh Binh."
+description: "Plan Hanoi in 2026: Old Quarter vs West Lake hotels, Noi Bai Bus 86 (45k VND), street food, 100k VND Citadel tickets & easy day trips to Ninh Binh/Ha Long."
 travel_cluster: "northern_triangle"
 last_verified: "2026-10-21"
 author: "VietnamGuide Editorial Team"

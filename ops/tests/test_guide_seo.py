@@ -556,12 +556,15 @@ class TestGuideSEO(unittest.TestCase):
 
         img = article.get('image')
         self.assertIsNotNone(img, "Article.image must be populated")
-        if isinstance(img, dict):
+        if isinstance(img, dict) and '@id' in img and '@type' not in img:
+            img_obj = next((n for n in graph if n.get('@id') == img['@id']), None)
+            self.assertIsNotNone(img_obj, "Article.image @id must resolve to an ImageObject node in @graph")
+        elif isinstance(img, dict):
             img_obj = img
         elif isinstance(img, list) and len(img) > 0 and isinstance(img[0], dict):
             img_obj = img[0]
         else:
-            self.fail(f"Article.image must be an ImageObject dict, got: {type(img)}")
+            self.fail(f"Article.image must be an ImageObject dict or @id ref, got: {type(img)}")
 
         self.assertEqual(img_obj.get('@type'), 'ImageObject', "Image must declare @type => ImageObject")
         width = int(img_obj.get('width', 0))
@@ -577,9 +580,9 @@ class TestGuideSEO(unittest.TestCase):
         self.assertTrue(img_obj.get('url', '').startswith('https://'), "Image URL must be secure HTTPS")
 
     def test_author_eeat_profile_and_works_for_linkage(self):
-        """Author and reviewedBy in Schema JSON-LD must contain profile URL and worksFor linkage to #organization."""
+        """Article.author, Article.publisher, and WebPage.reviewedBy must link cleanly to #organization with zero synthetic team Person nodes."""
         php_code = """
-        $route = '/costs/vietnam-travel-cost/';
+        $route = '/plan/vietnam-travel-cost/';
         $post = new WP_Post();
         $post->post_name = 'vietnam-travel-cost';
         $GLOBALS['post'] = $post;
@@ -588,6 +591,10 @@ class TestGuideSEO(unittest.TestCase):
         $initial_data = [
             '@context' => 'https://schema.org',
             '@graph'   => [
+                [
+                    '@type' => 'WebPage',
+                    '@id'   => 'https://vietnamguide.net' . $route . '#webpage',
+                ],
                 [
                     '@type' => 'Article',
                     '@id'   => 'https://vietnamguide.net' . $route . '#article',
@@ -600,6 +607,7 @@ class TestGuideSEO(unittest.TestCase):
                     '@type' => 'Person',
                     '@id'   => 'https://vietnamguide.net/#person',
                     'name'  => 'VietnamGuide editorial team',
+                    'publishingPrinciples' => 'https://vietnamguide.net/editorial-policy/',
                 ],
             ],
         ];
@@ -612,36 +620,22 @@ class TestGuideSEO(unittest.TestCase):
         schema = json.loads(res.stdout)
         graph = schema.get('@graph', [])
 
-        # Check Person author node in graph
+        # Synthetic team Person nodes must be stripped; no Person may carry publishingPrinciples
         person_nodes = [node for node in graph if node.get('@type') == 'Person']
-        self.assertTrue(len(person_nodes) > 0, "Schema graph must contain a Person author node")
-        person = person_nodes[0]
+        self.assertEqual(len(person_nodes), 0, "Synthetic team Person nodes must be removed")
 
-        # Author profile url
-        self.assertIn('url', person, "Person node must have a profile URL")
-        self.assertTrue(
-            person['url'].endswith('/editorial-policy/#team') or person['url'].endswith('/editorial-policy/'),
-            f"Person URL must point to editorial policy, got {person['url']}",
-        )
+        org_nodes = [node for node in graph if node.get('@type') == 'Organization']
+        self.assertTrue(len(org_nodes) > 0, "Schema graph must contain an Organization node")
+        org = org_nodes[0]
+        self.assertEqual(org.get('publishingPrinciples'), 'https://vietnamguide.net/editorial-policy/')
 
-        # worksFor linkage
-        self.assertIn('worksFor', person, "Person node must link to worksFor")
-        self.assertEqual(person['worksFor'].get('@type'), 'Organization')
-        self.assertTrue(
-            str(person['worksFor'].get('@id', '')).endswith('#organization'),
-            "worksFor @id must reference the publisher #organization",
-        )
-
-        # reviewedBy in Article
         article = [node for node in graph if node.get('@type') == 'Article'][0]
-        reviewed_by = article.get('reviewedBy')
-        self.assertIsNotNone(reviewed_by, "Article must specify reviewedBy")
-        self.assertTrue(
-            str(reviewed_by.get('url', '')).endswith('/editorial-policy/'),
-            f"reviewedBy url must point to /editorial-policy/, got {reviewed_by.get('url')}",
-        )
-        self.assertIn('worksFor', reviewed_by)
-        self.assertTrue(str(reviewed_by['worksFor'].get('@id', '')).endswith('#organization'))
+        webpage = [node for node in graph if node.get('@type') == 'WebPage'][0]
+        self.assertTrue(str(article.get('author', {}).get('@id', '')).endswith('#organization'))
+        self.assertTrue(str(article.get('publisher', {}).get('@id', '')).endswith('#organization'))
+        self.assertNotIn('reviewedBy', article)
+        self.assertNotIn('breadcrumb', article)
+        self.assertTrue(str(webpage.get('reviewedBy', {}).get('@id', '')).endswith('#organization'))
 
     def test_semantic_table_enhancements(self):
         """vg_enhance_table_markup must inject <caption>, <th scope="col">, and <th scope="row">."""
@@ -747,10 +741,14 @@ class TestGuideSEO(unittest.TestCase):
         self.assertNotIn('LLMs-Txt:', robots_txt, "robots.txt must NOT contain non-standard 'LLMs-Txt:' header")
         self.assertNotIn('LLMs-Full-Txt:', robots_txt, "robots.txt must NOT contain non-standard 'LLMs-Full-Txt:' header")
 
-        # Valid AI user-agents must be defined
+        # Valid AI user-agents must be defined (including AI search/retrieval crawlers)
         self.assertIn('User-agent: GPTBot', robots_txt)
+        self.assertIn('User-agent: OAI-SearchBot', robots_txt)
+        self.assertIn('User-agent: ChatGPT-User', robots_txt)
         self.assertIn('User-agent: ClaudeBot', robots_txt)
+        self.assertIn('User-agent: Claude-SearchBot', robots_txt)
         self.assertIn('User-agent: PerplexityBot', robots_txt)
+        self.assertIn('User-agent: Perplexity-User', robots_txt)
         self.assertIn('User-agent: Google-Extended', robots_txt)
         self.assertIn('User-agent: Applebot-Extended', robots_txt)
         self.assertIn('Allow: /', robots_txt)
@@ -1195,26 +1193,18 @@ echo json_encode([
                     self.assertEqual(attr.get('@type'), 'TouristAttraction')
                     self.assertIsNotNone(attr.get('name'))
 
-                # 2. TouristTrip
-                trip_nodes = [n for n in graph if n.get('@type') == 'TouristTrip']
-                self.assertTrue(len(trip_nodes) >= 1, "Must contain TouristTrip node")
-                trip = trip_nodes[0]
-                self.assertIn('itinerary', trip)
+                # 2. TouristTrip and TravelAction must NOT be emitted on /destinations/*
+                self.assertEqual(len([n for n in graph if n.get('@type') == 'TouristTrip']), 0)
+                self.assertEqual(len([n for n in graph if n.get('@type') == 'TravelAction']), 0)
 
-                # 3. TravelAction
-                action_nodes = [n for n in graph if n.get('@type') == 'TravelAction']
-                self.assertTrue(len(action_nodes) >= 1, "Must contain TravelAction node")
-                action = action_nodes[0]
-                self.assertIn('fromLocation', action)
-                self.assertIn('toLocation', action)
-
-                # 4. Article ImageObject >= 1200px
+                # 3. Article image resolves to #primaryimage ImageObject >= 1200px
                 art_nodes = [n for n in graph if n.get('@type') == 'Article']
                 self.assertTrue(len(art_nodes) >= 1)
                 article = art_nodes[0]
-                img = article.get('image')
-                self.assertIsNotNone(img)
-                img_obj = img if isinstance(img, dict) else img[0]
+                img_ref = article.get('image')
+                self.assertIsNotNone(img_ref)
+                img_id = img_ref.get('@id') if isinstance(img_ref, dict) else None
+                img_obj = next((n for n in graph if n.get('@id') == img_id), img_ref)
                 self.assertEqual(img_obj.get('@type'), 'ImageObject')
                 self.assertGreaterEqual(int(img_obj.get('width', 0)), 1200)
 
@@ -1293,7 +1283,8 @@ echo json_encode([
                 webpage = next(n for n in graph if n.get('@type') == 'WebPage')
                 dest = next(n for n in graph if n.get('@type') == 'TouristDestination')
 
-                img = article.get('image', {})
+                img_ref = article.get('image', {})
+                img = next((n for n in graph if n.get('@id') == img_ref.get('@id')), img_ref)
                 self.assertTrue(img.get('url', '').endswith(expected_file), f"Expected {expected_file}, got {img.get('url')}")
                 self.assertEqual(img.get('width'), exp_w)
                 self.assertEqual(img.get('height'), exp_h)
@@ -1525,22 +1516,24 @@ echo json_encode([
         self.assertNotIn('TouristDestination', types)
         self.assertNotIn('TouristTrip', types)
         self.assertNotIn('TravelAction', types)
+        self.assertNotIn('Person', types)
 
         org = next(n for n in graph if n.get('@type') == 'Organization')
         self.assertEqual(org.get('publishingPrinciples'), 'https://vietnamguide.net/editorial-policy/')
         self.assertEqual(org.get('correctionsPolicy'), 'https://vietnamguide.net/source-update-policy/')
         self.assertIn('knowsAbout', org)
 
-        person = next(n for n in graph if n.get('@type') == 'Person')
-        self.assertEqual(person.get('name'), 'VietnamGuide editorial team')
-        self.assertEqual(person.get('url'), 'https://vietnamguide.net/editorial-policy/#team')
-        self.assertIn('worksFor', person)
+        webpage = next(n for n in graph if n.get('@type') == 'WebPage')
+        self.assertTrue(str(webpage.get('reviewedBy', {}).get('@id', '')).endswith('#organization'))
 
         article = next(n for n in graph if n.get('@type') == 'Article')
-        self.assertEqual(article['author'].get('name'), 'VietnamGuide editorial team')
-        self.assertIn('reviewedBy', article)
-        self.assertIn('image', article)
-        self.assertGreaterEqual(article['image'].get('width', 0), 1200)
+        self.assertTrue(str(article.get('author', {}).get('@id', '')).endswith('#organization'))
+        self.assertTrue(str(article.get('publisher', {}).get('@id', '')).endswith('#organization'))
+        self.assertNotIn('reviewedBy', article)
+        self.assertNotIn('breadcrumb', article)
+        img_id = article['image'].get('@id')
+        img_obj = next(n for n in graph if n.get('@id') == img_id)
+        self.assertGreaterEqual(img_obj.get('width', 0), 1200)
 
     def test_lcp_hero_image_preloading_contract(self):
         """Stage 223: wp_head must prioritize home-hero.webp on static front page (even when is_singular() is true), emit responsive imagesrcset for editorial-2026 heroes, and vg_enhance_content_images must inject 768w srcset only for >=1100px editorial-2026 images."""

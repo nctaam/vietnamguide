@@ -947,7 +947,6 @@ function vg_get_airport_navigator_slugs(): array
     return [
         'vietnam-airport-arrival-checklist',
         'transport-within-vietnam',
-        'safety-and-scams-in-vietnam',
         'safety-scams-vietnam',
         'hanoi-airport-to-old-quarter',
         'saigon-airport-to-district-1',
@@ -1023,9 +1022,9 @@ function vg_inject_airport_navigator_on_page(string $content): string
         || is_page('transport-within-vietnam')
         || is_page('plan/transport-within-vietnam')
         || (is_singular('page') && get_post_field('post_name') === 'transport-within-vietnam')
-        || is_page('safety-and-scams-in-vietnam')
-        || is_page('plan/safety-and-scams-in-vietnam')
-        || (is_singular('page') && get_post_field('post_name') === 'safety-and-scams-in-vietnam');
+        || is_page('safety-scams-vietnam')
+        || is_page('plan/safety-scams-vietnam')
+        || (is_singular('page') && get_post_field('post_name') === 'safety-scams-vietnam');
 
     if (! $isTargetPage) {
         return $content;

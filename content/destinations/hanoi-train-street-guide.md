@@ -1,8 +1,8 @@
 ---
-title: "Hanoi Train Street Guide: Timetable, Checkpoints, and Safety Protocols"
+title: "Hanoi Train Street (2026): Exact Train Times, Cafes & Entry"
 slug: "hanoi-train-street-guide"
 route_path: "destinations/hanoi-train-street-guide"
-description: "Complete Hanoi train street guide: compare Tran Phu and Phung Hung sections, train timetable schedules, police checkpoints, cafe access, and safety."
+description: "Updated 2026 Hanoi Train Street timetable, Tran Phu vs Phung Hung entry rules, police barricades, cafe host access & safety tips so you never miss a train."
 travel_cluster: "northern_triangle"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"

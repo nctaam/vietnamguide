@@ -1,8 +1,8 @@
 ---
-title: "Vietnam E-Visa Guide (2026): Official evisa.gov.vn Portal, Fees & Photo Rules"
+title: "Vietnam E-Visa (2026): Official $25 Portal, 90-Day & Rules"
 slug: "vietnam-evisa"
 route_path: "plan/vietnam-evisa"
-description: "Vietnam e-visa application guide: official portal link, exact fees, photo rules, entry port requirements, processing times, and common mistake prevention."
+description: "Apply for Vietnam e-visa (90 days) on evisa.gov.vn ($25 single, $50 multi) across 83 ports. Check 45-day exemptions, 3-day processing & photo traps."
 travel_cluster: "national_circuit"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"

@@ -158,7 +158,108 @@ function vg_get_related_routes(WP_Post $post, bool $hasExisting): array
         }
     }
 
+    $clusterRoutes = [];
     $routes = [];
+    $seenUrls = [];
+    $currentPermalink = get_permalink($post);
+    if (is_string($currentPermalink) && $currentPermalink !== '') {
+        $seenUrls[untrailingslashit($currentPermalink)] = true;
+    }
+
+    $currentRoutePath = '';
+    if (function_exists('vg_get_guide_path')) {
+        $currentRoutePath = trim((string) vg_get_guide_path($post), '/');
+    }
+    if ($currentRoutePath === '' && function_exists('get_page_uri')) {
+        $currentRoutePath = trim((string) get_page_uri($post), '/');
+    }
+
+    $addRoute = static function (string $title, string $rawUrl) use (&$clusterRoutes, &$seenUrls): void {
+        if (count($clusterRoutes) >= 3) {
+            return;
+        }
+        $title = trim($title);
+        $url = vg_normalize_guide_route_url($rawUrl);
+        if ($title === '' || $url === '') {
+            return;
+        }
+        $normKey = untrailingslashit($url);
+        if (isset($seenUrls[$normKey])) {
+            return;
+        }
+        $seenUrls[$normKey] = true;
+        $clusterRoutes[] = [
+            'title' => $title,
+            'url'   => $url,
+        ];
+    };
+
+    if ($currentRoutePath !== '' && function_exists('vg_find_travel_cluster_by_path')) {
+        $cluster = vg_find_travel_cluster_by_path($currentRoutePath);
+        if (is_array($cluster)) {
+            $candidates = [];
+            if (! empty($cluster['hub_links']) && is_array($cluster['hub_links'])) {
+                $candidates = array_merge($candidates, $cluster['hub_links']);
+            }
+            if (! empty($cluster['journey_links']) && is_array($cluster['journey_links'])) {
+                $candidates = array_merge($candidates, $cluster['journey_links']);
+            }
+            if (! empty($cluster['trip_schema']['stops']) && is_array($cluster['trip_schema']['stops'])) {
+                $candidates = array_merge($candidates, $cluster['trip_schema']['stops']);
+            }
+            foreach ($candidates as $cand) {
+                if (! is_array($cand)) {
+                    continue;
+                }
+                $cTitle = (string) ($cand['label'] ?? $cand['name'] ?? $cand['title'] ?? '');
+                $cUrl = (string) ($cand['url'] ?? '');
+                if ($cTitle !== '' && $cUrl !== '') {
+                    $addRoute($cTitle, $cUrl);
+                }
+                if (count($clusterRoutes) >= 3) {
+                    break;
+                }
+            }
+        }
+    }
+
+    if (count($clusterRoutes) < 3 && $currentRoutePath !== '' && function_exists('vg_guide_route_registry')) {
+        $registry = vg_guide_route_registry();
+        $parentHub = explode('/', $currentRoutePath)[0] ?? '';
+        $preferred = [];
+        $others = [];
+        foreach ($registry as $regPath => $record) {
+            if (! is_array($record) || ($record['status'] ?? '') !== 'published') {
+                continue;
+            }
+            if (trim((string) $regPath, '/') === $currentRoutePath) {
+                continue;
+            }
+            $rTitle = trim((string) ($record['title'] ?? ''));
+            if ($rTitle === '') {
+                continue;
+            }
+            $rHub = explode('/', (string) $regPath)[0] ?? '';
+            $isFlagship = str_ends_with((string) $regPath, '-travel-guide') || str_starts_with((string) $regPath, 'plan/vietnam-');
+            if ($rHub === $parentHub && $isFlagship) {
+                $preferred[] = ['title' => $rTitle, 'url' => home_url('/' . trim((string) $regPath, '/') . '/')];
+            } elseif ($rHub === $parentHub) {
+                $others[] = ['title' => $rTitle, 'url' => home_url('/' . trim((string) $regPath, '/') . '/')];
+            }
+        }
+        foreach (array_merge($preferred, $others) as $item) {
+            $addRoute($item['title'], $item['url']);
+            if (count($clusterRoutes) >= 3) {
+                break;
+            }
+        }
+    }
+
+    $routes = $clusterRoutes;
+    if (count($clusterRoutes) === 3) {
+        return array_values($clusterRoutes);
+    }
+
     if ($post->post_parent >= 0) {
         $siblings = get_pages([
             'parent' => $post->post_parent,
@@ -177,6 +278,12 @@ function vg_get_related_routes(WP_Post $post, bool $hasExisting): array
             if ($title === '' || ! is_string($url) || $url === '') {
                 continue;
             }
+
+            $normKey = untrailingslashit($url);
+            if (isset($seenUrls[$normKey])) {
+                continue;
+            }
+            $seenUrls[$normKey] = true;
 
             $routes[] = [
                 'title' => $title,

@@ -1,8 +1,8 @@
 ---
-title: "Using Grab in Vietnam (2026): Airport Pickups, Foreign Card Fees & Xanh SM"
+title: "Grab in Vietnam (2026): Airport Pickups, Cards & Scam Tips"
 slug: "grab-in-vietnam-guide"
 route_path: "plan/grab-in-vietnam-guide"
-description: "Complete guide to Grab in Vietnam: foreign card setup, cash payments, airport pickup zones in Hanoi and Saigon, GrabBike safety, and app alternatives."
+description: "Use Grab safely in Vietnam: setup foreign cards vs cash, exact HAN/SGN/DAD airport pickup bays, GrabBike rules, fake-driver checks & Xanh SM alternatives."
 travel_cluster: "national_circuit"
 last_verified: "2026-12-10"
 author: "VietnamGuide Editorial Team"

@@ -139,6 +139,8 @@
   var closeBtn = document.getElementById('vg-dock-close');
 
   var ticking = false;
+  var scrollMarks = [25, 50, 75, 90];
+  var firedMarks = {};
 
   function syncDockClearance() {
     if (!dock || !dock.style) {
@@ -205,6 +207,15 @@
     if (dock) {
       dock.style.display = scrollY > 280 ? 'block' : 'none';
       syncDockClearance();
+    }
+    for (var sm = 0; sm < scrollMarks.length; sm++) {
+      var mark = scrollMarks[sm];
+      if (clamped >= mark && !firedMarks[mark]) {
+        firedMarks[mark] = true;
+        if (typeof window.vgTrack === 'function') {
+          window.vgTrack('scroll_depth', { percent: mark, path: window.location.pathname });
+        }
+      }
     }
 
     ticking = false;

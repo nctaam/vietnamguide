@@ -151,7 +151,6 @@ add_action('after_setup_theme', static function (): void {
     add_theme_support('post-thumbnails');
     add_theme_support('responsive-embeds');
     add_theme_support('align-wide');
-    add_theme_support('wp-block-styles');
     add_theme_support('html5', ['search-form', 'gallery', 'caption', 'style', 'script']);
     add_theme_support('editor-styles');
     add_editor_style(['assets/css/homepage.css', 'assets/css/guide-patterns.css']);
@@ -349,6 +348,50 @@ add_action('wp_enqueue_scripts', static function (): void {
         wp_dequeue_style('vietnamguide-guide-patterns');
     }
 }, 20);
+
+add_action('init', static function (): void {
+    if (function_exists('is_admin') && is_admin()) {
+        return;
+    }
+    remove_action('wp_head', 'print_emoji_detection_script', 7);
+    remove_action('wp_print_styles', 'print_emoji_styles');
+    remove_action('wp_enqueue_scripts', 'wp_enqueue_emoji_styles');
+    remove_filter('the_content_feed', 'wp_staticize_emoji');
+    remove_filter('comment_text_rss', 'wp_staticize_emoji');
+    remove_filter('wp_mail', 'wp_staticize_emoji_for_email');
+    add_filter('emoji_svg_url', '__return_false');
+
+    remove_action('wp_enqueue_scripts', 'wp_enqueue_global_styles');
+    remove_action('wp_footer', 'wp_enqueue_global_styles', 1);
+    remove_action('wp_body_open', 'wp_global_styles_render_svg_filters');
+});
+
+add_action('wp_enqueue_scripts', static function (): void {
+    if (function_exists('is_admin') && is_admin()) {
+        return;
+    }
+    if (function_exists('wp_dequeue_style')) {
+        wp_dequeue_style('global-styles');
+        wp_dequeue_style('classic-theme-styles');
+        wp_dequeue_style('wp-block-library-theme');
+        wp_dequeue_style('wp-block-cover');
+    }
+    if (function_exists('wp_deregister_style')) {
+        wp_deregister_style('wp-block-cover');
+    }
+}, 100);
+
+add_action('wp_print_styles', static function (): void {
+    if (function_exists('is_admin') && is_admin()) {
+        return;
+    }
+    if (function_exists('wp_dequeue_style')) {
+        wp_dequeue_style('wp-block-cover');
+    }
+    if (function_exists('wp_deregister_style')) {
+        wp_deregister_style('wp-block-cover');
+    }
+}, 1);
 function vg_primary_menu_fallback(): void
 {
     $data = vg_homepage_data();
@@ -372,7 +415,7 @@ function vg_primary_menu_fallback(): void
             echo '<div class="vg-megamenu-col">';
             echo '<span class="vg-megamenu-heading">Central</span>';
             echo '<ul class="vg-megamenu-links">';
-            echo '<li><a href="' . esc_url(vg_home_url('destinations/best-things-to-do-in-hoi-an')) . '"><strong>Hoi An</strong> <span>Walkable old town and beach</span></a></li>';
+            echo '<li><a href="' . esc_url(vg_home_url('destinations/hoi-an-ancient-town-guide')) . '"><strong>Hoi An</strong> <span>Walkable old town and beach</span></a></li>';
             echo '<li><a href="' . esc_url(vg_home_url('destinations/da-nang-travel-guide')) . '"><strong>Da Nang</strong> <span>Beaches and central airport</span></a></li>';
             echo '<li><a href="' . esc_url(vg_home_url('destinations/phong-nha-travel-guide')) . '"><strong>Phong Nha</strong> <span>Caves and national park</span></a></li>';
             echo '<li><a href="' . esc_url(vg_home_url('destinations/hue-imperial-city-guide')) . '"><strong>Hue</strong> <span>Imperial city and local food</span></a></li>';

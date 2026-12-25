@@ -415,7 +415,7 @@ class TestTier3CrossFeatureTerminologyAndUrlConsistency(unittest.TestCase):
         evisa_route = evisa_routes[0]
         self.assertEqual(
             evisa_route.get('title'),
-            'Vietnam E-Visa Guide: Official Portal, Fees and Mistakes',
+            'Vietnam E-Visa (2026): Official $25 Portal, 90-Day & Rules',
             "Route 1 title must match frozen contract verbatim"
         )
 

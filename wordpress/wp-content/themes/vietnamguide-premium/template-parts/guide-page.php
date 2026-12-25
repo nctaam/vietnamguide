@@ -149,12 +149,23 @@ $pageTitle = (string) ($args['title'] ?? get_the_title());
             <aside class="vg-guide-trust" aria-label="<?php esc_attr_e('Guide summary', 'vietnamguide-premium'); ?>">
                 <?php if ($bestFor !== '') : ?><div class="vg-guide-trust__item vg-guide-trust__item--guidance"><strong><?php esc_html_e('Best for', 'vietnamguide-premium'); ?></strong><span><?php echo esc_html($bestFor); ?></span></div><?php endif; ?>
                 <?php if ($skipIf !== '') : ?><div class="vg-guide-trust__item vg-guide-trust__item--guidance"><strong><?php esc_html_e('Skip if', 'vietnamguide-premium'); ?></strong><span><?php echo esc_html($skipIf); ?></span></div><?php endif; ?>
-                <?php if ($reviewed !== '') : ?><div class="vg-guide-trust__item vg-guide-trust__item--policy"><strong><?php esc_html_e('Last updated', 'vietnamguide-premium'); ?></strong><span><a href="<?php echo esc_url(vg_home_url('source-update-policy')); ?>"><?php echo esc_html($reviewed); ?></a></span></div><?php endif; ?>
-                <?php if ($sourceCount > 0) : ?><div class="vg-guide-trust__item vg-guide-trust__item--policy"><strong><?php esc_html_e('Sources', 'vietnamguide-premium'); ?></strong><span><a href="<?php echo esc_url(home_url('/source-update-policy/')); ?>"><?php echo esc_html((string) $sourceCount); ?> <?php esc_html_e('checked sources', 'vietnamguide-premium'); ?></a></span></div><?php endif; ?>
-                <div class="vg-guide-trust__item vg-guide-trust__item--policy"><strong><?php esc_html_e('Editorial policy', 'vietnamguide-premium'); ?></strong><span><a href="<?php echo esc_url(home_url('/affiliate-disclosure/')); ?>"><?php esc_html_e('Independent & unsponsored', 'vietnamguide-premium'); ?></a></span></div>
+                <?php if ($reviewed !== '') : ?><div class="vg-guide-trust__item vg-guide-trust__item--policy"><strong><?php esc_html_e('Last updated', 'vietnamguide-premium'); ?></strong><span><?php echo esc_html($reviewed); ?></span></div><?php endif; ?>
+                <?php if ($sourceCount > 0) : ?><div class="vg-guide-trust__item vg-guide-trust__item--policy"><strong><?php esc_html_e('Sources', 'vietnamguide-premium'); ?></strong><span><?php echo esc_html((string) $sourceCount); ?> <?php esc_html_e('checked sources', 'vietnamguide-premium'); ?></span></div><?php endif; ?>
+                <div class="vg-guide-trust__item vg-guide-trust__item--policy"><strong><?php esc_html_e('Editorial policy', 'vietnamguide-premium'); ?></strong><span><a href="<?php echo esc_url(home_url('/editorial-policy/')); ?>"><?php esc_html_e('Independent & checked', 'vietnamguide-premium'); ?></a></span></div>
             </aside>
         <?php endif; ?>
     </div>
+
+    <?php
+    $guideSlug = strtolower(trim((string) get_post_field('post_name'), '/'));
+    $skipNewsletterSlugs = ['newsletter', 'contact', 'about', 'editorial-policy', 'privacy-policy', 'terms-of-service', 'affiliate-disclosure', 'source-update-policy'];
+    if ($guideSlug !== '' && ! in_array($guideSlug, $skipNewsletterSlugs, true) && function_exists('vg_render_guide_end_newsletter_bar')) :
+        $nlSourcePath = function_exists('vg_get_guide_path') ? trim((string) vg_get_guide_path(get_post()), '/') : $guideSlug;
+        ?>
+        <div class="vg-shell">
+            <?php echo vg_render_guide_end_newsletter_bar($nlSourcePath); ?>
+        </div>
+    <?php endif; ?>
 
     <?php if ($relatedRoutes !== []) : ?>
         <nav class="vg-guide-related vg-shell" aria-label="<?php esc_attr_e('Related guides', 'vietnamguide-premium'); ?>">
